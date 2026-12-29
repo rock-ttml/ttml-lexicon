@@ -74,3 +74,7 @@ scripts/            validate.py 结构校验、build_index.py 统计索引、syn
 - 统计：`stats` 含覆盖语言数（46 种注音语言中已覆盖 18 种）、缺口语言清单 `missing_langs`、词表/单字表冲突数；缺口语言暂无种子数据，不硬凑，靠大模型补读与用户贡献积累。
 - 校验：`validate.py` 查归一化重复、词表缺 `source`、index 的 count/sha256 一致性。
 - 工具注音区显示本机条数、各语言条数、本地命中率与上次拉取新增/冲突。
+
+## 自我升级
+
+同步工作流每天自动跑 `scripts/self_upgrade.py`：质量评分淘汰 ai/contrib 低质无效条目（种子/人工永不删）、同词冲突自动选高频/高分、词表与单字表冲突以词表为准，缺口语言生成大模型补种建议 `data/meta/seed-suggestions.json`（不编造词条，核实后 PR 入仓），质量报告 `data/meta/quality.json`。工具端定期增量拉取、本机学习条目同样评分淘汰与冲突择优。
