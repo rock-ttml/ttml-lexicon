@@ -31,7 +31,7 @@
 
 ### ✨ 优化变化
 
-质量评分 203738 条（均分 55.0）· 淘汰低质 0 条 · 冲突择优 0 处 · 词表/单字表同字异读 829 处（方言口语读/粤语多音字，以词表为准，明细见 [data/meta/conflicts.json](data/meta/conflicts.json)）· 每日自动清理垃圾条目、规范化与去重（scripts/optimize_lexicon.py）
+质量评分 203750 条（均分 55.0）· 淘汰低质 0 条 · 冲突择优 0 处 · 词表/单字表同字异读 829 处（方言口语读/粤语多音字，以词表为准，明细见 [data/meta/conflicts.json](data/meta/conflicts.json)）· 每日自动清理垃圾条目、规范化与去重（scripts/optimize_lexicon.py）
 
 <details>
 <summary><b>🌐 各语言条数（63 种，点开看）</b></summary>
