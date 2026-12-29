@@ -27,16 +27,24 @@ def scan(folder,prefix):
  return out
 def norm(r): return " ".join(r) if isinstance(r,list) else str(r)
 
+def fmt(n):
+ try: return f"{int(n):,}"
+ except Exception: return str(n)
 def esc(v): return str(v if v is not None else "").replace("|","\\|").replace("\n"," ")
 def load_meta(name):
  try: return json.loads((ROOT/"data"/"meta"/name).read_text(encoding="utf-8"))
  except Exception: return {}
 def readme_section(index,words,chars):
- st=index["stats"]; recent=load_meta("recent.json").get("entries",[])[:10]
+ st=index["stats"]; _seen=set(); recent=[]
+ for e in sorted(load_meta("recent.json").get("entries",[]),key=lambda x:x.get("date",""),reverse=True):
+  k=(disp_lang(e.get("lang","")),e.get("text",""),norm(e.get("roman","")))
+  if k in _seen: continue
+  _seen.add(k); recent.append(e)
+  if len(recent)>=10: break
  ch=load_meta("changes.json"); summ=ch.get("summary",{})
  pruned=ch.get("pruned",[])[:10]; resolved=ch.get("resolved",[])[:10]
  L=["<!-- lexicon-auto:start -->\n","## 词库一览\n\n",
- f"**{st['word_entries']}** 条词表 · **{st['char_entries']}** 字单字表 · 覆盖 **{st['covered_langs']}/{st['expected_langs']}** 种语言 · 更新 {index['generated']}\n\n",
+ f"**{fmt(st['word_entries'])}** 条词表 · **{fmt(st['char_entries'])}** 字单字表 · 覆盖 **{st['covered_langs']}/{st['expected_langs']}** 种语言 · 更新 {index['generated']}\n\n",
  "### 🆕 最近新增\n\n"]
  if recent:
   dates=sorted({e.get("date","") for e in recent if e.get("date")})
@@ -57,8 +65,10 @@ def readme_section(index,words,chars):
  for x in aggregate(words): langs[x["lang"]]={"name":x["name"],"word":x["count"],"char":cmap.get(x["lang"],{}).get("count",0),"file":x["file"]}
  for x in aggregate(chars):
   if x["lang"] not in langs: langs[x["lang"]]={"name":x["name"],"word":0,"char":x["count"],"file":x["file"]}
- L+=[f"\n<details>\n<summary><b>🌐 各语言条数（{len(langs)} 种，点开看）</b></summary>\n\n","| 语言 | 词表 | 单字表 |\n| --- | ---: | ---: |\n"]
- L+=[f"| [{esc(v['name'])}]({v['file']}) | {v['word']} | {v['char']} |\n" for k,v in sorted(langs.items(),key=lambda kv:-(kv[1]["word"]+kv[1]["char"]))]
+ shown={k:v for k,v in langs.items() if v["word"] or v["char"]}; pending=[v["name"] for k,v in sorted(langs.items()) if not v["word"] and not v["char"]]
+ L+=[f"\n<details>\n<summary><b>🌐 各语言条数（{len(shown)} 种，点开看）</b></summary>\n\n","| 语言 | 词表 | 单字表 |\n| --- | ---: | ---: |\n"]
+ L+=[f"| [{esc(v['name'])}]({v['file']}) | {fmt(v['word'])} | {fmt(v['char'])} |\n" for k,v in sorted(shown.items(),key=lambda kv:-(kv[1]["word"]+kv[1]["char"]))]
+ if pending: L+=[f"\n已建表待积累：{'、'.join(pending)}（歌词库出现或抓包到即自动填充）\n"]
  if st["missing_langs"]: L+=[f"\n缺口语言：{'、'.join(st['missing_langs'])}（靠每日抓包、大模型补读与贡献积累）\n"]
  L+=["\n</details>\n\n<!-- lexicon-auto:end -->\n"]
  return "".join(L)
@@ -93,10 +103,12 @@ def main():
  (ROOT/"data"/"index.json").write_text(json.dumps(index,ensure_ascii=False,indent=1)+"\n",encoding="utf-8")
  st=index["stats"]
  lines=["# 词库统计\n\n",f"更新：{index['generated']} · [← 返回 README](README.md) · [最新抓包日志](logs/fetch/latest.md) · [Actions](https://github.com/rock-ttml/ttml-lexicon/actions/workflows/sync.yml)\n\n",
- f"- 词表：{len(aggregate(words))} 种语言 · {st['word_entries']} 条\n- 单字表：{len(aggregate(chars))} 种语言 · {st['char_entries']} 字\n- 覆盖：{st['covered_langs']}/{st['expected_langs']} 种注音语言，缺口 {len(st['missing_langs'])} 种（{'、'.join(st['missing_langs']) or '无'}）\n- 词表/单字表冲突：{st['word_char_conflicts']} 处（以词表为准，逐步核对）\n\n## 词表\n\n| 语言 | 代码 | 条数 | 文件 |\n| --- | --- | ---: | --- |\n"]
- lines+=[f"| {x['name']} | `{x['lang']}` | {x['count']} | [{x['file']}]({x['file']}) |\n" for x in sorted(aggregate(words),key=lambda x:-x['count'])]
+ f"- 词表：{len([x for x in aggregate(words) if x['count']])} 种语言 · {fmt(st['word_entries'])} 条\n- 单字表：{len(aggregate(chars))} 种语言 · {fmt(st['char_entries'])} 字\n- 覆盖：{st['covered_langs']}/{st['expected_langs']} 种注音语言，缺口 {len(st['missing_langs'])} 种（{'、'.join(st['missing_langs']) or '无'}）\n- 词表/单字表冲突：{st['word_char_conflicts']} 处（以词表为准，逐步核对）\n\n## 词表\n\n| 语言 | 代码 | 条数 | 文件 |\n| --- | --- | ---: | --- |\n"]
+ lines+=[f"| {x['name']} | `{x['lang']}` | {fmt(x['count'])} | [{x['file']}]({x['file']}) |\n" for x in sorted([x for x in aggregate(words) if x['count']],key=lambda x:-x['count'])]
+ _pend=[x['name'] for x in aggregate(words) if not x['count']]
+ if _pend: lines+=[f"\n已建表待积累：{'、'.join(_pend)}\n"]
  lines+=["\n## 单字表\n\n| 语言 | 代码 | 字数 | 文件 |\n| --- | --- | ---: | --- |\n"]
- lines+=[f"| {x['name']} | `{x['lang']}` | {x['count']} | [{x['file']}]({x['file']}) |\n" for x in sorted(aggregate(chars),key=lambda x:-x['count'])]
+ lines+=[f"| {x['name']} | `{x['lang']}` | {fmt(x['count'])} | [{x['file']}]({x['file']}) |\n" for x in sorted(aggregate(chars),key=lambda x:-x['count'])]
  (ROOT/"STATS.md").write_text("".join(lines),encoding="utf-8")
  update_readme(index,words,chars)
  print(json.dumps(index["stats"],ensure_ascii=False))
