@@ -6,32 +6,38 @@
   {
    "text": "一生",
    "roman": "it-sing",
-   "source": "seed"
+   "source": "seed",
+   "gloss": "all one's life; throughout one's life"
   },
   {
    "text": "世界",
    "roman": "sè-kài",
-   "source": "seed"
+   "source": "seed",
+   "gloss": "world"
   },
   {
    "text": "人",
    "roman": "lâng",
-   "source": "dialect-words"
+   "source": "dialect-words",
+   "gloss": "person; people (CL:個|个,位,名)"
   },
   {
    "text": "伊",
    "roman": "i",
-   "source": "dialect-words"
+   "source": "dialect-words",
+   "gloss": "他/她"
   },
   {
    "text": "佇",
    "roman": "tī",
-   "source": "dialect-words"
+   "source": "dialect-words",
+   "gloss": "to stand for a long time"
   },
   {
    "text": "你",
    "roman": "lí",
-   "source": "dialect-words"
+   "source": "dialect-words",
+   "gloss": "you (informal, as opposed to courteous 您)"
   },
   {
    "text": "佮",
@@ -41,7 +47,8 @@
   {
    "text": "來",
    "roman": "lâi",
-   "source": "dialect-words"
+   "source": "dialect-words",
+   "gloss": "to come"
   },
   {
    "text": "來去",
@@ -51,62 +58,74 @@
   {
    "text": "假",
    "roman": "ké",
-   "source": "dialect-words"
+   "source": "dialect-words",
+   "gloss": "used in 假掰"
   },
   {
    "text": "傷",
    "roman": "siong",
-   "source": "dialect-words"
+   "source": "dialect-words",
+   "gloss": "to injure"
   },
   {
    "text": "傷心",
    "roman": "siong-sim",
-   "source": "seed"
+   "source": "seed",
+   "gloss": "sorrow; sadness"
   },
   {
    "text": "光明",
    "roman": "kong-bîng",
-   "source": "seed"
+   "source": "seed",
+   "gloss": "guileless"
   },
   {
    "text": "入",
    "roman": "ji̍p",
-   "source": "dialect-words"
+   "source": "dialect-words",
+   "gloss": "to enter; to go into"
   },
   {
    "text": "出",
    "roman": "tshut",
-   "source": "dialect-words"
+   "source": "dialect-words",
+   "gloss": "(adjective) outside; (verb) to pay (salary)"
   },
   {
    "text": "分手",
    "roman": "hun-tshiú",
-   "source": "seed"
+   "source": "seed",
+   "gloss": "to part company"
   },
   {
    "text": "勇氣",
    "roman": "ióng-khì",
-   "source": "seed"
+   "source": "seed",
+   "gloss": "courage"
   },
   {
    "text": "去",
    "roman": "khì",
-   "source": "dialect-words"
+   "source": "dialect-words",
+   "gloss": "to go"
   },
   {
    "text": "命",
    "roman": "miā",
-   "source": "dialect-words"
+   "source": "dialect-words",
+   "gloss": "life"
   },
   {
    "text": "命運",
    "roman": "miā-ūn",
-   "source": "seed"
+   "source": "seed",
+   "gloss": "fate; destiny"
   },
   {
    "text": "哭",
    "roman": "khàu",
-   "source": "dialect-words"
+   "source": "dialect-words",
+   "gloss": "to cry; to weep"
   },
   {
    "text": "啥人",
@@ -116,112 +135,134 @@
   {
    "text": "啥物",
    "roman": "siánn-mih",
-   "source": "dialect-words"
+   "source": "dialect-words",
+   "gloss": "什么东西"
   },
   {
    "text": "回憶",
    "roman": "huê-ik",
-   "source": "seed"
+   "source": "seed",
+   "gloss": "to recall"
   },
   {
    "text": "坐",
    "roman": "tsē",
-   "source": "dialect-words"
+   "source": "dialect-words",
+   "gloss": "surname Zuo"
   },
   {
    "text": "夜",
    "roman": "iā",
-   "source": "dialect-words"
+   "source": "dialect-words",
+   "gloss": "(slang) 1. late; 2. night shift"
   },
   {
    "text": "夢",
    "roman": "bāng",
-   "source": "dialect-words"
+   "source": "dialect-words",
+   "gloss": "dream (CL:場|场)"
   },
   {
    "text": "夢想",
    "roman": "bāng-sióng",
-   "source": "seed"
+   "source": "seed",
+   "gloss": "(fig.) to dream of"
   },
   {
    "text": "大",
    "roman": "tuā",
-   "source": "dialect-words"
+   "source": "dialect-words",
+   "gloss": "big; large; great"
   },
   {
    "text": "天",
    "roman": "thinn",
-   "source": "dialect-words"
+   "source": "dialect-words",
+   "gloss": "(noun) my God!"
   },
   {
    "text": "天公",
    "roman": "thinn-kong",
-   "source": "dialect-words"
+   "source": "dialect-words",
+   "gloss": "heaven"
   },
   {
    "text": "天空",
    "roman": "thinn-khong",
-   "source": "seed"
+   "source": "seed",
+   "gloss": "sky"
   },
   {
    "text": "太陽",
    "roman": "thài-iông",
-   "source": "seed"
+   "source": "seed",
+   "gloss": "sun"
   },
   {
    "text": "好",
    "roman": "hó",
-   "source": "dialect-words"
+   "source": "dialect-words",
+   "gloss": "good"
   },
   {
    "text": "孤單",
    "roman": "koo-tuann",
-   "source": "seed"
+   "source": "seed",
+   "gloss": "lone"
   },
   {
    "text": "守候",
    "roman": "siú-hāu",
-   "source": "seed"
+   "source": "seed",
+   "gloss": "to wait for"
   },
   {
    "text": "家",
    "roman": "ke",
-   "source": "dialect-words"
+   "source": "dialect-words",
+   "gloss": "used in 傢伙|家伙 and 傢俱|家俱"
   },
   {
    "text": "寂寞",
    "roman": "tsik-bo̍k",
-   "source": "seed"
+   "source": "seed",
+   "gloss": "lonely"
   },
   {
    "text": "山",
    "roman": "suann",
-   "source": "dialect-words"
+   "source": "dialect-words",
+   "gloss": "surname Shan"
   },
   {
    "text": "希望",
    "roman": "hi-bōng",
-   "source": "seed"
+   "source": "seed",
+   "gloss": "to hope"
   },
   {
    "text": "年",
    "roman": "nî",
-   "source": "dialect-words"
+   "source": "dialect-words",
+   "gloss": "surname Nian"
   },
   {
    "text": "幸福",
    "roman": "hīng-hok",
-   "source": "seed"
+   "source": "seed",
+   "gloss": "(noun) well-being"
   },
   {
    "text": "微笑",
    "roman": "bî-tshiò",
-   "source": "seed"
+   "source": "seed",
+   "gloss": "smile"
   },
   {
    "text": "心",
    "roman": "sim",
-   "source": "dialect-words"
+   "source": "dialect-words",
+   "gloss": "heart"
   },
   {
    "text": "心內",
@@ -231,47 +272,56 @@
   {
    "text": "心肝",
    "roman": "sim-kuann",
-   "source": "dialect-words"
+   "source": "dialect-words",
+   "gloss": "precious"
   },
   {
    "text": "忘記",
    "roman": "bōng-kì",
-   "source": "seed"
+   "source": "seed",
+   "gloss": "to forget"
   },
   {
    "text": "快",
    "roman": "kuài",
-   "source": "dialect-words"
+   "source": "dialect-words",
+   "gloss": "rapid"
   },
   {
    "text": "快樂",
    "roman": "kuài-lo̍k",
-   "source": "seed"
+   "source": "seed",
+   "gloss": "happy; joyful"
   },
   {
    "text": "思念",
    "roman": "su-liām",
-   "source": "seed"
+   "source": "seed",
+   "gloss": "to think of"
   },
   {
    "text": "恁",
    "roman": "lín",
-   "source": "dialect-words"
+   "source": "dialect-words",
+   "gloss": "你们"
   },
   {
    "text": "悲傷",
    "roman": "pi-siong",
-   "source": "seed"
+   "source": "seed",
+   "gloss": "sad; sorrowful"
   },
   {
    "text": "情",
    "roman": "tsîng",
-   "source": "dialect-words"
+   "source": "dialect-words",
+   "gloss": "affection"
   },
   {
    "text": "想",
    "roman": "siūnn",
-   "source": "dialect-words"
+   "source": "dialect-words",
+   "gloss": "to imagine"
   },
   {
    "text": "想你",
@@ -281,7 +331,8 @@
   {
    "text": "愛",
    "roman": "ài",
-   "source": "dialect-words"
+   "source": "dialect-words",
+   "gloss": "(slang) want"
   },
   {
    "text": "愛你",
@@ -291,57 +342,68 @@
   {
    "text": "感謝",
    "roman": "kám-siā",
-   "source": "seed"
+   "source": "seed",
+   "gloss": "to thank; to be grateful"
   },
   {
    "text": "慢",
    "roman": "bān",
-   "source": "dialect-words"
+   "source": "dialect-words",
+   "gloss": "(adverb) 1. eventually; 2. slowly"
   },
   {
    "text": "我",
    "roman": "guá",
-   "source": "dialect-words"
+   "source": "dialect-words",
+   "gloss": "I; me; my"
   },
   {
    "text": "我愛你",
    "roman": "guá ài lí",
-   "source": "dialect-words"
+   "source": "dialect-words",
+   "gloss": "I love you"
   },
   {
    "text": "手",
    "roman": "tshiú",
-   "source": "dialect-words"
+   "source": "dialect-words",
+   "gloss": "(noun) 1. classifier for used goods (firsthand, second-hand); 2. (financial terminology) the unit of tradable stocks"
   },
   {
    "text": "承諾",
    "roman": "sîng-lo̍k",
-   "source": "seed"
+   "source": "seed",
+   "gloss": "to commit"
   },
   {
    "text": "按呢",
    "roman": "án-ne",
-   "source": "dialect-words"
+   "source": "dialect-words",
+   "gloss": "这样"
   },
   {
    "text": "按怎",
    "roman": "án-tsuánn",
-   "source": "dialect-words"
+   "source": "dialect-words",
+   "gloss": "怎样"
   },
   {
    "text": "掛念",
    "roman": "kuà-liām",
-   "source": "seed"
+   "source": "seed",
+   "gloss": "to feel anxious about; to have (sth) weighing on one's mind"
   },
   {
    "text": "擁抱",
    "roman": "ióng-phāu",
-   "source": "seed"
+   "source": "seed",
+   "gloss": "(verb) Cuddle"
   },
   {
    "text": "攏",
    "roman": "lóng",
-   "source": "dialect-words"
+   "source": "dialect-words",
+   "gloss": "to gather together; to collect"
   },
   {
    "text": "攏袂",
@@ -351,52 +413,62 @@
   {
    "text": "故鄉",
    "roman": "kòo-hiong",
-   "source": "seed"
+   "source": "seed",
+   "gloss": "(noun) Hometown"
   },
   {
    "text": "新",
    "roman": "sin",
-   "source": "dialect-words"
+   "source": "dialect-words",
+   "gloss": "new"
   },
   {
    "text": "日",
    "roman": "ji̍t",
-   "source": "dialect-words"
+   "source": "dialect-words",
+   "gloss": "(bound form) sun"
   },
   {
    "text": "早",
    "roman": "tsá",
-   "source": "dialect-words"
+   "source": "dialect-words",
+   "gloss": "early"
   },
   {
    "text": "星",
    "roman": "tshenn",
-   "source": "dialect-words"
+   "source": "dialect-words",
+   "gloss": "(noun) 1. planet; 2. Sparks; 3. Celebrity; (slang) to slap (someone's face)"
   },
   {
    "text": "星星",
    "roman": "tshenn-tshenn",
-   "source": "seed"
+   "source": "seed",
+   "gloss": "stars"
   },
   {
    "text": "是",
    "roman": "sī",
-   "source": "dialect-words"
+   "source": "dialect-words",
+   "gloss": "to be (followed by substantives only)"
   },
   {
    "text": "時",
    "roman": "sî",
-   "source": "dialect-words"
+   "source": "dialect-words",
+   "gloss": "surname Shi"
   },
   {
    "text": "月",
    "roman": "gue̍h",
-   "source": "dialect-words"
+   "source": "dialect-words",
+   "gloss": "moon"
   },
   {
    "text": "月亮",
    "roman": "gue̍h-niû",
-   "source": "seed"
+   "source": "seed",
+   "gloss": "the moon"
   },
   {
    "text": "月娘",
@@ -406,52 +478,62 @@
   {
    "text": "有",
    "roman": "ū",
-   "source": "dialect-words"
+   "source": "dialect-words",
+   "gloss": "to have; there is"
   },
   {
    "text": "朋友",
    "roman": "pîng-iú",
-   "source": "seed"
+   "source": "seed",
+   "gloss": "friend"
   },
   {
    "text": "未來",
    "roman": "bī-lâi",
-   "source": "seed"
+   "source": "seed",
+   "gloss": "future"
   },
   {
    "text": "欲",
    "roman": "beh",
-   "source": "dialect-words"
+   "source": "dialect-words",
+   "gloss": "要/想"
   },
   {
    "text": "歌",
    "roman": "kua",
-   "source": "dialect-words"
+   "source": "dialect-words",
+   "gloss": "(verb) praise"
   },
   {
    "text": "歡喜",
    "roman": "huann-hí",
-   "source": "dialect-words"
+   "source": "dialect-words",
+   "gloss": "happy"
   },
   {
    "text": "歲月",
    "roman": "suè-gue̍h",
-   "source": "seed"
+   "source": "seed",
+   "gloss": "years"
   },
   {
    "text": "歹",
    "roman": "pháinn",
-   "source": "dialect-words"
+   "source": "dialect-words",
+   "gloss": "坏/不好"
   },
   {
    "text": "死",
    "roman": "sí",
-   "source": "dialect-words"
+   "source": "dialect-words",
+   "gloss": "to die"
   },
   {
    "text": "毋",
    "roman": "m̄",
-   "source": "dialect-words"
+   "source": "dialect-words",
+   "gloss": "不"
   },
   {
    "text": "毋知",
@@ -461,72 +543,86 @@
   {
    "text": "水",
    "roman": "tsuí",
-   "source": "dialect-words"
+   "source": "dialect-words",
+   "gloss": "surname Shui"
   },
   {
    "text": "永恆",
    "roman": "íng-hîng",
-   "source": "seed"
+   "source": "seed",
+   "gloss": "forever"
   },
   {
    "text": "永遠",
    "roman": "íng-uán",
-   "source": "seed"
+   "source": "seed",
+   "gloss": "forever"
   },
   {
    "text": "活",
    "roman": "ua̍h",
-   "source": "dialect-words"
+   "source": "dialect-words",
+   "gloss": "to live"
   },
   {
    "text": "海",
    "roman": "hái",
-   "source": "dialect-words"
+   "source": "dialect-words",
+   "gloss": "surname Hai"
   },
   {
    "text": "淚",
    "roman": "luī",
-   "source": "dialect-words"
+   "source": "dialect-words",
+   "gloss": "(bound form) tears; teardrops"
   },
   {
    "text": "溫柔",
    "roman": "un-jiû",
-   "source": "seed"
+   "source": "seed",
+   "gloss": "gentle and soft; tender; sweet (commonly used to describe a girl or woman)"
   },
   {
    "text": "火",
    "roman": "hué",
-   "source": "dialect-words"
+   "source": "dialect-words",
+   "gloss": "surname Huo"
   },
   {
    "text": "無",
    "roman": "bô",
-   "source": "dialect-words"
+   "source": "dialect-words",
+   "gloss": "used in 南無|南无"
   },
   {
    "text": "無奈",
    "roman": "bô-nāi",
-   "source": "seed"
+   "source": "seed",
+   "gloss": "to have no alternative"
   },
   {
    "text": "猶",
    "roman": "iáu",
-   "source": "dialect-words"
+   "source": "dialect-words",
+   "gloss": "as if"
   },
   {
    "text": "珍惜",
    "roman": "tin-sioh",
-   "source": "seed"
+   "source": "seed",
+   "gloss": "to treasure"
   },
   {
    "text": "現實",
    "roman": "hiān-si̍t",
-   "source": "seed"
+   "source": "seed",
+   "gloss": "reality; actuality"
   },
   {
    "text": "生",
    "roman": "senn",
-   "source": "dialect-words"
+   "source": "dialect-words",
+   "gloss": "to grow; to give birth; to produce; to be born"
   },
   {
    "text": "留下來",
@@ -536,27 +632,32 @@
   {
    "text": "疼",
    "roman": "thiànn",
-   "source": "dialect-words"
+   "source": "dialect-words",
+   "gloss": "(it) hurts; sore"
   },
   {
    "text": "痛",
    "roman": "thàng",
-   "source": "dialect-words"
+   "source": "dialect-words",
+   "gloss": "(adjective) painful"
   },
   {
    "text": "痛苦",
    "roman": "thàng-khóo",
-   "source": "seed"
+   "source": "seed",
+   "gloss": "pain; suffering; anguish"
   },
   {
    "text": "白",
    "roman": "pe̍h",
-   "source": "dialect-words"
+   "source": "dialect-words",
+   "gloss": "surname Bai"
   },
   {
    "text": "目",
    "roman": "ba̍k",
-   "source": "dialect-words"
+   "source": "dialect-words",
+   "gloss": "eye"
   },
   {
    "text": "目屎",
@@ -566,122 +667,146 @@
   {
    "text": "看",
    "roman": "khuànn",
-   "source": "dialect-words"
+   "source": "dialect-words",
+   "gloss": "to look after; to take care of"
   },
   {
    "text": "真",
    "roman": "tsin",
-   "source": "dialect-words"
+   "source": "dialect-words",
+   "gloss": "really"
   },
   {
    "text": "眼淚",
    "roman": "gán-luī",
-   "source": "seed"
+   "source": "seed",
+   "gloss": "tear; teardrop (CL:滴)"
   },
   {
    "text": "睏",
    "roman": "khùn",
-   "source": "dialect-words"
+   "source": "dialect-words",
+   "gloss": "睡"
   },
   {
    "text": "瞬間",
    "roman": "sùn-kan",
-   "source": "seed"
+   "source": "seed",
+   "gloss": "in an instant; in a flash"
   },
   {
    "text": "知",
    "roman": "tsai",
-   "source": "dialect-words"
+   "source": "dialect-words",
+   "gloss": "(adverb) 1. yes; (noun)"
   },
   {
    "text": "短",
    "roman": "té",
-   "source": "dialect-words"
+   "source": "dialect-words",
+   "gloss": "(adjective) deficient"
   },
   {
    "text": "笑",
    "roman": "tshiò",
-   "source": "dialect-words"
+   "source": "dialect-words",
+   "gloss": "to laugh; to smile"
   },
   {
    "text": "等待",
    "roman": "tán-thāi",
-   "source": "seed"
+   "source": "seed",
+   "gloss": "to wait; to wait for"
   },
   {
    "text": "紅",
    "roman": "âng",
-   "source": "dialect-words"
+   "source": "dialect-words",
+   "gloss": "(figurative noun) blood (usually it refers to bleeding)"
   },
   {
    "text": "細",
    "roman": "sè",
-   "source": "dialect-words"
+   "source": "dialect-words",
+   "gloss": "(adjective) 1. small; 2. tiny"
   },
   {
    "text": "緣",
    "roman": "iân",
-   "source": "dialect-words"
+   "source": "dialect-words",
+   "gloss": "cause"
   },
   {
    "text": "緣分",
    "roman": "iân-hūn",
-   "source": "seed"
+   "source": "seed",
+   "gloss": "fate or chance that brings people together"
   },
   {
    "text": "聲",
    "roman": "siann",
-   "source": "dialect-words"
+   "source": "dialect-words",
+   "gloss": "(noun) 1. reputation; (verb)"
   },
   {
    "text": "聽",
    "roman": "thiann",
-   "source": "dialect-words"
+   "source": "dialect-words",
+   "gloss": "to listen to; to hear"
   },
   {
    "text": "自己",
    "roman": "tsū-kí",
-   "source": "seed"
+   "source": "seed",
+   "gloss": "oneself; (attributive) one's own"
   },
   {
    "text": "自由",
    "roman": "tsū-iû",
-   "source": "seed"
+   "source": "seed",
+   "gloss": "freedom; liberty"
   },
   {
    "text": "舊",
    "roman": "kū",
-   "source": "dialect-words"
+   "source": "dialect-words",
+   "gloss": "(adjective) 1. ex-; (adjective) general term of something that is solid \"一舊\""
   },
   {
    "text": "花",
    "roman": "hue",
-   "source": "dialect-words"
+   "source": "dialect-words",
+   "gloss": "(noun) 1. female; (adjective)"
   },
   {
    "text": "茶",
    "roman": "tê",
-   "source": "dialect-words"
+   "source": "dialect-words",
+   "gloss": "tea"
   },
   {
    "text": "落",
    "roman": "lo̍h",
-   "source": "dialect-words"
+   "source": "dialect-words",
+   "gloss": "(verb) to climb down (stairs)"
   },
   {
    "text": "著",
    "roman": "tio̍h",
-   "source": "dialect-words"
+   "source": "dialect-words",
+   "gloss": "(verb) 1. wear (clothes, shoes, etc.); (verb)"
   },
   {
    "text": "行",
    "roman": "kiânn",
-   "source": "dialect-words"
+   "source": "dialect-words",
+   "gloss": "走"
   },
   {
    "text": "袂",
    "roman": "bē",
-   "source": "dialect-words"
+   "source": "dialect-words",
+   "gloss": "不会/不能"
   },
   {
    "text": "袂使",
@@ -691,137 +816,164 @@
   {
    "text": "記",
    "roman": "kì",
-   "source": "dialect-words"
+   "source": "dialect-words",
+   "gloss": "address after one's name who is very close"
   },
   {
    "text": "話",
    "roman": "uē",
-   "source": "dialect-words"
+   "source": "dialect-words",
+   "gloss": "(verb) in charge"
   },
   {
    "text": "講",
    "roman": "kóng",
-   "source": "dialect-words"
+   "source": "dialect-words",
+   "gloss": "(verb) to tell"
   },
   {
    "text": "講話",
    "roman": "kóng-uē",
-   "source": "dialect-words"
+   "source": "dialect-words",
+   "gloss": "a speech"
   },
   {
    "text": "買",
    "roman": "bé",
-   "source": "dialect-words"
+   "source": "dialect-words",
+   "gloss": "to buy"
   },
   {
    "text": "賣",
    "roman": "bē",
-   "source": "dialect-words"
+   "source": "dialect-words",
+   "gloss": "to sell"
   },
   {
    "text": "走",
    "roman": "tsáu",
-   "source": "dialect-words"
+   "source": "dialect-words",
+   "gloss": "跑"
   },
   {
    "text": "起",
    "roman": "khí",
-   "source": "dialect-words"
+   "source": "dialect-words",
+   "gloss": "to rise"
   },
   {
    "text": "路",
    "roman": "lōo",
-   "source": "dialect-words"
+   "source": "dialect-words",
+   "gloss": "surname Lu"
   },
   {
    "text": "轉去",
    "roman": "tńg-khì",
-   "source": "dialect-words"
+   "source": "dialect-words",
+   "gloss": "to return"
   },
   {
    "text": "近",
    "roman": "kīn",
-   "source": "dialect-words"
+   "source": "dialect-words",
+   "gloss": "near"
   },
   {
    "text": "遐",
    "roman": "hia",
-   "source": "dialect-words"
+   "source": "dialect-words",
+   "gloss": "那里"
   },
   {
    "text": "遠",
    "roman": "hn̄g",
-   "source": "dialect-words"
+   "source": "dialect-words",
+   "gloss": "far"
   },
   {
    "text": "遠方",
    "roman": "hn̄g-hong",
-   "source": "seed"
+   "source": "seed",
+   "gloss": "In far distance"
   },
   {
    "text": "遮",
    "roman": "tsia",
-   "source": "dialect-words"
+   "source": "dialect-words",
+   "gloss": "这里"
   },
   {
    "text": "酒",
    "roman": "tsiú",
-   "source": "dialect-words"
+   "source": "dialect-words",
+   "gloss": "wine (esp. rice wine)"
   },
   {
    "text": "醉",
    "roman": "tsuì",
-   "source": "dialect-words"
+   "source": "dialect-words",
+   "gloss": "drunk"
   },
   {
    "text": "醒",
    "roman": "tshénn",
-   "source": "dialect-words"
+   "source": "dialect-words",
+   "gloss": "(adjective) 1. smart; 2. clever; (slang) give (money, advice, somethings as gift)"
   },
   {
    "text": "金",
    "roman": "kim",
-   "source": "dialect-words"
+   "source": "dialect-words",
+   "gloss": "(slang) faeces; (noun) Chinese surname"
   },
   {
    "text": "銀",
    "roman": "gîn",
-   "source": "dialect-words"
+   "source": "dialect-words",
+   "gloss": "(noun) coin; cash"
   },
   {
    "text": "錢",
    "roman": "tsînn",
-   "source": "dialect-words"
+   "source": "dialect-words",
+   "gloss": "surname Qian"
   },
   {
    "text": "長",
    "roman": "tn̂g",
-   "source": "dialect-words"
+   "source": "dialect-words",
+   "gloss": "(noun) (of skills) forte; strength (of time or distance) 1. length; (adjective) long"
   },
   {
    "text": "門",
    "roman": "mn̂g",
-   "source": "dialect-words"
+   "source": "dialect-words",
+   "gloss": "surname Men"
   },
   {
    "text": "開",
    "roman": "khui",
-   "source": "dialect-words"
+   "source": "dialect-words",
+   "gloss": "(verb) (of meeting, exhibition or events) to hold"
   },
   {
    "text": "閣",
    "roman": "koh",
-   "source": "dialect-words"
+   "source": "dialect-words",
+   "gloss": "pavilion (usu. two-storied)"
   },
   {
    "text": "關",
    "roman": "kuainn",
-   "source": "dialect-words"
+   "source": "dialect-words",
+   "gloss": "(noun) 1. gateway; 2. Chinese surname; 3. customs; 4. (adjective) 1. relate to; (adverb) regarding"
   },
   {
    "text": "阮",
    "roman": "gún",
-   "source": "dialect-words"
+   "source": "dialect-words",
+   "gloss": "我们/我"
   },
   {
    "text": "陪你",
@@ -831,67 +983,80 @@
   {
    "text": "離開",
    "roman": "lī-khui",
-   "source": "seed"
+   "source": "seed",
+   "gloss": "quit"
   },
   {
    "text": "雨",
    "roman": "hōo",
-   "source": "dialect-words"
+   "source": "dialect-words",
+   "gloss": "rain"
   },
   {
    "text": "青",
    "roman": "tshenn",
-   "source": "dialect-words"
+   "source": "dialect-words",
+   "gloss": "(adjective) (of someone's face) pale (because of scared or sick)"
   },
   {
    "text": "青春",
    "roman": "tshing-tshun",
-   "source": "seed"
+   "source": "seed",
+   "gloss": "youth"
   },
   {
    "text": "頭",
    "roman": "thâu",
-   "source": "dialect-words"
+   "source": "dialect-words",
+   "gloss": "head"
   },
   {
    "text": "風",
    "roman": "hong",
-   "source": "dialect-words"
+   "source": "dialect-words",
+   "gloss": "wind"
   },
   {
    "text": "風雨",
    "roman": "hong-hōo",
-   "source": "seed"
+   "source": "seed",
+   "gloss": "wind and rain"
   },
   {
    "text": "飛",
    "roman": "pue",
-   "source": "dialect-words"
+   "source": "dialect-words",
+   "gloss": "(verb) (of relationship) 1. to break up (with a boy"
   },
   {
    "text": "食",
    "roman": "tsia̍h",
-   "source": "dialect-words"
+   "source": "dialect-words",
+   "gloss": "吃"
   },
   {
    "text": "食飯",
    "roman": "tsia̍h-pn̄g",
-   "source": "dialect-words"
+   "source": "dialect-words",
+   "gloss": "to have a meal"
   },
   {
    "text": "飯",
    "roman": "pn̄g",
-   "source": "dialect-words"
+   "source": "dialect-words",
+   "gloss": "cooked rice"
   },
   {
    "text": "黑",
    "roman": "oo",
-   "source": "dialect-words"
+   "source": "dialect-words",
+   "gloss": "(slang) 1. bad luck; (of countenance) irate; gloomy; long face (because of angry)"
   },
   {
    "text": "黑暗",
    "roman": "oo-àm",
-   "source": "seed"
+   "source": "seed",
+   "gloss": "dark"
   },
   {
    "text": "in",
@@ -926,7 +1091,8 @@
   {
    "text": "bat",
    "roman": "bat",
-   "source": "wiktionary-kaikki-cc-by-sa"
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "bus"
   },
   {
    "text": "chat",
@@ -1261,7 +1427,8 @@
   {
    "text": "アイ",
    "roman": "ai",
-   "source": "wiktionary-kaikki-cc-by-sa"
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "Taiwanese kana form of ㄞ (a Zhuyin fuhao letter)"
   },
   {
    "text": "é",
@@ -1311,7 +1478,8 @@
   {
    "text": "bâng",
    "roman": "bang",
-   "source": "wiktionary-kaikki-cc-by-sa"
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "do not; don't"
   },
   {
    "text": "lâng",
@@ -2971,7 +3139,8 @@
   {
    "text": "pha",
    "roman": "pha",
-   "source": "wiktionary-kaikki-cc-by-sa"
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "percent"
   },
   {
    "text": "châu",
@@ -2991,7 +3160,8 @@
   {
    "text": "phe",
    "roman": "phe",
-   "source": "wiktionary-kaikki-cc-by-sa"
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "to drive fast; to race"
   },
   {
    "text": "kì",
@@ -3201,7 +3371,8 @@
   {
    "text": "ne-kut-tái",
    "roman": "ne-kut-tai",
-   "source": "wiktionary-kaikki-cc-by-sa"
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "necktie"
   },
   {
    "text": "bû",
@@ -3226,12 +3397,14 @@
   {
    "text": "sak-khù",
    "roman": "sak-khu",
-   "source": "wiktionary-kaikki-cc-by-sa"
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "alternative form of sak-khuh"
   },
   {
    "text": "sak-khuh",
    "roman": "sak-khuh",
-   "source": "wiktionary-kaikki-cc-by-sa"
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "condom"
   },
   {
    "text": "phiat-á",
@@ -3246,7 +3419,8 @@
   {
    "text": "kha-báng",
    "roman": "kha-bang",
-   "source": "wiktionary-kaikki-cc-by-sa"
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "personal bag (such as purses, handbags, or briefcases)"
   },
   {
    "text": "giok",
@@ -3286,7 +3460,8 @@
   {
    "text": "a-phá-tò",
    "roman": "a-pha-to",
-   "source": "wiktionary-kaikki-cc-by-sa"
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "apartment building, apartment block"
   },
   {
    "text": "sái",
@@ -3311,7 +3486,8 @@
   {
    "text": "khe-jí-báng",
    "roman": "khe-ji-bang",
-   "source": "wiktionary-kaikki-cc-by-sa"
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "playing card"
   },
   {
    "text": "Siam-lô",
@@ -3381,7 +3557,8 @@
   {
    "text": "jiak-kuh",
    "roman": "jiak-kuh",
-   "source": "wiktionary-kaikki-cc-by-sa"
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "zipper"
   },
   {
    "text": "chhim",
@@ -3491,7 +3668,8 @@
   {
    "text": "kha-mé-lah",
    "roman": "kha-me-lah",
-   "source": "wiktionary-kaikki-cc-by-sa"
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "camera"
   },
   {
    "text": "khoah",
@@ -3571,7 +3749,8 @@
   {
    "text": "tha-khú-sih",
    "roman": "tha-khu-sih",
-   "source": "wiktionary-kaikki-cc-by-sa"
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "taxi; cab"
   },
   {
    "text": "jîn-ài",
@@ -4156,12 +4335,14 @@
   {
    "text": "e-pú-lóng",
    "roman": "e-pu-long",
-   "source": "wiktionary-kaikki-cc-by-sa"
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "apron"
   },
   {
    "text": "bi-tá-bín",
    "roman": "bi-ta-bin",
-   "source": "wiktionary-kaikki-cc-by-sa"
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "vitamin"
   },
   {
    "text": "chhài",
@@ -6076,7 +6257,8 @@
   {
    "text": "siat-chuh",
    "roman": "siat-chuh",
-   "source": "wiktionary-kaikki-cc-by-sa"
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "shirt"
   },
   {
    "text": "Tang-soa",
@@ -6191,7 +6373,8 @@
   {
    "text": "gá-suh",
    "roman": "ga-suh",
-   "source": "wiktionary-kaikki-cc-by-sa"
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "natural gas"
   },
   {
    "text": "thâng-á",
@@ -6306,7 +6489,8 @@
   {
    "text": "iú-lih",
    "roman": "iu-lih",
-   "source": "wiktionary-kaikki-cc-by-sa"
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "lily (flower)"
   },
   {
    "text": "Lióng-kong",
@@ -6326,7 +6510,8 @@
   {
    "text": "lài-tah",
    "roman": "lai-tah",
-   "source": "wiktionary-kaikki-cc-by-sa"
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "lighter (fire making device)"
   },
   {
    "text": "ang-á-phiau",
@@ -6391,12 +6576,14 @@
   {
    "text": "há-muh",
    "roman": "ha-muh",
-   "source": "wiktionary-kaikki-cc-by-sa"
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "ham"
   },
   {
    "text": "su-pú-lín-guh",
    "roman": "su-pu-lin-guh",
-   "source": "wiktionary-kaikki-cc-by-sa"
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "spring (mechanical device)"
   },
   {
    "text": "lap-sap",
@@ -6496,12 +6683,14 @@
   {
    "text": "a-lú-mih",
    "roman": "a-lu-mih",
-   "source": "wiktionary-kaikki-cc-by-sa"
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "aluminium; aluminum"
   },
   {
    "text": "tauh",
    "roman": "tauh",
-   "source": "wiktionary-kaikki-cc-by-sa"
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "to click; to tick"
   },
   {
    "text": "chhioh",
@@ -6736,7 +6925,8 @@
   {
    "text": "pha-tái",
    "roman": "pha-tai",
-   "source": "wiktionary-kaikki-cc-by-sa"
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "stupid"
   },
   {
    "text": "sáng-sè",
@@ -7021,12 +7211,14 @@
   {
    "text": "oa-lù-chuh",
    "roman": "oa-lu-chuh",
-   "source": "wiktionary-kaikki-cc-by-sa"
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "waltz"
   },
   {
    "text": "àu-chuh",
    "roman": "au-chuh",
-   "source": "wiktionary-kaikki-cc-by-sa"
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "to be eliminated (in a competition or game)"
   },
   {
    "text": "hui-hêng-chûn",
@@ -7041,22 +7233,26 @@
   {
    "text": "chit-puh",
    "roman": "chit-puh",
-   "source": "wiktionary-kaikki-cc-by-sa"
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "tip; gratuity"
   },
   {
    "text": "chiok-kih",
    "roman": "chiok-kih",
-   "source": "wiktionary-kaikki-cc-by-sa"
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "scissors"
   },
   {
    "text": "sir-tián-lè-sù",
    "roman": "sir-tian-le-su",
-   "source": "wiktionary-kaikki-cc-by-sa"
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "stainless steel"
   },
   {
    "text": "sir-bé-lí-lái",
    "roman": "sir-be-li-lai",
-   "source": "wiktionary-kaikki-cc-by-sa"
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "slide (play equipment)"
   },
   {
    "text": "chòe-hé",
@@ -7391,7 +7587,8 @@
   {
    "text": "làng-suh",
    "roman": "lang-suh",
-   "source": "wiktionary-kaikki-cc-by-sa"
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "a dance"
   },
   {
    "text": "tàn-sak",
@@ -7411,12 +7608,14 @@
   {
    "text": "ha-sí-khah",
    "roman": "ha-si-khah",
-   "source": "wiktionary-kaikki-cc-by-sa"
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "measles"
   },
   {
    "text": "bá-luh",
    "roman": "ba-luh",
-   "source": "wiktionary-kaikki-cc-by-sa"
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "crowbar"
   },
   {
    "text": "kín-sok",
@@ -7461,17 +7660,20 @@
   {
    "text": "ji-siá-kuh",
    "roman": "ji-sia-kuh",
-   "source": "wiktionary-kaikki-cc-by-sa"
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "magnet"
   },
   {
    "text": "mi-só-sí-luh",
    "roman": "mi-so-si-luh",
-   "source": "wiktionary-kaikki-cc-by-sa"
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "miso (fermenting soybean paste)"
   },
   {
    "text": "bak-kuh",
    "roman": "bak-kuh",
-   "source": "wiktionary-kaikki-cc-by-sa"
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "to reverse; to back up a vehicle"
   },
   {
    "text": "chhng",
@@ -7481,7 +7683,8 @@
   {
    "text": "sàn-bah",
    "roman": "san-bah",
-   "source": "wiktionary-kaikki-cc-by-sa"
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "Pacific saury (Cololabis saira)"
   },
   {
    "text": "tng",
@@ -7601,7 +7804,8 @@
   {
    "text": "a-geh",
    "roman": "a-geh",
-   "source": "wiktionary-kaikki-cc-by-sa"
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "A-gei"
   },
   {
    "text": "mi-mi-mauh-mauh",
@@ -7646,22 +7850,26 @@
   {
    "text": "bá-tah",
    "roman": "ba-tah",
-   "source": "wiktionary-kaikki-cc-by-sa"
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "butter"
   },
   {
    "text": "bàn-bà",
    "roman": "ban-ba",
-   "source": "wiktionary-kaikki-cc-by-sa"
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "bumper"
   },
   {
    "text": "bat-tah",
    "roman": "bat-tah",
-   "source": "wiktionary-kaikki-cc-by-sa"
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "bat (of baseball or cricket)"
   },
   {
    "text": "gá-lah",
    "roman": "ga-lah",
-   "source": "wiktionary-kaikki-cc-by-sa"
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "coke (coal product)"
   },
   {
    "text": "ku-á",
@@ -7716,12 +7924,14 @@
   {
    "text": "si-á-geh",
    "roman": "si-a-geh",
-   "source": "wiktionary-kaikki-cc-by-sa"
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "to adorn, to embellish, to decorate"
   },
   {
    "text": "há-ti",
    "roman": "ha-ti",
-   "source": "wiktionary-kaikki-cc-by-sa"
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "hard disk; hard drive"
   },
   {
    "text": "ô-â-tau",
@@ -7816,7 +8026,8 @@
   {
    "text": "lè-sìr",
    "roman": "le-sir",
-   "source": "wiktionary-kaikki-cc-by-sa"
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "lace (fabric)"
   },
   {
    "text": "iàu",
@@ -7876,12 +8087,14 @@
   {
    "text": "イイ",
    "roman": "i",
-   "source": "wiktionary-kaikki-cc-by-sa"
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "Taiwanese kana form of ㄧ (a Zhuyin fuhao letter)"
   },
   {
    "text": "アヌ",
    "roman": "an",
-   "source": "wiktionary-kaikki-cc-by-sa"
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "Taiwanese kana form of ㄢ (a Zhuyin fuhao letter)"
   },
   {
    "text": "jiám",
@@ -7891,7 +8104,8 @@
   {
    "text": "thòng-bì",
    "roman": "thong-bi",
-   "source": "wiktionary-kaikki-cc-by-sa"
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "eagle"
   },
   {
    "text": "tông-liâu",
@@ -7906,22 +8120,26 @@
   {
    "text": "chiak-kuh",
    "roman": "chiak-kuh",
-   "source": "wiktionary-kaikki-cc-by-sa"
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "alternative form of jiak-kuh (“zipper”)"
   },
   {
    "text": "jiá-kuh",
    "roman": "jia-kuh",
-   "source": "wiktionary-kaikki-cc-by-sa"
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "alternative form of jiak-kuh (“zipper”)"
   },
   {
    "text": "jiá-khuh",
    "roman": "jia-khuh",
-   "source": "wiktionary-kaikki-cc-by-sa"
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "alternative form of jiak-kuh (“zipper”)"
   },
   {
    "text": "jiak-khuh",
    "roman": "jiak-khuh",
-   "source": "wiktionary-kaikki-cc-by-sa"
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "alternative form of jiak-kuh (“zipper”)"
   },
   {
    "text": "thèr-hiu",
@@ -7946,32 +8164,38 @@
   {
    "text": "me-lí-á",
    "roman": "me-li-a",
-   "source": "wiktionary-kaikki-cc-by-sa"
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "plywood; three-ply board"
   },
   {
    "text": "me-lóng",
    "roman": "me-long",
-   "source": "wiktionary-kaikki-cc-by-sa"
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "muskmelon; cantaloupe"
   },
   {
    "text": "khè-sìr",
    "roman": "khe-sir",
-   "source": "wiktionary-kaikki-cc-by-sa"
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "case (in law, research, etc.)"
   },
   {
    "text": "khè-sù",
    "roman": "khe-su",
-   "source": "wiktionary-kaikki-cc-by-sa"
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "alternative form of khè-sìr"
   },
   {
    "text": "khok-puh",
    "roman": "khok-puh",
-   "source": "wiktionary-kaikki-cc-by-sa"
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "drinkware; cup; glass"
   },
   {
    "text": "khu-lá-chih",
    "roman": "khu-la-chih",
-   "source": "wiktionary-kaikki-cc-by-sa"
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "clutch"
   },
   {
    "text": "khu-lì-mù",
@@ -7981,47 +8205,56 @@
   {
    "text": "la-mú-neh",
    "roman": "la-mu-neh",
-   "source": "wiktionary-kaikki-cc-by-sa"
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "ramune (a type of Japanese carbonated soft drink)"
   },
   {
    "text": "khe-chiap-puh",
    "roman": "khe-chiap-puh",
-   "source": "wiktionary-kaikki-cc-by-sa"
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "ketchup"
   },
   {
    "text": "khà-chiàng",
    "roman": "kha-chiang",
-   "source": "wiktionary-kaikki-cc-by-sa"
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "mother"
   },
   {
    "text": "kha-tián",
    "roman": "kha-tian",
-   "source": "wiktionary-kaikki-cc-by-sa"
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "window curtain"
   },
   {
    "text": "kha-tá-lok-guh",
    "roman": "kha-ta-lok-guh",
-   "source": "wiktionary-kaikki-cc-by-sa"
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "directory; list; catalogue"
   },
   {
    "text": "jiàn-bà",
    "roman": "jian-ba",
-   "source": "wiktionary-kaikki-cc-by-sa"
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "jacket"
   },
   {
    "text": "iá-mih",
    "roman": "ia-mih",
-   "source": "wiktionary-kaikki-cc-by-sa"
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "black market; illicit market; under the counter business"
   },
   {
    "text": "hài-ià",
    "roman": "hai-ia",
-   "source": "wiktionary-kaikki-cc-by-sa"
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "privately hired car"
   },
   {
    "text": "the-ní-suh",
    "roman": "the-ni-suh",
-   "source": "wiktionary-kaikki-cc-by-sa"
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "tennis"
   },
   {
    "text": "that-bí",
@@ -8031,77 +8264,92 @@
   {
    "text": "thài-lù",
    "roman": "thai-lu",
-   "source": "wiktionary-kaikki-cc-by-sa"
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "ceramic tile"
   },
   {
    "text": "thài-ià",
    "roman": "thai-ia",
-   "source": "wiktionary-kaikki-cc-by-sa"
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "(pneumatic) tyre"
   },
   {
    "text": "tha-khú-áng",
    "roman": "tha-khu-ang",
-   "source": "wiktionary-kaikki-cc-by-sa"
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "takuan (half-dried daikon radish pickled with rice bran and salt)"
   },
   {
    "text": "su-tó-lip-puh",
    "roman": "su-to-lip-puh",
-   "source": "wiktionary-kaikki-cc-by-sa"
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "striptease"
   },
   {
    "text": "su-lit-pah",
    "roman": "su-lit-pah",
-   "source": "wiktionary-kaikki-cc-by-sa"
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "slippers"
   },
   {
    "text": "su-lí-pah",
    "roman": "su-li-pah",
-   "source": "wiktionary-kaikki-cc-by-sa"
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "alternative form of su-lit-pah (“slippers”)"
   },
   {
    "text": "sir-lit-pah",
    "roman": "sir-lit-pah",
-   "source": "wiktionary-kaikki-cc-by-sa"
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "alternative form of su-lit-pah (“slippers”)"
   },
   {
    "text": "sir-lí-pah",
    "roman": "sir-li-pah",
-   "source": "wiktionary-kaikki-cc-by-sa"
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "alternative form of su-lit-pah (“slippers”)"
   },
   {
    "text": "ló-lí-á",
    "roman": "lo-li-a",
-   "source": "wiktionary-kaikki-cc-by-sa"
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "alternative form of ló͘-lí-á (“(rubber) slippers”)"
   },
   {
    "text": "sè-hù",
    "roman": "se-hu",
-   "source": "wiktionary-kaikki-cc-by-sa"
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "safe; secure"
   },
   {
    "text": "sài-sù",
    "roman": "sai-su",
-   "source": "wiktionary-kaikki-cc-by-sa"
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "size (typically of clothes); dimensions (of an object); measurement; fitting"
   },
   {
    "text": "sa-khú-lah",
    "roman": "sa-khu-lah",
-   "source": "wiktionary-kaikki-cc-by-sa"
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "cherry blossom; sakura"
   },
   {
    "text": "phàng-kù",
    "roman": "phang-ku",
-   "source": "wiktionary-kaikki-cc-by-sa"
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "to get a flat tyre"
   },
   {
    "text": "phiàn-chih",
    "roman": "phian-chih",
-   "source": "wiktionary-kaikki-cc-by-sa"
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "pliers; pincers; tongs; forceps; vise; clamp"
   },
   {
    "text": "nè-chiàng",
    "roman": "ne-chiang",
-   "source": "wiktionary-kaikki-cc-by-sa"
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "female servant; maid; maidservant"
   },
   {
    "text": "á-geh",
@@ -8111,7 +8359,8 @@
   {
    "text": "hò-suh-kóng",
    "roman": "ho-suh-kong",
-   "source": "wiktionary-kaikki-cc-by-sa"
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "alternative form of hò͘-sù-kóng (“hose”)"
   },
   {
    "text": "chá-nî",
@@ -8121,7 +8370,8 @@
   {
    "text": "hi-sá-sih",
    "roman": "hi-sa-sih",
-   "source": "wiktionary-kaikki-cc-by-sa"
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "rain shed; canopy; awning"
   },
   {
    "text": "lâu-chúi",
