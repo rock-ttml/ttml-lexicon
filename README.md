@@ -1,4 +1,6 @@
-# TTML Lexicon · AI 注音词库
+<p align="center"><a href="https://rock-ttml.github.io/ttml-editor/"><img src="assets/logo-rounded.svg" width="112" alt="TTML Editor"></a></p>
+
+<h1 align="center">TTML Lexicon · AI 注音词库</h1>
 
 [TTML Editor](https://rock-ttml.github.io/ttml-editor/) 的注音词库仓库：中国方言与国际语言的词表、单字读音表，以及工具本机「AI 学习词库」的导出格式与贡献入口。
 
