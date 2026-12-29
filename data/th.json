@@ -1,7 +1,7 @@
 {
  "lang": "th",
  "name": "泰语",
- "count": 40,
+ "count": 70,
  "entries": [
   {
    "text": "กล้าหาญ",
@@ -202,6 +202,156 @@
    "text": "โลก",
    "roman": "lok",
    "source": "seed"
+  },
+  {
+   "text": "จำรัส เศวตาภรณ์",
+   "roman": "chamrat sewataphon",
+   "source": "musicbrainz-cc0"
+  },
+  {
+   "text": "คาราบาว",
+   "roman": "carabao",
+   "source": "musicbrainz-cc0"
+  },
+  {
+   "text": "สุเทพ วงศ์กำแหง",
+   "roman": "suthep wongkamhaeng",
+   "source": "musicbrainz-cc0"
+  },
+  {
+   "text": "อัสนี - วสันต์ โชติกุล",
+   "roman": "asanee and wasan chotikul",
+   "source": "musicbrainz-cc0"
+  },
+  {
+   "text": "คาราวาน",
+   "roman": "caravan",
+   "source": "musicbrainz-cc0"
+  },
+  {
+   "text": "เบิร์ด ธงไชย",
+   "roman": "bird thongchai",
+   "source": "musicbrainz-cc0"
+  },
+  {
+   "text": "ต่าย อรทัย",
+   "roman": "orathai dabkham",
+   "source": "musicbrainz-cc0"
+  },
+  {
+   "text": "ดิอิมพอสซิเบิ้ล",
+   "roman": "di-imphotsiboen",
+   "source": "musicbrainz-cc0"
+  },
+  {
+   "text": "บัวชมพู ฟอร์ด",
+   "roman": "buachompoo ford",
+   "source": "musicbrainz-cc0"
+  },
+  {
+   "text": "พุ่มพวง ดวงจันทร์",
+   "roman": "phumphuang duangchan",
+   "source": "musicbrainz-cc0"
+  },
+  {
+   "text": "วิเทพ กันธิมา",
+   "roman": "withep kanthima",
+   "source": "musicbrainz-cc0"
+  },
+  {
+   "text": "ศิริพร อำไพพงษ์",
+   "roman": "siriphon amphaiphong",
+   "source": "musicbrainz-cc0"
+  },
+  {
+   "text": "ดาว บ้านดอน",
+   "roman": "dao bandon",
+   "source": "musicbrainz-cc0"
+  },
+  {
+   "text": "สายัณห์ สัญญา",
+   "roman": "sayan sanya",
+   "source": "musicbrainz-cc0"
+  },
+  {
+   "text": "อรอุมา สิงห์ศิริ",
+   "roman": "onuma singsiri",
+   "source": "musicbrainz-cc0"
+  },
+  {
+   "text": "ยอดรัก สลักใจ",
+   "roman": "niphon phraiwan",
+   "source": "musicbrainz-cc0"
+  },
+  {
+   "text": "ผ่องศรี วรนุช",
+   "roman": "phongsi woranut",
+   "source": "musicbrainz-cc0"
+  },
+  {
+   "text": "อพาร์ตเมนต์คุณป้า",
+   "roman": "apartment khunpa",
+   "source": "musicbrainz-cc0"
+  },
+  {
+   "text": "อังคนางค์ คุณไชย",
+   "roman": "angkhanang khunchai",
+   "source": "musicbrainz-cc0"
+  },
+  {
+   "text": "ขวัญจิต ศรีประจันต์",
+   "roman": "khwanchit siprachan",
+   "source": "musicbrainz-cc0"
+  },
+  {
+   "text": "หงษ์ทอง ดาวอุดร",
+   "roman": "hongthong dao udon",
+   "source": "musicbrainz-cc0"
+  },
+  {
+   "text": "คริสติน่า อากีล่าร์",
+   "roman": "christina aguilar",
+   "source": "musicbrainz-cc0"
+  },
+  {
+   "text": "ฟองน้ำ",
+   "roman": "fong naam",
+   "source": "musicbrainz-cc0"
+  },
+  {
+   "text": "ชรินทร์ นันทนาคร",
+   "roman": "charin nanthanakhon",
+   "source": "musicbrainz-cc0"
+  },
+  {
+   "text": "เพลิน พรหมแดน",
+   "roman": "phloen phromdaen",
+   "source": "musicbrainz-cc0"
+  },
+  {
+   "text": "พงษ์สิทธิ์ คำภีร์",
+   "roman": "phongsit khamphi",
+   "source": "musicbrainz-cc0"
+  },
+  {
+   "text": "มลฤดี พรหมจักร",
+   "roman": "monruedi phromchak",
+   "source": "musicbrainz-cc0"
+  },
+  {
+   "text": "ไวพจน์ เพชรสุพรรณ",
+   "roman": "phan sakunni",
+   "source": "musicbrainz-cc0"
+  },
+  {
+   "text": "สุนทราภรณ์",
+   "roman": "suntharaphon",
+   "source": "musicbrainz-cc0"
+  },
+  {
+   "text": "ขบวน มุกดา",
+   "roman": "khabuan mukda",
+   "source": "musicbrainz-cc0"
   }
  ]
 }

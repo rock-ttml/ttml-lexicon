@@ -1,7 +1,7 @@
 {
  "lang": "ko",
  "name": "韩语",
- "count": 45,
+ "count": 61,
  "entries": [
   {
    "text": "감사합니다",
@@ -227,6 +227,86 @@
    "text": "희망",
    "roman": "huimang",
    "source": "seed"
+  },
+  {
+   "text": "윤하",
+   "roman": "younha",
+   "source": "musicbrainz-cc0"
+  },
+  {
+   "text": "조수미",
+   "roman": "sumi jo",
+   "source": "musicbrainz-cc0"
+  },
+  {
+   "text": "산울림",
+   "roman": "san ul lim",
+   "source": "musicbrainz-cc0"
+  },
+  {
+   "text": "자우림",
+   "roman": "jaurim",
+   "source": "musicbrainz-cc0"
+  },
+  {
+   "text": "조영욱",
+   "roman": "jo yeong-wook",
+   "source": "musicbrainz-cc0"
+  },
+  {
+   "text": "윤종신",
+   "roman": "yoon jong shin",
+   "source": "musicbrainz-cc0"
+  },
+  {
+   "text": "이달의 소녀",
+   "roman": "loona",
+   "source": "musicbrainz-cc0"
+  },
+  {
+   "text": "김재중",
+   "roman": "kim jae joong",
+   "source": "musicbrainz-cc0"
+  },
+  {
+   "text": "장성운",
+   "roman": "jang seong-woon",
+   "source": "musicbrainz-cc0"
+  },
+  {
+   "text": "나윤선",
+   "roman": "youn sun nah",
+   "source": "musicbrainz-cc0"
+  },
+  {
+   "text": "이승환",
+   "roman": "lee seung hwan",
+   "source": "musicbrainz-cc0"
+  },
+  {
+   "text": "박정현",
+   "roman": "jung hyun park",
+   "source": "musicbrainz-cc0"
+  },
+  {
+   "text": "임창정",
+   "roman": "lim chang jung",
+   "source": "musicbrainz-cc0"
+  },
+  {
+   "text": "박세준",
+   "roman": "park se jun",
+   "source": "musicbrainz-cc0"
+  },
+  {
+   "text": "서태지",
+   "roman": "seo tae ji",
+   "source": "musicbrainz-cc0"
+  },
+  {
+   "text": "백지영",
+   "roman": "baek ji young",
+   "source": "musicbrainz-cc0"
   }
  ]
 }

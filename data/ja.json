@@ -1,7 +1,7 @@
 {
  "lang": "ja",
  "name": "日语",
- "count": 436,
+ "count": 466,
  "entries": [
   {
    "text": "ありがとう",
@@ -2182,6 +2182,156 @@
    "text": "鼓動",
    "roman": "kodou",
    "source": "tool-ja-word"
+  },
+  {
+   "text": "植松伸夫",
+   "roman": "nobuo uematsu",
+   "source": "musicbrainz-cc0"
+  },
+  {
+   "text": "コナミ矩形波倶楽部",
+   "roman": "konami kukeiha club",
+   "source": "musicbrainz-cc0"
+  },
+  {
+   "text": "川井憲次",
+   "roman": "kenji kawai",
+   "source": "musicbrainz-cc0"
+  },
+  {
+   "text": "近藤浩治",
+   "roman": "koji kondo",
+   "source": "musicbrainz-cc0"
+  },
+  {
+   "text": "桜庭統",
+   "roman": "motoi sakuraba",
+   "source": "musicbrainz-cc0"
+  },
+  {
+   "text": "久石譲",
+   "roman": "joe hisaishi",
+   "source": "musicbrainz-cc0"
+  },
+  {
+   "text": "中森明菜",
+   "roman": "akina nakamori",
+   "source": "musicbrainz-cc0"
+  },
+  {
+   "text": "モーニング娘。",
+   "roman": "morning musume",
+   "source": "musicbrainz-cc0"
+  },
+  {
+   "text": "松田聖子",
+   "roman": "seiko matsuda",
+   "source": "musicbrainz-cc0"
+  },
+  {
+   "text": "鷺巣詩郎",
+   "roman": "shiro sagisu",
+   "source": "musicbrainz-cc0"
+  },
+  {
+   "text": "下村陽子",
+   "roman": "yoko shimomura",
+   "source": "musicbrainz-cc0"
+  },
+  {
+   "text": "田中公平",
+   "roman": "kohei tanaka",
+   "source": "musicbrainz-cc0"
+  },
+  {
+   "text": "坂本龍一",
+   "roman": "ryuichi sakamoto",
+   "source": "musicbrainz-cc0"
+  },
+  {
+   "text": "初音ミク",
+   "roman": "hatsune miku",
+   "source": "musicbrainz-cc0"
+  },
+  {
+   "text": "梶浦由記",
+   "roman": "yuki kajiura",
+   "source": "musicbrainz-cc0"
+  },
+  {
+   "text": "すぎやまこういち",
+   "roman": "koichi sugiyama",
+   "source": "musicbrainz-cc0"
+  },
+  {
+   "text": "崎元仁",
+   "roman": "hitoshi sakimoto",
+   "source": "musicbrainz-cc0"
+  },
+  {
+   "text": "高梨康治",
+   "roman": "yasuharu takanashi",
+   "source": "musicbrainz-cc0"
+  },
+  {
+   "text": "古代祐三",
+   "roman": "yuzo koshiro",
+   "source": "musicbrainz-cc0"
+  },
+  {
+   "text": "浜崎あゆみ",
+   "roman": "ayumi hamasaki",
+   "source": "musicbrainz-cc0"
+  },
+  {
+   "text": "佐橋俊彦",
+   "roman": "toshihiko sahashi",
+   "source": "musicbrainz-cc0"
+  },
+  {
+   "text": "林ゆうき",
+   "roman": "yuuki hayashi",
+   "source": "musicbrainz-cc0"
+  },
+  {
+   "text": "倖田來未",
+   "roman": "kumi koda",
+   "source": "musicbrainz-cc0"
+  },
+  {
+   "text": "岩崎宏美",
+   "roman": "hiromi iwasaki",
+   "source": "musicbrainz-cc0"
+  },
+  {
+   "text": "新世界楽曲雑技団",
+   "roman": "shinsekai gakkyoku zatsugidan",
+   "source": "musicbrainz-cc0"
+  },
+  {
+   "text": "岩田恭明",
+   "roman": "yasuaki iwata",
+   "source": "musicbrainz-cc0"
+  },
+  {
+   "text": "戸高一生",
+   "roman": "kazumi totaka",
+   "source": "musicbrainz-cc0"
+  },
+  {
+   "text": "光田康典",
+   "roman": "yasunori mitsuda",
+   "source": "musicbrainz-cc0"
+  },
+  {
+   "text": "菅野祐悟",
+   "roman": "yugo kanno",
+   "source": "musicbrainz-cc0"
+  },
+  {
+   "text": "伊藤賢治",
+   "roman": "kenji ito",
+   "source": "musicbrainz-cc0"
   }
  ]
 }

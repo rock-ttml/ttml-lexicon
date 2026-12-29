@@ -10,7 +10,7 @@
 <!-- lexicon-auto:start -->
 ## 词库一览
 
-**3653** 条词表 · **61672** 字单字表 · 覆盖 **23/46** 种语言 · 更新 2026-12-29
+**3788** 条词表 · **61672** 字单字表 · 覆盖 **25/46** 种语言 · 更新 2026-12-29
 
 ### 🆕 最近新增
 
@@ -34,7 +34,7 @@
 质量评分 65325 条（均分 20.6）· 淘汰低质 0 条 · 冲突择优 0 处 · 词表/单字表冲突 740 处（以词表为准）
 
 <details>
-<summary><b>🌐 各语言条数（23 种，点开看）</b></summary>
+<summary><b>🌐 各语言条数（26 种，点开看）</b></summary>
 
 | 语言 | 词表 | 单字表 |
 | --- | ---: | ---: |
@@ -46,23 +46,26 @@
 | [四川话](data/sichuan.json) | 139 | 4149 |
 | [赣语](data/gan.json) | 109 | 3859 |
 | [蛮讲话（温州泰顺）](data/zhuji.json) | 149 | 3532 |
-| [日语](data/ja.json) | 436 | 755 |
+| [日语](data/ja.json) | 466 | 755 |
 | [粤语](data/yue.json) | 165 | 572 |
 | [意大利语](data/it.json) | 200 | 0 |
 | [荷兰语](data/nl.json) | 200 | 0 |
 | [瑞典语](data/sv.json) | 200 | 0 |
 | [闽南语](data/nan.json) | 178 | 0 |
 | [古苗语](data/gumiao.json) | 174 | 0 |
+| [乌克兰语](data/uk.json) | 149 | 0 |
 | [苗语](data/hmn.json) | 142 | 0 |
-| [乌克兰语](data/uk.json) | 120 | 0 |
 | [匈牙利语](data/hu.json) | 100 | 0 |
 | [俄语](data/ru.json) | 39 | 47 |
-| [韩语](data/ko.json) | 45 | 0 |
-| [泰语](data/th.json) | 40 | 0 |
+| [泰语](data/th.json) | 70 | 0 |
+| [希腊语](data/el.json) | 30 | 36 |
+| [韩语](data/ko.json) | 61 | 0 |
 | [越南语](data/vi.json) | 40 | 0 |
-| [希腊语](data/char/el.json) | 0 | 36 |
+| [英语](data/en.json) | 0 | 0 |
+| [西班牙语](data/es.json) | 0 | 0 |
+| [普通话](data/zh.json) | 0 | 0 |
 
-缺口语言：zh、ar、he、hi、fa、mr、bg、sr、mk、be、id、ms、tl、fr、de、es、pt、tr、pl、cs、da、fi、ro（靠每日抓包、大模型补读与贡献积累）
+缺口语言：ar、he、hi、fa、mr、bg、sr、mk、be、id、ms、tl、fr、de、pt、tr、pl、cs、da、fi、ro（靠每日抓包、大模型补读与贡献积累）
 
 </details>
 
