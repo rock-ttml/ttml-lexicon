@@ -94,6 +94,11 @@ def main():
             check_word_file(p)
     for p in sorted((ROOT / "data" / "char").glob("*.json")):
         check_word_file(p)
+    for p in sorted((ROOT / "data" / "expressions").glob("*.json")):
+        d=json.loads(p.read_text(encoding="utf-8"))
+        if d.get("count")!=len(d.get("entries",[])): errors.append(f"{p.name}: count不一致")
+        for e in d.get("entries",[]):
+            if not e.get("text") or not e.get("kind") or not e.get("source"): errors.append(f"{p.name}: 表达式缺字段 {e}")
     contrib = ROOT / "contrib"
     if contrib.exists():
         for p in sorted(contrib.glob("*.json")):
