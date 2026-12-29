@@ -273,7 +273,8 @@
   {
    "text": "今にも",
    "roman": "imanimo",
-   "source": "tool-ja-word"
+   "source": "tool-ja-word",
+   "gloss_en": "any minute now, on the verge of"
   },
   {
    "text": "今日",
@@ -985,7 +986,8 @@
   {
    "text": "愛して",
    "roman": "aishite",
-   "source": "tool-ja-word"
+   "source": "tool-ja-word",
+   "gloss": "conjunctive form of 愛する (aisuru)"
   },
   {
    "text": "愛してる",

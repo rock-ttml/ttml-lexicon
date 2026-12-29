@@ -10,7 +10,7 @@
 <!-- lexicon-auto:start -->
 ## 词库一览
 
-**126,387** 条词表（去重） · **60,149** 字单字表（去重） · 覆盖 **46/46** 种语言 · 更新 2026-12-29
+**126,413** 条词表（去重） · **60,149** 字单字表（去重） · 覆盖 **46/46** 种语言 · 更新 2026-12-29
 
 ### 🆕 最近新增
 
@@ -18,20 +18,20 @@
 
 | 原文 | 翻译 | 音译 | 语言 |
 | --- | --- | --- | --- |
-| 1년전으로갈수있다면 | — | 1nyeon jeoneuro gal su itdamyeon | 韩⁠语 |
-| Yeah바보같은소리지 | — | babo gateun soriji | 韩⁠语 |
-| 걸수만있다면기쁠텐데 | — | geol su man itdamyeon gippeultende | 韩⁠语 |
-| 그래도만약 | — | geurae do manyak | 韩⁠语 |
-| 그크리스마스 | — | geu keuriseumaseu | 韩⁠语 |
-| 난아직미련가득해서 | — | nan ajik miryeon gadeuk hae seo | 韩⁠语 |
-| 내가너무미안해 | — | nae ga neo mu mianhae | 韩⁠语 |
-| 너는언제나공기처럼 | — | neo neun eonje na gonggicheoreom | 韩⁠语 |
-| 너를만나면눈물차올라 | — | neoreul mannamyeon nunmul cha olla | 韩⁠语 |
-| 너무흔한얘기 | — | neo mu heunhan yaegi | 韩⁠语 |
+| Attjagfallermerochmer | — | a t t jag fall er mer o c h mer | 瑞⁠典⁠语 |
+| Attvårvärldbehöverha | — | a t t v a r v a r l d be h o v er ha | 瑞⁠典⁠语 |
+| Blodetrusarviltochhett | — | b l o de t r u sa r vi l t o c h het t | 瑞⁠典⁠语 |
+| Detvetbådejagochdu | — | d e t v e t b a de jag o c h du | 瑞⁠典⁠语 |
+| Germunmotmunmetodennu | — | g er mu n - mot - mu n - me t o den nu | 瑞⁠典⁠语 |
+| Hjärtatslårsåhårt | — | h j a r ta t s l a r s a har t | 瑞⁠典⁠语 |
+| Hållommig | — | h a l l om m i g | 瑞⁠典⁠语 |
+| Hörduminaandetag | — | h o r du m in a and e ta g | 瑞⁠典⁠语 |
+| Jagkanbliräddadförstomdu | — | j ag k an b l i r a d da d f o r s t om du | 瑞⁠典⁠语 |
+| Jagärskakadochberörd | — | j ag a r ska k a d o c h ber o r d | 瑞⁠典⁠语 |
 
 ### ✨ 优化变化
 
-均分 75.2 · 淘汰 0 · 择优 0 · 同字异读 829 处（合法异读 634 · 疑似普通话混入待核 195）（[明细](data/meta/conflicts.json)）
+均分 75.2 · 淘汰 0 · 择优 1 · 同字异读 829 处（合法异读 634 · 疑似普通话混入待核 195）（[明细](data/meta/conflicts.json)）
 
 <details>
 <summary><b>🌐 各语言条数（82 种，点开看）</b></summary>
@@ -67,6 +67,7 @@
 | [信德语](data/sd.json) | 1,547 | 75 |
 | [维吾尔语](data/ug.json) | 1,513 | 79 |
 | [纳瓦霍语](data/nv.json) | 1,531 | 26 |
+| [瑞典语](data/sv.json) | 1,526 | 31 |
 | [阿拉伯语](data/ar.json) | 1,499 | 57 |
 | [土库曼语](data/tk.json) | 1,481 | 73 |
 | [塞尔维亚语](data/sr.json) | 1,500 | 53 |
@@ -79,7 +80,6 @@
 | [捷克语](data/cs.json) | 1,500 | 32 |
 | [德语](data/de.json) | 1,500 | 31 |
 | [荷兰语](data/nl.json) | 1,500 | 31 |
-| [瑞典语](data/sv.json) | 1,500 | 31 |
 | [土耳其语](data/tr.json) | 1,500 | 31 |
 | [保加利亚语](data/bg.json) | 1,500 | 30 |
 | [芬兰语](data/fi.json) | 1,500 | 30 |

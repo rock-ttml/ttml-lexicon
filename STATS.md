@@ -2,7 +2,7 @@
 
 更新：2026-12-29 · [← 返回 README](README.md) · [最新抓包日志](logs/fetch/latest.md) · [Actions](https://github.com/rock-ttml/ttml-lexicon/actions/workflows/sync.yml)
 
-- 词表：82 种语言 · 126,387 条（去重）
+- 词表：82 种语言 · 126,413 条（去重）
 - 单字表：82 种语言 · 60,149 字（去重）
 - 吴语：词表 3,077 条（多字词 87 · 单字条目 2,990）、单字表 9,668 字，五张分表合并去重（五表相加为 3,609 / 29,548，重复计数不作展示）
 - 覆盖：46/46 种注音语言，缺口 0 种（无）
@@ -40,6 +40,7 @@
 | 信德语 | `sd` | 1,547 | [data/sd.json](data/sd.json) |
 | 越南语 | `vi` | 1,534 | [data/vi.json](data/vi.json) |
 | 纳瓦霍语 | `nv` | 1,531 | [data/nv.json](data/nv.json) |
+| 瑞典语 | `sv` | 1,526 | [data/sv.json](data/sv.json) |
 | 维吾尔语 | `ug` | 1,513 | [data/ug.json](data/ug.json) |
 | 保加利亚语 | `bg` | 1,500 | [data/bg.json](data/bg.json) |
 | 捷克语 | `cs` | 1,500 | [data/cs.json](data/cs.json) |
@@ -58,7 +59,6 @@
 | 葡萄牙语 | `pt` | 1,500 | [data/pt.json](data/pt.json) |
 | 罗马尼亚语 | `ro` | 1,500 | [data/ro.json](data/ro.json) |
 | 塞尔维亚语 | `sr` | 1,500 | [data/sr.json](data/sr.json) |
-| 瑞典语 | `sv` | 1,500 | [data/sv.json](data/sv.json) |
 | 他加禄语 | `tl` | 1,500 | [data/tl.json](data/tl.json) |
 | 土耳其语 | `tr` | 1,500 | [data/tr.json](data/tr.json) |
 | 阿拉伯语 | `ar` | 1,499 | [data/ar.json](data/ar.json) |

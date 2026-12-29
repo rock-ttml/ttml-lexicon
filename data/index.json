@@ -3,8 +3,8 @@
  "tool": "https://rock-ttml.github.io/ttml-editor/",
  "stats": {
   "word_langs": 86,
-  "word_entries": 126919,
-  "word_entries_dedup": 126387,
+  "word_entries": 126945,
+  "word_entries_dedup": 126413,
   "char_langs": 86,
   "char_entries": 80029,
   "char_entries_dedup": 60149,
@@ -16,7 +16,7 @@
    "char": 9668,
    "char_raw_sum": 29548
   },
-  "gloss_entries": 117403,
+  "gloss_entries": 117404,
   "expression_entries": 1544,
   "contrib_files": 1,
   "expected_langs": 46,
@@ -318,8 +318,8 @@
    "name": "日语",
    "count": 2599,
    "file": "data/ja.json",
-   "sha256": "14521f716d457904",
-   "bytes": 429763
+   "sha256": "3063a7464b1c518d",
+   "bytes": 429867
   },
   {
    "lang": "kl",
@@ -588,10 +588,10 @@
   {
    "lang": "sv",
    "name": "瑞典语",
-   "count": 1500,
+   "count": 1526,
    "file": "data/sv.json",
-   "sha256": "441410726e40281b",
-   "bytes": 242011
+   "sha256": "3f2df4b5472d402b",
+   "bytes": 245227
   },
   {
    "lang": "tg",
@@ -702,8 +702,8 @@
    "name": "普通话",
    "count": 3000,
    "file": "data/zh.json",
-   "sha256": "fd9c23d6c82706b1",
-   "bytes": 495001
+   "sha256": "1d934c2b59c2ad91",
+   "bytes": 495157
   },
   {
    "lang": "zu",
