@@ -28,12 +28,18 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: "22"
+      - name: 扫描歌词语种
+        if: github.event_name != 'push'
+        run: python3 scripts/scan_lyrics_langs.py
       - name: 从工具仓同步内置词库种子
         if: github.event_name != 'push'
         run: node scripts/sync_from_tool.mjs
       - name: 每日抓包公开词库源
         if: github.event_name != 'push'
         run: python3 scripts/fetch_sources.py
+      - name: 抓取音乐元数据
+        if: github.event_name != 'push'
+        run: python3 scripts/fetch_music_meta.py --limit 30
       - name: 贡献词条并入
         run: python3 scripts/merge_contrib.py
       - name: 词库自我升级
