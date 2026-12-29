@@ -10,7 +10,7 @@
 <!-- lexicon-auto:start -->
 ## 词库一览
 
-**12788** 条词表 · **69791** 字单字表 · 覆盖 **25/46** 种语言 · 更新 2026-12-29
+**12,788** 条词表 · **69,791** 字单字表 · 覆盖 **25/46** 种语言 · 更新 2026-12-29
 
 ### 🆕 最近新增
 
@@ -34,19 +34,19 @@
 质量评分 82579 条（均分 17.5）· 淘汰低质 0 条 · 冲突择优 0 处 · 词表/单字表冲突 821 处（以词表为准）
 
 <details>
-<summary><b>🌐 各语言条数（26 种，点开看）</b></summary>
+<summary><b>🌐 各语言条数（23 种，点开看）</b></summary>
 
 | 语言 | 词表 | 单字表 |
 | --- | ---: | ---: |
-| [吴语](data/wuu.json) | 735 | 29420 |
-| [粤语](data/yue.json) | 9165 | 8691 |
-| [晋语](data/cjy.json) | 109 | 5036 |
-| [湘语](data/hsn.json) | 111 | 4979 |
-| [东北话](data/dongbei.json) | 118 | 4900 |
-| [客家话](data/hak.json) | 104 | 4387 |
-| [四川话](data/sichuan.json) | 139 | 4149 |
-| [赣语](data/gan.json) | 109 | 3859 |
-| [蛮讲话（温州泰顺）](data/zhuji.json) | 149 | 3532 |
+| [吴语](data/wuu.json) | 735 | 29,420 |
+| [粤语](data/yue.json) | 9,165 | 8,691 |
+| [晋语](data/cjy.json) | 109 | 5,036 |
+| [湘语](data/hsn.json) | 111 | 4,979 |
+| [东北话](data/dongbei.json) | 118 | 4,900 |
+| [客家话](data/hak.json) | 104 | 4,387 |
+| [四川话](data/sichuan.json) | 139 | 4,149 |
+| [赣语](data/gan.json) | 109 | 3,859 |
+| [蛮讲话（温州泰顺）](data/zhuji.json) | 149 | 3,532 |
 | [日语](data/ja.json) | 466 | 755 |
 | [意大利语](data/it.json) | 200 | 0 |
 | [荷兰语](data/nl.json) | 200 | 0 |
@@ -61,9 +61,8 @@
 | [希腊语](data/el.json) | 30 | 36 |
 | [韩语](data/ko.json) | 61 | 0 |
 | [越南语](data/vi.json) | 40 | 0 |
-| [英语](data/en.json) | 0 | 0 |
-| [西班牙语](data/es.json) | 0 | 0 |
-| [普通话](data/zh.json) | 0 | 0 |
+
+已建表待积累：英语、西班牙语、普通话（歌词库出现或抓包到即自动填充）
 
 缺口语言：ar、he、hi、fa、mr、bg、sr、mk、be、id、ms、tl、fr、de、pt、tr、pl、cs、da、fi、ro（靠每日抓包、大模型补读与贡献积累）
 
