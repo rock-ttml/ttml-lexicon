@@ -31,6 +31,11 @@ jobs:
       - name: 从工具仓同步内置词库种子
         if: github.event_name != 'push'
         run: node scripts/sync_from_tool.mjs
+      - name: 每日抓包公开词库源
+        if: github.event_name != 'push'
+        run: python3 scripts/fetch_sources.py
+      - name: 词库自我升级
+        run: python3 scripts/self_upgrade.py
       - name: 校验词库结构
         run: python3 scripts/validate.py
       - name: 重建统计索引
