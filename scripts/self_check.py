@@ -15,7 +15,7 @@ ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT / "scripts"))
 CJK = re.compile(r"[\u4e00-\u9fff]")
 DIALECTS = {"yue", "nan", "hak", "wuu", "suzhou", "shanghai", "shaoxing", "yuebai",
-            "zhuji", "sichuan", "hsn", "gan", "cjy", "dongbei", "hmn", "gumiao", "zh"}
+            "manjiang", "sichuan", "hsn", "gan", "cjy", "dongbei", "hmn", "gumiao", "zh"}
 
 
 def load(p, default=None):

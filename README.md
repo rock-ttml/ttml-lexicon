@@ -47,7 +47,7 @@
 | [客家话](data/hak.json) | 3,000 | 4,417 |
 | [四川话](data/sichuan.json) | 3,000 | 4,151 |
 | [赣语](data/gan.json) | 3,000 | 3,867 |
-| [蛮讲话（温州泰顺）](data/zhuji.json) | 3,000 | 3,565 |
+| [蛮讲话（温州泰顺）](data/manjiang.json) | 3,000 | 3,565 |
 | [日语](data/ja.json) | 2,599 | 1,861 |
 | [泰语](data/th.json) | 3,085 | 51 |
 | [希腊语](data/el.json) | 3,076 | 41 |
@@ -154,7 +154,7 @@ logs/fetch/            每日抓包日志（latest.md 为最新）
 scripts/               校验、索引、抓包、自我升级
 ```
 
-语言代码与工具一致：`yue` 粤语、`nan` 闽南语、`hak` 客家话、`wuu` 吴语、`zhuji` 蛮讲话（温州泰顺）、`sichuan` 四川话、`hsn` 湘语、`gan` 赣语、`cjy` 晋语、`dongbei` 东北话、`hmn` 苗语、`gumiao` 古苗语、`ja` 日语、`ko` 韩语、`th` 泰语、`vi` 越南语、`ru` 俄语、`uk` 乌克兰语。吴语新词条进 `wuu`。
+语言代码与工具一致：`yue` 粤语、`nan` 闽南语、`hak` 客家话、`wuu` 吴语、`manjiang` 蛮讲话（温州泰顺）、`sichuan` 四川话、`hsn` 湘语、`gan` 赣语、`cjy` 晋语、`dongbei` 东北话、`hmn` 苗语、`gumiao` 古苗语、`ja` 日语、`ko` 韩语、`th` 泰语、`vi` 越南语、`ru` 俄语、`uk` 乌克兰语。吴语新词条进 `wuu`。
 
 工具导出格式：`{"format":"ttml-lexicon","version":1,"langs":{"gumiao":{"蝴蝶妈妈":"mais bangx mais lief"}},"translations":{...}}`，导入同格式合并（冲突保留本机并报告）。
 

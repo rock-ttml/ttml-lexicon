@@ -142,7 +142,7 @@ def optimize_file(path, check, report):
     return changed
 
 DIALECTS = {"yue", "nan", "hak", "wuu", "suzhou", "shanghai", "shaoxing",
-            "yuebai", "zhuji", "sichuan", "hsn", "gan", "cjy", "dongbei"}
+            "yuebai", "manjiang", "sichuan", "hsn", "gan", "cjy", "dongbei"}
 
 def conflict_registry():
     """词表 vs 单字表同字异读：分类登记，不删数据。"""

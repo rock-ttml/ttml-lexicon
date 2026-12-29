@@ -20,7 +20,7 @@ from fetch_sources import LANGS, UA, robots_ok  # noqa: E402
 
 STATE = ROOT / "data" / "meta" / "gloss-state.json"
 ZH_LANGS = {"zh", "yue", "nan", "hak", "wuu", "suzhou", "shanghai", "shaoxing",
-            "yuebai", "zhuji", "sichuan", "hsn", "gan", "cjy", "dongbei", "hmn", "gumiao"}
+            "yuebai", "manjiang", "sichuan", "hsn", "gan", "cjy", "dongbei", "hmn", "gumiao"}
 
 # 粤语口语→普通话（歌词高频优先，繁简都收）
 YUE = {
@@ -132,7 +132,7 @@ DIALECT = {
   "好":"好","坏":"坏","漂亮":"漂亮","灵光":"灵光/好","扎劲":"带劲","推板":"差劲","戆":"傻","寿头":"傻瓜",
   "开心":"开心","伤心":"伤心","怕":"怕","困觉":"睡觉","起床":"起床","汏浴":"洗澡","衣裳":"衣服","鞋子":"鞋",
   "铜钿":"钱","贵":"贵","便宜":"便宜","买":"买","卖":"卖"},
- "suzhou": {}, "shanghai": {}, "shaoxing": {}, "yuebai": {}, "zhuji": {},
+ "suzhou": {}, "shanghai": {}, "shaoxing": {}, "yuebai": {}, "manjiang": {},
  "sichuan": {"啥子":"什么","啥":"什么","咋个":"怎样","咋":"怎么","哪个":"谁/哪个","哪儿":"哪里","这儿":"这里",
   "那儿":"那里","莫":"不要/没有","没得":"没有","不得":"不会/不行","要得":"行/可以","巴适":"舒服/好",
   "安逸":"舒服","雄起":"加油/振作","摆龙门阵":"聊天","龙门阵":"聊天","扯把子":"聊天/胡扯","耍":"玩",
@@ -174,7 +174,7 @@ DIALECT = {
   "怕":"怕","睡觉":"睡觉","起床":"起床","洗澡":"洗澡","衣服":"衣服","鞋":"鞋","钱":"钱","贵":"贵",
   "便宜":"便宜","买":"买","卖":"卖"},
 }
-for _k in ("suzhou", "shanghai", "shaoxing", "yuebai", "zhuji"):
+for _k in ("suzhou", "shanghai", "shaoxing", "yuebai", "manjiang"):
     DIALECT[_k] = dict(DIALECT["wuu"])
 
 def clean_def(s):

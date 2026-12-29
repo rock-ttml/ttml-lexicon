@@ -42,7 +42,7 @@ STATE = ROOT / "data" / "meta" / "expand-state.json"
 # 拉丁文字为主、注音价值低的语言不占大扩名额（广度抓包仍覆盖）
 SKIP_BULK = set()  # en/es 已建表,同样每日进化
 NAMES = {k: v[1] for k, v in LANGS.items()}
-NAMES.update({"wuu": "吴语", "zhuji": "蛮讲话（温州泰顺）", "sichuan": "四川话",
+NAMES.update({"wuu": "吴语", "manjiang": "蛮讲话（温州泰顺）", "sichuan": "四川话",
               "dongbei": "东北话", "gan": "赣语", "hsn": "湘语", "cjy": "晋语",
               "hmn": "苗语", "gumiao": "古苗语", "nan": "闽南语", "hak": "客家话"})
 

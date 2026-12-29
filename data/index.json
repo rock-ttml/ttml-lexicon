@@ -698,12 +698,12 @@
    "bytes": 495001
   },
   {
-   "lang": "zhuji",
+   "lang": "manjiang",
    "name": "蛮讲话（温州泰顺）",
    "count": 3000,
-   "file": "data/zhuji.json",
-   "sha256": "23f5cd8c650a9976",
-   "bytes": 645963
+   "file": "data/manjiang.json",
+   "sha256": "07dffafd3f2daa75",
+   "bytes": 645966
   },
   {
    "lang": "zu",
@@ -1388,12 +1388,12 @@
    "bytes": 342526
   },
   {
-   "lang": "zhuji",
+   "lang": "manjiang",
    "name": "蛮讲话（温州泰顺）",
    "count": 3565,
-   "file": "data/char/zhuji.json",
-   "sha256": "3c84a10f27cbf297",
-   "bytes": 201825
+   "file": "data/char/manjiang.json",
+   "sha256": "8b9acd0881b317d8",
+   "bytes": 201828
   },
   {
    "lang": "zu",

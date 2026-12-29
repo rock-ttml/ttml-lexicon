@@ -17,7 +17,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 INDEX_URL = "https://raw.githubusercontent.com/rock-ttml/ttml-lyrics/main/metadata/lyrics-index.jsonl"
 UA = "ttml-lexicon-bot/1.0 (+https://github.com/rock-ttml/ttml-lexicon)"
-# 中文名 -> 词库代码（与歌词库 pr_labels / 工具注音表口径一致；蛮讲话沿用 zhuji 表）
+# 中文名 -> 词库代码（与歌词库 pr_labels / 工具注音表口径一致；蛮讲话沿用 manjiang 表）
 NAME2CODE = {
  "汉语":"zh","普通话":"zh","粤语":"yue","日语":"ja","韩语":"ko","英语":"en","俄语":"ru",
  "乌克兰语":"uk","白俄罗斯语":"be","保加利亚语":"bg","塞尔维亚语":"sr","马其顿语":"mk",
@@ -31,7 +31,7 @@ NAME2CODE = {
  "高棉语":"km","老挝语":"lo","格鲁吉亚语":"ka","亚美尼亚语":"hy","阿姆哈拉语":"am",
  "藏语":"bo","蒙古语":"mn","维吾尔语":"ug","哈萨克语":"kk","吉尔吉斯语":"ky","塔吉克语":"tg",
  "乌兹别克语":"uz","阿塞拜疆语":"az","斯瓦希里语":"sw","吴语":"wuu","闽南语":"nan",
- "客家话":"hak","苗语":"hmn","古苗语":"gumiao","蛮讲话":"zhuji","赣语":"gan","湘语":"hsn",
+ "客家话":"hak","苗语":"hmn","古苗语":"gumiao","蛮讲话":"manjiang","赣语":"gan","湘语":"hsn",
  "晋语":"cjy","四川话":"sichuan","东北话":"dongbei","文言文":"lzh","拉丁语":"la",
  "匈牙利语":"hu","冰岛语":"is","爱尔兰语":"ga","威尔士语":"cy","巴斯克语":"eu",
  "加泰罗尼亚语":"ca","立陶宛语":"lt","拉脱维亚语":"lv","爱沙尼亚语":"et","斯洛文尼亚语":"sl",
@@ -39,7 +39,7 @@ NAME2CODE = {
 }
 CODE2NAME = {}
 for n, c in NAME2CODE.items(): CODE2NAME.setdefault(c, n)
-CODE2NAME.update({"zh":"普通话","zhuji":"蛮讲话（温州泰顺）","en":"英语"})
+CODE2NAME.update({"zh":"普通话","manjiang":"蛮讲话（温州泰顺）","en":"英语"})
 
 def load(p, default):
     try: return json.loads(p.read_text(encoding="utf-8"))

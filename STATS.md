@@ -24,7 +24,7 @@
 | 湘语 | `hsn` | 3,000 | [data/hsn.json](data/hsn.json) |
 | 四川话 | `sichuan` | 3,000 | [data/sichuan.json](data/sichuan.json) |
 | 普通话 | `zh` | 3,000 | [data/zh.json](data/zh.json) |
-| 蛮讲话（温州泰顺） | `zhuji` | 3,000 | [data/zhuji.json](data/zhuji.json) |
+| 蛮讲话（温州泰顺） | `manjiang` | 3,000 | [data/manjiang.json](data/manjiang.json) |
 | 白俄罗斯语 | `be` | 2,999 | [data/be.json](data/be.json) |
 | 马其顿语 | `mk` | 2,999 | [data/mk.json](data/mk.json) |
 | 印地语 | `hi` | 2,876 | [data/hi.json](data/hi.json) |
@@ -108,7 +108,7 @@
 | 客家话 | `hak` | 4,417 | [data/char/hak.json](data/char/hak.json) |
 | 四川话 | `sichuan` | 4,151 | [data/char/sichuan.json](data/char/sichuan.json) |
 | 赣语 | `gan` | 3,867 | [data/char/gan.json](data/char/gan.json) |
-| 蛮讲话（温州泰顺） | `zhuji` | 3,565 | [data/char/zhuji.json](data/char/zhuji.json) |
+| 蛮讲话（温州泰顺） | `manjiang` | 3,565 | [data/char/manjiang.json](data/char/manjiang.json) |
 | 日语 | `ja` | 1,861 | [data/char/ja.json](data/char/ja.json) |
 | 韩语 | `ko` | 207 | [data/char/ko.json](data/char/ko.json) |
 | 越南语 | `vi` | 160 | [data/char/vi.json](data/char/vi.json) |

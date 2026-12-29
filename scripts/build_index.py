@@ -29,7 +29,7 @@ def aggregate(tables):
   v["multi_count"]=sum(1 for t in texts if isinstance(t,str) and len(t)>1)
   v["single_count"]=v["count"]-v["multi_count"]
  return list(out.values())
-EXPECTED=["yue","nan","hak","wuu","zhuji","sichuan","hsn","gan","cjy","dongbei","hmn","gumiao","zh","ja","ko","ru","uk","el","ar","he","th","hi","fa","mr","bg","sr","mk","be","vi","id","ms","tl","fr","de","es","pt","it","nl","sv","tr","pl","cs","da","fi","ro","hu"]
+EXPECTED=["yue","nan","hak","wuu","manjiang","sichuan","hsn","gan","cjy","dongbei","hmn","gumiao","zh","ja","ko","ru","uk","el","ar","he","th","hi","fa","mr","bg","sr","mk","be","vi","id","ms","tl","fr","de","es","pt","it","nl","sv","tr","pl","cs","da","fi","ro","hu"]
 def scan(folder,prefix):
  out=[]
  for p in sorted(folder.glob("*.json")):
@@ -38,7 +38,7 @@ def scan(folder,prefix):
   out.append({"lang":d["lang"],"name":d.get("name",d["lang"]),"count":len(d.get("entries",[])),"file":f"{prefix}{p.name}","sha256":hashlib.sha256(raw).hexdigest()[:16],"bytes":len(raw)})
  return out
 def norm(r): return " ".join(r) if isinstance(r,list) else str(r)
-ZH_TEXT_LANGS={"zh","yue","nan","hak","wuu","suzhou","shanghai","shaoxing","yuebai","zhuji","sichuan","hsn","gan","cjy","dongbei","hmn","gumiao"}
+ZH_TEXT_LANGS={"zh","yue","nan","hak","wuu","suzhou","shanghai","shaoxing","yuebai","manjiang","sichuan","hsn","gan","cjy","dongbei","hmn","gumiao"}
 def trans_of(e):
  # 翻译列:只显示真释义 translation/gloss/meaning,没有显示 —,绝不回退原文冒充翻译
  t=str(e.get("translation") or e.get("gloss") or e.get("meaning") or "").strip()

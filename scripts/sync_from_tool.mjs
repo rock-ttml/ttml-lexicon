@@ -26,7 +26,7 @@ function extract(name) {
   return null;
 }
 
-const NAMES = { yue:'粤语', nan:'闽南语', hak:'客家话', wuu:'吴语', zhuji:'蛮讲话（温州泰顺）',
+const NAMES = { yue:'粤语', nan:'闽南语', hak:'客家话', wuu:'吴语', manjiang:'蛮讲话（温州泰顺）',
   sichuan:'四川话', hsn:'湘语', gan:'赣语', cjy:'晋语', dongbei:'东北话', hmn:'苗语',
   gumiao:'古苗语', ja:'日语', ko:'韩语', th:'泰语', vi:'越南语', ru:'俄语', el:'希腊语',
   yuebai:'越白（旧表，已并入吴语）', shaoxing:'绍兴话（旧表，已并入吴语）',
