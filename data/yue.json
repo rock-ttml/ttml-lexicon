@@ -1,0 +1,287 @@
+{
+ "lang": "yue",
+ "name": "粤语",
+ "count": 56,
+ "entries": [
+  {
+   "text": "一生",
+   "roman": "jat1 sang1",
+   "source": "seed"
+  },
+  {
+   "text": "世界",
+   "roman": "sai3 gaai3",
+   "source": "seed"
+  },
+  {
+   "text": "傷心",
+   "roman": "soeng1 sam1",
+   "source": "seed"
+  },
+  {
+   "text": "光明",
+   "roman": "gwong1 ming4",
+   "source": "seed"
+  },
+  {
+   "text": "分手",
+   "roman": "fan1 sau2",
+   "source": "seed"
+  },
+  {
+   "text": "勇氣",
+   "roman": "jung5 hei3",
+   "source": "seed"
+  },
+  {
+   "text": "命運",
+   "roman": "ming6 wan6",
+   "source": "seed"
+  },
+  {
+   "text": "唔好走",
+   "roman": "m4 hou2 zau2",
+   "source": "seed"
+  },
+  {
+   "text": "回憶",
+   "roman": "wui4 jik1",
+   "source": "seed"
+  },
+  {
+   "text": "夢想",
+   "roman": "mung6 soeng2",
+   "source": "seed"
+  },
+  {
+   "text": "天空",
+   "roman": "tin1 hung1",
+   "source": "seed"
+  },
+  {
+   "text": "太陽",
+   "roman": "taai3 joeng4",
+   "source": "seed"
+  },
+  {
+   "text": "孤單",
+   "roman": "gu1 daan1",
+   "source": "seed"
+  },
+  {
+   "text": "守候",
+   "roman": "sau2 hau6",
+   "source": "seed"
+  },
+  {
+   "text": "寂寞",
+   "roman": "zik6 mok6",
+   "source": "seed"
+  },
+  {
+   "text": "希望",
+   "roman": "hei1 mong6",
+   "source": "seed"
+  },
+  {
+   "text": "幸福",
+   "roman": "hang6 fuk1",
+   "source": "seed"
+  },
+  {
+   "text": "微笑",
+   "roman": "mei4 siu3",
+   "source": "seed"
+  },
+  {
+   "text": "心入面",
+   "roman": "sam1 jap6 min6",
+   "source": "seed"
+  },
+  {
+   "text": "忘記",
+   "roman": "mong4 gei3",
+   "source": "seed"
+  },
+  {
+   "text": "快樂",
+   "roman": "faai3 lok6",
+   "source": "seed"
+  },
+  {
+   "text": "思念",
+   "roman": "si1 nim6",
+   "source": "seed"
+  },
+  {
+   "text": "悲傷",
+   "roman": "bei1 soeng1",
+   "source": "seed"
+  },
+  {
+   "text": "承諾",
+   "roman": "sing4 nok6",
+   "source": "seed"
+  },
+  {
+   "text": "掛住",
+   "roman": "gwaa3 zyu6",
+   "source": "seed"
+  },
+  {
+   "text": "擁抱",
+   "roman": "jung2 pou5",
+   "source": "seed"
+  },
+  {
+   "text": "故鄉",
+   "roman": "gu3 hoeng1",
+   "source": "seed"
+  },
+  {
+   "text": "星星",
+   "roman": "sing1 sing1",
+   "source": "seed"
+  },
+  {
+   "text": "月亮",
+   "roman": "jyut6 loeng6",
+   "source": "seed"
+  },
+  {
+   "text": "朋友",
+   "roman": "pang4 jau5",
+   "source": "seed"
+  },
+  {
+   "text": "未來",
+   "roman": "mei6 loi4",
+   "source": "seed"
+  },
+  {
+   "text": "歲月",
+   "roman": "seoi3 jyut6",
+   "source": "seed"
+  },
+  {
+   "text": "永恆",
+   "roman": "wing5 hang4",
+   "source": "seed"
+  },
+  {
+   "text": "永遠",
+   "roman": "wing5 jyun5",
+   "source": "seed"
+  },
+  {
+   "text": "永遠愛你",
+   "roman": "wing5 jyun5 oi3 nei5",
+   "source": "seed"
+  },
+  {
+   "text": "淚水",
+   "roman": "leoi6 seoi2",
+   "source": "seed"
+  },
+  {
+   "text": "溫柔",
+   "roman": "wan1 jau4",
+   "source": "seed"
+  },
+  {
+   "text": "現實",
+   "roman": "jin6 sat6",
+   "source": "seed"
+  },
+  {
+   "text": "留低",
+   "roman": "lau4 dai1",
+   "source": "seed"
+  },
+  {
+   "text": "痛苦",
+   "roman": "tung3 fu2",
+   "source": "seed"
+  },
+  {
+   "text": "眼淚",
+   "roman": "ngaan5 leoi6",
+   "source": "seed"
+  },
+  {
+   "text": "瞬間",
+   "roman": "seon3 gaan1",
+   "source": "seed"
+  },
+  {
+   "text": "等待",
+   "roman": "dang2 doi6",
+   "source": "seed"
+  },
+  {
+   "text": "絕望",
+   "roman": "zyut6 mong6",
+   "source": "seed"
+  },
+  {
+   "text": "緣分",
+   "roman": "jyun4 fan6",
+   "source": "seed"
+  },
+  {
+   "text": "自己",
+   "roman": "zi6 gei2",
+   "source": "seed"
+  },
+  {
+   "text": "自由",
+   "roman": "zi6 jau4",
+   "source": "seed"
+  },
+  {
+   "text": "親吻",
+   "roman": "can1 man5",
+   "source": "seed"
+  },
+  {
+   "text": "誓言",
+   "roman": "sai6 jin4",
+   "source": "seed"
+  },
+  {
+   "text": "返嚟",
+   "roman": "faan1 lai4",
+   "source": "seed"
+  },
+  {
+   "text": "遠方",
+   "roman": "jyun5 fong1",
+   "source": "seed"
+  },
+  {
+   "text": "陪你",
+   "roman": "pui4 nei5",
+   "source": "seed"
+  },
+  {
+   "text": "離開",
+   "roman": "lei4 hoi1",
+   "source": "seed"
+  },
+  {
+   "text": "青春",
+   "roman": "cing1 ceon1",
+   "source": "seed"
+  },
+  {
+   "text": "風雨",
+   "roman": "fung1 jyu5",
+   "source": "seed"
+  },
+  {
+   "text": "黑暗",
+   "roman": "hak1 am3",
+   "source": "seed"
+  }
+ ]
+}

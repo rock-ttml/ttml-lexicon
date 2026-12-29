@@ -1,0 +1,717 @@
+{
+ "lang": "hmn",
+ "name": "苗语",
+ "count": 142,
+ "entries": [
+  {
+   "text": "一起",
+   "roman": "koom siab",
+   "source": "seed"
+  },
+  {
+   "text": "人",
+   "roman": "neeg",
+   "source": "seed"
+  },
+  {
+   "text": "來",
+   "roman": "tuaj",
+   "source": "seed"
+  },
+  {
+   "text": "光",
+   "roman": "kaj",
+   "source": "seed"
+  },
+  {
+   "text": "入",
+   "roman": "nkag",
+   "source": "seed"
+  },
+  {
+   "text": "出",
+   "roman": "tawm",
+   "source": "seed"
+  },
+  {
+   "text": "刀",
+   "roman": "riam",
+   "source": "seed"
+  },
+  {
+   "text": "刺繡",
+   "roman": "paj ntaub",
+   "source": "seed"
+  },
+  {
+   "text": "去",
+   "roman": "mus",
+   "source": "seed"
+  },
+  {
+   "text": "古歌",
+   "roman": "zaj dab neeg",
+   "source": "seed"
+  },
+  {
+   "text": "名字",
+   "roman": "npe",
+   "source": "seed"
+  },
+  {
+   "text": "吻",
+   "roman": "hnia",
+   "source": "seed"
+  },
+  {
+   "text": "命",
+   "roman": "txoj sia",
+   "source": "seed"
+  },
+  {
+   "text": "哭",
+   "roman": "quaj",
+   "source": "seed"
+  },
+  {
+   "text": "唱歌",
+   "roman": "hu nkauj",
+   "source": "seed"
+  },
+  {
+   "text": "地",
+   "roman": "av",
+   "source": "seed"
+  },
+  {
+   "text": "坐",
+   "roman": "zaum",
+   "source": "seed"
+  },
+  {
+   "text": "夜",
+   "roman": "hmo",
+   "source": "seed"
+  },
+  {
+   "text": "夢",
+   "roman": "npau suav",
+   "source": "seed"
+  },
+  {
+   "text": "大",
+   "roman": "loj",
+   "source": "seed"
+  },
+  {
+   "text": "天",
+   "roman": "ntuj",
+   "source": "seed"
+  },
+  {
+   "text": "太陽",
+   "roman": "hnub",
+   "source": "seed"
+  },
+  {
+   "text": "女孩",
+   "roman": "ntxhais",
+   "source": "seed"
+  },
+  {
+   "text": "好",
+   "roman": "zoo",
+   "source": "seed"
+  },
+  {
+   "text": "媽媽",
+   "roman": "niam",
+   "source": "seed"
+  },
+  {
+   "text": "孤單",
+   "roman": "twm",
+   "source": "seed"
+  },
+  {
+   "text": "孩子",
+   "roman": "menyuam",
+   "source": "seed"
+  },
+  {
+   "text": "家",
+   "roman": "tsev",
+   "source": "seed"
+  },
+  {
+   "text": "小",
+   "roman": "me",
+   "source": "seed"
+  },
+  {
+   "text": "山",
+   "roman": "roob",
+   "source": "seed"
+  },
+  {
+   "text": "布",
+   "roman": "ntaub",
+   "source": "seed"
+  },
+  {
+   "text": "希望",
+   "roman": "kev cia siab",
+   "source": "seed"
+  },
+  {
+   "text": "帽",
+   "roman": "mom",
+   "source": "seed"
+  },
+  {
+   "text": "年",
+   "roman": "xyoo",
+   "source": "seed"
+  },
+  {
+   "text": "年輕",
+   "roman": "hluas",
+   "source": "seed"
+  },
+  {
+   "text": "幸福",
+   "roman": "kev zoo siab",
+   "source": "seed"
+  },
+  {
+   "text": "弓",
+   "roman": "hneev",
+   "source": "seed"
+  },
+  {
+   "text": "心",
+   "roman": "siab",
+   "source": "seed"
+  },
+  {
+   "text": "快樂",
+   "roman": "qab siab",
+   "source": "seed"
+  },
+  {
+   "text": "思念",
+   "roman": "nco ntsoov",
+   "source": "seed"
+  },
+  {
+   "text": "情",
+   "roman": "kev hlub",
+   "source": "seed"
+  },
+  {
+   "text": "情蛊",
+   "roman": "qing gu",
+   "source": "seed"
+  },
+  {
+   "text": "想",
+   "roman": "nco",
+   "source": "seed"
+  },
+  {
+   "text": "愛",
+   "roman": "hlub",
+   "source": "seed"
+  },
+  {
+   "text": "感謝",
+   "roman": "ua tsaug",
+   "source": "seed"
+  },
+  {
+   "text": "手",
+   "roman": "tes",
+   "source": "seed"
+  },
+  {
+   "text": "故事",
+   "roman": "dab neeg",
+   "source": "seed"
+  },
+  {
+   "text": "新",
+   "roman": "tshiab",
+   "source": "seed"
+  },
+  {
+   "text": "新年",
+   "roman": "xyoo tshiab",
+   "source": "seed"
+  },
+  {
+   "text": "日",
+   "roman": "hnub",
+   "source": "seed"
+  },
+  {
+   "text": "早",
+   "roman": "ncaim",
+   "source": "seed"
+  },
+  {
+   "text": "早上",
+   "roman": "sawv ntxov",
+   "source": "seed"
+  },
+  {
+   "text": "明天",
+   "roman": "taskis",
+   "source": "seed"
+  },
+  {
+   "text": "星",
+   "roman": "hnub qub",
+   "source": "seed"
+  },
+  {
+   "text": "時間",
+   "roman": "sij hawm",
+   "source": "seed"
+  },
+  {
+   "text": "晚上",
+   "roman": "tsaus ntuj",
+   "source": "seed"
+  },
+  {
+   "text": "書",
+   "roman": "ntawv",
+   "source": "seed"
+  },
+  {
+   "text": "月",
+   "roman": "hli",
+   "source": "seed"
+  },
+  {
+   "text": "月亮",
+   "roman": "hli",
+   "source": "seed"
+  },
+  {
+   "text": "朋友",
+   "roman": "phooj ywg",
+   "source": "seed"
+  },
+  {
+   "text": "村",
+   "roman": "zos",
+   "source": "seed"
+  },
+  {
+   "text": "楓樹",
+   "roman": "ntoo",
+   "source": "seed"
+  },
+  {
+   "text": "樹",
+   "roman": "ntoo",
+   "source": "seed"
+  },
+  {
+   "text": "橋",
+   "roman": "choj",
+   "source": "seed"
+  },
+  {
+   "text": "歌",
+   "roman": "nkauj",
+   "source": "seed"
+  },
+  {
+   "text": "死",
+   "roman": "tuag",
+   "source": "seed"
+  },
+  {
+   "text": "水",
+   "roman": "dej",
+   "source": "seed"
+  },
+  {
+   "text": "永遠",
+   "roman": "mus ib txhis",
+   "source": "seed"
+  },
+  {
+   "text": "河",
+   "roman": "dej",
+   "source": "seed"
+  },
+  {
+   "text": "海",
+   "roman": "dej hiav txwv",
+   "source": "seed"
+  },
+  {
+   "text": "淚",
+   "roman": "kua muag",
+   "source": "seed"
+  },
+  {
+   "text": "火",
+   "roman": "hluav taws",
+   "source": "seed"
+  },
+  {
+   "text": "熊",
+   "roman": "dais",
+   "source": "seed"
+  },
+  {
+   "text": "燈",
+   "roman": "teeb",
+   "source": "seed"
+  },
+  {
+   "text": "爸爸",
+   "roman": "txiv",
+   "source": "seed"
+  },
+  {
+   "text": "狗",
+   "roman": "dev",
+   "source": "seed"
+  },
+  {
+   "text": "玉米",
+   "roman": "pob kws",
+   "source": "seed"
+  },
+  {
+   "text": "甜",
+   "roman": "qab",
+   "source": "seed"
+  },
+  {
+   "text": "生",
+   "roman": "muaj sia",
+   "source": "seed"
+  },
+  {
+   "text": "白",
+   "roman": "dawb",
+   "source": "seed"
+  },
+  {
+   "text": "相信",
+   "roman": "ntseeg",
+   "source": "seed"
+  },
+  {
+   "text": "看",
+   "roman": "saib",
+   "source": "seed"
+  },
+  {
+   "text": "真",
+   "roman": "muaj tiag",
+   "source": "seed"
+  },
+  {
+   "text": "眼",
+   "roman": "qhov muag",
+   "source": "seed"
+  },
+  {
+   "text": "眼淚",
+   "roman": "kua muag",
+   "source": "seed"
+  },
+  {
+   "text": "睡",
+   "roman": "pw tsaug zog",
+   "source": "seed"
+  },
+  {
+   "text": "知道",
+   "roman": "paub",
+   "source": "seed"
+  },
+  {
+   "text": "神",
+   "roman": "dab",
+   "source": "seed"
+  },
+  {
+   "text": "稻",
+   "roman": "nplej",
+   "source": "seed"
+  },
+  {
+   "text": "笑",
+   "roman": "luag ntxhi",
+   "source": "seed"
+  },
+  {
+   "text": "等待",
+   "roman": "tos",
+   "source": "seed"
+  },
+  {
+   "text": "米",
+   "roman": "mov",
+   "source": "seed"
+  },
+  {
+   "text": "紅",
+   "roman": "liab",
+   "source": "seed"
+  },
+  {
+   "text": "結婚",
+   "roman": "yuav",
+   "source": "seed"
+  },
+  {
+   "text": "綠",
+   "roman": "ntsuab",
+   "source": "seed"
+  },
+  {
+   "text": "美",
+   "roman": "zoo nkauj",
+   "source": "seed"
+  },
+  {
+   "text": "老",
+   "roman": "laus",
+   "source": "seed"
+  },
+  {
+   "text": "聽",
+   "roman": "mloog",
+   "source": "seed"
+  },
+  {
+   "text": "自由",
+   "roman": "kev ywj pheej",
+   "source": "seed"
+  },
+  {
+   "text": "花",
+   "roman": "paj",
+   "source": "seed"
+  },
+  {
+   "text": "苗",
+   "roman": "hmong",
+   "source": "seed"
+  },
+  {
+   "text": "苦",
+   "roman": "iab",
+   "source": "seed"
+  },
+  {
+   "text": "茶",
+   "roman": "tshuaj yej",
+   "source": "seed"
+  },
+  {
+   "text": "葉",
+   "roman": "nplooj",
+   "source": "seed"
+  },
+  {
+   "text": "藍",
+   "roman": "xiav",
+   "source": "seed"
+  },
+  {
+   "text": "蘆笙",
+   "roman": "qeej",
+   "source": "seed"
+  },
+  {
+   "text": "虎",
+   "roman": "tsov",
+   "source": "seed"
+  },
+  {
+   "text": "蛇",
+   "roman": "nab",
+   "source": "seed"
+  },
+  {
+   "text": "蛙",
+   "roman": "qav",
+   "source": "seed"
+  },
+  {
+   "text": "蜂",
+   "roman": "muv",
+   "source": "seed"
+  },
+  {
+   "text": "蝴蝶",
+   "roman": "npauj npaim",
+   "source": "seed"
+  },
+  {
+   "text": "螞蟻",
+   "roman": "ntsaum",
+   "source": "seed"
+  },
+  {
+   "text": "行",
+   "roman": "taug kev",
+   "source": "seed"
+  },
+  {
+   "text": "衣",
+   "roman": "khaub ncaws",
+   "source": "seed"
+  },
+  {
+   "text": "話",
+   "roman": "lus",
+   "source": "seed"
+  },
+  {
+   "text": "貓",
+   "roman": "miv",
+   "source": "seed"
+  },
+  {
+   "text": "走",
+   "roman": "mus",
+   "source": "seed"
+  },
+  {
+   "text": "路",
+   "roman": "kev",
+   "source": "seed"
+  },
+  {
+   "text": "辣椒",
+   "roman": "kua txob",
+   "source": "seed"
+  },
+  {
+   "text": "近",
+   "roman": "ze",
+   "source": "seed"
+  },
+  {
+   "text": "遠",
+   "roman": "deb",
+   "source": "seed"
+  },
+  {
+   "text": "酒",
+   "roman": "cawv",
+   "source": "seed"
+  },
+  {
+   "text": "醒",
+   "roman": "tsav",
+   "source": "seed"
+  },
+  {
+   "text": "金",
+   "roman": "kub",
+   "source": "seed"
+  },
+  {
+   "text": "銀",
+   "roman": "nyiaj",
+   "source": "seed"
+  },
+  {
+   "text": "開",
+   "roman": "qhib",
+   "source": "seed"
+  },
+  {
+   "text": "關",
+   "roman": "kaw",
+   "source": "seed"
+  },
+  {
+   "text": "雨",
+   "roman": "nag",
+   "source": "seed"
+  },
+  {
+   "text": "雪",
+   "roman": "daus",
+   "source": "seed"
+  },
+  {
+   "text": "雲",
+   "roman": "huab",
+   "source": "seed"
+  },
+  {
+   "text": "鞋",
+   "roman": "khau",
+   "source": "seed"
+  },
+  {
+   "text": "風",
+   "roman": "cua",
+   "source": "seed"
+  },
+  {
+   "text": "飛",
+   "roman": "ya",
+   "source": "seed"
+  },
+  {
+   "text": "馬",
+   "roman": "nees",
+   "source": "seed"
+  },
+  {
+   "text": "魂",
+   "roman": "plig",
+   "source": "seed"
+  },
+  {
+   "text": "魚",
+   "roman": "ntses",
+   "source": "seed"
+  },
+  {
+   "text": "鳥",
+   "roman": "noog",
+   "source": "seed"
+  },
+  {
+   "text": "鹽",
+   "roman": "ntsev",
+   "source": "seed"
+  },
+  {
+   "text": "黃",
+   "roman": "daj",
+   "source": "seed"
+  },
+  {
+   "text": "黑",
+   "roman": "dub",
+   "source": "seed"
+  },
+  {
+   "text": "鼓",
+   "roman": "nruas",
+   "source": "seed"
+  },
+  {
+   "text": "龍",
+   "roman": "zaj",
+   "source": "seed"
+  }
+ ]
+}

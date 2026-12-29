@@ -1,0 +1,200 @@
+{
+ "generated": "2026-12-29",
+ "tool": "https://rock-ttml.github.io/ttml-editor/",
+ "word_tables": [
+  {
+   "lang": "cjy",
+   "name": "晋语",
+   "count": 109,
+   "file": "data/cjy.json"
+  },
+  {
+   "lang": "dongbei",
+   "name": "东北话",
+   "count": 118,
+   "file": "data/dongbei.json"
+  },
+  {
+   "lang": "gan",
+   "name": "赣语",
+   "count": 109,
+   "file": "data/gan.json"
+  },
+  {
+   "lang": "gumiao",
+   "name": "古苗语",
+   "count": 174,
+   "file": "data/gumiao.json"
+  },
+  {
+   "lang": "hak",
+   "name": "客家话",
+   "count": 104,
+   "file": "data/hak.json"
+  },
+  {
+   "lang": "hmn",
+   "name": "苗语",
+   "count": 142,
+   "file": "data/hmn.json"
+  },
+  {
+   "lang": "hsn",
+   "name": "湘语",
+   "count": 111,
+   "file": "data/hsn.json"
+  },
+  {
+   "lang": "ja",
+   "name": "日语",
+   "count": 47,
+   "file": "data/ja.json"
+  },
+  {
+   "lang": "ko",
+   "name": "韩语",
+   "count": 45,
+   "file": "data/ko.json"
+  },
+  {
+   "lang": "nan",
+   "name": "闽南语",
+   "count": 178,
+   "file": "data/nan.json"
+  },
+  {
+   "lang": "ru",
+   "name": "俄语",
+   "count": 39,
+   "file": "data/ru.json"
+  },
+  {
+   "lang": "shanghai",
+   "name": "上海话（旧表，已并入吴语）",
+   "count": 132,
+   "file": "data/shanghai.json"
+  },
+  {
+   "lang": "shaoxing",
+   "name": "绍兴话（旧表，已并入吴语）",
+   "count": 141,
+   "file": "data/shaoxing.json"
+  },
+  {
+   "lang": "sichuan",
+   "name": "四川话",
+   "count": 139,
+   "file": "data/sichuan.json"
+  },
+  {
+   "lang": "suzhou",
+   "name": "苏州话（旧表，已并入吴语）",
+   "count": 139,
+   "file": "data/suzhou.json"
+  },
+  {
+   "lang": "th",
+   "name": "泰语",
+   "count": 40,
+   "file": "data/th.json"
+  },
+  {
+   "lang": "vi",
+   "name": "越南语",
+   "count": 40,
+   "file": "data/vi.json"
+  },
+  {
+   "lang": "wuu",
+   "name": "吴语",
+   "count": 126,
+   "file": "data/wuu.json"
+  },
+  {
+   "lang": "yue",
+   "name": "粤语",
+   "count": 56,
+   "file": "data/yue.json"
+  },
+  {
+   "lang": "yuebai",
+   "name": "越白（旧表，已并入吴语）",
+   "count": 197,
+   "file": "data/yuebai.json"
+  },
+  {
+   "lang": "zhuji",
+   "name": "蛮讲话（温州泰顺）",
+   "count": 149,
+   "file": "data/zhuji.json"
+  }
+ ],
+ "char_tables": [
+  {
+   "lang": "cjy",
+   "name": "晋语",
+   "count": 5036,
+   "file": "data/char/cjy.json"
+  },
+  {
+   "lang": "dongbei",
+   "name": "东北话",
+   "count": 4900,
+   "file": "data/char/dongbei.json"
+  },
+  {
+   "lang": "gan",
+   "name": "赣语",
+   "count": 3859,
+   "file": "data/char/gan.json"
+  },
+  {
+   "lang": "hak",
+   "name": "客家话",
+   "count": 4387,
+   "file": "data/char/hak.json"
+  },
+  {
+   "lang": "hsn",
+   "name": "湘语",
+   "count": 4979,
+   "file": "data/char/hsn.json"
+  },
+  {
+   "lang": "shanghai",
+   "name": "上海话（旧表，已并入吴语）",
+   "count": 6731,
+   "file": "data/char/shanghai.json"
+  },
+  {
+   "lang": "shaoxing",
+   "name": "绍兴话（旧表，已并入吴语）",
+   "count": 6423,
+   "file": "data/char/shaoxing.json"
+  },
+  {
+   "lang": "sichuan",
+   "name": "四川话",
+   "count": 4149,
+   "file": "data/char/sichuan.json"
+  },
+  {
+   "lang": "suzhou",
+   "name": "苏州话（旧表，已并入吴语）",
+   "count": 8206,
+   "file": "data/char/suzhou.json"
+  },
+  {
+   "lang": "wuu",
+   "name": "吴语",
+   "count": 8060,
+   "file": "data/char/wuu.json"
+  },
+  {
+   "lang": "zhuji",
+   "name": "蛮讲话（温州泰顺）",
+   "count": 3532,
+   "file": "data/char/zhuji.json"
+  }
+ ]
+}

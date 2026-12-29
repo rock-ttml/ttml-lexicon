@@ -1,0 +1,552 @@
+{
+ "lang": "gan",
+ "name": "赣语",
+ "count": 109,
+ "entries": [
+  {
+   "text": "么事",
+   "roman": "mo si",
+   "source": "dialect-words"
+  },
+  {
+   "text": "买",
+   "roman": "mai",
+   "source": "dialect-words"
+  },
+  {
+   "text": "人",
+   "roman": "nin",
+   "source": "dialect-words"
+  },
+  {
+   "text": "他",
+   "roman": "ta",
+   "source": "dialect-words"
+  },
+  {
+   "text": "伢",
+   "roman": "nga",
+   "source": "dialect-words"
+  },
+  {
+   "text": "伢子",
+   "roman": "nga zi",
+   "source": "dialect-words"
+  },
+  {
+   "text": "你",
+   "roman": "ni",
+   "source": "dialect-words"
+  },
+  {
+   "text": "來",
+   "roman": "loi",
+   "source": "dialect-words"
+  },
+  {
+   "text": "关",
+   "roman": "guan",
+   "source": "dialect-words"
+  },
+  {
+   "text": "冇",
+   "roman": "mao",
+   "source": "dialect-words"
+  },
+  {
+   "text": "冇得",
+   "roman": "mao de",
+   "source": "dialect-words"
+  },
+  {
+   "text": "出",
+   "roman": "cud",
+   "source": "dialect-words"
+  },
+  {
+   "text": "去",
+   "roman": "qie",
+   "source": "dialect-words"
+  },
+  {
+   "text": "吃",
+   "roman": "qia",
+   "source": "dialect-words"
+  },
+  {
+   "text": "听",
+   "roman": "tang",
+   "source": "dialect-words"
+  },
+  {
+   "text": "命",
+   "roman": "miang",
+   "source": "dialect-words"
+  },
+  {
+   "text": "哭",
+   "roman": "ku",
+   "source": "dialect-words"
+  },
+  {
+   "text": "喜欢",
+   "roman": "xi fon",
+   "source": "dialect-words"
+  },
+  {
+   "text": "喜歡",
+   "roman": "xi fon",
+   "source": "dialect-words"
+  },
+  {
+   "text": "坐",
+   "roman": "co",
+   "source": "dialect-words"
+  },
+  {
+   "text": "声",
+   "roman": "sang",
+   "source": "dialect-words"
+  },
+  {
+   "text": "夜",
+   "roman": "ya",
+   "source": "dialect-words"
+  },
+  {
+   "text": "夢",
+   "roman": "mung",
+   "source": "dialect-words"
+  },
+  {
+   "text": "大",
+   "roman": "tai",
+   "source": "dialect-words"
+  },
+  {
+   "text": "天",
+   "roman": "tien",
+   "source": "dialect-words"
+  },
+  {
+   "text": "头",
+   "roman": "teu",
+   "source": "dialect-words"
+  },
+  {
+   "text": "好",
+   "roman": "hao",
+   "source": "dialect-words"
+  },
+  {
+   "text": "家",
+   "roman": "ga",
+   "source": "dialect-words"
+  },
+  {
+   "text": "小",
+   "roman": "xiao",
+   "source": "dialect-words"
+  },
+  {
+   "text": "山",
+   "roman": "san",
+   "source": "dialect-words"
+  },
+  {
+   "text": "崽",
+   "roman": "zai",
+   "source": "dialect-words"
+  },
+  {
+   "text": "崽伢子",
+   "roman": "zai nga zi",
+   "source": "dialect-words"
+  },
+  {
+   "text": "年",
+   "roman": "nien",
+   "source": "dialect-words"
+  },
+  {
+   "text": "开",
+   "roman": "koi",
+   "source": "dialect-words"
+  },
+  {
+   "text": "心",
+   "roman": "xin",
+   "source": "dialect-words"
+  },
+  {
+   "text": "恰",
+   "roman": "qia",
+   "source": "dialect-words"
+  },
+  {
+   "text": "恰饭",
+   "roman": "qia fan",
+   "source": "dialect-words"
+  },
+  {
+   "text": "情",
+   "roman": "cin",
+   "source": "dialect-words"
+  },
+  {
+   "text": "想",
+   "roman": "siong",
+   "source": "dialect-words"
+  },
+  {
+   "text": "愛",
+   "roman": "ngai",
+   "source": "dialect-words"
+  },
+  {
+   "text": "我",
+   "roman": "ngo",
+   "source": "dialect-words"
+  },
+  {
+   "text": "手",
+   "roman": "su",
+   "source": "dialect-words"
+  },
+  {
+   "text": "新",
+   "roman": "xin",
+   "source": "dialect-words"
+  },
+  {
+   "text": "日",
+   "roman": "ngid",
+   "source": "dialect-words"
+  },
+  {
+   "text": "旧",
+   "roman": "qiu",
+   "source": "dialect-words"
+  },
+  {
+   "text": "早",
+   "roman": "zao",
+   "source": "dialect-words"
+  },
+  {
+   "text": "星",
+   "roman": "xin",
+   "source": "dialect-words"
+  },
+  {
+   "text": "是",
+   "roman": "si",
+   "source": "dialect-words"
+  },
+  {
+   "text": "月",
+   "roman": "ngiet",
+   "source": "dialect-words"
+  },
+  {
+   "text": "有",
+   "roman": "yu",
+   "source": "dialect-words"
+  },
+  {
+   "text": "来",
+   "roman": "loi",
+   "source": "dialect-words"
+  },
+  {
+   "text": "梦",
+   "roman": "mung",
+   "source": "dialect-words"
+  },
+  {
+   "text": "歌",
+   "roman": "go",
+   "source": "dialect-words"
+  },
+  {
+   "text": "死",
+   "roman": "si",
+   "source": "dialect-words"
+  },
+  {
+   "text": "水",
+   "roman": "sui",
+   "source": "dialect-words"
+  },
+  {
+   "text": "海",
+   "roman": "hoi",
+   "source": "dialect-words"
+  },
+  {
+   "text": "火",
+   "roman": "fo",
+   "source": "dialect-words"
+  },
+  {
+   "text": "爱",
+   "roman": "ngai",
+   "source": "dialect-words"
+  },
+  {
+   "text": "生",
+   "roman": "sang",
+   "source": "dialect-words"
+  },
+  {
+   "text": "白",
+   "roman": "pag",
+   "source": "dialect-words"
+  },
+  {
+   "text": "看",
+   "roman": "kon",
+   "source": "dialect-words"
+  },
+  {
+   "text": "真",
+   "roman": "zin",
+   "source": "dialect-words"
+  },
+  {
+   "text": "眼",
+   "roman": "ngan",
+   "source": "dialect-words"
+  },
+  {
+   "text": "睡",
+   "roman": "soi",
+   "source": "dialect-words"
+  },
+  {
+   "text": "知",
+   "roman": "zi",
+   "source": "dialect-words"
+  },
+  {
+   "text": "笑",
+   "roman": "xiao",
+   "source": "dialect-words"
+  },
+  {
+   "text": "紅",
+   "roman": "fung",
+   "source": "dialect-words"
+  },
+  {
+   "text": "红",
+   "roman": "fung",
+   "source": "dialect-words"
+  },
+  {
+   "text": "老表",
+   "roman": "lao biao",
+   "source": "dialect-words"
+  },
+  {
+   "text": "聲",
+   "roman": "sang",
+   "source": "dialect-words"
+  },
+  {
+   "text": "聽",
+   "roman": "tang",
+   "source": "dialect-words"
+  },
+  {
+   "text": "舊",
+   "roman": "qiu",
+   "source": "dialect-words"
+  },
+  {
+   "text": "花",
+   "roman": "fa",
+   "source": "dialect-words"
+  },
+  {
+   "text": "茶",
+   "roman": "ca",
+   "source": "dialect-words"
+  },
+  {
+   "text": "落",
+   "roman": "log",
+   "source": "dialect-words"
+  },
+  {
+   "text": "行",
+   "roman": "hang",
+   "source": "dialect-words"
+  },
+  {
+   "text": "記",
+   "roman": "ji",
+   "source": "dialect-words"
+  },
+  {
+   "text": "話",
+   "roman": "fa",
+   "source": "dialect-words"
+  },
+  {
+   "text": "講",
+   "roman": "gong",
+   "source": "dialect-words"
+  },
+  {
+   "text": "记",
+   "roman": "ji",
+   "source": "dialect-words"
+  },
+  {
+   "text": "讲",
+   "roman": "gong",
+   "source": "dialect-words"
+  },
+  {
+   "text": "话",
+   "roman": "fa",
+   "source": "dialect-words"
+  },
+  {
+   "text": "買",
+   "roman": "mai",
+   "source": "dialect-words"
+  },
+  {
+   "text": "走",
+   "roman": "zeu",
+   "source": "dialect-words"
+  },
+  {
+   "text": "起",
+   "roman": "qi",
+   "source": "dialect-words"
+  },
+  {
+   "text": "路",
+   "roman": "lu",
+   "source": "dialect-words"
+  },
+  {
+   "text": "近",
+   "roman": "qin",
+   "source": "dialect-words"
+  },
+  {
+   "text": "远",
+   "roman": "yen",
+   "source": "dialect-words"
+  },
+  {
+   "text": "遠",
+   "roman": "yen",
+   "source": "dialect-words"
+  },
+  {
+   "text": "酒",
+   "roman": "jiu",
+   "source": "dialect-words"
+  },
+  {
+   "text": "醉",
+   "roman": "zui",
+   "source": "dialect-words"
+  },
+  {
+   "text": "醒",
+   "roman": "xiang",
+   "source": "dialect-words"
+  },
+  {
+   "text": "金",
+   "roman": "jin",
+   "source": "dialect-words"
+  },
+  {
+   "text": "銀",
+   "roman": "ngin",
+   "source": "dialect-words"
+  },
+  {
+   "text": "錢",
+   "roman": "qien",
+   "source": "dialect-words"
+  },
+  {
+   "text": "钱",
+   "roman": "qien",
+   "source": "dialect-words"
+  },
+  {
+   "text": "银",
+   "roman": "ngin",
+   "source": "dialect-words"
+  },
+  {
+   "text": "長",
+   "roman": "cong",
+   "source": "dialect-words"
+  },
+  {
+   "text": "长",
+   "roman": "cong",
+   "source": "dialect-words"
+  },
+  {
+   "text": "開",
+   "roman": "koi",
+   "source": "dialect-words"
+  },
+  {
+   "text": "關",
+   "roman": "guan",
+   "source": "dialect-words"
+  },
+  {
+   "text": "雨",
+   "roman": "yi",
+   "source": "dialect-words"
+  },
+  {
+   "text": "頭",
+   "roman": "teu",
+   "source": "dialect-words"
+  },
+  {
+   "text": "風",
+   "roman": "fung",
+   "source": "dialect-words"
+  },
+  {
+   "text": "风",
+   "roman": "fung",
+   "source": "dialect-words"
+  },
+  {
+   "text": "飛",
+   "roman": "bi",
+   "source": "dialect-words"
+  },
+  {
+   "text": "飞",
+   "roman": "bi",
+   "source": "dialect-words"
+  },
+  {
+   "text": "飯",
+   "roman": "fan",
+   "source": "dialect-words"
+  },
+  {
+   "text": "饭",
+   "roman": "fan",
+   "source": "dialect-words"
+  }
+ ]
+}

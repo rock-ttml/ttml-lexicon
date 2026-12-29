@@ -1,0 +1,897 @@
+{
+ "lang": "nan",
+ "name": "闽南语",
+ "count": 178,
+ "entries": [
+  {
+   "text": "一生",
+   "roman": "it-sing",
+   "source": "seed"
+  },
+  {
+   "text": "世界",
+   "roman": "sè-kài",
+   "source": "seed"
+  },
+  {
+   "text": "人",
+   "roman": "lâng",
+   "source": "dialect-words"
+  },
+  {
+   "text": "伊",
+   "roman": "i",
+   "source": "dialect-words"
+  },
+  {
+   "text": "佇",
+   "roman": "tī",
+   "source": "dialect-words"
+  },
+  {
+   "text": "你",
+   "roman": "lí",
+   "source": "dialect-words"
+  },
+  {
+   "text": "佮",
+   "roman": "kah",
+   "source": "dialect-words"
+  },
+  {
+   "text": "來",
+   "roman": "lâi",
+   "source": "dialect-words"
+  },
+  {
+   "text": "來去",
+   "roman": "lâi-khì",
+   "source": "dialect-words"
+  },
+  {
+   "text": "假",
+   "roman": "ké",
+   "source": "dialect-words"
+  },
+  {
+   "text": "傷",
+   "roman": "siong",
+   "source": "dialect-words"
+  },
+  {
+   "text": "傷心",
+   "roman": "siong-sim",
+   "source": "seed"
+  },
+  {
+   "text": "光明",
+   "roman": "kong-bîng",
+   "source": "seed"
+  },
+  {
+   "text": "入",
+   "roman": "ji̍p",
+   "source": "dialect-words"
+  },
+  {
+   "text": "出",
+   "roman": "tshut",
+   "source": "dialect-words"
+  },
+  {
+   "text": "分手",
+   "roman": "hun-tshiú",
+   "source": "seed"
+  },
+  {
+   "text": "勇氣",
+   "roman": "ióng-khì",
+   "source": "seed"
+  },
+  {
+   "text": "去",
+   "roman": "khì",
+   "source": "dialect-words"
+  },
+  {
+   "text": "命",
+   "roman": "miā",
+   "source": "dialect-words"
+  },
+  {
+   "text": "命運",
+   "roman": "miā-ūn",
+   "source": "seed"
+  },
+  {
+   "text": "哭",
+   "roman": "khàu",
+   "source": "dialect-words"
+  },
+  {
+   "text": "啥人",
+   "roman": "siánn-lâng",
+   "source": "dialect-words"
+  },
+  {
+   "text": "啥物",
+   "roman": "siánn-mih",
+   "source": "dialect-words"
+  },
+  {
+   "text": "回憶",
+   "roman": "huê-ik",
+   "source": "seed"
+  },
+  {
+   "text": "坐",
+   "roman": "tsē",
+   "source": "dialect-words"
+  },
+  {
+   "text": "夜",
+   "roman": "iā",
+   "source": "dialect-words"
+  },
+  {
+   "text": "夢",
+   "roman": "bāng",
+   "source": "dialect-words"
+  },
+  {
+   "text": "夢想",
+   "roman": "bāng-sióng",
+   "source": "seed"
+  },
+  {
+   "text": "大",
+   "roman": "tuā",
+   "source": "dialect-words"
+  },
+  {
+   "text": "天",
+   "roman": "thinn",
+   "source": "dialect-words"
+  },
+  {
+   "text": "天公",
+   "roman": "thinn-kong",
+   "source": "dialect-words"
+  },
+  {
+   "text": "天空",
+   "roman": "thinn-khong",
+   "source": "seed"
+  },
+  {
+   "text": "太陽",
+   "roman": "thài-iông",
+   "source": "seed"
+  },
+  {
+   "text": "好",
+   "roman": "hó",
+   "source": "dialect-words"
+  },
+  {
+   "text": "孤單",
+   "roman": "koo-tuann",
+   "source": "seed"
+  },
+  {
+   "text": "守候",
+   "roman": "siú-hāu",
+   "source": "seed"
+  },
+  {
+   "text": "家",
+   "roman": "ke",
+   "source": "dialect-words"
+  },
+  {
+   "text": "寂寞",
+   "roman": "tsik-bo̍k",
+   "source": "seed"
+  },
+  {
+   "text": "山",
+   "roman": "suann",
+   "source": "dialect-words"
+  },
+  {
+   "text": "希望",
+   "roman": "hi-bōng",
+   "source": "seed"
+  },
+  {
+   "text": "年",
+   "roman": "nî",
+   "source": "dialect-words"
+  },
+  {
+   "text": "幸福",
+   "roman": "hīng-hok",
+   "source": "seed"
+  },
+  {
+   "text": "微笑",
+   "roman": "bî-tshiò",
+   "source": "seed"
+  },
+  {
+   "text": "心",
+   "roman": "sim",
+   "source": "dialect-words"
+  },
+  {
+   "text": "心內",
+   "roman": "sim-lāi",
+   "source": "seed"
+  },
+  {
+   "text": "心肝",
+   "roman": "sim-kuann",
+   "source": "dialect-words"
+  },
+  {
+   "text": "忘記",
+   "roman": "bōng-kì",
+   "source": "seed"
+  },
+  {
+   "text": "快",
+   "roman": "kuài",
+   "source": "dialect-words"
+  },
+  {
+   "text": "快樂",
+   "roman": "kuài-lo̍k",
+   "source": "seed"
+  },
+  {
+   "text": "思念",
+   "roman": "su-liām",
+   "source": "seed"
+  },
+  {
+   "text": "恁",
+   "roman": "lín",
+   "source": "dialect-words"
+  },
+  {
+   "text": "悲傷",
+   "roman": "pi-siong",
+   "source": "seed"
+  },
+  {
+   "text": "情",
+   "roman": "tsîng",
+   "source": "dialect-words"
+  },
+  {
+   "text": "想",
+   "roman": "siūnn",
+   "source": "dialect-words"
+  },
+  {
+   "text": "想你",
+   "roman": "siūnn lí",
+   "source": "dialect-words"
+  },
+  {
+   "text": "愛",
+   "roman": "ài",
+   "source": "dialect-words"
+  },
+  {
+   "text": "愛你",
+   "roman": "ài lí",
+   "source": "dialect-words"
+  },
+  {
+   "text": "感謝",
+   "roman": "kám-siā",
+   "source": "seed"
+  },
+  {
+   "text": "慢",
+   "roman": "bān",
+   "source": "dialect-words"
+  },
+  {
+   "text": "我",
+   "roman": "guá",
+   "source": "dialect-words"
+  },
+  {
+   "text": "我愛你",
+   "roman": "guá ài lí",
+   "source": "dialect-words"
+  },
+  {
+   "text": "手",
+   "roman": "tshiú",
+   "source": "dialect-words"
+  },
+  {
+   "text": "承諾",
+   "roman": "sîng-lo̍k",
+   "source": "seed"
+  },
+  {
+   "text": "按呢",
+   "roman": "án-ne",
+   "source": "dialect-words"
+  },
+  {
+   "text": "按怎",
+   "roman": "án-tsuánn",
+   "source": "dialect-words"
+  },
+  {
+   "text": "掛念",
+   "roman": "kuà-liām",
+   "source": "seed"
+  },
+  {
+   "text": "擁抱",
+   "roman": "ióng-phāu",
+   "source": "seed"
+  },
+  {
+   "text": "攏",
+   "roman": "lóng",
+   "source": "dialect-words"
+  },
+  {
+   "text": "攏袂",
+   "roman": "lóng bē",
+   "source": "dialect-words"
+  },
+  {
+   "text": "故鄉",
+   "roman": "kòo-hiong",
+   "source": "seed"
+  },
+  {
+   "text": "新",
+   "roman": "sin",
+   "source": "dialect-words"
+  },
+  {
+   "text": "日",
+   "roman": "ji̍t",
+   "source": "dialect-words"
+  },
+  {
+   "text": "早",
+   "roman": "tsá",
+   "source": "dialect-words"
+  },
+  {
+   "text": "星",
+   "roman": "tshenn",
+   "source": "dialect-words"
+  },
+  {
+   "text": "星星",
+   "roman": "tshenn-tshenn",
+   "source": "seed"
+  },
+  {
+   "text": "是",
+   "roman": "sī",
+   "source": "dialect-words"
+  },
+  {
+   "text": "時",
+   "roman": "sî",
+   "source": "dialect-words"
+  },
+  {
+   "text": "月",
+   "roman": "gue̍h",
+   "source": "dialect-words"
+  },
+  {
+   "text": "月亮",
+   "roman": "gue̍h-niû",
+   "source": "seed"
+  },
+  {
+   "text": "月娘",
+   "roman": "gue̍h-niû",
+   "source": "dialect-words"
+  },
+  {
+   "text": "有",
+   "roman": "ū",
+   "source": "dialect-words"
+  },
+  {
+   "text": "朋友",
+   "roman": "pîng-iú",
+   "source": "seed"
+  },
+  {
+   "text": "未來",
+   "roman": "bī-lâi",
+   "source": "seed"
+  },
+  {
+   "text": "欲",
+   "roman": "beh",
+   "source": "dialect-words"
+  },
+  {
+   "text": "歌",
+   "roman": "kua",
+   "source": "dialect-words"
+  },
+  {
+   "text": "歡喜",
+   "roman": "huann-hí",
+   "source": "dialect-words"
+  },
+  {
+   "text": "歲月",
+   "roman": "suè-gue̍h",
+   "source": "seed"
+  },
+  {
+   "text": "歹",
+   "roman": "pháinn",
+   "source": "dialect-words"
+  },
+  {
+   "text": "死",
+   "roman": "sí",
+   "source": "dialect-words"
+  },
+  {
+   "text": "毋",
+   "roman": "m̄",
+   "source": "dialect-words"
+  },
+  {
+   "text": "毋知",
+   "roman": "m̄ tsai",
+   "source": "dialect-words"
+  },
+  {
+   "text": "水",
+   "roman": "tsuí",
+   "source": "dialect-words"
+  },
+  {
+   "text": "永恆",
+   "roman": "íng-hîng",
+   "source": "seed"
+  },
+  {
+   "text": "永遠",
+   "roman": "íng-uán",
+   "source": "seed"
+  },
+  {
+   "text": "活",
+   "roman": "ua̍h",
+   "source": "dialect-words"
+  },
+  {
+   "text": "海",
+   "roman": "hái",
+   "source": "dialect-words"
+  },
+  {
+   "text": "淚",
+   "roman": "luī",
+   "source": "dialect-words"
+  },
+  {
+   "text": "溫柔",
+   "roman": "un-jiû",
+   "source": "seed"
+  },
+  {
+   "text": "火",
+   "roman": "hué",
+   "source": "dialect-words"
+  },
+  {
+   "text": "無",
+   "roman": "bô",
+   "source": "dialect-words"
+  },
+  {
+   "text": "無奈",
+   "roman": "bô-nāi",
+   "source": "seed"
+  },
+  {
+   "text": "猶",
+   "roman": "iáu",
+   "source": "dialect-words"
+  },
+  {
+   "text": "珍惜",
+   "roman": "tin-sioh",
+   "source": "seed"
+  },
+  {
+   "text": "現實",
+   "roman": "hiān-si̍t",
+   "source": "seed"
+  },
+  {
+   "text": "生",
+   "roman": "senn",
+   "source": "dialect-words"
+  },
+  {
+   "text": "留下來",
+   "roman": "lâu--lo̍h-lâi",
+   "source": "seed"
+  },
+  {
+   "text": "疼",
+   "roman": "thiànn",
+   "source": "dialect-words"
+  },
+  {
+   "text": "痛",
+   "roman": "thàng",
+   "source": "dialect-words"
+  },
+  {
+   "text": "痛苦",
+   "roman": "thàng-khóo",
+   "source": "seed"
+  },
+  {
+   "text": "白",
+   "roman": "pe̍h",
+   "source": "dialect-words"
+  },
+  {
+   "text": "目",
+   "roman": "ba̍k",
+   "source": "dialect-words"
+  },
+  {
+   "text": "目屎",
+   "roman": "ba̍k-sái",
+   "source": "dialect-words"
+  },
+  {
+   "text": "看",
+   "roman": "khuànn",
+   "source": "dialect-words"
+  },
+  {
+   "text": "真",
+   "roman": "tsin",
+   "source": "dialect-words"
+  },
+  {
+   "text": "眼淚",
+   "roman": "gán-luī",
+   "source": "seed"
+  },
+  {
+   "text": "睏",
+   "roman": "khùn",
+   "source": "dialect-words"
+  },
+  {
+   "text": "瞬間",
+   "roman": "sùn-kan",
+   "source": "seed"
+  },
+  {
+   "text": "知",
+   "roman": "tsai",
+   "source": "dialect-words"
+  },
+  {
+   "text": "短",
+   "roman": "té",
+   "source": "dialect-words"
+  },
+  {
+   "text": "笑",
+   "roman": "tshiò",
+   "source": "dialect-words"
+  },
+  {
+   "text": "等待",
+   "roman": "tán-thāi",
+   "source": "seed"
+  },
+  {
+   "text": "紅",
+   "roman": "âng",
+   "source": "dialect-words"
+  },
+  {
+   "text": "細",
+   "roman": "sè",
+   "source": "dialect-words"
+  },
+  {
+   "text": "緣",
+   "roman": "iân",
+   "source": "dialect-words"
+  },
+  {
+   "text": "緣分",
+   "roman": "iân-hūn",
+   "source": "seed"
+  },
+  {
+   "text": "聲",
+   "roman": "siann",
+   "source": "dialect-words"
+  },
+  {
+   "text": "聽",
+   "roman": "thiann",
+   "source": "dialect-words"
+  },
+  {
+   "text": "自己",
+   "roman": "tsū-kí",
+   "source": "seed"
+  },
+  {
+   "text": "自由",
+   "roman": "tsū-iû",
+   "source": "seed"
+  },
+  {
+   "text": "舊",
+   "roman": "kū",
+   "source": "dialect-words"
+  },
+  {
+   "text": "花",
+   "roman": "hue",
+   "source": "dialect-words"
+  },
+  {
+   "text": "茶",
+   "roman": "tê",
+   "source": "dialect-words"
+  },
+  {
+   "text": "落",
+   "roman": "lo̍h",
+   "source": "dialect-words"
+  },
+  {
+   "text": "著",
+   "roman": "tio̍h",
+   "source": "dialect-words"
+  },
+  {
+   "text": "行",
+   "roman": "kiânn",
+   "source": "dialect-words"
+  },
+  {
+   "text": "袂",
+   "roman": "bē",
+   "source": "dialect-words"
+  },
+  {
+   "text": "袂使",
+   "roman": "bē-sái",
+   "source": "dialect-words"
+  },
+  {
+   "text": "記",
+   "roman": "kì",
+   "source": "dialect-words"
+  },
+  {
+   "text": "話",
+   "roman": "uē",
+   "source": "dialect-words"
+  },
+  {
+   "text": "講",
+   "roman": "kóng",
+   "source": "dialect-words"
+  },
+  {
+   "text": "講話",
+   "roman": "kóng-uē",
+   "source": "dialect-words"
+  },
+  {
+   "text": "買",
+   "roman": "bé",
+   "source": "dialect-words"
+  },
+  {
+   "text": "賣",
+   "roman": "bē",
+   "source": "dialect-words"
+  },
+  {
+   "text": "走",
+   "roman": "tsáu",
+   "source": "dialect-words"
+  },
+  {
+   "text": "起",
+   "roman": "khí",
+   "source": "dialect-words"
+  },
+  {
+   "text": "路",
+   "roman": "lōo",
+   "source": "dialect-words"
+  },
+  {
+   "text": "轉去",
+   "roman": "tńg-khì",
+   "source": "dialect-words"
+  },
+  {
+   "text": "近",
+   "roman": "kīn",
+   "source": "dialect-words"
+  },
+  {
+   "text": "遐",
+   "roman": "hia",
+   "source": "dialect-words"
+  },
+  {
+   "text": "遠",
+   "roman": "hn̄g",
+   "source": "dialect-words"
+  },
+  {
+   "text": "遠方",
+   "roman": "hn̄g-hong",
+   "source": "seed"
+  },
+  {
+   "text": "遮",
+   "roman": "tsia",
+   "source": "dialect-words"
+  },
+  {
+   "text": "酒",
+   "roman": "tsiú",
+   "source": "dialect-words"
+  },
+  {
+   "text": "醉",
+   "roman": "tsuì",
+   "source": "dialect-words"
+  },
+  {
+   "text": "醒",
+   "roman": "tshénn",
+   "source": "dialect-words"
+  },
+  {
+   "text": "金",
+   "roman": "kim",
+   "source": "dialect-words"
+  },
+  {
+   "text": "銀",
+   "roman": "gîn",
+   "source": "dialect-words"
+  },
+  {
+   "text": "錢",
+   "roman": "tsînn",
+   "source": "dialect-words"
+  },
+  {
+   "text": "長",
+   "roman": "tn̂g",
+   "source": "dialect-words"
+  },
+  {
+   "text": "門",
+   "roman": "mn̂g",
+   "source": "dialect-words"
+  },
+  {
+   "text": "開",
+   "roman": "khui",
+   "source": "dialect-words"
+  },
+  {
+   "text": "閣",
+   "roman": "koh",
+   "source": "dialect-words"
+  },
+  {
+   "text": "關",
+   "roman": "kuainn",
+   "source": "dialect-words"
+  },
+  {
+   "text": "阮",
+   "roman": "gún",
+   "source": "dialect-words"
+  },
+  {
+   "text": "陪你",
+   "roman": "puê lí",
+   "source": "seed"
+  },
+  {
+   "text": "離開",
+   "roman": "lī-khui",
+   "source": "seed"
+  },
+  {
+   "text": "雨",
+   "roman": "hōo",
+   "source": "dialect-words"
+  },
+  {
+   "text": "青",
+   "roman": "tshenn",
+   "source": "dialect-words"
+  },
+  {
+   "text": "青春",
+   "roman": "tshing-tshun",
+   "source": "seed"
+  },
+  {
+   "text": "頭",
+   "roman": "thâu",
+   "source": "dialect-words"
+  },
+  {
+   "text": "風",
+   "roman": "hong",
+   "source": "dialect-words"
+  },
+  {
+   "text": "風雨",
+   "roman": "hong-hōo",
+   "source": "seed"
+  },
+  {
+   "text": "飛",
+   "roman": "pue",
+   "source": "dialect-words"
+  },
+  {
+   "text": "食",
+   "roman": "tsia̍h",
+   "source": "dialect-words"
+  },
+  {
+   "text": "食飯",
+   "roman": "tsia̍h-pn̄g",
+   "source": "dialect-words"
+  },
+  {
+   "text": "飯",
+   "roman": "pn̄g",
+   "source": "dialect-words"
+  },
+  {
+   "text": "黑",
+   "roman": "oo",
+   "source": "dialect-words"
+  },
+  {
+   "text": "黑暗",
+   "roman": "oo-àm",
+   "source": "seed"
+  }
+ ]
+}
