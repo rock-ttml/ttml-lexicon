@@ -36,7 +36,7 @@ from fetch_sources import LANGS, UA, deaccent, robots_ok, write_log  # noqa: E40
 CAP = 12000            # 单表封顶（与粤语抓包优先口径一致，防工具端过大）
 PER_LANG = 3000        # 每语言每天最多新增
 DAILY_TOTAL = 9000     # 每天合计上限（像粤语一次 9000）
-LANGS_PER_DAY = 3
+LANGS_PER_DAY = 6  # 所有语言自动学习进化：每日6种深扩+12种广度抓包
 CHUNK = 24_000_000     # kaikki 每段 24MB（广度抓包是 4MB）
 STATE = ROOT / "data" / "meta" / "expand-state.json"
 # 拉丁文字为主、注音价值低的语言不占大扩名额（广度抓包仍覆盖）
