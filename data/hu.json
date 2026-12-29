@@ -1,7 +1,7 @@
 {
  "lang": "hu",
  "name": "匈牙利语",
- "count": 100,
+ "count": 1075,
  "entries": [
   {
    "text": "Blanka",
@@ -501,6 +501,4881 @@
   {
    "text": "meg",
    "roman": "meg",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "fa",
+   "roman": "fa",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "abba",
+   "roman": "abba",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ablaut",
+   "roman": "ablaut",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "robot",
+   "roman": "robot",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "de",
+   "roman": "de",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "van",
+   "roman": "van",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "te",
+   "roman": "te",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "GUI",
+   "roman": "gui",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "OS",
+   "roman": "os",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "bit",
+   "roman": "bit",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "be",
+   "roman": "be",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "is",
+   "roman": "is",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "fart",
+   "roman": "fart",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "port",
+   "roman": "port",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "kutya",
+   "roman": "kutya",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "bot",
+   "roman": "bot",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "tao",
+   "roman": "tao",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "RAM",
+   "roman": "ram",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "most",
+   "roman": "most",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "DVD",
+   "roman": "dvd",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "bank",
+   "roman": "bank",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "add",
+   "roman": "add",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "SMS",
+   "roman": "sms",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "SIM",
+   "roman": "sim",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "AIDS",
+   "roman": "aids",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "mi",
+   "roman": "mi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ami",
+   "roman": "ami",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ad",
+   "roman": "ad",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "index",
+   "roman": "index",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "stand",
+   "roman": "stand",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "here",
+   "roman": "here",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "eleven",
+   "roman": "eleven",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "tuba",
+   "roman": "tuba",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "musical",
+   "roman": "musical",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "krill",
+   "roman": "krill",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "latin",
+   "roman": "latin",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "design",
+   "roman": "design",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "humor",
+   "roman": "humor",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "percent",
+   "roman": "percent",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "el",
+   "roman": "el",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "zebra",
+   "roman": "zebra",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "mind",
+   "roman": "mind",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "koala",
+   "roman": "koala",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "jacht",
+   "roman": "jacht",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "boy",
+   "roman": "boy",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "bee",
+   "roman": "bee",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "tan",
+   "roman": "tan",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "lob",
+   "roman": "lob",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "sombrero",
+   "roman": "sombrero",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "civil",
+   "roman": "civil",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "al",
+   "roman": "al",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "bakter",
+   "roman": "bakter",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "bal",
+   "roman": "bal",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "PR",
+   "roman": "pr",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "NB",
+   "roman": "nb",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "sing",
+   "roman": "sing",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "bel",
+   "roman": "bel",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "benzol",
+   "roman": "benzol",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ver",
+   "roman": "ver",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "vers",
+   "roman": "vers",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "vert",
+   "roman": "vert",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "leg",
+   "roman": "leg",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "pizza",
+   "roman": "pizza",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "kara",
+   "roman": "kara",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "haj",
+   "roman": "haj",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "servus",
+   "roman": "servus",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "pata",
+   "roman": "pata",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "torta",
+   "roman": "torta",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "chat",
+   "roman": "chat",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "kamus",
+   "roman": "kamus",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "dia",
+   "roman": "dia",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "satu",
+   "roman": "satu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "dada",
+   "roman": "dada",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "mama",
+   "roman": "mama",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "darmstadtium",
+   "roman": "darmstadtium",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "lead",
+   "roman": "lead",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "szó",
+   "roman": "szo",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "bent",
+   "roman": "bent",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "dug",
+   "roman": "dug",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "fed",
+   "roman": "fed",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "go",
+   "roman": "go",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "hang",
+   "roman": "hang",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "had",
+   "roman": "had",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "hit",
+   "roman": "hit",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "lent",
+   "roman": "lent",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "finn",
+   "roman": "finn",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "bog",
+   "roman": "bog",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ring",
+   "roman": "ring",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "rang",
+   "roman": "rang",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "show",
+   "roman": "show",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "spin",
+   "roman": "spin",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "told",
+   "roman": "told",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "comb",
+   "roman": "comb",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "box",
+   "roman": "box",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "cement",
+   "roman": "cement",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "verik",
+   "roman": "verik",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "vermut",
+   "roman": "vermut",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "rabbit",
+   "roman": "rabbit",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "modem",
+   "roman": "modem",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "house",
+   "roman": "house",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "far",
+   "roman": "far",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "old",
+   "roman": "old",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "fog",
+   "roman": "fog",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "lift",
+   "roman": "lift",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "klub",
+   "roman": "klub",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "katana",
+   "roman": "katana",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "b",
+   "roman": "b",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "stop",
+   "roman": "stop",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "stroke",
+   "roman": "stroke",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "mandarin",
+   "roman": "mandarin",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "workshop",
+   "roman": "workshop",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "anime",
+   "roman": "anime",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "platform",
+   "roman": "platform",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "kin",
+   "roman": "kin",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "henry",
+   "roman": "henry",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "proton",
+   "roman": "proton",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "neutron",
+   "roman": "neutron",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "halma",
+   "roman": "halma",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "franc",
+   "roman": "franc",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "hem",
+   "roman": "hem",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "hun",
+   "roman": "hun",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "kies",
+   "roman": "kies",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "mond",
+   "roman": "mond",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "kernel",
+   "roman": "kernel",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "link",
+   "roman": "link",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "queer",
+   "roman": "queer",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "oh",
+   "roman": "oh",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ah",
+   "roman": "ah",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "aha",
+   "roman": "aha",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ha",
+   "roman": "ha",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ni",
+   "roman": "ni",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "vond",
+   "roman": "vond",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "un",
+   "roman": "un",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "CD",
+   "roman": "cd",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "tank",
+   "roman": "tank",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "obi",
+   "roman": "obi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "juta",
+   "roman": "juta",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "melle",
+   "roman": "melle",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "gamma",
+   "roman": "gamma",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "test",
+   "roman": "test",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "hah",
+   "roman": "hah",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "delta",
+   "roman": "delta",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "idea",
+   "roman": "idea",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "mint",
+   "roman": "mint",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "mer",
+   "roman": "mer",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "tort",
+   "roman": "tort",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "kappa",
+   "roman": "kappa",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "tulipán",
+   "roman": "tulipan",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "lambda",
+   "roman": "lambda",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "dal",
+   "roman": "dal",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "premier",
+   "roman": "premier",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "atom",
+   "roman": "atom",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "decibel",
+   "roman": "decibel",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "milliliter",
+   "roman": "milliliter",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "boron",
+   "roman": "boron",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "neon",
+   "roman": "neon",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "argon",
+   "roman": "argon",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "gallium",
+   "roman": "gallium",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "indium",
+   "roman": "indium",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "xenon",
+   "roman": "xenon",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "terbium",
+   "roman": "terbium",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "holmium",
+   "roman": "holmium",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "erbium",
+   "roman": "erbium",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "hafnium",
+   "roman": "hafnium",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "radon",
+   "roman": "radon",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "francium",
+   "roman": "francium",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "einsteinium",
+   "roman": "einsteinium",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "fermium",
+   "roman": "fermium",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "dubnium",
+   "roman": "dubnium",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "bohrium",
+   "roman": "bohrium",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ne",
+   "roman": "ne",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "abbé",
+   "roman": "abbe",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "mobil",
+   "roman": "mobil",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "emu",
+   "roman": "emu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "na",
+   "roman": "na",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ti",
+   "roman": "ti",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "se",
+   "roman": "se",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "meri",
+   "roman": "meri",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "tar",
+   "roman": "tar",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "bolt",
+   "roman": "bolt",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "pint",
+   "roman": "pint",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "la",
+   "roman": "la",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "am",
+   "roman": "am",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "baba",
+   "roman": "baba",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "online",
+   "roman": "online",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "profit",
+   "roman": "profit",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "lever",
+   "roman": "lever",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "labor",
+   "roman": "labor",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "pop",
+   "roman": "pop",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "must",
+   "roman": "must",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "rock",
+   "roman": "rock",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "mini",
+   "roman": "mini",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "multi",
+   "roman": "multi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "vodka",
+   "roman": "vodka",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "net",
+   "roman": "net",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "rádió",
+   "roman": "radio",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "algebra",
+   "roman": "algebra",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "legen",
+   "roman": "legen",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "import",
+   "roman": "import",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "tau",
+   "roman": "tau",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "nem",
+   "roman": "nem",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "fan",
+   "roman": "fan",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "bari",
+   "roman": "bari",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "hamburger",
+   "roman": "hamburger",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "font",
+   "roman": "font",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "kelvin",
+   "roman": "kelvin",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "volt",
+   "roman": "volt",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "watt",
+   "roman": "watt",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "kim",
+   "roman": "kim",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "sí",
+   "roman": "si",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "bont",
+   "roman": "bont",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "spam",
+   "roman": "spam",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "tok",
+   "roman": "tok",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "treff",
+   "roman": "treff",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ser",
+   "roman": "ser",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "arc",
+   "roman": "arc",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "farmer",
+   "roman": "farmer",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "panda",
+   "roman": "panda",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "mit",
+   "roman": "mit",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "cent",
+   "roman": "cent",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "fair",
+   "roman": "fair",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "kaput",
+   "roman": "kaput",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "sort",
+   "roman": "sort",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "té",
+   "roman": "te",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "tea",
+   "roman": "tea",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "major",
+   "roman": "major",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "front",
+   "roman": "front",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "farm",
+   "roman": "farm",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "producer",
+   "roman": "producer",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "propaganda",
+   "roman": "propaganda",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "random",
+   "roman": "random",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "papa",
+   "roman": "papa",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "UV",
+   "roman": "uv",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "zenit",
+   "roman": "zenit",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "est",
+   "roman": "est",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ex",
+   "roman": "ex",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "turf",
+   "roman": "turf",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "less",
+   "roman": "less",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "formula",
+   "roman": "formula",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "vita",
+   "roman": "vita",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "bestia",
+   "roman": "bestia",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "placebo",
+   "roman": "placebo",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "doh",
+   "roman": "doh",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "per",
+   "roman": "per",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ja",
+   "roman": "ja",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "bead",
+   "roman": "bead",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "él",
+   "roman": "el",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "fuga",
+   "roman": "fuga",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "nos",
+   "roman": "nos",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "verme",
+   "roman": "verme",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "kid",
+   "roman": "kid",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "eunuch",
+   "roman": "eunuch",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "tor",
+   "roman": "tor",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ken",
+   "roman": "ken",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "bon",
+   "roman": "bon",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "mos",
+   "roman": "mos",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "tik",
+   "roman": "tik",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "mik",
+   "roman": "mik",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "lik",
+   "roman": "lik",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "elver",
+   "roman": "elver",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "heg",
+   "roman": "heg",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "som",
+   "roman": "som",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "soul",
+   "roman": "soul",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "alma",
+   "roman": "alma",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "mongol",
+   "roman": "mongol",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "adieu",
+   "roman": "adieu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "más",
+   "roman": "mas",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "tripod",
+   "roman": "tripod",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "neve",
+   "roman": "neve",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "pestis",
+   "roman": "pestis",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "né",
+   "roman": "ne",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "fuss",
+   "roman": "fuss",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "agility",
+   "roman": "agility",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "akin",
+   "roman": "akin",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "alibi",
+   "roman": "alibi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "chip",
+   "roman": "chip",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "blog",
+   "roman": "blog",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "amid",
+   "roman": "amid",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "influenza",
+   "roman": "influenza",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "apa",
+   "roman": "apa",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "tali",
+   "roman": "tali",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "bab",
+   "roman": "bab",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ingat",
+   "roman": "ingat",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "film",
+   "roman": "film",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "kaki",
+   "roman": "kaki",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ovi",
+   "roman": "ovi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "hobbit",
+   "roman": "hobbit",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "bantu",
+   "roman": "bantu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "CCD",
+   "roman": "ccd",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "VHS",
+   "roman": "vhs",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "WC",
+   "roman": "wc",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "baseball",
+   "roman": "baseball",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "hotel",
+   "roman": "hotel",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "kamu",
+   "roman": "kamu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "bob",
+   "roman": "bob",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "jég",
+   "roman": "jeg",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "egy",
+   "roman": "egy",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "három",
+   "roman": "harom",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "négy",
+   "roman": "negy",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "hat",
+   "roman": "hat",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "hét",
+   "roman": "het",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "nyolc",
+   "roman": "nyolc",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "kilenc",
+   "roman": "kilenc",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "tíz",
+   "roman": "tiz",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "péntek",
+   "roman": "pentek",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "macska",
+   "roman": "macska",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "kép",
+   "roman": "kep",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "labda",
+   "roman": "labda",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ló",
+   "roman": "lo",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "fiú",
+   "roman": "fiu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "elefánt",
+   "roman": "elefant",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "férfi",
+   "roman": "ferfi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "öl",
+   "roman": "ol",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "öt",
+   "roman": "ot",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "vipera",
+   "roman": "vipera",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "-é",
+   "roman": "-e",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "LSD",
+   "roman": "lsd",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "lord",
+   "roman": "lord",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "liter",
+   "roman": "liter",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "duda",
+   "roman": "duda",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "puzzle",
+   "roman": "puzzle",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "pap",
+   "roman": "pap",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "cowboy",
+   "roman": "cowboy",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "whisky",
+   "roman": "whisky",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "deka",
+   "roman": "deka",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "und",
+   "roman": "und",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "sebe",
+   "roman": "sebe",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "terve",
+   "roman": "terve",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "program",
+   "roman": "program",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "email",
+   "roman": "email",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "lök",
+   "roman": "lok",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "luk",
+   "roman": "luk",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "pohár",
+   "roman": "pohar",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "cár",
+   "roman": "car",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "veri",
+   "roman": "veri",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "kenguru",
+   "roman": "kenguru",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "novella",
+   "roman": "novella",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ír",
+   "roman": "ir",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "protein",
+   "roman": "protein",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "nélkül",
+   "roman": "nelkul",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "eszik",
+   "roman": "eszik",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "kurva",
+   "roman": "kurva",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "filter",
+   "roman": "filter",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "glissando",
+   "roman": "glissando",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "mart",
+   "roman": "mart",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "manus",
+   "roman": "manus",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "fix",
+   "roman": "fix",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "junior",
+   "roman": "junior",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "pogrom",
+   "roman": "pogrom",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "hol",
+   "roman": "hol",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "kit",
+   "roman": "kit",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "album",
+   "roman": "album",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "lista",
+   "roman": "lista",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "has",
+   "roman": "has",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "luka",
+   "roman": "luka",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "por",
+   "roman": "por",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "para",
+   "roman": "para",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "geometria",
+   "roman": "geometria",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "tömeg",
+   "roman": "tomeg",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "cél",
+   "roman": "cel",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ellen",
+   "roman": "ellen",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "web",
+   "roman": "web",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "verve",
+   "roman": "verve",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "frank",
+   "roman": "frank",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "nej",
+   "roman": "nej",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "fény",
+   "roman": "feny",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ahogy",
+   "roman": "ahogy",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "fax",
+   "roman": "fax",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "aba",
+   "roman": "aba",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ess",
+   "roman": "ess",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "les",
+   "roman": "les",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "porta",
+   "roman": "porta",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "byte",
+   "roman": "byte",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "pardon",
+   "roman": "pardon",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "anno",
+   "roman": "anno",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "lettre",
+   "roman": "lettre",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "le",
+   "roman": "le",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "kot",
+   "roman": "kot",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "monitor",
+   "roman": "monitor",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "komputer",
+   "roman": "komputer",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "telefon",
+   "roman": "telefon",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "mar",
+   "roman": "mar",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "kula",
+   "roman": "kula",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "tata",
+   "roman": "tata",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "história",
+   "roman": "historia",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "odor",
+   "roman": "odor",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "pad",
+   "roman": "pad",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "pang",
+   "roman": "pang",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "park",
+   "roman": "park",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "pert",
+   "roman": "pert",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "petty",
+   "roman": "petty",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "taxi",
+   "roman": "taxi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ma",
+   "roman": "ma",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "part",
+   "roman": "part",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "benzin",
+   "roman": "benzin",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "meny",
+   "roman": "meny",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "golf",
+   "roman": "golf",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "mese",
+   "roman": "mese",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "mag",
+   "roman": "mag",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "kamera",
+   "roman": "kamera",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ett",
+   "roman": "ett",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "logika",
+   "roman": "logika",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "kobra",
+   "roman": "kobra",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "kupec",
+   "roman": "kupec",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "politika",
+   "roman": "politika",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "cica",
+   "roman": "cica",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "cicka",
+   "roman": "cicka",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "noha",
+   "roman": "noha",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "rest",
+   "roman": "rest",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "máj",
+   "roman": "maj",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "matematika",
+   "roman": "matematika",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "haja",
+   "roman": "haja",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "mink",
+   "roman": "mink",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "fen",
+   "roman": "fen",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "gallon",
+   "roman": "gallon",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "paca",
+   "roman": "paca",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "buldog",
+   "roman": "buldog",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "modern",
+   "roman": "modern",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "verse",
+   "roman": "verse",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "az",
+   "roman": "az",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "jak",
+   "roman": "jak",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "aperitif",
+   "roman": "aperitif",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ok",
+   "roman": "ok",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "tag",
+   "roman": "tag",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "porc",
+   "roman": "porc",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "vend",
+   "roman": "vend",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "barik",
+   "roman": "barik",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "blogger",
+   "roman": "blogger",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "pere",
+   "roman": "pere",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "terror",
+   "roman": "terror",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "szem",
+   "roman": "szem",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "meteor",
+   "roman": "meteor",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "falt",
+   "roman": "falt",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "eff",
+   "roman": "eff",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "strand",
+   "roman": "strand",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "col",
+   "roman": "col",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "eke",
+   "roman": "eke",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "haver",
+   "roman": "haver",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "toll",
+   "roman": "toll",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "vet",
+   "roman": "vet",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "rap",
+   "roman": "rap",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "bever",
+   "roman": "bever",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "pala",
+   "roman": "pala",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "reg",
+   "roman": "reg",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "rumba",
+   "roman": "rumba",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "hacker",
+   "roman": "hacker",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "limit",
+   "roman": "limit",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ion",
+   "roman": "ion",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "primer",
+   "roman": "primer",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "guru",
+   "roman": "guru",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "marketing",
+   "roman": "marketing",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "vad",
+   "roman": "vad",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "export",
+   "roman": "export",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "hall",
+   "roman": "hall",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "opera",
+   "roman": "opera",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "sport",
+   "roman": "sport",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "panel",
+   "roman": "panel",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "bor",
+   "roman": "bor",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "poligon",
+   "roman": "poligon",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "alga",
+   "roman": "alga",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "anion",
+   "roman": "anion",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "axon",
+   "roman": "axon",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "befog",
+   "roman": "befog",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "duma",
+   "roman": "duma",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "elegy",
+   "roman": "elegy",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ell",
+   "roman": "ell",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ere",
+   "roman": "ere",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "fjord",
+   "roman": "fjord",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "foss",
+   "roman": "foss",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "gall",
+   "roman": "gall",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "haiku",
+   "roman": "haiku",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "holt",
+   "roman": "holt",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "kapok",
+   "roman": "kapok",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "lemma",
+   "roman": "lemma",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "lop",
+   "roman": "lop",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "magma",
+   "roman": "magma",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "mire",
+   "roman": "mire",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "moll",
+   "roman": "moll",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "muff",
+   "roman": "muff",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ocelot",
+   "roman": "ocelot",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "penna",
+   "roman": "penna",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "raj",
+   "roman": "raj",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "rut",
+   "roman": "rut",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "sima",
+   "roman": "sima",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "sora",
+   "roman": "sora",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "tat",
+   "roman": "tat",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "tercel",
+   "roman": "tercel",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "volta",
+   "roman": "volta",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "extra",
+   "roman": "extra",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "fend",
+   "roman": "fend",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "fest",
+   "roman": "fest",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "gang",
+   "roman": "gang",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "lap",
+   "roman": "lap",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "lest",
+   "roman": "lest",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "mess",
+   "roman": "mess",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "rag",
+   "roman": "rag",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "rend",
+   "roman": "rend",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "slag",
+   "roman": "slag",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "tart",
+   "roman": "tart",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "trend",
+   "roman": "trend",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "troll",
+   "roman": "troll",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "vassal",
+   "roman": "vassal",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "mai",
+   "roman": "mai",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "maki",
+   "roman": "maki",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "sci-fi",
+   "roman": "sci-fi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "piccolo",
+   "roman": "piccolo",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "blues",
+   "roman": "blues",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "diagram",
+   "roman": "diagram",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "vau",
+   "roman": "vau",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "partner",
+   "roman": "partner",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "eh",
+   "roman": "eh",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "borra",
+   "roman": "borra",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ege",
+   "roman": "ege",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "borsa",
+   "roman": "borsa",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "mente",
+   "roman": "mente",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "kuka",
+   "roman": "kuka",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ketchup",
+   "roman": "ketchup",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "preceptor",
+   "roman": "preceptor",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ki",
+   "roman": "ki",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "fel",
+   "roman": "fel",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "oda",
+   "roman": "oda",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ide",
+   "roman": "ide",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "vissza",
+   "roman": "vissza",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "könyv",
+   "roman": "konyv",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ház",
+   "roman": "haz",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "kéz",
+   "roman": "kez",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "táska",
+   "roman": "taska",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "dinnye",
+   "roman": "dinnye",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "lány",
+   "roman": "lany",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "pfuj",
+   "roman": "pfuj",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "közben",
+   "roman": "kozben",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "óta",
+   "roman": "ota",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ez",
+   "roman": "ez",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "utazik",
+   "roman": "utazik",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ró",
+   "roman": "ro",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "igen",
+   "roman": "igen",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "felem",
+   "roman": "felem",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "gorilla",
+   "roman": "gorilla",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "vitamin",
+   "roman": "vitamin",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "fi",
+   "roman": "fi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "száz",
+   "roman": "szaz",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "húsz",
+   "roman": "husz",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "mise",
+   "roman": "mise",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "rabbi",
+   "roman": "rabbi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "paradox",
+   "roman": "paradox",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "tehén",
+   "roman": "tehen",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "argó",
+   "roman": "argo",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "bá",
+   "roman": "ba",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "bácsi",
+   "roman": "bacsi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "öleb",
+   "roman": "oleb",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "eb",
+   "roman": "eb",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "rum",
+   "roman": "rum",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "motor",
+   "roman": "motor",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "sut",
+   "roman": "sut",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "gondola",
+   "roman": "gondola",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "aroma",
+   "roman": "aroma",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "fehér",
+   "roman": "feher",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "aput",
+   "roman": "aput",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "sóska",
+   "roman": "soska",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "moss",
+   "roman": "moss",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ubi",
+   "roman": "ubi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "burka",
+   "roman": "burka",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "horror",
+   "roman": "horror",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "fara",
+   "roman": "fara",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "regiment",
+   "roman": "regiment",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "tavasz",
+   "roman": "tavasz",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "parabola",
+   "roman": "parabola",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "köszön",
+   "roman": "koszon",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "hal",
+   "roman": "hal",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ital",
+   "roman": "ital",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "tud",
+   "roman": "tud",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "villa",
+   "roman": "villa",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "év",
+   "roman": "ev",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "lesz",
+   "roman": "lesz",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "szív",
+   "roman": "sziv",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "jó",
+   "roman": "jo",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "kíván",
+   "roman": "kivan",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "só",
+   "roman": "so",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "bors",
+   "roman": "bors",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "western",
+   "roman": "western",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "modulus",
+   "roman": "modulus",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "halt",
+   "roman": "halt",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "madár",
+   "roman": "madar",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "este",
+   "roman": "este",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "olvas",
+   "roman": "olvas",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "város",
+   "roman": "varos",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "öröm",
+   "roman": "orom",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "mikor",
+   "roman": "mikor",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "maga",
+   "roman": "maga",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "fond",
+   "roman": "fond",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "kelet",
+   "roman": "kelet",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "pixel",
+   "roman": "pixel",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "megapixel",
+   "roman": "megapixel",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "pagoda",
+   "roman": "pagoda",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "paprika",
+   "roman": "paprika",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "admin",
+   "roman": "admin",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "retina",
+   "roman": "retina",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "banda",
+   "roman": "banda",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "von",
+   "roman": "von",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "hmm",
+   "roman": "hmm",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "aura",
+   "roman": "aura",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "diploma",
+   "roman": "diploma",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "dogma",
+   "roman": "dogma",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "paranoia",
+   "roman": "paranoia",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "karma",
+   "roman": "karma",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "tokaji",
+   "roman": "tokaji",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "veranda",
+   "roman": "veranda",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "puma",
+   "roman": "puma",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "kink",
+   "roman": "kink",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "baci",
+   "roman": "baci",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "orca",
+   "roman": "orca",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "antikva",
+   "roman": "antikva",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "-e",
+   "roman": "-e",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "baki",
+   "roman": "baki",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "bani",
+   "roman": "bani",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "jackpot",
+   "roman": "jackpot",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "pont",
+   "roman": "pont",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "mid",
+   "roman": "mid",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "tv",
+   "roman": "tv",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "podcast",
+   "roman": "podcast",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "taps",
+   "roman": "taps",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "alt",
+   "roman": "alt",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "utca",
+   "roman": "utca",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "mufti",
+   "roman": "mufti",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "forma",
+   "roman": "forma",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "dinnyék",
+   "roman": "dinnyek",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "tré",
+   "roman": "tre",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "hej",
+   "roman": "hej",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "hint",
+   "roman": "hint",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "minaret",
+   "roman": "minaret",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "min",
+   "roman": "min",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "deciliter",
+   "roman": "deciliter",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "hull",
+   "roman": "hull",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "energia",
+   "roman": "energia",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "taut",
+   "roman": "taut",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "jog",
+   "roman": "jog",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "tabu",
+   "roman": "tabu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "olasz",
+   "roman": "olasz",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "revolver",
+   "roman": "revolver",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "quad",
+   "roman": "quad",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ember",
+   "roman": "ember",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "BMW",
+   "roman": "bmw",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "artéria",
+   "roman": "arteria",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "adat",
+   "roman": "adat",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "err",
+   "roman": "err",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "fut",
+   "roman": "fut",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "tá",
+   "roman": "ta",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ól",
+   "roman": "ol",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "cé",
+   "roman": "ce",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "essen",
+   "roman": "essen",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "basa",
+   "roman": "basa",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ronda",
+   "roman": "ronda",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "altra",
+   "roman": "altra",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "DNS",
+   "roman": "dns",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "verda",
+   "roman": "verda",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "aj",
+   "roman": "aj",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ui",
+   "roman": "ui",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "savait",
+   "roman": "savait",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "reform",
+   "roman": "reform",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "smaragd",
+   "roman": "smaragd",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "mór",
+   "roman": "mor",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "bige",
+   "roman": "bige",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "rektor",
+   "roman": "rektor",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "taekwondo",
+   "roman": "taekwondo",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "bárka",
+   "roman": "barka",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "szombat",
+   "roman": "szombat",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "vasárnap",
+   "roman": "vasarnap",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "kedd",
+   "roman": "kedd",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "szerda",
+   "roman": "szerda",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "csütörtök",
+   "roman": "csutortok",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "január",
+   "roman": "januar",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "február",
+   "roman": "februar",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "március",
+   "roman": "marcius",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "április",
+   "roman": "aprilis",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "május",
+   "roman": "majus",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "június",
+   "roman": "junius",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "augusztus",
+   "roman": "augusztus",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "szeptember",
+   "roman": "szeptember",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "október",
+   "roman": "oktober",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "július",
+   "roman": "julius",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "harminc",
+   "roman": "harminc",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "negyven",
+   "roman": "negyven",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ötven",
+   "roman": "otven",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "hetven",
+   "roman": "hetven",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "nyolcvan",
+   "roman": "nyolcvan",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "kilencven",
+   "roman": "kilencven",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ezer",
+   "roman": "ezer",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "millió",
+   "roman": "millio",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "milliárd",
+   "roman": "milliard",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "lek",
+   "roman": "lek",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "bán",
+   "roman": "ban",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "nulla",
+   "roman": "nulla",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "nulladik",
+   "roman": "nulladik",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "anarchia",
+   "roman": "anarchia",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "tiara",
+   "roman": "tiara",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "civilt",
+   "roman": "civilt",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "bora",
+   "roman": "bora",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "lengyel",
+   "roman": "lengyel",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "cseh",
+   "roman": "cseh",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "angol",
+   "roman": "angol",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "dac",
+   "roman": "dac",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "koffer",
+   "roman": "koffer",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "versed",
+   "roman": "versed",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "észt",
+   "roman": "eszt",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "angina",
+   "roman": "angina",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "dán",
+   "roman": "dan",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "görög",
+   "roman": "gorog",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "var",
+   "roman": "var",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "kálium",
+   "roman": "kalium",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "zombi",
+   "roman": "zombi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "urna",
+   "roman": "urna",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ultimátum",
+   "roman": "ultimatum",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "profil",
+   "roman": "profil",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "argón",
+   "roman": "argon",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "centrum",
+   "roman": "centrum",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "definíción",
+   "roman": "definicion",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "elles",
+   "roman": "elles",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "dóm",
+   "roman": "dom",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "vas",
+   "roman": "vas",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "galaxis",
+   "roman": "galaxis",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "csillagrendszer",
+   "roman": "csillagrendszer",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "csillag",
+   "roman": "csillag",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "hullócsillag",
+   "roman": "hullocsillag",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "baka",
+   "roman": "baka",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "kova",
+   "roman": "kova",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "script",
+   "roman": "script",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ama",
+   "roman": "ama",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "patent",
+   "roman": "patent",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "vive",
+   "roman": "vive",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "kan",
+   "roman": "kan",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "meta",
+   "roman": "meta",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "én",
+   "roman": "en",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "foton",
+   "roman": "foton",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "szózat",
+   "roman": "szozat",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "alfa",
+   "roman": "alfa",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "sem",
+   "roman": "sem",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "enn",
+   "roman": "enn",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "vart",
+   "roman": "vart",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "jaja",
+   "roman": "jaja",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "mani",
+   "roman": "mani",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "tol",
+   "roman": "tol",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "testes",
+   "roman": "testes",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "tied",
+   "roman": "tied",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "konvex",
+   "roman": "konvex",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "vont",
+   "roman": "vont",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "bula",
+   "roman": "bula",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "gór",
+   "roman": "gor",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "bát",
+   "roman": "bat",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "pandit",
+   "roman": "pandit",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "konvoj",
+   "roman": "konvoj",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "lovat",
+   "roman": "lovat",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "anya",
+   "roman": "anya",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "chips",
+   "roman": "chips",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "vitt",
+   "roman": "vitt",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "szótár",
+   "roman": "szotar",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "homoszexuális",
+   "roman": "homoszexualis",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "tanga",
+   "roman": "tanga",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "fess",
+   "roman": "fess",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "appal",
+   "roman": "appal",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "úr",
+   "roman": "ur",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "a",
+   "roman": "a",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "hindi",
+   "roman": "hindi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "hindu",
+   "roman": "hindu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "eres",
+   "roman": "eres",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "humbug",
+   "roman": "humbug",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "buddha",
+   "roman": "buddha",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "tigris",
+   "roman": "tigris",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "mogul",
+   "roman": "mogul",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "PhD",
+   "roman": "phd",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "venne",
+   "roman": "venne",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ebbe",
+   "roman": "ebbe",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "brit",
+   "roman": "brit",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "vagon",
+   "roman": "vagon",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "int",
+   "roman": "int",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "lump",
+   "roman": "lump",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "hu",
+   "roman": "hu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "flex",
+   "roman": "flex",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "malter",
+   "roman": "malter",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "dong",
+   "roman": "dong",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "röntgen",
+   "roman": "rontgen",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "parlament",
+   "roman": "parlament",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "app",
+   "roman": "app",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "isi",
+   "roman": "isi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ura",
+   "roman": "ura",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "adj",
+   "roman": "adj",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "koma",
+   "roman": "koma",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "vala",
+   "roman": "vala",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "vasa",
+   "roman": "vasa",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ara",
+   "roman": "ara",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "növény",
+   "roman": "noveny",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "orr",
+   "roman": "orr",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "tilt",
+   "roman": "tilt",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "sorsa",
+   "roman": "sorsa",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ég",
+   "roman": "eg",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "sah",
+   "roman": "sah",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "lepra",
+   "roman": "lepra",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "enne",
+   "roman": "enne",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "cet",
+   "roman": "cet",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "lesen",
+   "roman": "lesen",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "sok",
+   "roman": "sok",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "kokain",
+   "roman": "kokain",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "korrupt",
+   "roman": "korrupt",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "sitt",
+   "roman": "sitt",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "elv",
+   "roman": "elv",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "jen",
+   "roman": "jen",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "lamella",
+   "roman": "lamella",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "terme",
+   "roman": "terme",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "roller",
+   "roman": "roller",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "kivi",
+   "roman": "kivi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "tant",
+   "roman": "tant",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ont",
+   "roman": "ont",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "horizont",
+   "roman": "horizont",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "lexikon",
+   "roman": "lexikon",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "hon",
+   "roman": "hon",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "esti",
+   "roman": "esti",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "havi",
+   "roman": "havi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "á",
+   "roman": "a",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "helikopter",
+   "roman": "helikopter",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "akkord",
+   "roman": "akkord",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ár",
+   "roman": "ar",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "banki",
+   "roman": "banki",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "rege",
+   "roman": "rege",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "bók",
+   "roman": "bok",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "resti",
+   "roman": "resti",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "fá",
+   "roman": "fa",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "flaska",
+   "roman": "flaska",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "gramm",
+   "roman": "gramm",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "hús",
+   "roman": "hus",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "kanna",
+   "roman": "kanna",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "kort",
+   "roman": "kort",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "plafon",
+   "roman": "plafon",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "balkon",
+   "roman": "balkon",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "sár",
+   "roman": "sar",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "puff",
+   "roman": "puff",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "hitt",
+   "roman": "hitt",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "rót",
+   "roman": "rot",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "hali",
+   "roman": "hali",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "messen",
+   "roman": "messen",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "vél",
+   "roman": "vel",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "lessen",
+   "roman": "lessen",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "webinar",
+   "roman": "webinar",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "fali",
+   "roman": "fali",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "steampunk",
+   "roman": "steampunk",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "pika",
+   "roman": "pika",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "tinta",
+   "roman": "tinta",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "pasi",
+   "roman": "pasi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "festi",
+   "roman": "festi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "cunami",
+   "roman": "cunami",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "cifra",
+   "roman": "cifra",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "perm",
+   "roman": "perm",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "posta",
+   "roman": "posta",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "parti",
+   "roman": "parti",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "halló",
+   "roman": "hallo",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "albán",
+   "roman": "alban",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "fon",
+   "roman": "fon",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "hatan",
+   "roman": "hatan",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "donga",
+   "roman": "donga",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "hord",
+   "roman": "hord",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "dé",
+   "roman": "de",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "delfin",
+   "roman": "delfin",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "mamut",
+   "roman": "mamut",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "kost",
+   "roman": "kost",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "vb",
+   "roman": "vb",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "mobiltelefon",
+   "roman": "mobiltelefon",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "patak",
+   "roman": "patak",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "kant",
+   "roman": "kant",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "reflex",
+   "roman": "reflex",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "leve",
+   "roman": "leve",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "lese",
+   "roman": "lese",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "vinne",
+   "roman": "vinne",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "sokk",
+   "roman": "sokk",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "tarts",
+   "roman": "tarts",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "lesbe",
+   "roman": "lesbe",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "aula",
+   "roman": "aula",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "lat",
+   "roman": "lat",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "isim",
+   "roman": "isim",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "aki",
+   "roman": "aki",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "unión",
+   "roman": "union",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "recepción",
+   "roman": "recepcion",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "falta",
+   "roman": "falta",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "tolerancia",
+   "roman": "tolerancia",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "liga",
+   "roman": "liga",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "figura",
+   "roman": "figura",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "tendencia",
+   "roman": "tendencia",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "koan",
+   "roman": "koan",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "pipa",
+   "roman": "pipa",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "turista",
+   "roman": "turista",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ima",
+   "roman": "ima",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "teste",
+   "roman": "teste",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "gaz",
+   "roman": "gaz",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "intención",
+   "roman": "intencion",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "linked",
+   "roman": "linked",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "vmi",
+   "roman": "vmi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "vki",
+   "roman": "vki",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "referencia",
+   "roman": "referencia",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ej",
+   "roman": "ej",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "kabala",
+   "roman": "kabala",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "kefir",
+   "roman": "kefir",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "bomba",
+   "roman": "bomba",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "bebé",
+   "roman": "bebe",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "halig",
+   "roman": "halig",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "tropa",
+   "roman": "tropa",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "bidé",
+   "roman": "bide",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ari",
+   "roman": "ari",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "kobold",
+   "roman": "kobold",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "jut",
+   "roman": "jut",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "lignin",
+   "roman": "lignin",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "DK",
+   "roman": "dk",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "mindre",
+   "roman": "mindre",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "inget",
+   "roman": "inget",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ingen",
+   "roman": "ingen",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "saru",
+   "roman": "saru",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "habban",
+   "roman": "habban",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "benn",
+   "roman": "benn",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "dobra",
+   "roman": "dobra",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ovis",
+   "roman": "ovis",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "heraldika",
+   "roman": "heraldika",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "doktor",
+   "roman": "doktor",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "öld",
+   "roman": "old",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "bál",
+   "roman": "bal",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "gumi",
+   "roman": "gumi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "sál",
+   "roman": "sal",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "bak",
+   "roman": "bak",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "kinn",
+   "roman": "kinn",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "karfa",
+   "roman": "karfa",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "tár",
+   "roman": "tar",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "gróf",
+   "roman": "grof",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "mál",
+   "roman": "mal",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "bú",
+   "roman": "bu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "vidra",
+   "roman": "vidra",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "bajra",
+   "roman": "bajra",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "barna",
+   "roman": "barna",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "birka",
+   "roman": "birka",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "hala",
+   "roman": "hala",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "deltoid",
+   "roman": "deltoid",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "rí",
+   "roman": "ri",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "sas",
+   "roman": "sas",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "sokak",
+   "roman": "sokak",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "sark",
+   "roman": "sark",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "baja",
+   "roman": "baja",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "balti",
+   "roman": "balti",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "nacija",
+   "roman": "nacija",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "fluor",
+   "roman": "fluor",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "rom",
+   "roman": "rom",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "pazar",
+   "roman": "pazar",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "licence",
+   "roman": "licence",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "modor",
+   "roman": "modor",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "harmonika",
+   "roman": "harmonika",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "pingvin",
+   "roman": "pingvin",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "rendre",
+   "roman": "rendre",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "okra",
+   "roman": "okra",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "kusza",
+   "roman": "kusza",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "tested",
+   "roman": "tested",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "halva",
+   "roman": "halva",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ómega",
+   "roman": "omega",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "mousse",
+   "roman": "mousse",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "laptop",
+   "roman": "laptop",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "magyar",
+   "roman": "magyar",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "cirkon",
+   "roman": "cirkon",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "dara",
+   "roman": "dara",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "fark",
+   "roman": "fark",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "farba",
+   "roman": "farba",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "mozaik",
+   "roman": "mozaik",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "kong",
+   "roman": "kong",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "pete",
+   "roman": "pete",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "süss",
+   "roman": "suss",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "lepel",
+   "roman": "lepel",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "nemen",
+   "roman": "nemen",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "kast",
+   "roman": "kast",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "vak",
+   "roman": "vak",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "biblia",
+   "roman": "biblia",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "szia",
+   "roman": "szia",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ibrik",
+   "roman": "ibrik",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "kibe",
+   "roman": "kibe",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "melléknév",
+   "roman": "melleknev",
    "source": "wiktionary-kaikki-cc-by-sa"
   }
  ]
