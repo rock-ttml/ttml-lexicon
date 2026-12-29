@@ -2,7 +2,7 @@
 
 更新：2026-12-29 · [← 返回 README](README.md) · [最新抓包日志](logs/fetch/latest.md) · [Actions](https://github.com/rock-ttml/ttml-lexicon/actions/workflows/sync.yml)
 
-- 词表：47 种语言 · 94,169 条
+- 词表：58 种语言 · 111,583 条
 - 单字表：63 种语言 · 79,411 字
 - 覆盖：46/46 种注音语言，缺口 0 种（无）
 - 词表/单字表冲突：829 处（以词表为准，逐步核对）
@@ -39,15 +39,27 @@
 | 纳瓦霍语 | `nv` | 1,531 | [data/nv.json](data/nv.json) |
 | 阿拉伯语 | `ar` | 1,500 | [data/ar.json](data/ar.json) |
 | 保加利亚语 | `bg` | 1,500 | [data/bg.json](data/bg.json) |
+| 捷克语 | `cs` | 1,500 | [data/cs.json](data/cs.json) |
+| 丹麦语 | `da` | 1,500 | [data/da.json](data/da.json) |
+| 德语 | `de` | 1,500 | [data/de.json](data/de.json) |
+| 英语 | `en` | 1,500 | [data/en.json](data/en.json) |
+| 西班牙语 | `es` | 1,500 | [data/es.json](data/es.json) |
+| 波斯语 | `fa` | 1,500 | [data/fa.json](data/fa.json) |
+| 芬兰语 | `fi` | 1,500 | [data/fi.json](data/fi.json) |
+| 法语 | `fr` | 1,500 | [data/fr.json](data/fr.json) |
+| 匈牙利语 | `hu` | 1,500 | [data/hu.json](data/hu.json) |
 | 意大利语 | `it` | 1,500 | [data/it.json](data/it.json) |
+| 马拉地语 | `mr` | 1,500 | [data/mr.json](data/mr.json) |
+| 马来语 | `ms` | 1,500 | [data/ms.json](data/ms.json) |
 | 荷兰语 | `nl` | 1,500 | [data/nl.json](data/nl.json) |
+| 波兰语 | `pl` | 1,500 | [data/pl.json](data/pl.json) |
 | 瑞典语 | `sv` | 1,500 | [data/sv.json](data/sv.json) |
 | 毛利语 | `mi` | 1,438 | [data/mi.json](data/mi.json) |
 | 奥吉布瓦语 | `oj` | 1,406 | [data/oj.json](data/oj.json) |
 | 克丘亚语 | `qu` | 1,296 | [data/qu.json](data/qu.json) |
-| 匈牙利语 | `hu` | 1,075 | [data/hu.json](data/hu.json) |
 | 夏威夷语 | `haw` | 1,049 | [data/haw.json](data/haw.json) |
 | 帕皮阿门托语 | `pap` | 980 | [data/pap.json](data/pap.json) |
+| 苗语 | `hmn` | 631 | [data/hmn.json](data/hmn.json) |
 | 斐济语 | `fj` | 412 | [data/fj.json](data/fj.json) |
 | 萨摩亚语 | `sm` | 410 | [data/sm.json](data/sm.json) |
 | 因纽特语 | `iu` | 364 | [data/iu.json](data/iu.json) |
@@ -56,10 +68,7 @@
 | 俾路支语 | `bal` | 150 | [data/bal.json](data/bal.json) |
 | 信德语 | `sd` | 150 | [data/sd.json](data/sd.json) |
 | 土库曼语 | `tk` | 150 | [data/tk.json](data/tk.json) |
-| 苗语 | `hmn` | 142 | [data/hmn.json](data/hmn.json) |
 | 维吾尔语 | `ug` | 113 | [data/ug.json](data/ug.json) |
-
-已建表待积累：英语、西班牙语
 
 ## 单字表
 

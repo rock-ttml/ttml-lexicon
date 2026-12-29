@@ -10,7 +10,7 @@
 <!-- lexicon-auto:start -->
 ## 词库一览
 
-**94,169** 条词表 · **79,411** 字单字表 · 覆盖 **46/46** 种语言 · 更新 2026-12-29
+**111,583** 条词表 · **79,411** 字单字表 · 覆盖 **46/46** 种语言 · 更新 2026-12-29
 
 ### 🆕 最近新增
 
@@ -18,20 +18,20 @@
 
 | 词 | 读音 | 语言 |
 | --- | --- | --- |
-| هل | hal | 阿拉伯语 |
-| حلال | halal | 阿拉伯语 |
-| جهاد | jihad | 阿拉伯语 |
-| حماس | hamas | 阿拉伯语 |
-| فتوى | fatwa | 阿拉伯语 |
-| خليفة | kalifa | 阿拉伯语 |
-| فاس | fas | 阿拉伯语 |
-| ملا | mulla | 阿拉伯语 |
-| شيخ | sayk | 阿拉伯语 |
-| شوكولاتة | sukulata | 阿拉伯语 |
+| os | os | 苗语 |
+| ci | ci | 苗语 |
+| thee | thee | 苗语 |
+| pom | pom | 苗语 |
+| dub | dub | 苗语 |
+| me | me | 苗语 |
+| dua | dua | 苗语 |
+| lem | lem | 苗语 |
+| du | du | 苗语 |
+| pos | pos | 苗语 |
 
 ### ✨ 优化变化
 
-质量评分 174059 条（均分 21.6）· 淘汰低质 0 条 · 冲突择优 0 处 · 词表/单字表冲突 829 处（以词表为准）
+质量评分 191849 条（均分 22.3）· 淘汰低质 0 条 · 冲突择优 0 处 · 词表/单字表冲突 829 处（以词表为准）
 
 <details>
 <summary><b>🌐 各语言条数（63 种，点开看）</b></summary>
@@ -65,41 +65,41 @@
 | [格陵兰语](data/kl.json) | 1,643 | 29 |
 | [阿拉伯语](data/ar.json) | 1,500 | 58 |
 | [纳瓦霍语](data/nv.json) | 1,531 | 26 |
+| [马拉地语](data/mr.json) | 1,500 | 45 |
+| [波斯语](data/fa.json) | 1,500 | 43 |
+| [法语](data/fr.json) | 1,500 | 35 |
+| [西班牙语](data/es.json) | 1,500 | 34 |
+| [匈牙利语](data/hu.json) | 1,500 | 33 |
+| [捷克语](data/cs.json) | 1,500 | 32 |
+| [德语](data/de.json) | 1,500 | 31 |
 | [荷兰语](data/nl.json) | 1,500 | 31 |
 | [瑞典语](data/sv.json) | 1,500 | 31 |
 | [保加利亚语](data/bg.json) | 1,500 | 30 |
+| [芬兰语](data/fi.json) | 1,500 | 30 |
 | [意大利语](data/it.json) | 1,500 | 30 |
+| [波兰语](data/pl.json) | 1,500 | 30 |
+| [丹麦语](data/da.json) | 1,500 | 29 |
+| [英语](data/en.json) | 1,500 | 27 |
+| [马来语](data/ms.json) | 1,500 | 26 |
 | [毛利语](data/mi.json) | 1,438 | 16 |
 | [奥吉布瓦语](data/oj.json) | 1,406 | 23 |
 | [克丘亚语](data/qu.json) | 1,296 | 26 |
-| [匈牙利语](data/hu.json) | 1,075 | 33 |
 | [夏威夷语](data/haw.json) | 1,049 | 19 |
 | [帕皮阿门托语](data/pap.json) | 980 | 36 |
+| [苗语](data/hmn.json) | 631 | 129 |
 | [斐济语](data/fj.json) | 412 | 24 |
 | [萨摩亚语](data/sm.json) | 410 | 17 |
 | [因纽特语](data/iu.json) | 364 | 19 |
 | [古苗语](data/gumiao.json) | 174 | 118 |
-| [苗语](data/hmn.json) | 142 | 129 |
 | [汤加语](data/to.json) | 251 | 18 |
 | [信德语](data/sd.json) | 150 | 48 |
 | [俾路支语](data/bal.json) | 150 | 34 |
 | [土库曼语](data/tk.json) | 150 | 26 |
 | [维吾尔语](data/ug.json) | 113 | 25 |
 | [塞尔维亚语](data/char/sr.json) | 0 | 53 |
-| [马拉地语](data/char/mr.json) | 0 | 45 |
-| [波斯语](data/char/fa.json) | 0 | 43 |
 | [葡萄牙语](data/char/pt.json) | 0 | 36 |
-| [法语](data/char/fr.json) | 0 | 35 |
-| [西班牙语](data/es.json) | 0 | 34 |
-| [捷克语](data/char/cs.json) | 0 | 32 |
-| [德语](data/char/de.json) | 0 | 31 |
 | [土耳其语](data/char/tr.json) | 0 | 31 |
-| [芬兰语](data/char/fi.json) | 0 | 30 |
-| [波兰语](data/char/pl.json) | 0 | 30 |
-| [丹麦语](data/char/da.json) | 0 | 29 |
-| [英语](data/en.json) | 0 | 27 |
 | [罗马尼亚语](data/char/ro.json) | 0 | 27 |
-| [马来语](data/char/ms.json) | 0 | 26 |
 | [他加禄语](data/char/tl.json) | 0 | 26 |
 
 </details>
