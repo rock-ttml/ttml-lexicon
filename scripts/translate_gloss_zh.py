@@ -13,6 +13,7 @@
   绝不拿英文或原文冒充翻译），英文仍存 gloss_en 待下轮重试。
 """
 import argparse, json, re, sys
+from datetime import date
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -68,6 +69,113 @@ def make_translator():
         print(f"argostranslate 不可用，只套缓存: {e}")
         return None
 
+
+# ---- 翻译样式自优化：模板句式 + 风格统一 + 低质复检（每日工作流自动跑）----
+CASE_ZH = {"genitive":"属格","dative":"与格","accusative":"宾格","nominative":"主格",
+ "locative":"方位格","instrumental":"工具格","vocative":"呼格","ablative":"夺格",
+ "inessive":"内格","elative":"出格","illative":"入格","adessive":"外格","allative":"向格",
+ "partitive":"部分格","essive":"样格","translative":"变格","comitative":"伴随格",
+ "abessive":"缺格","ergative":"作格","absolutive":"通格","prepositional":"介词格"}
+NUM_ZH = {"singular":"单数","plural":"复数"}
+TEMPLATES = [
+ (re.compile(r"^(genitive|dative|accusative|nominative|locative|instrumental|vocative|ablative|inessive|elative|illative|adessive|allative|partitive|essive|translative|comitative|abessive|ergative|absolutive|prepositional) (singular|plural) of (.+)$", re.I),
+  lambda m: f"{m.group(3)} 的{CASE_ZH[m.group(1).lower()]}{NUM_ZH[m.group(2).lower()]}形式"),
+ (re.compile(r"^(singular|plural) of (.+)$", re.I),
+  lambda m: f"{m.group(2)} 的{NUM_ZH[m.group(1).lower()]}"),
+ (re.compile(r"^(first|second|third)-person (singular|plural)(?: (present|past|future))?(?: tense)?(?: indicative| subjunctive| imperative)? of (.+)$", re.I),
+  lambda m: f"{m.group(4)} 的{'第一' if m.group(1).lower()=='first' else '第二' if m.group(1).lower()=='second' else '第三'}人称{NUM_ZH[m.group(2).lower()]}形式"),
+ (re.compile(r"^(past|present|future) (tense|participle) of (.+)$", re.I),
+  lambda m: f"{m.group(3)} 的{'过去' if m.group(1).lower()=='past' else '现在' if m.group(1).lower()=='present' else '将来'}{'时' if m.group(2).lower()=='tense' else '分词'}"),
+ (re.compile(r"^(?:da-)?infinitive of (.+)$", re.I), lambda m: f"{m.group(1)} 的不定式"),
+ (re.compile(r"^alternative (form|spelling) of (.+)$", re.I),
+  lambda m: f"{m.group(2)} 的{'异体' if m.group(1).lower()=='form' else '另一种拼写'}"),
+ (re.compile(r"^(diminutive|augmentative) of (.+)$", re.I),
+  lambda m: f"{m.group(2)} 的{'指小形式' if m.group(1).lower()=='diminutive' else '指大形式'}"),
+ (re.compile(r"^(comparative|superlative)(?: form)? of (.+)$", re.I),
+  lambda m: f"{m.group(2)} 的{'比较级' if m.group(1).lower()=='comparative' else '最高级'}"),
+ (re.compile(r"^(feminine|masculine|neuter)(?: form)? of (.+)$", re.I),
+  lambda m: f"{m.group(2)} 的{'阴性' if m.group(1).lower()=='feminine' else '阳性' if m.group(1).lower()=='masculine' else '中性'}形式"),
+ (re.compile(r"^(definite|indefinite)(?: form)? of (.+)$", re.I),
+  lambda m: f"{m.group(2)} 的{'定指' if m.group(1).lower()=='definite' else '不定指'}形式"),
+ (re.compile(r"^(initialism|abbreviation|acronym) of (.+)$", re.I),
+  lambda m: f"{m.group(2)} 的缩写"),
+ (re.compile(r"^a female given name.*$", re.I), lambda m: "女性名字"),
+ (re.compile(r"^a male given name.*$", re.I), lambda m: "男性名字"),
+ (re.compile(r"^a (?:female|male) surname.*$", re.I), lambda m: "姓氏"),
+ (re.compile(r"^a surname.*$", re.I), lambda m: "姓氏"),
+ (re.compile(r"^(?:obsolete|archaic) form of (.+)$", re.I), lambda m: f"{m.group(1)} 的旧形式"),
+ (re.compile(r"^misspelling of (.+)$", re.I), lambda m: f"{m.group(1)} 的误拼"),
+]
+def template_zh(en):
+    en = str(en or "").strip().rstrip(".")
+    for pat, fn in TEMPLATES:
+        m = pat.match(en)
+        if m:
+            return style_zh(fn(m))
+    return ""
+
+def style_zh(zh):
+    """词典式短释义风格统一：标点/分隔符/空白/重复段。"""
+    s = t2s(str(zh or "").strip())
+    s = s.replace(";", "；").replace(",", "，")
+    s = re.sub(r"\s+", " ", s)
+    s = re.sub(r"\s*([；，、：])\s*", r"\1", s)
+    s = s.strip(" 。.；;，,、")
+    # 去重复段（机翻常见：展览、展览、展览）
+    parts = re.split(r"([；、，])", s)
+    seen = set(); out = []
+    for i in range(0, len(parts), 2):
+        seg = parts[i].strip()
+        sep = parts[i+1] if i + 1 < len(parts) else ""
+        if seg and seg not in seen:
+            seen.add(seg); out.append(seg + sep)
+    s = "".join(out).strip("；、，")
+    # 整串重复（沟通沟通 / 组织组织）
+    if len(s) >= 4 and len(s) % 2 == 0 and s[:len(s)//2] == s[len(s)//2:]:
+        s = s[:len(s)//2]
+    return s
+
+def low_quality(zh, en=""):
+    zh = str(zh or "").strip()
+    if not zh or not is_zh(zh):
+        return True
+    if len(zh) > 80:
+        return True
+    latin = len(re.findall(r"[A-Za-z]", zh))
+    if latin > 12 and latin > len(zh) * 0.5:
+        return True
+    if re.search(r"([\u4e00-\u9fff]{2,})\1\1", zh):
+        return True
+    if t2s(zh) != zh:
+        return True
+    return False
+
+def coverage(files):
+    rows = []
+    for p, d in files:
+        es = d.get("entries", [])
+        if not es:
+            continue
+        zh = sum(1 for e in es if is_zh(e.get("gloss")))
+        en = sum(1 for e in es if str(e.get("gloss") or "").strip() and not is_zh(e.get("gloss")))
+        rows.append((d.get("lang"), d.get("name", d.get("lang")), len(es), zh, en, len(es) - zh - en))
+    return rows
+
+def write_log(stats, rows):
+    day = date.today().isoformat()
+    low = sorted(rows, key=lambda r: (r[3] / r[2] if r[2] else 1))[:8]
+    sec = (f"\n## {day} · 翻译进化：新翻 {stats['translated']} · 模板 {stats['templated']} · "
+           f"样式优化 {stats['styled']} · 低质重翻 {stats['retranslated']} · 套用 {stats['applied']}\n\n"
+           f"翻译覆盖最低：{'、'.join(f'{r[1]} {r[3]}/{r[2]}' for r in low)}\n")
+    logdir = ROOT / "logs" / "fetch"
+    logdir.mkdir(parents=True, exist_ok=True)
+    for name in (f"{day}.md", "latest.md"):
+        p = logdir / name
+        if p.exists():
+            txt = p.read_text(encoding="utf-8")
+            if "翻译进化：" not in txt.split("## ")[-1]:
+                p.write_text(txt.rstrip() + "\n" + sec, encoding="utf-8")
+    print(sec.strip())
 
 def collect():
     """返回 (文件列表, 待翻英文去重列表)。"""
@@ -148,24 +256,55 @@ def main():
     a = ap.parse_args()
     cache = load(CACHE, {})
     files, todo = collect()
+    stats = {"translated": 0, "templated": 0, "styled": 0, "retranslated": 0, "applied": 0}
+    # 1) 模板句式优先（覆盖缓存里的机翻版，术语全库一致靠缓存）
+    for g in todo:
+        tz = template_zh(g)
+        if tz and cache.get(g) != tz:
+            cache[g] = tz; stats["templated"] += 1
+    # 2) 缓存样式统一
+    for g, zh in list(cache.items()):
+        if zh:
+            sz = style_zh(zh)
+            if sz != zh:
+                cache[g] = sz; stats["styled"] += 1
     new = [g for g in todo if g not in cache]
     print(f"非中文 gloss 去重 {len(todo)}，缓存已有 {len(todo) - len(new)}，待新翻 {len(new)}")
-    translated = 0
-    if new and not a.cache_only:
-        tr = make_translator()
+    # 3) 增量翻译 + 低质复检重翻（限量防超时）
+    tr = None
+    if not a.cache_only:
+        need = new[:a.limit]
+        lowq = [g for g, zh in cache.items() if g in set(todo) and low_quality(zh, g) and not template_zh(g)]
+        if need or lowq:
+            tr = make_translator()
         if tr is not None:
-            for g in new[:a.limit]:
+            for g in need:
                 try:
-                    zh = t2s(str(tr.translate(g) or "").strip())
+                    zh = style_zh(str(tr.translate(g) or ""))
                 except Exception:
                     zh = ""
                 cache[g] = zh if is_zh(zh) else ""
-                translated += 1
-            save(CACHE, cache)
-            print(f"本轮新翻 {translated}，缓存共 {len(cache)}")
-    changed = apply(files, cache)
+                stats["translated"] += 1
+            for g in lowq[:max(0, a.limit // 3)]:
+                try:
+                    zh = style_zh(str(tr.translate(g) or ""))
+                except Exception:
+                    zh = ""
+                if is_zh(zh) and not low_quality(zh, g):
+                    cache[g] = zh; stats["retranslated"] += 1
+    save(CACHE, cache)
+    print(f"本轮新翻 {stats['translated']} 模板 {stats['templated']} 样式 {stats['styled']} "
+          f"低质重翻 {stats['retranslated']}，缓存共 {len(cache)}")
+    stats["applied"] = apply(files, cache)
     files2, todo2 = collect()
-    print(f"套用改动 {changed} 条；剩余非中文 gloss 去重 {len(todo2)}")
+    rows = coverage(files2)
+    print(f"套用改动 {stats['applied']} 条；剩余非中文 gloss 去重 {len(todo2)}")
+    for r in sorted(rows, key=lambda r: (r[3] / r[2] if r[2] else 1))[:10]:
+        print(f"覆盖低 {r[1]}({r[0]}): 中文 {r[3]}/{r[2]} 英文 {r[4]} 空 {r[5]}")
+    try:
+        write_log(stats, rows)
+    except Exception as e:
+        print(f"进化日志写入跳过: {e}")
     return 0
 
 
