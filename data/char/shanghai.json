@@ -1,7 +1,7 @@
 {
  "lang": "shanghai",
  "name": "上海话（旧表，已并入吴语）",
- "count": 6731,
+ "count": 6732,
  "source": "汉字音典 MCPDict（MIT）；吴语另含小学堂吴语资料库 PDM 补字",
  "entries": [
   {
@@ -40388,6 +40388,12 @@
    "text": "𬮿",
    "roman": [
     "ge"
+   ]
+  },
+  {
+   "text": "倷",
+   "roman": [
+    "na"
    ]
   }
  ]

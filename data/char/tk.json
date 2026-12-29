@@ -1,0 +1,164 @@
+{
+ "lang": "tk",
+ "name": "土库曼语",
+ "count": 26,
+ "source": "词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）",
+ "entries": [
+  {
+   "text": "A",
+   "roman": [
+    "a"
+   ]
+  },
+  {
+   "text": "B",
+   "roman": [
+    "b"
+   ]
+  },
+  {
+   "text": "E",
+   "roman": [
+    "e"
+   ]
+  },
+  {
+   "text": "G",
+   "roman": [
+    "g"
+   ]
+  },
+  {
+   "text": "H",
+   "roman": [
+    "h"
+   ]
+  },
+  {
+   "text": "M",
+   "roman": [
+    "m"
+   ]
+  },
+  {
+   "text": "O",
+   "roman": [
+    "o"
+   ]
+  },
+  {
+   "text": "R",
+   "roman": [
+    "r"
+   ]
+  },
+  {
+   "text": "S",
+   "roman": [
+    "s"
+   ]
+  },
+  {
+   "text": "T",
+   "roman": [
+    "t"
+   ]
+  },
+  {
+   "text": "Y",
+   "roman": [
+    "y"
+   ]
+  },
+  {
+   "text": "d",
+   "roman": [
+    "d"
+   ]
+  },
+  {
+   "text": "i",
+   "roman": [
+    "i"
+   ]
+  },
+  {
+   "text": "j",
+   "roman": [
+    "j"
+   ]
+  },
+  {
+   "text": "k",
+   "roman": [
+    "k"
+   ]
+  },
+  {
+   "text": "l",
+   "roman": [
+    "l"
+   ]
+  },
+  {
+   "text": "n",
+   "roman": [
+    "n"
+   ]
+  },
+  {
+   "text": "p",
+   "roman": [
+    "p"
+   ]
+  },
+  {
+   "text": "u",
+   "roman": [
+    "u"
+   ]
+  },
+  {
+   "text": "w",
+   "roman": [
+    "w"
+   ]
+  },
+  {
+   "text": "z",
+   "roman": [
+    "z"
+   ]
+  },
+  {
+   "text": "Ö",
+   "roman": [
+    "o"
+   ]
+  },
+  {
+   "text": "Ü",
+   "roman": [
+    "u"
+   ]
+  },
+  {
+   "text": "Ý",
+   "roman": [
+    "y"
+   ]
+  },
+  {
+   "text": "ä",
+   "roman": [
+    "a"
+   ]
+  },
+  {
+   "text": "ç",
+   "roman": [
+    "c"
+   ]
+  }
+ ]
+}

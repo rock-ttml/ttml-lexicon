@@ -1,0 +1,326 @@
+{
+ "lang": "sr",
+ "name": "塞尔维亚语",
+ "count": 53,
+ "source": "词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）",
+ "entries": [
+  {
+   "text": "f",
+   "roman": [
+    "f"
+   ]
+  },
+  {
+   "text": "o",
+   "roman": [
+    "o"
+   ]
+  },
+  {
+   "text": "e",
+   "roman": [
+    "e"
+   ]
+  },
+  {
+   "text": "k",
+   "roman": [
+    "k"
+   ]
+  },
+  {
+   "text": "m",
+   "roman": [
+    "m"
+   ]
+  },
+  {
+   "text": "s",
+   "roman": [
+    "s"
+   ]
+  },
+  {
+   "text": "u",
+   "roman": [
+    "u"
+   ]
+  },
+  {
+   "text": "v",
+   "roman": [
+    "v"
+   ]
+  },
+  {
+   "text": "z",
+   "roman": [
+    "z"
+   ]
+  },
+  {
+   "text": "к",
+   "roman": [
+    "k"
+   ]
+  },
+  {
+   "text": "м",
+   "roman": [
+    "m"
+   ]
+  },
+  {
+   "text": "о",
+   "roman": [
+    "o"
+   ]
+  },
+  {
+   "text": "с",
+   "roman": [
+    "s"
+   ]
+  },
+  {
+   "text": "а",
+   "roman": [
+    "a"
+   ]
+  },
+  {
+   "text": "е",
+   "roman": [
+    "e"
+   ]
+  },
+  {
+   "text": "ж",
+   "roman": [
+    "z"
+   ]
+  },
+  {
+   "text": "и",
+   "roman": [
+    "i"
+   ]
+  },
+  {
+   "text": "у",
+   "roman": [
+    "u"
+   ]
+  },
+  {
+   "text": "a",
+   "roman": [
+    "a"
+   ]
+  },
+  {
+   "text": "B",
+   "roman": [
+    "b"
+   ]
+  },
+  {
+   "text": "G",
+   "roman": [
+    "g"
+   ]
+  },
+  {
+   "text": "L",
+   "roman": [
+    "l"
+   ]
+  },
+  {
+   "text": "N",
+   "roman": [
+    "n"
+   ]
+  },
+  {
+   "text": "P",
+   "roman": [
+    "p"
+   ]
+  },
+  {
+   "text": "R",
+   "roman": [
+    "r"
+   ]
+  },
+  {
+   "text": "T",
+   "roman": [
+    "t"
+   ]
+  },
+  {
+   "text": "W",
+   "roman": [
+    "w"
+   ]
+  },
+  {
+   "text": "c",
+   "roman": [
+    "c"
+   ]
+  },
+  {
+   "text": "d",
+   "roman": [
+    "d"
+   ]
+  },
+  {
+   "text": "h",
+   "roman": [
+    "h"
+   ]
+  },
+  {
+   "text": "i",
+   "roman": [
+    "i"
+   ]
+  },
+  {
+   "text": "j",
+   "roman": [
+    "j"
+   ]
+  },
+  {
+   "text": "q",
+   "roman": [
+    "q"
+   ]
+  },
+  {
+   "text": "б",
+   "roman": [
+    "b"
+   ]
+  },
+  {
+   "text": "в",
+   "roman": [
+    "v"
+   ]
+  },
+  {
+   "text": "г",
+   "roman": [
+    "g"
+   ]
+  },
+  {
+   "text": "д",
+   "roman": [
+    "d"
+   ]
+  },
+  {
+   "text": "з",
+   "roman": [
+    "z"
+   ]
+  },
+  {
+   "text": "л",
+   "roman": [
+    "l"
+   ]
+  },
+  {
+   "text": "н",
+   "roman": [
+    "n"
+   ]
+  },
+  {
+   "text": "п",
+   "roman": [
+    "p"
+   ]
+  },
+  {
+   "text": "р",
+   "roman": [
+    "r"
+   ]
+  },
+  {
+   "text": "т",
+   "roman": [
+    "t"
+   ]
+  },
+  {
+   "text": "ф",
+   "roman": [
+    "f"
+   ]
+  },
+  {
+   "text": "х",
+   "roman": [
+    "kh"
+   ]
+  },
+  {
+   "text": "ц",
+   "roman": [
+    "ts"
+   ]
+  },
+  {
+   "text": "ч",
+   "roman": [
+    "ch"
+   ]
+  },
+  {
+   "text": "ш",
+   "roman": [
+    "sh"
+   ]
+  },
+  {
+   "text": "ј",
+   "roman": [
+    "j"
+   ]
+  },
+  {
+   "text": "љ",
+   "roman": [
+    "lj"
+   ]
+  },
+  {
+   "text": "њ",
+   "roman": [
+    "nj"
+   ]
+  },
+  {
+   "text": "ћ",
+   "roman": [
+    "tj"
+   ]
+  },
+  {
+   "text": "џ",
+   "roman": [
+    "dzh"
+   ]
+  }
+ ]
+}

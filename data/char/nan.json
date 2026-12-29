@@ -1,0 +1,848 @@
+{
+ "lang": "nan",
+ "name": "闽南语",
+ "count": 140,
+ "source": "词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）",
+ "entries": [
+  {
+   "text": "人",
+   "roman": [
+    "lâng"
+   ]
+  },
+  {
+   "text": "伊",
+   "roman": [
+    "i"
+   ]
+  },
+  {
+   "text": "佇",
+   "roman": [
+    "tī"
+   ]
+  },
+  {
+   "text": "你",
+   "roman": [
+    "lí"
+   ]
+  },
+  {
+   "text": "佮",
+   "roman": [
+    "kah"
+   ]
+  },
+  {
+   "text": "來",
+   "roman": [
+    "lâi"
+   ]
+  },
+  {
+   "text": "假",
+   "roman": [
+    "ké"
+   ]
+  },
+  {
+   "text": "傷",
+   "roman": [
+    "siong"
+   ]
+  },
+  {
+   "text": "入",
+   "roman": [
+    "ji̍p"
+   ]
+  },
+  {
+   "text": "出",
+   "roman": [
+    "tshut"
+   ]
+  },
+  {
+   "text": "去",
+   "roman": [
+    "khì"
+   ]
+  },
+  {
+   "text": "命",
+   "roman": [
+    "miā"
+   ]
+  },
+  {
+   "text": "哭",
+   "roman": [
+    "khàu"
+   ]
+  },
+  {
+   "text": "坐",
+   "roman": [
+    "tsē"
+   ]
+  },
+  {
+   "text": "夜",
+   "roman": [
+    "iā"
+   ]
+  },
+  {
+   "text": "夢",
+   "roman": [
+    "bāng"
+   ]
+  },
+  {
+   "text": "大",
+   "roman": [
+    "tuā"
+   ]
+  },
+  {
+   "text": "天",
+   "roman": [
+    "thinn"
+   ]
+  },
+  {
+   "text": "好",
+   "roman": [
+    "hó"
+   ]
+  },
+  {
+   "text": "家",
+   "roman": [
+    "ke"
+   ]
+  },
+  {
+   "text": "山",
+   "roman": [
+    "suann"
+   ]
+  },
+  {
+   "text": "年",
+   "roman": [
+    "nî"
+   ]
+  },
+  {
+   "text": "心",
+   "roman": [
+    "sim"
+   ]
+  },
+  {
+   "text": "快",
+   "roman": [
+    "kuài"
+   ]
+  },
+  {
+   "text": "恁",
+   "roman": [
+    "lín"
+   ]
+  },
+  {
+   "text": "情",
+   "roman": [
+    "tsîng"
+   ]
+  },
+  {
+   "text": "想",
+   "roman": [
+    "siūnn"
+   ]
+  },
+  {
+   "text": "愛",
+   "roman": [
+    "ài"
+   ]
+  },
+  {
+   "text": "慢",
+   "roman": [
+    "bān"
+   ]
+  },
+  {
+   "text": "我",
+   "roman": [
+    "guá"
+   ]
+  },
+  {
+   "text": "手",
+   "roman": [
+    "tshiú"
+   ]
+  },
+  {
+   "text": "攏",
+   "roman": [
+    "lóng"
+   ]
+  },
+  {
+   "text": "新",
+   "roman": [
+    "sin"
+   ]
+  },
+  {
+   "text": "日",
+   "roman": [
+    "ji̍t"
+   ]
+  },
+  {
+   "text": "早",
+   "roman": [
+    "tsá"
+   ]
+  },
+  {
+   "text": "星",
+   "roman": [
+    "tshenn"
+   ]
+  },
+  {
+   "text": "是",
+   "roman": [
+    "sī"
+   ]
+  },
+  {
+   "text": "時",
+   "roman": [
+    "sî"
+   ]
+  },
+  {
+   "text": "月",
+   "roman": [
+    "gue̍h"
+   ]
+  },
+  {
+   "text": "有",
+   "roman": [
+    "ū"
+   ]
+  },
+  {
+   "text": "欲",
+   "roman": [
+    "beh"
+   ]
+  },
+  {
+   "text": "歌",
+   "roman": [
+    "kua"
+   ]
+  },
+  {
+   "text": "歹",
+   "roman": [
+    "pháinn"
+   ]
+  },
+  {
+   "text": "死",
+   "roman": [
+    "sí"
+   ]
+  },
+  {
+   "text": "毋",
+   "roman": [
+    "m̄"
+   ]
+  },
+  {
+   "text": "水",
+   "roman": [
+    "tsuí"
+   ]
+  },
+  {
+   "text": "活",
+   "roman": [
+    "ua̍h"
+   ]
+  },
+  {
+   "text": "海",
+   "roman": [
+    "hái"
+   ]
+  },
+  {
+   "text": "淚",
+   "roman": [
+    "luī"
+   ]
+  },
+  {
+   "text": "火",
+   "roman": [
+    "hué"
+   ]
+  },
+  {
+   "text": "無",
+   "roman": [
+    "bô"
+   ]
+  },
+  {
+   "text": "猶",
+   "roman": [
+    "iáu"
+   ]
+  },
+  {
+   "text": "生",
+   "roman": [
+    "senn"
+   ]
+  },
+  {
+   "text": "疼",
+   "roman": [
+    "thiànn"
+   ]
+  },
+  {
+   "text": "痛",
+   "roman": [
+    "thàng"
+   ]
+  },
+  {
+   "text": "白",
+   "roman": [
+    "pe̍h"
+   ]
+  },
+  {
+   "text": "目",
+   "roman": [
+    "ba̍k"
+   ]
+  },
+  {
+   "text": "看",
+   "roman": [
+    "khuànn"
+   ]
+  },
+  {
+   "text": "真",
+   "roman": [
+    "tsin"
+   ]
+  },
+  {
+   "text": "睏",
+   "roman": [
+    "khùn"
+   ]
+  },
+  {
+   "text": "知",
+   "roman": [
+    "tsai"
+   ]
+  },
+  {
+   "text": "短",
+   "roman": [
+    "té"
+   ]
+  },
+  {
+   "text": "笑",
+   "roman": [
+    "tshiò"
+   ]
+  },
+  {
+   "text": "紅",
+   "roman": [
+    "âng"
+   ]
+  },
+  {
+   "text": "細",
+   "roman": [
+    "sè"
+   ]
+  },
+  {
+   "text": "緣",
+   "roman": [
+    "iân"
+   ]
+  },
+  {
+   "text": "聲",
+   "roman": [
+    "siann"
+   ]
+  },
+  {
+   "text": "聽",
+   "roman": [
+    "thiann"
+   ]
+  },
+  {
+   "text": "舊",
+   "roman": [
+    "kū"
+   ]
+  },
+  {
+   "text": "花",
+   "roman": [
+    "hue"
+   ]
+  },
+  {
+   "text": "茶",
+   "roman": [
+    "tê"
+   ]
+  },
+  {
+   "text": "落",
+   "roman": [
+    "lo̍h"
+   ]
+  },
+  {
+   "text": "著",
+   "roman": [
+    "tio̍h"
+   ]
+  },
+  {
+   "text": "行",
+   "roman": [
+    "kiânn"
+   ]
+  },
+  {
+   "text": "袂",
+   "roman": [
+    "bē"
+   ]
+  },
+  {
+   "text": "記",
+   "roman": [
+    "kì"
+   ]
+  },
+  {
+   "text": "話",
+   "roman": [
+    "uē"
+   ]
+  },
+  {
+   "text": "講",
+   "roman": [
+    "kóng"
+   ]
+  },
+  {
+   "text": "買",
+   "roman": [
+    "bé"
+   ]
+  },
+  {
+   "text": "賣",
+   "roman": [
+    "bē"
+   ]
+  },
+  {
+   "text": "走",
+   "roman": [
+    "tsáu"
+   ]
+  },
+  {
+   "text": "起",
+   "roman": [
+    "khí"
+   ]
+  },
+  {
+   "text": "路",
+   "roman": [
+    "lōo"
+   ]
+  },
+  {
+   "text": "近",
+   "roman": [
+    "kīn"
+   ]
+  },
+  {
+   "text": "遐",
+   "roman": [
+    "hia"
+   ]
+  },
+  {
+   "text": "遠",
+   "roman": [
+    "hn̄g"
+   ]
+  },
+  {
+   "text": "遮",
+   "roman": [
+    "tsia"
+   ]
+  },
+  {
+   "text": "酒",
+   "roman": [
+    "tsiú"
+   ]
+  },
+  {
+   "text": "醉",
+   "roman": [
+    "tsuì"
+   ]
+  },
+  {
+   "text": "醒",
+   "roman": [
+    "tshénn"
+   ]
+  },
+  {
+   "text": "金",
+   "roman": [
+    "kim"
+   ]
+  },
+  {
+   "text": "銀",
+   "roman": [
+    "gîn"
+   ]
+  },
+  {
+   "text": "錢",
+   "roman": [
+    "tsînn"
+   ]
+  },
+  {
+   "text": "長",
+   "roman": [
+    "tn̂g"
+   ]
+  },
+  {
+   "text": "門",
+   "roman": [
+    "mn̂g"
+   ]
+  },
+  {
+   "text": "開",
+   "roman": [
+    "khui"
+   ]
+  },
+  {
+   "text": "閣",
+   "roman": [
+    "koh"
+   ]
+  },
+  {
+   "text": "關",
+   "roman": [
+    "kuainn"
+   ]
+  },
+  {
+   "text": "阮",
+   "roman": [
+    "gún"
+   ]
+  },
+  {
+   "text": "雨",
+   "roman": [
+    "hōo"
+   ]
+  },
+  {
+   "text": "青",
+   "roman": [
+    "tshenn"
+   ]
+  },
+  {
+   "text": "頭",
+   "roman": [
+    "thâu"
+   ]
+  },
+  {
+   "text": "風",
+   "roman": [
+    "hong"
+   ]
+  },
+  {
+   "text": "飛",
+   "roman": [
+    "pue"
+   ]
+  },
+  {
+   "text": "食",
+   "roman": [
+    "tsia̍h"
+   ]
+  },
+  {
+   "text": "飯",
+   "roman": [
+    "pn̄g"
+   ]
+  },
+  {
+   "text": "黑",
+   "roman": [
+    "oo"
+   ]
+  },
+  {
+   "text": "è",
+   "roman": [
+    "e"
+   ]
+  },
+  {
+   "text": "a",
+   "roman": [
+    "a"
+   ]
+  },
+  {
+   "text": "á",
+   "roman": [
+    "a"
+   ]
+  },
+  {
+   "text": "é",
+   "roman": [
+    "e"
+   ]
+  },
+  {
+   "text": "ê",
+   "roman": [
+    "e"
+   ]
+  },
+  {
+   "text": "ì",
+   "roman": [
+    "i"
+   ]
+  },
+  {
+   "text": "B",
+   "roman": [
+    "b"
+   ]
+  },
+  {
+   "text": "C",
+   "roman": [
+    "c"
+   ]
+  },
+  {
+   "text": "E",
+   "roman": [
+    "e"
+   ]
+  },
+  {
+   "text": "G",
+   "roman": [
+    "g"
+   ]
+  },
+  {
+   "text": "H",
+   "roman": [
+    "h"
+   ]
+  },
+  {
+   "text": "I",
+   "roman": [
+    "i"
+   ]
+  },
+  {
+   "text": "K",
+   "roman": [
+    "k"
+   ]
+  },
+  {
+   "text": "L",
+   "roman": [
+    "l"
+   ]
+  },
+  {
+   "text": "O",
+   "roman": [
+    "o"
+   ]
+  },
+  {
+   "text": "P",
+   "roman": [
+    "p"
+   ]
+  },
+  {
+   "text": "S",
+   "roman": [
+    "s"
+   ]
+  },
+  {
+   "text": "T",
+   "roman": [
+    "t"
+   ]
+  },
+  {
+   "text": "j",
+   "roman": [
+    "j"
+   ]
+  },
+  {
+   "text": "m",
+   "roman": [
+    "m"
+   ]
+  },
+  {
+   "text": "n",
+   "roman": [
+    "n"
+   ]
+  },
+  {
+   "text": "r",
+   "roman": [
+    "r"
+   ]
+  },
+  {
+   "text": "u",
+   "roman": [
+    "u"
+   ]
+  },
+  {
+   "text": "À",
+   "roman": [
+    "a"
+   ]
+  },
+  {
+   "text": "Ú",
+   "roman": [
+    "u"
+   ]
+  },
+  {
+   "text": "â",
+   "roman": [
+    "a"
+   ]
+  },
+  {
+   "text": "í",
+   "roman": [
+    "i"
+   ]
+  },
+  {
+   "text": "î",
+   "roman": [
+    "i"
+   ]
+  },
+  {
+   "text": "ò",
+   "roman": [
+    "o"
+   ]
+  },
+  {
+   "text": "ó",
+   "roman": [
+    "o"
+   ]
+  },
+  {
+   "text": "ô",
+   "roman": [
+    "o"
+   ]
+  },
+  {
+   "text": "ù",
+   "roman": [
+    "u"
+   ]
+  },
+  {
+   "text": "û",
+   "roman": [
+    "u"
+   ]
+  }
+ ]
+}

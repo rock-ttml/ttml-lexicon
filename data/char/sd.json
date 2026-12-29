@@ -1,0 +1,296 @@
+{
+ "lang": "sd",
+ "name": "信德语",
+ "count": 48,
+ "source": "词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）",
+ "entries": [
+  {
+   "text": "چ",
+   "roman": [
+    "ce"
+   ]
+  },
+  {
+   "text": "آ",
+   "roman": [
+    "a"
+   ]
+  },
+  {
+   "text": "ئ",
+   "roman": [
+    "y"
+   ]
+  },
+  {
+   "text": "ا",
+   "roman": [
+    "a"
+   ]
+  },
+  {
+   "text": "ب",
+   "roman": [
+    "b"
+   ]
+  },
+  {
+   "text": "ت",
+   "roman": [
+    "t"
+   ]
+  },
+  {
+   "text": "ث",
+   "roman": [
+    "th"
+   ]
+  },
+  {
+   "text": "ج",
+   "roman": [
+    "j"
+   ]
+  },
+  {
+   "text": "ح",
+   "roman": [
+    "h"
+   ]
+  },
+  {
+   "text": "خ",
+   "roman": [
+    "kh"
+   ]
+  },
+  {
+   "text": "د",
+   "roman": [
+    "d"
+   ]
+  },
+  {
+   "text": "ذ",
+   "roman": [
+    "dh"
+   ]
+  },
+  {
+   "text": "ر",
+   "roman": [
+    "r"
+   ]
+  },
+  {
+   "text": "ز",
+   "roman": [
+    "z"
+   ]
+  },
+  {
+   "text": "س",
+   "roman": [
+    "s"
+   ]
+  },
+  {
+   "text": "ش",
+   "roman": [
+    "sh"
+   ]
+  },
+  {
+   "text": "ص",
+   "roman": [
+    "s"
+   ]
+  },
+  {
+   "text": "ض",
+   "roman": [
+    "d"
+   ]
+  },
+  {
+   "text": "ط",
+   "roman": [
+    "t"
+   ]
+  },
+  {
+   "text": "ع",
+   "roman": [
+    "'"
+   ]
+  },
+  {
+   "text": "غ",
+   "roman": [
+    "gh"
+   ]
+  },
+  {
+   "text": "ف",
+   "roman": [
+    "f"
+   ]
+  },
+  {
+   "text": "ق",
+   "roman": [
+    "q"
+   ]
+  },
+  {
+   "text": "ل",
+   "roman": [
+    "l"
+   ]
+  },
+  {
+   "text": "م",
+   "roman": [
+    "m"
+   ]
+  },
+  {
+   "text": "ن",
+   "roman": [
+    "n"
+   ]
+  },
+  {
+   "text": "ه",
+   "roman": [
+    "h"
+   ]
+  },
+  {
+   "text": "و",
+   "roman": [
+    "w"
+   ]
+  },
+  {
+   "text": "ي",
+   "roman": [
+    "y"
+   ]
+  },
+  {
+   "text": "پ",
+   "roman": [
+    "p"
+   ]
+  },
+  {
+   "text": "ک",
+   "roman": [
+    "k"
+   ]
+  },
+  {
+   "text": "گ",
+   "roman": [
+    "g"
+   ]
+  },
+  {
+   "text": "ی",
+   "roman": [
+    "y"
+   ]
+  },
+  {
+   "text": "आ",
+   "roman": [
+    "aa"
+   ]
+  },
+  {
+   "text": "क",
+   "roman": [
+    "ka"
+   ]
+  },
+  {
+   "text": "ग",
+   "roman": [
+    "ga"
+   ]
+  },
+  {
+   "text": "ज",
+   "roman": [
+    "ja"
+   ]
+  },
+  {
+   "text": "ण",
+   "roman": [
+    "na"
+   ]
+  },
+  {
+   "text": "द",
+   "roman": [
+    "da"
+   ]
+  },
+  {
+   "text": "न",
+   "roman": [
+    "na"
+   ]
+  },
+  {
+   "text": "प",
+   "roman": [
+    "pa"
+   ]
+  },
+  {
+   "text": "ब",
+   "roman": [
+    "ba"
+   ]
+  },
+  {
+   "text": "म",
+   "roman": [
+    "ma"
+   ]
+  },
+  {
+   "text": "र",
+   "roman": [
+    "ra"
+   ]
+  },
+  {
+   "text": "व",
+   "roman": [
+    "va"
+   ]
+  },
+  {
+   "text": "श",
+   "roman": [
+    "sha"
+   ]
+  },
+  {
+   "text": "स",
+   "roman": [
+    "sa"
+   ]
+  },
+  {
+   "text": "ह",
+   "roman": [
+    "ha"
+   ]
+  }
+ ]
+}

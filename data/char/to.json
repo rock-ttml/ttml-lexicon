@@ -1,0 +1,116 @@
+{
+ "lang": "to",
+ "name": "汤加语",
+ "count": 18,
+ "source": "词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）",
+ "entries": [
+  {
+   "text": "e",
+   "roman": [
+    "e"
+   ]
+  },
+  {
+   "text": "J",
+   "roman": [
+    "j"
+   ]
+  },
+  {
+   "text": "K",
+   "roman": [
+    "k"
+   ]
+  },
+  {
+   "text": "M",
+   "roman": [
+    "m"
+   ]
+  },
+  {
+   "text": "S",
+   "roman": [
+    "s"
+   ]
+  },
+  {
+   "text": "T",
+   "roman": [
+    "t"
+   ]
+  },
+  {
+   "text": "a",
+   "roman": [
+    "a"
+   ]
+  },
+  {
+   "text": "b",
+   "roman": [
+    "b"
+   ]
+  },
+  {
+   "text": "f",
+   "roman": [
+    "f"
+   ]
+  },
+  {
+   "text": "g",
+   "roman": [
+    "g"
+   ]
+  },
+  {
+   "text": "h",
+   "roman": [
+    "h"
+   ]
+  },
+  {
+   "text": "i",
+   "roman": [
+    "i"
+   ]
+  },
+  {
+   "text": "l",
+   "roman": [
+    "l"
+   ]
+  },
+  {
+   "text": "n",
+   "roman": [
+    "n"
+   ]
+  },
+  {
+   "text": "o",
+   "roman": [
+    "o"
+   ]
+  },
+  {
+   "text": "p",
+   "roman": [
+    "p"
+   ]
+  },
+  {
+   "text": "u",
+   "roman": [
+    "u"
+   ]
+  },
+  {
+   "text": "v",
+   "roman": [
+    "v"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,170 @@
+{
+ "lang": "ro",
+ "name": "罗马尼亚语",
+ "count": 27,
+ "source": "词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）",
+ "entries": [
+  {
+   "text": "f",
+   "roman": [
+    "f"
+   ]
+  },
+  {
+   "text": "o",
+   "roman": [
+    "o"
+   ]
+  },
+  {
+   "text": "e",
+   "roman": [
+    "e"
+   ]
+  },
+  {
+   "text": "k",
+   "roman": [
+    "k"
+   ]
+  },
+  {
+   "text": "p",
+   "roman": [
+    "p"
+   ]
+  },
+  {
+   "text": "о",
+   "roman": [
+    "o"
+   ]
+  },
+  {
+   "text": "A",
+   "roman": [
+    "a"
+   ]
+  },
+  {
+   "text": "C",
+   "roman": [
+    "c"
+   ]
+  },
+  {
+   "text": "D",
+   "roman": [
+    "d"
+   ]
+  },
+  {
+   "text": "I",
+   "roman": [
+    "i"
+   ]
+  },
+  {
+   "text": "L",
+   "roman": [
+    "l"
+   ]
+  },
+  {
+   "text": "M",
+   "roman": [
+    "m"
+   ]
+  },
+  {
+   "text": "N",
+   "roman": [
+    "n"
+   ]
+  },
+  {
+   "text": "S",
+   "roman": [
+    "s"
+   ]
+  },
+  {
+   "text": "b",
+   "roman": [
+    "b"
+   ]
+  },
+  {
+   "text": "g",
+   "roman": [
+    "g"
+   ]
+  },
+  {
+   "text": "h",
+   "roman": [
+    "h"
+   ]
+  },
+  {
+   "text": "j",
+   "roman": [
+    "j"
+   ]
+  },
+  {
+   "text": "q",
+   "roman": [
+    "q"
+   ]
+  },
+  {
+   "text": "r",
+   "roman": [
+    "r"
+   ]
+  },
+  {
+   "text": "t",
+   "roman": [
+    "t"
+   ]
+  },
+  {
+   "text": "u",
+   "roman": [
+    "u"
+   ]
+  },
+  {
+   "text": "v",
+   "roman": [
+    "v"
+   ]
+  },
+  {
+   "text": "w",
+   "roman": [
+    "w"
+   ]
+  },
+  {
+   "text": "x",
+   "roman": [
+    "x"
+   ]
+  },
+  {
+   "text": "y",
+   "roman": [
+    "y"
+   ]
+  },
+  {
+   "text": "z",
+   "roman": [
+    "z"
+   ]
+  }
+ ]
+}

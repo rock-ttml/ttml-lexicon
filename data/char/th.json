@@ -1,0 +1,314 @@
+{
+ "lang": "th",
+ "name": "泰语",
+ "count": 51,
+ "source": "词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）",
+ "entries": [
+  {
+   "text": "ณ",
+   "roman": [
+    "na"
+   ]
+  },
+  {
+   "text": "จ",
+   "roman": [
+    "ja"
+   ]
+  },
+  {
+   "text": "ธ",
+   "roman": [
+    "ta"
+   ]
+  },
+  {
+   "text": "ก",
+   "roman": [
+    "k"
+   ]
+  },
+  {
+   "text": "ข",
+   "roman": [
+    "kh"
+   ]
+  },
+  {
+   "text": "ค",
+   "roman": [
+    "kh"
+   ]
+  },
+  {
+   "text": "ฆ",
+   "roman": [
+    "kh"
+   ]
+  },
+  {
+   "text": "ง",
+   "roman": [
+    "ng"
+   ]
+  },
+  {
+   "text": "ฉ",
+   "roman": [
+    "ch"
+   ]
+  },
+  {
+   "text": "ช",
+   "roman": [
+    "ch"
+   ]
+  },
+  {
+   "text": "ซ",
+   "roman": [
+    "s"
+   ]
+  },
+  {
+   "text": "ฌ",
+   "roman": [
+    "ch"
+   ]
+  },
+  {
+   "text": "ญ",
+   "roman": [
+    "y"
+   ]
+  },
+  {
+   "text": "ฎ",
+   "roman": [
+    "d"
+   ]
+  },
+  {
+   "text": "ฏ",
+   "roman": [
+    "t"
+   ]
+  },
+  {
+   "text": "ฐ",
+   "roman": [
+    "th"
+   ]
+  },
+  {
+   "text": "ฑ",
+   "roman": [
+    "th"
+   ]
+  },
+  {
+   "text": "ฒ",
+   "roman": [
+    "th"
+   ]
+  },
+  {
+   "text": "ด",
+   "roman": [
+    "d"
+   ]
+  },
+  {
+   "text": "ต",
+   "roman": [
+    "t"
+   ]
+  },
+  {
+   "text": "ถ",
+   "roman": [
+    "th"
+   ]
+  },
+  {
+   "text": "ท",
+   "roman": [
+    "th"
+   ]
+  },
+  {
+   "text": "น",
+   "roman": [
+    "n"
+   ]
+  },
+  {
+   "text": "บ",
+   "roman": [
+    "b"
+   ]
+  },
+  {
+   "text": "ป",
+   "roman": [
+    "p"
+   ]
+  },
+  {
+   "text": "ผ",
+   "roman": [
+    "ph"
+   ]
+  },
+  {
+   "text": "ฝ",
+   "roman": [
+    "f"
+   ]
+  },
+  {
+   "text": "พ",
+   "roman": [
+    "ph"
+   ]
+  },
+  {
+   "text": "ฟ",
+   "roman": [
+    "f"
+   ]
+  },
+  {
+   "text": "ภ",
+   "roman": [
+    "ph"
+   ]
+  },
+  {
+   "text": "ม",
+   "roman": [
+    "m"
+   ]
+  },
+  {
+   "text": "ย",
+   "roman": [
+    "y"
+   ]
+  },
+  {
+   "text": "ร",
+   "roman": [
+    "r"
+   ]
+  },
+  {
+   "text": "ฤ",
+   "roman": [
+    "rue"
+   ]
+  },
+  {
+   "text": "ล",
+   "roman": [
+    "l"
+   ]
+  },
+  {
+   "text": "ว",
+   "roman": [
+    "w"
+   ]
+  },
+  {
+   "text": "ศ",
+   "roman": [
+    "s"
+   ]
+  },
+  {
+   "text": "ษ",
+   "roman": [
+    "s"
+   ]
+  },
+  {
+   "text": "ส",
+   "roman": [
+    "s"
+   ]
+  },
+  {
+   "text": "ห",
+   "roman": [
+    "h"
+   ]
+  },
+  {
+   "text": "ฬ",
+   "roman": [
+    "l"
+   ]
+  },
+  {
+   "text": "อ",
+   "roman": [
+    "o"
+   ]
+  },
+  {
+   "text": "ฮ",
+   "roman": [
+    "h"
+   ]
+  },
+  {
+   "text": "ะ",
+   "roman": [
+    "a"
+   ]
+  },
+  {
+   "text": "า",
+   "roman": [
+    "aa"
+   ]
+  },
+  {
+   "text": "ำ",
+   "roman": [
+    "am"
+   ]
+  },
+  {
+   "text": "เ",
+   "roman": [
+    "e"
+   ]
+  },
+  {
+   "text": "แ",
+   "roman": [
+    "ae"
+   ]
+  },
+  {
+   "text": "โ",
+   "roman": [
+    "o"
+   ]
+  },
+  {
+   "text": "ใ",
+   "roman": [
+    "ai"
+   ]
+  },
+  {
+   "text": "ไ",
+   "roman": [
+    "ai"
+   ]
+  }
+ ]
+}

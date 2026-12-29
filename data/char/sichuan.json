@@ -1,7 +1,7 @@
 {
  "lang": "sichuan",
  "name": "四川话",
- "count": 4149,
+ "count": 4151,
  "source": "汉字音典 MCPDict（MIT）；吴语另含小学堂吴语资料库 PDM 补字",
  "entries": [
   {
@@ -24896,6 +24896,18 @@
    "text": "龟",
    "roman": [
     "guei"
+   ]
+  },
+  {
+   "text": "吃",
+   "roman": [
+    "ci"
+   ]
+  },
+  {
+   "text": "遭",
+   "roman": [
+    "zao"
    ]
   }
  ]

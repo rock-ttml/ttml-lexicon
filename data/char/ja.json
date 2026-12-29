@@ -1,7 +1,7 @@
 {
  "lang": "ja",
  "name": "日语",
- "count": 755,
+ "count": 1906,
  "source": "工具内置假名表+汉字读音兜底表",
  "entries": [
   {
@@ -4532,6 +4532,6912 @@
    "text": "龜",
    "roman": [
     "kame"
+   ]
+  },
+  {
+   "text": "討",
+   "roman": [
+    "u"
+   ]
+  },
+  {
+   "text": "難",
+   "roman": [
+    "nan"
+   ]
+  },
+  {
+   "text": "A",
+   "roman": [
+    "a"
+   ]
+  },
+  {
+   "text": "国",
+   "roman": [
+    "kuni"
+   ]
+  },
+  {
+   "text": "o",
+   "roman": [
+    "o"
+   ]
+  },
+  {
+   "text": "蟻",
+   "roman": [
+    "ari"
+   ]
+  },
+  {
+   "text": "狗",
+   "roman": [
+    "enu"
+   ]
+  },
+  {
+   "text": "水",
+   "roman": [
+    "mizu"
+   ]
+  },
+  {
+   "text": "蛇",
+   "roman": [
+    "hebi"
+   ]
+  },
+  {
+   "text": "米",
+   "roman": [
+    "kome"
+   ]
+  },
+  {
+   "text": "零",
+   "roman": [
+    "rei"
+   ]
+  },
+  {
+   "text": "漢",
+   "roman": [
+    "kan"
+   ]
+  },
+  {
+   "text": "氷",
+   "roman": [
+    "kori"
+   ]
+  },
+  {
+   "text": "説",
+   "roman": [
+    "setsu"
+   ]
+  },
+  {
+   "text": "姫",
+   "roman": [
+    "hime"
+   ]
+  },
+  {
+   "text": "損",
+   "roman": [
+    "son"
+   ]
+  },
+  {
+   "text": "象",
+   "roman": [
+    "zo"
+   ]
+  },
+  {
+   "text": "層",
+   "roman": [
+    "so"
+   ]
+  },
+  {
+   "text": "士",
+   "roman": [
+    "shi"
+   ]
+  },
+  {
+   "text": "乙",
+   "roman": [
+    "otsu"
+   ]
+  },
+  {
+   "text": "丁",
+   "roman": [
+    "cho"
+   ]
+  },
+  {
+   "text": "村",
+   "roman": [
+    "mura"
+   ]
+  },
+  {
+   "text": "紋",
+   "roman": [
+    "mon"
+   ]
+  },
+  {
+   "text": "e",
+   "roman": [
+    "e"
+   ]
+  },
+  {
+   "text": "章",
+   "roman": [
+    "sho"
+   ]
+  },
+  {
+   "text": "g",
+   "roman": [
+    "g"
+   ]
+  },
+  {
+   "text": "n",
+   "roman": [
+    "n"
+   ]
+  },
+  {
+   "text": "u",
+   "roman": [
+    "u"
+   ]
+  },
+  {
+   "text": "v",
+   "roman": [
+    "v"
+   ]
+  },
+  {
+   "text": "w",
+   "roman": [
+    "w"
+   ]
+  },
+  {
+   "text": "刀",
+   "roman": [
+    "katana"
+   ]
+  },
+  {
+   "text": "萬",
+   "roman": [
+    "man"
+   ]
+  },
+  {
+   "text": "〇",
+   "roman": [
+    "zero"
+   ]
+  },
+  {
+   "text": "○",
+   "roman": [
+    "maru"
+   ]
+  },
+  {
+   "text": "酒",
+   "roman": [
+    "sake"
+   ]
+  },
+  {
+   "text": "火",
+   "roman": [
+    "hi"
+   ]
+  },
+  {
+   "text": "柄",
+   "roman": [
+    "e"
+   ]
+  },
+  {
+   "text": "丙",
+   "roman": [
+    "hei"
+   ]
+  },
+  {
+   "text": "串",
+   "roman": [
+    "kushi"
+   ]
+  },
+  {
+   "text": "丹",
+   "roman": [
+    "ni"
+   ]
+  },
+  {
+   "text": "主",
+   "roman": [
+    "shu"
+   ]
+  },
+  {
+   "text": "丼",
+   "roman": [
+    "donburi"
+   ]
+  },
+  {
+   "text": "乳",
+   "roman": [
+    "chichi"
+   ]
+  },
+  {
+   "text": "亀",
+   "roman": [
+    "kame"
+   ]
+  },
+  {
+   "text": "了",
+   "roman": [
+    "ryo"
+   ]
+  },
+  {
+   "text": "予",
+   "roman": [
+    "yo"
+   ]
+  },
+  {
+   "text": "云",
+   "roman": [
+    "un"
+   ]
+  },
+  {
+   "text": "井",
+   "roman": [
+    "i"
+   ]
+  },
+  {
+   "text": "亜",
+   "roman": [
+    "a"
+   ]
+  },
+  {
+   "text": "京",
+   "roman": [
+    "kyo"
+   ]
+  },
+  {
+   "text": "亭",
+   "roman": [
+    "chin"
+   ]
+  },
+  {
+   "text": "仇",
+   "roman": [
+    "ada"
+   ]
+  },
+  {
+   "text": "介",
+   "roman": [
+    "kai"
+   ]
+  },
+  {
+   "text": "仕",
+   "roman": [
+    "shi"
+   ]
+  },
+  {
+   "text": "仗",
+   "roman": [
+    "jo"
+   ]
+  },
+  {
+   "text": "仙",
+   "roman": [
+    "sen"
+   ]
+  },
+  {
+   "text": "仞",
+   "roman": [
+    "jin"
+   ]
+  },
+  {
+   "text": "仟",
+   "roman": [
+    "sen"
+   ]
+  },
+  {
+   "text": "代",
+   "roman": [
+    "shiro"
+   ]
+  },
+  {
+   "text": "令",
+   "roman": [
+    "rei"
+   ]
+  },
+  {
+   "text": "仮",
+   "roman": [
+    "kari"
+   ]
+  },
+  {
+   "text": "件",
+   "roman": [
+    "ken"
+   ]
+  },
+  {
+   "text": "任",
+   "roman": [
+    "nin"
+   ]
+  },
+  {
+   "text": "伊",
+   "roman": [
+    "i"
+   ]
+  },
+  {
+   "text": "伍",
+   "roman": [
+    "go"
+   ]
+  },
+  {
+   "text": "休",
+   "roman": [
+    "kyu"
+   ]
+  },
+  {
+   "text": "伯",
+   "roman": [
+    "haku"
+   ]
+  },
+  {
+   "text": "似",
+   "roman": [
+    "ni"
+   ]
+  },
+  {
+   "text": "伽",
+   "roman": [
+    "togi"
+   ]
+  },
+  {
+   "text": "佃",
+   "roman": [
+    "tsukuda"
+   ]
+  },
+  {
+   "text": "位",
+   "roman": [
+    "i"
+   ]
+  },
+  {
+   "text": "住",
+   "roman": [
+    "ju"
+   ]
+  },
+  {
+   "text": "体",
+   "roman": [
+    "-tai"
+   ]
+  },
+  {
+   "text": "佚",
+   "roman": [
+    "itsu"
+   ]
+  },
+  {
+   "text": "作",
+   "roman": [
+    "saku"
+   ]
+  },
+  {
+   "text": "佩",
+   "roman": [
+    "-hai"
+   ]
+  },
+  {
+   "text": "佰",
+   "roman": [
+    "hyaku"
+   ]
+  },
+  {
+   "text": "佳",
+   "roman": [
+    "ka"
+   ]
+  },
+  {
+   "text": "例",
+   "roman": [
+    "rei"
+   ]
+  },
+  {
+   "text": "侍",
+   "roman": [
+    "samurai"
+   ]
+  },
+  {
+   "text": "依",
+   "roman": [
+    "i"
+   ]
+  },
+  {
+   "text": "侠",
+   "roman": [
+    "kyo"
+   ]
+  },
+  {
+   "text": "価",
+   "roman": [
+    "ka"
+   ]
+  },
+  {
+   "text": "便",
+   "roman": [
+    "ben"
+   ]
+  },
+  {
+   "text": "係",
+   "roman": [
+    "kakari"
+   ]
+  },
+  {
+   "text": "促",
+   "roman": [
+    "soku"
+   ]
+  },
+  {
+   "text": "俄",
+   "roman": [
+    "ga"
+   ]
+  },
+  {
+   "text": "俎",
+   "roman": [
+    "so"
+   ]
+  },
+  {
+   "text": "俑",
+   "roman": [
+    "yo"
+   ]
+  },
+  {
+   "text": "俗",
+   "roman": [
+    "zoku"
+   ]
+  },
+  {
+   "text": "俠",
+   "roman": [
+    "kyo"
+   ]
+  },
+  {
+   "text": "信",
+   "roman": [
+    "shin"
+   ]
+  },
+  {
+   "text": "俥",
+   "roman": [
+    "kuruma"
+   ]
+  },
+  {
+   "text": "俵",
+   "roman": [
+    "hyo"
+   ]
+  },
+  {
+   "text": "俸",
+   "roman": [
+    "ho"
+   ]
+  },
+  {
+   "text": "倅",
+   "roman": [
+    "segare"
+   ]
+  },
+  {
+   "text": "候",
+   "roman": [
+    "ko"
+   ]
+  },
+  {
+   "text": "借",
+   "roman": [
+    "kari"
+   ]
+  },
+  {
+   "text": "値",
+   "roman": [
+    "atai"
+   ]
+  },
+  {
+   "text": "偉",
+   "roman": [
+    "i"
+   ]
+  },
+  {
+   "text": "偏",
+   "roman": [
+    "hen"
+   ]
+  },
+  {
+   "text": "偵",
+   "roman": [
+    "tei"
+   ]
+  },
+  {
+   "text": "偶",
+   "roman": [
+    "tama"
+   ]
+  },
+  {
+   "text": "傘",
+   "roman": [
+    "kasa"
+   ]
+  },
+  {
+   "text": "傭",
+   "roman": [
+    "yo"
+   ]
+  },
+  {
+   "text": "債",
+   "roman": [
+    "sai"
+   ]
+  },
+  {
+   "text": "像",
+   "roman": [
+    "zo"
+   ]
+  },
+  {
+   "text": "僚",
+   "roman": [
+    "ryo"
+   ]
+  },
+  {
+   "text": "僧",
+   "roman": [
+    "so"
+   ]
+  },
+  {
+   "text": "儀",
+   "roman": [
+    "gi"
+   ]
+  },
+  {
+   "text": "儂",
+   "roman": [
+    "washi"
+   ]
+  },
+  {
+   "text": "儞",
+   "roman": [
+    "ore"
+   ]
+  },
+  {
+   "text": "儺",
+   "roman": [
+    "na"
+   ]
+  },
+  {
+   "text": "兀",
+   "roman": [
+    "gotsu"
+   ]
+  },
+  {
+   "text": "元",
+   "roman": [
+    "moto"
+   ]
+  },
+  {
+   "text": "兄",
+   "roman": [
+    "ani"
+   ]
+  },
+  {
+   "text": "兌",
+   "roman": [
+    "da"
+   ]
+  },
+  {
+   "text": "免",
+   "roman": [
+    "men"
+   ]
+  },
+  {
+   "text": "兎",
+   "roman": [
+    "usagi"
+   ]
+  },
+  {
+   "text": "党",
+   "roman": [
+    "to"
+   ]
+  },
+  {
+   "text": "兜",
+   "roman": [
+    "kabuto"
+   ]
+  },
+  {
+   "text": "公",
+   "roman": [
+    "ko"
+   ]
+  },
+  {
+   "text": "共",
+   "roman": [
+    "tomo"
+   ]
+  },
+  {
+   "text": "兵",
+   "roman": [
+    "hei"
+   ]
+  },
+  {
+   "text": "其",
+   "roman": [
+    "shi"
+   ]
+  },
+  {
+   "text": "具",
+   "roman": [
+    "-gu"
+   ]
+  },
+  {
+   "text": "典",
+   "roman": [
+    "ten"
+   ]
+  },
+  {
+   "text": "冀",
+   "roman": [
+    "ki"
+   ]
+  },
+  {
+   "text": "内",
+   "roman": [
+    "uchi"
+   ]
+  },
+  {
+   "text": "冊",
+   "roman": [
+    "-satsu"
+   ]
+  },
+  {
+   "text": "冑",
+   "roman": [
+    "kabuto"
+   ]
+  },
+  {
+   "text": "冕",
+   "roman": [
+    "ben"
+   ]
+  },
+  {
+   "text": "冠",
+   "roman": [
+    "kagafuri"
+   ]
+  },
+  {
+   "text": "冤",
+   "roman": [
+    "en"
+   ]
+  },
+  {
+   "text": "冪",
+   "roman": [
+    "beki"
+   ]
+  },
+  {
+   "text": "凛",
+   "roman": [
+    "rin"
+   ]
+  },
+  {
+   "text": "凡",
+   "roman": [
+    "bon"
+   ]
+  },
+  {
+   "text": "凧",
+   "roman": [
+    "tako"
+   ]
+  },
+  {
+   "text": "凪",
+   "roman": [
+    "nagi"
+   ]
+  },
+  {
+   "text": "凶",
+   "roman": [
+    "kyo"
+   ]
+  },
+  {
+   "text": "凸",
+   "roman": [
+    "totsu"
+   ]
+  },
+  {
+   "text": "凹",
+   "roman": [
+    "o"
+   ]
+  },
+  {
+   "text": "凾",
+   "roman": [
+    "hako"
+   ]
+  },
+  {
+   "text": "刃",
+   "roman": [
+    "ha"
+   ]
+  },
+  {
+   "text": "刊",
+   "roman": [
+    "kan"
+   ]
+  },
+  {
+   "text": "刑",
+   "roman": [
+    "kei"
+   ]
+  },
+  {
+   "text": "列",
+   "roman": [
+    "retsu"
+   ]
+  },
+  {
+   "text": "判",
+   "roman": [
+    "han"
+   ]
+  },
+  {
+   "text": "利",
+   "roman": [
+    "ri"
+   ]
+  },
+  {
+   "text": "制",
+   "roman": [
+    "sei"
+   ]
+  },
+  {
+   "text": "券",
+   "roman": [
+    "ken"
+   ]
+  },
+  {
+   "text": "刹",
+   "roman": [
+    "satsu"
+   ]
+  },
+  {
+   "text": "刺",
+   "roman": [
+    "toge"
+   ]
+  },
+  {
+   "text": "則",
+   "roman": [
+    "-soku"
+   ]
+  },
+  {
+   "text": "剔",
+   "roman": [
+    "teki"
+   ]
+  },
+  {
+   "text": "剣",
+   "roman": [
+    "ken"
+   ]
+  },
+  {
+   "text": "剥",
+   "roman": [
+    "haku"
+   ]
+  },
+  {
+   "text": "副",
+   "roman": [
+    "fuku"
+   ]
+  },
+  {
+   "text": "剽",
+   "roman": [
+    "hyo"
+   ]
+  },
+  {
+   "text": "劇",
+   "roman": [
+    "geki"
+   ]
+  },
+  {
+   "text": "功",
+   "roman": [
+    "ko"
+   ]
+  },
+  {
+   "text": "加",
+   "roman": [
+    "ka"
+   ]
+  },
+  {
+   "text": "努",
+   "roman": [
+    "do"
+   ]
+  },
+  {
+   "text": "劫",
+   "roman": [
+    "ko"
+   ]
+  },
+  {
+   "text": "効",
+   "roman": [
+    "ko"
+   ]
+  },
+  {
+   "text": "勃",
+   "roman": [
+    "botsu"
+   ]
+  },
+  {
+   "text": "勅",
+   "roman": [
+    "choku"
+   ]
+  },
+  {
+   "text": "勒",
+   "roman": [
+    "roku"
+   ]
+  },
+  {
+   "text": "勘",
+   "roman": [
+    "kan"
+   ]
+  },
+  {
+   "text": "勢",
+   "roman": [
+    "sei"
+   ]
+  },
+  {
+   "text": "勧",
+   "roman": [
+    "kan"
+   ]
+  },
+  {
+   "text": "勲",
+   "roman": [
+    "kun"
+   ]
+  },
+  {
+   "text": "勺",
+   "roman": [
+    "shaku"
+   ]
+  },
+  {
+   "text": "勿",
+   "roman": [
+    "butsu"
+   ]
+  },
+  {
+   "text": "匁",
+   "roman": [
+    "monme"
+   ]
+  },
+  {
+   "text": "匈",
+   "roman": [
+    "kyo"
+   ]
+  },
+  {
+   "text": "化",
+   "roman": [
+    "ka"
+   ]
+  },
+  {
+   "text": "匙",
+   "roman": [
+    "hi"
+   ]
+  },
+  {
+   "text": "匜",
+   "roman": [
+    "i"
+   ]
+  },
+  {
+   "text": "匠",
+   "roman": [
+    "takumi"
+   ]
+  },
+  {
+   "text": "匹",
+   "roman": [
+    "-hiki"
+   ]
+  },
+  {
+   "text": "区",
+   "roman": [
+    "ku"
+   ]
+  },
+  {
+   "text": "医",
+   "roman": [
+    "i"
+   ]
+  },
+  {
+   "text": "匿",
+   "roman": [
+    "toku"
+   ]
+  },
+  {
+   "text": "升",
+   "roman": [
+    "masu"
+   ]
+  },
+  {
+   "text": "午",
+   "roman": [
+    "go"
+   ]
+  },
+  {
+   "text": "卍",
+   "roman": [
+    "manji"
+   ]
+  },
+  {
+   "text": "卒",
+   "roman": [
+    "sotsu"
+   ]
+  },
+  {
+   "text": "卓",
+   "roman": [
+    "taku"
+   ]
+  },
+  {
+   "text": "卜",
+   "roman": [
+    "boku"
+   ]
+  },
+  {
+   "text": "占",
+   "roman": [
+    "ura"
+   ]
+  },
+  {
+   "text": "卦",
+   "roman": [
+    "ke"
+   ]
+  },
+  {
+   "text": "印",
+   "roman": [
+    "in"
+   ]
+  },
+  {
+   "text": "即",
+   "roman": [
+    "soku"
+   ]
+  },
+  {
+   "text": "却",
+   "roman": [
+    "kyaku"
+   ]
+  },
+  {
+   "text": "卵",
+   "roman": [
+    "tamago"
+   ]
+  },
+  {
+   "text": "卿",
+   "roman": [
+    "kyo"
+   ]
+  },
+  {
+   "text": "厄",
+   "roman": [
+    "yaku"
+   ]
+  },
+  {
+   "text": "厘",
+   "roman": [
+    "rin"
+   ]
+  },
+  {
+   "text": "原",
+   "roman": [
+    "hara"
+   ]
+  },
+  {
+   "text": "厠",
+   "roman": [
+    "kawaya"
+   ]
+  },
+  {
+   "text": "厨",
+   "roman": [
+    "kuriya"
+   ]
+  },
+  {
+   "text": "厭",
+   "roman": [
+    "aki"
+   ]
+  },
+  {
+   "text": "厳",
+   "roman": [
+    "gen"
+   ]
+  },
+  {
+   "text": "参",
+   "roman": [
+    "shin"
+   ]
+  },
+  {
+   "text": "双",
+   "roman": [
+    "futa"
+   ]
+  },
+  {
+   "text": "叡",
+   "roman": [
+    "ei"
+   ]
+  },
+  {
+   "text": "句",
+   "roman": [
+    "ku"
+   ]
+  },
+  {
+   "text": "可",
+   "roman": [
+    "ka"
+   ]
+  },
+  {
+   "text": "台",
+   "roman": [
+    "-dai"
+   ]
+  },
+  {
+   "text": "叱",
+   "roman": [
+    "shi'"
+   ]
+  },
+  {
+   "text": "叺",
+   "roman": [
+    "kamasu"
+   ]
+  },
+  {
+   "text": "吃",
+   "roman": [
+    "kitsu"
+   ]
+  },
+  {
+   "text": "合",
+   "roman": [
+    "-go"
+   ]
+  },
+  {
+   "text": "吉",
+   "roman": [
+    "kichi"
+   ]
+  },
+  {
+   "text": "后",
+   "roman": [
+    "ko"
+   ]
+  },
+  {
+   "text": "否",
+   "roman": [
+    "hi"
+   ]
+  },
+  {
+   "text": "吻",
+   "roman": [
+    "fun"
+   ]
+  },
+  {
+   "text": "吽",
+   "roman": [
+    "un"
+   ]
+  },
+  {
+   "text": "呂",
+   "roman": [
+    "ryo"
+   ]
+  },
+  {
+   "text": "呼",
+   "roman": [
+    "ko"
+   ]
+  },
+  {
+   "text": "和",
+   "roman": [
+    "wa"
+   ]
+  },
+  {
+   "text": "咫",
+   "roman": [
+    "ata"
+   ]
+  },
+  {
+   "text": "咳",
+   "roman": [
+    "seki"
+   ]
+  },
+  {
+   "text": "咽",
+   "roman": [
+    "in"
+   ]
+  },
+  {
+   "text": "品",
+   "roman": [
+    "shina"
+   ]
+  },
+  {
+   "text": "哉",
+   "roman": [
+    "sai"
+   ]
+  },
+  {
+   "text": "員",
+   "roman": [
+    "in"
+   ]
+  },
+  {
+   "text": "哩",
+   "roman": [
+    "mairu"
+   ]
+  },
+  {
+   "text": "唐",
+   "roman": [
+    "to"
+   ]
+  },
+  {
+   "text": "唖",
+   "roman": [
+    "a"
+   ]
+  },
+  {
+   "text": "唯",
+   "roman": [
+    "yui"
+   ]
+  },
+  {
+   "text": "唵",
+   "roman": [
+    "on"
+   ]
+  },
+  {
+   "text": "唾",
+   "roman": [
+    "tsubaki"
+   ]
+  },
+  {
+   "text": "啄",
+   "roman": [
+    "taku"
+   ]
+  },
+  {
+   "text": "商",
+   "roman": [
+    "sho"
+   ]
+  },
+  {
+   "text": "問",
+   "roman": [
+    "-mon"
+   ]
+  },
+  {
+   "text": "啓",
+   "roman": [
+    "kei"
+   ]
+  },
+  {
+   "text": "喚",
+   "roman": [
+    "kan"
+   ]
+  },
+  {
+   "text": "喝",
+   "roman": [
+    "katsu"
+   ]
+  },
+  {
+   "text": "喪",
+   "roman": [
+    "mo"
+   ]
+  },
+  {
+   "text": "営",
+   "roman": [
+    "ei"
+   ]
+  },
+  {
+   "text": "嗟",
+   "roman": [
+    "a"
+   ]
+  },
+  {
+   "text": "嗽",
+   "roman": [
+    "ugai"
+   ]
+  },
+  {
+   "text": "嘯",
+   "roman": [
+    "uso"
+   ]
+  },
+  {
+   "text": "嘲",
+   "roman": [
+    "cho"
+   ]
+  },
+  {
+   "text": "嘴",
+   "roman": [
+    "kuchibashi"
+   ]
+  },
+  {
+   "text": "嘸",
+   "roman": [
+    "sazo"
+   ]
+  },
+  {
+   "text": "噂",
+   "roman": [
+    "uwasa"
+   ]
+  },
+  {
+   "text": "器",
+   "roman": [
+    "ki"
+   ]
+  },
+  {
+   "text": "噸",
+   "roman": [
+    "ton"
+   ]
+  },
+  {
+   "text": "噺",
+   "roman": [
+    "hanashi"
+   ]
+  },
+  {
+   "text": "嚔",
+   "roman": [
+    "kushami"
+   ]
+  },
+  {
+   "text": "囃",
+   "roman": [
+    "hayashi"
+   ]
+  },
+  {
+   "text": "因",
+   "roman": [
+    "in"
+   ]
+  },
+  {
+   "text": "囮",
+   "roman": [
+    "otori"
+   ]
+  },
+  {
+   "text": "囲",
+   "roman": [
+    "-wi"
+   ]
+  },
+  {
+   "text": "図",
+   "roman": [
+    "zu"
+   ]
+  },
+  {
+   "text": "圏",
+   "roman": [
+    "ken"
+   ]
+  },
+  {
+   "text": "圕",
+   "roman": [
+    "toshokan"
+   ]
+  },
+  {
+   "text": "土",
+   "roman": [
+    "tsuchi"
+   ]
+  },
+  {
+   "text": "圣",
+   "roman": [
+    "kei"
+   ]
+  },
+  {
+   "text": "圧",
+   "roman": [
+    "atsu"
+   ]
+  },
+  {
+   "text": "在",
+   "roman": [
+    "zai"
+   ]
+  },
+  {
+   "text": "地",
+   "roman": [
+    "ji"
+   ]
+  },
+  {
+   "text": "圷",
+   "roman": [
+    "akutsu"
+   ]
+  },
+  {
+   "text": "圸",
+   "roman": [
+    "mama"
+   ]
+  },
+  {
+   "text": "圦",
+   "roman": [
+    "iri"
+   ]
+  },
+  {
+   "text": "址",
+   "roman": [
+    "shi"
+   ]
+  },
+  {
+   "text": "坊",
+   "roman": [
+    "bo"
+   ]
+  },
+  {
+   "text": "坎",
+   "roman": [
+    "kan"
+   ]
+  },
+  {
+   "text": "坏",
+   "roman": [
+    "tsuki"
+   ]
+  },
+  {
+   "text": "坑",
+   "roman": [
+    "ko"
+   ]
+  },
+  {
+   "text": "坤",
+   "roman": [
+    "kon"
+   ]
+  },
+  {
+   "text": "坪",
+   "roman": [
+    "tsubo"
+   ]
+  },
+  {
+   "text": "垂",
+   "roman": [
+    "shide"
+   ]
+  },
+  {
+   "text": "型",
+   "roman": [
+    "kata"
+   ]
+  },
+  {
+   "text": "垓",
+   "roman": [
+    "gai"
+   ]
+  },
+  {
+   "text": "垢",
+   "roman": [
+    "aka"
+   ]
+  },
+  {
+   "text": "垣",
+   "roman": [
+    "kaki"
+   ]
+  },
+  {
+   "text": "垰",
+   "roman": [
+    "tao"
+   ]
+  },
+  {
+   "text": "垳",
+   "roman": [
+    "gake"
+   ]
+  },
+  {
+   "text": "埃",
+   "roman": [
+    "hokori"
+   ]
+  },
+  {
+   "text": "埒",
+   "roman": [
+    "rachi"
+   ]
+  },
+  {
+   "text": "埜",
+   "roman": [
+    "no"
+   ]
+  },
+  {
+   "text": "域",
+   "roman": [
+    "iki"
+   ]
+  },
+  {
+   "text": "埴",
+   "roman": [
+    "hani"
+   ]
+  },
+  {
+   "text": "基",
+   "roman": [
+    "motoi"
+   ]
+  },
+  {
+   "text": "堀",
+   "roman": [
+    "hori"
+   ]
+  },
+  {
+   "text": "堂",
+   "roman": [
+    "do"
+   ]
+  },
+  {
+   "text": "堆",
+   "roman": [
+    "tai"
+   ]
+  },
+  {
+   "text": "堪",
+   "roman": [
+    "kan"
+   ]
+  },
+  {
+   "text": "堰",
+   "roman": [
+    "seki"
+   ]
+  },
+  {
+   "text": "報",
+   "roman": [
+    "ho"
+   ]
+  },
+  {
+   "text": "塀",
+   "roman": [
+    "hei"
+   ]
+  },
+  {
+   "text": "塁",
+   "roman": [
+    "rui"
+   ]
+  },
+  {
+   "text": "塊",
+   "roman": [
+    "kai"
+   ]
+  },
+  {
+   "text": "塒",
+   "roman": [
+    "negura"
+   ]
+  },
+  {
+   "text": "塚",
+   "roman": [
+    "tsuka"
+   ]
+  },
+  {
+   "text": "塵",
+   "roman": [
+    "chiri"
+   ]
+  },
+  {
+   "text": "塾",
+   "roman": [
+    "juku"
+   ]
+  },
+  {
+   "text": "境",
+   "roman": [
+    "kyo"
+   ]
+  },
+  {
+   "text": "墓",
+   "roman": [
+    "haka"
+   ]
+  },
+  {
+   "text": "増",
+   "roman": [
+    "zo"
+   ]
+  },
+  {
+   "text": "墨",
+   "roman": [
+    "sumi"
+   ]
+  },
+  {
+   "text": "墳",
+   "roman": [
+    "fun"
+   ]
+  },
+  {
+   "text": "墹",
+   "roman": [
+    "mama"
+   ]
+  },
+  {
+   "text": "墺",
+   "roman": [
+    "o"
+   ]
+  },
+  {
+   "text": "壕",
+   "roman": [
+    "go"
+   ]
+  },
+  {
+   "text": "壘",
+   "roman": [
+    "rui"
+   ]
+  },
+  {
+   "text": "壜",
+   "roman": [
+    "bin"
+   ]
+  },
+  {
+   "text": "壮",
+   "roman": [
+    "so"
+   ]
+  },
+  {
+   "text": "壱",
+   "roman": [
+    "ichi"
+   ]
+  },
+  {
+   "text": "壺",
+   "roman": [
+    "tsubo"
+   ]
+  },
+  {
+   "text": "壻",
+   "roman": [
+    "muko"
+   ]
+  },
+  {
+   "text": "夙",
+   "roman": [
+    "tsuto"
+   ]
+  },
+  {
+   "text": "央",
+   "roman": [
+    "o"
+   ]
+  },
+  {
+   "text": "夷",
+   "roman": [
+    "ebisu"
+   ]
+  },
+  {
+   "text": "女",
+   "roman": [
+    "onna"
+   ]
+  },
+  {
+   "text": "奸",
+   "roman": [
+    "kan"
+   ]
+  },
+  {
+   "text": "如",
+   "roman": [
+    "nyo"
+   ]
+  },
+  {
+   "text": "妃",
+   "roman": [
+    "mime"
+   ]
+  },
+  {
+   "text": "妓",
+   "roman": [
+    "gi"
+   ]
+  },
+  {
+   "text": "妖",
+   "roman": [
+    "oyozure"
+   ]
+  },
+  {
+   "text": "妙",
+   "roman": [
+    "myo"
+   ]
+  },
+  {
+   "text": "妹",
+   "roman": [
+    "imo"
+   ]
+  },
+  {
+   "text": "妻",
+   "roman": [
+    "tsuma"
+   ]
+  },
+  {
+   "text": "妾",
+   "roman": [
+    "sho"
+   ]
+  },
+  {
+   "text": "姉",
+   "roman": [
+    "ane"
+   ]
+  },
+  {
+   "text": "姐",
+   "roman": [
+    "ane"
+   ]
+  },
+  {
+   "text": "姑",
+   "roman": [
+    "shihitome"
+   ]
+  },
+  {
+   "text": "姓",
+   "roman": [
+    "kabane"
+   ]
+  },
+  {
+   "text": "委",
+   "roman": [
+    "i"
+   ]
+  },
+  {
+   "text": "姥",
+   "roman": [
+    "uba"
+   ]
+  },
+  {
+   "text": "姦",
+   "roman": [
+    "kan"
+   ]
+  },
+  {
+   "text": "姧",
+   "roman": [
+    "kan"
+   ]
+  },
+  {
+   "text": "姨",
+   "roman": [
+    "i"
+   ]
+  },
+  {
+   "text": "姪",
+   "roman": [
+    "mei"
+   ]
+  },
+  {
+   "text": "姻",
+   "roman": [
+    "in"
+   ]
+  },
+  {
+   "text": "威",
+   "roman": [
+    "i"
+   ]
+  },
+  {
+   "text": "娃",
+   "roman": [
+    "ai"
+   ]
+  },
+  {
+   "text": "娘",
+   "roman": [
+    "musume"
+   ]
+  },
+  {
+   "text": "娚",
+   "roman": [
+    "meoto"
+   ]
+  },
+  {
+   "text": "娵",
+   "roman": [
+    "yome"
+   ]
+  },
+  {
+   "text": "婆",
+   "roman": [
+    "baba"
+   ]
+  },
+  {
+   "text": "婿",
+   "roman": [
+    "muko"
+   ]
+  },
+  {
+   "text": "媚",
+   "roman": [
+    "kobi"
+   ]
+  },
+  {
+   "text": "媛",
+   "roman": [
+    "en"
+   ]
+  },
+  {
+   "text": "嫁",
+   "roman": [
+    "yome"
+   ]
+  },
+  {
+   "text": "嫗",
+   "roman": [
+    "omina"
+   ]
+  },
+  {
+   "text": "嬢",
+   "roman": [
+    "jo"
+   ]
+  },
+  {
+   "text": "嬰",
+   "roman": [
+    "ei"
+   ]
+  },
+  {
+   "text": "孝",
+   "roman": [
+    "ko"
+   ]
+  },
+  {
+   "text": "季",
+   "roman": [
+    "ki"
+   ]
+  },
+  {
+   "text": "学",
+   "roman": [
+    "gaku"
+   ]
+  },
+  {
+   "text": "孫",
+   "roman": [
+    "mumago"
+   ]
+  },
+  {
+   "text": "宅",
+   "roman": [
+    "taku"
+   ]
+  },
+  {
+   "text": "宇",
+   "roman": [
+    "-u"
+   ]
+  },
+  {
+   "text": "安",
+   "roman": [
+    "an"
+   ]
+  },
+  {
+   "text": "完",
+   "roman": [
+    "kan"
+   ]
+  },
+  {
+   "text": "官",
+   "roman": [
+    "kan"
+   ]
+  },
+  {
+   "text": "宙",
+   "roman": [
+    "chu"
+   ]
+  },
+  {
+   "text": "宛",
+   "roman": [
+    "en"
+   ]
+  },
+  {
+   "text": "宜",
+   "roman": [
+    "mube"
+   ]
+  },
+  {
+   "text": "宝",
+   "roman": [
+    "takara"
+   ]
+  },
+  {
+   "text": "客",
+   "roman": [
+    "kyaku"
+   ]
+  },
+  {
+   "text": "宣",
+   "roman": [
+    "sen"
+   ]
+  },
+  {
+   "text": "室",
+   "roman": [
+    "muro"
+   ]
+  },
+  {
+   "text": "宮",
+   "roman": [
+    "miya"
+   ]
+  },
+  {
+   "text": "害",
+   "roman": [
+    "gai"
+   ]
+  },
+  {
+   "text": "宴",
+   "roman": [
+    "utage"
+   ]
+  },
+  {
+   "text": "宵",
+   "roman": [
+    "yoi"
+   ]
+  },
+  {
+   "text": "容",
+   "roman": [
+    "yo"
+   ]
+  },
+  {
+   "text": "宿",
+   "roman": [
+    "yado"
+   ]
+  },
+  {
+   "text": "富",
+   "roman": [
+    "tomi"
+   ]
+  },
+  {
+   "text": "寛",
+   "roman": [
+    "kan"
+   ]
+  },
+  {
+   "text": "察",
+   "roman": [
+    "satsu"
+   ]
+  },
+  {
+   "text": "寡",
+   "roman": [
+    "ka"
+   ]
+  },
+  {
+   "text": "寧",
+   "roman": [
+    "nei"
+   ]
+  },
+  {
+   "text": "寮",
+   "roman": [
+    "ryo"
+   ]
+  },
+  {
+   "text": "寸",
+   "roman": [
+    "sun"
+   ]
+  },
+  {
+   "text": "寺",
+   "roman": [
+    "tera"
+   ]
+  },
+  {
+   "text": "対",
+   "roman": [
+    "tai"
+   ]
+  },
+  {
+   "text": "寿",
+   "roman": [
+    "ju"
+   ]
+  },
+  {
+   "text": "封",
+   "roman": [
+    "fu"
+   ]
+  },
+  {
+   "text": "将",
+   "roman": [
+    "sho"
+   ]
+  },
+  {
+   "text": "尉",
+   "roman": [
+    "i"
+   ]
+  },
+  {
+   "text": "尊",
+   "roman": [
+    "mikoto"
+   ]
+  },
+  {
+   "text": "尋",
+   "roman": [
+    "hiro"
+   ]
+  },
+  {
+   "text": "尚",
+   "roman": [
+    "sho"
+   ]
+  },
+  {
+   "text": "尨",
+   "roman": [
+    "muku"
+   ]
+  },
+  {
+   "text": "尰",
+   "roman": [
+    "omeashi"
+   ]
+  },
+  {
+   "text": "尺",
+   "roman": [
+    "shaku"
+   ]
+  },
+  {
+   "text": "尻",
+   "roman": [
+    "shiri"
+   ]
+  },
+  {
+   "text": "尼",
+   "roman": [
+    "ama"
+   ]
+  },
+  {
+   "text": "尾",
+   "roman": [
+    "o"
+   ]
+  },
+  {
+   "text": "尿",
+   "roman": [
+    "nyo"
+   ]
+  },
+  {
+   "text": "局",
+   "roman": [
+    "tsubone"
+   ]
+  },
+  {
+   "text": "屁",
+   "roman": [
+    "he"
+   ]
+  },
+  {
+   "text": "居",
+   "roman": [
+    "kyo"
+   ]
+  },
+  {
+   "text": "屍",
+   "roman": [
+    "kabane"
+   ]
+  },
+  {
+   "text": "屑",
+   "roman": [
+    "kuzu"
+   ]
+  },
+  {
+   "text": "属",
+   "roman": [
+    "zoku"
+   ]
+  },
+  {
+   "text": "屣",
+   "roman": [
+    "zori"
+   ]
+  },
+  {
+   "text": "屯",
+   "roman": [
+    "tamuro"
+   ]
+  },
+  {
+   "text": "岩",
+   "roman": [
+    "iwa"
+   ]
+  },
+  {
+   "text": "岫",
+   "roman": [
+    "kuki"
+   ]
+  },
+  {
+   "text": "岬",
+   "roman": [
+    "misaki"
+   ]
+  },
+  {
+   "text": "岾",
+   "roman": [
+    "hake"
+   ]
+  },
+  {
+   "text": "峠",
+   "roman": [
+    "toge"
+   ]
+  },
+  {
+   "text": "峰",
+   "roman": [
+    "o"
+   ]
+  },
+  {
+   "text": "崎",
+   "roman": [
+    "saki"
+   ]
+  },
+  {
+   "text": "崖",
+   "roman": [
+    "gai"
+   ]
+  },
+  {
+   "text": "嵩",
+   "roman": [
+    "kasa"
+   ]
+  },
+  {
+   "text": "巉",
+   "roman": [
+    "zan"
+   ]
+  },
+  {
+   "text": "巌",
+   "roman": [
+    "iwao"
+   ]
+  },
+  {
+   "text": "州",
+   "roman": [
+    "shu"
+   ]
+  },
+  {
+   "text": "巡",
+   "roman": [
+    "-jun"
+   ]
+  },
+  {
+   "text": "巣",
+   "roman": [
+    "su"
+   ]
+  },
+  {
+   "text": "巫",
+   "roman": [
+    "kannagi"
+   ]
+  },
+  {
+   "text": "差",
+   "roman": [
+    "sa"
+   ]
+  },
+  {
+   "text": "已",
+   "roman": [
+    "i"
+   ]
+  },
+  {
+   "text": "巳",
+   "roman": [
+    "shi"
+   ]
+  },
+  {
+   "text": "巴",
+   "roman": [
+    "tomoe"
+   ]
+  },
+  {
+   "text": "巻",
+   "roman": [
+    "kan"
+   ]
+  },
+  {
+   "text": "巽",
+   "roman": [
+    "tatsumi"
+   ]
+  },
+  {
+   "text": "市",
+   "roman": [
+    "ichi"
+   ]
+  },
+  {
+   "text": "布",
+   "roman": [
+    "nuno"
+   ]
+  },
+  {
+   "text": "帆",
+   "roman": [
+    "ho"
+   ]
+  },
+  {
+   "text": "帙",
+   "roman": [
+    "chitsu"
+   ]
+  },
+  {
+   "text": "師",
+   "roman": [
+    "shi"
+   ]
+  },
+  {
+   "text": "席",
+   "roman": [
+    "seki"
+   ]
+  },
+  {
+   "text": "帯",
+   "roman": [
+    "obi"
+   ]
+  },
+  {
+   "text": "帰",
+   "roman": [
+    "ki"
+   ]
+  },
+  {
+   "text": "帳",
+   "roman": [
+    "tobari"
+   ]
+  },
+  {
+   "text": "帷",
+   "roman": [
+    "i"
+   ]
+  },
+  {
+   "text": "常",
+   "roman": [
+    "jo"
+   ]
+  },
+  {
+   "text": "帽",
+   "roman": [
+    "bo"
+   ]
+  },
+  {
+   "text": "幅",
+   "roman": [
+    "haba"
+   ]
+  },
+  {
+   "text": "幌",
+   "roman": [
+    "horo"
+   ]
+  },
+  {
+   "text": "幕",
+   "roman": [
+    "maku"
+   ]
+  },
+  {
+   "text": "幟",
+   "roman": [
+    "nobori"
+   ]
+  },
+  {
+   "text": "幣",
+   "roman": [
+    "nusa"
+   ]
+  },
+  {
+   "text": "干",
+   "roman": [
+    "kan"
+   ]
+  },
+  {
+   "text": "平",
+   "roman": [
+    "hira"
+   ]
+  },
+  {
+   "text": "幸",
+   "roman": [
+    "ko"
+   ]
+  },
+  {
+   "text": "府",
+   "roman": [
+    "fu"
+   ]
+  },
+  {
+   "text": "座",
+   "roman": [
+    "za"
+   ]
+  },
+  {
+   "text": "庵",
+   "roman": [
+    "iori"
+   ]
+  },
+  {
+   "text": "庸",
+   "roman": [
+    "yo"
+   ]
+  },
+  {
+   "text": "廉",
+   "roman": [
+    "kado"
+   ]
+  },
+  {
+   "text": "廊",
+   "roman": [
+    "ro"
+   ]
+  },
+  {
+   "text": "廐",
+   "roman": [
+    "umaya"
+   ]
+  },
+  {
+   "text": "廟",
+   "roman": [
+    "byo"
+   ]
+  },
+  {
+   "text": "廠",
+   "roman": [
+    "sho"
+   ]
+  },
+  {
+   "text": "廬",
+   "roman": [
+    "ro"
+   ]
+  },
+  {
+   "text": "延",
+   "roman": [
+    "en"
+   ]
+  },
+  {
+   "text": "廻",
+   "roman": [
+    "mi"
+   ]
+  },
+  {
+   "text": "弁",
+   "roman": [
+    "ben"
+   ]
+  },
+  {
+   "text": "弊",
+   "roman": [
+    "hei"
+   ]
+  },
+  {
+   "text": "式",
+   "roman": [
+    "shiki"
+   ]
+  },
+  {
+   "text": "弐",
+   "roman": [
+    "ni"
+   ]
+  },
+  {
+   "text": "弓",
+   "roman": [
+    "yumi"
+   ]
+  },
+  {
+   "text": "弗",
+   "roman": [
+    "futsu"
+   ]
+  },
+  {
+   "text": "弟",
+   "roman": [
+    "ototo"
+   ]
+  },
+  {
+   "text": "弥",
+   "roman": [
+    "bi"
+   ]
+  },
+  {
+   "text": "弦",
+   "roman": [
+    "gen"
+   ]
+  },
+  {
+   "text": "弧",
+   "roman": [
+    "ko"
+   ]
+  },
+  {
+   "text": "弾",
+   "roman": [
+    "dan"
+   ]
+  },
+  {
+   "text": "彎",
+   "roman": [
+    "wan"
+   ]
+  },
+  {
+   "text": "彙",
+   "roman": [
+    "i"
+   ]
+  },
+  {
+   "text": "彝",
+   "roman": [
+    "i"
+   ]
+  },
+  {
+   "text": "彦",
+   "roman": [
+    "hiko"
+   ]
+  },
+  {
+   "text": "役",
+   "roman": [
+    "yaku"
+   ]
+  },
+  {
+   "text": "律",
+   "roman": [
+    "ritsu"
+   ]
+  },
+  {
+   "text": "徒",
+   "roman": [
+    "itazura"
+   ]
+  },
+  {
+   "text": "得",
+   "roman": [
+    "toku"
+   ]
+  },
+  {
+   "text": "御",
+   "roman": [
+    "go"
+   ]
+  },
+  {
+   "text": "微",
+   "roman": [
+    "bi"
+   ]
+  },
+  {
+   "text": "徳",
+   "roman": [
+    "toku"
+   ]
+  },
+  {
+   "text": "忌",
+   "roman": [
+    "ki"
+   ]
+  },
+  {
+   "text": "忍",
+   "roman": [
+    "shinobu"
+   ]
+  },
+  {
+   "text": "応",
+   "roman": [
+    "o"
+   ]
+  },
+  {
+   "text": "忠",
+   "roman": [
+    "chu"
+   ]
+  },
+  {
+   "text": "快",
+   "roman": [
+    "kai"
+   ]
+  },
+  {
+   "text": "忽",
+   "roman": [
+    "kotsu"
+   ]
+  },
+  {
+   "text": "怡",
+   "roman": [
+    "i"
+   ]
+  },
+  {
+   "text": "急",
+   "roman": [
+    "kyu"
+   ]
+  },
+  {
+   "text": "性",
+   "roman": [
+    "sho"
+   ]
+  },
+  {
+   "text": "怨",
+   "roman": [
+    "en"
+   ]
+  },
+  {
+   "text": "怪",
+   "roman": [
+    "kai"
+   ]
+  },
+  {
+   "text": "恒",
+   "roman": [
+    "ko"
+   ]
+  },
+  {
+   "text": "恙",
+   "roman": [
+    "tsutsuga"
+   ]
+  },
+  {
+   "text": "恥",
+   "roman": [
+    "haji"
+   ]
+  },
+  {
+   "text": "恨",
+   "roman": [
+    "han"
+   ]
+  },
+  {
+   "text": "恩",
+   "roman": [
+    "on"
+   ]
+  },
+  {
+   "text": "恵",
+   "roman": [
+    "e"
+   ]
+  },
+  {
+   "text": "悍",
+   "roman": [
+    "kan"
+   ]
+  },
+  {
+   "text": "悔",
+   "roman": [
+    "kai"
+   ]
+  },
+  {
+   "text": "患",
+   "roman": [
+    "kan"
+   ]
+  },
+  {
+   "text": "悦",
+   "roman": [
+    "etsu"
+   ]
+  },
+  {
+   "text": "悶",
+   "roman": [
+    "mon"
+   ]
+  },
+  {
+   "text": "愚",
+   "roman": [
+    "gu"
+   ]
+  },
+  {
+   "text": "慇",
+   "roman": [
+    "in"
+   ]
+  },
+  {
+   "text": "態",
+   "roman": [
+    "tai"
+   ]
+  },
+  {
+   "text": "慣",
+   "roman": [
+    "kan"
+   ]
+  },
+  {
+   "text": "慰",
+   "roman": [
+    "i"
+   ]
+  },
+  {
+   "text": "憂",
+   "roman": [
+    "u"
+   ]
+  },
+  {
+   "text": "憾",
+   "roman": [
+    "kan"
+   ]
+  },
+  {
+   "text": "懐",
+   "roman": [
+    "futokoro"
+   ]
+  },
+  {
+   "text": "戌",
+   "roman": [
+    "inu"
+   ]
+  },
+  {
+   "text": "我",
+   "roman": [
+    "ware"
+   ]
+  },
+  {
+   "text": "戒",
+   "roman": [
+    "kai"
+   ]
+  },
+  {
+   "text": "戟",
+   "roman": [
+    "geki"
+   ]
+  },
+  {
+   "text": "截",
+   "roman": [
+    "setsu"
+   ]
+  },
+  {
+   "text": "戸",
+   "roman": [
+    "to"
+   ]
+  },
+  {
+   "text": "戻",
+   "roman": [
+    "rei"
+   ]
+  },
+  {
+   "text": "扆",
+   "roman": [
+    "i"
+   ]
+  },
+  {
+   "text": "扇",
+   "roman": [
+    "ogi"
+   ]
+  },
+  {
+   "text": "才",
+   "roman": [
+    "sai"
+   ]
+  },
+  {
+   "text": "承",
+   "roman": [
+    "sho"
+   ]
+  },
+  {
+   "text": "技",
+   "roman": [
+    "gi"
+   ]
+  },
+  {
+   "text": "投",
+   "roman": [
+    "-to"
+   ]
+  },
+  {
+   "text": "抛",
+   "roman": [
+    "ho"
+   ]
+  },
+  {
+   "text": "択",
+   "roman": [
+    "-taku"
+   ]
+  },
+  {
+   "text": "押",
+   "roman": [
+    "o"
+   ]
+  },
+  {
+   "text": "拍",
+   "roman": [
+    "haku"
+   ]
+  },
+  {
+   "text": "拐",
+   "roman": [
+    "kai"
+   ]
+  },
+  {
+   "text": "招",
+   "roman": [
+    "sho"
+   ]
+  },
+  {
+   "text": "拳",
+   "roman": [
+    "kobushi"
+   ]
+  },
+  {
+   "text": "拾",
+   "roman": [
+    "ju"
+   ]
+  },
+  {
+   "text": "按",
+   "roman": [
+    "an"
+   ]
+  },
+  {
+   "text": "挺",
+   "roman": [
+    "-cho"
+   ]
+  },
+  {
+   "text": "捌",
+   "roman": [
+    "hachi"
+   ]
+  },
+  {
+   "text": "掌",
+   "roman": [
+    "tenohira"
+   ]
+  },
+  {
+   "text": "掟",
+   "roman": [
+    "okite"
+   ]
+  },
+  {
+   "text": "掵",
+   "roman": [
+    "haba"
+   ]
+  },
+  {
+   "text": "揚",
+   "roman": [
+    "yo"
+   ]
+  },
+  {
+   "text": "換",
+   "roman": [
+    "kan"
+   ]
+  },
+  {
+   "text": "援",
+   "roman": [
+    "en"
+   ]
+  },
+  {
+   "text": "撥",
+   "roman": [
+    "bachi"
+   ]
+  },
+  {
+   "text": "撮",
+   "roman": [
+    "satsu"
+   ]
+  },
+  {
+   "text": "擁",
+   "roman": [
+    "yo"
+   ]
+  },
+  {
+   "text": "操",
+   "roman": [
+    "misao"
+   ]
+  },
+  {
+   "text": "攩",
+   "roman": [
+    "tamo"
+   ]
+  },
+  {
+   "text": "支",
+   "roman": [
+    "shi"
+   ]
+  },
+  {
+   "text": "改",
+   "roman": [
+    "kai"
+   ]
+  },
+  {
+   "text": "政",
+   "roman": [
+    "matsurigoto"
+   ]
+  },
+  {
+   "text": "敏",
+   "roman": [
+    "bin"
+   ]
+  },
+  {
+   "text": "敗",
+   "roman": [
+    "-hai"
+   ]
+  },
+  {
+   "text": "教",
+   "roman": [
+    "kyo"
+   ]
+  },
+  {
+   "text": "敢",
+   "roman": [
+    "kan"
+   ]
+  },
+  {
+   "text": "敦",
+   "roman": [
+    "tai"
+   ]
+  },
+  {
+   "text": "敬",
+   "roman": [
+    "kei"
+   ]
+  },
+  {
+   "text": "敵",
+   "roman": [
+    "teki"
+   ]
+  },
+  {
+   "text": "斎",
+   "roman": [
+    "sai"
+   ]
+  },
+  {
+   "text": "斑",
+   "roman": [
+    "fu"
+   ]
+  },
+  {
+   "text": "斗",
+   "roman": [
+    "to"
+   ]
+  },
+  {
+   "text": "斜",
+   "roman": [
+    "hasu"
+   ]
+  },
+  {
+   "text": "斤",
+   "roman": [
+    "kin"
+   ]
+  },
+  {
+   "text": "斧",
+   "roman": [
+    "ono"
+   ]
+  },
+  {
+   "text": "断",
+   "roman": [
+    "dan"
+   ]
+  },
+  {
+   "text": "旁",
+   "roman": [
+    "tsukuri"
+   ]
+  },
+  {
+   "text": "旅",
+   "roman": [
+    "tabi"
+   ]
+  },
+  {
+   "text": "族",
+   "roman": [
+    "zoku"
+   ]
+  },
+  {
+   "text": "旗",
+   "roman": [
+    "hata"
+   ]
+  },
+  {
+   "text": "旧",
+   "roman": [
+    "kyu"
+   ]
+  },
+  {
+   "text": "旨",
+   "roman": [
+    "mune"
+   ]
+  },
+  {
+   "text": "旬",
+   "roman": [
+    "shun"
+   ]
+  },
+  {
+   "text": "旭",
+   "roman": [
+    "asahi"
+   ]
+  },
+  {
+   "text": "旱",
+   "roman": [
+    "hideri"
+   ]
+  },
+  {
+   "text": "易",
+   "roman": [
+    "eki"
+   ]
+  },
+  {
+   "text": "映",
+   "roman": [
+    "ei"
+   ]
+  },
+  {
+   "text": "昭",
+   "roman": [
+    "sho"
+   ]
+  },
+  {
+   "text": "是",
+   "roman": [
+    "ze"
+   ]
+  },
+  {
+   "text": "晏",
+   "roman": [
+    "an"
+   ]
+  },
+  {
+   "text": "暴",
+   "roman": [
+    "bo"
+   ]
+  },
+  {
+   "text": "晦",
+   "roman": [
+    "kai"
+   ]
+  },
+  {
+   "text": "景",
+   "roman": [
+    "kei"
+   ]
+  },
+  {
+   "text": "暇",
+   "roman": [
+    "hima"
+   ]
+  },
+  {
+   "text": "暈",
+   "roman": [
+    "kasa"
+   ]
+  },
+  {
+   "text": "暗",
+   "roman": [
+    "an"
+   ]
+  },
+  {
+   "text": "暦",
+   "roman": [
+    "koyomi"
+   ]
+  },
+  {
+   "text": "曙",
+   "roman": [
+    "akebono"
+   ]
+  },
+  {
+   "text": "曳",
+   "roman": [
+    "ei"
+   ]
+  },
+  {
+   "text": "更",
+   "roman": [
+    "ko"
+   ]
+  },
+  {
+   "text": "有",
+   "roman": [
+    "yu"
+   ]
+  },
+  {
+   "text": "服",
+   "roman": [
+    "-fuku"
+   ]
+  },
+  {
+   "text": "朕",
+   "roman": [
+    "chin"
+   ]
+  },
+  {
+   "text": "朧",
+   "roman": [
+    "oboro"
+   ]
+  },
+  {
+   "text": "末",
+   "roman": [
+    "sue"
+   ]
+  },
+  {
+   "text": "札",
+   "roman": [
+    "satsu"
+   ]
+  },
+  {
+   "text": "朮",
+   "roman": [
+    "okera"
+   ]
+  },
+  {
+   "text": "朱",
+   "roman": [
+    "ake"
+   ]
+  },
+  {
+   "text": "朴",
+   "roman": [
+    "ho"
+   ]
+  },
+  {
+   "text": "机",
+   "roman": [
+    "tsukue"
+   ]
+  },
+  {
+   "text": "杉",
+   "roman": [
+    "sugi"
+   ]
+  },
+  {
+   "text": "李",
+   "roman": [
+    "sumomo"
+   ]
+  },
+  {
+   "text": "杏",
+   "roman": [
+    "kyo"
+   ]
+  },
+  {
+   "text": "材",
+   "roman": [
+    "zai"
+   ]
+  },
+  {
+   "text": "杓",
+   "roman": [
+    "shaku"
+   ]
+  },
+  {
+   "text": "杖",
+   "roman": [
+    "tsue"
+   ]
+  },
+  {
+   "text": "杜",
+   "roman": [
+    "mori"
+   ]
+  },
+  {
+   "text": "条",
+   "roman": [
+    "kudari"
+   ]
+  },
+  {
+   "text": "杣",
+   "roman": [
+    "soma"
+   ]
+  },
+  {
+   "text": "杮",
+   "roman": [
+    "kokera"
+   ]
+  },
+  {
+   "text": "杯",
+   "roman": [
+    "-hai"
+   ]
+  },
+  {
+   "text": "杳",
+   "roman": [
+    "yo"
+   ]
+  },
+  {
+   "text": "杵",
+   "roman": [
+    "kine"
+   ]
+  },
+  {
+   "text": "板",
+   "roman": [
+    "ita"
+   ]
+  },
+  {
+   "text": "枌",
+   "roman": [
+    "sogi"
+   ]
+  },
+  {
+   "text": "枕",
+   "roman": [
+    "makura"
+   ]
+  },
+  {
+   "text": "枚",
+   "roman": [
+    "hira"
+   ]
+  },
+  {
+   "text": "果",
+   "roman": [
+    "-kwa"
+   ]
+  },
+  {
+   "text": "枠",
+   "roman": [
+    "waku"
+   ]
+  },
+  {
+   "text": "枡",
+   "roman": [
+    "masu"
+   ]
+  },
+  {
+   "text": "架",
+   "roman": [
+    "ka"
+   ]
+  },
+  {
+   "text": "柂",
+   "roman": [
+    "kaji"
+   ]
+  },
+  {
+   "text": "柃",
+   "roman": [
+    "hisakaki"
+   ]
+  },
+  {
+   "text": "柊",
+   "roman": [
+    "hiragi"
+   ]
+  },
+  {
+   "text": "柏",
+   "roman": [
+    "kashiwa"
+   ]
+  },
+  {
+   "text": "某",
+   "roman": [
+    "bo"
+   ]
+  },
+  {
+   "text": "柑",
+   "roman": [
+    "kan"
+   ]
+  },
+  {
+   "text": "柔",
+   "roman": [
+    "ju"
+   ]
+  },
+  {
+   "text": "柘",
+   "roman": [
+    "tsumi"
+   ]
+  },
+  {
+   "text": "柚",
+   "roman": [
+    "yu"
+   ]
+  },
+  {
+   "text": "柝",
+   "roman": [
+    "taku"
+   ]
+  },
+  {
+   "text": "柱",
+   "roman": [
+    "hashira"
+   ]
+  },
+  {
+   "text": "柴",
+   "roman": [
+    "shiba"
+   ]
+  },
+  {
+   "text": "柵",
+   "roman": [
+    "saku"
+   ]
+  },
+  {
+   "text": "柾",
+   "roman": [
+    "masaki"
+   ]
+  },
+  {
+   "text": "柿",
+   "roman": [
+    "kaki"
+   ]
+  },
+  {
+   "text": "栂",
+   "roman": [
+    "tsuga"
+   ]
+  },
+  {
+   "text": "栃",
+   "roman": [
+    "rei"
+   ]
+  },
+  {
+   "text": "栄",
+   "roman": [
+    "ei"
+   ]
+  },
+  {
+   "text": "栓",
+   "roman": [
+    "sen"
+   ]
+  },
+  {
+   "text": "栗",
+   "roman": [
+    "kuri"
+   ]
+  },
+  {
+   "text": "栞",
+   "roman": [
+    "shiori"
+   ]
+  },
+  {
+   "text": "校",
+   "roman": [
+    "-ko"
+   ]
+  },
+  {
+   "text": "株",
+   "roman": [
+    "kabu"
+   ]
+  },
+  {
+   "text": "栲",
+   "roman": [
+    "tae"
+   ]
+  },
+  {
+   "text": "核",
+   "roman": [
+    "kaku"
+   ]
+  },
+  {
+   "text": "格",
+   "roman": [
+    "kaku"
+   ]
+  },
+  {
+   "text": "桁",
+   "roman": [
+    "keta"
+   ]
+  },
+  {
+   "text": "桂",
+   "roman": [
+    "katsura"
+   ]
+  },
+  {
+   "text": "框",
+   "roman": [
+    "kamachi"
+   ]
+  },
+  {
+   "text": "案",
+   "roman": [
+    "an"
+   ]
+  },
+  {
+   "text": "桐",
+   "roman": [
+    "kiri"
+   ]
+  },
+  {
+   "text": "桑",
+   "roman": [
+    "kuwa"
+   ]
+  },
+  {
+   "text": "桒",
+   "roman": [
+    "kuwa"
+   ]
+  },
+  {
+   "text": "桛",
+   "roman": [
+    "kase"
+   ]
+  },
+  {
+   "text": "桴",
+   "roman": [
+    "bachi"
+   ]
+  },
+  {
+   "text": "桶",
+   "roman": [
+    "oke"
+   ]
+  },
+  {
+   "text": "桷",
+   "roman": [
+    "zumi"
+   ]
+  },
+  {
+   "text": "梁",
+   "roman": [
+    "utsubari"
+   ]
+  },
+  {
+   "text": "梓",
+   "roman": [
+    "azusa"
+   ]
+  },
+  {
+   "text": "梛",
+   "roman": [
+    "nagi"
+   ]
+  },
+  {
+   "text": "梟",
+   "roman": [
+    "fukuro"
+   ]
+  },
+  {
+   "text": "梢",
+   "roman": [
+    "kozue"
+   ]
+  },
+  {
+   "text": "梣",
+   "roman": [
+    "toneriko"
+   ]
+  },
+  {
+   "text": "梨",
+   "roman": [
+    "nashi"
+   ]
+  },
+  {
+   "text": "梭",
+   "roman": [
+    "sa"
+   ]
+  },
+  {
+   "text": "械",
+   "roman": [
+    "kai"
+   ]
+  },
+  {
+   "text": "梵",
+   "roman": [
+    "bon"
+   ]
+  },
+  {
+   "text": "梶",
+   "roman": [
+    "kaji"
+   ]
+  },
+  {
+   "text": "棈",
+   "roman": [
+    "abemaki"
+   ]
+  },
+  {
+   "text": "棒",
+   "roman": [
+    "bo"
+   ]
+  },
+  {
+   "text": "棗",
+   "roman": [
+    "natsume"
+   ]
+  },
+  {
+   "text": "棘",
+   "roman": [
+    "toge"
+   ]
+  },
+  {
+   "text": "棚",
+   "roman": [
+    "tana"
+   ]
+  },
+  {
+   "text": "棟",
+   "roman": [
+    "-mune"
+   ]
+  },
+  {
+   "text": "棹",
+   "roman": [
+    "sao"
+   ]
+  },
+  {
+   "text": "棺",
+   "roman": [
+    "hitsugi"
+   ]
+  },
+  {
+   "text": "椅",
+   "roman": [
+    "i"
+   ]
+  },
+  {
+   "text": "椎",
+   "roman": [
+    "shi"
+   ]
+  },
+  {
+   "text": "椒",
+   "roman": [
+    "hajikami"
+   ]
+  },
+  {
+   "text": "椣",
+   "roman": [
+    "shide"
+   ]
+  },
+  {
+   "text": "椹",
+   "roman": [
+    "sawara"
+   ]
+  },
+  {
+   "text": "楊",
+   "roman": [
+    "yo"
+   ]
+  },
+  {
+   "text": "楔",
+   "roman": [
+    "kusabi"
+   ]
+  },
+  {
+   "text": "楝",
+   "roman": [
+    "ochi"
+   ]
+  },
+  {
+   "text": "楡",
+   "roman": [
+    "nire"
+   ]
+  },
+  {
+   "text": "楢",
+   "roman": [
+    "nara"
+   ]
+  },
+  {
+   "text": "楣",
+   "roman": [
+    "magusa"
+   ]
+  },
+  {
+   "text": "楤",
+   "roman": [
+    "tara"
+   ]
+  },
+  {
+   "text": "業",
+   "roman": [
+    "gyo"
+   ]
+  },
+  {
+   "text": "楮",
+   "roman": [
+    "kozo"
+   ]
+  },
+  {
+   "text": "極",
+   "roman": [
+    "goku"
+   ]
+  },
+  {
+   "text": "楷",
+   "roman": [
+    "kai"
+   ]
+  },
+  {
+   "text": "楸",
+   "roman": [
+    "hisagi"
+   ]
+  },
+  {
+   "text": "楼",
+   "roman": [
+    "ro"
+   ]
+  },
+  {
+   "text": "榀",
+   "roman": [
+    "shina"
+   ]
+  },
+  {
+   "text": "榁",
+   "roman": [
+    "muro"
+   ]
+  },
+  {
+   "text": "榊",
+   "roman": [
+    "sakaki"
+   ]
+  },
+  {
+   "text": "榎",
+   "roman": [
+    "e"
+   ]
+  },
+  {
+   "text": "榛",
+   "roman": [
+    "hashibami"
+   ]
+  },
+  {
+   "text": "榧",
+   "roman": [
+    "kaya"
+   ]
+  },
+  {
+   "text": "榾",
+   "roman": [
+    "hota"
+   ]
+  },
+  {
+   "text": "槌",
+   "roman": [
+    "tsuchi"
+   ]
+  },
+  {
+   "text": "槍",
+   "roman": [
+    "yari"
+   ]
+  },
+  {
+   "text": "槐",
+   "roman": [
+    "enju"
+   ]
+  },
+  {
+   "text": "槓",
+   "roman": [
+    "kan"
+   ]
+  },
+  {
+   "text": "槻",
+   "roman": [
+    "tsuki"
+   ]
+  },
+  {
+   "text": "槽",
+   "roman": [
+    "uke"
+   ]
+  },
+  {
+   "text": "樅",
+   "roman": [
+    "momi"
+   ]
+  },
+  {
+   "text": "樋",
+   "roman": [
+    "toi"
+   ]
+  },
+  {
+   "text": "樒",
+   "roman": [
+    "shikimi"
+   ]
+  },
+  {
+   "text": "樟",
+   "roman": [
+    "kusu no ki"
+   ]
+  },
+  {
+   "text": "模",
+   "roman": [
+    "mo"
+   ]
+  },
+  {
+   "text": "樫",
+   "roman": [
+    "kashi"
+   ]
+  },
+  {
+   "text": "樵",
+   "roman": [
+    "kikori"
+   ]
+  },
+  {
+   "text": "樺",
+   "roman": [
+    "kaba"
+   ]
+  },
+  {
+   "text": "樽",
+   "roman": [
+    "taru"
+   ]
+  },
+  {
+   "text": "橅",
+   "roman": [
+    "buna"
+   ]
+  },
+  {
+   "text": "橇",
+   "roman": [
+    "sori"
+   ]
+  },
+  {
+   "text": "橘",
+   "roman": [
+    "tachibana"
+   ]
+  },
+  {
+   "text": "橙",
+   "roman": [
+    "daidai"
+   ]
+  },
+  {
+   "text": "機",
+   "roman": [
+    "ki"
+   ]
+  },
+  {
+   "text": "橡",
+   "roman": [
+    "tsurubami"
+   ]
+  },
+  {
+   "text": "檀",
+   "roman": [
+    "dan"
+   ]
+  },
+  {
+   "text": "檄",
+   "roman": [
+    "geki"
+   ]
+  },
+  {
+   "text": "檜",
+   "roman": [
+    "hinoki"
+   ]
+  },
+  {
+   "text": "櫂",
+   "roman": [
+    "kai"
+   ]
+  },
+  {
+   "text": "櫃",
+   "roman": [
+    "hitsu"
+   ]
+  },
+  {
+   "text": "櫓",
+   "roman": [
+    "yagura"
+   ]
+  },
+  {
+   "text": "櫛",
+   "roman": [
+    "kushi"
+   ]
+  },
+  {
+   "text": "櫟",
+   "roman": [
+    "kunugi"
+   ]
+  },
+  {
+   "text": "欄",
+   "roman": [
+    "ran"
+   ]
+  },
+  {
+   "text": "欅",
+   "roman": [
+    "keyaki"
+   ]
+  },
+  {
+   "text": "次",
+   "roman": [
+    "shi"
+   ]
+  },
+  {
+   "text": "欧",
+   "roman": [
+    "o"
+   ]
+  },
+  {
+   "text": "欲",
+   "roman": [
+    "yoku"
+   ]
+  },
+  {
+   "text": "款",
+   "roman": [
+    "kan"
+   ]
+  },
+  {
+   "text": "歓",
+   "roman": [
+    "kan"
+   ]
+  },
+  {
+   "text": "武",
+   "roman": [
+    "mu"
+   ]
+  },
+  {
+   "text": "歩",
+   "roman": [
+    "ho"
+   ]
+  },
+  {
+   "text": "歯",
+   "roman": [
+    "ha"
+   ]
+  },
+  {
+   "text": "残",
+   "roman": [
+    "zan"
+   ]
+  },
+  {
+   "text": "段",
+   "roman": [
+    "dan"
+   ]
+  },
+  {
+   "text": "殷",
+   "roman": [
+    "in"
+   ]
+  },
+  {
+   "text": "殻",
+   "roman": [
+    "kara"
+   ]
+  },
+  {
+   "text": "殿",
+   "roman": [
+    "tono"
+   ]
+  },
+  {
+   "text": "母",
+   "roman": [
+    "haha"
+   ]
+  },
+  {
+   "text": "毒",
+   "roman": [
+    "doku"
+   ]
+  },
+  {
+   "text": "比",
+   "roman": [
+    "hi"
+   ]
+  },
+  {
+   "text": "毛",
+   "roman": [
+    "ke"
+   ]
+  },
+  {
+   "text": "毬",
+   "roman": [
+    "mari"
+   ]
+  },
+  {
+   "text": "氈",
+   "roman": [
+    "kamo"
+   ]
+  },
+  {
+   "text": "氏",
+   "roman": [
+    "shi"
+   ]
+  },
+  {
+   "text": "民",
+   "roman": [
+    "min"
+   ]
+  },
+  {
+   "text": "氓",
+   "roman": [
+    "bo"
+   ]
+  },
+  {
+   "text": "汁",
+   "roman": [
+    "shiru"
+   ]
+  },
+  {
+   "text": "汚",
+   "roman": [
+    "o"
+   ]
+  },
+  {
+   "text": "汝",
+   "roman": [
+    "nanji"
+   ]
+  },
+  {
+   "text": "汞",
+   "roman": [
+    "ko"
+   ]
+  },
+  {
+   "text": "江",
+   "roman": [
+    "e"
+   ]
+  },
+  {
+   "text": "汽",
+   "roman": [
+    "ki"
+   ]
+  },
+  {
+   "text": "沙",
+   "roman": [
+    "sha"
+   ]
+  },
+  {
+   "text": "没",
+   "roman": [
+    "botsu"
+   ]
+  },
+  {
+   "text": "沢",
+   "roman": [
+    "sawa"
+   ]
+  },
+  {
+   "text": "沼",
+   "roman": [
+    "nu"
+   ]
+  },
+  {
+   "text": "沿",
+   "roman": [
+    "en"
+   ]
+  },
+  {
+   "text": "泊",
+   "roman": [
+    "-haku"
+   ]
+  },
+  {
+   "text": "泡",
+   "roman": [
+    "awa"
+   ]
+  },
+  {
+   "text": "泥",
+   "roman": [
+    "doro"
+   ]
+  },
+  {
+   "text": "注",
+   "roman": [
+    "chu"
+   ]
+  },
+  {
+   "text": "洋",
+   "roman": [
+    "yo"
+   ]
+  },
+  {
+   "text": "洛",
+   "roman": [
+    "raku"
+   ]
+  },
+  {
+   "text": "洞",
+   "roman": [
+    "hora"
+   ]
+  },
+  {
+   "text": "洟",
+   "roman": [
+    "hana"
+   ]
+  },
+  {
+   "text": "津",
+   "roman": [
+    "tsu"
+   ]
+  },
+  {
+   "text": "洩",
+   "roman": [
+    "ei"
+   ]
+  },
+  {
+   "text": "活",
+   "roman": [
+    "katsu"
+   ]
+  },
+  {
+   "text": "浦",
+   "roman": [
+    "ura"
+   ]
+  },
+  {
+   "text": "浪",
+   "roman": [
+    "-ro"
+   ]
+  },
+  {
+   "text": "浬",
+   "roman": [
+    "ri"
+   ]
+  },
+  {
+   "text": "涅",
+   "roman": [
+    "kuri"
+   ]
+  },
+  {
+   "text": "涎",
+   "roman": [
+    "yodari"
+   ]
+  },
+  {
+   "text": "涯",
+   "roman": [
+    "hate"
+   ]
+  },
+  {
+   "text": "液",
+   "roman": [
+    "eki"
+   ]
+  },
+  {
+   "text": "淫",
+   "roman": [
+    "in"
+   ]
+  },
+  {
+   "text": "渇",
+   "roman": [
+    "katsu"
+   ]
+  },
+  {
+   "text": "渚",
+   "roman": [
+    "nagisa"
+   ]
+  },
+  {
+   "text": "渦",
+   "roman": [
+    "ka"
+   ]
+  },
+  {
+   "text": "港",
+   "roman": [
+    "minato"
+   ]
+  },
+  {
+   "text": "渺",
+   "roman": [
+    "byo"
+   ]
+  },
+  {
+   "text": "湯",
+   "roman": [
+    "yu"
+   ]
+  },
+  {
+   "text": "湾",
+   "roman": [
+    "wan"
+   ]
+  },
+  {
+   "text": "満",
+   "roman": [
+    "man"
+   ]
+  },
+  {
+   "text": "源",
+   "roman": [
+    "minamoto"
+   ]
+  },
+  {
+   "text": "準",
+   "roman": [
+    "mizumori"
+   ]
+  },
+  {
+   "text": "溝",
+   "roman": [
+    "ko"
+   ]
+  },
+  {
+   "text": "溶",
+   "roman": [
+    "yo"
+   ]
+  },
+  {
+   "text": "滓",
+   "roman": [
+    "kasu"
+   ]
+  },
+  {
+   "text": "滴",
+   "roman": [
+    "shizuku"
+   ]
+  },
+  {
+   "text": "漁",
+   "roman": [
+    "ryo"
+   ]
+  },
+  {
+   "text": "漆",
+   "roman": [
+    "urushi"
+   ]
+  },
+  {
+   "text": "漏",
+   "roman": [
+    "ro"
+   ]
+  },
+  {
+   "text": "演",
+   "roman": [
+    "en"
+   ]
+  },
+  {
+   "text": "潟",
+   "roman": [
+    "kata"
+   ]
+  },
+  {
+   "text": "潰",
+   "roman": [
+    "kai"
+   ]
+  },
+  {
+   "text": "澗",
+   "roman": [
+    "kan"
+   ]
+  },
+  {
+   "text": "澪",
+   "roman": [
+    "mio"
+   ]
+  },
+  {
+   "text": "澱",
+   "roman": [
+    "den"
+   ]
+  },
+  {
+   "text": "濃",
+   "roman": [
+    "no"
+   ]
+  },
+  {
+   "text": "濠",
+   "roman": [
+    "go"
+   ]
+  },
+  {
+   "text": "濫",
+   "roman": [
+    "ran"
+   ]
+  },
+  {
+   "text": "灘",
+   "roman": [
+    "nada"
+   ]
+  },
+  {
+   "text": "灯",
+   "roman": [
+    "to"
+   ]
+  },
+  {
+   "text": "灰",
+   "roman": [
+    "hai"
+   ]
+  },
+  {
+   "text": "灸",
+   "roman": [
+    "kyu"
+   ]
+  },
+  {
+   "text": "災",
+   "roman": [
+    "sai"
+   ]
+  },
+  {
+   "text": "炉",
+   "roman": [
+    "ro"
+   ]
+  },
+  {
+   "text": "炎",
+   "roman": [
+    "honoo"
+   ]
+  },
+  {
+   "text": "炭",
+   "roman": [
+    "tan"
+   ]
+  },
+  {
+   "text": "炳",
+   "roman": [
+    "hei"
+   ]
+  },
+  {
+   "text": "烏",
+   "roman": [
+    "karasu"
+   ]
+  },
+  {
+   "text": "烛",
+   "roman": [
+    "shoku"
+   ]
+  },
+  {
+   "text": "煙",
+   "roman": [
+    "kemuri"
+   ]
+  },
+  {
+   "text": "煤",
+   "roman": [
+    "susu"
+   ]
+  },
+  {
+   "text": "照",
+   "roman": [
+    "sho"
+   ]
+  },
+  {
+   "text": "煮",
+   "roman": [
+    "ni"
+   ]
+  },
+  {
+   "text": "熊",
+   "roman": [
+    "kuma"
+   ]
+  },
+  {
+   "text": "燐",
+   "roman": [
+    "rin"
+   ]
+  },
+  {
+   "text": "燕",
+   "roman": [
+    "tsubakurame"
+   ]
+  },
+  {
+   "text": "燗",
+   "roman": [
+    "kan"
+   ]
+  },
+  {
+   "text": "燭",
+   "roman": [
+    "shoku"
+   ]
+  },
+  {
+   "text": "燵",
+   "roman": [
+    "tatsu"
+   ]
+  },
+  {
+   "text": "燹",
+   "roman": [
+    "nobi"
+   ]
+  },
+  {
+   "text": "父",
+   "roman": [
+    "chichi"
+   ]
+  },
+  {
+   "text": "爺",
+   "roman": [
+    "ji"
+   ]
+  },
+  {
+   "text": "爻",
+   "roman": [
+    "ko"
+   ]
+  },
+  {
+   "text": "爾",
+   "roman": [
+    "ji"
+   ]
+  },
+  {
+   "text": "牙",
+   "roman": [
+    "ki"
+   ]
+  },
+  {
+   "text": "牛",
+   "roman": [
+    "ushi"
+   ]
+  },
+  {
+   "text": "牢",
+   "roman": [
+    "ro"
+   ]
+  },
+  {
+   "text": "牧",
+   "roman": [
+    "maki"
+   ]
+  },
+  {
+   "text": "犀",
+   "roman": [
+    "sai"
+   ]
+  },
+  {
+   "text": "狆",
+   "roman": [
+    "chin"
+   ]
+  },
+  {
+   "text": "狐",
+   "roman": [
+    "kitsune"
+   ]
+  },
+  {
+   "text": "狛",
+   "roman": [
+    "koma"
+   ]
+  },
+  {
+   "text": "狡",
+   "roman": [
+    "zuru"
+   ]
+  },
+  {
+   "text": "狢",
+   "roman": [
+    "mujina"
+   ]
+  },
+  {
+   "text": "狩",
+   "roman": [
+    "kari"
+   ]
+  },
+  {
+   "text": "狸",
+   "roman": [
+    "tanuki"
+   ]
+  },
+  {
+   "text": "狼",
+   "roman": [
+    "okami"
+   ]
+  },
+  {
+   "text": "猛",
+   "roman": [
+    "mo"
+   ]
+  },
+  {
+   "text": "猟",
+   "roman": [
+    "ryo"
+   ]
+  },
+  {
+   "text": "猪",
+   "roman": [
+    "inoshishi"
+   ]
+  },
+  {
+   "text": "猿",
+   "roman": [
+    "saru"
+   ]
+  },
+  {
+   "text": "獄",
+   "roman": [
+    "goku"
+   ]
+  },
+  {
+   "text": "獅",
+   "roman": [
+    "shi"
+   ]
+  },
+  {
+   "text": "獏",
+   "roman": [
+    "baku"
+   ]
+  },
+  {
+   "text": "獣",
+   "roman": [
+    "kedamono"
+   ]
+  },
+  {
+   "text": "獺",
+   "roman": [
+    "uso"
+   ]
+  },
+  {
+   "text": "玉",
+   "roman": [
+    "tama"
+   ]
+  },
+  {
+   "text": "王",
+   "roman": [
+    "o"
+   ]
+  },
+  {
+   "text": "玖",
+   "roman": [
+    "kyu"
+   ]
+  },
+  {
+   "text": "珍",
+   "roman": [
+    "chin"
+   ]
+  },
+  {
+   "text": "珪",
+   "roman": [
+    "kei"
+   ]
+  },
+  {
+   "text": "球",
+   "roman": [
+    "kyu"
+   ]
+  },
+  {
+   "text": "理",
+   "roman": [
+    "ri"
+   ]
+  },
+  {
+   "text": "琴",
+   "roman": [
+    "koto"
+   ]
+  },
+  {
+   "text": "瑕",
+   "roman": [
+    "ka"
+   ]
+  },
+  {
+   "text": "瑞",
+   "roman": [
+    "zui"
+   ]
+  },
+  {
+   "text": "瑟",
+   "roman": [
+    "shitsu"
+   ]
+  },
+  {
+   "text": "璧",
+   "roman": [
+    "heki"
+   ]
+  },
+  {
+   "text": "環",
+   "roman": [
+    "kan"
+   ]
+  },
+  {
+   "text": "璽",
+   "roman": [
+    "ji"
+   ]
+  },
+  {
+   "text": "瓜",
+   "roman": [
+    "uri"
+   ]
+  },
+  {
+   "text": "瓣",
+   "roman": [
+    "ben"
+   ]
+  },
+  {
+   "text": "瓦",
+   "roman": [
+    "kawara"
+   ]
+  },
+  {
+   "text": "瓮",
+   "roman": [
+    "he"
+   ]
+  },
+  {
+   "text": "瓶",
+   "roman": [
+    "bin"
+   ]
+  },
+  {
+   "text": "瓼",
+   "roman": [
+    "sarake"
+   ]
+  },
+  {
+   "text": "甄",
+   "roman": [
+    "ken"
+   ]
+  },
+  {
+   "text": "甑",
+   "roman": [
+    "koshiki"
+   ]
+  },
+  {
+   "text": "甕",
+   "roman": [
+    "mika"
+   ]
+  },
+  {
+   "text": "産",
+   "roman": [
+    "san"
+   ]
+  },
+  {
+   "text": "甥",
+   "roman": [
+    "oi"
+   ]
+  },
+  {
+   "text": "用",
+   "roman": [
+    "yo"
+   ]
+  },
+  {
+   "text": "田",
+   "roman": [
+    "ta"
+   ]
+  },
+  {
+   "text": "甲",
+   "roman": [
+    "ko"
+   ]
+  },
+  {
+   "text": "男",
+   "roman": [
+    "otoko"
+   ]
+  },
+  {
+   "text": "町",
+   "roman": [
+    "machi"
+   ]
+  },
+  {
+   "text": "画",
+   "roman": [
+    "ga"
+   ]
+  },
+  {
+   "text": "畏",
+   "roman": [
+    "i"
+   ]
+  },
+  {
+   "text": "畑",
+   "roman": [
+    "hatake"
+   ]
+  },
+  {
+   "text": "畝",
+   "roman": [
+    "ho"
+   ]
+  },
+  {
+   "text": "略",
+   "roman": [
+    "ryaku"
+   ]
+  },
+  {
+   "text": "異",
+   "roman": [
+    "i"
+   ]
+  },
+  {
+   "text": "畳",
+   "roman": [
+    "tatami"
+   ]
+  },
+  {
+   "text": "疋",
+   "roman": [
+    "-hiki"
+   ]
+  },
+  {
+   "text": "疣",
+   "roman": [
+    "ibo"
+   ]
+  },
+  {
+   "text": "疳",
+   "roman": [
+    "kan"
+   ]
+  },
+  {
+   "text": "病",
+   "roman": [
+    "yamai"
+   ]
+  },
+  {
+   "text": "痔",
+   "roman": [
+    "ji"
+   ]
+  },
+  {
+   "text": "痕",
+   "roman": [
+    "kon"
+   ]
+  },
+  {
+   "text": "痣",
+   "roman": [
+    "aza"
+   ]
+  },
+  {
+   "text": "痰",
+   "roman": [
+    "tan"
+   ]
+  },
+  {
+   "text": "痴",
+   "roman": [
+    "chi"
+   ]
+  },
+  {
+   "text": "痾",
+   "roman": [
+    "a"
+   ]
+  },
+  {
+   "text": "瘡",
+   "roman": [
+    "kasa"
+   ]
+  },
+  {
+   "text": "瘤",
+   "roman": [
+    "kobu"
+   ]
+  },
+  {
+   "text": "癈",
+   "roman": [
+    "shi"
+   ]
+  },
+  {
+   "text": "癌",
+   "roman": [
+    "gan"
+   ]
+  },
+  {
+   "text": "癖",
+   "roman": [
+    "kuse"
+   ]
+  },
+  {
+   "text": "癤",
+   "roman": [
+    "setsu"
+   ]
+  },
+  {
+   "text": "癩",
+   "roman": [
+    "rai"
+   ]
+  },
+  {
+   "text": "癪",
+   "roman": [
+    "shaku"
+   ]
+  },
+  {
+   "text": "癰",
+   "roman": [
+    "yo"
+   ]
+  },
+  {
+   "text": "発",
+   "roman": [
+    "hatsu"
+   ]
+  },
+  {
+   "text": "登",
+   "roman": [
+    "nobori"
+   ]
+  },
+  {
+   "text": "的",
+   "roman": [
+    "teki"
+   ]
+  },
+  {
+   "text": "皇",
+   "roman": [
+    "ko"
+   ]
+  },
+  {
+   "text": "皨",
+   "roman": [
+    "hoshi"
+   ]
+  },
+  {
+   "text": "皮",
+   "roman": [
+    "kawa"
+   ]
+  },
+  {
+   "text": "皺",
+   "roman": [
+    "sabi"
+   ]
+  },
+  {
+   "text": "皿",
+   "roman": [
+    "sara"
+   ]
+  },
+  {
+   "text": "盆",
+   "roman": [
+    "bon"
+   ]
+  },
+  {
+   "text": "盈",
+   "roman": [
+    "ei"
+   ]
+  },
+  {
+   "text": "益",
+   "roman": [
+    "eki"
+   ]
+  },
+  {
+   "text": "盌",
+   "roman": [
+    "moi"
+   ]
+  },
+  {
+   "text": "監",
+   "roman": [
+    "kan"
+   ]
+  },
+  {
+   "text": "盤",
+   "roman": [
+    "-ban"
+   ]
+  },
+  {
+   "text": "盥",
+   "roman": [
+    "tarai"
+   ]
+  },
+  {
+   "text": "盲",
+   "roman": [
+    "mo"
+   ]
+  },
+  {
+   "text": "直",
+   "roman": [
+    "jiki"
+   ]
+  },
+  {
+   "text": "相",
+   "roman": [
+    "saga"
+   ]
+  },
+  {
+   "text": "盾",
+   "roman": [
+    "tate"
+   ]
+  },
+  {
+   "text": "省",
+   "roman": [
+    "sho"
+   ]
+  },
+  {
+   "text": "眇",
+   "roman": [
+    "byo"
+   ]
+  },
+  {
+   "text": "看",
+   "roman": [
+    "kan"
+   ]
+  },
+  {
+   "text": "県",
+   "roman": [
+    "ken"
+   ]
+  },
+  {
+   "text": "睦",
+   "roman": [
+    "mutsu"
+   ]
+  },
+  {
+   "text": "瞼",
+   "roman": [
+    "mabuta"
+   ]
+  },
+  {
+   "text": "矛",
+   "roman": [
+    "hoko"
+   ]
+  },
+  {
+   "text": "矢",
+   "roman": [
+    "ya"
+   ]
+  },
+  {
+   "text": "矩",
+   "roman": [
+    "ku"
+   ]
+  },
+  {
+   "text": "短",
+   "roman": [
+    "tan"
+   ]
+  },
+  {
+   "text": "石",
+   "roman": [
+    "ishi"
+   ]
+  },
+  {
+   "text": "砂",
+   "roman": [
+    "suna"
+   ]
+  },
+  {
+   "text": "砥",
+   "roman": [
+    "to"
+   ]
+  },
+  {
+   "text": "砦",
+   "roman": [
+    "toride"
+   ]
+  },
+  {
+   "text": "砧",
+   "roman": [
+    "kinuta"
+   ]
+  },
+  {
+   "text": "砲",
+   "roman": [
+    "ho"
+   ]
+  },
+  {
+   "text": "破",
+   "roman": [
+    "ha"
+   ]
+  },
+  {
+   "text": "碁",
+   "roman": [
+    "go"
+   ]
+  },
+  {
+   "text": "碌",
+   "roman": [
+    "roku"
+   ]
+  },
+  {
+   "text": "碍",
+   "roman": [
+    "gai"
+   ]
+  },
+  {
+   "text": "碑",
+   "roman": [
+    "hi"
+   ]
+  },
+  {
+   "text": "碗",
+   "roman": [
+    "wan"
+   ]
+  },
+  {
+   "text": "碰",
+   "roman": [
+    "pon"
+   ]
+  },
+  {
+   "text": "確",
+   "roman": [
+    "kaku"
+   ]
+  },
+  {
+   "text": "磅",
+   "roman": [
+    "pondo"
+   ]
+  },
+  {
+   "text": "磔",
+   "roman": [
+    "haritsuke"
+   ]
+  },
+  {
+   "text": "磧",
+   "roman": [
+    "seki"
+   ]
+  },
+  {
+   "text": "磯",
+   "roman": [
+    "iso"
+   ]
+  },
+  {
+   "text": "礁",
+   "roman": [
+    "sho"
+   ]
+  },
+  {
+   "text": "礫",
+   "roman": [
+    "reki"
+   ]
+  },
+  {
+   "text": "礼",
+   "roman": [
+    "rei"
+   ]
+  },
+  {
+   "text": "祈",
+   "roman": [
+    "ki"
+   ]
+  },
+  {
+   "text": "祖",
+   "roman": [
+    "so"
+   ]
+  },
+  {
+   "text": "祠",
+   "roman": [
+    "hokora"
+   ]
+  },
+  {
+   "text": "祥",
+   "roman": [
+    "sho"
+   ]
+  },
+  {
+   "text": "票",
+   "roman": [
+    "hyo"
+   ]
+  },
+  {
+   "text": "禁",
+   "roman": [
+    "kin"
+   ]
+  },
+  {
+   "text": "禅",
+   "roman": [
+    "zen"
+   ]
+  },
+  {
+   "text": "禊",
+   "roman": [
+    "misogi"
+   ]
+  },
+  {
+   "text": "福",
+   "roman": [
+    "fuku"
+   ]
+  },
+  {
+   "text": "禿",
+   "roman": [
+    "hage"
+   ]
+  },
+  {
+   "text": "秀",
+   "roman": [
+    "shu"
+   ]
+  },
+  {
+   "text": "科",
+   "roman": [
+    "ka"
+   ]
+  },
+  {
+   "text": "秕",
+   "roman": [
+    "shina"
+   ]
+  },
+  {
+   "text": "秣",
+   "roman": [
+    "magusa"
+   ]
+  },
+  {
+   "text": "秤",
+   "roman": [
+    "hakari"
+   ]
+  },
+  {
+   "text": "秭",
+   "roman": [
+    "shi"
+   ]
+  },
+  {
+   "text": "称",
+   "roman": [
+    "sho"
+   ]
+  },
+  {
+   "text": "移",
+   "roman": [
+    "i"
+   ]
+  },
+  {
+   "text": "稀",
+   "roman": [
+    "mare"
+   ]
+  },
+  {
+   "text": "稈",
+   "roman": [
+    "kan"
+   ]
+  },
+  {
+   "text": "税",
+   "roman": [
+    "zei"
+   ]
+  },
+  {
+   "text": "稗",
+   "roman": [
+    "hie"
+   ]
+  },
+  {
+   "text": "稲",
+   "roman": [
+    "ine"
+   ]
+  },
+  {
+   "text": "稷",
+   "roman": [
+    "kibi"
+   ]
+  },
+  {
+   "text": "稿",
+   "roman": [
+    "ko"
+   ]
+  },
+  {
+   "text": "穂",
+   "roman": [
+    "ho"
+   ]
+  },
+  {
+   "text": "積",
+   "roman": [
+    "seki"
+   ]
+  },
+  {
+   "text": "穴",
+   "roman": [
+    "ana"
+   ]
+  },
+  {
+   "text": "竈",
+   "roman": [
+    "kamado"
+   ]
+  },
+  {
+   "text": "立",
+   "roman": [
+    "ritsu"
+   ]
+  },
+  {
+   "text": "竜",
+   "roman": [
+    "ryu"
+   ]
+  },
+  {
+   "text": "童",
+   "roman": [
+    "warashi"
+   ]
+  },
+  {
+   "text": "竽",
+   "roman": [
+    "u"
+   ]
+  },
+  {
+   "text": "竿",
+   "roman": [
+    "-kan"
+   ]
+  },
+  {
+   "text": "笄",
+   "roman": [
+    "kogai"
+   ]
+  },
+  {
+   "text": "笈",
+   "roman": [
+    "oi"
+   ]
+  },
+  {
+   "text": "笏",
+   "roman": [
+    "kotsu"
+   ]
+  },
+  {
+   "text": "笙",
+   "roman": [
+    "sho"
+   ]
+  },
+  {
+   "text": "笛",
+   "roman": [
+    "fue"
+   ]
+  },
+  {
+   "text": "笠",
+   "roman": [
+    "kasa"
+   ]
+  },
+  {
+   "text": "笥",
+   "roman": [
+    "ke"
+   ]
+  },
+  {
+   "text": "笧",
+   "roman": [
+    "shigarami"
+   ]
+  },
+  {
+   "text": "笹",
+   "roman": [
+    "sasa"
+   ]
+  },
+  {
+   "text": "筆",
+   "roman": [
+    "fude"
+   ]
+  },
+  {
+   "text": "筋",
+   "roman": [
+    "suji"
+   ]
+  },
+  {
+   "text": "筌",
+   "roman": [
+    "ue"
+   ]
+  },
+  {
+   "text": "筏",
+   "roman": [
+    "ikada"
+   ]
+  },
+  {
+   "text": "筑",
+   "roman": [
+    "chiku"
+   ]
+  },
+  {
+   "text": "筒",
+   "roman": [
+    "tsutsu"
+   ]
+  },
+  {
+   "text": "策",
+   "roman": [
+    "saku"
+   ]
+  },
+  {
+   "text": "筬",
+   "roman": [
+    "osa"
+   ]
+  },
+  {
+   "text": "筮",
+   "roman": [
+    "medoki"
+   ]
+  },
+  {
+   "text": "筵",
+   "roman": [
+    "mushiro"
+   ]
+  },
+  {
+   "text": "箋",
+   "roman": [
+    "sen"
+   ]
+  },
+  {
+   "text": "箍",
+   "roman": [
+    "taga"
+   ]
+  },
+  {
+   "text": "箏",
+   "roman": [
+    "koto"
+   ]
+  },
+  {
+   "text": "箒",
+   "roman": [
+    "hoki"
+   ]
+  },
+  {
+   "text": "箔",
+   "roman": [
+    "haku"
+   ]
+  },
+  {
+   "text": "箕",
+   "roman": [
+    "mi"
+   ]
+  },
+  {
+   "text": "箙",
+   "roman": [
+    "ebira"
+   ]
+  },
+  {
+   "text": "管",
+   "roman": [
+    "kan"
+   ]
+  },
+  {
+   "text": "箱",
+   "roman": [
+    "hako"
+   ]
+  },
+  {
+   "text": "箸",
+   "roman": [
+    "hashi"
+   ]
+  },
+  {
+   "text": "節",
+   "roman": [
+    "fushi"
+   ]
+  },
+  {
+   "text": "篆",
+   "roman": [
+    "ten"
+   ]
+  },
+  {
+   "text": "篝",
+   "roman": [
+    "kagari"
+   ]
+  },
+  {
+   "text": "篠",
+   "roman": [
+    "shino"
+   ]
+  },
+  {
+   "text": "篦",
+   "roman": [
+    "hera"
+   ]
+  },
+  {
+   "text": "簀",
+   "roman": [
+    "su"
+   ]
+  },
+  {
+   "text": "簇",
+   "roman": [
+    "zoku"
+   ]
+  },
+  {
+   "text": "簎",
+   "roman": [
+    "yasu"
+   ]
+  },
+  {
+   "text": "簓",
+   "roman": [
+    "sasara"
+   ]
+  },
+  {
+   "text": "簡",
+   "roman": [
+    "kan"
+   ]
+  },
+  {
+   "text": "簪",
+   "roman": [
+    "kanzashi"
+   ]
+  },
+  {
+   "text": "簫",
+   "roman": [
+    "sho"
+   ]
+  },
+  {
+   "text": "簾",
+   "roman": [
+    "sudare"
+   ]
+  },
+  {
+   "text": "籌",
+   "roman": [
+    "kazutori"
+   ]
+  },
+  {
+   "text": "籍",
+   "roman": [
+    "seki"
+   ]
+  },
+  {
+   "text": "籐",
+   "roman": [
+    "to"
+   ]
+  },
+  {
+   "text": "籠",
+   "roman": [
+    "kago"
+   ]
+  },
+  {
+   "text": "籬",
+   "roman": [
+    "magaki"
+   ]
+  },
+  {
+   "text": "粃",
+   "roman": [
+    "shina"
+   ]
+  },
+  {
+   "text": "粉",
+   "roman": [
+    "ko"
+   ]
+  },
+  {
+   "text": "粒",
+   "roman": [
+    "tsubu"
+   ]
+  },
+  {
+   "text": "粗",
+   "roman": [
+    "so"
+   ]
+  },
+  {
+   "text": "粟",
+   "roman": [
+    "awa"
+   ]
+  },
+  {
+   "text": "粢",
+   "roman": [
+    "shitogi"
+   ]
+  },
+  {
+   "text": "粥",
+   "roman": [
+    "kayu"
+   ]
+  },
+  {
+   "text": "粽",
+   "roman": [
+    "chimaki"
+   ]
+  },
+  {
+   "text": "精",
+   "roman": [
+    "sei"
+   ]
+  },
+  {
+   "text": "糊",
+   "roman": [
+    "nori"
+   ]
+  },
+  {
+   "text": "糖",
+   "roman": [
+    "to"
+   ]
+  },
+  {
+   "text": "糞",
+   "roman": [
+    "kuso"
+   ]
+  },
+  {
+   "text": "糯",
+   "roman": [
+    "mochi"
+   ]
+  },
+  {
+   "text": "糸",
+   "roman": [
+    "ito"
+   ]
+  },
+  {
+   "text": "紀",
+   "roman": [
+    "ki"
+   ]
+  },
+  {
+   "text": "紅",
+   "roman": [
+    "kurenai"
+   ]
+  },
+  {
+   "text": "紆",
+   "roman": [
+    "u"
+   ]
+  },
+  {
+   "text": "紊",
+   "roman": [
+    "bun"
+   ]
+  },
+  {
+   "text": "紐",
+   "roman": [
+    "himo"
+   ]
+  },
+  {
+   "text": "紗",
+   "roman": [
+    "sha"
+   ]
+  },
+  {
+   "text": "級",
+   "roman": [
+    "kyu"
+   ]
+  },
+  {
+   "text": "素",
+   "roman": [
+    "su"
+   ]
+  },
+  {
+   "text": "紫",
+   "roman": [
+    "murasaki"
+   ]
+  },
+  {
+   "text": "紬",
+   "roman": [
+    "tsumugi"
+   ]
+  },
+  {
+   "text": "紺",
+   "roman": [
+    "kon"
+   ]
+  },
+  {
+   "text": "絁",
+   "roman": [
+    "ashiginu"
+   ]
+  },
+  {
+   "text": "組",
+   "roman": [
+    "kumi"
+   ]
+  },
+  {
+   "text": "絆",
+   "roman": [
+    "kizuna"
+   ]
+  },
+  {
+   "text": "絇",
+   "roman": [
+    "-suga"
+   ]
+  },
+  {
+   "text": "経",
+   "roman": [
+    "kyo"
+   ]
+  },
+  {
+   "text": "絣",
+   "roman": [
+    "kasuri"
+   ]
+  },
+  {
+   "text": "絹",
+   "roman": [
+    "kinu"
+   ]
+  },
+  {
+   "text": "絽",
+   "roman": [
+    "ro"
+   ]
+  },
+  {
+   "text": "継",
+   "roman": [
+    "tsugi"
+   ]
+  },
+  {
+   "text": "綛",
+   "roman": [
+    "kase"
+   ]
+  },
+  {
+   "text": "綜",
+   "roman": [
+    "aze"
+   ]
+  },
+  {
+   "text": "綬",
+   "roman": [
+    "ju"
+   ]
+  },
+  {
+   "text": "維",
+   "roman": [
+    "i"
+   ]
+  },
+  {
+   "text": "綱",
+   "roman": [
+    "tsuna"
+   ]
+  },
+  {
+   "text": "網",
+   "roman": [
+    "ami"
+   ]
+  },
+  {
+   "text": "綿",
+   "roman": [
+    "men"
+   ]
+  },
+  {
+   "text": "緋",
+   "roman": [
+    "hi"
+   ]
+  },
+  {
+   "text": "緑",
+   "roman": [
+    "midori"
+   ]
+  },
+  {
+   "text": "緒",
+   "roman": [
+    "o"
+   ]
+  },
+  {
+   "text": "緘",
+   "roman": [
+    "kan"
+   ]
+  },
+  {
+   "text": "緩",
+   "roman": [
+    "kan"
+   ]
+  },
+  {
+   "text": "緯",
+   "roman": [
+    "i"
+   ]
+  },
+  {
+   "text": "縁",
+   "roman": [
+    "en"
+   ]
+  },
+  {
+   "text": "縄",
+   "roman": [
+    "nawa"
+   ]
+  },
+  {
+   "text": "縊",
+   "roman": [
+    "i"
+   ]
+  },
+  {
+   "text": "縞",
+   "roman": [
+    "shima"
+   ]
+  },
+  {
+   "text": "縢",
+   "roman": [
+    "kana"
+   ]
+  },
+  {
+   "text": "縦",
+   "roman": [
+    "tate"
+   ]
+  },
+  {
+   "text": "繁",
+   "roman": [
+    "han"
+   ]
+  },
+  {
+   "text": "繞",
+   "roman": [
+    "nyo"
+   ]
+  },
+  {
+   "text": "繭",
+   "roman": [
+    "mayu"
+   ]
+  },
+  {
+   "text": "纓",
+   "roman": [
+    "ei"
+   ]
+  },
+  {
+   "text": "纛",
+   "roman": [
+    "to"
+   ]
+  },
+  {
+   "text": "纜",
+   "roman": [
+    "tomozuna"
+   ]
+  },
+  {
+   "text": "缶",
+   "roman": [
+    "kan"
+   ]
+  },
+  {
+   "text": "罠",
+   "roman": [
+    "wana"
+   ]
+  },
+  {
+   "text": "罫",
+   "roman": [
+    "kei"
+   ]
+  },
+  {
+   "text": "罵",
+   "roman": [
+    "ba"
+   ]
+  },
+  {
+   "text": "羅",
+   "roman": [
+    "ra"
+   ]
+  },
+  {
+   "text": "羆",
+   "roman": [
+    "higuma"
+   ]
+  },
+  {
+   "text": "羊",
+   "roman": [
+    "hitsuji"
+   ]
+  },
+  {
+   "text": "群",
+   "roman": [
+    "gun"
+   ]
+  },
+  {
+   "text": "義",
+   "roman": [
+    "gi"
+   ]
+  },
+  {
+   "text": "羹",
+   "roman": [
+    "kan"
+   ]
+  },
+  {
+   "text": "翁",
+   "roman": [
+    "o"
+   ]
+  },
+  {
+   "text": "翳",
+   "roman": [
+    "ei"
+   ]
+  },
+  {
+   "text": "而",
+   "roman": [
+    "ji"
+   ]
+  },
+  {
+   "text": "聖",
+   "roman": [
+    "hijiri"
+   ]
+  },
+  {
+   "text": "聡",
+   "roman": [
+    "so"
+   ]
+  },
+  {
+   "text": "職",
+   "roman": [
+    "shoku"
+   ]
+  },
+  {
+   "text": "聾",
+   "roman": [
+    "ro"
+   ]
+  },
+  {
+   "text": "肆",
+   "roman": [
+    "shi"
+   ]
+  },
+  {
+   "text": "肉",
+   "roman": [
+    "shishi"
+   ]
+  },
+  {
+   "text": "肋",
+   "roman": [
+    "abara"
+   ]
+  },
+  {
+   "text": "肖",
+   "roman": [
+    "sho"
+   ]
+  },
+  {
+   "text": "肘",
+   "roman": [
+    "hiji"
+   ]
+  },
+  {
+   "text": "肚",
+   "roman": [
+    "to"
+   ]
+  },
+  {
+   "text": "肝",
+   "roman": [
+    "kimo"
+   ]
+  },
+  {
+   "text": "股",
+   "roman": [
+    "mata"
+   ]
+  },
+  {
+   "text": "縹",
+   "roman": [
+    "hanada"
+   ]
+  },
+  {
+   "text": "肥",
+   "roman": [
+    "koe"
+   ]
+  },
+  {
+   "text": "育",
+   "roman": [
+    "iku"
+   ]
+  },
+  {
+   "text": "肴",
+   "roman": [
+    "sakana"
+   ]
+  },
+  {
+   "text": "肺",
+   "roman": [
+    "hai"
+   ]
+  },
+  {
+   "text": "胃",
+   "roman": [
+    "i"
+   ]
+  },
+  {
+   "text": "胆",
+   "roman": [
+    "i"
+   ]
+  },
+  {
+   "text": "胎",
+   "roman": [
+    "tai"
+   ]
+  },
+  {
+   "text": "B",
+   "roman": [
+    "b"
+   ]
+  },
+  {
+   "text": "C",
+   "roman": [
+    "c"
+   ]
+  },
+  {
+   "text": "D",
+   "roman": [
+    "d"
+   ]
+  },
+  {
+   "text": "F",
+   "roman": [
+    "f"
+   ]
+  },
+  {
+   "text": "H",
+   "roman": [
+    "h"
+   ]
+  },
+  {
+   "text": "I",
+   "roman": [
+    "i"
+   ]
+  },
+  {
+   "text": "J",
+   "roman": [
+    "j"
+   ]
+  },
+  {
+   "text": "K",
+   "roman": [
+    "k"
+   ]
+  },
+  {
+   "text": "L",
+   "roman": [
+    "l"
+   ]
+  },
+  {
+   "text": "M",
+   "roman": [
+    "m"
+   ]
+  },
+  {
+   "text": "P",
+   "roman": [
+    "p"
+   ]
+  },
+  {
+   "text": "R",
+   "roman": [
+    "r"
+   ]
+  },
+  {
+   "text": "S",
+   "roman": [
+    "s"
+   ]
+  },
+  {
+   "text": "T",
+   "roman": [
+    "t"
+   ]
+  },
+  {
+   "text": "X",
+   "roman": [
+    "x"
+   ]
+  },
+  {
+   "text": "Y",
+   "roman": [
+    "y"
+   ]
+  },
+  {
+   "text": "z",
+   "roman": [
+    "z"
    ]
   }
  ]

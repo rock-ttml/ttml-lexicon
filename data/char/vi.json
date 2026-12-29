@@ -1,0 +1,968 @@
+{
+ "lang": "vi",
+ "name": "越南语",
+ "count": 160,
+ "source": "词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）",
+ "entries": [
+  {
+   "text": "A",
+   "roman": [
+    "a"
+   ]
+  },
+  {
+   "text": "馬",
+   "roman": [
+    "ma"
+   ]
+  },
+  {
+   "text": "西",
+   "roman": [
+    "tay"
+   ]
+  },
+  {
+   "text": "y",
+   "roman": [
+    "y"
+   ]
+  },
+  {
+   "text": "o",
+   "roman": [
+    "o"
+   ]
+  },
+  {
+   "text": "空",
+   "roman": [
+    "khong"
+   ]
+  },
+  {
+   "text": "e",
+   "roman": [
+    "e"
+   ]
+  },
+  {
+   "text": "神",
+   "roman": [
+    "than"
+   ]
+  },
+  {
+   "text": "b",
+   "roman": [
+    "b"
+   ]
+  },
+  {
+   "text": "c",
+   "roman": [
+    "c"
+   ]
+  },
+  {
+   "text": "g",
+   "roman": [
+    "g"
+   ]
+  },
+  {
+   "text": "h",
+   "roman": [
+    "h"
+   ]
+  },
+  {
+   "text": "j",
+   "roman": [
+    "j"
+   ]
+  },
+  {
+   "text": "k",
+   "roman": [
+    "k"
+   ]
+  },
+  {
+   "text": "l",
+   "roman": [
+    "l"
+   ]
+  },
+  {
+   "text": "m",
+   "roman": [
+    "m"
+   ]
+  },
+  {
+   "text": "t",
+   "roman": [
+    "t"
+   ]
+  },
+  {
+   "text": "u",
+   "roman": [
+    "u"
+   ]
+  },
+  {
+   "text": "v",
+   "roman": [
+    "v"
+   ]
+  },
+  {
+   "text": "南",
+   "roman": [
+    "nam"
+   ]
+  },
+  {
+   "text": "北",
+   "roman": [
+    "bac"
+   ]
+  },
+  {
+   "text": "丐",
+   "roman": [
+    "cai"
+   ]
+  },
+  {
+   "text": "丸",
+   "roman": [
+    "hoan"
+   ]
+  },
+  {
+   "text": "乏",
+   "roman": [
+    "buop"
+   ]
+  },
+  {
+   "text": "事",
+   "roman": [
+    "su"
+   ]
+  },
+  {
+   "text": "京",
+   "roman": [
+    "kinh"
+   ]
+  },
+  {
+   "text": "仃",
+   "roman": [
+    "danh"
+   ]
+  },
+  {
+   "text": "侈",
+   "roman": [
+    "xi"
+   ]
+  },
+  {
+   "text": "俣",
+   "roman": [
+    "ngu"
+   ]
+  },
+  {
+   "text": "倅",
+   "roman": [
+    "toi"
+   ]
+  },
+  {
+   "text": "傳",
+   "roman": [
+    "truyen"
+   ]
+  },
+  {
+   "text": "內",
+   "roman": [
+    "noi"
+   ]
+  },
+  {
+   "text": "全",
+   "roman": [
+    "toan"
+   ]
+  },
+  {
+   "text": "冲",
+   "roman": [
+    "suong"
+   ]
+  },
+  {
+   "text": "初",
+   "roman": [
+    "so"
+   ]
+  },
+  {
+   "text": "勢",
+   "roman": [
+    "the"
+   ]
+  },
+  {
+   "text": "卩",
+   "roman": [
+    "tiet"
+   ]
+  },
+  {
+   "text": "古",
+   "roman": [
+    "co"
+   ]
+  },
+  {
+   "text": "吧",
+   "roman": [
+    "bo"
+   ]
+  },
+  {
+   "text": "呐",
+   "roman": [
+    "noi"
+   ]
+  },
+  {
+   "text": "哏",
+   "roman": [
+    "can"
+   ]
+  },
+  {
+   "text": "哙",
+   "roman": [
+    "goi"
+   ]
+  },
+  {
+   "text": "唁",
+   "roman": [
+    "ngon"
+   ]
+  },
+  {
+   "text": "噲",
+   "roman": [
+    "goi"
+   ]
+  },
+  {
+   "text": "坡",
+   "roman": [
+    "bo"
+   ]
+  },
+  {
+   "text": "坦",
+   "roman": [
+    "than"
+   ]
+  },
+  {
+   "text": "坧",
+   "roman": [
+    "gach"
+   ]
+  },
+  {
+   "text": "壙",
+   "roman": [
+    "khoang"
+   ]
+  },
+  {
+   "text": "奵",
+   "roman": [
+    "chay"
+   ]
+  },
+  {
+   "text": "妥",
+   "roman": [
+    "thoa"
+   ]
+  },
+  {
+   "text": "宁",
+   "roman": [
+    "chu"
+   ]
+  },
+  {
+   "text": "寺",
+   "roman": [
+    "tu"
+   ]
+  },
+  {
+   "text": "將",
+   "roman": [
+    "tuong"
+   ]
+  },
+  {
+   "text": "強",
+   "roman": [
+    "cang"
+   ]
+  },
+  {
+   "text": "悴",
+   "roman": [
+    "sot"
+   ]
+  },
+  {
+   "text": "愚",
+   "roman": [
+    "ngu"
+   ]
+  },
+  {
+   "text": "拪",
+   "roman": [
+    "tay"
+   ]
+  },
+  {
+   "text": "揆",
+   "roman": [
+    "coi"
+   ]
+  },
+  {
+   "text": "昆",
+   "roman": [
+    "con"
+   ]
+  },
+  {
+   "text": "時",
+   "roman": [
+    "thi"
+   ]
+  },
+  {
+   "text": "景",
+   "roman": [
+    "canh"
+   ]
+  },
+  {
+   "text": "書",
+   "roman": [
+    "thu"
+   ]
+  },
+  {
+   "text": "每",
+   "roman": [
+    "moi"
+   ]
+  },
+  {
+   "text": "沒",
+   "roman": [
+    "mot"
+   ]
+  },
+  {
+   "text": "没",
+   "roman": [
+    "mot"
+   ]
+  },
+  {
+   "text": "河",
+   "roman": [
+    "ha"
+   ]
+  },
+  {
+   "text": "熤",
+   "roman": [
+    "ruc"
+   ]
+  },
+  {
+   "text": "爲",
+   "roman": [
+    "vi"
+   ]
+  },
+  {
+   "text": "父",
+   "roman": [
+    "phu"
+   ]
+  },
+  {
+   "text": "碎",
+   "roman": [
+    "choi"
+   ]
+  },
+  {
+   "text": "確",
+   "roman": [
+    "xac"
+   ]
+  },
+  {
+   "text": "粘",
+   "roman": [
+    "niem"
+   ]
+  },
+  {
+   "text": "統",
+   "roman": [
+    "thong"
+   ]
+  },
+  {
+   "text": "縂",
+   "roman": [
+    "tong"
+   ]
+  },
+  {
+   "text": "總",
+   "roman": [
+    "tong"
+   ]
+  },
+  {
+   "text": "羅",
+   "roman": [
+    "la"
+   ]
+  },
+  {
+   "text": "義",
+   "roman": [
+    "nghia"
+   ]
+  },
+  {
+   "text": "腋",
+   "roman": [
+    "da"
+   ]
+  },
+  {
+   "text": "苦",
+   "roman": [
+    "kho"
+   ]
+  },
+  {
+   "text": "英",
+   "roman": [
+    "anh"
+   ]
+  },
+  {
+   "text": "藝",
+   "roman": [
+    "nghe"
+   ]
+  },
+  {
+   "text": "藥",
+   "roman": [
+    "duoc"
+   ]
+  },
+  {
+   "text": "訥",
+   "roman": [
+    "dot"
+   ]
+  },
+  {
+   "text": "話",
+   "roman": [
+    "thoai"
+   ]
+  },
+  {
+   "text": "讖",
+   "roman": [
+    "sam"
+   ]
+  },
+  {
+   "text": "蹺",
+   "roman": [
+    "nhieu"
+   ]
+  },
+  {
+   "text": "軿",
+   "roman": [
+    "banh"
+   ]
+  },
+  {
+   "text": "辰",
+   "roman": [
+    "thi"
+   ]
+  },
+  {
+   "text": "辱",
+   "roman": [
+    "nhuc"
+   ]
+  },
+  {
+   "text": "遶",
+   "roman": [
+    "nhieu"
+   ]
+  },
+  {
+   "text": "邊",
+   "roman": [
+    "bien"
+   ]
+  },
+  {
+   "text": "鈘",
+   "roman": [
+    "chi"
+   ]
+  },
+  {
+   "text": "鈙",
+   "roman": [
+    "chia"
+   ]
+  },
+  {
+   "text": "鈽",
+   "roman": [
+    "bua"
+   ]
+  },
+  {
+   "text": "鉆",
+   "roman": [
+    "chem"
+   ]
+  },
+  {
+   "text": "à",
+   "roman": [
+    "a"
+   ]
+  },
+  {
+   "text": "è",
+   "roman": [
+    "e"
+   ]
+  },
+  {
+   "text": "𡨸",
+   "roman": [
+    "chu"
+   ]
+  },
+  {
+   "text": "𡦂",
+   "roman": [
+    "chu"
+   ]
+  },
+  {
+   "text": "Q",
+   "roman": [
+    "q"
+   ]
+  },
+  {
+   "text": "á",
+   "roman": [
+    "a"
+   ]
+  },
+  {
+   "text": "í",
+   "roman": [
+    "i"
+   ]
+  },
+  {
+   "text": "é",
+   "roman": [
+    "e"
+   ]
+  },
+  {
+   "text": "ó",
+   "roman": [
+    "o"
+   ]
+  },
+  {
+   "text": "𢄓",
+   "roman": [
+    "o"
+   ]
+  },
+  {
+   "text": "𨳱",
+   "roman": [
+    "ngo"
+   ]
+  },
+  {
+   "text": "𨷯",
+   "roman": [
+    "cua"
+   ]
+  },
+  {
+   "text": "ô",
+   "roman": [
+    "o"
+   ]
+  },
+  {
+   "text": "ê",
+   "roman": [
+    "e"
+   ]
+  },
+  {
+   "text": "ù",
+   "roman": [
+    "u"
+   ]
+  },
+  {
+   "text": "𤯊",
+   "roman": [
+    "che"
+   ]
+  },
+  {
+   "text": "ú",
+   "roman": [
+    "u"
+   ]
+  },
+  {
+   "text": "ì",
+   "roman": [
+    "i"
+   ]
+  },
+  {
+   "text": "Ý",
+   "roman": [
+    "y"
+   ]
+  },
+  {
+   "text": "𠝓",
+   "roman": [
+    "xe"
+   ]
+  },
+  {
+   "text": "𡍘",
+   "roman": [
+    "che"
+   ]
+  },
+  {
+   "text": "𥻹",
+   "roman": [
+    "che"
+   ]
+  },
+  {
+   "text": "𣴓",
+   "roman": [
+    "can"
+   ]
+  },
+  {
+   "text": "𨨪",
+   "roman": [
+    "che"
+   ]
+  },
+  {
+   "text": "𠳨",
+   "roman": [
+    "hoi"
+   ]
+  },
+  {
+   "text": "𣛧",
+   "roman": [
+    "chuom"
+   ]
+  },
+  {
+   "text": "𡗶",
+   "roman": [
+    "troi"
+   ]
+  },
+  {
+   "text": "𠀧",
+   "roman": [
+    "ba"
+   ]
+  },
+  {
+   "text": "𧵑",
+   "roman": [
+    "cua"
+   ]
+  },
+  {
+   "text": "𠊛",
+   "roman": [
+    "nguoi"
+   ]
+  },
+  {
+   "text": "𦉱",
+   "roman": [
+    "bay"
+   ]
+  },
+  {
+   "text": "㗂",
+   "roman": [
+    "tieng"
+   ]
+  },
+  {
+   "text": "𧗱",
+   "roman": [
+    "ve"
+   ]
+  },
+  {
+   "text": "𡗉",
+   "roman": [
+    "nhieu"
+   ]
+  },
+  {
+   "text": "𠄼",
+   "roman": [
+    "nam"
+   ]
+  },
+  {
+   "text": "𢆥",
+   "roman": [
+    "nam"
+   ]
+  },
+  {
+   "text": "𠄩",
+   "roman": [
+    "hai"
+   ]
+  },
+  {
+   "text": "𦊚",
+   "roman": [
+    "bon"
+   ]
+  },
+  {
+   "text": "𦒹",
+   "roman": [
+    "sau"
+   ]
+  },
+  {
+   "text": "𠃩",
+   "roman": [
+    "chin"
+   ]
+  },
+  {
+   "text": "𤾓",
+   "roman": [
+    "tram"
+   ]
+  },
+  {
+   "text": "𪜚",
+   "roman": [
+    "muoi"
+   ]
+  },
+  {
+   "text": "𬖾",
+   "roman": [
+    "pho"
+   ]
+  },
+  {
+   "text": "𣎃",
+   "roman": [
+    "thang"
+   ]
+  },
+  {
+   "text": "㫻",
+   "roman": [
+    "luon"
+   ]
+  },
+  {
+   "text": "䏾",
+   "roman": [
+    "bong"
+   ]
+  },
+  {
+   "text": "䐗",
+   "roman": [
+    "cha"
+   ]
+  },
+  {
+   "text": "D",
+   "roman": [
+    "d"
+   ]
+  },
+  {
+   "text": "F",
+   "roman": [
+    "f"
+   ]
+  },
+  {
+   "text": "I",
+   "roman": [
+    "i"
+   ]
+  },
+  {
+   "text": "N",
+   "roman": [
+    "n"
+   ]
+  },
+  {
+   "text": "P",
+   "roman": [
+    "p"
+   ]
+  },
+  {
+   "text": "S",
+   "roman": [
+    "s"
+   ]
+  },
+  {
+   "text": "W",
+   "roman": [
+    "w"
+   ]
+  },
+  {
+   "text": "X",
+   "roman": [
+    "x"
+   ]
+  },
+  {
+   "text": "r",
+   "roman": [
+    "r"
+   ]
+  },
+  {
+   "text": "z",
+   "roman": [
+    "z"
+   ]
+  },
+  {
+   "text": "â",
+   "roman": [
+    "a"
+   ]
+  },
+  {
+   "text": "ã",
+   "roman": [
+    "a"
+   ]
+  },
+  {
+   "text": "ò",
+   "roman": [
+    "o"
+   ]
+  },
+  {
+   "text": "õ",
+   "roman": [
+    "o"
+   ]
+  },
+  {
+   "text": "ă",
+   "roman": [
+    "a"
+   ]
+  },
+  {
+   "text": "ũ",
+   "roman": [
+    "u"
+   ]
+  },
+  {
+   "text": "ơ",
+   "roman": [
+    "o"
+   ]
+  },
+  {
+   "text": "ư",
+   "roman": [
+    "u"
+   ]
+  }
+ ]
+}

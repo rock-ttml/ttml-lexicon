@@ -1,7 +1,7 @@
 {
  "lang": "shaoxing",
  "name": "绍兴话（旧表，已并入吴语）",
- "count": 6423,
+ "count": 6425,
  "source": "汉字音典 MCPDict（MIT）；吴语另含小学堂吴语资料库 PDM 补字",
  "entries": [
   {
@@ -38540,6 +38540,18 @@
    "text": "𬮿",
    "roman": [
     "ge"
+   ]
+  },
+  {
+   "text": "覅",
+   "roman": [
+    "fiao"
+   ]
+  },
+  {
+   "text": "𠊎",
+   "roman": [
+    "nga"
    ]
   }
  ]

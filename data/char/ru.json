@@ -1,7 +1,7 @@
 {
  "lang": "ru",
  "name": "俄语",
- "count": 47,
+ "count": 51,
  "source": "工具内置西里尔转写表",
  "entries": [
   {
@@ -284,6 +284,30 @@
    "text": "ґ",
    "roman": [
     "g"
+   ]
+  },
+  {
+   "text": "V",
+   "roman": [
+    "v"
+   ]
+  },
+  {
+   "text": "Z",
+   "roman": [
+    "z"
+   ]
+  },
+  {
+   "text": "ъ",
+   "roman": [
+    "'"
+   ]
+  },
+  {
+   "text": "ь",
+   "roman": [
+    "'"
    ]
   }
  ]

@@ -1,0 +1,230 @@
+{
+ "lang": "uk",
+ "name": "乌克兰语",
+ "count": 37,
+ "source": "词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）",
+ "entries": [
+  {
+   "text": "б",
+   "roman": [
+    "b"
+   ]
+  },
+  {
+   "text": "з",
+   "roman": [
+    "z"
+   ]
+  },
+  {
+   "text": "о",
+   "roman": [
+    "o"
+   ]
+  },
+  {
+   "text": "а",
+   "roman": [
+    "a"
+   ]
+  },
+  {
+   "text": "в",
+   "roman": [
+    "v"
+   ]
+  },
+  {
+   "text": "ж",
+   "roman": [
+    "z"
+   ]
+  },
+  {
+   "text": "й",
+   "roman": [
+    "j"
+   ]
+  },
+  {
+   "text": "у",
+   "roman": [
+    "u"
+   ]
+  },
+  {
+   "text": "я",
+   "roman": [
+    "ja"
+   ]
+  },
+  {
+   "text": "Z",
+   "roman": [
+    "z"
+   ]
+  },
+  {
+   "text": "’",
+   "roman": [
+    "’"
+   ]
+  },
+  {
+   "text": "ґ",
+   "roman": [
+    "g"
+   ]
+  },
+  {
+   "text": "і",
+   "roman": [
+    "i"
+   ]
+  },
+  {
+   "text": "є",
+   "roman": [
+    "je"
+   ]
+  },
+  {
+   "text": "Г",
+   "roman": [
+    "g"
+   ]
+  },
+  {
+   "text": "Д",
+   "roman": [
+    "d"
+   ]
+  },
+  {
+   "text": "Е",
+   "roman": [
+    "e"
+   ]
+  },
+  {
+   "text": "И",
+   "roman": [
+    "i"
+   ]
+  },
+  {
+   "text": "К",
+   "roman": [
+    "k"
+   ]
+  },
+  {
+   "text": "Л",
+   "roman": [
+    "l"
+   ]
+  },
+  {
+   "text": "М",
+   "roman": [
+    "m"
+   ]
+  },
+  {
+   "text": "Н",
+   "roman": [
+    "n"
+   ]
+  },
+  {
+   "text": "П",
+   "roman": [
+    "p"
+   ]
+  },
+  {
+   "text": "Р",
+   "roman": [
+    "r"
+   ]
+  },
+  {
+   "text": "С",
+   "roman": [
+    "s"
+   ]
+  },
+  {
+   "text": "Т",
+   "roman": [
+    "t"
+   ]
+  },
+  {
+   "text": "Ф",
+   "roman": [
+    "f"
+   ]
+  },
+  {
+   "text": "Х",
+   "roman": [
+    "kh"
+   ]
+  },
+  {
+   "text": "Ч",
+   "roman": [
+    "ch"
+   ]
+  },
+  {
+   "text": "Ш",
+   "roman": [
+    "sh"
+   ]
+  },
+  {
+   "text": "ц",
+   "roman": [
+    "ts"
+   ]
+  },
+  {
+   "text": "щ",
+   "roman": [
+    "shch"
+   ]
+  },
+  {
+   "text": "ъ",
+   "roman": [
+    "'"
+   ]
+  },
+  {
+   "text": "ь",
+   "roman": [
+    "'"
+   ]
+  },
+  {
+   "text": "э",
+   "roman": [
+    "e"
+   ]
+  },
+  {
+   "text": "ю",
+   "roman": [
+    "yu"
+   ]
+  },
+  {
+   "text": "ї",
+   "roman": [
+    "yi"
+   ]
+  }
+ ]
+}
