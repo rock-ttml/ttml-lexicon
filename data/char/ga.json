@@ -1,0 +1,152 @@
+{
+ "lang": "ga",
+ "name": "爱尔兰语",
+ "count": 24,
+ "source": "词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）",
+ "entries": [
+  {
+   "text": "F",
+   "roman": [
+    "f"
+   ]
+  },
+  {
+   "text": "S",
+   "roman": [
+    "s"
+   ]
+  },
+  {
+   "text": "a",
+   "roman": [
+    "a"
+   ]
+  },
+  {
+   "text": "b",
+   "roman": [
+    "b"
+   ]
+  },
+  {
+   "text": "c",
+   "roman": [
+    "c"
+   ]
+  },
+  {
+   "text": "d",
+   "roman": [
+    "d"
+   ]
+  },
+  {
+   "text": "e",
+   "roman": [
+    "e"
+   ]
+  },
+  {
+   "text": "g",
+   "roman": [
+    "g"
+   ]
+  },
+  {
+   "text": "h",
+   "roman": [
+    "h"
+   ]
+  },
+  {
+   "text": "i",
+   "roman": [
+    "i"
+   ]
+  },
+  {
+   "text": "l",
+   "roman": [
+    "l"
+   ]
+  },
+  {
+   "text": "m",
+   "roman": [
+    "m"
+   ]
+  },
+  {
+   "text": "n",
+   "roman": [
+    "n"
+   ]
+  },
+  {
+   "text": "o",
+   "roman": [
+    "o"
+   ]
+  },
+  {
+   "text": "p",
+   "roman": [
+    "p"
+   ]
+  },
+  {
+   "text": "r",
+   "roman": [
+    "r"
+   ]
+  },
+  {
+   "text": "t",
+   "roman": [
+    "t"
+   ]
+  },
+  {
+   "text": "u",
+   "roman": [
+    "u"
+   ]
+  },
+  {
+   "text": "v",
+   "roman": [
+    "v"
+   ]
+  },
+  {
+   "text": "á",
+   "roman": [
+    "a"
+   ]
+  },
+  {
+   "text": "é",
+   "roman": [
+    "e"
+   ]
+  },
+  {
+   "text": "í",
+   "roman": [
+    "i"
+   ]
+  },
+  {
+   "text": "ó",
+   "roman": [
+    "o"
+   ]
+  },
+  {
+   "text": "ú",
+   "roman": [
+    "u"
+   ]
+  }
+ ]
+}

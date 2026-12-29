@@ -1,7 +1,7 @@
 {
  "lang": "bal",
  "name": "俾路支语",
- "count": 424,
+ "count": 427,
  "entries": [
   {
    "text": "نام",
@@ -2906,6 +2906,21 @@
    "text": "ع",
    "roman": "'",
    "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ئ",
+   "roman": "y",
+   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）"
+  },
+  {
+   "text": "ه",
+   "roman": "h",
+   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）"
+  },
+  {
+   "text": "ٹ",
+   "roman": "t",
+   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）"
   }
  ]
 }

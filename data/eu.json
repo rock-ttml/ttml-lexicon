@@ -1,0 +1,764 @@
+{
+ "lang": "eu",
+ "name": "巴斯克语",
+ "count": 116,
+ "entries": [
+  {
+   "text": "gamelu",
+   "roman": "gamelu",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "驼",
+   "gloss_en": "camel"
+  },
+  {
+   "text": "zain",
+   "roman": "zain",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "静脉",
+   "gloss_en": "vein"
+  },
+  {
+   "text": "abilidade",
+   "roman": "abilidade",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "skills"
+  },
+  {
+   "text": "ortzegun",
+   "roman": "ortzegun",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "星期四",
+   "gloss_en": "Thursday"
+  },
+  {
+   "text": "egubakoitz",
+   "roman": "egubakoitz",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "星期五",
+   "gloss_en": "Friday"
+  },
+  {
+   "text": "bariku",
+   "roman": "bariku",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "星期五",
+   "gloss_en": "Friday"
+  },
+  {
+   "text": "ortzirale",
+   "roman": "ortzirale",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "星期五",
+   "gloss_en": "Friday"
+  },
+  {
+   "text": "ebiakoitz",
+   "roman": "ebiakoitz",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "星期六",
+   "gloss_en": "Saturday"
+  },
+  {
+   "text": "neskenegun",
+   "roman": "neskenegun",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "星期六",
+   "gloss_en": "Saturday"
+  },
+  {
+   "text": "zapatu",
+   "roman": "zapatu",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "星期六",
+   "gloss_en": "Saturday"
+  },
+  {
+   "text": "domeka",
+   "roman": "domeka",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "星期日",
+   "gloss_en": "Sunday"
+  },
+  {
+   "text": "Eguberri",
+   "roman": "eguberri",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "圣诞节",
+   "gloss_en": "Christmas Day"
+  },
+  {
+   "text": "nitan",
+   "roman": "nitan",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "inessive of ni"
+  },
+  {
+   "text": "ahate",
+   "roman": "ahate",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "子",
+   "gloss_en": "duck"
+  },
+  {
+   "text": "zikoina",
+   "roman": "zikoina",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "鱼",
+   "gloss_en": "stork"
+  },
+  {
+   "text": "antzara",
+   "roman": "antzara",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "子",
+   "gloss_en": "goose"
+  },
+  {
+   "text": "asteburu",
+   "roman": "asteburu",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "周末",
+   "gloss_en": "weekend"
+  },
+  {
+   "text": "astebukaera",
+   "roman": "astebukaera",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "周末",
+   "gloss_en": "weekend"
+  },
+  {
+   "text": "aranondo",
+   "roman": "aranondo",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "子 (树)",
+   "gloss_en": "plum (tree)"
+  },
+  {
+   "text": "sagar",
+   "roman": "sagar",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "果 (水果)",
+   "gloss_en": "apple (fruit)"
+  },
+  {
+   "text": "sagarrondo",
+   "roman": "sagarrondo",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "果树",
+   "gloss_en": "apple tree"
+  },
+  {
+   "text": "urre",
+   "roman": "urre",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "黄金",
+   "gloss_en": "gold"
+  },
+  {
+   "text": "italiera",
+   "roman": "italiera",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "The Italian language"
+  },
+  {
+   "text": "gaztelania",
+   "roman": "gaztelania",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "The Spanish language"
+  },
+  {
+   "text": "gaztelera",
+   "roman": "gaztelera",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "The Spanish language"
+  },
+  {
+   "text": "ingelera",
+   "roman": "ingelera",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "The English language"
+  },
+  {
+   "text": "ingeles",
+   "roman": "ingeles",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "英语",
+   "gloss_en": "English"
+  },
+  {
+   "text": "errusiera",
+   "roman": "errusiera",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "The Russian language"
+  },
+  {
+   "text": "frantses",
+   "roman": "frantses",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "法国语",
+   "gloss_en": "French"
+  },
+  {
+   "text": "alemanera",
+   "roman": "alemanera",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "德国语",
+   "gloss_en": "German language"
+  },
+  {
+   "text": "alemaniar",
+   "roman": "alemaniar",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "德国",
+   "gloss_en": "German"
+  },
+  {
+   "text": "aleman",
+   "roman": "aleman",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "德国",
+   "gloss_en": "German"
+  },
+  {
+   "text": "frantziar",
+   "roman": "frantziar",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "法国语",
+   "gloss_en": "French"
+  },
+  {
+   "text": "daniera",
+   "roman": "daniera",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "丹麦语",
+   "gloss_en": "the Danish language"
+  },
+  {
+   "text": "albaniera",
+   "roman": "albaniera",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "The Albanian language"
+  },
+  {
+   "text": "errumaniera",
+   "roman": "errumaniera",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "The Romanian language"
+  },
+  {
+   "text": "eslovakiera",
+   "roman": "eslovakiera",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "The Slovak language"
+  },
+  {
+   "text": "esloveniera",
+   "roman": "esloveniera",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "The Slovenian language"
+  },
+  {
+   "text": "estoniera",
+   "roman": "estoniera",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "The Estonian language"
+  },
+  {
+   "text": "serbiera",
+   "roman": "serbiera",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "The Serbian language"
+  },
+  {
+   "text": "siziliera",
+   "roman": "siziliera",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "The Sicilian language"
+  },
+  {
+   "text": "okzitaniera",
+   "roman": "okzitaniera",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "The Occitan language"
+  },
+  {
+   "text": "japoniera",
+   "roman": "japoniera",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "The Japanese language"
+  },
+  {
+   "text": "norvegiera",
+   "roman": "norvegiera",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "The Norwegian language"
+  },
+  {
+   "text": "finlandiera",
+   "roman": "finlandiera",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "The Finnish language"
+  },
+  {
+   "text": "portugalera",
+   "roman": "portugalera",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "the Portuguese language"
+  },
+  {
+   "text": "portuges",
+   "roman": "portuges",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "葡萄牙语",
+   "gloss_en": "Portuguese"
+  },
+  {
+   "text": "portugaldar",
+   "roman": "portugaldar",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "葡萄牙语",
+   "gloss_en": "Portuguese"
+  },
+  {
+   "text": "arabiera",
+   "roman": "arabiera",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "The Arabic language"
+  },
+  {
+   "text": "armeniera",
+   "roman": "armeniera",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "亚美尼亚语 (语言)",
+   "gloss_en": "Armenian (language)"
+  },
+  {
+   "text": "azerbaijanera",
+   "roman": "azerbaijanera",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "Azerbaijani (language)"
+  },
+  {
+   "text": "turkiera",
+   "roman": "turkiera",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "The Turkish language"
+  },
+  {
+   "text": "georgiera",
+   "roman": "georgiera",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "The Georgian language"
+  },
+  {
+   "text": "bulgariera",
+   "roman": "bulgariera",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "The Bulgarian language"
+  },
+  {
+   "text": "bielorrusiera",
+   "roman": "bielorrusiera",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "The Belarusian language"
+  },
+  {
+   "text": "bosniera",
+   "roman": "bosniera",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "The Bosnian language"
+  },
+  {
+   "text": "galesera",
+   "roman": "galesera",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "The Welsh language"
+  },
+  {
+   "text": "hungariera",
+   "roman": "hungariera",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "The Hungarian language"
+  },
+  {
+   "text": "islandiera",
+   "roman": "islandiera",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "The Icelandic language"
+  },
+  {
+   "text": "indonesiera",
+   "roman": "indonesiera",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "The Indonesian language"
+  },
+  {
+   "text": "kroaziera",
+   "roman": "kroaziera",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "The Croatian language"
+  },
+  {
+   "text": "korsikera",
+   "roman": "korsikera",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "The Corsican language"
+  },
+  {
+   "text": "mazedoniera",
+   "roman": "mazedoniera",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "The Macedonian language"
+  },
+  {
+   "text": "letoniera",
+   "roman": "letoniera",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "The Latvian language"
+  },
+  {
+   "text": "lituaniera",
+   "roman": "lituaniera",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "The Lithuanian language"
+  },
+  {
+   "text": "mongoliera",
+   "roman": "mongoliera",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "The Mongolian language"
+  },
+  {
+   "text": "poloniera",
+   "roman": "poloniera",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "The Polish language"
+  },
+  {
+   "text": "suediera",
+   "roman": "suediera",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "The Swedish language"
+  },
+  {
+   "text": "txekiera",
+   "roman": "txekiera",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "The Czech language"
+  },
+  {
+   "text": "ukrainera",
+   "roman": "ukrainera",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "The Ukrainian language"
+  },
+  {
+   "text": "vietnamera",
+   "roman": "vietnamera",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "Vietnamese (language)"
+  },
+  {
+   "text": "tailandiera",
+   "roman": "tailandiera",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "The Thai language"
+  },
+  {
+   "text": "italiar",
+   "roman": "italiar",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "意大利语",
+   "gloss_en": "Italian"
+  },
+  {
+   "text": "albaniar",
+   "roman": "albaniar",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "阿拉巴尼亚语",
+   "gloss_en": "Albanian"
+  },
+  {
+   "text": "azerbaijandar",
+   "roman": "azerbaijandar",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "Azeri"
+  },
+  {
+   "text": "austriar",
+   "roman": "austriar",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "澳大利亚",
+   "gloss_en": "Austrian"
+  },
+  {
+   "text": "belgikar",
+   "roman": "belgikar",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "Belgian"
+  },
+  {
+   "text": "bielorrusiar",
+   "roman": "bielorrusiar",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "俄国语",
+   "gloss_en": "Belarusian"
+  },
+  {
+   "text": "bulgariar",
+   "roman": "bulgariar",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "布加利亚语",
+   "gloss_en": "Bulgarian"
+  },
+  {
+   "text": "andorratar",
+   "roman": "andorratar",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "亚多兰",
+   "gloss_en": "Andorran"
+  },
+  {
+   "text": "daniar",
+   "roman": "daniar",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "丹麦",
+   "gloss_en": "Danish"
+  },
+  {
+   "text": "espainiar",
+   "roman": "espainiar",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "西班牙语",
+   "gloss_en": "Spanish"
+  },
+  {
+   "text": "afganistandar",
+   "roman": "afganistandar",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "Afghan"
+  },
+  {
+   "text": "errumaniar",
+   "roman": "errumaniar",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "Romanian"
+  },
+  {
+   "text": "errusiar",
+   "roman": "errusiar",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "俄罗斯",
+   "gloss_en": "Russian"
+  },
+  {
+   "text": "eslovakiar",
+   "roman": "eslovakiar",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "斯洛伐克语",
+   "gloss_en": "Slovak"
+  },
+  {
+   "text": "esloveniar",
+   "roman": "esloveniar",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "Slovenian"
+  },
+  {
+   "text": "estoniar",
+   "roman": "estoniar",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "爱沙尼亚语",
+   "gloss_en": "Estonian"
+  },
+  {
+   "text": "finlandiar",
+   "roman": "finlandiar",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "芬兰语",
+   "gloss_en": "Finnish"
+  },
+  {
+   "text": "hungariar",
+   "roman": "hungariar",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "匈牙利语",
+   "gloss_en": "Hungarian"
+  },
+  {
+   "text": "islandiar",
+   "roman": "islandiar",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "冰岛语",
+   "gloss_en": "Icelandic"
+  },
+  {
+   "text": "japoniar",
+   "roman": "japoniar",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "日本人",
+   "gloss_en": "Japanese"
+  },
+  {
+   "text": "kroaziar",
+   "roman": "kroaziar",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "克罗地亚语",
+   "gloss_en": "Croatian"
+  },
+  {
+   "text": "bretoiera",
+   "roman": "bretoiera",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "The Breton language"
+  },
+  {
+   "text": "asturiera",
+   "roman": "asturiera",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "The Asturian language"
+  },
+  {
+   "text": "somaliera",
+   "roman": "somaliera",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "the Somali language"
+  },
+  {
+   "text": "dutxa",
+   "roman": "dutxa",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "淋浴",
+   "gloss_en": "shower"
+  },
+  {
+   "text": "pertsona",
+   "roman": "pertsona",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "个人",
+   "gloss_en": "person"
+  },
+  {
+   "text": "intersexualitate",
+   "roman": "intersexualitate",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "intersexuality"
+  },
+  {
+   "text": "ekranoplano",
+   "roman": "ekranoplano",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "ekranoplan"
+  },
+  {
+   "text": "Joana",
+   "roman": "joana",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "女性名字",
+   "gloss_en": "a female given name"
+  },
+  {
+   "text": "saguzar",
+   "roman": "saguzar",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "蝙蝠",
+   "gloss_en": "bat"
+  },
+  {
+   "text": "gauenara",
+   "roman": "gauenara",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "蝙蝠",
+   "gloss_en": "bat"
+  },
+  {
+   "text": "izotz",
+   "roman": "izotz",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "冰",
+   "gloss_en": "ice"
+  },
+  {
+   "text": "txirula",
+   "roman": "txirula",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "笛子",
+   "gloss_en": "flute"
+  },
+  {
+   "text": "danbor",
+   "roman": "danbor",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "drum (instrument)"
+  },
+  {
+   "text": "hegazkin",
+   "roman": "hegazkin",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "飞机",
+   "gloss_en": "aeroplane, airplane, plane"
+  },
+  {
+   "text": "biolin",
+   "roman": "biolin",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "violin (instrument)"
+  },
+  {
+   "text": "labur",
+   "roman": "labur",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "短暂",
+   "gloss_en": "short"
+  },
+  {
+   "text": "inurri",
+   "roman": "inurri",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "蚂",
+   "gloss_en": "ant"
+  },
+  {
+   "text": "txingurri",
+   "roman": "txingurri",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "蚂",
+   "gloss_en": "ant"
+  },
+  {
+   "text": "inurritegi",
+   "roman": "inurritegi",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "虫",
+   "gloss_en": "anthill"
+  },
+  {
+   "text": "abizen",
+   "roman": "abizen",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "姓名",
+   "gloss_en": "surname"
+  },
+  {
+   "text": "deitura",
+   "roman": "deitura",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "姓名",
+   "gloss_en": "surname"
+  },
+  {
+   "text": "maionesa",
+   "roman": "maionesa",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "mayonnaise"
+  },
+  {
+   "text": "azukre",
+   "roman": "azukre",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "糖",
+   "gloss_en": "sugar"
+  }
+ ]
+}

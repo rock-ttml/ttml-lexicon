@@ -1,0 +1,911 @@
+{
+ "lang": "lt",
+ "name": "立陶宛语",
+ "count": 150,
+ "entries": [
+  {
+   "text": "judintinas",
+   "roman": "judintinas",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "participle of necessity of judinti"
+  },
+  {
+   "text": "judinte",
+   "roman": "judinte",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "adverbial būdinys participle of judinti"
+  },
+  {
+   "text": "judintinai",
+   "roman": "judintinai",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "adverbial būdinys participle of judinti"
+  },
+  {
+   "text": "atkeliauti",
+   "roman": "atkeliauti",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "to arrive or come by travelling"
+  },
+  {
+   "text": "apkeliauti",
+   "roman": "apkeliauti",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "to travel all over"
+  },
+  {
+   "text": "nukeliauti",
+   "roman": "nukeliauti",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "to travel to"
+  },
+  {
+   "text": "parkeliauti",
+   "roman": "parkeliauti",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "to return home from travelling"
+  },
+  {
+   "text": "keliautinas",
+   "roman": "keliautinas",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "participle of necessity of keliauti"
+  },
+  {
+   "text": "keliaute",
+   "roman": "keliaute",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "adverbial būdinys participle of keliauti"
+  },
+  {
+   "text": "keliautinai",
+   "roman": "keliautinai",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "adverbial būdinys participle of keliauti"
+  },
+  {
+   "text": "apkeliautinas",
+   "roman": "apkeliautinas",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "participle of necessity of apkeliauti"
+  },
+  {
+   "text": "atkeliautinas",
+   "roman": "atkeliautinas",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "participle of necessity of atkeliauti"
+  },
+  {
+   "text": "reikalingas",
+   "roman": "reikalingas",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "needed, necessary, required"
+  },
+  {
+   "text": "nukeliautinas",
+   "roman": "nukeliautinas",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "participle of necessity of nukeliauti"
+  },
+  {
+   "text": "parkeliautinas",
+   "roman": "parkeliautinas",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "participle of necessity of parkeliauti"
+  },
+  {
+   "text": "prakeliautinas",
+   "roman": "prakeliautinas",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "participle of necessity of prakeliauti"
+  },
+  {
+   "text": "pudelis",
+   "roman": "pudelis",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "poodle"
+  },
+  {
+   "text": "skalikas",
+   "roman": "skalikas",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "hound"
+  },
+  {
+   "text": "dogas",
+   "roman": "dogas",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "boarhound"
+  },
+  {
+   "text": "buldogas",
+   "roman": "buldogas",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "牛狗",
+   "gloss_en": "bulldog"
+  },
+  {
+   "text": "buldogai",
+   "roman": "buldogai",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "nominative/vocative plural of buldogas"
+  },
+  {
+   "text": "bulmastifas",
+   "roman": "bulmastifas",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "Bullmastiff"
+  },
+  {
+   "text": "kuvasas",
+   "roman": "kuvasas",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "Kuvasz"
+  },
+  {
+   "text": "komondoras",
+   "roman": "komondoras",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "Komondor"
+  },
+  {
+   "text": "sutrukdytinas",
+   "roman": "sutrukdytinas",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "participle of necessity of sutrukdyti"
+  },
+  {
+   "text": "transliteruoti",
+   "roman": "transliteruoti",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "to transliterate"
+  },
+  {
+   "text": "signalizuotinas",
+   "roman": "signalizuotinas",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "participle of necessity of signalizuoti"
+  },
+  {
+   "text": "gauti",
+   "roman": "gauti",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "to get, to obtain, to gain"
+  },
+  {
+   "text": "bendrautinas",
+   "roman": "bendrautinas",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "participle of necessity of bendrauti"
+  },
+  {
+   "text": "gautinas",
+   "roman": "gautinas",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "participle of necessity of gauti"
+  },
+  {
+   "text": "gaudamas",
+   "roman": "gaudamas",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "adverbial pusdalyvis participle of gauti"
+  },
+  {
+   "text": "gaute",
+   "roman": "gaute",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "adverbial būdinys participle of gauti"
+  },
+  {
+   "text": "gautinai",
+   "roman": "gautinai",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "adverbial būdinys participle of gauti"
+  },
+  {
+   "text": "apgautinas",
+   "roman": "apgautinas",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "participle of necessity of apgauti"
+  },
+  {
+   "text": "apgaute",
+   "roman": "apgaute",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "adverbial būdinys participle of apgauti"
+  },
+  {
+   "text": "apgautinai",
+   "roman": "apgautinai",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "adverbial būdinys participle of apgauti"
+  },
+  {
+   "text": "vaizdingas",
+   "roman": "vaizdingas",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "画画的",
+   "gloss_en": "picturesque"
+  },
+  {
+   "text": "vaizdingumas",
+   "roman": "vaizdingumas",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "画画的",
+   "gloss_en": "picturesqueness"
+  },
+  {
+   "text": "vaizdinga",
+   "roman": "vaizdinga",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "inflection of vaizdingas:"
+  },
+  {
+   "text": "vaizdingos",
+   "roman": "vaizdingos",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "inflection of vaizdingas:"
+  },
+  {
+   "text": "vaizdingai",
+   "roman": "vaizdingai",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "picturesquely"
+  },
+  {
+   "text": "vaizdingosios",
+   "roman": "vaizdingosios",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "inflection of vaizdingas:"
+  },
+  {
+   "text": "pingvinas",
+   "roman": "pingvinas",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "企",
+   "gloss_en": "penguin"
+  },
+  {
+   "text": "vaizdas",
+   "roman": "vaizdas",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "view, sight"
+  },
+  {
+   "text": "vaizdingiausias",
+   "roman": "vaizdingiausias",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "inflection of vaizdingas:"
+  },
+  {
+   "text": "vaizdingiausia",
+   "roman": "vaizdingiausia",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "inflection of vaizdingas:"
+  },
+  {
+   "text": "vaizdingiausios",
+   "roman": "vaizdingiausios",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "inflection of vaizdingas:"
+  },
+  {
+   "text": "vaizdinis",
+   "roman": "vaizdinis",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "graphic, visual"
+  },
+  {
+   "text": "vaizdingiausiosios",
+   "roman": "vaizdingiausiosios",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "inflection of vaizdingas:"
+  },
+  {
+   "text": "vaizdinys",
+   "roman": "vaizdinys",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "mental image; idea; notion"
+  },
+  {
+   "text": "judindamas",
+   "roman": "judindamas",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "adverbial pusdalyvis participle of judinti"
+  },
+  {
+   "text": "judindavus",
+   "roman": "judindavus",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "frequentative past adverbial padalyvis participle of judinti"
+  },
+  {
+   "text": "prakeliauti",
+   "roman": "prakeliauti",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "to go or pass by or past; to drive by, to drive past"
+  },
+  {
+   "text": "keliaudamas",
+   "roman": "keliaudamas",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "adverbial pusdalyvis participle of keliauti"
+  },
+  {
+   "text": "keliaudavus",
+   "roman": "keliaudavus",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "frequentative past adverbial padalyvis participle of keliauti"
+  },
+  {
+   "text": "apkeliaudamas",
+   "roman": "apkeliaudamas",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "adverbial pusdalyvis participle of apkeliauti"
+  },
+  {
+   "text": "apkeliaudavus",
+   "roman": "apkeliaudavus",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "frequentative past adverbial padalyvis participle of apkeliauti"
+  },
+  {
+   "text": "apkeliaute",
+   "roman": "apkeliaute",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "adverbial būdinys participle of apkeliauti"
+  },
+  {
+   "text": "apkeliautinai",
+   "roman": "apkeliautinai",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "adverbial būdinys participle of apkeliauti"
+  },
+  {
+   "text": "atkeliaudamas",
+   "roman": "atkeliaudamas",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "adverbial pusdalyvis participle of atkeliauti"
+  },
+  {
+   "text": "atkeliaudavus",
+   "roman": "atkeliaudavus",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "frequentative past adverbial padalyvis participle of atkeliauti"
+  },
+  {
+   "text": "atkeliaute",
+   "roman": "atkeliaute",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "adverbial būdinys participle of atkeliauti"
+  },
+  {
+   "text": "atkeliautinai",
+   "roman": "atkeliautinai",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "adverbial būdinys participle of atkeliauti"
+  },
+  {
+   "text": "nukeliaudamas",
+   "roman": "nukeliaudamas",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "adverbial pusdalyvis participle of nukeliauti"
+  },
+  {
+   "text": "nukeliaudavus",
+   "roman": "nukeliaudavus",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "frequentative past adverbial padalyvis participle of nukeliauti"
+  },
+  {
+   "text": "nukeliaute",
+   "roman": "nukeliaute",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "adverbial būdinys participle of nukeliauti"
+  },
+  {
+   "text": "nukeliautinai",
+   "roman": "nukeliautinai",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "adverbial būdinys participle of nukeliauti"
+  },
+  {
+   "text": "parkeliaudamas",
+   "roman": "parkeliaudamas",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "adverbial pusdalyvis participle of parkeliauti"
+  },
+  {
+   "text": "parkeliaudavus",
+   "roman": "parkeliaudavus",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "frequentative past adverbial padalyvis participle of parkeliauti"
+  },
+  {
+   "text": "parkeliaute",
+   "roman": "parkeliaute",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "adverbial būdinys participle of parkeliauti"
+  },
+  {
+   "text": "parkeliautinai",
+   "roman": "parkeliautinai",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "adverbial būdinys participle of parkeliauti"
+  },
+  {
+   "text": "prakeliaudamas",
+   "roman": "prakeliaudamas",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "adverbial pusdalyvis participle of prakeliauti"
+  },
+  {
+   "text": "prakeliaudavus",
+   "roman": "prakeliaudavus",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "frequentative past adverbial padalyvis participle of prakeliauti"
+  },
+  {
+   "text": "prakeliaute",
+   "roman": "prakeliaute",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "adverbial būdinys participle of prakeliauti"
+  },
+  {
+   "text": "prakeliautinai",
+   "roman": "prakeliautinai",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "adverbial būdinys participle of prakeliauti"
+  },
+  {
+   "text": "keliaujantys",
+   "roman": "keliaujantys",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "nominative/vocative masculine plural of keliaujantis"
+  },
+  {
+   "text": "keliaujanti",
+   "roman": "keliaujanti",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "nominative/vocative feminine singular of keliaujantis"
+  },
+  {
+   "text": "keliaujantysis",
+   "roman": "keliaujantysis",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "pronominal nominative/vocative masculine singular of keliaujantis"
+  },
+  {
+   "text": "keliaujantieji",
+   "roman": "keliaujantieji",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "pronominal nominative/vocative masculine plural of keliaujantis"
+  },
+  {
+   "text": "keliaujantiesiems",
+   "roman": "keliaujantiesiems",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "pronominal dative masculine plural of keliaujantis"
+  },
+  {
+   "text": "apkeliaujantys",
+   "roman": "apkeliaujantys",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "nominative/vocative masculine plural of apkeliaujantis"
+  },
+  {
+   "text": "apkeliaujanti",
+   "roman": "apkeliaujanti",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "nominative/vocative feminine singular of apkeliaujantis"
+  },
+  {
+   "text": "apkeliaujantysis",
+   "roman": "apkeliaujantysis",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "pronominal nominative/vocative masculine singular of apkeliaujantis"
+  },
+  {
+   "text": "apkeliaujantieji",
+   "roman": "apkeliaujantieji",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "pronominal nominative/vocative masculine plural of apkeliaujantis"
+  },
+  {
+   "text": "apkeliaujantiesiems",
+   "roman": "apkeliaujantiesiems",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "pronominal dative masculine plural of apkeliaujantis"
+  },
+  {
+   "text": "atkeliaujantys",
+   "roman": "atkeliaujantys",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "nominative/vocative masculine plural of atkeliaujantis"
+  },
+  {
+   "text": "atkeliaujanti",
+   "roman": "atkeliaujanti",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "nominative/vocative feminine singular of atkeliaujantis"
+  },
+  {
+   "text": "atkeliaujantysis",
+   "roman": "atkeliaujantysis",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "pronominal nominative/vocative masculine singular of atkeliaujantis"
+  },
+  {
+   "text": "atkeliaujantieji",
+   "roman": "atkeliaujantieji",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "pronominal nominative/vocative masculine plural of atkeliaujantis"
+  },
+  {
+   "text": "atkeliaujantiesiems",
+   "roman": "atkeliaujantiesiems",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "pronominal dative masculine plural of atkeliaujantis"
+  },
+  {
+   "text": "nukeliaujantys",
+   "roman": "nukeliaujantys",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "nominative/vocative masculine plural of nukeliaujantis"
+  },
+  {
+   "text": "nukeliaujanti",
+   "roman": "nukeliaujanti",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "nominative/vocative feminine singular of nukeliaujantis"
+  },
+  {
+   "text": "nukeliaujantysis",
+   "roman": "nukeliaujantysis",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "pronominal nominative/vocative masculine singular of nukeliaujantis"
+  },
+  {
+   "text": "nukeliaujantieji",
+   "roman": "nukeliaujantieji",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "pronominal nominative/vocative masculine plural of nukeliaujantis"
+  },
+  {
+   "text": "nukeliaujantiesiems",
+   "roman": "nukeliaujantiesiems",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "pronominal dative masculine plural of nukeliaujantis"
+  },
+  {
+   "text": "parkeliaujantys",
+   "roman": "parkeliaujantys",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "nominative/vocative masculine plural of parkeliaujantis"
+  },
+  {
+   "text": "parkeliaujanti",
+   "roman": "parkeliaujanti",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "nominative/vocative feminine singular of parkeliaujantis"
+  },
+  {
+   "text": "parkeliaujantysis",
+   "roman": "parkeliaujantysis",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "pronominal nominative/vocative masculine singular of parkeliaujantis"
+  },
+  {
+   "text": "parkeliaujantieji",
+   "roman": "parkeliaujantieji",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "pronominal nominative/vocative masculine plural of parkeliaujantis"
+  },
+  {
+   "text": "parkeliaujantiesiems",
+   "roman": "parkeliaujantiesiems",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "pronominal dative masculine plural of parkeliaujantis"
+  },
+  {
+   "text": "prakeliaujantys",
+   "roman": "prakeliaujantys",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "nominative/vocative masculine plural of prakeliaujantis"
+  },
+  {
+   "text": "prakeliaujanti",
+   "roman": "prakeliaujanti",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "nominative/vocative feminine singular of prakeliaujantis"
+  },
+  {
+   "text": "prakeliaujantysis",
+   "roman": "prakeliaujantysis",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "pronominal nominative/vocative masculine singular of prakeliaujantis"
+  },
+  {
+   "text": "prakeliaujantieji",
+   "roman": "prakeliaujantieji",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "pronominal nominative/vocative masculine plural of prakeliaujantis"
+  },
+  {
+   "text": "prakeliaujantiesiems",
+   "roman": "prakeliaujantiesiems",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "pronominal dative masculine plural of prakeliaujantis"
+  },
+  {
+   "text": "sutrukdydamas",
+   "roman": "sutrukdydamas",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "adverbial pusdalyvis participle of sutrukdyti"
+  },
+  {
+   "text": "sutrukdydavus",
+   "roman": "sutrukdydavus",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "frequentative past adverbial padalyvis participle of sutrukdyti"
+  },
+  {
+   "text": "sutrukdyte",
+   "roman": "sutrukdyte",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "adverbial būdinys participle of sutrukdyti"
+  },
+  {
+   "text": "sutrukdytinai",
+   "roman": "sutrukdytinai",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "adverbial būdinys participle of sutrukdyti"
+  },
+  {
+   "text": "transliteruotinas",
+   "roman": "transliteruotinas",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "participle of necessity of transliteruoti"
+  },
+  {
+   "text": "transliteruodamas",
+   "roman": "transliteruodamas",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "adverbial pusdalyvis participle of transliteruoti"
+  },
+  {
+   "text": "transliteruodavus",
+   "roman": "transliteruodavus",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "frequentative past adverbial padalyvis participle of transliteruoti"
+  },
+  {
+   "text": "transliteruote",
+   "roman": "transliteruote",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "adverbial būdinys participle of transliteruoti"
+  },
+  {
+   "text": "transliteruotinai",
+   "roman": "transliteruotinai",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "adverbial būdinys participle of transliteruoti"
+  },
+  {
+   "text": "signalizuodamas",
+   "roman": "signalizuodamas",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "adverbial pusdalyvis participle of signalizuoti"
+  },
+  {
+   "text": "signalizuodavus",
+   "roman": "signalizuodavus",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "frequentative past adverbial padalyvis participle of signalizuoti"
+  },
+  {
+   "text": "signalizuote",
+   "roman": "signalizuote",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "adverbial būdinys participle of signalizuoti"
+  },
+  {
+   "text": "signalizuotinai",
+   "roman": "signalizuotinai",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "adverbial būdinys participle of signalizuoti"
+  },
+  {
+   "text": "bendraudamas",
+   "roman": "bendraudamas",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "adverbial pusdalyvis participle of bendrauti"
+  },
+  {
+   "text": "bendraudavus",
+   "roman": "bendraudavus",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "frequentative past adverbial padalyvis participle of bendrauti"
+  },
+  {
+   "text": "bendraute",
+   "roman": "bendraute",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "adverbial būdinys participle of bendrauti"
+  },
+  {
+   "text": "bendrautinai",
+   "roman": "bendrautinai",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "adverbial būdinys participle of bendrauti"
+  },
+  {
+   "text": "gaudavus",
+   "roman": "gaudavus",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "frequentative past adverbial padalyvis participle of gauti"
+  },
+  {
+   "text": "apgaudamas",
+   "roman": "apgaudamas",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "adverbial pusdalyvis participle of apgauti"
+  },
+  {
+   "text": "apgaudavus",
+   "roman": "apgaudavus",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "frequentative past adverbial padalyvis participle of apgauti"
+  },
+  {
+   "text": "vaizdingi",
+   "roman": "vaizdingi",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "nominative/vocative masculine plural of vaizdingas"
+  },
+  {
+   "text": "vaizdingasis",
+   "roman": "vaizdingasis",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "pronominal nominative/vocative masculine singular of vaizdingas"
+  },
+  {
+   "text": "vaizdingojo",
+   "roman": "vaizdingojo",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "pronominal genitive masculine singular of vaizdingas"
+  },
+  {
+   "text": "vaizdingajam",
+   "roman": "vaizdingajam",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "pronominal dative masculine singular of vaizdingas"
+  },
+  {
+   "text": "vaizdinguoju",
+   "roman": "vaizdinguoju",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "pronominal instrumental masculine singular of vaizdingas"
+  },
+  {
+   "text": "vaizdingajame",
+   "roman": "vaizdingajame",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "pronominal locative masculine singular of vaizdingas"
+  },
+  {
+   "text": "vaizdingieji",
+   "roman": "vaizdingieji",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "pronominal nominative/vocative masculine plural of vaizdingas"
+  },
+  {
+   "text": "vaizdingiesiems",
+   "roman": "vaizdingiesiems",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "pronominal dative masculine plural of vaizdingas"
+  },
+  {
+   "text": "vaizdinguosius",
+   "roman": "vaizdinguosius",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "pronominal accusative masculine plural of vaizdingas"
+  },
+  {
+   "text": "vaizdingaisiais",
+   "roman": "vaizdingaisiais",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "pronominal instrumental masculine plural of vaizdingas"
+  },
+  {
+   "text": "vaizdinguosiuose",
+   "roman": "vaizdinguosiuose",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "pronominal locative masculine plural of vaizdingas"
+  },
+  {
+   "text": "vaizdingoji",
+   "roman": "vaizdingoji",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "pronominal nominative/vocative feminine singular of vaizdingas"
+  },
+  {
+   "text": "vaizdingajai",
+   "roman": "vaizdingajai",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "pronominal dative feminine singular of vaizdingas"
+  },
+  {
+   "text": "vaizdingojoje",
+   "roman": "vaizdingojoje",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "pronominal locative feminine singular of vaizdingas"
+  },
+  {
+   "text": "vaizdingosioms",
+   "roman": "vaizdingosioms",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "pronominal dative feminine plural of vaizdingas"
+  },
+  {
+   "text": "vaizdingosiomis",
+   "roman": "vaizdingosiomis",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "pronominal instrumental feminine plural of vaizdingas"
+  },
+  {
+   "text": "vaizdingosiose",
+   "roman": "vaizdingosiose",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "pronominal locative feminine plural of vaizdingas"
+  },
+  {
+   "text": "vaizdingesnysis",
+   "roman": "vaizdingesnysis",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "pronominal nominative masculine singular comparative degree of vaizdingas"
+  },
+  {
+   "text": "vaizdingesniojo",
+   "roman": "vaizdingesniojo",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "pronominal genitive masculine singular comparative degree of vaizdingas"
+  },
+  {
+   "text": "vaizdingesniajam",
+   "roman": "vaizdingesniajam",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "pronominal dative masculine singular comparative degree of vaizdingas"
+  },
+  {
+   "text": "vaizdingesniuoju",
+   "roman": "vaizdingesniuoju",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "pronominal instrumental masculine singular comparative degree of vaizdingas"
+  },
+  {
+   "text": "vaizdingesniajame",
+   "roman": "vaizdingesniajame",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "pronominal locative masculine singular comparative degree of vaizdingas"
+  },
+  {
+   "text": "vaizdingesnieji",
+   "roman": "vaizdingesnieji",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "pronominal nominative masculine plural comparative degree of vaizdingas"
+  },
+  {
+   "text": "vaizdingesniesiems",
+   "roman": "vaizdingesniesiems",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "pronominal dative masculine plural comparative degree of vaizdingas"
+  },
+  {
+   "text": "vaizdingesniuosius",
+   "roman": "vaizdingesniuosius",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "pronominal accusative masculine plural comparative degree of vaizdingas"
+  }
+ ]
+}

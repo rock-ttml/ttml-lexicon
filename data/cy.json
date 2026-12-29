@@ -1,0 +1,933 @@
+{
+ "lang": "cy",
+ "name": "威尔士语",
+ "count": 144,
+ "entries": [
+  {
+   "text": "ffonia",
+   "roman": "ffonia",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "inflection of ffonio:"
+  },
+  {
+   "text": "gwranda",
+   "roman": "gwranda",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "inflection of gwrando:"
+  },
+  {
+   "text": "gwrandewch",
+   "roman": "gwrandewch",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "inflection of gwrando:"
+  },
+  {
+   "text": "gwnewch",
+   "roman": "gwnewch",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "inflection of gwneud:"
+  },
+  {
+   "text": "cofiwch",
+   "roman": "cofiwch",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "inflection of cofio:"
+  },
+  {
+   "text": "trowch",
+   "roman": "trowch",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "inflection of troi:"
+  },
+  {
+   "text": "llanast",
+   "roman": "llanast",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "informal form of llanastr (“disorder, mess”)"
+  },
+  {
+   "text": "chwaraeon",
+   "roman": "chwaraeon",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "first/third-person plural preterite colloquial of chwarae"
+  },
+  {
+   "text": "arhoson",
+   "roman": "arhoson",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "first/third-person plural preterite colloquial of aros"
+  },
+  {
+   "text": "symudon",
+   "roman": "symudon",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "first/third-person plural preterite colloquial of symud"
+  },
+  {
+   "text": "cysgon",
+   "roman": "cysgon",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "first/third-person plural preterite colloquial of cysgu"
+  },
+  {
+   "text": "bwyton",
+   "roman": "bwyton",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "first/third-person plural preterite colloquial of bwyta"
+  },
+  {
+   "text": "ffonion",
+   "roman": "ffonion",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "first/third-person plural preterite colloquial of ffonio"
+  },
+  {
+   "text": "coginion",
+   "roman": "coginion",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "first/third-person plural preterite colloquial of coginio"
+  },
+  {
+   "text": "baen",
+   "roman": "baen",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "first/third-person plural counterfactual conditional colloquial of bod"
+  },
+  {
+   "text": "dysglaid",
+   "roman": "dysglaid",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "a dishful"
+  },
+  {
+   "text": "stemar",
+   "roman": "stemar",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "steamer, steamship"
+  },
+  {
+   "text": "gynnon",
+   "roman": "gynnon",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "(North Wales) first-person plural of gan"
+  },
+  {
+   "text": "gynnyn",
+   "roman": "gynnyn",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "(North Wales) third-person plural of gan"
+  },
+  {
+   "text": "picl",
+   "roman": "picl",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "pickle"
+  },
+  {
+   "text": "ambeutu",
+   "roman": "ambeutu",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "about (concerning)"
+  },
+  {
+   "text": "obeutu",
+   "roman": "obeutu",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "about (concerning)"
+  },
+  {
+   "text": "pwmpen",
+   "roman": "pwmpen",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "瓜",
+   "gloss_en": "pumpkin"
+  },
+  {
+   "text": "diwetha",
+   "roman": "diwetha",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "diwethaf (“last”) 的异体",
+   "gloss_en": "alternative form of diwethaf (“last”)"
+  },
+  {
+   "text": "deulo",
+   "roman": "deulo",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "dwylo (“hands”) 的异体",
+   "gloss_en": "alternative form of dwylo (“hands”)"
+  },
+  {
+   "text": "mêt",
+   "roman": "met",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "A term of address for a friend, especially male. mate, friend"
+  },
+  {
+   "text": "gynno",
+   "roman": "gynno",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "(North Wales) third-person singular masculine of gan"
+  },
+  {
+   "text": "gynni",
+   "roman": "gynni",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "(North Wales) third-person singular feminine of gan"
+  },
+  {
+   "text": "gynnoch",
+   "roman": "gynnoch",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "(North Wales) second-person plural of gan"
+  },
+  {
+   "text": "cwmws",
+   "roman": "cwmws",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "cymwys (“appropriate，suitable”) 的异体",
+   "gloss_en": "alternative form of cymwys (“appropriate, suitable”)"
+  },
+  {
+   "text": "pryna",
+   "roman": "pryna",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "inflection of prynu:"
+  },
+  {
+   "text": "plaen",
+   "roman": "plaen",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "plain, unadorned"
+  },
+  {
+   "text": "gwisga",
+   "roman": "gwisga",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "inflection of gwisgo:"
+  },
+  {
+   "text": "macamwn",
+   "roman": "macamwn",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "macymwn 的异体",
+   "gloss_en": "alternative form of macymwn"
+  },
+  {
+   "text": "chot",
+   "roman": "chot",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "aspirate mutation of cot"
+  },
+  {
+   "text": "caffis",
+   "roman": "caffis",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "caffi 的复数",
+   "gloss_en": "plural of caffi"
+  },
+  {
+   "text": "mêts",
+   "roman": "mets",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "mêt 的复数",
+   "gloss_en": "plural of mêt"
+  },
+  {
+   "text": "Protestaniaid",
+   "roman": "protestaniaid",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "Protestant 的复数",
+   "gloss_en": "plural of Protestant"
+  },
+  {
+   "text": "Protestannaidd",
+   "roman": "protestannaidd",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "Protestant"
+  },
+  {
+   "text": "Protestaniaeth",
+   "roman": "protestaniaeth",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "Protestantism"
+  },
+  {
+   "text": "Catholig",
+   "roman": "catholig",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "罗马天主教",
+   "gloss_en": "Catholic"
+  },
+  {
+   "text": "Catholigion",
+   "roman": "catholigion",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "Catholig 的复数",
+   "gloss_en": "plural of Catholig"
+  },
+  {
+   "text": "pabydd",
+   "roman": "pabydd",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "Roman Catholic, papist"
+  },
+  {
+   "text": "pabyddiaeth",
+   "roman": "pabyddiaeth",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "popery, papistry, Roman Catholicism"
+  },
+  {
+   "text": "pabyddol",
+   "roman": "pabyddol",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "Roman Catholic, papist"
+  },
+  {
+   "text": "pabyddion",
+   "roman": "pabyddion",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "pabydd 的复数",
+   "gloss_en": "plural of pabydd"
+  },
+  {
+   "text": "adferiad",
+   "roman": "adferiad",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "restoration"
+  },
+  {
+   "text": "adferiadau",
+   "roman": "adferiadau",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "adferiad 的复数",
+   "gloss_en": "plural of adferiad"
+  },
+  {
+   "text": "adferiadydd",
+   "roman": "adferiadydd",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "restorative"
+  },
+  {
+   "text": "adferiedydd",
+   "roman": "adferiedydd",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "adferiadydd 的异体",
+   "gloss_en": "alternative form of adferiadydd"
+  },
+  {
+   "text": "adferiadyddion",
+   "roman": "adferiadyddion",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "adferiadydd 的复数",
+   "gloss_en": "plural of adferiadydd"
+  },
+  {
+   "text": "adferiadwyr",
+   "roman": "adferiadwyr",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "adferiadydd 的复数",
+   "gloss_en": "plural of adferiadydd"
+  },
+  {
+   "text": "adferwr",
+   "roman": "adferwr",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "restorer"
+  },
+  {
+   "text": "adferwyr",
+   "roman": "adferwyr",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "adferwr 的复数",
+   "gloss_en": "plural of adferwr"
+  },
+  {
+   "text": "adferol",
+   "roman": "adferol",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "restoring"
+  },
+  {
+   "text": "adferadwy",
+   "roman": "adferadwy",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "restorable, retrievable, recoverable"
+  },
+  {
+   "text": "recríwt",
+   "roman": "recriwt",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "recruit"
+  },
+  {
+   "text": "adfilwyr",
+   "roman": "adfilwyr",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "adfilwr 的复数",
+   "gloss_en": "plural of adfilwr"
+  },
+  {
+   "text": "recriwtiaid",
+   "roman": "recriwtiaid",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "recríwt 的复数",
+   "gloss_en": "plural of recríwt"
+  },
+  {
+   "text": "ricríwt",
+   "roman": "ricriwt",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "recríwt 的异体",
+   "gloss_en": "alternative form of recríwt"
+  },
+  {
+   "text": "ricriwtiaid",
+   "roman": "ricriwtiaid",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "ricríwt 的复数",
+   "gloss_en": "plural of ricríwt"
+  },
+  {
+   "text": "adflasau",
+   "roman": "adflasau",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "adflas 的复数",
+   "gloss_en": "plural of adflas"
+  },
+  {
+   "text": "adfyd",
+   "roman": "adfyd",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "adversity, affliction"
+  },
+  {
+   "text": "adfydau",
+   "roman": "adfydau",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "adfyd 的复数",
+   "gloss_en": "plural of adfyd"
+  },
+  {
+   "text": "adfydus",
+   "roman": "adfydus",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "wretched, miserable"
+  },
+  {
+   "text": "mewnfodol",
+   "roman": "mewnfodol",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "immanent, indwelling"
+  },
+  {
+   "text": "creision",
+   "roman": "creision",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "crisps, potato chips"
+  },
+  {
+   "text": "ydau",
+   "roman": "ydau",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "ŷd 的复数",
+   "gloss_en": "plural of ŷd"
+  },
+  {
+   "text": "ydfrain",
+   "roman": "ydfrain",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "ydfran 的复数",
+   "gloss_en": "plural of ydfran"
+  },
+  {
+   "text": "rhyngwladol",
+   "roman": "rhyngwladol",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "国际",
+   "gloss_en": "international"
+  },
+  {
+   "text": "gyrdd",
+   "roman": "gyrdd",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "gordd 的复数",
+   "gloss_en": "plural of gordd"
+  },
+  {
+   "text": "lifftiau",
+   "roman": "lifftiau",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "lifft 的复数",
+   "gloss_en": "plural of lifft"
+  },
+  {
+   "text": "trengholiad",
+   "roman": "trengholiad",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "inquest"
+  },
+  {
+   "text": "cwest",
+   "roman": "cwest",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "inquest"
+  },
+  {
+   "text": "cwestau",
+   "roman": "cwestau",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "cwest 的复数",
+   "gloss_en": "plural of cwest"
+  },
+  {
+   "text": "trengholiadau",
+   "roman": "trengholiadau",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "trengholiad 的复数",
+   "gloss_en": "plural of trengholiad"
+  },
+  {
+   "text": "feirysau",
+   "roman": "feirysau",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "feirws 的复数",
+   "gloss_en": "plural of feirws"
+  },
+  {
+   "text": "coronafeirysau",
+   "roman": "coronafeirysau",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "coronafeirws 的复数",
+   "gloss_en": "plural of coronafeirws"
+  },
+  {
+   "text": "crewyr",
+   "roman": "crewyr",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "crëwr 的复数",
+   "gloss_en": "plural of crëwr"
+  },
+  {
+   "text": "copïwr",
+   "roman": "copiwr",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "copier, copyist"
+  },
+  {
+   "text": "copïwyr",
+   "roman": "copiwyr",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "copïwr 的复数",
+   "gloss_en": "plural of copïwr"
+  },
+  {
+   "text": "llungopïwr",
+   "roman": "llungopiwr",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "复印机",
+   "gloss_en": "photocopier"
+  },
+  {
+   "text": "llungopïwyr",
+   "roman": "llungopiwyr",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "llungopïwr 的复数",
+   "gloss_en": "plural of llungopïwr"
+  },
+  {
+   "text": "llungopïo",
+   "roman": "llungopio",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "to photocopy"
+  },
+  {
+   "text": "llungopi",
+   "roman": "llungopi",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "photocopy"
+  },
+  {
+   "text": "llungopïau",
+   "roman": "llungopiau",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "llungopi 的复数",
+   "gloss_en": "plural of llungopi"
+  },
+  {
+   "text": "tyllau",
+   "roman": "tyllau",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "twll 的复数",
+   "gloss_en": "plural of twll"
+  },
+  {
+   "text": "-eiddio",
+   "roman": "eiddio",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "Forms verbnouns."
+  },
+  {
+   "text": "animeiddio",
+   "roman": "animeiddio",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "to animate"
+  },
+  {
+   "text": "animeiddiwr",
+   "roman": "animeiddiwr",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "animator"
+  },
+  {
+   "text": "animeiddiad",
+   "roman": "animeiddiad",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "animation"
+  },
+  {
+   "text": "animeiddiadau",
+   "roman": "animeiddiadau",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "animeiddiad 的复数",
+   "gloss_en": "plural of animeiddiad"
+  },
+  {
+   "text": "animeiddwyr",
+   "roman": "animeiddwyr",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "animeiddiwr 的复数",
+   "gloss_en": "plural of animeiddiwr"
+  },
+  {
+   "text": "rheiddyn",
+   "roman": "rheiddyn",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "dart"
+  },
+  {
+   "text": "gylfinir",
+   "roman": "gylfinir",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "curlew"
+  },
+  {
+   "text": "rheiddiau",
+   "roman": "rheiddiau",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "rhaidd 的复数",
+   "gloss_en": "plural of rhaidd"
+  },
+  {
+   "text": "gylfinirod",
+   "roman": "gylfinirod",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "gylfinir 的复数",
+   "gloss_en": "plural of gylfinir"
+  },
+  {
+   "text": "gylfinau",
+   "roman": "gylfinau",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "gylfin 的复数",
+   "gloss_en": "plural of gylfin"
+  },
+  {
+   "text": "rheiddio",
+   "roman": "rheiddio",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "to beam, to radiate"
+  },
+  {
+   "text": "-aduriaid",
+   "roman": "aduriaid",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "-adur 的复数",
+   "gloss_en": "plural of -adur"
+  },
+  {
+   "text": "lled-",
+   "roman": "lled",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "half-, semi-, part, partially"
+  },
+  {
+   "text": "led-",
+   "roman": "led",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "soft mutation of lled-"
+  },
+  {
+   "text": "rhwyllau",
+   "roman": "rhwyllau",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "rhwyll 的复数",
+   "gloss_en": "plural of rhwyll"
+  },
+  {
+   "text": "cacs",
+   "roman": "cacs",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "cacen 的复数",
+   "gloss_en": "plural of cacen"
+  },
+  {
+   "text": "picau",
+   "roman": "picau",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "pic 的复数",
+   "gloss_en": "plural of pic"
+  },
+  {
+   "text": "ffens",
+   "roman": "ffens",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "围栏",
+   "gloss_en": "fence"
+  },
+  {
+   "text": "ffensys",
+   "roman": "ffensys",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "ffens 的复数",
+   "gloss_en": "plural of ffens"
+  },
+  {
+   "text": "ffensiau",
+   "roman": "ffensiau",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "ffens 的复数",
+   "gloss_en": "plural of ffens"
+  },
+  {
+   "text": "ffensio",
+   "roman": "ffensio",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "to fence"
+  },
+  {
+   "text": "hogyn",
+   "roman": "hogyn",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "孩子",
+   "gloss_en": "boy, lad"
+  },
+  {
+   "text": "crwt",
+   "roman": "crwt",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "little boy, lad"
+  },
+  {
+   "text": "hogiau",
+   "roman": "hogiau",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "hogyn 的复数",
+   "gloss_en": "plural of hogyn"
+  },
+  {
+   "text": "gennod",
+   "roman": "gennod",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "hogan 的复数",
+   "gloss_en": "plural of hogan"
+  },
+  {
+   "text": "ciwcymbr",
+   "roman": "ciwcymbr",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "cucumber (Cucumis sativus)"
+  },
+  {
+   "text": "ciwcymbrau",
+   "roman": "ciwcymbrau",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "ciwcymbr 的复数",
+   "gloss_en": "plural of ciwcymbr"
+  },
+  {
+   "text": "ciwcymber",
+   "roman": "ciwcymber",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "ciwcymbr 的异体",
+   "gloss_en": "alternative form of ciwcymbr"
+  },
+  {
+   "text": "mlynedd",
+   "roman": "mlynedd",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "nasal mutation of blynedd"
+  },
+  {
+   "text": "flynedd",
+   "roman": "flynedd",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "soft mutation of blynedd"
+  },
+  {
+   "text": "flwydd",
+   "roman": "flwydd",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "soft mutation of blwydd"
+  },
+  {
+   "text": "mlwydd",
+   "roman": "mlwydd",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "nasal mutation of blwydd"
+  },
+  {
+   "text": "flwyddi",
+   "roman": "flwyddi",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "soft mutation of blwyddi"
+  },
+  {
+   "text": "mlwyddi",
+   "roman": "mlwyddi",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "nasal mutation of blwyddi"
+  },
+  {
+   "text": "mlwyddyn",
+   "roman": "mlwyddyn",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "nasal mutation of blwyddyn"
+  },
+  {
+   "text": "flwyddyn",
+   "roman": "flwyddyn",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "soft mutation of blwyddyn"
+  },
+  {
+   "text": "flynyddoedd",
+   "roman": "flynyddoedd",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "soft mutation of blynyddoedd"
+  },
+  {
+   "text": "mlynyddoedd",
+   "roman": "mlynyddoedd",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "nasal mutation of blynyddoedd"
+  },
+  {
+   "text": "llond",
+   "roman": "llond",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "The amount something will hold; -ful"
+  },
+  {
+   "text": "echdoe",
+   "roman": "echdoe",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "the day before yesterday"
+  },
+  {
+   "text": "rwy",
+   "roman": "rwy",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "I am"
+  },
+  {
+   "text": "-eidiau",
+   "roman": "eidiau",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "-aid 的复数",
+   "gloss_en": "plural of -aid"
+  },
+  {
+   "text": "paneidiau",
+   "roman": "paneidiau",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "paned 的复数",
+   "gloss_en": "plural of paned"
+  },
+  {
+   "text": "echddoe",
+   "roman": "echddoe",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "echdoe 的异体",
+   "gloss_en": "alternative form of echdoe"
+  },
+  {
+   "text": "dysgleidiau",
+   "roman": "dysgleidiau",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "dysglaid 的复数",
+   "gloss_en": "plural of dysglaid"
+  },
+  {
+   "text": "athrefig",
+   "roman": "athrefig",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "ethrefig 的异体",
+   "gloss_en": "alternative form of ethrefig"
+  },
+  {
+   "text": "dych",
+   "roman": "dych",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "second-person plural and polite present colloquial of bod"
+  },
+  {
+   "text": "athrefi",
+   "roman": "athrefi",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "athref 的复数",
+   "gloss_en": "plural of athref"
+  },
+  {
+   "text": "cannu",
+   "roman": "cannu",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "to bleach, to whiten"
+  },
+  {
+   "text": "cannydd",
+   "roman": "cannydd",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "bleach"
+  },
+  {
+   "text": "canyddion",
+   "roman": "canyddion",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "cannydd 的复数",
+   "gloss_en": "plural of cannydd"
+  },
+  {
+   "text": "caniau",
+   "roman": "caniau",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "can 的复数",
+   "gloss_en": "plural of can"
+  },
+  {
+   "text": "gwsberis",
+   "roman": "gwsberis",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "gooseberries"
+  },
+  {
+   "text": "gwsberen",
+   "roman": "gwsberen",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "singulative of gwsberis (“gooseberries”)"
+  },
+  {
+   "text": "briallu",
+   "roman": "briallu",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "primroses (Primula, spp.)"
+  },
+  {
+   "text": "buddsoddi",
+   "roman": "buddsoddi",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "to invest"
+  }
+ ]
+}

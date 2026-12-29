@@ -1,0 +1,885 @@
+{
+ "lang": "lv",
+ "name": "拉脱维亚语",
+ "count": 146,
+ "entries": [
+  {
+   "text": "igaunisko",
+   "roman": "igaunisko",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "inflection of igaunisks:"
+  },
+  {
+   "text": "polisko",
+   "roman": "polisko",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "inflection of polisks:"
+  },
+  {
+   "text": "somisko",
+   "roman": "somisko",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "inflection of somisks:"
+  },
+  {
+   "text": "zviedrisko",
+   "roman": "zviedrisko",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "inflection of zviedrisks:"
+  },
+  {
+   "text": "velsiskos",
+   "roman": "velsiskos",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "inflection of velsisks:"
+  },
+  {
+   "text": "francisko",
+   "roman": "francisko",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "inflection of francisks:"
+  },
+  {
+   "text": "dzimtes",
+   "roman": "dzimtes",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "inflection of dzimte:"
+  },
+  {
+   "text": "galotnes",
+   "roman": "galotnes",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "inflection of galotne:"
+  },
+  {
+   "text": "vienot",
+   "roman": "vienot",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "to link, to connect"
+  },
+  {
+   "text": "-iene",
+   "roman": "iene",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "-ene 的异体",
+   "gloss_en": "alternative form of -ene"
+  },
+  {
+   "text": "imperatrise",
+   "roman": "imperatrise",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "empress consort (the wife of an emperor)"
+  },
+  {
+   "text": "cariene",
+   "roman": "cariene",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "tsarina (the wife of a Russian tsar)"
+  },
+  {
+   "text": "carisks",
+   "roman": "carisks",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "tsarist (relating to tsarism, to a tsar)"
+  },
+  {
+   "text": "caristes",
+   "roman": "caristes",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "inflection of cariste:"
+  },
+  {
+   "text": "imperatoru",
+   "roman": "imperatoru",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "inflection of imperators:"
+  },
+  {
+   "text": "imperatoriem",
+   "roman": "imperatoriem",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "dative/instrumental plural of imperators"
+  },
+  {
+   "text": "imperatrises",
+   "roman": "imperatrises",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "inflection of imperatrise:"
+  },
+  {
+   "text": "carienes",
+   "roman": "carienes",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "inflection of cariene:"
+  },
+  {
+   "text": "cariem",
+   "roman": "cariem",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "dative/instrumental plural of cars"
+  },
+  {
+   "text": "skart",
+   "roman": "skart",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "触摸",
+   "gloss_en": "to touch"
+  },
+  {
+   "text": "nevieno",
+   "roman": "nevieno",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "inflection of nevienot:"
+  },
+  {
+   "text": "apvieno",
+   "roman": "apvieno",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "inflection of apvienot:"
+  },
+  {
+   "text": "neapvieno",
+   "roman": "neapvieno",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "inflection of neapvienot:"
+  },
+  {
+   "text": "vienosim",
+   "roman": "vienosim",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "inflection of vienot:"
+  },
+  {
+   "text": "nevienosim",
+   "roman": "nevienosim",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "inflection of nevienot:"
+  },
+  {
+   "text": "apvienosim",
+   "roman": "apvienosim",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "inflection of apvienot:"
+  },
+  {
+   "text": "neapvienosim",
+   "roman": "neapvienosim",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "inflection of neapvienot:"
+  },
+  {
+   "text": "vienotu",
+   "roman": "vienotu",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "conditional of vienot"
+  },
+  {
+   "text": "nevienotu",
+   "roman": "nevienotu",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "conditional of nevienot"
+  },
+  {
+   "text": "apvienotu",
+   "roman": "apvienotu",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "conditional of apvienot"
+  },
+  {
+   "text": "neapvienotu",
+   "roman": "neapvienotu",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "conditional of neapvienot"
+  },
+  {
+   "text": "vienota",
+   "roman": "vienota",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "inflection of vienots:"
+  },
+  {
+   "text": "nevienota",
+   "roman": "nevienota",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "inflection of nevienots:"
+  },
+  {
+   "text": "apvienota",
+   "roman": "apvienota",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "inflection of apvienots:"
+  },
+  {
+   "text": "neapvienota",
+   "roman": "neapvienota",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "inflection of neapvienots:"
+  },
+  {
+   "text": "vienotas",
+   "roman": "vienotas",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "inflection of vienots:"
+  },
+  {
+   "text": "nevienotas",
+   "roman": "nevienotas",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "inflection of nevienots:"
+  },
+  {
+   "text": "apvienotas",
+   "roman": "apvienotas",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "inflection of apvienots:"
+  },
+  {
+   "text": "neapvienotas",
+   "roman": "neapvienotas",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "inflection of neapvienots:"
+  },
+  {
+   "text": "vienoti",
+   "roman": "vienoti",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "unitedly; adverbial form of vienots"
+  },
+  {
+   "text": "vienoto",
+   "roman": "vienoto",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "inflection of vienotais:"
+  },
+  {
+   "text": "nevienoto",
+   "roman": "nevienoto",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "inflection of nevienotais:"
+  },
+  {
+   "text": "apvienoto",
+   "roman": "apvienoto",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "inflection of apvienotais:"
+  },
+  {
+   "text": "neapvienoto",
+   "roman": "neapvienoto",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "inflection of neapvienotais:"
+  },
+  {
+   "text": "vienojamu",
+   "roman": "vienojamu",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "inflection of vienojams:"
+  },
+  {
+   "text": "nevienojamu",
+   "roman": "nevienojamu",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "inflection of nevienojams:"
+  },
+  {
+   "text": "apvienojamu",
+   "roman": "apvienojamu",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "inflection of apvienojams:"
+  },
+  {
+   "text": "neapvienojamu",
+   "roman": "neapvienojamu",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "inflection of neapvienojams:"
+  },
+  {
+   "text": "vienojama",
+   "roman": "vienojama",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "inflection of vienojams:"
+  },
+  {
+   "text": "nevienojama",
+   "roman": "nevienojama",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "inflection of nevienojams:"
+  },
+  {
+   "text": "apvienojama",
+   "roman": "apvienojama",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "inflection of apvienojams:"
+  },
+  {
+   "text": "neapvienojama",
+   "roman": "neapvienojama",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "inflection of neapvienojams:"
+  },
+  {
+   "text": "vienojamas",
+   "roman": "vienojamas",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "inflection of vienojams:"
+  },
+  {
+   "text": "nevienojamas",
+   "roman": "nevienojamas",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "inflection of nevienojams:"
+  },
+  {
+   "text": "apvienojamas",
+   "roman": "apvienojamas",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "inflection of apvienojams:"
+  },
+  {
+   "text": "neapvienojamas",
+   "roman": "neapvienojamas",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "inflection of neapvienojams:"
+  },
+  {
+   "text": "vienojami",
+   "roman": "vienojami",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "adverbial form of vienojams"
+  },
+  {
+   "text": "nevienojami",
+   "roman": "nevienojami",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "adverbial form of nevienojams"
+  },
+  {
+   "text": "apvienojami",
+   "roman": "apvienojami",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "adverbial form of apvienojams"
+  },
+  {
+   "text": "neapvienojami",
+   "roman": "neapvienojami",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "adverbial form of neapvienojams"
+  },
+  {
+   "text": "vienojamo",
+   "roman": "vienojamo",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "inflection of vienojamais:"
+  },
+  {
+   "text": "nevienojamo",
+   "roman": "nevienojamo",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "inflection of nevienojamais:"
+  },
+  {
+   "text": "apvienojamo",
+   "roman": "apvienojamo",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "inflection of apvienojamais:"
+  },
+  {
+   "text": "neapvienojamo",
+   "roman": "neapvienojamo",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "inflection of neapvienojamais:"
+  },
+  {
+   "text": "divdabji",
+   "roman": "divdabji",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "nominative/vocative plural of divdabis"
+  },
+  {
+   "text": "participu",
+   "roman": "participu",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "inflection of particips:"
+  },
+  {
+   "text": "participiem",
+   "roman": "participiem",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "dative/instrumental plural of particips"
+  },
+  {
+   "text": "divdabjiem",
+   "roman": "divdabjiem",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "dative/instrumental plural of divdabis"
+  },
+  {
+   "text": "lietuve",
+   "roman": "lietuve",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "a (female) Lithuanian"
+  },
+  {
+   "text": "lietuves",
+   "roman": "lietuves",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "inflection of lietuve (“Lithuanian”):"
+  },
+  {
+   "text": "lietuvjiem",
+   "roman": "lietuvjiem",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "dative/instrumental plural of lietuvis"
+  },
+  {
+   "text": "tipiem",
+   "roman": "tipiem",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "dative/instrumental plural of tips"
+  },
+  {
+   "text": "karalisku",
+   "roman": "karalisku",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "inflection of karalisks:"
+  },
+  {
+   "text": "carisku",
+   "roman": "carisku",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "inflection of carisks:"
+  },
+  {
+   "text": "tipisku",
+   "roman": "tipisku",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "inflection of tipisks:"
+  },
+  {
+   "text": "karaliska",
+   "roman": "karaliska",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "inflection of karalisks:"
+  },
+  {
+   "text": "cariska",
+   "roman": "cariska",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "inflection of carisks:"
+  },
+  {
+   "text": "tipiska",
+   "roman": "tipiska",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "inflection of tipisks:"
+  },
+  {
+   "text": "karaliskas",
+   "roman": "karaliskas",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "inflection of karalisks:"
+  },
+  {
+   "text": "cariskas",
+   "roman": "cariskas",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "inflection of carisks:"
+  },
+  {
+   "text": "tipiskas",
+   "roman": "tipiskas",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "inflection of tipisks:"
+  },
+  {
+   "text": "karaliskos",
+   "roman": "karaliskos",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "inflection of karalisks:"
+  },
+  {
+   "text": "cariskos",
+   "roman": "cariskos",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "inflection of carisks:"
+  },
+  {
+   "text": "tipiskos",
+   "roman": "tipiskos",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "inflection of tipisks:"
+  },
+  {
+   "text": "karalisko",
+   "roman": "karalisko",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "inflection of karalisks:"
+  },
+  {
+   "text": "carisko",
+   "roman": "carisko",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "inflection of carisks:"
+  },
+  {
+   "text": "tipisko",
+   "roman": "tipisko",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "inflection of tipisks:"
+  },
+  {
+   "text": "dzimte",
+   "roman": "dzimte",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "gender (the grammatical form of a noun that indicates gender or formal membership of a gender - feminine, masculine or n"
+  },
+  {
+   "text": "dzimti",
+   "roman": "dzimti",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "accusative/instrumental singular of dzimte"
+  },
+  {
+   "text": "-otne",
+   "roman": "otne",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "Added to adjectives or verbs to form abstract nouns."
+  },
+  {
+   "text": "galotne",
+   "roman": "galotne",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "top of the foliage, highest branches; thin, growing end of a trunk, branch, stem or root; highest part"
+  },
+  {
+   "text": "galotni",
+   "roman": "galotni",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "accusative/instrumental singular of galotne"
+  },
+  {
+   "text": "tagadni",
+   "roman": "tagadni",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "accusative/instrumental singular of tagadne"
+  },
+  {
+   "text": "tagadiene",
+   "roman": "tagadiene",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "present, current time; alternative form of tagadne"
+  },
+  {
+   "text": "apvienot",
+   "roman": "apvienot",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "to unite, to combine, bring together (to make a single whole from separate parts, elements)"
+  },
+  {
+   "text": "imperators",
+   "roman": "imperators",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "emperor (male monarch of an empire; his title)"
+  },
+  {
+   "text": "karalisks",
+   "roman": "karalisks",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "royal (relating to a king or queen, to monarchic power; characteristic of a king or queen, of their power)"
+  },
+  {
+   "text": "cariste",
+   "roman": "cariste",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "tsardom (a monarchy ruled by a tsar, a tsarist state)"
+  },
+  {
+   "text": "carisms",
+   "roman": "carisms",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "tsarism (the political order of the tsarist regime in Russia)"
+  },
+  {
+   "text": "caristi",
+   "roman": "caristi",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "accusative/instrumental singular of cariste"
+  },
+  {
+   "text": "imperatrisi",
+   "roman": "imperatrisi",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "accusative/instrumental singular of imperatrise"
+  },
+  {
+   "text": "carieni",
+   "roman": "carieni",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "accusative/instrumental singular of cariene"
+  },
+  {
+   "text": "nevienot",
+   "roman": "nevienot",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "to not unite, to not link; negative form of vienot"
+  },
+  {
+   "text": "neapvienot",
+   "roman": "neapvienot",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "to not unite, to not combine; negative form of apvienot"
+  },
+  {
+   "text": "vienojam",
+   "roman": "vienojam",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "uniting, linking; adverbial object-of-perception present active participle of vienot"
+  },
+  {
+   "text": "nevienojam",
+   "roman": "nevienojam",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "not uniting, not linking; adverbial object-of-perception present active participle of nevienot"
+  },
+  {
+   "text": "apvienojam",
+   "roman": "apvienojam",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "uniting, combining; adverbial object-of-perception present active participle of apvienot"
+  },
+  {
+   "text": "neapvienojam",
+   "roman": "neapvienojam",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "not uniting, not combining; adverbial object-of-perception present active participle of neapvienot"
+  },
+  {
+   "text": "vienojot",
+   "roman": "vienojot",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "uniting, linking; adverbial invariable present active participle of vienot"
+  },
+  {
+   "text": "nevienojot",
+   "roman": "nevienojot",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "not uniting, not linking; adverbial invariable present active participle of nevienot"
+  },
+  {
+   "text": "apvienojot",
+   "roman": "apvienojot",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "not uniting, not linking; adverbial invariable present active participle of apvienot"
+  },
+  {
+   "text": "neapvienojot",
+   "roman": "neapvienojot",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "not uniting, not linking; adverbial invariable present active participle of neapvienot"
+  },
+  {
+   "text": "vienojis",
+   "roman": "vienojis",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "having united, having linked; indefinite past active participle of vienot"
+  },
+  {
+   "text": "nevienojis",
+   "roman": "nevienojis",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "not having united, not having linked; indefinite past active participle of nevienot"
+  },
+  {
+   "text": "apvienojis",
+   "roman": "apvienojis",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "having united, having combined; indefinite past active participle of apvienot"
+  },
+  {
+   "text": "neapvienojis",
+   "roman": "neapvienojis",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "not having united, not having combined; indefinite past active participle of neapvienot"
+  },
+  {
+   "text": "vienots",
+   "roman": "vienots",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "united, linked; indefinite past passive participle of vienot"
+  },
+  {
+   "text": "nevienots",
+   "roman": "nevienots",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "not united, not linked; indefinite past passive participle of nevienot"
+  },
+  {
+   "text": "apvienots",
+   "roman": "apvienots",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "united, combined; indefinite past passive participle of apvienot"
+  },
+  {
+   "text": "neapvienots",
+   "roman": "neapvienots",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "not united, not combined; indefinite past passive participle of neapvienot"
+  },
+  {
+   "text": "vienojams",
+   "roman": "vienojams",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "which can or should be united, linked; indefinite present passive participle of vienot"
+  },
+  {
+   "text": "nevienojams",
+   "roman": "nevienojams",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "which cannot or should not be united, linked; indefinite present passive participle of nevienot"
+  },
+  {
+   "text": "apvienojams",
+   "roman": "apvienojams",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "which can or should be united, combined; indefinite present passive participle of apvienot"
+  },
+  {
+   "text": "neapvienojams",
+   "roman": "neapvienojams",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "which cannot or should not be united, combined; indefinite present passive participle of neapvienot"
+  },
+  {
+   "text": "vienodams",
+   "roman": "vienodams",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "uniting, linking; adverbial variable present active participle of vienot"
+  },
+  {
+   "text": "nevienodams",
+   "roman": "nevienodams",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "not uniting, not linking; adverbial variable present active participle of nevienot"
+  },
+  {
+   "text": "apvienodams",
+   "roman": "apvienodams",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "uniting, combining; adverbial variable present active participle of apvienot"
+  },
+  {
+   "text": "neapvienodams",
+   "roman": "neapvienodams",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "not uniting, not combining; adverbial variable present active participle of neapvienot"
+  },
+  {
+   "text": "vienotiem",
+   "roman": "vienotiem",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "dative/instrumental plural masculine of vienots"
+  },
+  {
+   "text": "nevienotiem",
+   "roman": "nevienotiem",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "dative/instrumental plural masculine of nevienots"
+  },
+  {
+   "text": "apvienotiem",
+   "roman": "apvienotiem",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "dative/instrumental plural masculine of apvienots"
+  },
+  {
+   "text": "neapvienotiem",
+   "roman": "neapvienotiem",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "dative/instrumental plural masculine of neapvienots"
+  },
+  {
+   "text": "vienotais",
+   "roman": "vienotais",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "the united, the linked; definite past passive participle of vienot"
+  },
+  {
+   "text": "nevienotais",
+   "roman": "nevienotais",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "the not united, the not linked; definite past passive participle of nevienot"
+  },
+  {
+   "text": "apvienotais",
+   "roman": "apvienotais",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "the united, the combined; definite past passive participle of apvienot"
+  },
+  {
+   "text": "neapvienotais",
+   "roman": "neapvienotais",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "the not united, the not combined; definite past passive participle of neapvienot"
+  },
+  {
+   "text": "vienotie",
+   "roman": "vienotie",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "nominative/vocative plural masculine of vienotais"
+  },
+  {
+   "text": "vienotajiem",
+   "roman": "vienotajiem",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "dative/instrumental plural masculine of vienotais"
+  },
+  {
+   "text": "nevienotie",
+   "roman": "nevienotie",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "nominative/vocative plural masculine of nevienotais"
+  },
+  {
+   "text": "nevienotajiem",
+   "roman": "nevienotajiem",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "dative/instrumental plural masculine of nevienotais"
+  },
+  {
+   "text": "apvienotie",
+   "roman": "apvienotie",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "nominative/vocative plural masculine of apvienotais"
+  },
+  {
+   "text": "apvienotajiem",
+   "roman": "apvienotajiem",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "dative/instrumental plural masculine of apvienotais"
+  },
+  {
+   "text": "neapvienotie",
+   "roman": "neapvienotie",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "nominative/vocative plural masculine of neapvienotais"
+  },
+  {
+   "text": "neapvienotajiem",
+   "roman": "neapvienotajiem",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "dative/instrumental plural masculine of neapvienotais"
+  },
+  {
+   "text": "vienojamiem",
+   "roman": "vienojamiem",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "dative/instrumental plural masculine of vienojams"
+  },
+  {
+   "text": "nevienojamiem",
+   "roman": "nevienojamiem",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "dative/instrumental plural masculine of nevienojams"
+  }
+ ]
+}

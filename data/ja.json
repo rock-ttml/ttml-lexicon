@@ -147,7 +147,7 @@
    "text": "やっと",
    "roman": "yatto",
    "source": "tool-ja-word",
-   "gloss": "at last, finally, at length"
+   "gloss_en": "at last, finally, at length"
   },
   {
    "text": "一人",
@@ -300,7 +300,8 @@
   {
    "text": "体温",
    "roman": "taion",
-   "source": "tool-ja-word"
+   "source": "tool-ja-word",
+   "gloss_en": "body temperature"
   },
   {
    "text": "何か",
@@ -323,7 +324,7 @@
    "text": "何度も",
    "roman": "nandomo",
    "source": "tool-ja-word",
-   "gloss": "again and again (repeatedly)"
+   "gloss_en": "again and again (repeatedly)"
   },
   {
    "text": "余所",
@@ -671,7 +672,7 @@
    "text": "夢中",
    "roman": "muchuu",
    "source": "tool-ja-word",
-   "gloss": "absorbed (fully occupied with one's thoughts; engrossed)"
+   "gloss_en": "absorbed (fully occupied with one's thoughts; engrossed)"
   },
   {
    "text": "大丈夫",
@@ -951,7 +952,8 @@
   {
    "text": "思念",
    "roman": "omoi",
-   "source": "seed"
+   "source": "seed",
+   "gloss_en": "a thought, reminiscence"
   },
   {
    "text": "息",
@@ -1119,7 +1121,8 @@
   {
    "text": "握る",
    "roman": "nigiru",
-   "source": "tool-ja-word"
+   "source": "tool-ja-word",
+   "gloss_en": "to grasp, to grip, to hold"
   },
   {
    "text": "揺れる",
@@ -1132,7 +1135,7 @@
    "text": "撫でる",
    "roman": "naderu",
    "source": "tool-ja-word",
-   "gloss": "to stroke, to caress"
+   "gloss_en": "to stroke, to caress"
   },
   {
    "text": "故郷",
@@ -1145,7 +1148,7 @@
    "text": "散らかる",
    "roman": "chirakaru",
    "source": "tool-ja-word",
-   "gloss": "to be scattered around; lie in disorder"
+   "gloss_en": "to be scattered around; lie in disorder"
   },
   {
    "text": "新しい",
@@ -1408,7 +1411,8 @@
   {
    "text": "残る",
    "roman": "nokoru",
-   "source": "tool-ja-word"
+   "source": "tool-ja-word",
+   "gloss_en": "remain, be left"
   },
   {
    "text": "気持ち",
@@ -1548,24 +1552,25 @@
    "text": "澄む",
    "roman": "sumu",
    "source": "tool-ja-word",
-   "gloss": "to become clear, to become transparent"
+   "gloss_en": "to become clear, to become transparent"
   },
   {
    "text": "濁る",
    "roman": "nigoru",
    "source": "tool-ja-word",
-   "gloss": "get muddy, dirty"
+   "gloss_en": "get muddy, dirty"
   },
   {
    "text": "濡れる",
    "roman": "nureru",
-   "source": "tool-ja-word"
+   "source": "tool-ja-word",
+   "gloss_en": "get wet"
   },
   {
    "text": "無くす",
    "roman": "nakusu",
    "source": "tool-ja-word",
-   "gloss": "to lose (something)"
+   "gloss_en": "to lose (something)"
   },
   {
    "text": "無邪気",
@@ -1584,7 +1589,8 @@
   {
    "text": "無駄話",
    "roman": "mudabanashi",
-   "source": "tool-ja-word"
+   "source": "tool-ja-word",
+   "gloss_en": "chatter, idle talk"
   },
   {
    "text": "煌",
@@ -1795,7 +1801,7 @@
    "text": "純情",
    "roman": "junjou",
    "source": "tool-ja-word",
-   "gloss": "innocent, pure in heart"
+   "gloss_en": "innocent, pure in heart"
   },
   {
    "text": "終わり",
@@ -1807,7 +1813,8 @@
   {
    "text": "結ぶ",
    "roman": "musubu",
-   "source": "tool-ja-word"
+   "source": "tool-ja-word",
+   "gloss_en": "to tie (a string, rope, sash, etc.)"
   },
   {
    "text": "翔ぶ",
@@ -1881,7 +1888,7 @@
    "text": "苦しい",
    "roman": "kurushii",
    "source": "seed",
-   "gloss": "physically painful, agonizing"
+   "gloss_en": "physically painful, agonizing"
   },
   {
    "text": "荒れ",
@@ -2247,7 +2254,8 @@
    "text": "逃避",
    "roman": "touhi",
    "source": "tool-ja-word",
-   "gloss": "escape"
+   "gloss": "逃离",
+   "gloss_en": "escape"
   },
   {
    "text": "逃避行",
@@ -2542,7 +2550,8 @@
   {
    "text": "頑張れ",
    "roman": "ganbare",
-   "source": "tool-ja-word"
+   "source": "tool-ja-word",
+   "gloss_en": "do your best, good luck, hang in there, come on, don't give up, keep going"
   },
   {
    "text": "頬",
@@ -2687,7 +2696,8 @@
   {
    "text": "鼓動",
    "roman": "kodou",
-   "source": "tool-ja-word"
+   "source": "tool-ja-word",
+   "gloss_en": "beating, pounding (of a heart)"
   },
   {
    "text": "植松伸夫",

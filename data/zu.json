@@ -1,0 +1,994 @@
+{
+ "lang": "zu",
+ "name": "祖鲁语",
+ "count": 150,
+ "entries": [
+  {
+   "text": "umrawu",
+   "roman": "umrawu",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "子",
+   "gloss_en": "buttocks"
+  },
+  {
+   "text": "uzekamanzi",
+   "roman": "uzekamanzi",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "蝶",
+   "gloss_en": "dragonfly"
+  },
+  {
+   "text": "ifosholo",
+   "roman": "ifosholo",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "子",
+   "gloss_en": "shovel"
+  },
+  {
+   "text": "ukudoba",
+   "roman": "ukudoba",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "-doba 的不定式",
+   "gloss_en": "infinitive of -doba"
+  },
+  {
+   "text": "ifilimu",
+   "roman": "ifilimu",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "film"
+  },
+  {
+   "text": "imfuluwenza",
+   "roman": "imfuluwenza",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "流感",
+   "gloss_en": "influenza, flu"
+  },
+  {
+   "text": "vamisa",
+   "roman": "vamisa",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "to standardize"
+  },
+  {
+   "text": "ukuvamisa",
+   "roman": "ukuvamisa",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "-vamisa 的不定式",
+   "gloss_en": "infinitive of -vamisa"
+  },
+  {
+   "text": "amuka",
+   "roman": "amuka",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "-emuka 的异体",
+   "gloss_en": "alternative form of -emuka"
+  },
+  {
+   "text": "qamela",
+   "roman": "qamela",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "靠着",
+   "gloss_en": "to lean on"
+  },
+  {
+   "text": "umqamelo",
+   "roman": "umqamelo",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "pillow, cushion, headrest"
+  },
+  {
+   "text": "isundu",
+   "roman": "isundu",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "date palm"
+  },
+  {
+   "text": "isimba",
+   "roman": "isimba",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "cowpat"
+  },
+  {
+   "text": "sombuluka",
+   "roman": "sombuluka",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "to unroll, unravel"
+  },
+  {
+   "text": "ngokuba",
+   "roman": "ngokuba",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "ngoba 的异体",
+   "gloss_en": "alternative form of ngoba"
+  },
+  {
+   "text": "njani",
+   "roman": "njani",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "如何",
+   "gloss_en": "how"
+  },
+  {
+   "text": "nakanjani",
+   "roman": "nakanjani",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "definitely"
+  },
+  {
+   "text": "kanjani",
+   "roman": "kanjani",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "如何",
+   "gloss_en": "how"
+  },
+  {
+   "text": "ubunjani",
+   "roman": "ubunjani",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "情况，状态",
+   "gloss_en": "condition, state"
+  },
+  {
+   "text": "isitimela",
+   "roman": "isitimela",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "列车",
+   "gloss_en": "train"
+  },
+  {
+   "text": "itiye",
+   "roman": "itiye",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "茶",
+   "gloss_en": "tea"
+  },
+  {
+   "text": "ayina",
+   "roman": "ayina",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "to iron"
+  },
+  {
+   "text": "ishongololo",
+   "roman": "ishongololo",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "千",
+   "gloss_en": "millipede"
+  },
+  {
+   "text": "umoba",
+   "roman": "umoba",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "甘",
+   "gloss_en": "sugarcane"
+  },
+  {
+   "text": "inkala",
+   "roman": "inkala",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "螃蟹蟹",
+   "gloss_en": "crab"
+  },
+  {
+   "text": "qethuka",
+   "roman": "qethuka",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "to fall over"
+  },
+  {
+   "text": "umjaho",
+   "roman": "umjaho",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "种族",
+   "gloss_en": "race"
+  },
+  {
+   "text": "gxiviza",
+   "roman": "gxiviza",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "to flatten, to crush"
+  },
+  {
+   "text": "ikalikuni",
+   "roman": "ikalikuni",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "鱼",
+   "gloss_en": "turkey"
+  },
+  {
+   "text": "umphefumulo",
+   "roman": "umphefumulo",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "呼吸",
+   "gloss_en": "breath"
+  },
+  {
+   "text": "inyendle",
+   "roman": "inyendle",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "house cricket"
+  },
+  {
+   "text": "indlulamithi",
+   "roman": "indlulamithi",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "鱼",
+   "gloss_en": "giraffe"
+  },
+  {
+   "text": "isiphukuphuku",
+   "roman": "isiphukuphuku",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "瓜",
+   "gloss_en": "fool, idiot"
+  },
+  {
+   "text": "umshado",
+   "roman": "umshado",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "婚姻",
+   "gloss_en": "marriage, matrimony"
+  },
+  {
+   "text": "izembe",
+   "roman": "izembe",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "斧头",
+   "gloss_en": "axe, hatchet"
+  },
+  {
+   "text": "bayede",
+   "roman": "bayede",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "Hail your Majesty!"
+  },
+  {
+   "text": "ikhwezi",
+   "roman": "ikhwezi",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "morning star, Venus"
+  },
+  {
+   "text": "engeza",
+   "roman": "engeza",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "加入",
+   "gloss_en": "add"
+  },
+  {
+   "text": "uhulumeni",
+   "roman": "uhulumeni",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "公共政府",
+   "gloss_en": "government"
+  },
+  {
+   "text": "iphalamende",
+   "roman": "iphalamende",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "议会",
+   "gloss_en": "parliament"
+  },
+  {
+   "text": "khama",
+   "roman": "khama",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "to press, to squeeze, to wring out"
+  },
+  {
+   "text": "umona",
+   "roman": "umona",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "嫉妒",
+   "gloss_en": "envy, jealousy"
+  },
+  {
+   "text": "umendo",
+   "roman": "umendo",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "wedlock, married life"
+  },
+  {
+   "text": "shanyela",
+   "roman": "shanyela",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "-shayéla 的异体",
+   "gloss_en": "alternative form of -shayéla"
+  },
+  {
+   "text": "shanela",
+   "roman": "shanela",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "-shayéla 的异体",
+   "gloss_en": "alternative form of -shayéla"
+  },
+  {
+   "text": "inkwazi",
+   "roman": "inkwazi",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "African fish eagle"
+  },
+  {
+   "text": "isende",
+   "roman": "isende",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "丸",
+   "gloss_en": "testicle"
+  },
+  {
+   "text": "ihlaya",
+   "roman": "ihlaya",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "开玩笑",
+   "gloss_en": "joke"
+  },
+  {
+   "text": "ebuza",
+   "roman": "ebuza",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "to molt skin"
+  },
+  {
+   "text": "isivinini",
+   "roman": "isivinini",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "速度",
+   "gloss_en": "speed"
+  },
+  {
+   "text": "okujwayelekile",
+   "roman": "okujwayelekile",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "正常",
+   "gloss_en": "normal"
+  },
+  {
+   "text": "zimo",
+   "roman": "zimo",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "simple plural of ísimó"
+  },
+  {
+   "text": "ihansi",
+   "roman": "ihansi",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "子",
+   "gloss_en": "goose"
+  },
+  {
+   "text": "ufudu",
+   "roman": "ufudu",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "鱼",
+   "gloss_en": "tortoise"
+  },
+  {
+   "text": "inkambo",
+   "roman": "inkambo",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "custom, habit"
+  },
+  {
+   "text": "iphaphu",
+   "roman": "iphaphu",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "肺部",
+   "gloss_en": "lung"
+  },
+  {
+   "text": "inhlangano",
+   "roman": "inhlangano",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "联盟",
+   "gloss_en": "league"
+  },
+  {
+   "text": "isibingelelo",
+   "roman": "isibingelelo",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "问候",
+   "gloss_en": "greeting"
+  },
+  {
+   "text": "imishado",
+   "roman": "imishado",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "umshado 的复数",
+   "gloss_en": "plural of umshado"
+  },
+  {
+   "text": "yini",
+   "roman": "yini",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "copulative of -ni"
+  },
+  {
+   "text": "isitolo",
+   "roman": "isitolo",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "商店",
+   "gloss_en": "store, shop"
+  },
+  {
+   "text": "vuvuka",
+   "roman": "vuvuka",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "to swell, to swell up"
+  },
+  {
+   "text": "isithwalambiza",
+   "roman": "isithwalambiza",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "mantis"
+  },
+  {
+   "text": "khudlwana",
+   "roman": "khudlwana",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "considerable, fairly big, fairly large"
+  },
+  {
+   "text": "phezolo",
+   "roman": "phezolo",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "early in the evening"
+  },
+  {
+   "text": "ufezela",
+   "roman": "ufezela",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "鱼",
+   "gloss_en": "scorpion"
+  },
+  {
+   "text": "umuvi",
+   "roman": "umuvi",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "黄蜂",
+   "gloss_en": "wasp, hornet"
+  },
+  {
+   "text": "umuzwa",
+   "roman": "umuzwa",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "动力",
+   "gloss_en": "nerve"
+  },
+  {
+   "text": "umuwa",
+   "roman": "umuwa",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "fallen fruit, loose grains"
+  },
+  {
+   "text": "umvuno",
+   "roman": "umvuno",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "收获",
+   "gloss_en": "harvest"
+  },
+  {
+   "text": "ushizi",
+   "roman": "ushizi",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "奶酪",
+   "gloss_en": "cheese"
+  },
+  {
+   "text": "isigidigidi",
+   "roman": "isigidigidi",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "亿万",
+   "gloss_en": "billion"
+  },
+  {
+   "text": "umvubu",
+   "roman": "umvubu",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "swamp fig, hippo fig"
+  },
+  {
+   "text": "umvithi",
+   "roman": "umvithi",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "tough lovegrass"
+  },
+  {
+   "text": "incwincwi",
+   "roman": "incwincwi",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "honeyeater, honeysucker"
+  },
+  {
+   "text": "umshwana",
+   "roman": "umshwana",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "clause, phrase"
+  },
+  {
+   "text": "umfino",
+   "roman": "umfino",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "蔬菜",
+   "gloss_en": "vegetable"
+  },
+  {
+   "text": "finyela",
+   "roman": "finyela",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "to blow the nose towards"
+  },
+  {
+   "text": "finyelela",
+   "roman": "finyelela",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "达到",
+   "gloss_en": "to reach"
+  },
+  {
+   "text": "isidididi",
+   "roman": "isidididi",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "混",
+   "gloss_en": "confusion"
+  },
+  {
+   "text": "umashiqela",
+   "roman": "umashiqela",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "独裁者",
+   "gloss_en": "dictator"
+  },
+  {
+   "text": "isiShayina",
+   "roman": "isishayina",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "汉语",
+   "gloss_en": "Chinese language"
+  },
+  {
+   "text": "amakhwezikhwezi",
+   "roman": "amakhwezikhwezi",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "colourful object, multicolored object"
+  },
+  {
+   "text": "isikhwehlela",
+   "roman": "isikhwehlela",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "expectoration, sputum"
+  },
+  {
+   "text": "ukhwathu",
+   "roman": "ukhwathu",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "子",
+   "gloss_en": "oyster"
+  },
+  {
+   "text": "isifingqo",
+   "roman": "isifingqo",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "abridgement, summary"
+  },
+  {
+   "text": "umvingqi",
+   "roman": "umvingqi",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "skin fold"
+  },
+  {
+   "text": "umdabu",
+   "roman": "umdabu",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "产地，来源",
+   "gloss_en": "origin, source"
+  },
+  {
+   "text": "umtata",
+   "roman": "umtata",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "bay, lagoon"
+  },
+  {
+   "text": "umtube",
+   "roman": "umtube",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "egg yolk"
+  },
+  {
+   "text": "umdanso",
+   "roman": "umdanso",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "舞蹈",
+   "gloss_en": "dance"
+  },
+  {
+   "text": "umkhabo",
+   "roman": "umkhabo",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "子",
+   "gloss_en": "kick"
+  },
+  {
+   "text": "umata",
+   "roman": "umata",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "子",
+   "gloss_en": "mat"
+  },
+  {
+   "text": "umpetshisi",
+   "roman": "umpetshisi",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "桃树",
+   "gloss_en": "peach tree"
+  },
+  {
+   "text": "impoqo",
+   "roman": "impoqo",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "compulsion, force"
+  },
+  {
+   "text": "imbobo",
+   "roman": "imbobo",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "hole (in material)"
+  },
+  {
+   "text": "impuco",
+   "roman": "impuco",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "razor, shaver"
+  },
+  {
+   "text": "umbiko",
+   "roman": "umbiko",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "report, account"
+  },
+  {
+   "text": "umphako",
+   "roman": "umphako",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "provisions, food for the journey"
+  },
+  {
+   "text": "uzamcolo",
+   "roman": "uzamcolo",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "洪水",
+   "gloss_en": "deluge"
+  },
+  {
+   "text": "gomonqa",
+   "roman": "gomonqa",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "to turn a somersault"
+  },
+  {
+   "text": "isiRashiya",
+   "roman": "isirashiya",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "Russian language"
+  },
+  {
+   "text": "isiphundu",
+   "roman": "isiphundu",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "occiput, back of the head"
+  },
+  {
+   "text": "isithandwa",
+   "roman": "isithandwa",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "爱人",
+   "gloss_en": "lover"
+  },
+  {
+   "text": "isiphetho",
+   "roman": "isiphetho",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "conclusion, result"
+  },
+  {
+   "text": "isidakwa",
+   "roman": "isidakwa",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "alcoholic, drinker, drunkard"
+  },
+  {
+   "text": "dakwa",
+   "roman": "dakwa",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "to get drunk, to become intoxicated"
+  },
+  {
+   "text": "isitofu",
+   "roman": "isitofu",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "炉子",
+   "gloss_en": "stove"
+  },
+  {
+   "text": "itende",
+   "roman": "itende",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "帐",
+   "gloss_en": "tent"
+  },
+  {
+   "text": "intengo",
+   "roman": "intengo",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "价格",
+   "gloss_en": "price"
+  },
+  {
+   "text": "iqiniso",
+   "roman": "iqiniso",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "真理",
+   "gloss_en": "truth"
+  },
+  {
+   "text": "unwabu",
+   "roman": "unwabu",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "chameleon"
+  },
+  {
+   "text": "isimemo",
+   "roman": "isimemo",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "邀请",
+   "gloss_en": "invitation"
+  },
+  {
+   "text": "ikhabe",
+   "roman": "ikhabe",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "瓜",
+   "gloss_en": "watermelon"
+  },
+  {
+   "text": "lunama",
+   "roman": "lunama",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "sticky, tenacious"
+  },
+  {
+   "text": "luthuthuva",
+   "roman": "luthuthuva",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "沙",
+   "gloss_en": "sandy"
+  },
+  {
+   "text": "embatha",
+   "roman": "embatha",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "to don, to put on (clothes)"
+  },
+  {
+   "text": "ihlombe",
+   "roman": "ihlombe",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "肩膀",
+   "gloss_en": "shoulder"
+  },
+  {
+   "text": "izintini",
+   "roman": "izintini",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "intini 的复数",
+   "gloss_en": "plural of intini"
+  },
+  {
+   "text": "eluka",
+   "roman": "eluka",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "to go out to graze"
+  },
+  {
+   "text": "indandatho",
+   "roman": "indandatho",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "ring (piece of jewellery)"
+  },
+  {
+   "text": "ubutha",
+   "roman": "ubutha",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "hostility, enmity, rivalry"
+  },
+  {
+   "text": "uzibuthe",
+   "roman": "uzibuthe",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "磁铁",
+   "gloss_en": "magnet"
+  },
+  {
+   "text": "ipipi",
+   "roman": "ipipi",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "管道",
+   "gloss_en": "pipe"
+  },
+  {
+   "text": "unswinswinswi",
+   "roman": "unswinswinswi",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "sheet, bedsheet"
+  },
+  {
+   "text": "ntweza",
+   "roman": "ntweza",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "to glide, to surf"
+  },
+  {
+   "text": "intwentshe",
+   "roman": "intwentshe",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "(物质)",
+   "gloss_en": "rubber (substance)"
+  },
+  {
+   "text": "ichwane",
+   "roman": "ichwane",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "young beast, Baby of an animal."
+  },
+  {
+   "text": "iqhwabazi",
+   "roman": "iqhwabazi",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "raindrop"
+  },
+  {
+   "text": "isiqhingana",
+   "roman": "isiqhingana",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "islet, small island"
+  },
+  {
+   "text": "isiqhingi",
+   "roman": "isiqhingi",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "岛屿",
+   "gloss_en": "island"
+  },
+  {
+   "text": "ixhegu",
+   "roman": "ixhegu",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "老人",
+   "gloss_en": "old man"
+  },
+  {
+   "text": "ubuxhegu",
+   "roman": "ubuxhegu",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "old age (of men)"
+  },
+  {
+   "text": "xhegula",
+   "roman": "xhegula",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "to age, to grow old (of men)"
+  },
+  {
+   "text": "ibhodlo",
+   "roman": "ibhodlo",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "贝尔奇，打嗝",
+   "gloss_en": "belch, burp"
+  },
+  {
+   "text": "ibhudla",
+   "roman": "ibhudla",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "伤口",
+   "gloss_en": "scar"
+  },
+  {
+   "text": "igcukumuva",
+   "roman": "igcukumuva",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "Hottentot fig"
+  },
+  {
+   "text": "isigcibisholo",
+   "roman": "isigcibisholo",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "目标",
+   "gloss_en": "target"
+  },
+  {
+   "text": "isigwaca",
+   "roman": "isigwaca",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "鱼",
+   "gloss_en": "quail"
+  },
+  {
+   "text": "ugwadule",
+   "roman": "ugwadule",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "desert (barren area)"
+  },
+  {
+   "text": "isigwadlulo",
+   "roman": "isigwadlulo",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "杆",
+   "gloss_en": "lever"
+  },
+  {
+   "text": "gwadlula",
+   "roman": "gwadlula",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "to lever"
+  },
+  {
+   "text": "isixubho",
+   "roman": "isixubho",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "牙刷",
+   "gloss_en": "toothbrush"
+  },
+  {
+   "text": "inxaso",
+   "roman": "inxaso",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "支持",
+   "gloss_en": "support"
+  },
+  {
+   "text": "ubungqolokosho",
+   "roman": "ubungqolokosho",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "暴力",
+   "gloss_en": "violence"
+  },
+  {
+   "text": "incazo",
+   "roman": "incazo",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "解释",
+   "gloss_en": "explanation"
+  },
+  {
+   "text": "unondwebu",
+   "roman": "unondwebu",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "鱼",
+   "gloss_en": "flamingo"
+  },
+  {
+   "text": "ikholwase",
+   "roman": "ikholwase",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "鱼",
+   "gloss_en": "flamingo"
+  },
+  {
+   "text": "ukholwase",
+   "roman": "ukholwase",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "鱼",
+   "gloss_en": "flamingo"
+  },
+  {
+   "text": "impambosi",
+   "roman": "impambosi",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "迷宫",
+   "gloss_en": "maze, labyrinth"
+  }
+ ]
+}

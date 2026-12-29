@@ -1,7 +1,7 @@
 {
  "lang": "no",
  "name": "挪威语",
- "count": 148,
+ "count": 282,
  "entries": [
   {
    "text": "f",
@@ -1038,6 +1038,824 @@
    "source": "wiktionary-kaikki-cc-by-sa",
    "gloss": "女性名字",
    "gloss_en": "a female given name"
+  },
+  {
+   "text": "A",
+   "roman": "a",
+   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）"
+  },
+  {
+   "text": "B",
+   "roman": "b",
+   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）"
+  },
+  {
+   "text": "C",
+   "roman": "c",
+   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）"
+  },
+  {
+   "text": "I",
+   "roman": "i",
+   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）"
+  },
+  {
+   "text": "S",
+   "roman": "s",
+   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）"
+  },
+  {
+   "text": "T",
+   "roman": "t",
+   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）"
+  },
+  {
+   "text": "V",
+   "roman": "v",
+   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）"
+  },
+  {
+   "text": "W",
+   "roman": "w",
+   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）"
+  },
+  {
+   "text": "Y",
+   "roman": "y",
+   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）"
+  },
+  {
+   "text": "u",
+   "roman": "u",
+   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）"
+  },
+  {
+   "text": "x",
+   "roman": "x",
+   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）"
+  },
+  {
+   "text": "jemini",
+   "roman": "jemini",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "good lord, for Christ's sake"
+  },
+  {
+   "text": "bomba",
+   "roman": "bomba",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "As if a bombshell had gone off; extremely untidy."
+  },
+  {
+   "text": "salikatt",
+   "roman": "salikatt",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "a lighter curse word used to express anger, irritation, disappointment, annoyance, contempt, etc., but also pleasant sur"
+  },
+  {
+   "text": "sek",
+   "roman": "sek",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "Abbreviation, shorthand and colloquial version of sekund; more frequently used non-literally than its full-length counte"
+  },
+  {
+   "text": "cornish",
+   "roman": "cornish",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "species of partridge"
+  },
+  {
+   "text": "dunkel",
+   "roman": "dunkel",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "黑暗",
+   "gloss_en": "dark"
+  },
+  {
+   "text": "ups",
+   "roman": "ups",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "oops"
+  },
+  {
+   "text": "pokka",
+   "roman": "pokka",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "A christmas-ham, or pressed ham."
+  },
+  {
+   "text": "skarn",
+   "roman": "skarn",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "skarn"
+  },
+  {
+   "text": "farvell",
+   "roman": "farvell",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "farvel 的误拼",
+   "gloss_en": "misspelling of farvel"
+  },
+  {
+   "text": "heftig",
+   "roman": "heftig",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "intense, fierce, violent"
+  },
+  {
+   "text": "karboksyl",
+   "roman": "karboksyl",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "carboxylic acid"
+  },
+  {
+   "text": "gutteprostituert",
+   "roman": "gutteprostituert",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "A boy prostitute."
+  },
+  {
+   "text": "artritisk",
+   "roman": "artritisk",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "arthritic"
+  },
+  {
+   "text": "artritiske",
+   "roman": "artritiske",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "artritisk 的复数",
+   "gloss_en": "Plural of artritisk."
+  },
+  {
+   "text": "gakk-gakk",
+   "roman": "gakk-gakk",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "The sound of a goose."
+  },
+  {
+   "text": "voff",
+   "roman": "voff",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "woof (sound of a dog)"
+  },
+  {
+   "text": "purring",
+   "roman": "purring",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "reminder"
+  },
+  {
+   "text": "mudra",
+   "roman": "mudra",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "mudra"
+  },
+  {
+   "text": "nulte",
+   "roman": "nulte",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "零",
+   "gloss_en": "zeroth"
+  },
+  {
+   "text": "anomal",
+   "roman": "anomal",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "anomalous"
+  },
+  {
+   "text": "svartfot",
+   "roman": "svartfot",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "Blackfoot"
+  },
+  {
+   "text": "bla-bla",
+   "roman": "bla-bla",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "blah"
+  },
+  {
+   "text": "abbonement",
+   "roman": "abbonement",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "abonnement 的误拼",
+   "gloss_en": "misspelling of abonnement"
+  },
+  {
+   "text": "addresse",
+   "roman": "addresse",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "adresse 的误拼",
+   "gloss_en": "misspelling of adresse"
+  },
+  {
+   "text": "agressiv",
+   "roman": "agressiv",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "aggressiv 的误拼",
+   "gloss_en": "misspelling of aggressiv"
+  },
+  {
+   "text": "aggresiv",
+   "roman": "aggresiv",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "aggressiv 的误拼",
+   "gloss_en": "misspelling of aggressiv"
+  },
+  {
+   "text": "annerkjenne",
+   "roman": "annerkjenne",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "anerkjenne 的误拼",
+   "gloss_en": "misspelling of anerkjenne"
+  },
+  {
+   "text": "annbefale",
+   "roman": "annbefale",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "anbefale 的误拼",
+   "gloss_en": "misspelling of anbefale"
+  },
+  {
+   "text": "lokalnummer",
+   "roman": "lokalnummer",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "extension number"
+  },
+  {
+   "text": "triol",
+   "roman": "triol",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "triplet (music)"
+  },
+  {
+   "text": "ordgyteriet",
+   "roman": "ordgyteriet",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "ordgyteri 的中性形式",
+   "gloss_en": "neuter of ordgyteri"
+  },
+  {
+   "text": "tonem",
+   "roman": "tonem",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "toneme"
+  },
+  {
+   "text": "finfint",
+   "roman": "finfint",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "finfin 的中性形式",
+   "gloss_en": "Neuter of finfin"
+  },
+  {
+   "text": "brekkekle",
+   "roman": "brekkekle",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "brekkekkel 的复数",
+   "gloss_en": "Plural of brekkekkel"
+  },
+  {
+   "text": "morrisdans",
+   "roman": "morrisdans",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "morris dance"
+  },
+  {
+   "text": "kabal",
+   "roman": "kabal",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "patience (UK), solitaire (US)"
+  },
+  {
+   "text": "kabaré",
+   "roman": "kabare",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "floorshow; cabaret"
+  },
+  {
+   "text": "jommen",
+   "roman": "jommen",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "indeed, really"
+  },
+  {
+   "text": "jammen",
+   "roman": "jammen",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "certainly; indeed; to be sure"
+  },
+  {
+   "text": "neimen",
+   "roman": "neimen",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "你知道吗?",
+   "gloss_en": "gee"
+  },
+  {
+   "text": "antikommuterer",
+   "roman": "antikommuterer",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "present of antikommutere"
+  },
+  {
+   "text": "depesje",
+   "roman": "depesje",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "发送",
+   "gloss_en": "dispatch"
+  },
+  {
+   "text": "malmved",
+   "roman": "malmved",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "heartwood"
+  },
+  {
+   "text": "beredt",
+   "roman": "beredt",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "准备",
+   "gloss_en": "ready, prepared"
+  },
+  {
+   "text": "hysj",
+   "roman": "hysj",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "shush, quiet, silence"
+  },
+  {
+   "text": "nkr",
+   "roman": "nkr",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "Norwegian krone 的缩写",
+   "gloss_en": "abbreviation of Norwegian krone"
+  },
+  {
+   "text": "osv",
+   "roman": "osv",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "og så videre (“and so on”) 的缩写",
+   "gloss_en": "initialism of og så videre (“and so on”)"
+  },
+  {
+   "text": "hvorved",
+   "roman": "hvorved",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "whereby"
+  },
+  {
+   "text": "postei",
+   "roman": "postei",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "饼",
+   "gloss_en": "pâté"
+  },
+  {
+   "text": "trir",
+   "roman": "trir",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "其他",
+   "gloss_en": "three"
+  },
+  {
+   "text": "poetiskt",
+   "roman": "poetiskt",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "诗意",
+   "gloss_en": "poetic"
+  },
+  {
+   "text": "diskreditere",
+   "roman": "diskreditere",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "to discredit"
+  },
+  {
+   "text": "forkleine",
+   "roman": "forkleine",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "To disparage"
+  },
+  {
+   "text": "hviss",
+   "roman": "hviss",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "如果 (如果和只有如果)",
+   "gloss_en": "iff (if and only if)"
+  },
+  {
+   "text": "amtmann",
+   "roman": "amtmann",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "county governor"
+  },
+  {
+   "text": "underamt",
+   "roman": "underamt",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "subcounty"
+  },
+  {
+   "text": "SBK",
+   "roman": "sbk",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "ski and ball club"
+  },
+  {
+   "text": "raps",
+   "roman": "raps",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "colza, a variety of cabbage (Brassica oleracea)"
+  },
+  {
+   "text": "pode",
+   "roman": "pode",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "to graft ( 1. To insert (a graft) in a branch or stem of another tree; to propagate by insertion in another stock.)"
+  },
+  {
+   "text": "Majestet",
+   "roman": "majestet",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "Majesty (a term of address for royalty and imperiality)"
+  },
+  {
+   "text": "ptrooo",
+   "roman": "ptrooo",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "Command given by a rider or coachman for the horse to stop."
+  },
+  {
+   "text": "sambo",
+   "roman": "sambo",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "roommate, typically with a romantic connotation"
+  },
+  {
+   "text": "ANS",
+   "roman": "ans",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "ansvarlig selskap，a personal responsibility company similar to a limited partnership 的缩写",
+   "gloss_en": "abbreviation of ansvarlig selskap, a personal responsibility company similar to a limited partnership."
+  },
+  {
+   "text": "ompa",
+   "roman": "ompa",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "Used to reproduce the prominent bass rhythm of wind instrument music; oom-pah"
+  },
+  {
+   "text": "svikk",
+   "roman": "svikk",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "spigot; a tap from the venting hole of a cask."
+  },
+  {
+   "text": "AKP",
+   "roman": "akp",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "Ambulanse Kontroll Punkt；ambulance control point. A designated location in disaster response protocol fro 的缩写",
+   "gloss_en": "initialism of Ambulanse Kontroll Punkt; ambulance control point. A designated location in disaster response protocol fro"
+  },
+  {
+   "text": "LHBT",
+   "roman": "lhbt",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "LGBT (lesbian, gay, bisexual and transgender)"
+  },
+  {
+   "text": "KNM",
+   "roman": "knm",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "Kongelig Norsk Marine — HNoMS (HNMS) – ship prefix of the Royal Norwegian Navy (Sjøforsvaret)"
+  },
+  {
+   "text": "RLE",
+   "roman": "rle",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "religion，livssyn og etikk，a Norwegian school subject 的缩写",
+   "gloss_en": "initialism of religion, livssyn og etikk, a Norwegian school subject."
+  },
+  {
+   "text": "pokker",
+   "roman": "pokker",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "a mild oath or profanity; based on the disease smallpox (\"kopper\")"
+  },
+  {
+   "text": "hanndue",
+   "roman": "hanndue",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "he-dove (literally), (male) dove, cock (cock dove), cock bird"
+  },
+  {
+   "text": "jada",
+   "roman": "jada",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "emphatic of ja: Yes, yes indeed, of course"
+  },
+  {
+   "text": "neida",
+   "roman": "neida",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "emphatic of nei: No, no way , of course not"
+  },
+  {
+   "text": "boball",
+   "roman": "boball",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "pesäpallo (sport developed in Finland in 1920's based largely on baseball)"
+  },
+  {
+   "text": "blu",
+   "roman": "blu",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "shy, unassuming"
+  },
+  {
+   "text": "aabod",
+   "roman": "aabod",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "obsolete spelling of åbot"
+  },
+  {
+   "text": "åbryde",
+   "roman": "abryde",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "obsolete spelling of åbry"
+  },
+  {
+   "text": "aabry",
+   "roman": "aabry",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "obsolete spelling of åbry"
+  },
+  {
+   "text": "aabryde",
+   "roman": "aabryde",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "obsolete spelling of åbry"
+  },
+  {
+   "text": "skolediscipel",
+   "roman": "skolediscipel",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "obsolete spelling of skoledisippel"
+  },
+  {
+   "text": "Majesteten",
+   "roman": "majesteten",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "definite singular of Majestet"
+  },
+  {
+   "text": "artritter",
+   "roman": "artritter",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "indefinite plural of artritt"
+  },
+  {
+   "text": "artrittene",
+   "roman": "artrittene",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "definite plural of artritt"
+  },
+  {
+   "text": "gakk-gakken",
+   "roman": "gakk-gakken",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "definite singular of gakk-gakk"
+  },
+  {
+   "text": "gakk-gakker",
+   "roman": "gakk-gakker",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "definite plural of gakk-gakk"
+  },
+  {
+   "text": "gakk-gakkene",
+   "roman": "gakk-gakkene",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "definite plural of gakk-gakk"
+  },
+  {
+   "text": "morsene",
+   "roman": "morsene",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "definite plural of mors"
+  },
+  {
+   "text": "morsens",
+   "roman": "morsens",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "definite singular possessive of morse"
+  },
+  {
+   "text": "Beameren",
+   "roman": "beameren",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "definite singular of Beamer"
+  },
+  {
+   "text": "Beamere",
+   "roman": "beamere",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "indefinite plural of Beamer"
+  },
+  {
+   "text": "Beamerne",
+   "roman": "beamerne",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "definite plural of Beamer"
+  },
+  {
+   "text": "angstbiteriet",
+   "roman": "angstbiteriet",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "definite singular of angstbiteri"
+  },
+  {
+   "text": "angstbiterier",
+   "roman": "angstbiterier",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "indefinite plural of angstbiteri"
+  },
+  {
+   "text": "angstbiteria",
+   "roman": "angstbiteria",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "definite plural of angstbiteri"
+  },
+  {
+   "text": "angstbiteriene",
+   "roman": "angstbiteriene",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "definite plural of angstbiteri"
+  },
+  {
+   "text": "angstbitinga",
+   "roman": "angstbitinga",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "definite singular of angstbiting"
+  },
+  {
+   "text": "angstbitinger",
+   "roman": "angstbitinger",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "indefinite plural of angstbiting"
+  },
+  {
+   "text": "angstbitingene",
+   "roman": "angstbitingene",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "definite plural of angstbiting"
+  },
+  {
+   "text": "angstskriket",
+   "roman": "angstskriket",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "definite singular of angstskrik"
+  },
+  {
+   "text": "angstskrika",
+   "roman": "angstskrika",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "definite plural of angstskrik"
+  },
+  {
+   "text": "angstskrikene",
+   "roman": "angstskrikene",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "definite plural of angstskrik"
+  },
+  {
+   "text": "ordgyterier",
+   "roman": "ordgyterier",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "indefinite plural of ordgyteri"
+  },
+  {
+   "text": "ordgyteria",
+   "roman": "ordgyteria",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "definite plural of ordgyteri"
+  },
+  {
+   "text": "ordgyteriene",
+   "roman": "ordgyteriene",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "definite plural of ordgyteri"
+  },
+  {
+   "text": "straksen",
+   "roman": "straksen",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "definite singular of straks"
+  },
+  {
+   "text": "strakser",
+   "roman": "strakser",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "indefinite plural of straks"
+  },
+  {
+   "text": "straksene",
+   "roman": "straksene",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "definite plural of straks"
+  },
+  {
+   "text": "skarlagena",
+   "roman": "skarlagena",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "definite plural of skarlagen"
+  },
+  {
+   "text": "skarlagenene",
+   "roman": "skarlagenene",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "definite plural of skarlagen"
+  },
+  {
+   "text": "hyklerier",
+   "roman": "hyklerier",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "indefinite plural of hykleri"
+  },
+  {
+   "text": "hykleria",
+   "roman": "hykleria",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "definite plural of hykleri"
+  },
+  {
+   "text": "hykleriene",
+   "roman": "hykleriene",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "definite plural of hykleri"
+  },
+  {
+   "text": "barneprostituerte",
+   "roman": "barneprostituerte",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "indefinite plural of barneprostituert"
+  },
+  {
+   "text": "brekkekkelt",
+   "roman": "brekkekkelt",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "neuter singular of brekkekkel"
+  },
+  {
+   "text": "loppefargen",
+   "roman": "loppefargen",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "definite singular of loppefarge"
+  },
+  {
+   "text": "loppefarger",
+   "roman": "loppefarger",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "indefinite plural of loppefarge"
+  },
+  {
+   "text": "loppefargene",
+   "roman": "loppefargene",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "definite plural of loppefarge"
+  },
+  {
+   "text": "mudraet",
+   "roman": "mudraet",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "definite singular of mudra"
+  },
+  {
+   "text": "mudraer",
+   "roman": "mudraer",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "indefinite plural of mudra"
+  },
+  {
+   "text": "mudraene",
+   "roman": "mudraene",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "definite plural of mudra"
+  },
+  {
+   "text": "kabelbanen",
+   "roman": "kabelbanen",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "definite singular of kabelbane"
+  },
+  {
+   "text": "éi",
+   "roman": "ei",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "Feminine stressed form of en (Bokmål), ein (Nynorsk)"
   }
  ]
 }

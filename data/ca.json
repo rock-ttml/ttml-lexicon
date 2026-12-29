@@ -1,0 +1,975 @@
+{
+ "lang": "ca",
+ "name": "加泰罗尼亚语",
+ "count": 144,
+ "entries": [
+  {
+   "text": "inrevés",
+   "roman": "inreves",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "back (the side of any object which is opposite the front or useful side)"
+  },
+  {
+   "text": "monòcits",
+   "roman": "monocits",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "monòcit 的复数",
+   "gloss_en": "plural of monòcit"
+  },
+  {
+   "text": "superpoblació",
+   "roman": "superpoblacio",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "overpopulation"
+  },
+  {
+   "text": "superpoblacions",
+   "roman": "superpoblacions",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "superpoblació 的复数",
+   "gloss_en": "plural of superpoblació"
+  },
+  {
+   "text": "semiautomàtic",
+   "roman": "semiautomatic",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "semi-automatic"
+  },
+  {
+   "text": "meréixer",
+   "roman": "mereixer",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "merèixer 的另一种拼写",
+   "gloss_en": "alternative spelling of merèixer"
+  },
+  {
+   "text": "mereixedor",
+   "roman": "mereixedor",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "deserving"
+  },
+  {
+   "text": "nidificació",
+   "roman": "nidificacio",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "nesting"
+  },
+  {
+   "text": "robòtic",
+   "roman": "robotic",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "robotic"
+  },
+  {
+   "text": "estadístic",
+   "roman": "estadistic",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "statistic"
+  },
+  {
+   "text": "energètic",
+   "roman": "energetic",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "energetic (pertaining to energy)"
+  },
+  {
+   "text": "dinàstic",
+   "roman": "dinastic",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "dynastic"
+  },
+  {
+   "text": "pronòstic",
+   "roman": "pronostic",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "forecast"
+  },
+  {
+   "text": "paleolític",
+   "roman": "paleolitic",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "古代古石",
+   "gloss_en": "Paleolithic"
+  },
+  {
+   "text": "gramàtic",
+   "roman": "gramatic",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "grammarian; grammatician"
+  },
+  {
+   "text": "logístic",
+   "roman": "logistic",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "logistic"
+  },
+  {
+   "text": "antropòfob",
+   "roman": "antropofob",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "anthropophobe"
+  },
+  {
+   "text": "antropòfobs",
+   "roman": "antropofobs",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "antropòfob 的复数",
+   "gloss_en": "plural of antropòfob"
+  },
+  {
+   "text": "antropòfoba",
+   "roman": "antropofoba",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "female equivalent of antropòfob"
+  },
+  {
+   "text": "antropòfobes",
+   "roman": "antropofobes",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "antropòfoba 的复数",
+   "gloss_en": "plural of antropòfoba"
+  },
+  {
+   "text": "empleades",
+   "roman": "empleades",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "empleada 的复数",
+   "gloss_en": "plural of empleada"
+  },
+  {
+   "text": "estressos",
+   "roman": "estressos",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "estrès 的复数",
+   "gloss_en": "plural of estrès"
+  },
+  {
+   "text": "dinàstics",
+   "roman": "dinastics",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "dinàstic 的复数",
+   "gloss_en": "plural of dinàstic"
+  },
+  {
+   "text": "dinàstica",
+   "roman": "dinastica",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "female equivalent of dinàstic"
+  },
+  {
+   "text": "dinàstiques",
+   "roman": "dinastiques",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "dinàstica 的复数",
+   "gloss_en": "plural of dinàstica"
+  },
+  {
+   "text": "espores",
+   "roman": "espores",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "espora 的复数",
+   "gloss_en": "plural of espora"
+  },
+  {
+   "text": "espots",
+   "roman": "espots",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "espot 的复数",
+   "gloss_en": "plural of espot"
+  },
+  {
+   "text": "estadístics",
+   "roman": "estadistics",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "estadístic 的复数",
+   "gloss_en": "plural of estadístic"
+  },
+  {
+   "text": "estendards",
+   "roman": "estendards",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "estendard 的复数",
+   "gloss_en": "plural of estendard"
+  },
+  {
+   "text": "estralls",
+   "roman": "estralls",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "estrall 的复数",
+   "gloss_en": "plural of estrall"
+  },
+  {
+   "text": "estratagemes",
+   "roman": "estratagemes",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "estratagema 的复数",
+   "gloss_en": "plural of estratagema"
+  },
+  {
+   "text": "esvorancs",
+   "roman": "esvorancs",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "esvoranc 的复数",
+   "gloss_en": "plural of esvoranc"
+  },
+  {
+   "text": "excitacions",
+   "roman": "excitacions",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "excitació 的复数",
+   "gloss_en": "plural of excitació"
+  },
+  {
+   "text": "exmarits",
+   "roman": "exmarits",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "exmarit 的复数",
+   "gloss_en": "plural of exmarit"
+  },
+  {
+   "text": "expressionismes",
+   "roman": "expressionismes",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "expressionisme 的复数",
+   "gloss_en": "plural of expressionisme"
+  },
+  {
+   "text": "farigoles",
+   "roman": "farigoles",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "farigola 的复数",
+   "gloss_en": "plural of farigola"
+  },
+  {
+   "text": "fascinacions",
+   "roman": "fascinacions",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "fascinació 的复数",
+   "gloss_en": "plural of fascinació"
+  },
+  {
+   "text": "fàstics",
+   "roman": "fastics",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "fàstic 的复数",
+   "gloss_en": "plural of fàstic"
+  },
+  {
+   "text": "feinades",
+   "roman": "feinades",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "feinada 的复数",
+   "gloss_en": "plural of feinada"
+  },
+  {
+   "text": "feixos",
+   "roman": "feixos",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "feix 的复数",
+   "gloss_en": "plural of feix"
+  },
+  {
+   "text": "femtes",
+   "roman": "femtes",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "femta 的复数",
+   "gloss_en": "plural of femta"
+  },
+  {
+   "text": "feredats",
+   "roman": "feredats",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "feredat 的复数",
+   "gloss_en": "plural of feredat"
+  },
+  {
+   "text": "ferralles",
+   "roman": "ferralles",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "ferralla 的复数",
+   "gloss_en": "plural of ferralla"
+  },
+  {
+   "text": "ferramentes",
+   "roman": "ferramentes",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "ferramenta 的复数",
+   "gloss_en": "plural of ferramenta"
+  },
+  {
+   "text": "fertilitats",
+   "roman": "fertilitats",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "fertilitat 的复数",
+   "gloss_en": "plural of fertilitat"
+  },
+  {
+   "text": "nidificacions",
+   "roman": "nidificacions",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "nidificació 的复数",
+   "gloss_en": "plural of nidificació"
+  },
+  {
+   "text": "ferums",
+   "roman": "ferums",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "ferum 的复数",
+   "gloss_en": "plural of ferum"
+  },
+  {
+   "text": "fesols",
+   "roman": "fesols",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "fesol 的复数",
+   "gloss_en": "plural of fesol"
+  },
+  {
+   "text": "fetitxes",
+   "roman": "fetitxes",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "fetitxe 的复数",
+   "gloss_en": "plural of fetitxe"
+  },
+  {
+   "text": "filtracions",
+   "roman": "filtracions",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "filtració 的复数",
+   "gloss_en": "plural of filtració"
+  },
+  {
+   "text": "hesitació",
+   "roman": "hesitacio",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "hesitation"
+  },
+  {
+   "text": "hesitacions",
+   "roman": "hesitacions",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "hesitació 的复数",
+   "gloss_en": "plural of hesitació"
+  },
+  {
+   "text": "electorat",
+   "roman": "electorat",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "electorate"
+  },
+  {
+   "text": "electorats",
+   "roman": "electorats",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "electorat 的复数",
+   "gloss_en": "plural of electorat"
+  },
+  {
+   "text": "lumbars",
+   "roman": "lumbars",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "lumbar 的复数",
+   "gloss_en": "plural of lumbar"
+  },
+  {
+   "text": "llustres",
+   "roman": "llustres",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "llustre 的复数",
+   "gloss_en": "plural of llustre"
+  },
+  {
+   "text": "motle",
+   "roman": "motle",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "motlle 的异体",
+   "gloss_en": "alternative form of motlle"
+  },
+  {
+   "text": "motles",
+   "roman": "motles",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "motle 的复数",
+   "gloss_en": "plural of motle"
+  },
+  {
+   "text": "contrarestar",
+   "roman": "contrarestar",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "to counteract"
+  },
+  {
+   "text": "ràfec",
+   "roman": "rafec",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "eave, eaves"
+  },
+  {
+   "text": "ràfecs",
+   "roman": "rafecs",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "ràfec 的复数",
+   "gloss_en": "plural of ràfec"
+  },
+  {
+   "text": "índexs",
+   "roman": "indexs",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "índex 的复数",
+   "gloss_en": "plural of índex"
+  },
+  {
+   "text": "graduacions",
+   "roman": "graduacions",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "graduació 的复数",
+   "gloss_en": "plural of graduació"
+  },
+  {
+   "text": "matolls",
+   "roman": "matolls",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "matoll 的复数",
+   "gloss_en": "plural of matoll"
+  },
+  {
+   "text": "matollar",
+   "roman": "matollar",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "thicket, scrub"
+  },
+  {
+   "text": "matollars",
+   "roman": "matollars",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "matollar 的复数",
+   "gloss_en": "plural of matollar"
+  },
+  {
+   "text": "afroamericà",
+   "roman": "afroamerica",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "African-American"
+  },
+  {
+   "text": "afroamericans",
+   "roman": "afroamericans",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "afroamericà 的复数",
+   "gloss_en": "plural of afroamericà"
+  },
+  {
+   "text": "afroamericanes",
+   "roman": "afroamericanes",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "afroamericana 的复数",
+   "gloss_en": "plural of afroamericana"
+  },
+  {
+   "text": "escultòric",
+   "roman": "escultoric",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "sculptural"
+  },
+  {
+   "text": "generadors",
+   "roman": "generadors",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "generador 的复数",
+   "gloss_en": "plural of generador"
+  },
+  {
+   "text": "contractació",
+   "roman": "contractacio",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "contracting, hiring"
+  },
+  {
+   "text": "contractacions",
+   "roman": "contractacions",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "contractació 的复数",
+   "gloss_en": "plural of contractació"
+  },
+  {
+   "text": "confrontació",
+   "roman": "confrontacio",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "面对",
+   "gloss_en": "confrontation"
+  },
+  {
+   "text": "confrontacions",
+   "roman": "confrontacions",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "confrontació 的复数",
+   "gloss_en": "plural of confrontació"
+  },
+  {
+   "text": "botiges",
+   "roman": "botiges",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "botija 的复数",
+   "gloss_en": "plural of botija"
+  },
+  {
+   "text": "exhibició",
+   "roman": "exhibicio",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "exhibit, exhibition"
+  },
+  {
+   "text": "exhibicions",
+   "roman": "exhibicions",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "exhibició 的复数",
+   "gloss_en": "plural of exhibició"
+  },
+  {
+   "text": "escènic",
+   "roman": "escenic",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "scenic"
+  },
+  {
+   "text": "dissenyadora",
+   "roman": "dissenyadora",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "female equivalent of dissenyador"
+  },
+  {
+   "text": "dissenyadores",
+   "roman": "dissenyadores",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "dissenyadora 的复数",
+   "gloss_en": "plural of dissenyadora"
+  },
+  {
+   "text": "rocós",
+   "roman": "rocos",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "岩石",
+   "gloss_en": "rocky"
+  },
+  {
+   "text": "catèter",
+   "roman": "cateter",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "catheter"
+  },
+  {
+   "text": "catèters",
+   "roman": "cateters",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "catèter 的复数",
+   "gloss_en": "plural of catèter"
+  },
+  {
+   "text": "regeneri",
+   "roman": "regeneri",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "inflection of regenerar:"
+  },
+  {
+   "text": "ennegrir",
+   "roman": "ennegrir",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "to blacken"
+  },
+  {
+   "text": "nociu",
+   "roman": "nociu",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "危害，有害",
+   "gloss_en": "harmful, noxious"
+  },
+  {
+   "text": "destitució",
+   "roman": "destitucio",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "dismissal, firing"
+  },
+  {
+   "text": "destitucions",
+   "roman": "destitucions",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "destitució 的复数",
+   "gloss_en": "plural of destitució"
+  },
+  {
+   "text": "salvació",
+   "roman": "salvacio",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "拯救",
+   "gloss_en": "salvation"
+  },
+  {
+   "text": "salvacions",
+   "roman": "salvacions",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "salvació 的复数",
+   "gloss_en": "plural of salvació"
+  },
+  {
+   "text": "portadors",
+   "roman": "portadors",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "portador 的复数",
+   "gloss_en": "plural of portador"
+  },
+  {
+   "text": "gespa",
+   "roman": "gespa",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "lawn, grass, turf"
+  },
+  {
+   "text": "gespes",
+   "roman": "gespes",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "gespa 的复数",
+   "gloss_en": "plural of gespa"
+  },
+  {
+   "text": "substancials",
+   "roman": "substancials",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "substancial 的复数",
+   "gloss_en": "plural of substancial"
+  },
+  {
+   "text": "moliner",
+   "roman": "moliner",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "机器",
+   "gloss_en": "miller"
+  },
+  {
+   "text": "moliners",
+   "roman": "moliners",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "moliner 的复数",
+   "gloss_en": "plural of moliner"
+  },
+  {
+   "text": "molineres",
+   "roman": "molineres",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "molinera 的复数",
+   "gloss_en": "plural of molinera"
+  },
+  {
+   "text": "polímer",
+   "roman": "polimer",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "聚合物",
+   "gloss_en": "polymer"
+  },
+  {
+   "text": "polímers",
+   "roman": "polimers",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "polímer 的复数",
+   "gloss_en": "plural of polímer"
+  },
+  {
+   "text": "tupem",
+   "roman": "tupem",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "inflection of tupar:"
+  },
+  {
+   "text": "farinós",
+   "roman": "farinos",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "floury"
+  },
+  {
+   "text": "hipnòtic",
+   "roman": "hipnotic",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "hypnotic"
+  },
+  {
+   "text": "imperfectes",
+   "roman": "imperfectes",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "imperfecte 的复数",
+   "gloss_en": "plural of imperfecte"
+  },
+  {
+   "text": "sequedat",
+   "roman": "sequedat",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "dryness"
+  },
+  {
+   "text": "comissionar",
+   "roman": "comissionar",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "to commission"
+  },
+  {
+   "text": "alcaravies",
+   "roman": "alcaravies",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "alcaravia 的复数",
+   "gloss_en": "plural of alcaravia"
+  },
+  {
+   "text": "comins",
+   "roman": "comins",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "comí 的复数",
+   "gloss_en": "plural of comí"
+  },
+  {
+   "text": "flabiols",
+   "roman": "flabiols",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "flabiol 的复数",
+   "gloss_en": "plural of flabiol"
+  },
+  {
+   "text": "fòbies",
+   "roman": "fobies",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "fòbia 的复数",
+   "gloss_en": "plural of fòbia"
+  },
+  {
+   "text": "formalitzacions",
+   "roman": "formalitzacions",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "formalització 的复数",
+   "gloss_en": "plural of formalització"
+  },
+  {
+   "text": "fòrums",
+   "roman": "forums",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "fòrum 的复数",
+   "gloss_en": "plural of fòrum"
+  },
+  {
+   "text": "fragàncies",
+   "roman": "fragancies",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "fragància 的复数",
+   "gloss_en": "plural of fragància"
+  },
+  {
+   "text": "fragmentacions",
+   "roman": "fragmentacions",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "fragmentació 的复数",
+   "gloss_en": "plural of fragmentació"
+  },
+  {
+   "text": "fraternitats",
+   "roman": "fraternitats",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "fraternitat 的复数",
+   "gloss_en": "plural of fraternitat"
+  },
+  {
+   "text": "fregalls",
+   "roman": "fregalls",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "fregall 的复数",
+   "gloss_en": "plural of fregall"
+  },
+  {
+   "text": "funcionalitats",
+   "roman": "funcionalitats",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "funcionalitat 的复数",
+   "gloss_en": "plural of funcionalitat"
+  },
+  {
+   "text": "funcionàries",
+   "roman": "funcionaries",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "funcionària 的复数",
+   "gloss_en": "plural of funcionària"
+  },
+  {
+   "text": "fúries",
+   "roman": "furies",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "fúria 的复数",
+   "gloss_en": "plural of fúria"
+  },
+  {
+   "text": "fusteries",
+   "roman": "fusteries",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "fusteria 的复数",
+   "gloss_en": "plural of fusteria"
+  },
+  {
+   "text": "galindons",
+   "roman": "galindons",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "galindó 的复数",
+   "gloss_en": "plural of galindó"
+  },
+  {
+   "text": "gallimarsots",
+   "roman": "gallimarsots",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "gallimarsot 的复数",
+   "gloss_en": "plural of gallimarsot"
+  },
+  {
+   "text": "ganxets",
+   "roman": "ganxets",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "ganxet 的复数",
+   "gloss_en": "plural of ganxet"
+  },
+  {
+   "text": "gargots",
+   "roman": "gargots",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "gargot 的复数",
+   "gloss_en": "plural of gargot"
+  },
+  {
+   "text": "garjoles",
+   "roman": "garjoles",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "garjola 的复数",
+   "gloss_en": "plural of garjola"
+  },
+  {
+   "text": "garrofes",
+   "roman": "garrofes",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "garrofa 的复数",
+   "gloss_en": "plural of garrofa"
+  },
+  {
+   "text": "garrova",
+   "roman": "garrova",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "garrofa 的异体",
+   "gloss_en": "alternative form of garrofa"
+  },
+  {
+   "text": "garroves",
+   "roman": "garroves",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "garrova 的复数",
+   "gloss_en": "plural of garrova"
+  },
+  {
+   "text": "garrofer",
+   "roman": "garrofer",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "carob (tree or bush)"
+  },
+  {
+   "text": "garrofers",
+   "roman": "garrofers",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "garrofer 的复数",
+   "gloss_en": "plural of garrofer"
+  },
+  {
+   "text": "garrofera",
+   "roman": "garrofera",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "carob (tree or bush)"
+  },
+  {
+   "text": "garroferes",
+   "roman": "garroferes",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "garrofera 的复数",
+   "gloss_en": "plural of garrofera"
+  },
+  {
+   "text": "garrover",
+   "roman": "garrover",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "garrofer 的异体",
+   "gloss_en": "alternative form of garrofer"
+  },
+  {
+   "text": "garrovers",
+   "roman": "garrovers",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "garrover 的复数",
+   "gloss_en": "plural of garrover"
+  },
+  {
+   "text": "gebres",
+   "roman": "gebres",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "gebre 的复数",
+   "gloss_en": "plural of gebre"
+  },
+  {
+   "text": "gelateries",
+   "roman": "gelateries",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "gelateria 的复数",
+   "gloss_en": "plural of gelateria"
+  },
+  {
+   "text": "gepes",
+   "roman": "gepes",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "gepa 的复数",
+   "gloss_en": "plural of gepa"
+  },
+  {
+   "text": "gerds",
+   "roman": "gerds",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "gerd 的复数",
+   "gloss_en": "plural of gerd"
+  },
+  {
+   "text": "gerros",
+   "roman": "gerros",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "gerro 的复数",
+   "gloss_en": "plural of gerro"
+  },
+  {
+   "text": "gestacions",
+   "roman": "gestacions",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "gestació 的复数",
+   "gloss_en": "plural of gestació"
+  },
+  {
+   "text": "gimnasos",
+   "roman": "gimnasos",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "gimnàs 的复数",
+   "gloss_en": "plural of gimnàs"
+  },
+  {
+   "text": "plistocè",
+   "roman": "plistoce",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "Pleistocene"
+  },
+  {
+   "text": "avantpassada",
+   "roman": "avantpassada",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "female equivalent of avantpassat"
+  },
+  {
+   "text": "avantpassades",
+   "roman": "avantpassades",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "avantpassada 的复数",
+   "gloss_en": "plural of avantpassada"
+  }
+ ]
+}

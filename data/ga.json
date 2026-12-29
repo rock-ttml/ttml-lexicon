@@ -1,0 +1,834 @@
+{
+ "lang": "ga",
+ "name": "爱尔兰语",
+ "count": 135,
+ "entries": [
+  {
+   "text": "snaoisín",
+   "roman": "snaoisin",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "烟草",
+   "gloss_en": "snuff"
+  },
+  {
+   "text": "scuaid",
+   "roman": "scuaid",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "spatter, splash, splatter"
+  },
+  {
+   "text": "bácús",
+   "roman": "bacus",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "bakehouse"
+  },
+  {
+   "text": "léan",
+   "roman": "lean",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "affliction, grief, anguish, woe"
+  },
+  {
+   "text": "foighneach",
+   "roman": "foighneach",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "患者",
+   "gloss_en": "patient"
+  },
+  {
+   "text": "buachalán",
+   "roman": "buachalan",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "ragweed, ragwort, groundsel"
+  },
+  {
+   "text": "cábán",
+   "roman": "caban",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "屋子",
+   "gloss_en": "cabin"
+  },
+  {
+   "text": "cabhsa",
+   "roman": "cabhsa",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "causeway"
+  },
+  {
+   "text": "cúlán",
+   "roman": "culan",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "little nook"
+  },
+  {
+   "text": "foich",
+   "roman": "foich",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "foiche (“wasp”) 的异体",
+   "gloss_en": "alternative form of foiche (“wasp”)"
+  },
+  {
+   "text": "dromán",
+   "roman": "droman",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "木",
+   "gloss_en": "camber"
+  },
+  {
+   "text": "plandúil",
+   "roman": "planduil",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "plant-like, vegetal, vegetable"
+  },
+  {
+   "text": "mbeagán",
+   "roman": "mbeagan",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "eclipsed form of beagán"
+  },
+  {
+   "text": "conáil",
+   "roman": "conail",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "to perish with cold"
+  },
+  {
+   "text": "chonáil",
+   "roman": "chonail",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "analytic past indicative of conáil"
+  },
+  {
+   "text": "dhíobháil",
+   "roman": "dhiobhail",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "lenited form of díobháil"
+  },
+  {
+   "text": "gcúl",
+   "roman": "gcul",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "eclipsed form of cúl"
+  },
+  {
+   "text": "dhath",
+   "roman": "dhath",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "lenited form of dath"
+  },
+  {
+   "text": "veiste",
+   "roman": "veiste",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "veist 的异体",
+   "gloss_en": "alternative form of veist"
+  },
+  {
+   "text": "mheabhair",
+   "roman": "mheabhair",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "lenited form of meabhair"
+  },
+  {
+   "text": "mhic",
+   "roman": "mhic",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "lenited form of mic"
+  },
+  {
+   "text": "meathbhreoite",
+   "roman": "meathbhreoite",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "sickly"
+  },
+  {
+   "text": "slíbhín",
+   "roman": "slibhin",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "sly person"
+  },
+  {
+   "text": "stagún",
+   "roman": "stagun",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "gelding; old nag"
+  },
+  {
+   "text": "muirnín",
+   "roman": "muirnin",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "darling, beloved, sweetheart"
+  },
+  {
+   "text": "mhuirnín",
+   "roman": "mhuirnin",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "lenited form of muirnín"
+  },
+  {
+   "text": "slám",
+   "roman": "slam",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "lock, tuft"
+  },
+  {
+   "text": "purgóid",
+   "roman": "purgoid",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "laxative, purgative"
+  },
+  {
+   "text": "smulgadán",
+   "roman": "smulgadan",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "Ulster form of smiolgadán (“collarbone”)"
+  },
+  {
+   "text": "sealga",
+   "roman": "sealga",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "inflection of seilg:"
+  },
+  {
+   "text": "stalcaire",
+   "roman": "stalcaire",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "stalker (person who stalks game)"
+  },
+  {
+   "text": "choire",
+   "roman": "choire",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "lenited form of coire"
+  },
+  {
+   "text": "chaol",
+   "roman": "chaol",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "lenited form of caol"
+  },
+  {
+   "text": "chladhaire",
+   "roman": "chladhaire",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "lenited form of cladhaire"
+  },
+  {
+   "text": "chrá",
+   "roman": "chra",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "lenited form of crá"
+  },
+  {
+   "text": "damnaigh",
+   "roman": "damnaigh",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "to damn"
+  },
+  {
+   "text": "tuargaint",
+   "roman": "tuargaint",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "verbal noun of tuargain"
+  },
+  {
+   "text": "éagaoin",
+   "roman": "eagaoin",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "to lament, complain (of), moan, bemoan"
+  },
+  {
+   "text": "earc",
+   "roman": "earc",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "newt (amphibian)"
+  },
+  {
+   "text": "dearcán",
+   "roman": "dearcan",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "子",
+   "gloss_en": "acorn"
+  },
+  {
+   "text": "deargfaidh",
+   "roman": "deargfaidh",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "analytic future of dearg"
+  },
+  {
+   "text": "thaobh",
+   "roman": "thaobh",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "lenited form of taobh"
+  },
+  {
+   "text": "chlé",
+   "roman": "chle",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "lenited form of clé"
+  },
+  {
+   "text": "gharbh",
+   "roman": "gharbh",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "lenited form of garbh"
+  },
+  {
+   "text": "tréidlia",
+   "roman": "treidlia",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "veterinarian"
+  },
+  {
+   "text": "dhorn",
+   "roman": "dhorn",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "lenited form of dorn"
+  },
+  {
+   "text": "ghaoth",
+   "roman": "ghaoth",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "lenited form of gaoth"
+  },
+  {
+   "text": "ghlic",
+   "roman": "ghlic",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "lenited form of glic"
+  },
+  {
+   "text": "ghníomh",
+   "roman": "ghniomh",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "lenited form of gníomh"
+  },
+  {
+   "text": "chiúin",
+   "roman": "chiuin",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "lenited form of ciúin"
+  },
+  {
+   "text": "neamhcheart",
+   "roman": "neamhcheart",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "错误",
+   "gloss_en": "incorrect"
+  },
+  {
+   "text": "chéanna",
+   "roman": "cheanna",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "lenited form of céanna"
+  },
+  {
+   "text": "Sheoirse",
+   "roman": "sheoirse",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "lenited form of Seoirse"
+  },
+  {
+   "text": "shiúl",
+   "roman": "shiul",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "lenited form of siúl"
+  },
+  {
+   "text": "dheinim",
+   "roman": "dheinim",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "lenited form of deinim"
+  },
+  {
+   "text": "dhil",
+   "roman": "dhil",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "lenited form of dil"
+  },
+  {
+   "text": "naigín",
+   "roman": "naigin",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "noggin (measure equivalent to a gill)"
+  },
+  {
+   "text": "geadán",
+   "roman": "geadan",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "bare patch"
+  },
+  {
+   "text": "doireadh",
+   "roman": "doireadh",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "inflection of doir:"
+  },
+  {
+   "text": "tabhaigh",
+   "roman": "tabhaigh",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "earn, deserve"
+  },
+  {
+   "text": "geamhar",
+   "roman": "geamhar",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "young, green cereal grain, braird"
+  },
+  {
+   "text": "clamhán",
+   "roman": "clamhan",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "buzzard (bird of the genus Buteo)"
+  },
+  {
+   "text": "cleamhnaí",
+   "roman": "cleamhnai",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "relative by marriage, in-law"
+  },
+  {
+   "text": "samhailt",
+   "roman": "samhailt",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "samhail 的异体",
+   "gloss_en": "alternative form of samhail"
+  },
+  {
+   "text": "scamháin",
+   "roman": "scamhain",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "inflection of scamhán:"
+  },
+  {
+   "text": "sclamh",
+   "roman": "sclamh",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "a bite, nip"
+  },
+  {
+   "text": "chráigh",
+   "roman": "chraigh",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "analytic past indicative of cráigh"
+  },
+  {
+   "text": "sháigh",
+   "roman": "shaigh",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "analytic past indicative of sáigh"
+  },
+  {
+   "text": "fáidheanna",
+   "roman": "faidheanna",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "fáidh 的复数",
+   "gloss_en": "plural of fáidh"
+  },
+  {
+   "text": "bhfogas",
+   "roman": "bhfogas",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "eclipsed form of fogas"
+  },
+  {
+   "text": "bhfaighim",
+   "roman": "bhfaighim",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "eclipsed form of faighim"
+  },
+  {
+   "text": "tháthaigh",
+   "roman": "thathaigh",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "analytic past indicative of táthaigh"
+  },
+  {
+   "text": "táthú",
+   "roman": "tathu",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "verbal noun of táthaigh"
+  },
+  {
+   "text": "scamh",
+   "roman": "scamh",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "peel, scale, strip, lay bare"
+  },
+  {
+   "text": "bráid",
+   "roman": "braid",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "子，喉",
+   "gloss_en": "neck, throat"
+  },
+  {
+   "text": "bhrád",
+   "roman": "bhrad",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "lenited form of brád"
+  },
+  {
+   "text": "mheáigh",
+   "roman": "mheaigh",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "analytic past indicative of meáigh"
+  },
+  {
+   "text": "meáfaidh",
+   "roman": "meafaidh",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "analytic future of meáigh"
+  },
+  {
+   "text": "gcnámh",
+   "roman": "gcnamh",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "eclipsed form of cnámh (“bone”)"
+  },
+  {
+   "text": "tuaim",
+   "roman": "tuaim",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "tumulus"
+  },
+  {
+   "text": "bóitheach",
+   "roman": "boitheach",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "cowshed, byre"
+  },
+  {
+   "text": "cuaifeach",
+   "roman": "cuaifeach",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "blast (of wind)"
+  },
+  {
+   "text": "miondíola",
+   "roman": "miondiola",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "genitive of miondíol"
+  },
+  {
+   "text": "mhiondíola",
+   "roman": "mhiondiola",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "lenited form of miondíola"
+  },
+  {
+   "text": "coicheán",
+   "roman": "coichean",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "火",
+   "gloss_en": "torch"
+  },
+  {
+   "text": "mhothaigh",
+   "roman": "mhothaigh",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "analytic past indicative of mothaigh"
+  },
+  {
+   "text": "scéithín",
+   "roman": "sceithin",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "scutellum"
+  },
+  {
+   "text": "dúchosach",
+   "roman": "duchosach",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "black-footed"
+  },
+  {
+   "text": "dofhulaingthe",
+   "roman": "dofhulaingthe",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "unbearable, unendurable"
+  },
+  {
+   "text": "sheomra",
+   "roman": "sheomra",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "lenited form of seomra"
+  },
+  {
+   "text": "chistin",
+   "roman": "chistin",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "lenited form of cistin"
+  },
+  {
+   "text": "bhialann",
+   "roman": "bhialann",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "lenited form of bialann"
+  },
+  {
+   "text": "shráid",
+   "roman": "shraid",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "lenited form of sráid"
+  },
+  {
+   "text": "cheantar",
+   "roman": "cheantar",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "lenited form of ceantar"
+  },
+  {
+   "text": "luascánach",
+   "roman": "luascanach",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "swinging, rocking"
+  },
+  {
+   "text": "crua-ae",
+   "roman": "crua-ae",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "synonym of ae (“liver”)"
+  },
+  {
+   "text": "buailteachas",
+   "roman": "buailteachas",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "summer grazing, transhumance"
+  },
+  {
+   "text": "fuaiscneamh",
+   "roman": "fuaiscneamh",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "angry excitement, disturbance"
+  },
+  {
+   "text": "bhfoirgneamh",
+   "roman": "bhfoirgneamh",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "eclipsed form of foirgneamh"
+  },
+  {
+   "text": "bhear",
+   "roman": "bhear",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "lenited form of bear"
+  },
+  {
+   "text": "bhéar",
+   "roman": "bhear",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "lenited form of béar"
+  },
+  {
+   "text": "bheár",
+   "roman": "bhear",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "lenited form of beár"
+  },
+  {
+   "text": "mbealach",
+   "roman": "mbealach",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "eclipsed form of bealach"
+  },
+  {
+   "text": "chaifé",
+   "roman": "chaife",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "lenited form of caifé"
+  },
+  {
+   "text": "chaife",
+   "roman": "chaife",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "lenited form of caife"
+  },
+  {
+   "text": "gcúinne",
+   "roman": "gcuinne",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "eclipsed form of cúinne"
+  },
+  {
+   "text": "léití",
+   "roman": "leiti",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "autonomous past habitual of léigh"
+  },
+  {
+   "text": "díleáigh",
+   "roman": "dileaigh",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "to digest"
+  },
+  {
+   "text": "claimhte",
+   "roman": "claimhte",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "claíomh 的复数",
+   "gloss_en": "plural of claíomh"
+  },
+  {
+   "text": "claidhmhtheacha",
+   "roman": "claidhmhtheacha",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "claíomh 的复数",
+   "gloss_en": "plural of claíomh"
+  },
+  {
+   "text": "leá",
+   "roman": "lea",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "verbal noun of leáigh"
+  },
+  {
+   "text": "díleá",
+   "roman": "dilea",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "verbal noun of díleáigh"
+  },
+  {
+   "text": "éadomhain",
+   "roman": "eadomhain",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "浅",
+   "gloss_en": "shallow"
+  },
+  {
+   "text": "dhorcha",
+   "roman": "dhorcha",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "lenited form of dorcha"
+  },
+  {
+   "text": "fhuar",
+   "roman": "fhuar",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "lenited form of fuar"
+  },
+  {
+   "text": "Fhaoilleach",
+   "roman": "fhaoilleach",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "lenited form of Faoilleach"
+  },
+  {
+   "text": "mhart",
+   "roman": "mhart",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "lenited form of mart"
+  },
+  {
+   "text": "bhláth",
+   "roman": "bhlath",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "lenited form of bláth"
+  },
+  {
+   "text": "fhéadann",
+   "roman": "fheadann",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "lenited form of féadann"
+  },
+  {
+   "text": "coradh",
+   "roman": "coradh",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "verbal noun of cor (“turn”)"
+  },
+  {
+   "text": "féasta",
+   "roman": "feasta",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "feast, banquet"
+  },
+  {
+   "text": "seoigh",
+   "roman": "seoigh",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "excellent, grand, wonderful, great"
+  },
+  {
+   "text": "loistín",
+   "roman": "loistin",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "ear of a pot"
+  },
+  {
+   "text": "nóisean",
+   "roman": "noisean",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "notion, idea"
+  },
+  {
+   "text": "soilsiú",
+   "roman": "soilsiu",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "verbal noun of soilsigh"
+  },
+  {
+   "text": "tréis",
+   "roman": "treis",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "nonstandard spelling of tar éis"
+  },
+  {
+   "text": "práis",
+   "roman": "prais",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "inflection of prás:"
+  },
+  {
+   "text": "phráis",
+   "roman": "phrais",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "lenited form of práis"
+  },
+  {
+   "text": "feacanna",
+   "roman": "feacanna",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "feac 的复数",
+   "gloss_en": "plural of feac"
+  },
+  {
+   "text": "bréantas",
+   "roman": "breantas",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "rottenness, stench"
+  },
+  {
+   "text": "otair",
+   "roman": "otair",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "gross, filthy, vulgar"
+  },
+  {
+   "text": "dortadh",
+   "roman": "dortadh",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "doirteadh 的异体",
+   "gloss_en": "alternative form of doirteadh"
+  },
+  {
+   "text": "dhona",
+   "roman": "dhona",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "lenited form of dona"
+  },
+  {
+   "text": "séideadh",
+   "roman": "seideadh",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "verbal noun of séid"
+  },
+  {
+   "text": "eireog",
+   "roman": "eireog",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "chick, pullet"
+  }
+ ]
+}

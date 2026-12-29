@@ -1,7 +1,7 @@
 {
  "lang": "ru",
  "name": "俄语",
- "count": 2062,
+ "count": 2064,
  "entries": [
   {
    "text": "боль",
@@ -14271,6 +14271,16 @@
   {
    "text": "Кирилл Покровский",
    "roman": "kirill pokrovsky",
+   "source": "musicbrainz-cc0"
+  },
+  {
+   "text": "Сергей Лазарев",
+   "roman": "sergej vjatsjeslavovitsj lazarev",
+   "source": "musicbrainz-cc0"
+  },
+  {
+   "text": "Александр Башлачёв",
+   "roman": "alexander bashlachev",
    "source": "musicbrainz-cc0"
   }
  ]
