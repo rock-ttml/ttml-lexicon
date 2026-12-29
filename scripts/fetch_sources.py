@@ -2,7 +2,7 @@
 """每日抓取公开免费词库源增量合并。
 源:维基词典 kaikki.org 结构化提取(CC BY-SA 4.0,来源逐条标注)。
 礼貌抓取:先查 robots.txt、明确 UA、每语言只 Range 取一小段(默认4MB)、
-请求间隔>=2秒、每天轮转3种缺口语言、每语言最多新增100条,不整包下载。
+请求间隔>=2秒、每天轮转5种语言(缺口优先,薄表补抓)、每语言最多新增100条,不整包下载。
 冲突不覆盖已有读音。"""
 import argparse, json, os, re, time, unicodedata, urllib.request, urllib.robotparser
 from datetime import date, datetime, timedelta, timezone
@@ -111,9 +111,11 @@ def main():
     if a.lang: langs=[a.lang]
     else:
         idx=json.loads((ROOT/"data"/"index.json").read_text(encoding="utf-8"))
-        missing=[l for l in idx["stats"]["missing_langs"] if l in LANGS] or list(LANGS)
-        start=date.today().toordinal()%len(missing)
-        langs=[missing[(start+i)%len(missing)] for i in range(min(3,len(missing)))]
+        missing=[l for l in idx["stats"]["missing_langs"] if l in LANGS]
+        thin=[x["lang"] for x in sorted(idx.get("word_tables",[]),key=lambda x:x["count"]) if x["lang"] in LANGS and x["count"]<300]
+        pool=missing+[l for l in thin if l not in missing] or list(LANGS)
+        start=date.today().toordinal()%len(pool)
+        langs=[pool[(start+i)%len(pool)] for i in range(min(5,len(pool)))]
     total=0; results=[]
     for i,lang in enumerate(langs):
         if i: time.sleep(2)

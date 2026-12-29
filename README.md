@@ -18,7 +18,7 @@ data/
   index.json        总索引（语言、条数、文件）
   <lang>.json       词表：{lang, name, count, entries:[{text, roman, source}]}
   char/<lang>.json  单字读音表：{lang, name, count, source, entries:[{text, roman:[...]}]}
-contrib/            用户导出的学习词库放这里提 PR（文件名 <lang>-<用户名>.json）
+contrib/            贡献自动同步的注音词条（<用户名>.json）；手动导出也可放这里提 PR
 scripts/            validate.py 结构校验、build_index.py 统计索引、sync_from_tool.mjs 从工具仓同步种子
 logs/fetch/         抓包日志：每天一份按日期归档（latest.md 为最新一次）
 工作流：push 校验+索引统计自动更新；每天 08:30（北京时间）从工具仓同步内置词库种子（只增不删）
@@ -27,7 +27,7 @@ logs/fetch/         抓包日志：每天一份按日期归档（latest.md 为�
 
 语言代码与工具一致：`yue` 粤语、`nan` 闽南语、`hak` 客家话、`wuu` 吴语、`zhuji` 蛮讲话（温州泰顺）、`sichuan` 四川话、`hsn` 湘语、`gan` 赣语、`cjy` 晋语、`dongbei` 东北话、`hmn` 苗语、`gumiao` 古苗语、`ja` 日语、`ko` 韩语、`th` 泰语、`vi` 越南语、`ru` 俄语。`shaoxing`/`suzhou`/`shanghai`/`yuebai` 是旧表（已并入吴语），保留作历史数据，新词条请进 `wuu`。
 
-当前种子数据（2026-12-29 从工具内置表导出）：词表 21 个语言共 2833 条，单字表 15 个语言共 61672 字。其中古苗语 174 条、苗语 142 条、日语词表 436 条、粤语词表 165 条。统计见 `data/index.json` 的 `stats`，改数据后跑 `python3 scripts/build_index.py` 重建，`python3 scripts/validate.py` 校验结构（CI 同步校验，索引不一致会拦截）。
+当前数据：词表 22 种语言共 2853 条，单字表 15 种语言共 61672 字，覆盖 19/46 种注音语言。**[词库统计（每种语言条数，自动生成）](STATS.md)** · [最新抓包日志](logs/fetch/latest.md) · [Actions 运行页](https://github.com/rock-ttml/ttml-lexicon/actions/workflows/sync.yml)。改数据后跑 `python3 scripts/build_index.py` 重建索引与统计页，`python3 scripts/validate.py` 校验（CI 同步校验，索引不一致会拦截）。
 
 ## 导出 / 导入格式
 
@@ -46,7 +46,7 @@ logs/fetch/         抓包日志：每天一份按日期归档（latest.md 为�
 }
 ```
 
-工具「导入词库」接受同格式文件，合并进本机学习词库（同词以导入为准），不覆盖内置词库。
+工具「导入词库」接受同格式文件，合并进本机学习词库（同词不同读音保留本机并报告冲突），不覆盖内置词库。
 
 ## 贡献
 
@@ -74,7 +74,7 @@ logs/fetch/         抓包日志：每天一份按日期归档（latest.md 为�
 
 - `data/index.json` 每表带 `sha256`/`bytes`，工具拉取只下变更表（增量缓存），6 小时内不重复拉。
 - 冲突处理：导入/拉取同词不同读音保留本机版本并报告冲突条数，不静默覆盖；`scripts/normalize.py` 合并完全重复、冲突保留首条并报告。
-- 统计：`stats` 含覆盖语言数（46 种注音语言中已覆盖 18 种）、缺口语言清单 `missing_langs`、词表/单字表冲突数；缺口语言暂无种子数据，不硬凑，靠大模型补读与用户贡献积累。
+- 统计：`stats` 含覆盖语言数（46 种注音语言中已覆盖 19 种）、缺口语言清单 `missing_langs`、词表/单字表冲突数；缺口语言暂无种子数据，不硬凑，靠大模型补读与用户贡献积累。
 - 校验：`validate.py` 查归一化重复、词表缺 `source`、index 的 count/sha256 一致性。
 - 工具注音区显示本机条数、各语言条数、本地命中率与上次拉取新增/冲突。
 
@@ -84,7 +84,7 @@ logs/fetch/         抓包日志：每天一份按日期归档（latest.md 为�
 
 ## 每日抓包
 
-同步工作流每天北京时间 08:30 跑 `scripts/fetch_sources.py`：从维基词典 kaikki.org（CC BY-SA 4.0）轮转抓 3 种缺口语言，先查 robots、明确 UA、每语言只 Range 取 4MB 小段、间隔 2 秒、每语言最多新增 100 条，逐条标注来源 `wiktionary-kaikki-cc-by-sa`，冲突不覆盖，随后自我升级、校验、重建索引并自动提交。
+同步工作流每天北京时间 08:30 跑 `scripts/fetch_sources.py`：从维基词典 kaikki.org（CC BY-SA 4.0）轮转抓 5 种语言（缺口优先、薄表补抓），先查 robots、明确 UA、每语言只 Range 取 4MB 小段、间隔 2 秒、每语言最多新增 100 条，逐条标注来源 `wiktionary-kaikki-cc-by-sa`，冲突不覆盖，随后自我升级、校验、重建索引并自动提交。
 
 **抓包日志（点进去查看）**：
 

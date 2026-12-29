@@ -32,5 +32,12 @@ def main():
   "stats":{"word_langs":len(words),"word_entries":sum(x["count"] for x in words),"char_langs":len(chars),"char_entries":sum(x["count"] for x in chars),"contrib_files":len(contrib),"expected_langs":len(EXPECTED),"covered_langs":len([l for l in EXPECTED if l in have]),"missing_langs":[l for l in EXPECTED if l not in have],"word_char_conflicts":conflicts},
   "word_tables":words,"char_tables":chars}
  (ROOT/"data"/"index.json").write_text(json.dumps(index,ensure_ascii=False,indent=1)+"\n",encoding="utf-8")
+ st=index["stats"]
+ lines=["# 词库统计\n\n",f"更新：{index['generated']} · [← 返回 README](README.md) · [最新抓包日志](logs/fetch/latest.md) · [Actions](https://github.com/rock-ttml/ttml-lexicon/actions/workflows/sync.yml)\n\n",
+ f"- 词表：{st['word_langs']} 种语言 · {st['word_entries']} 条\n- 单字表：{st['char_langs']} 种语言 · {st['char_entries']} 字\n- 覆盖：{st['covered_langs']}/{st['expected_langs']} 种注音语言，缺口 {len(st['missing_langs'])} 种（{'、'.join(st['missing_langs']) or '无'}）\n- 词表/单字表冲突：{st['word_char_conflicts']} 处（以词表为准，逐步核对）\n\n## 词表\n\n| 语言 | 代码 | 条数 | 文件 |\n| --- | --- | ---: | --- |\n"]
+ lines+=[f"| {x['name']} | `{x['lang']}` | {x['count']} | [{x['file']}]({x['file']}) |\n" for x in sorted(words,key=lambda x:-x['count'])]
+ lines+=["\n## 单字表\n\n| 语言 | 代码 | 字数 | 文件 |\n| --- | --- | ---: | --- |\n"]
+ lines+=[f"| {x['name']} | `{x['lang']}` | {x['count']} | [{x['file']}]({x['file']}) |\n" for x in sorted(chars,key=lambda x:-x['count'])]
+ (ROOT/"STATS.md").write_text("".join(lines),encoding="utf-8")
  print(json.dumps(index["stats"],ensure_ascii=False))
 if __name__=="__main__": main()
