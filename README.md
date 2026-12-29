@@ -3,7 +3,7 @@
 <h1 align="center">TTML Lexicon</h1>
 
 <p align="center">AI 注音词库 · 中国方言与国际语言<br>
-<a href="https://rock-ttml.github.io/ttml-editor/">工具站</a> · <a href="https://github.com/rock-ttml/ttml-lyrics">歌词库</a> · <a href="https://rock-ttml.github.io/ttml-lexicon/">词库网页</a> · <a href="STATS.md">统计</a> · <a href="logs/fetch/latest.md">抓包日志</a> · <a href="https://github.com/rock-ttml/ttml-lexicon/actions/workflows/sync.yml">Actions</a></p>
+<a href="https://rock-ttml.github.io/ttml-editor/"><img src="assets/nav-tool.svg" alt="工具站" height="30"></a> <a href="https://github.com/rock-ttml/ttml-lyrics"><img src="assets/nav-lyrics.svg" alt="歌词库" height="30"></a> <a href="https://rock-ttml.github.io/ttml-lexicon/"><img src="assets/nav-lexicon.svg" alt="词库网页" height="30"></a> <a href="STATS.md"><img src="assets/nav-stats.svg" alt="统计" height="30"></a> <a href="logs/fetch/latest.md"><img src="assets/nav-fetch-log.svg" alt="抓包日志" height="30"></a> <a href="logs/self-check/latest.md"><img src="assets/nav-self-check.svg" alt="巡查日志" height="30"></a> <a href="https://github.com/rock-ttml/ttml-lexicon/actions/workflows/sync.yml"><img src="assets/nav-actions.svg" alt="Actions" height="30"></a></p>
 
 [TTML Editor](https://rock-ttml.github.io/ttml-editor/) 的注音词库：方言与国际语言的词表、单字读音表。工具生成注音/翻译时自动拉取合并，本地命中不调大模型、省额度；大模型补读与手动修正存本机学习词库，一键贡献歌词时注音词条自动同步到本仓库。
 
@@ -18,16 +18,16 @@
 
 | 原文 | 翻译 | 音译 | 语言 |
 | --- | --- | --- | --- |
-| üksi | — | uksi | 爱沙尼亚语 |
-| rahvaarvu | — | rahvaarvu | 爱沙尼亚语 |
-| Krõõt | — | kroot | 爱沙尼亚语 |
-| üles | — | ules | 爱沙尼亚语 |
-| jaatada | — | jaatada | 爱沙尼亚语 |
-| eitada | — | eitada | 爱沙尼亚语 |
-| sarjad | — | sarjad | 爱沙尼亚语 |
-| kududa | — | kududa | 爱沙尼亚语 |
-| püsida | — | pusida | 爱沙尼亚语 |
-| kõike | — | koike | 爱沙尼亚语 |
+| üksi | 独处 | uksi | 爱⁠沙⁠尼⁠亚⁠语 |
+| rahvaarvu | rahvaarv 的属格单数形式 | rahvaarvu | 爱⁠沙⁠尼⁠亚⁠语 |
+| Krõõt | 女性名字 | kroot | 爱⁠沙⁠尼⁠亚⁠语 |
+| üles | 向上，上 | ules | 爱⁠沙⁠尼⁠亚⁠语 |
+| jaatada | jaatama 的不定式 | jaatada | 爱⁠沙⁠尼⁠亚⁠语 |
+| eitada | eitama 的不定式 | eitada | 爱⁠沙⁠尼⁠亚⁠语 |
+| sarjad | sari 的主格复数形式 | sarjad | 爱⁠沙⁠尼⁠亚⁠语 |
+| kududa | kuduma 的不定式 | kududa | 爱⁠沙⁠尼⁠亚⁠语 |
+| püsida | püsima 的不定式 | pusida | 爱⁠沙⁠尼⁠亚⁠语 |
+| kõike | kõik 的部分格单数形式 | koike | 爱⁠沙⁠尼⁠亚⁠语 |
 
 ### ✨ 优化变化
 
@@ -161,7 +161,7 @@ scripts/               校验、索引、抓包、自我升级
 - 贡献并入 · 清理去重 · 冲突择优
 - 重建统计，本页与词库网页自动更新
 
-- [最新抓包日志](logs/fetch/latest.md) · [全部日志（每天一份）](logs/fetch/README.md)
+- [最新抓包日志](logs/fetch/latest.md) · [全部抓包日志（每天一份）](logs/fetch/README.md) · [最新巡查日志](logs/self-check/latest.md)
 - [词库统计](STATS.md) · [Actions 运行页](https://github.com/rock-ttml/ttml-lexicon/actions/workflows/sync.yml)
 
 </details>
