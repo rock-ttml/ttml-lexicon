@@ -1,9 +1,29 @@
 {
- "entries_scored": 174059,
- "avg_score": 21.6,
+ "entries_scored": 113301,
+ "avg_score": 19.6,
  "pruned_low_quality": 0,
  "conflicts_resolved_high_freq": 0,
  "word_char_conflicts": 829,
  "word_char_resolution": "词表读音优先(更具体),单字表保留作兜底",
- "missing_langs": []
+ "missing_langs": [
+  "ar",
+  "fa",
+  "mr",
+  "bg",
+  "sr",
+  "mk",
+  "be",
+  "id",
+  "ms",
+  "tl",
+  "fr",
+  "de",
+  "pt",
+  "tr",
+  "pl",
+  "cs",
+  "da",
+  "fi",
+  "ro"
+ ]
 }

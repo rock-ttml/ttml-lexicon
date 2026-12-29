@@ -1,0 +1,7507 @@
+{
+ "lang": "mr",
+ "name": "马拉地语",
+ "count": 1500,
+ "entries": [
+  {
+   "text": "ऊ",
+   "roman": "u",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ओ",
+   "roman": "o",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ढ",
+   "roman": "dha",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "नाम",
+   "roman": "nam",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "साम्य",
+   "roman": "samya",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "बुद्ध",
+   "roman": "buddha",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "वृक्ष",
+   "roman": "vruksa",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "समुद्र",
+   "roman": "samudra",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "तरंग",
+   "roman": "taranga",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "तीर",
+   "roman": "tir",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ॐ",
+   "roman": "om",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "खाना",
+   "roman": "khana",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "यदि",
+   "roman": "yadi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "गृह",
+   "roman": "gruh",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "सह",
+   "roman": "saha",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "मेघ",
+   "roman": "megh",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "आकाश",
+   "roman": "akas",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "मूर्ख",
+   "roman": "murkha",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "मी",
+   "roman": "mi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "स्वस्तिक",
+   "roman": "svastik",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "शब्दकोश",
+   "roman": "sabdakos",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "शनिवार",
+   "roman": "sanivar",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "चीनी",
+   "roman": "cini",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "रंग",
+   "roman": "ranga",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "लाल",
+   "roman": "lal",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "एक",
+   "roman": "ek",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "उर्दू",
+   "roman": "urdu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "तीन",
+   "roman": "tin",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "पंख",
+   "roman": "pankha",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "बंगाली",
+   "roman": "bangali",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "कृष्ण",
+   "roman": "krusna",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "मातृ",
+   "roman": "matru",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "अग्नि",
+   "roman": "agni",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "कबूतर",
+   "roman": "kabutar",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "कपोत",
+   "roman": "kapot",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "गुजराती",
+   "roman": "gujrati",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "प्यार",
+   "roman": "pyar",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "धन्यवाद",
+   "roman": "dhanyavad",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "घृणा",
+   "roman": "ghruna",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ग्रह",
+   "roman": "grah",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "भाषा",
+   "roman": "bhasa",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "बोली",
+   "roman": "boli",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "बीज",
+   "roman": "bij",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "सर्व",
+   "roman": "sarva",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "देश",
+   "roman": "des",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "मत्स्य",
+   "roman": "matsya",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "काव्य",
+   "roman": "kavya",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "जहर",
+   "roman": "jahar",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "फुगा",
+   "roman": "phuga",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "अश्व",
+   "roman": "asva",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "गगन",
+   "roman": "gagan",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "तू",
+   "roman": "tu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "सफेद",
+   "roman": "saphed",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "आवाज",
+   "roman": "avaj",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "जहाज",
+   "roman": "jahaj",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "सलाम",
+   "roman": "salam",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "आराम",
+   "roman": "aram",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "मगर",
+   "roman": "magar",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "अभाव",
+   "roman": "abhav",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "विना",
+   "roman": "vina",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "राजा",
+   "roman": "raja",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "प्राण",
+   "roman": "pran",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "पिता",
+   "roman": "pita",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "नित्य",
+   "roman": "nitya",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "आढ्य",
+   "roman": "adhya",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ज्ञान",
+   "roman": "dnyan",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "द्वेष",
+   "roman": "dves",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "दया",
+   "roman": "daya",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "देह",
+   "roman": "deh",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "सुख",
+   "roman": "sukh",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "अधर्म",
+   "roman": "adharma",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "अनेक",
+   "roman": "anek",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "दोष",
+   "roman": "dos",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "कार्य",
+   "roman": "karya",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "क्षेत्र",
+   "roman": "ksetra",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "मान",
+   "roman": "man",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "नियम",
+   "roman": "niyam",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ध्यान",
+   "roman": "dhyan",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "देव",
+   "roman": "dev",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "दुःख",
+   "roman": "duhkha",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "प्रयत्न",
+   "roman": "prayatna",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "संस्कार",
+   "roman": "sauskar",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "गंध",
+   "roman": "gandha",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "स्नेह",
+   "roman": "sneh",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "स्पर्श",
+   "roman": "sparsa",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "रूप",
+   "roman": "rup",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "शब्द",
+   "roman": "sabda",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "दूध",
+   "roman": "dudh",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "सोमवार",
+   "roman": "somvar",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "का",
+   "roman": "ka",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "नमस्ते",
+   "roman": "namaste",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "घर",
+   "roman": "ghar",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "व",
+   "roman": "va",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "दिल",
+   "roman": "dil",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "भूगोल",
+   "roman": "bhugol",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "साप",
+   "roman": "sap",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "अंत",
+   "roman": "anta",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "जादू",
+   "roman": "jadu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "सौभाग्य",
+   "roman": "saubhagya",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "बेडूक",
+   "roman": "beduk",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "इस्लाम",
+   "roman": "islam",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "मूत्र",
+   "roman": "mutra",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "चपाती",
+   "roman": "capati",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "तुला",
+   "roman": "tula",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "नाभि",
+   "roman": "nabhi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "फूल",
+   "roman": "phul",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "बात",
+   "roman": "bat",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "बत्ती",
+   "roman": "batti",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "सुंदर",
+   "roman": "sundar",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "दुनिया",
+   "roman": "duniya",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "पुरुष",
+   "roman": "purus",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "स्त्री",
+   "roman": "stri",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "मनुष्य",
+   "roman": "manusya",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "मन",
+   "roman": "man",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "शरीर",
+   "roman": "sarir",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "आत्मा",
+   "roman": "atma",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "इच्छा",
+   "roman": "iccha",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "सत्य",
+   "roman": "satya",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "चेतना",
+   "roman": "cetna",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "बाप",
+   "roman": "bap",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "माता",
+   "roman": "mata",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "बेटी",
+   "roman": "beti",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "पत्नी",
+   "roman": "patni",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "साहित्य",
+   "roman": "sahitya",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "रोटी",
+   "roman": "roti",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "केला",
+   "roman": "kela",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "दारू",
+   "roman": "daru",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "नदी",
+   "roman": "nadi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "महासागर",
+   "roman": "mahasagar",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ज्वालामुखी",
+   "roman": "jvalamukhi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "पर्वत",
+   "roman": "parvat",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "शहर",
+   "roman": "sahar",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "इतिहास",
+   "roman": "itihas",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "गणित",
+   "roman": "ganit",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "वास्तुकला",
+   "roman": "vastukala",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "मार्च",
+   "roman": "marca",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "जून",
+   "roman": "jun",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "बुधवार",
+   "roman": "budhvar",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "शुक्रवार",
+   "roman": "sukravar",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "रविवार",
+   "roman": "ravivar",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "चार",
+   "roman": "car",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "सात",
+   "roman": "sat",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "आठ",
+   "roman": "ath",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "विशेषण",
+   "roman": "visesan",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "तीस",
+   "roman": "tis",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "साठ",
+   "roman": "sath",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "सत्तर",
+   "roman": "sattar",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "धर्म",
+   "roman": "dharma",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "अपराध",
+   "roman": "apradh",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "गर्भपात",
+   "roman": "garbhapat",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "दंड",
+   "roman": "danda",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "व्यापार",
+   "roman": "vyapar",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "व्यापारी",
+   "roman": "vyapari",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "वैज्ञानिक",
+   "roman": "vaidnyanik",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "गायक",
+   "roman": "gayak",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "शिक्षक",
+   "roman": "siksak",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "आचार्य",
+   "roman": "acarya",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "कवि",
+   "roman": "kavi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "लेखक",
+   "roman": "lekhak",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "चिकित्सक",
+   "roman": "cikitsak",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "युद्ध",
+   "roman": "yuddha",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "भगवान",
+   "roman": "bhagvan",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "नास्तिकता",
+   "roman": "nastikta",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "कला",
+   "roman": "kala",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "संगीत",
+   "roman": "sangit",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "तापमान",
+   "roman": "tapman",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "गति",
+   "roman": "gati",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "वेग",
+   "roman": "veg",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "बल",
+   "roman": "bal",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ऊर्जा",
+   "roman": "urja",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "विज्ञान",
+   "roman": "vidnyan",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "सर्प",
+   "roman": "sarpa",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "पृथ्वी",
+   "roman": "pruthvi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "बुध",
+   "roman": "budh",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "मंगल",
+   "roman": "mangal",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "चांदी",
+   "roman": "candi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ओले",
+   "roman": "ole",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "लेखन",
+   "roman": "lekhan",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "पाल",
+   "roman": "pal",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "चक्र",
+   "roman": "cakra",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "तलवार",
+   "roman": "talvar",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "धनुष्य",
+   "roman": "dhanusya",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "बिजली",
+   "roman": "bijli",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "क्रिकेट",
+   "roman": "kriket",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "मलेरिया",
+   "roman": "maleriya",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "सिंह",
+   "roman": "siuha",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "क्षार",
+   "roman": "ksar",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "साली",
+   "roman": "sali",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "विद्यार्थी",
+   "roman": "vidyarthi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "संख्या",
+   "roman": "sankhya",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "हृदय",
+   "roman": "hruday",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "स्तन",
+   "roman": "stana",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "कान",
+   "roman": "kan",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "गर्भावस्था",
+   "roman": "garbhavastha",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "इलाज",
+   "roman": "ilaj",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "भूकंप",
+   "roman": "bhukampa",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "दूर",
+   "roman": "dura",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "शीघ्र",
+   "roman": "sighra",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "तत्व",
+   "roman": "tatva",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "व्यवसाय",
+   "roman": "vyavsay",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "काम",
+   "roman": "kam",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "क्रिया",
+   "roman": "kriya",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "दादा",
+   "roman": "dada",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "गुरू",
+   "roman": "guru",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "प्रेम",
+   "roman": "prem",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "रस",
+   "roman": "ras",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "अंडे",
+   "roman": "ande",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "अखबार",
+   "roman": "akhbar",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "अचानक",
+   "roman": "acanak",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "अधिकार",
+   "roman": "adhikar",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "अनाथ",
+   "roman": "anath",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "अर्थ",
+   "roman": "artha",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "अवकाश",
+   "roman": "avkas",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "अवश्य",
+   "roman": "avasya",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "आग",
+   "roman": "ag",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "आज",
+   "roman": "aj",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "आदर",
+   "roman": "adar",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "आनंद",
+   "roman": "ananda",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "आवश्यकता",
+   "roman": "avasyakta",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "आवश्यक",
+   "roman": "avasyak",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "अक्षर",
+   "roman": "aksar",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "अधिक",
+   "roman": "adhik",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "आग्रह",
+   "roman": "agrah",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "आरंभ",
+   "roman": "arambha",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "आशा",
+   "roman": "asa",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "आश्चर्य",
+   "roman": "ascarya",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "इमारत",
+   "roman": "imarat",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "दुश्मनी",
+   "roman": "dusmani",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "वस्तू",
+   "roman": "vastu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "उत्तर",
+   "roman": "uttar",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "गायिका",
+   "roman": "gayika",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "गुरुवार",
+   "roman": "guruvar",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "दिन",
+   "roman": "din",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "चोरी",
+   "roman": "cori",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "चोर",
+   "roman": "cor",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "चेहरा",
+   "roman": "cehra",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "गरज",
+   "roman": "garaj",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "गर्भ",
+   "roman": "garbha",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "गाजर",
+   "roman": "gajar",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "गाय",
+   "roman": "gay",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "गाल",
+   "roman": "gal",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "घास",
+   "roman": "ghas",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "केश",
+   "roman": "kes",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "बाल",
+   "roman": "bal",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "पुस्तक",
+   "roman": "pustak",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "दोस्त",
+   "roman": "dosta",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "मित्र",
+   "roman": "mitra",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "कष्ट",
+   "roman": "kasta",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "स्वप्न",
+   "roman": "svapna",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "उदार",
+   "roman": "udar",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "उदास",
+   "roman": "udas",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "शब्दकोष",
+   "roman": "sabdakos",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "खेद",
+   "roman": "khed",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "साल",
+   "roman": "sal",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "नाथ",
+   "roman": "nath",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "चन्द्र",
+   "roman": "candra",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "चांद",
+   "roman": "cand",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "वर्ष",
+   "roman": "varsa",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "अश्वमेध",
+   "roman": "asvamedh",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "स्वराज्य",
+   "roman": "svarajya",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "उदर",
+   "roman": "udar",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "पागल",
+   "roman": "pagal",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "चाकर",
+   "roman": "cakar",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "कन्या",
+   "roman": "kanya",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "कवी",
+   "roman": "kavi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "जंगल",
+   "roman": "jangal",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "हल",
+   "roman": "hal",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "अऊत",
+   "roman": "aut",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "नांगर",
+   "roman": "nangar",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "मराठी",
+   "roman": "marathi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "पिस्ता",
+   "roman": "pista",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "दैव",
+   "roman": "daiv",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "शाल",
+   "roman": "sal",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "योग्यता",
+   "roman": "yogyata",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "अंजीर",
+   "roman": "anjir",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "जवानी",
+   "roman": "javani",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "राग",
+   "roman": "raga",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "अवतार",
+   "roman": "avatar",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "मेष",
+   "roman": "mes",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "अब्रू",
+   "roman": "abru",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "दर्या",
+   "roman": "darya",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "जंगी",
+   "roman": "jangi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "अंतर",
+   "roman": "antar",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "राज",
+   "roman": "raj",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "माया",
+   "roman": "maya",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "तारा",
+   "roman": "tara",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "पूर्ण",
+   "roman": "purna",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "दम",
+   "roman": "dam",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "अभिनय",
+   "roman": "abhinay",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "सप्ताह",
+   "roman": "saptah",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "चमचा",
+   "roman": "camca",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "मधु",
+   "roman": "madhu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "गुलाब",
+   "roman": "gulab",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "पत्र",
+   "roman": "patra",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "चेक",
+   "roman": "cek",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ध्वनी",
+   "roman": "dhvani",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "उत्तम",
+   "roman": "uttam",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "किनारा",
+   "roman": "kinara",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "पद",
+   "roman": "pad",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "तवा",
+   "roman": "tava",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "दुकान",
+   "roman": "dukan",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "कांदा",
+   "roman": "kanda",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "नाक",
+   "roman": "nak",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "बत्तीस",
+   "roman": "battis",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "छत्तीस",
+   "roman": "chattis",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "छप्पन",
+   "roman": "chappan",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "झाड",
+   "roman": "jhad",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "पत्थर",
+   "roman": "patthar",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "दगड",
+   "roman": "dagad",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "भोजन",
+   "roman": "bhojan",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "पत्ता",
+   "roman": "patta",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "दक्षिण",
+   "roman": "daksin",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "अश्रु",
+   "roman": "asru",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "व्रत",
+   "roman": "vrat",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "मृत",
+   "roman": "mrta",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "जा",
+   "roman": "ja",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "भू",
+   "roman": "bhu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "अर्जुन",
+   "roman": "arjun",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "मांस",
+   "roman": "mausa",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "पक्षी",
+   "roman": "paksi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "हंस",
+   "roman": "hausa",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "प्रकाश",
+   "roman": "prakas",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "अन्य",
+   "roman": "anya",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "नस",
+   "roman": "nas",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "पाठ",
+   "roman": "path",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "नगर",
+   "roman": "nagar",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "स्वर",
+   "roman": "svara",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "वृक",
+   "roman": "vruk",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "भीम",
+   "roman": "bhim",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "जय",
+   "roman": "jay",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "रथ",
+   "roman": "rath",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "वृश्चिक",
+   "roman": "vruscik",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "मार्जार",
+   "roman": "marjar",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "जन्म",
+   "roman": "janma",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "दुःस्वप्न",
+   "roman": "duhsvapna",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "वाट",
+   "roman": "vat",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "भुज",
+   "roman": "bhuj",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "अनिल",
+   "roman": "anil",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "पवन",
+   "roman": "pavan",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "वात",
+   "roman": "vat",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "कर्ण",
+   "roman": "karna",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "अकर्मक",
+   "roman": "akarmak",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "अकृत्य",
+   "roman": "akrutya",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "अक्का",
+   "roman": "akka",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "अक्षम",
+   "roman": "aksam",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "अक्षय",
+   "roman": "aksaya",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "अगद",
+   "roman": "agad",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "वीर",
+   "roman": "vir",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "नर",
+   "roman": "nar",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "सेना",
+   "roman": "sena",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "देवी",
+   "roman": "devi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "वधू",
+   "roman": "vadhu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "पाप",
+   "roman": "pap",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "शर्करा",
+   "roman": "sarkara",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "कचरा",
+   "roman": "kacra",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "श्री",
+   "roman": "sri",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "अस्थी",
+   "roman": "asthi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "मोर",
+   "roman": "mor",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "पलंग",
+   "roman": "palanga",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "पक्ष",
+   "roman": "paksa",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "प्रश्न",
+   "roman": "prasna",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "प्रथम",
+   "roman": "pratham",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "पूर",
+   "roman": "pur",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "स्थान",
+   "roman": "sthan",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "मल",
+   "roman": "mal",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "मास",
+   "roman": "mas",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "पृष्ठ",
+   "roman": "prustha",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "राज्य",
+   "roman": "rajya",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "बुवा",
+   "roman": "buva",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "परिवार",
+   "roman": "parivar",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "असुर",
+   "roman": "asur",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "लोह",
+   "roman": "loh",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "हंबरणे",
+   "roman": "hambarne",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "विवाह",
+   "roman": "vivah",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "उदय",
+   "roman": "uday",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "विष",
+   "roman": "vis",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "राजकुमार",
+   "roman": "rajkumar",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "नाग",
+   "roman": "nag",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "साध्य",
+   "roman": "sadhya",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "दुकानदार",
+   "roman": "dukandar",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "सार",
+   "roman": "sar",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "आहार",
+   "roman": "ahar",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "सहाय",
+   "roman": "sahay",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "प्रदेश",
+   "roman": "prades",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "संसार",
+   "roman": "sausar",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "विधवा",
+   "roman": "vidhva",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "प्रसाद",
+   "roman": "prasad",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "आश्रम",
+   "roman": "asram",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "मिथुन",
+   "roman": "mithun",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "मरण",
+   "roman": "maran",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "वृषभ",
+   "roman": "vrusabh",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "मस्त",
+   "roman": "masta",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "जीभ",
+   "roman": "jibh",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "मुख",
+   "roman": "mukh",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "धरती",
+   "roman": "dharti",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "राख",
+   "roman": "rakh",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "गोल",
+   "roman": "gol",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "सभा",
+   "roman": "sabha",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "मासा",
+   "roman": "masa",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "शौर्य",
+   "roman": "saurya",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "आलय",
+   "roman": "alay",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "कलम",
+   "roman": "kalam",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "सूत",
+   "roman": "sut",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "शिष्ट",
+   "roman": "sista",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "शस्त्र",
+   "roman": "sastra",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "स्मृति",
+   "roman": "smruti",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "काल",
+   "roman": "kal",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "वृष",
+   "roman": "vrus",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "रुग्णालय",
+   "roman": "rugnalay",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "लाख",
+   "roman": "lakh",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "किल्ला",
+   "roman": "killa",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "की",
+   "roman": "ki",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ससा",
+   "roman": "sasa",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "काफी",
+   "roman": "kaphi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "जग",
+   "roman": "jag",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "पाणी",
+   "roman": "pani",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "लस्सी",
+   "roman": "lassi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "अंडकोष",
+   "roman": "andkos",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "मैथुन",
+   "roman": "maithun",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "हस्तमैथुन",
+   "roman": "hastmaithun",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "वीर्य",
+   "roman": "virya",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "रक्त",
+   "roman": "rakta",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "कॉफी",
+   "roman": "kophi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "परवानगी",
+   "roman": "parvangi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "भाकरी",
+   "roman": "bhakri",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "पाव",
+   "roman": "pav",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "निर्माता",
+   "roman": "nirmata",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "शास्त्र",
+   "roman": "sastra",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "चावी",
+   "roman": "cavi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "कुलूप",
+   "roman": "kulup",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "लिंग",
+   "roman": "linga",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "शिशी",
+   "roman": "sisi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "शीशी",
+   "roman": "sisi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "शिला",
+   "roman": "sila",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "तुफान",
+   "roman": "tuphan",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "माखणे",
+   "roman": "makhne",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "रोग",
+   "roman": "rog",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "चॉकलेट",
+   "roman": "coklet",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "केस",
+   "roman": "kes",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "कंठ",
+   "roman": "kantha",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "अंधकार",
+   "roman": "andhakar",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "पोपट",
+   "roman": "popat",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "प्रकार",
+   "roman": "prakar",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "वेश्या",
+   "roman": "vesya",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ध्वन्यात्मक",
+   "roman": "dhvanyatmak",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "कमी",
+   "roman": "kami",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "छोटे",
+   "roman": "chote",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "मार्ग",
+   "roman": "marga",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "वर्ग",
+   "roman": "varga",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "वर्णमाला",
+   "roman": "varnamala",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "मुळाक्षरे",
+   "roman": "mulaksare",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ठीक",
+   "roman": "thik",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "निरोध",
+   "roman": "nirodh",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "बोल",
+   "roman": "bol",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "भावना",
+   "roman": "bhavana",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "लंड",
+   "roman": "lad",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "सुलभ",
+   "roman": "sulabh",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "सम",
+   "roman": "sama",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "रुपया",
+   "roman": "rupya",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "हो",
+   "roman": "ho",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "नाच",
+   "roman": "nac",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "व्याकरण",
+   "roman": "vyakran",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "विमान",
+   "roman": "viman",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "वर",
+   "roman": "var",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "शोभित",
+   "roman": "sobhit",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "शीर",
+   "roman": "sir",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "व्यंजन",
+   "roman": "vyanjan",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "वयस्क",
+   "roman": "vayaska",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "उदाहरण",
+   "roman": "udahran",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ऐतिहासिक",
+   "roman": "aitihasik",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "प्रमुख",
+   "roman": "pramukh",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "संरचना",
+   "roman": "sauracana",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "शाब्दिक",
+   "roman": "sabdik",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "सर्वनाम",
+   "roman": "sarvanam",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "उपसर्ग",
+   "roman": "upsarga",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "भाषाविज्ञान",
+   "roman": "bhasavidnyan",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "उपयोगी",
+   "roman": "upyogi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "रहस्य",
+   "roman": "rahasya",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "कविता",
+   "roman": "kavita",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "गौरव",
+   "roman": "gaurav",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "वासना",
+   "roman": "vasna",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "वांगे",
+   "roman": "vange",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "तेरा",
+   "roman": "tera",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "अद्भुत",
+   "roman": "adbhut",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "राष्ट्र",
+   "roman": "rastra",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "गंभीर",
+   "roman": "gambhir",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ध्वज",
+   "roman": "dhvaj",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "पर्याय",
+   "roman": "paryaya",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "प्रामाणिक",
+   "roman": "pramanik",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "लेख",
+   "roman": "lekh",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "साम्यवाद",
+   "roman": "samyavad",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "समाजवाद",
+   "roman": "samajvad",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "संवेदना",
+   "roman": "sauvedna",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "स्खलन",
+   "roman": "skhalan",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "संभव",
+   "roman": "sambhav",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "तेलुगू",
+   "roman": "telugu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "जल",
+   "roman": "jal",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "सहोदर",
+   "roman": "sahodar",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "प्राथमिक",
+   "roman": "prathamik",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "संदेश",
+   "roman": "sandes",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "रत्न",
+   "roman": "ratna",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "धूळ",
+   "roman": "dhul",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "क्षितिज",
+   "roman": "ksitij",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "भाजी",
+   "roman": "bhaji",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "बटाटा",
+   "roman": "batata",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "कर्म",
+   "roman": "karm",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "आसामी",
+   "roman": "asami",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "पुस्तकालय",
+   "roman": "pustakalay",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "नायक",
+   "roman": "nayak",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "मामा",
+   "roman": "mama",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "वर्ण",
+   "roman": "varna",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "श्रद्धा",
+   "roman": "sraddha",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "वराह",
+   "roman": "varah",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "वानर",
+   "roman": "vanar",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ऋण",
+   "roman": "run",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "बालक",
+   "roman": "balak",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "धार्मिक",
+   "roman": "dharmik",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "अमर",
+   "roman": "amar",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "बोलणे",
+   "roman": "bolne",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "नि",
+   "roman": "ni",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "भारतीय",
+   "roman": "bharatiya",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "विकार",
+   "roman": "vikara",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "गर्भधारण",
+   "roman": "garbhadharan",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "यजमान",
+   "roman": "yajaman",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "गुप्त",
+   "roman": "gupta",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "वचन",
+   "roman": "vacan",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "अनुक्रमणिका",
+   "roman": "anukramnika",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "नाव",
+   "roman": "nav",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "नट",
+   "roman": "nat",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "त्रिज्या",
+   "roman": "trijya",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "कर्ता",
+   "roman": "karta",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "विरुद्ध",
+   "roman": "viruddha",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "प्रधान",
+   "roman": "pradhan",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "क्रोध",
+   "roman": "krodha",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "वाहन",
+   "roman": "vahan",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "पूर्व",
+   "roman": "purva",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "कर",
+   "roman": "kar",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "समस्या",
+   "roman": "samasya",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "हरण",
+   "roman": "haran",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "कण",
+   "roman": "kan",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "विशेष",
+   "roman": "vises",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ग्रहण",
+   "roman": "grahan",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "प्रहार",
+   "roman": "prahar",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "पराजय",
+   "roman": "parajay",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "विजय",
+   "roman": "vijay",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "आधार",
+   "roman": "adhar",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "पान",
+   "roman": "pan",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "भाग्य",
+   "roman": "bhagya",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "आर",
+   "roman": "ar",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "उच्च",
+   "roman": "ucca",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "हयात",
+   "roman": "hayat",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "विश्वास",
+   "roman": "visvas",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "गरम",
+   "roman": "garam",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "पैसा",
+   "roman": "paisa",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "दुश्मन",
+   "roman": "dusman",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ट्रेन",
+   "roman": "tren",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "खून",
+   "roman": "khun",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "पीठ",
+   "roman": "pith",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "भैया",
+   "roman": "bhaiya",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "आरोग्य",
+   "roman": "arogya",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "अहो",
+   "roman": "aho",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "गांड",
+   "roman": "ganda",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "आत्महत्या",
+   "roman": "atmahatya",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "षड्यंत्र",
+   "roman": "sadyantra",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "हवा",
+   "roman": "hava",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "सौंदर्य",
+   "roman": "saundarya",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "संभोग",
+   "roman": "sambhog",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "अनुमोदन",
+   "roman": "anumodan",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "अनावश्यक",
+   "roman": "anavasyak",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "जवाब",
+   "roman": "javab",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "नमस्कार",
+   "roman": "namaskar",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "भूत",
+   "roman": "bhut",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "अंगठा",
+   "roman": "angtha",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "स्वागत",
+   "roman": "svagat",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "क्रूस",
+   "roman": "krus",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "अस्मान",
+   "roman": "asman",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "कंबल",
+   "roman": "kambal",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "लाभ",
+   "roman": "labh",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "लसूण",
+   "roman": "lasun",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "जीवन",
+   "roman": "jivan",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "प्रार्थना",
+   "roman": "prarthana",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "भूल",
+   "roman": "bhul",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "मद्य",
+   "roman": "madya",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "प्रसन्न",
+   "roman": "prasanna",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "उत्सव",
+   "roman": "utsav",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "नेत्र",
+   "roman": "netra",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "नयन",
+   "roman": "nayan",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "भवन",
+   "roman": "bhavan",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "चित्र",
+   "roman": "citra",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "सहमत",
+   "roman": "sahmat",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "सामना",
+   "roman": "samna",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "वही",
+   "roman": "vahi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "बेकार",
+   "roman": "bekar",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "मेहनती",
+   "roman": "mehanti",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "मेहनत",
+   "roman": "mehnat",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "सदा",
+   "roman": "sada",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "मुक्त",
+   "roman": "mukta",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "स्वतंत्र",
+   "roman": "svatantra",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "बदल",
+   "roman": "badal",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "धनी",
+   "roman": "dhani",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "धनिक",
+   "roman": "dhanik",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "कोप",
+   "roman": "kop",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "मानव",
+   "roman": "manav",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "शून्य",
+   "roman": "sunya",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "नादान",
+   "roman": "nadan",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "होय",
+   "roman": "hoy",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "अर्ज",
+   "roman": "arja",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "सहल",
+   "roman": "sahal",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "जमाना",
+   "roman": "jamana",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "अपुन",
+   "roman": "apun",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ही",
+   "roman": "hi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "तो",
+   "roman": "to",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "मर्द",
+   "roman": "marda",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "रीत",
+   "roman": "rit",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "लूट",
+   "roman": "lut",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "खाली",
+   "roman": "khali",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "जोर",
+   "roman": "jor",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "संबंध",
+   "roman": "sambandha",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "टोपी",
+   "roman": "topi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "आहत",
+   "roman": "ahat",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "उतार",
+   "roman": "utar",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "मंजूर",
+   "roman": "manjur",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "पोत",
+   "roman": "pot",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "रोचक",
+   "roman": "rocak",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "नास्तिक",
+   "roman": "nastik",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "स्वर्ग",
+   "roman": "svarga",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "बैठक",
+   "roman": "baithak",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "दुर्ग",
+   "roman": "durga",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "गड",
+   "roman": "gad",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "सुरक्षा",
+   "roman": "suraksa",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "प्रतिज्ञा",
+   "roman": "pratidnya",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "चतुर",
+   "roman": "catur",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "योजना",
+   "roman": "yojna",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "सागर",
+   "roman": "sagar",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "द्राक्ष",
+   "roman": "draksa",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "रस्ता",
+   "roman": "rasta",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "पेशी",
+   "roman": "pesi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "पाया",
+   "roman": "paya",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "सावध",
+   "roman": "savadh",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "साखर",
+   "roman": "sakhar",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "सरकार",
+   "roman": "sarkar",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "केंद्र",
+   "roman": "kendra",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "मातृभाषा",
+   "roman": "matrubhasa",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "स्नान",
+   "roman": "snan",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "दुख",
+   "roman": "dukh",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "परिणाम",
+   "roman": "parinam",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "प्रमाण",
+   "roman": "praman",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "भक्ती",
+   "roman": "bhakti",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "चिंता",
+   "roman": "cinta",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "सामान्य",
+   "roman": "samanya",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "सिद्धि",
+   "roman": "siddhi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "मूढ",
+   "roman": "mudh",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "सुखी",
+   "roman": "sukhi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "दुर्बल",
+   "roman": "durbal",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "निर्बल",
+   "roman": "nirbal",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "अशक्त",
+   "roman": "asakta",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "औषध",
+   "roman": "ausadh",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "सर्दी",
+   "roman": "sardi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "कागद",
+   "roman": "kagad",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "होळी",
+   "roman": "holi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "नांव",
+   "roman": "nauva",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "जिना",
+   "roman": "jina",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "समान",
+   "roman": "saman",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "क्रोधित",
+   "roman": "krodhit",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "शुद्ध",
+   "roman": "suddha",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "नाश्ता",
+   "roman": "nasta",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "निका",
+   "roman": "nika",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "पाय",
+   "roman": "pay",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "फळ",
+   "roman": "phal",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "लेखणी",
+   "roman": "lekhni",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "नाश",
+   "roman": "nas",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "घाव",
+   "roman": "ghav",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "न्याय",
+   "roman": "nyay",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "पथ",
+   "roman": "path",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "आशीर्वाद",
+   "roman": "asirvad",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "विचार",
+   "roman": "vicar",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "निर्णय",
+   "roman": "nirnay",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "भविष्य",
+   "roman": "bhavisya",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "स्वादिष्ट",
+   "roman": "svadista",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "परीक्षा",
+   "roman": "pariksa",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ताप",
+   "roman": "tap",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "शिल्पशाला",
+   "roman": "silpasala",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "लक्ष्य",
+   "roman": "laksya",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "हास्य",
+   "roman": "hasya",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "लोचन",
+   "roman": "locan",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "हानि",
+   "roman": "hani",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ज्वर",
+   "roman": "jvara",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "अरे",
+   "roman": "are",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "निदान",
+   "roman": "nidan",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "प्रेयसी",
+   "roman": "preyasi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "मुक्तछंद",
+   "roman": "muktachanda",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "बधीर",
+   "roman": "badhir",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "शेंग",
+   "roman": "seng",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "आई",
+   "roman": "ai",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "वडील",
+   "roman": "vadil",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "बहीण",
+   "roman": "bahin",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "भाऊ",
+   "roman": "bhau",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "काका",
+   "roman": "kaka",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "काकू",
+   "roman": "kaku",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "मामी",
+   "roman": "mami",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "मावशी",
+   "roman": "mavsi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "बहिणी",
+   "roman": "bahini",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "आजोबा",
+   "roman": "ajoba",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "आजी",
+   "roman": "aji",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ती",
+   "roman": "ti",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "दीर",
+   "roman": "dir",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "जेठ",
+   "roman": "jeth",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "वहिणी",
+   "roman": "vahini",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "सासरा",
+   "roman": "sasara",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "सासू",
+   "roman": "sasu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "काय",
+   "roman": "kay",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "पुतण्या",
+   "roman": "putanya",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "पुतणी",
+   "roman": "putani",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "बायको",
+   "roman": "bayko",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "नवरा",
+   "roman": "navra",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "पती",
+   "roman": "pati",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "करणे",
+   "roman": "karne",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "भाचा",
+   "roman": "bhaca",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "भाची",
+   "roman": "bhaci",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "गाव",
+   "roman": "gav",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "तिथे",
+   "roman": "tithe",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "दिवस",
+   "roman": "divas",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "साधू",
+   "roman": "sadhu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "गेला",
+   "roman": "gela",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "साळा",
+   "roman": "sala",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "करुणा",
+   "roman": "karuna",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "साळी",
+   "roman": "sali",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "मेहुणी",
+   "roman": "mehuni",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "उन्हाळा",
+   "roman": "unhala",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "चैन",
+   "roman": "cain",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "चुंबन",
+   "roman": "cumban",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "विडूर",
+   "roman": "vidur",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "लघ्वातु",
+   "roman": "laghvatu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "यानाति",
+   "roman": "yanati",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "उदजन",
+   "roman": "udjan",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "प्राणवायू",
+   "roman": "pranvayu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "जीव",
+   "roman": "jiv",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "वैद्य",
+   "roman": "vaidya",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "सुगंध",
+   "roman": "sugandha",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "दुर्गंध",
+   "roman": "durgandha",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "अनुमान",
+   "roman": "anuman",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "लोक",
+   "roman": "lok",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "मौन",
+   "roman": "maun",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "छाती",
+   "roman": "chati",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "कोलाहल",
+   "roman": "kolahal",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "हत्या",
+   "roman": "hatya",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "शेष",
+   "roman": "ses",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "व्यवहार",
+   "roman": "vyavhar",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "नरसिंह",
+   "roman": "narsiuha",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "इशारा",
+   "roman": "isara",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "महाभारत",
+   "roman": "mahabharat",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "प्रीति",
+   "roman": "priti",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "कारण",
+   "roman": "karan",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "धीर",
+   "roman": "dhira",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "कथा",
+   "roman": "katha",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "सही",
+   "roman": "sahi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "सीमा",
+   "roman": "sima",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "सरोवर",
+   "roman": "sarovar",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "शिक्षा",
+   "roman": "siksa",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "उष्ण",
+   "roman": "usna",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "मुख्य",
+   "roman": "mukhya",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "अजगर",
+   "roman": "ajgar",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "आस्तिक",
+   "roman": "astik",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "गुण",
+   "roman": "gun",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "हा",
+   "roman": "ha",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "शरद",
+   "roman": "sarada",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "हे",
+   "roman": "he",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "आकार",
+   "roman": "akar",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "चूक",
+   "roman": "cuk",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "आक्रमण",
+   "roman": "akraman",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "महत्त्व",
+   "roman": "mahattva",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "मीन",
+   "roman": "min",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "आणि",
+   "roman": "ani",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "लायक",
+   "roman": "layak",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "कृत्य",
+   "roman": "krutya",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "हवन",
+   "roman": "havan",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "यान",
+   "roman": "yan",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "अंतरिक्ष",
+   "roman": "antriksa",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "चर्चा",
+   "roman": "carca",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ज्या",
+   "roman": "jya",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "घोषणा",
+   "roman": "ghosna",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "घोष",
+   "roman": "ghos",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "नरक",
+   "roman": "narak",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "रामायण",
+   "roman": "ramayan",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "वाचा",
+   "roman": "vaca",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "गुणसूत्र",
+   "roman": "gunasutra",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "धन्य",
+   "roman": "dhanya",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "सत्कार",
+   "roman": "satkar",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "आदर्श",
+   "roman": "adarsa",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "प्रकाशाणू",
+   "roman": "prakasanu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "सोने",
+   "roman": "sone",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "दोरी",
+   "roman": "dori",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "जुने",
+   "roman": "june",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "चिनी",
+   "roman": "cini",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "बूट",
+   "roman": "but",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "अस्वल",
+   "roman": "asval",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "केळे",
+   "roman": "kele",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ह्रुदय",
+   "roman": "hruday",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "बेट",
+   "roman": "bet",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "पेरू",
+   "roman": "peru",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "गोमांस",
+   "roman": "gomausa",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ते",
+   "roman": "te",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "कमीज",
+   "roman": "kamij",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "डुकर",
+   "roman": "dukar",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "प्रमाद",
+   "roman": "pramad",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "अर्थशास्त्र",
+   "roman": "arthasastra",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "पंखा",
+   "roman": "pankha",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "अंकुश",
+   "roman": "ankus",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "अपहरण",
+   "roman": "apahran",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "गंधक",
+   "roman": "gandhak",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "अननस",
+   "roman": "ananas",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "अन्",
+   "roman": "an",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "रक्षण",
+   "roman": "raksan",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "अन्न",
+   "roman": "anna",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "रव",
+   "roman": "rava",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "राक्षस",
+   "roman": "raksasa",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "राक्षसी",
+   "roman": "raksasi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "रागिणी",
+   "roman": "ragini",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "रावण",
+   "roman": "ravan",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "राष्ट्रीय",
+   "roman": "rastriya",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "भाव",
+   "roman": "bhav",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "तारण",
+   "roman": "taran",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "पराभव",
+   "roman": "parabhav",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "विवरण",
+   "roman": "vivran",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "नष्ट",
+   "roman": "nasta",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "रेखा",
+   "roman": "rekha",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "लग्न",
+   "roman": "lagna",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "व्यर्थ",
+   "roman": "vyartha",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "निरर्थक",
+   "roman": "nirarthak",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "आम्ल",
+   "roman": "amla",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "फणस",
+   "roman": "phanas",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "कल्पना",
+   "roman": "kalpana",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "पदार्थ",
+   "roman": "padartha",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "शत्रुत्व",
+   "roman": "satrutva",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "धान्य",
+   "roman": "dhanya",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "नवीन",
+   "roman": "navin",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "नाद",
+   "roman": "nad",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "पश्चिम",
+   "roman": "pascim",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "आग्नेय",
+   "roman": "agneya",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "पतन",
+   "roman": "patan",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "रसायन",
+   "roman": "rasayan",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "नवग्रह",
+   "roman": "navagrah",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "व्यास",
+   "roman": "vyas",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "गृहस्थ",
+   "roman": "gruhastha",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "पाणि",
+   "roman": "pani",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "कूर्म",
+   "roman": "kurma",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "निधि",
+   "roman": "nidhi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "संग्राम",
+   "roman": "sangram",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "धैर्य",
+   "roman": "dhairya",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "कोण",
+   "roman": "kon",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "तबला",
+   "roman": "tabla",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "प्राकृत",
+   "roman": "prakrut",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "अंकगणित",
+   "roman": "ankaganit",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "भव्य",
+   "roman": "bhavya",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "शतक",
+   "roman": "satak",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "तेल",
+   "roman": "tel",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "होता",
+   "roman": "hota",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "लोहार",
+   "roman": "lohar",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "पेन",
+   "roman": "pen",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "होते",
+   "roman": "hote",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "व्यायाम",
+   "roman": "vyayam",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "हाल",
+   "roman": "hal",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "भूजल",
+   "roman": "bhujal",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "चश्मा",
+   "roman": "casma",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "बस",
+   "roman": "bas",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "पासपोर्ट",
+   "roman": "pasporta",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "विद्यालय",
+   "roman": "vidyalay",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "कफ",
+   "roman": "kaph",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "सामान",
+   "roman": "saman",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "मैदान",
+   "roman": "maidan",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "धर्मग्रंथ",
+   "roman": "dharmagrantha",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ग्रंथ",
+   "roman": "grantha",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "पठार",
+   "roman": "pathar",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "मधुमेह",
+   "roman": "madhumeh",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "नागरिक",
+   "roman": "nagarik",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "टीवी",
+   "roman": "tivi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "साफ",
+   "roman": "saph",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "खुश",
+   "roman": "khus",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "भाग",
+   "roman": "bhag",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "सुस्ती",
+   "roman": "susti",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "बंगला",
+   "roman": "bangla",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "मुलायम",
+   "roman": "mulayam",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "होती",
+   "roman": "hoti",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "गुलाबी",
+   "roman": "gulabi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "मत",
+   "roman": "mat",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "बकवास",
+   "roman": "bakvas",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "तारे",
+   "roman": "tare",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "अवैध",
+   "roman": "avaidh",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "तंत्रज्ञान",
+   "roman": "tantradnyan",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "कर्तव्य",
+   "roman": "kartavya",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "राजकन्या",
+   "roman": "rajkanya",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "राजकुमारी",
+   "roman": "rajkumari",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "धक्का",
+   "roman": "dhakka",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "वाक्य",
+   "roman": "vakya",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "रचना",
+   "roman": "racana",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "बदला",
+   "roman": "badla",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "भाषांतर",
+   "roman": "bhasantar",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "भाषांतरकार",
+   "roman": "bhasantarkar",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "कलाकार",
+   "roman": "kalakar",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "एवं",
+   "roman": "eva",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "गहन",
+   "roman": "gahan",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "हल्वा",
+   "roman": "halva",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "मुसलमान",
+   "roman": "musalman",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ऊन",
+   "roman": "un",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "तंत्र",
+   "roman": "tantra",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "अथवा",
+   "roman": "athva",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "दलित",
+   "roman": "dalit",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "मोटारसायकल",
+   "roman": "motarsaykal",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "प्रभाव",
+   "roman": "prabhav",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "स्त्रीलिंग",
+   "roman": "strilinga",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "यंत्र",
+   "roman": "yantra",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "राजधानी",
+   "roman": "rajdhani",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "अयोध्या",
+   "roman": "ayodhya",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "पालक",
+   "roman": "palak",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "मशीद",
+   "roman": "masid",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "चर्च",
+   "roman": "carca",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "उलटे",
+   "roman": "ulte",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "दही",
+   "roman": "dahi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "बंद",
+   "roman": "banda",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "समोसा",
+   "roman": "samosa",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ओला",
+   "roman": "ola",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "पर्यटक",
+   "roman": "paryatak",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "परिवर्तन",
+   "roman": "parivartana",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "नौसेना",
+   "roman": "nausena",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "जंगली",
+   "roman": "jangli",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "हरकत",
+   "roman": "harkat",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "दरिद्र",
+   "roman": "daridra",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "निर्माण",
+   "roman": "nirman",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "अंक",
+   "roman": "anka",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "घडी",
+   "roman": "ghadi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "मोजा",
+   "roman": "moja",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "पैदा",
+   "roman": "paida",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "हार",
+   "roman": "har",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "राष्ट्रभाषा",
+   "roman": "rastrabhasa",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "लेखिका",
+   "roman": "lekhika",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "चक्कर",
+   "roman": "cakkar",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "माफ",
+   "roman": "maph",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "उपयोग",
+   "roman": "upayog",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "सुरक्षित",
+   "roman": "suraksit",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "हजार",
+   "roman": "hajar",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "करोड",
+   "roman": "karod",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "मूल",
+   "roman": "mul",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "मंत्री",
+   "roman": "mantri",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "हात",
+   "roman": "hat",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "दुःखी",
+   "roman": "duhkhi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "दीदी",
+   "roman": "didi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "खीर",
+   "roman": "khir",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "एकतीस",
+   "roman": "ektis",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "बहुवचन",
+   "roman": "bahuvacan",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "एकवचन",
+   "roman": "ekavacana",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "पापा",
+   "roman": "papa",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "कुत्रा",
+   "roman": "kutra",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "अभ्यास",
+   "roman": "abhyas",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "अनादर",
+   "roman": "anadar",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "अंग",
+   "roman": "anga",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "धूमकेतू",
+   "roman": "dhumketu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "कुत्री",
+   "roman": "kutri",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "माणूस",
+   "roman": "manus",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "आम्ही",
+   "roman": "amhi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "उपाय",
+   "roman": "upay",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "त्याग",
+   "roman": "tyag",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "चाकू",
+   "roman": "caku",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "धारणा",
+   "roman": "dharna",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ढाल",
+   "roman": "dhal",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "सजीव",
+   "roman": "sajiv",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "मासिक",
+   "roman": "masik",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "पारिभाषिक",
+   "roman": "paribhasik",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "समानता",
+   "roman": "samanata",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "दरबार",
+   "roman": "darbar",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "पेशवा",
+   "roman": "pesva",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "पत्रकार",
+   "roman": "patrakar",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "खुशी",
+   "roman": "khusi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "गुलाम",
+   "roman": "gulam",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "अपेक्षा",
+   "roman": "apeksa",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "चौक",
+   "roman": "cauk",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "भोक",
+   "roman": "bhok",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "दाता",
+   "roman": "data",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "पाताल",
+   "roman": "patal",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "विषय",
+   "roman": "visay",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "प्रत्येक",
+   "roman": "pratyek",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "स्पष्ट",
+   "roman": "spasta",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "स्तर",
+   "roman": "star",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "भयंकर",
+   "roman": "bhayankar",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "मध्य",
+   "roman": "madhya",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "कार्यक्रम",
+   "roman": "karyakram",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "अस्तित्व",
+   "roman": "astitva",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "अनुभव",
+   "roman": "anubhav",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "मानसिक",
+   "roman": "mansik",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "पवित्र",
+   "roman": "pavitra",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "जनावर",
+   "roman": "janavar",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "फरक",
+   "roman": "pharak",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "घोडा",
+   "roman": "ghoda",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "नियंत्रण",
+   "roman": "niyantran",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "साबण",
+   "roman": "saban",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "जमा",
+   "roman": "jama",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "वकील",
+   "roman": "vakil",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "मम",
+   "roman": "mam",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "खबर",
+   "roman": "khabar",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "निःशुल्क",
+   "roman": "nihsulka",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "कटोरी",
+   "roman": "katori",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "मुद्दा",
+   "roman": "mudda",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "विचित्र",
+   "roman": "vicitra",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "निकट",
+   "roman": "nikat",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "संकट",
+   "roman": "sankat",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "घाम",
+   "roman": "gham",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "तुम्ही",
+   "roman": "tumhi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "आपण",
+   "roman": "apan",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "सरकारी",
+   "roman": "sarkari",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "उपलब्ध",
+   "roman": "upalabdha",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "स्वीकार",
+   "roman": "svikar",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "चिल्लर",
+   "roman": "cillar",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "श्रेणी",
+   "roman": "sreni",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "वार्ता",
+   "roman": "varta",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "तर",
+   "roman": "tar",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "महिना",
+   "roman": "mahina",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "समाज",
+   "roman": "samaj",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "तालीम",
+   "roman": "talim",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "आस",
+   "roman": "as",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "क्षण",
+   "roman": "ksan",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "रेखागणित",
+   "roman": "rekhagnit",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "अयोग्य",
+   "roman": "ayogya",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "योग्य",
+   "roman": "yogya",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "भिन्न",
+   "roman": "bhinna",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "तार",
+   "roman": "tar",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "वाघ",
+   "roman": "vagh",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "प्रकाशक",
+   "roman": "prakasak",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "प्रकाशन",
+   "roman": "prakasan",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "झटका",
+   "roman": "jhatka",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "कृपा",
+   "roman": "krupa",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "शांत",
+   "roman": "santa",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "अंचल",
+   "roman": "ancal",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "समृद्ध",
+   "roman": "samruddha",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "पुल्लिंग",
+   "roman": "pullinga",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "बाकी",
+   "roman": "baki",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "भौतिक",
+   "roman": "bhautik",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "वर्णन",
+   "roman": "varnan",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "सारणी",
+   "roman": "sarni",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ज्यामिति",
+   "roman": "jyamiti",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "जो",
+   "roman": "jo",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ओम्",
+   "roman": "om",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "न्यायालय",
+   "roman": "nyayalay",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "प्रणाली",
+   "roman": "pranali",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "निर्दोष",
+   "roman": "nirdos",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "मराठा",
+   "roman": "maratha",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "खजूर",
+   "roman": "khajur",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "वीरता",
+   "roman": "virta",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "हिंदू",
+   "roman": "hindu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "मच्छर",
+   "roman": "macchar",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "संपादक",
+   "roman": "sampadak",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "एकक",
+   "roman": "ekak",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "प्रवेश",
+   "roman": "praves",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "जिज्ञासा",
+   "roman": "jidnyasa",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "स्रोत",
+   "roman": "srot",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "धनु",
+   "roman": "dhanu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "म्हणून",
+   "roman": "mhanun",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "बंदी",
+   "roman": "bandi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "अंबु",
+   "roman": "ambu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "चाल",
+   "roman": "cal",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "क्षमा",
+   "roman": "ksama",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "अंतर्गत",
+   "roman": "antargat",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "सुई",
+   "roman": "sui",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "महाविद्यालय",
+   "roman": "mahavidyalay",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "अन्यथा",
+   "roman": "anyatha",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "राखी",
+   "roman": "rakhi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "लोटा",
+   "roman": "lota",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "धूसर",
+   "roman": "dhusar",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "दिशा",
+   "roman": "disa",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "संग्रहालय",
+   "roman": "sangrahalay",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "संग्रह",
+   "roman": "sangrah",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "आरती",
+   "roman": "arati",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "बाण",
+   "roman": "ban",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "भास",
+   "roman": "bhas",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "भयानक",
+   "roman": "bhayanak",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "सृजन",
+   "roman": "srujan",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "महोदय",
+   "roman": "mahoday",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "विवाहित",
+   "roman": "vivahit",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "पिक्चर",
+   "roman": "pikcar",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "गरमी",
+   "roman": "garmi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "लाट",
+   "roman": "lat",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "दार",
+   "roman": "dar",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "वाळू",
+   "roman": "valu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "पहिले",
+   "roman": "pahile",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "वीणा",
+   "roman": "vina",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "पूर्वज",
+   "roman": "purvaj",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "उपदेश",
+   "roman": "upadesa",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "स्वभाव",
+   "roman": "svabhav",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "मेथी",
+   "roman": "methi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "संगीतकार",
+   "roman": "sangitkar",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "वरीस",
+   "roman": "varis",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "दौलत",
+   "roman": "daulat",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "स्वरूप",
+   "roman": "svarup",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "दृष्टिकोण",
+   "roman": "drustikon",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "न्यायाधीश",
+   "roman": "nyayadhis",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "व्रण",
+   "roman": "vran",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "कोबी",
+   "roman": "kobi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "भोपळा",
+   "roman": "bhopla",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "मुळा",
+   "roman": "mula",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "शर",
+   "roman": "sar",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "स्तोत्र",
+   "roman": "stotra",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "घर्षण",
+   "roman": "gharsan",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "घात",
+   "roman": "ghat",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "घातक",
+   "roman": "ghatak",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "प्रभा",
+   "roman": "prabha",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "मटार",
+   "roman": "matar",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "वाणी",
+   "roman": "vani",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "संपादकीय",
+   "roman": "sampadakiya",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "प्रवाह",
+   "roman": "pravah",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "रोज",
+   "roman": "roj",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "एकादशी",
+   "roman": "ekadasi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "परिमल",
+   "roman": "parimal",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "पगार",
+   "roman": "pagar",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "खाट",
+   "roman": "khat",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "आधारित",
+   "roman": "adharit",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "प्रतिमा",
+   "roman": "pratima",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "समाजवादी",
+   "roman": "samajvadi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "यंत्रमानव",
+   "roman": "yantramanav",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "अनुसार",
+   "roman": "anusar",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "हाट",
+   "roman": "hata",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "हट्ट",
+   "roman": "hatta",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "अर्थात",
+   "roman": "arthat",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "अभिप्राय",
+   "roman": "abhipray",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "अखंड",
+   "roman": "akhanda",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "सर्वत्र",
+   "roman": "sarvatra",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "क्षमता",
+   "roman": "ksamata",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "अवसर",
+   "roman": "avsar",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "विशिष्ट",
+   "roman": "visista",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "मात्र",
+   "roman": "matra",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "नजर",
+   "roman": "najar",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "संघ",
+   "roman": "sangha",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "तिरस्कार",
+   "roman": "tiraskar",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "घोट",
+   "roman": "ghot",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "बासमती",
+   "roman": "basamti",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "विलायत",
+   "roman": "vilayat",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "परंतु",
+   "roman": "parantu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "श्वास",
+   "roman": "svas",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "शिक्षण",
+   "roman": "siksan",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "कोर्ट",
+   "roman": "korta",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "फायदा",
+   "roman": "phayda",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "स्वर्गीय",
+   "roman": "svargiy",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "मुख्यमंत्री",
+   "roman": "mukhyamantri",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "न्यायिक",
+   "roman": "nyayik",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "द्वीपसमूह",
+   "roman": "dvipsamuh",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "संचय",
+   "roman": "sancay",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "काठ",
+   "roman": "kath",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "डोई",
+   "roman": "doi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "इस्त्री",
+   "roman": "istri",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "देशद्रोह",
+   "roman": "desadroh",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "द्रोह",
+   "roman": "droh",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "प्रशंसा",
+   "roman": "prasausa",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "अवस्था",
+   "roman": "avastha",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "दशा",
+   "roman": "dasa",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "अपूर्ण",
+   "roman": "apurna",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "बौद्ध",
+   "roman": "bauddha",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "उपस्थित",
+   "roman": "upasthit",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "लाज",
+   "roman": "laj",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "दोन",
+   "roman": "don",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "पाच",
+   "roman": "pac",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "सहा",
+   "roman": "saha",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "नऊ",
+   "roman": "nau",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "दहा",
+   "roman": "daha",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "जैन",
+   "roman": "jain",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "उद्योग",
+   "roman": "udyog",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ऐरावत",
+   "roman": "airavat",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "आकाशगंगा",
+   "roman": "akasganga",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "चालू",
+   "roman": "calu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "कांड",
+   "roman": "kanda",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "भजन",
+   "roman": "bhajan",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "बंदोबस्त",
+   "roman": "bandobasta",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "अबीर",
+   "roman": "abir",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "मूक",
+   "roman": "muk",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "चमेली",
+   "roman": "cameli",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "सहज",
+   "roman": "sahaj",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "मालवेअर",
+   "roman": "malvear",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "दुरुस्त",
+   "roman": "durusta",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "मखमल",
+   "roman": "makhmal",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "मैना",
+   "roman": "maina",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "आभार",
+   "roman": "abhar",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "स्थिर",
+   "roman": "sthir",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ओठ",
+   "roman": "oth",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "मासोळी",
+   "roman": "masoli",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "पुरे",
+   "roman": "pure",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "पर्यटन",
+   "roman": "paryatan",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "भर",
+   "roman": "bhar",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "वायुसेना",
+   "roman": "vayusena",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "बी",
+   "roman": "bi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "सॉफ्टवेअर",
+   "roman": "sophtavear",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "अभंग",
+   "roman": "abhanga",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "अंबर",
+   "roman": "ambar",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "मस्तानी",
+   "roman": "mastani",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ग्रंथालय",
+   "roman": "granthalay",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "चहा",
+   "roman": "caha",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "बधिर",
+   "roman": "badhir",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "औद्योगिक",
+   "roman": "audyogik",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "मालक",
+   "roman": "malak",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "व्याख्याता",
+   "roman": "vyakhyata",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "अनुपस्थित",
+   "roman": "anupasthit",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "किरण",
+   "roman": "kiran",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "मैत्रीण",
+   "roman": "maitrin",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "दलाल",
+   "roman": "dalal",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "सून",
+   "roman": "sun",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "बाक",
+   "roman": "bak",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "निद्रा",
+   "roman": "nidra",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "जमीन",
+   "roman": "jamin",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "पाक",
+   "roman": "pak",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "पाऊस",
+   "roman": "paus",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "तरुण",
+   "roman": "tarun",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "माशी",
+   "roman": "masi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "प्रादेशिक",
+   "roman": "pradesik",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "पारिवारिक",
+   "roman": "parivarik",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "पुरस्कार",
+   "roman": "puraskar",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "निर्जीव",
+   "roman": "nirjiv",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "नीलम",
+   "roman": "nilam",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "मोती",
+   "roman": "moti",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "मनोरंजन",
+   "roman": "manoranjan",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "मना",
+   "roman": "mana",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "प्राणी",
+   "roman": "prani",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "सल",
+   "roman": "sal",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "मे",
+   "roman": "me",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "चिता",
+   "roman": "cita",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "दरी",
+   "roman": "dari",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "तिजोरी",
+   "roman": "tijori",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "मुलगा",
+   "roman": "mulga",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "टक्कर",
+   "roman": "takkar",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "तहान",
+   "roman": "tahan",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "चित्रकार",
+   "roman": "citrakar",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "मध्ये",
+   "roman": "madhye",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "जादूगर",
+   "roman": "jadugar",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "नियमित",
+   "roman": "niyamit",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "अति",
+   "roman": "ati",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "सोडणे",
+   "roman": "sodne",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "जाणे",
+   "roman": "jane",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "स्त्रोत",
+   "roman": "strot",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "केवळ",
+   "roman": "keval",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "रोजा",
+   "roman": "roja",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "अपराधी",
+   "roman": "apradhi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "भरपूर",
+   "roman": "bharpur",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "टापू",
+   "roman": "tapu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "सफरचंद",
+   "roman": "sapharcand",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "सावली",
+   "roman": "savli",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "मान्यता",
+   "roman": "manyata",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "व्यवस्था",
+   "roman": "vyavastha",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "राजहंस",
+   "roman": "rajhausa",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "पाठ्यपुस्तक",
+   "roman": "pathyapustak",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "असुंदर",
+   "roman": "asundar",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "पूर्णांक",
+   "roman": "purnanka",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "भुजा",
+   "roman": "bhuja",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "उत्पन्न",
+   "roman": "utpanna",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "विपरीत",
+   "roman": "viprit",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "रडणे",
+   "roman": "radne",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "शंभर",
+   "roman": "sambhar",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "भेद",
+   "roman": "bhed",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "दृश्य",
+   "roman": "drusya",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "गळा",
+   "roman": "gala",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "वीस",
+   "roman": "vis",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "शिवणे",
+   "roman": "sivne",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "होम",
+   "roman": "hom",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "शुल्क",
+   "roman": "sulka",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "जारी",
+   "roman": "jari",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "आता",
+   "roman": "ata",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "रांधणे",
+   "roman": "randhne",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "हल्ला",
+   "roman": "halla",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "शेत",
+   "roman": "set",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ससाणा",
+   "roman": "sasana",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "आड",
+   "roman": "ad",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "आपवणे",
+   "roman": "apavne",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "भुवई",
+   "roman": "bhuvai",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "मऊ",
+   "roman": "mau",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "मोजणे",
+   "roman": "mojane",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "हुडकणे",
+   "roman": "hudakne",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "आरोप",
+   "roman": "arop",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "झिजणे",
+   "roman": "jhijne",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "मैदा",
+   "roman": "maida",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "हून",
+   "roman": "hun",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "नातू",
+   "roman": "natu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "झवणे",
+   "roman": "jhavne",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "विंचू",
+   "roman": "vincu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ऐश्वर्य",
+   "roman": "aisvarya",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "वास",
+   "roman": "vas",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "पोर",
+   "roman": "por",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "नाही",
+   "roman": "nahi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "व्यक्त",
+   "roman": "vyakta",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "नेतृत्व",
+   "roman": "netrutva",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "करणी",
+   "roman": "karani",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "तर्जनी",
+   "roman": "tarjani",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "आधारभूत",
+   "roman": "adharbhut",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "माप",
+   "roman": "map",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "जव",
+   "roman": "jav",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "अंधविश्वास",
+   "roman": "andhvisvas",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "अत्यंत",
+   "roman": "atyanta",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "गंगाजल",
+   "roman": "gangajal",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "बोट",
+   "roman": "bot",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "नीद",
+   "roman": "nid",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "आरसा",
+   "roman": "arsa",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "सांज",
+   "roman": "sanj",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "अधीश",
+   "roman": "adhis",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "व्यंग",
+   "roman": "vyanga",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "रद्द",
+   "roman": "radda",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "परस्पर",
+   "roman": "paraspar",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "चित्रकला",
+   "roman": "citrakla",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "कपाळ",
+   "roman": "kapal",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "सारांश",
+   "roman": "sarausa",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "कटोरा",
+   "roman": "katora",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "खलनायक",
+   "roman": "khalnayak",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "जुंव",
+   "roman": "juuva",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "झोप",
+   "roman": "jhop",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "दर्जा",
+   "roman": "darja",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "यौवन",
+   "roman": "yauvan",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "वैध",
+   "roman": "vaidh",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "कासव",
+   "roman": "kasav",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "हत्ती",
+   "roman": "hatti",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "माकड",
+   "roman": "makad",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "अनिवार्य",
+   "roman": "anivarya",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "बाई",
+   "roman": "bai",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "हरीण",
+   "roman": "harin",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "गाढव",
+   "roman": "gadhav",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "असणे",
+   "roman": "asne",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "खाणे",
+   "roman": "khane",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "पिणे",
+   "roman": "pine",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "वर्गीकरण",
+   "roman": "vargikran",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "सैन्य",
+   "roman": "sainya",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "आयत",
+   "roman": "ayat",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "महान",
+   "roman": "mahan",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "अनाथालय",
+   "roman": "anathalay",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "लहर",
+   "roman": "lahar",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "वितरण",
+   "roman": "vitran",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "काच",
+   "roman": "kac",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "अनामिका",
+   "roman": "anamika",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "धर्मशास्त्र",
+   "roman": "dharmasastra",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "उणे",
+   "roman": "une",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "राव",
+   "roman": "rav",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "नायिका",
+   "roman": "nayika",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "मिश्रण",
+   "roman": "misran",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ममता",
+   "roman": "mamata",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "साद",
+   "roman": "sad",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "असंभव",
+   "roman": "asambhav",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "त्याच्या",
+   "roman": "tyacya",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "विशेषता",
+   "roman": "visesta",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "बोध",
+   "roman": "bodh",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "उदासीन",
+   "roman": "udasin",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "उत्तराधिकारी",
+   "roman": "uttaradhikari",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "स्वच्छ",
+   "roman": "svaccha",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "गर्भवती",
+   "roman": "garbhavati",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "साठी",
+   "roman": "sathi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "आहे",
+   "roman": "ahe",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "आहेत",
+   "roman": "ahet",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "पट्टी",
+   "roman": "patti",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "पिंजरा",
+   "roman": "pinjra",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "लोळणे",
+   "roman": "lolne",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "हसणे",
+   "roman": "hasne",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "बहिरा",
+   "roman": "bahira",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "शोध",
+   "roman": "sodh",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "पाऊल",
+   "roman": "paul",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "भंकस",
+   "roman": "bhankas",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ओळ",
+   "roman": "ol",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "चांगला",
+   "roman": "cangla",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "सुरेख",
+   "roman": "surekh",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "भिंत",
+   "roman": "bhinta",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "गोड",
+   "roman": "god",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "चालक",
+   "roman": "calak",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "कीर्तन",
+   "roman": "kirtan",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "आदेश",
+   "roman": "ades",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "राज्यपाल",
+   "roman": "rajyapal",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "शिकणे",
+   "roman": "sikne",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "लहान",
+   "roman": "lahan",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ज्ञात",
+   "roman": "dnyat",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "अपमान",
+   "roman": "apman",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "अविवाहित",
+   "roman": "avivahit",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "आकाशवाणी",
+   "roman": "akasvani",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "स्पर्धा",
+   "roman": "spardha",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "बैल",
+   "roman": "bail",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "बाप्तिस्मा",
+   "roman": "baptisma",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "बंब",
+   "roman": "bamba",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "इंद्रिय",
+   "roman": "indriy",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ढोर",
+   "roman": "dhor",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "नाचणे",
+   "roman": "nacne",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "वाचणे",
+   "roman": "vacne",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "खेळणे",
+   "roman": "khelne",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "खणणे",
+   "roman": "khanne",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "लिहिणे",
+   "roman": "lihine",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "जाणणे",
+   "roman": "janane",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "निजणे",
+   "roman": "nijne",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "बसणे",
+   "roman": "basne",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "पोहणे",
+   "roman": "pohne",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "येणे",
+   "roman": "yene",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "म्हस",
+   "roman": "mhas",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "कारले",
+   "roman": "karle",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "होणे",
+   "roman": "hone",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "उत्तरदायी",
+   "roman": "uttardayi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "कामगार",
+   "roman": "kamgar",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "उपवास",
+   "roman": "upvas",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "नांगरणे",
+   "roman": "nangarne",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "आणणे",
+   "roman": "anne",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "देणे",
+   "roman": "dene",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "पाहणे",
+   "roman": "pahne",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "घेणे",
+   "roman": "ghene",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "भिणे",
+   "roman": "bhine",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "प्रकाशणे",
+   "roman": "prakasne",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "फोडणे",
+   "roman": "phodne",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "मोडणे",
+   "roman": "modne",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "तोडणे",
+   "roman": "todne",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "माखण",
+   "roman": "makhan",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "सबब",
+   "roman": "sabab",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "दोषी",
+   "roman": "dosi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "सोडवणे",
+   "roman": "sodavne",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "सुटणे",
+   "roman": "sutne",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "वाचवणे",
+   "roman": "vacavne",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "नाचवणे",
+   "roman": "nacavne",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "शिकवणे",
+   "roman": "sikavne",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "रडवणे",
+   "roman": "radavne",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "फुटणे",
+   "roman": "phutne",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "घाबरणे",
+   "roman": "ghabarne",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "धावणे",
+   "roman": "dhavne",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "पळणे",
+   "roman": "palne",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "पळवणे",
+   "roman": "palavne",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "तुटणे",
+   "roman": "tutne",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "मिळणे",
+   "roman": "milne",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "मिळवणे",
+   "roman": "milavne",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "पडणे",
+   "roman": "padne",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "पाडणे",
+   "roman": "padne",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "मरणे",
+   "roman": "marne",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "कवयित्री",
+   "roman": "kavyitri",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "पुसणे",
+   "roman": "pusne",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "जिल्हा",
+   "roman": "jilha",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "मत्सर",
+   "roman": "matsar",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "फेकणे",
+   "roman": "phekne",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "पाजणे",
+   "roman": "pajne",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "गलबत",
+   "roman": "galbat",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "नोकरी",
+   "roman": "nokri",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "कर्तृत्व",
+   "roman": "kartrutva",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "पकडणे",
+   "roman": "pakadne",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "पाडवणे",
+   "roman": "padavne",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "पाजवणे",
+   "roman": "pajavne",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "वाढणे",
+   "roman": "vadhne",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "चिरडणे",
+   "roman": "ciradne",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "भुंकणे",
+   "roman": "bhunkne",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "मेज",
+   "roman": "mej",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "जाहिरात",
+   "roman": "jahirat",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "साम्राज्यवाद",
+   "roman": "samrajyavad",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "फोडणी",
+   "roman": "phodni",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "वासुदेव",
+   "roman": "vasudev",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "विचारणे",
+   "roman": "vicarne",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "निवडणे",
+   "roman": "nivadne",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "विसरणे",
+   "roman": "visarne",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "सुकणे",
+   "roman": "sukne",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "सुकवणे",
+   "roman": "sukavne",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "बुडणे",
+   "roman": "budne",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "बुडवणे",
+   "roman": "budavne",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "धुणे",
+   "roman": "dhune",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "मारणे",
+   "roman": "marne",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "म्हणणे",
+   "roman": "mhanne",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "कोंबणे",
+   "roman": "kombne",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "कोमजणे",
+   "roman": "komajne",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "लढणे",
+   "roman": "ladhne",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "लढवणे",
+   "roman": "ladhavne",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "चुकणे",
+   "roman": "cukne",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "चुकवणे",
+   "roman": "cukavne",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "कापणे",
+   "roman": "kapne",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "भगवा",
+   "roman": "bhagva",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "मंदी",
+   "roman": "mandi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ओकणे",
+   "roman": "okne",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "संतूर",
+   "roman": "santur",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "लोणी",
+   "roman": "loni",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "अब्ज",
+   "roman": "abja",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "तांदूळ",
+   "roman": "tandul",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "बहुतेक",
+   "roman": "bahutek",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "मोल",
+   "roman": "mol",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "अभिक्रिया",
+   "roman": "abhikriya",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "क्रियाकलाप",
+   "roman": "kriyakalap",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "झुमका",
+   "roman": "jhumka",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "जवळ",
+   "roman": "javal",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "त्वरित",
+   "roman": "tvarit",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "धमनी",
+   "roman": "dhamni",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "पण",
+   "roman": "pan",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "मूत्राशय",
+   "roman": "mutrasay",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "जागा",
+   "roman": "jaga",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "निरंतर",
+   "roman": "nirantar",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "गांभीर्य",
+   "roman": "gambhirya",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "आनंददायी",
+   "roman": "ananddayi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "एकत्र",
+   "roman": "ekatra",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "शीर्षक",
+   "roman": "sirsak",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "अनियमित",
+   "roman": "aniyamit",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "गोष्ट",
+   "roman": "gosta",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "चोच",
+   "roman": "coc",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "शिंपी",
+   "roman": "simpi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "अंगरखा",
+   "roman": "angarkha",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "बांधणे",
+   "roman": "bandhne",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "घालणे",
+   "roman": "ghalne",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "उडणे",
+   "roman": "udane",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ऐकणे",
+   "roman": "aikne",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "आंबा",
+   "roman": "amba",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "मेंढरू",
+   "roman": "mendhru",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "गूळ",
+   "roman": "gul",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "पागोटे",
+   "roman": "pagote",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "धोतर",
+   "roman": "dhotar",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "हाड",
+   "roman": "had",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "चालणे",
+   "roman": "calne",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "छपवणे",
+   "roman": "chapavne",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "काडू",
+   "roman": "kadu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "रक्कम",
+   "roman": "rakkam",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "काठी",
+   "roman": "kathi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  }
+ ]
+}

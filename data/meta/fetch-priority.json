@@ -3,7 +3,9 @@
  "priority": [
   "en",
   "es",
-  "hmn"
+  "hmn",
+  "ko",
+  "zhuji"
  ],
  "note": "歌词库语言缺表/薄表优先抓包；无公开源靠贡献/AI补读进化"
 }
