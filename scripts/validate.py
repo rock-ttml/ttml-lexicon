@@ -50,6 +50,9 @@ def check_word_file(path):
         if nk in seen_norm and seen_norm[nk] != text:
             errors.append(f"{path.relative_to(ROOT)}: 归一化重复 {text} / {seen_norm[nk]}")
         seen_norm[nk] = text
+        for gf in ("gloss", "translation", "meaning"):
+            if gf in e and (not isinstance(e[gf], str) or not e[gf].strip()):
+                errors.append(f"{path.relative_to(ROOT)}: {text} {gf} 为空/非字符串")
         if "char" not in path.parts and not str(e.get("source", "")).strip():
             errors.append(f"{path.relative_to(ROOT)}: {text} 缺 source")
         if isinstance(roman, list):

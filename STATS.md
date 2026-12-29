@@ -2,7 +2,7 @@
 
 更新：2026-12-29 · [← 返回 README](README.md) · [最新抓包日志](logs/fetch/latest.md) · [Actions](https://github.com/rock-ttml/ttml-lexicon/actions/workflows/sync.yml)
 
-- 词表：63 种语言 · 122,899 条（去重）
+- 词表：63 种语言 · 122,900 条（去重）
 - 单字表：63 种语言 · 59,583 字（去重）
 - 吴语：词表 3,077 条（多字词 87 · 单字条目 2,990）、单字表 9,668 字，五张分表合并去重（五表相加为 3,609 / 29,548，重复计数不作展示）
 - 覆盖：46/46 种注音语言，缺口 0 种（无）
@@ -69,7 +69,7 @@
 | 夏威夷语 | `haw` | 1,049 | [data/haw.json](data/haw.json) |
 | 帕皮阿门托语 | `pap` | 980 | [data/pap.json](data/pap.json) |
 | 苗语 | `hmn` | 631 | [data/hmn.json](data/hmn.json) |
-| 俾路支语 | `bal` | 423 | [data/bal.json](data/bal.json) |
+| 俾路支语 | `bal` | 424 | [data/bal.json](data/bal.json) |
 | 斐济语 | `fj` | 412 | [data/fj.json](data/fj.json) |
 | 萨摩亚语 | `sm` | 410 | [data/sm.json](data/sm.json) |
 | 因纽特语 | `iu` | 364 | [data/iu.json](data/iu.json) |

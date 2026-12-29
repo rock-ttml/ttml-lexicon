@@ -71,22 +71,26 @@ def save_word(lang, d):
 
 
 def add_entries(lang, cand, limit):
-    """cand: [(text, roman, source)] 已按价值排序；只增不覆盖。返回新增列表。"""
+    """cand: [(text, roman, source[, gloss])] 已按价值排序；只增不覆盖。返回新增列表。"""
     d = load_word(lang)
     have = {e["text"] for e in d["entries"]}
     have_norm = {"".join(e["text"].split()).lower() for e in d["entries"]}
     room = min(limit, CAP - len(d["entries"]))
     added = []
-    for text, roman, source in cand:
+    for item in cand:
+        text, roman, source = item[0], item[1], item[2]
+        gloss = str(item[3]).strip()[:120] if len(item) > 3 and item[3] else ""
         if len(added) >= room:
             break
         text, roman = text.strip(), roman.strip().lower().replace("’","'")
         if not re.search(r"[^\W\d_]",text,re.UNICODE) or re.search(r"\d$",text): continue  # 垃圾/伪词条不入
         if not text or not roman or text in have or "".join(text.split()).lower() in have_norm:
             continue
-        d["entries"].append({"text": text, "roman": roman, "source": source})
+        entry = {"text": text, "roman": roman, "source": source}
+        if gloss: entry["gloss"] = gloss
+        d["entries"].append(entry)
         have.add(text); have_norm.add("".join(text.split()).lower())
-        added.append({"text": text, "roman": roman, "source": source})
+        added.append(entry)
     if added:
         save_word(lang, d)
     return added
@@ -236,7 +240,12 @@ def expand_kaikki(lang, limit, state):
             roman = deaccent(word)
         if not roman or not re.fullmatch(r"[a-z'’ -]+|[a-z]+[1-6]( [a-z]+[1-6])*", roman):
             continue
-        cand.append((word, roman, "wiktionary-kaikki-cc-by-sa"))
+        gloss = ""
+        for se in e.get("senses") or []:
+            for g in se.get("glosses") or []:
+                if str(g).strip(): gloss = str(g).strip()[:120]; break
+            if gloss: break
+        cand.append((word, roman, "wiktionary-kaikki-cc-by-sa", gloss))
     added = add_entries(lang, cand, limit)
     note = f"kaikki 顺序段 {offset}-{end}（共 {size} 字节）"
     return added, note

@@ -3,8 +3,8 @@
  "tool": "https://rock-ttml.github.io/ttml-editor/",
  "stats": {
   "word_langs": 67,
-  "word_entries": 123431,
-  "word_entries_dedup": 122899,
+  "word_entries": 123432,
+  "word_entries_dedup": 122900,
   "char_langs": 67,
   "char_entries": 79463,
   "char_entries_dedup": 59583,
@@ -34,10 +34,10 @@
   {
    "lang": "bal",
    "name": "俾路支语",
-   "count": 423,
+   "count": 424,
    "file": "data/bal.json",
-   "sha256": "31308b4c8acdd4b2",
-   "bytes": 41873
+   "sha256": "85543d33ed6137fd",
+   "bytes": 41958
   },
   {
    "lang": "be",

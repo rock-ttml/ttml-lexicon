@@ -36,6 +36,13 @@ def scan(folder,prefix):
   out.append({"lang":d["lang"],"name":d.get("name",d["lang"]),"count":len(d.get("entries",[])),"file":f"{prefix}{p.name}","sha256":hashlib.sha256(raw).hexdigest()[:16],"bytes":len(raw)})
  return out
 def norm(r): return " ".join(r) if isinstance(r,list) else str(r)
+ZH_TEXT_LANGS={"zh","yue","nan","hak","wuu","suzhou","shanghai","shaoxing","yuebai","zhuji","sichuan","hsn","gan","cjy","dongbei","hmn","gumiao"}
+def trans_of(e):
+ # 翻译列:优先条目 translation/gloss;中文方言原文即中文译文;其余暂无显示 —
+ t=str(e.get("translation") or e.get("gloss") or e.get("meaning") or "").strip()
+ if t: return t
+ if e.get("lang") in ZH_TEXT_LANGS and re.search(r"[\u4e00-\u9fff]",str(e.get("text",""))): return str(e["text"])
+ return "—"
 
 def fmt(n):
  try: return f"{int(n):,}"
@@ -59,8 +66,8 @@ def readme_section(index,words,chars):
  if recent:
   dates=sorted({e.get("date","") for e in recent if e.get("date")})
   srcs=sorted({e.get("source","") for e in recent if e.get("source")})
-  L+=[f"{'、'.join(dates)} · 来源 {'、'.join(srcs)}\n\n","| 词 | 读音 | 语言 |\n| --- | --- | --- |\n"]
-  L+=[f"| {esc(e.get('text',''))} | {esc(norm(e.get('roman','')))} | {esc(entry_name(e))} |\n" for e in recent]
+  L+=[f"{'、'.join(dates)} · 来源 {'、'.join(srcs)}\n\n","| 原文 | 翻译 | 音译 | 语言 |\n| --- | --- | --- | --- |\n"]
+  L+=[f"| {esc(e.get('text',''))} | {esc(trans_of(e))} | {esc(norm(e.get('roman','')))} | {esc(entry_name(e))} |\n" for e in recent]
  else: L+=["暂无新增记录。\n"]
  L+=["\n### ✨ 优化变化\n\n",
  f"质量评分 {summ.get('entries_scored','-')} 条（均分 {summ.get('avg_score','-')}）· 淘汰低质 {summ.get('pruned_low_quality',len(pruned))} 条 · 冲突择优 {summ.get('conflicts_resolved_high_freq',len(resolved))} 处 · 词表/单字表同字异读 {st['word_char_conflicts']} 处（方言口语读/粤语多音字，以词表为准，明细见 [data/meta/conflicts.json](data/meta/conflicts.json)）· 每日自动清理垃圾条目、规范化与去重（scripts/optimize_lexicon.py）\n"]

@@ -49,6 +49,16 @@ def optimize_index_html(index, check=False):
         s = re.sub(r"<!-- lexicon-page-auto:[^>]*-->", marker, s, count=1)
     else:
         s = s.replace("</head>", marker + "</head>", 1)
+    # 四列表格定版自愈：原文|翻译|音译|语言，每日工作流跑到这里自动保持，不回退旧三列
+    for old_h, new_h in [
+        ("<th>日期</th><th>语言</th><th>词</th><th>读音</th><th>来源</th>",
+         "<th>原文</th><th>翻译</th><th>音译</th><th>语言</th>"),
+        ("<th>词</th><th>读音</th><th>来源</th>",
+         "<th>原文</th><th>翻译</th><th>音译</th><th>语言</th>"),
+        ("<th>语言</th><th>词</th><th>读音</th><th>来源</th>",
+         "<th>原文</th><th>翻译</th><th>音译</th><th>语言</th>"),
+    ]:
+        s = s.replace(old_h, new_h)
     # 数据请求防缓存：每日更新后打开页面即是新统计，不吃旧缓存
     s = s.replace("const r=await fetch(u);", "const r=await fetch(u,{cache:'no-store'});")
     if not s.endswith("\n"): s += "\n"

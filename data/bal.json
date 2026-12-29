@@ -1,7 +1,7 @@
 {
  "lang": "bal",
  "name": "俾路支语",
- "count": 423,
+ "count": 424,
  "entries": [
   {
    "text": "نام",
@@ -2116,6 +2116,11 @@
   {
    "text": "مدگ",
    "roman": "madag",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ع",
+   "roman": "'",
    "source": "wiktionary-kaikki-cc-by-sa"
   }
  ]

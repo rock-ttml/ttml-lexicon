@@ -68,7 +68,8 @@ def junk_reason(text, roman_str):
         return "text无字母(纯标点/符号)"
     if DIGIT_SUFFIX.search(text) and LETTER.search(DIGIT_SUFFIX.sub("", text)):
         return "text带数字后缀伪词条"
-    if not roman_str or not LETTER.search(roman_str):
+    if not roman_str or (not LETTER.search(roman_str) and roman_str != "'"):
+        # ъ/ь/ע/ع 等字母音译就是 '(喉塞/软音符),合法不算垃圾
         return "roman无字母"
     return None
 
@@ -93,6 +94,11 @@ def optimize_file(path, check, report):
         else:
             roman = clean_roman(roman, text)
             roman_str = roman
+        for gf in ("gloss", "translation", "meaning"):
+            if gf in e:
+                gv = clean_text(e[gf])[:160]
+                if gv != e[gf]: e[gf] = gv; changed = True
+                if not gv: del e[gf]
         if text != e.get("text") or roman != e.get("roman"):
             changed = True
             report["normalized"] += 1

@@ -99,9 +99,17 @@ def fetch_lang(lang,limit,chunk):
         if not roman and re.fullmatch(r"[A-Za-zÀ-ÖØ-öø-ÿ'’-]+",word):
             roman=deaccent(word)  # 拉丁文字语言:去音符即转写
         roman=roman.replace("’","'").strip("-")
+        gloss=""
+        for se in e.get("senses") or []:
+            for g in se.get("glosses") or []:
+                g=str(g).strip()
+                if g: gloss=g[:120]; break
+            if gloss: break
         if not roman or not re.fullmatch(r"[a-z'-]+|[a-z]+[1-6]( [a-z]+[1-6])*",roman): continue
-        d["entries"].append({"text":word,"roman":roman,"source":"wiktionary-kaikki-cc-by-sa"})
-        seen.add(word); added+=1; added_entries.append({"text":word,"roman":roman,"source":"wiktionary-kaikki-cc-by-sa"})
+        entry={"text":word,"roman":roman,"source":"wiktionary-kaikki-cc-by-sa"}
+        if gloss: entry["gloss"]=gloss
+        d["entries"].append(entry)
+        seen.add(word); added+=1; added_entries.append(entry)
         if len(samples)<20: samples.append(f"{word} = {roman}")
     if added:
         d["count"]=len(d["entries"])
@@ -182,7 +190,7 @@ def main():
         rp=ROOT/"data"/"meta"/"recent.json"; rp.parent.mkdir(parents=True,exist_ok=True)
         old=json.loads(rp.read_text(encoding="utf-8")).get("entries",[]) if rp.exists() else []
         day=datetime.now(timezone(timedelta(hours=8))).strftime("%Y-%m-%d")
-        new=[{"date":day,"lang":r["lang"],"name":r["name"],"text":e["text"],"roman":e["roman"],"source":e["source"],"type":"新增"} for r in results for e in r.get("entries",[])]
+        new=[{"date":day,"lang":r["lang"],"name":r["name"],"text":e["text"],"roman":e["roman"],"gloss":e.get("gloss",""),"source":e["source"],"type":"新增"} for r in results for e in r.get("entries",[])]
         keys={(x["lang"],x["text"]) for x in new}
         merged=(new+[x for x in old if (x.get("lang"),x.get("text")) not in keys])[:500]
         rp.write_text(json.dumps({"updated":day,"entries":merged},ensure_ascii=False,indent=1)+"\n",encoding="utf-8")
