@@ -3,7 +3,7 @@
  "tool": "https://rock-ttml.github.io/ttml-editor/",
  "stats": {
   "word_langs": 44,
-  "word_entries": 43510,
+  "word_entries": 55070,
   "char_langs": 15,
   "char_entries": 69791,
   "contrib_files": 0,
@@ -44,18 +44,18 @@
   {
    "lang": "cjy",
    "name": "晋语",
-   "count": 109,
+   "count": 3000,
    "file": "data/cjy.json",
-   "sha256": "5a5048a7a606f29f",
-   "bytes": 8299
+   "sha256": "bd79ebe7e3beb86f",
+   "bytes": 448496
   },
   {
    "lang": "dongbei",
    "name": "东北话",
-   "count": 118,
+   "count": 3000,
    "file": "data/dongbei.json",
-   "sha256": "f10ab8f1307e8254",
-   "bytes": 9072
+   "sha256": "575e3dd471769433",
+   "bytes": 447323
   },
   {
    "lang": "el",
@@ -92,10 +92,10 @@
   {
    "lang": "gan",
    "name": "赣语",
-   "count": 109,
+   "count": 3000,
    "file": "data/gan.json",
-   "sha256": "0d10af6296acb4f4",
-   "bytes": 8315
+   "sha256": "c2f1a7f9e93a779e",
+   "bytes": 448901
   },
   {
    "lang": "gumiao",
@@ -108,10 +108,10 @@
   {
    "lang": "hak",
    "name": "客家话",
-   "count": 104,
+   "count": 3000,
    "file": "data/hak.json",
-   "sha256": "3d4a2873f7baf50b",
-   "bytes": 7973
+   "sha256": "2f32cf750610cb56",
+   "bytes": 448960
   },
   {
    "lang": "haw",

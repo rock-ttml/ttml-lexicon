@@ -2,7 +2,7 @@
 
 更新：2026-12-29 · [← 返回 README](README.md) · [最新抓包日志](logs/fetch/latest.md) · [Actions](https://github.com/rock-ttml/ttml-lexicon/actions/workflows/sync.yml)
 
-- 词表：38 种语言 · 43,510 条
+- 词表：38 种语言 · 55,070 条
 - 单字表：12 种语言 · 69,791 字
 - 覆盖：27/46 种注音语言，缺口 19 种（ar、fa、mr、bg、sr、mk、be、id、ms、tl、fr、de、pt、tr、pl、cs、da、fi、ro）
 - 词表/单字表冲突：829 处（以词表为准，逐步核对）
@@ -15,6 +15,10 @@
 | 泰语 | `th` | 3,085 | [data/th.json](data/th.json) |
 | 希腊语 | `el` | 3,060 | [data/el.json](data/el.json) |
 | 希伯来语 | `he` | 3,030 | [data/he.json](data/he.json) |
+| 晋语 | `cjy` | 3,000 | [data/cjy.json](data/cjy.json) |
+| 东北话 | `dongbei` | 3,000 | [data/dongbei.json](data/dongbei.json) |
+| 赣语 | `gan` | 3,000 | [data/gan.json](data/gan.json) |
+| 客家话 | `hak` | 3,000 | [data/hak.json](data/hak.json) |
 | 普通话 | `zh` | 3,000 | [data/zh.json](data/zh.json) |
 | 印地语 | `hi` | 2,876 | [data/hi.json](data/hi.json) |
 | 乌克兰语 | `uk` | 2,687 | [data/uk.json](data/uk.json) |
@@ -43,11 +47,7 @@
 | 因纽特语 | `iu` | 143 | [data/iu.json](data/iu.json) |
 | 苗语 | `hmn` | 142 | [data/hmn.json](data/hmn.json) |
 | 四川话 | `sichuan` | 139 | [data/sichuan.json](data/sichuan.json) |
-| 东北话 | `dongbei` | 118 | [data/dongbei.json](data/dongbei.json) |
 | 湘语 | `hsn` | 111 | [data/hsn.json](data/hsn.json) |
-| 晋语 | `cjy` | 109 | [data/cjy.json](data/cjy.json) |
-| 赣语 | `gan` | 109 | [data/gan.json](data/gan.json) |
-| 客家话 | `hak` | 104 | [data/hak.json](data/hak.json) |
 | 匈牙利语 | `hu` | 100 | [data/hu.json](data/hu.json) |
 
 已建表待积累：英语、西班牙语
