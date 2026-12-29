@@ -19,36 +19,35 @@ def load_meta(name):
  try: return json.loads((ROOT/"data"/"meta"/name).read_text(encoding="utf-8"))
  except Exception: return {}
 def readme_section(index,words,chars):
- st=index["stats"]; recent=load_meta("recent.json").get("entries",[])[:20]
+ st=index["stats"]; recent=load_meta("recent.json").get("entries",[])[:10]
  ch=load_meta("changes.json"); summ=ch.get("summary",{})
- pruned=ch.get("pruned",[])[:20]; resolved=ch.get("resolved",[])[:20]
- L=["<!-- lexicon-auto:start -->\n","## 词库一览（自动更新）\n\n",
- f"更新：{index['generated']} · 词表 {st['word_langs']} 种语言 {st['word_entries']} 条 · 单字表 {st['char_langs']} 种语言 {st['char_entries']} 字 · 覆盖 {st['covered_langs']}/{st['expected_langs']} 种注音语言 · [最新抓包日志](logs/fetch/latest.md) · [全部日志](logs/fetch/README.md) · [Actions](https://github.com/rock-ttml/ttml-lexicon/actions/workflows/sync.yml)\n\n",
+ pruned=ch.get("pruned",[])[:10]; resolved=ch.get("resolved",[])[:10]
+ L=["<!-- lexicon-auto:start -->\n","## 词库一览\n\n",
+ f"**{st['word_entries']}** 条词表 · **{st['char_entries']}** 字单字表 · 覆盖 **{st['covered_langs']}/{st['expected_langs']}** 种语言 · 更新 {index['generated']}\n\n",
  "### 🆕 最近新增\n\n"]
  if recent:
-  L+=["| 日期 | 语言 | 词 | 读音 | 来源 |\n| --- | --- | --- | --- | --- |\n"]
-  L+=[f"| {esc(e.get('date',''))} | {esc(e.get('name') or e.get('lang',''))} | {esc(e.get('text',''))} | {esc(norm(e.get('roman','')))} | {esc(e.get('source',''))} |\n" for e in recent]
+  dates=sorted({e.get("date","") for e in recent if e.get("date")})
+  srcs=sorted({e.get("source","") for e in recent if e.get("source")})
+  L+=[f"{'、'.join(dates)} · 来源 {'、'.join(srcs)}\n\n","| 词 | 读音 | 语言 |\n| --- | --- | --- |\n"]
+  L+=[f"| {esc(e.get('text',''))} | {esc(norm(e.get('roman','')))} | {esc(e.get('name') or e.get('lang',''))} |\n" for e in recent]
  else: L+=["暂无新增记录。\n"]
  L+=["\n### ✨ 优化变化\n\n",
- f"- 质量评分：{summ.get('entries_scored','-')} 条，均分 {summ.get('avg_score','-')}\n",
- f"- 淘汰低质：{summ.get('pruned_low_quality',len(pruned))} 条 · 冲突择优：{summ.get('conflicts_resolved_high_freq',len(resolved))} 处 · 词表/单字表冲突：{st['word_char_conflicts']} 处（以词表读音为准）\n"]
+ f"质量评分 {summ.get('entries_scored','-')} 条（均分 {summ.get('avg_score','-')}）· 淘汰低质 {summ.get('pruned_low_quality',len(pruned))} 条 · 冲突择优 {summ.get('conflicts_resolved_high_freq',len(resolved))} 处 · 词表/单字表冲突 {st['word_char_conflicts']} 处（以词表为准）\n"]
  for title,items in [("淘汰",pruned),("择优",resolved)]:
   if items:
-   L+=[f"\n{title}明细（最近 {len(items)} 条）：\n\n| 语言 | 词 | 保留/结果 | 淘汰/备选 |\n| --- | --- | --- | --- |\n"]
+   L+=[f"\n{title}：\n\n| 词 | 保留 | 淘汰 | 语言 |\n| --- | --- | --- | --- |\n"]
    for e in items:
     keep=e.get("keep") or e.get("kept") or e.get("roman") or e.get("winner") or ""
     drop=e.get("drop") or e.get("dropped") or e.get("removed") or e.get("loser") or ""
-    L+=[f"| {esc(e.get('name') or e.get('lang',''))} | {esc(e.get('text',''))} | {esc(norm(keep))} | {esc(norm(drop))} |\n"]
- if not pruned and not resolved: L+=["- 本次无淘汰/择优明细。\n"]
- # merged language counts
+    L+=[f"| {esc(e.get('text',''))} | {esc(norm(keep))} | {esc(norm(drop))} | {esc(e.get('name') or e.get('lang',''))} |\n"]
  cmap={x["lang"]:x for x in chars}; langs={}
  for x in words: langs[x["lang"]]={"name":x["name"],"word":x["count"],"char":cmap.get(x["lang"],{}).get("count",0),"file":x["file"]}
  for x in chars:
   if x["lang"] not in langs: langs[x["lang"]]={"name":x["name"],"word":0,"char":x["count"],"file":x["file"]}
- L+=["\n### 🌐 各语言条数\n\n| 语言 | 代码 | 词表 | 单字表 | 文件 |\n| --- | --- | ---: | ---: | --- |\n"]
- L+=[f"| {esc(v['name'])} | `{k}` | {v['word']} | {v['char']} | [{v['file']}]({v['file']}) |\n" for k,v in sorted(langs.items(),key=lambda kv:-(kv[1]["word"]+kv[1]["char"]))]
- if st["missing_langs"]: L+=[f"\n缺口语言（暂无种子，靠抓包/大模型补读/贡献积累）：{'、'.join(st['missing_langs'])}\n"]
- L+=["\n<!-- lexicon-auto:end -->\n"]
+ L+=[f"\n<details>\n<summary><b>🌐 各语言条数（{len(langs)} 种，点开看）</b></summary>\n\n","| 语言 | 词表 | 单字表 |\n| --- | ---: | ---: |\n"]
+ L+=[f"| [{esc(v['name'])}]({v['file']}) | {v['word']} | {v['char']} |\n" for k,v in sorted(langs.items(),key=lambda kv:-(kv[1]["word"]+kv[1]["char"]))]
+ if st["missing_langs"]: L+=[f"\n缺口语言：{'、'.join(st['missing_langs'])}（靠每日抓包、大模型补读与贡献积累）\n"]
+ L+=["\n</details>\n\n<!-- lexicon-auto:end -->\n"]
  return "".join(L)
 def update_readme(index,words,chars):
  p=ROOT/"README.md"; s=p.read_text(encoding="utf-8"); sec=readme_section(index,words,chars)
