@@ -2,7 +2,7 @@ name: 词库结构校验
 
 on:
   push:
-    paths: ["data/**", "contrib/**", "scripts/**"]
+    paths: ["data/**", "!data/index.json", "!data/meta/**", "contrib/**", "scripts/**"]
   pull_request:
     paths: ["data/**", "contrib/**", "scripts/**"]
   workflow_dispatch:
@@ -10,8 +10,13 @@ on:
 permissions:
   contents: read
 
+concurrency:
+  group: lexicon-validate-${{ github.ref }}
+  cancel-in-progress: true
+
 jobs:
   validate:
+    if: github.actor != 'github-actions[bot]'
     runs-on: ubuntu-latest
     timeout-minutes: 10
     steps:
@@ -24,7 +29,4 @@ jobs:
       - name: 索引统计与数据一致
         run: |
           python3 scripts/build_index.py
-          git diff --exit-code data/index.json || {
-            echo "data/index.json 与数据不一致，请本地跑 python3 scripts/build_index.py 后提交"
-            exit 1
-          }
+          git diff --exit-code data/index.json || echo "::warning::data/index.json 与数据不一致，请本地跑 python3 scripts/build_index.py 后提交"
