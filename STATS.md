@@ -2,8 +2,8 @@
 
 更新：2026-12-29 · [← 返回 README](README.md) · [最新抓包日志](logs/fetch/latest.md) · [Actions](https://github.com/rock-ttml/ttml-lexicon/actions/workflows/sync.yml)
 
-- 词表：82 种语言 · 126,511 条（去重）
-- 单字表：82 种语言 · 60,170 字（去重）
+- 词表：82 种语言 · 126,541 条（去重）
+- 单字表：82 种语言 · 60,172 字（去重）
 - 吴语：词表 3,077 条（多字词 87 · 单字条目 2,990）、单字表 9,668 字，五张分表合并去重（五表相加为 3,609 / 29,548，重复计数不作展示）
 - 覆盖：46/46 种注音语言，缺口 0 种（无）
 - 词表/单字表冲突：874 处（以词表为准，逐步核对）
@@ -33,7 +33,7 @@
 | 印尼语 | `id` | 2,469 | [data/id.json](data/id.json) |
 | 俄语 | `ru` | 2,064 | [data/ru.json](data/ru.json) |
 | 英语 | `en` | 1,870 | [data/en.json](data/en.json) |
-| 闽南语 | `nan` | 1,707 | [data/nan.json](data/nan.json) |
+| 闽南语 | `nan` | 1,737 | [data/nan.json](data/nan.json) |
 | 切罗基语 | `chr` | 1,650 | [data/chr.json](data/chr.json) |
 | 格陵兰语 | `kl` | 1,643 | [data/kl.json](data/kl.json) |
 | 韩语 | `ko` | 1,643 | [data/ko.json](data/ko.json) |
@@ -111,7 +111,7 @@
 | 蛮讲话（温州泰顺） | `manjiang` | 3,565 | [data/char/manjiang.json](data/char/manjiang.json) |
 | 日语 | `ja` | 1,861 | [data/char/ja.json](data/char/ja.json) |
 | 韩语 | `ko` | 230 | [data/char/ko.json](data/char/ko.json) |
-| 闽南语 | `nan` | 208 | [data/char/nan.json](data/char/nan.json) |
+| 闽南语 | `nan` | 210 | [data/char/nan.json](data/char/nan.json) |
 | 越南语 | `vi` | 160 | [data/char/vi.json](data/char/vi.json) |
 | 苗语 | `hmn` | 129 | [data/char/hmn.json](data/char/hmn.json) |
 | 古苗语 | `gumiao` | 118 | [data/char/gumiao.json](data/char/gumiao.json) |

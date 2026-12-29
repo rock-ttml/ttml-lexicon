@@ -1,7 +1,7 @@
 {
  "lang": "nan",
  "name": "闽南语",
- "count": 208,
+ "count": 210,
  "source": "词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）",
  "entries": [
   {
@@ -1250,6 +1250,18 @@
    "text": "麦",
    "roman": [
     "mài"
+   ]
+  },
+  {
+   "text": "爱",
+   "roman": [
+    "ài"
+   ]
+  },
+  {
+   "text": "的",
+   "roman": [
+    "ê"
    ]
   }
  ]
