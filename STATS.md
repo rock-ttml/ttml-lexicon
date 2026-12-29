@@ -2,7 +2,7 @@
 
 更新：2026-12-29 · [← 返回 README](README.md) · [最新抓包日志](logs/fetch/latest.md) · [Actions](https://github.com/rock-ttml/ttml-lexicon/actions/workflows/sync.yml)
 
-- 词表：58 种语言 · 111,583 条
+- 词表：63 种语言 · 119,083 条
 - 单字表：63 种语言 · 79,411 字
 - 覆盖：46/46 种注音语言，缺口 0 种（无）
 - 词表/单字表冲突：829 处（以词表为准，逐步核对）
@@ -53,7 +53,12 @@
 | 马来语 | `ms` | 1,500 | [data/ms.json](data/ms.json) |
 | 荷兰语 | `nl` | 1,500 | [data/nl.json](data/nl.json) |
 | 波兰语 | `pl` | 1,500 | [data/pl.json](data/pl.json) |
+| 葡萄牙语 | `pt` | 1,500 | [data/pt.json](data/pt.json) |
+| 罗马尼亚语 | `ro` | 1,500 | [data/ro.json](data/ro.json) |
+| 塞尔维亚语 | `sr` | 1,500 | [data/sr.json](data/sr.json) |
 | 瑞典语 | `sv` | 1,500 | [data/sv.json](data/sv.json) |
+| 他加禄语 | `tl` | 1,500 | [data/tl.json](data/tl.json) |
+| 土耳其语 | `tr` | 1,500 | [data/tr.json](data/tr.json) |
 | 毛利语 | `mi` | 1,438 | [data/mi.json](data/mi.json) |
 | 奥吉布瓦语 | `oj` | 1,406 | [data/oj.json](data/oj.json) |
 | 克丘亚语 | `qu` | 1,296 | [data/qu.json](data/qu.json) |

@@ -2,8 +2,8 @@
  "generated": "2026-12-29",
  "tool": "https://rock-ttml.github.io/ttml-editor/",
  "stats": {
-  "word_langs": 62,
-  "word_entries": 111583,
+  "word_langs": 67,
+  "word_entries": 119083,
   "char_langs": 67,
   "char_entries": 79411,
   "contrib_files": 0,
@@ -350,12 +350,28 @@
    "bytes": 137904
   },
   {
+   "lang": "pt",
+   "name": "葡萄牙语",
+   "count": 1500,
+   "file": "data/pt.json",
+   "sha256": "c63621a8a954b342",
+   "bytes": 139475
+  },
+  {
    "lang": "qu",
    "name": "克丘亚语",
    "count": 1296,
    "file": "data/qu.json",
    "sha256": "8d3a0a3b74f98d51",
    "bytes": 122975
+  },
+  {
+   "lang": "ro",
+   "name": "罗马尼亚语",
+   "count": 1500,
+   "file": "data/ro.json",
+   "sha256": "7db529902772a972",
+   "bytes": 140288
   },
   {
    "lang": "ru",
@@ -406,6 +422,14 @@
    "bytes": 37913
   },
   {
+   "lang": "sr",
+   "name": "塞尔维亚语",
+   "count": 1500,
+   "file": "data/sr.json",
+   "sha256": "5d7975aeb6668634",
+   "bytes": 138943
+  },
+  {
    "lang": "suzhou",
    "name": "苏州话（旧表，已并入吴语）",
    "count": 139,
@@ -438,12 +462,28 @@
    "bytes": 14237
   },
   {
+   "lang": "tl",
+   "name": "他加禄语",
+   "count": 1500,
+   "file": "data/tl.json",
+   "sha256": "db3762bc21ab489e",
+   "bytes": 137922
+  },
+  {
    "lang": "to",
    "name": "汤加语",
    "count": 251,
    "file": "data/to.json",
    "sha256": "2b554eed295124d4",
    "bytes": 23218
+  },
+  {
+   "lang": "tr",
+   "name": "土耳其语",
+   "count": 1500,
+   "file": "data/tr.json",
+   "sha256": "a545173b7dc194ab",
+   "bytes": 136660
   },
   {
    "lang": "ug",
