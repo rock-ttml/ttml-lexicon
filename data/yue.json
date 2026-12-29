@@ -1,17 +1,112 @@
 {
  "lang": "yue",
  "name": "粤语",
- "count": 56,
+ "count": 165,
  "entries": [
+  {
+   "text": "一世",
+   "roman": "jat1 sai3",
+   "source": "tool-yue-word"
+  },
+  {
+   "text": "一个",
+   "roman": "jat1 go3",
+   "source": "tool-yue-word"
+  },
+  {
+   "text": "一個",
+   "roman": "jat1 go3",
+   "source": "tool-yue-word"
+  },
   {
    "text": "一生",
    "roman": "jat1 sang1",
    "source": "seed"
   },
   {
+   "text": "一起",
+   "roman": "jat1 hei2",
+   "source": "tool-yue-word"
+  },
+  {
+   "text": "一齊",
+   "roman": "jat1 cai4",
+   "source": "tool-yue-word"
+  },
+  {
+   "text": "一齐",
+   "roman": "jat1 cai4",
+   "source": "tool-yue-word"
+  },
+  {
    "text": "世界",
    "roman": "sai3 gaai3",
    "source": "seed"
+  },
+  {
+   "text": "两个",
+   "roman": "loeng5 go3",
+   "source": "tool-yue-word"
+  },
+  {
+   "text": "中国",
+   "roman": "zung1 gwok3",
+   "source": "tool-yue-word"
+  },
+  {
+   "text": "中國",
+   "roman": "zung1 gwok3",
+   "source": "tool-yue-word"
+  },
+  {
+   "text": "乜嘢",
+   "roman": "mat1 je5",
+   "source": "tool-yue-word"
+  },
+  {
+   "text": "今日",
+   "roman": "gam1 jat6",
+   "source": "tool-yue-word"
+  },
+  {
+   "text": "今晚",
+   "roman": "gam1 maan5",
+   "source": "tool-yue-word"
+  },
+  {
+   "text": "伤心",
+   "roman": "soeng1 sam1",
+   "source": "tool-yue-word"
+  },
+  {
+   "text": "你哋",
+   "roman": "nei5 dei6",
+   "source": "tool-yue-word"
+  },
+  {
+   "text": "你好",
+   "roman": "nei5 hou2",
+   "source": "tool-yue-word"
+  },
+  {
+   "text": "佢哋",
+   "roman": "keoi5 dei6",
+   "source": "tool-yue-word"
+  },
+  {
+   "text": "依家",
+   "roman": "ji1 gaa1",
+   "source": "tool-yue-word"
+  },
+  {
+   "text": "係咪",
+   "roman": "hai6 mai6",
+   "source": "tool-yue-word"
+  },
+  {
+   "text": "做乜",
+   "roman": "zou6 mat1",
+   "source": "tool-yue-word"
   },
   {
    "text": "傷心",
@@ -22,6 +117,36 @@
    "text": "光明",
    "roman": "gwong1 ming4",
    "source": "seed"
+  },
+  {
+   "text": "兩個",
+   "roman": "loeng5 go3",
+   "source": "tool-yue-word"
+  },
+  {
+   "text": "冇事",
+   "roman": "mou5 si6",
+   "source": "tool-yue-word"
+  },
+  {
+   "text": "冇人",
+   "roman": "mou5 jan4",
+   "source": "tool-yue-word"
+  },
+  {
+   "text": "冇問題",
+   "roman": "mou5 man6 tai4",
+   "source": "tool-yue-word"
+  },
+  {
+   "text": "再見",
+   "roman": "zoi3 gin3",
+   "source": "tool-yue-word"
+  },
+  {
+   "text": "冬日",
+   "roman": "dung1 jat6",
+   "source": "tool-yue-word"
   },
   {
    "text": "分手",
@@ -39,9 +164,59 @@
    "source": "seed"
   },
   {
+   "text": "咩事",
+   "roman": "me1 si6",
+   "source": "tool-yue-word"
+  },
+  {
+   "text": "唔係",
+   "roman": "m4 hai6",
+   "source": "tool-yue-word"
+  },
+  {
+   "text": "唔好意思",
+   "roman": "m4 hou2 ji3 si1",
+   "source": "tool-yue-word"
+  },
+  {
    "text": "唔好走",
    "roman": "m4 hou2 zau2",
    "source": "seed"
+  },
+  {
+   "text": "唔知",
+   "roman": "m4 zi1",
+   "source": "tool-yue-word"
+  },
+  {
+   "text": "唔系",
+   "roman": "m4 hai6",
+   "source": "tool-yue-word"
+  },
+  {
+   "text": "唔該",
+   "roman": "m4 goi1",
+   "source": "tool-yue-word"
+  },
+  {
+   "text": "喜欢",
+   "roman": "hei2 fun1",
+   "source": "tool-yue-word"
+  },
+  {
+   "text": "喜歡",
+   "roman": "hei2 fun1",
+   "source": "tool-yue-word"
+  },
+  {
+   "text": "回來",
+   "roman": "wui4 loi4",
+   "source": "tool-yue-word"
+  },
+  {
+   "text": "回忆",
+   "roman": "wui4 jik1",
+   "source": "tool-yue-word"
   },
   {
    "text": "回憶",
@@ -49,9 +224,39 @@
    "source": "seed"
   },
   {
+   "text": "回来",
+   "roman": "wui4 loi4",
+   "source": "tool-yue-word"
+  },
+  {
+   "text": "夏日",
+   "roman": "haa6 jat6",
+   "source": "tool-yue-word"
+  },
+  {
+   "text": "多謝",
+   "roman": "do1 ze6",
+   "source": "tool-yue-word"
+  },
+  {
+   "text": "夜晚",
+   "roman": "je6 maan5",
+   "source": "tool-yue-word"
+  },
+  {
    "text": "夢想",
    "roman": "mung6 soeng2",
    "source": "seed"
+  },
+  {
+   "text": "大家",
+   "roman": "daai6 gaa1",
+   "source": "tool-yue-word"
+  },
+  {
+   "text": "大海",
+   "roman": "daai6 hoi2",
+   "source": "tool-yue-word"
   },
   {
    "text": "天空",
@@ -59,9 +264,24 @@
    "source": "seed"
   },
   {
+   "text": "太阳",
+   "roman": "taai3 joeng4",
+   "source": "tool-yue-word"
+  },
+  {
    "text": "太陽",
    "roman": "taai3 joeng4",
    "source": "seed"
+  },
+  {
+   "text": "好多",
+   "roman": "hou2 do1",
+   "source": "tool-yue-word"
+  },
+  {
+   "text": "好少",
+   "roman": "hou2 siu2",
+   "source": "tool-yue-word"
   },
   {
    "text": "孤單",
@@ -89,6 +309,41 @@
    "source": "seed"
   },
   {
+   "text": "幾多",
+   "roman": "gei2 do1",
+   "source": "tool-yue-word"
+  },
+  {
+   "text": "幾時",
+   "roman": "gei2 si4",
+   "source": "tool-yue-word"
+  },
+  {
+   "text": "广东",
+   "roman": "gwong2 dung1",
+   "source": "tool-yue-word"
+  },
+  {
+   "text": "广州",
+   "roman": "gwong2 zau1",
+   "source": "tool-yue-word"
+  },
+  {
+   "text": "廣州",
+   "roman": "gwong2 zau1",
+   "source": "tool-yue-word"
+  },
+  {
+   "text": "廣東",
+   "roman": "gwong2 dung1",
+   "source": "tool-yue-word"
+  },
+  {
+   "text": "开心",
+   "roman": "hoi1 sam1",
+   "source": "tool-yue-word"
+  },
+  {
    "text": "微笑",
    "roman": "mei4 siu3",
    "source": "seed"
@@ -99,14 +354,39 @@
    "source": "seed"
   },
   {
+   "text": "心痛",
+   "roman": "sam1 tung3",
+   "source": "tool-yue-word"
+  },
+  {
+   "text": "心碎",
+   "roman": "sam1 seoi3",
+   "source": "tool-yue-word"
+  },
+  {
    "text": "忘記",
    "roman": "mong4 gei3",
    "source": "seed"
   },
   {
+   "text": "忘记",
+   "roman": "mong4 gei3",
+   "source": "tool-yue-word"
+  },
+  {
+   "text": "快乐",
+   "roman": "faai3 lok6",
+   "source": "tool-yue-word"
+  },
+  {
    "text": "快樂",
    "roman": "faai3 lok6",
    "source": "seed"
+  },
+  {
+   "text": "快樂2",
+   "roman": "faai3 lok6",
+   "source": "tool-yue-word"
   },
   {
    "text": "思念",
@@ -119,9 +399,39 @@
    "source": "seed"
   },
   {
+   "text": "愛情",
+   "roman": "oi3 cing4",
+   "source": "tool-yue-word"
+  },
+  {
+   "text": "我哋",
+   "roman": "ngo5 dei6",
+   "source": "tool-yue-word"
+  },
+  {
+   "text": "我唔知",
+   "roman": "ngo5 m4 zi1",
+   "source": "tool-yue-word"
+  },
+  {
+   "text": "我愛你",
+   "roman": "ngo5 oi3 nei5",
+   "source": "tool-yue-word"
+  },
+  {
+   "text": "我爱你",
+   "roman": "ngo5 oi3 nei5",
+   "source": "tool-yue-word"
+  },
+  {
    "text": "承諾",
    "roman": "sing4 nok6",
    "source": "seed"
+  },
+  {
+   "text": "拜拜",
+   "roman": "baai1 baai3",
+   "source": "tool-yue-word"
   },
   {
    "text": "掛住",
@@ -139,14 +449,49 @@
    "source": "seed"
   },
   {
+   "text": "早晨",
+   "roman": "zou2 san4",
+   "source": "tool-yue-word"
+  },
+  {
+   "text": "明天",
+   "roman": "ming4 tin1",
+   "source": "tool-yue-word"
+  },
+  {
    "text": "星星",
    "roman": "sing1 sing1",
    "source": "seed"
   },
   {
+   "text": "春風",
+   "roman": "ceon1 fung1",
+   "source": "tool-yue-word"
+  },
+  {
+   "text": "昨日",
+   "roman": "zok6 jat6",
+   "source": "tool-yue-word"
+  },
+  {
+   "text": "晚安",
+   "roman": "maan5 on1",
+   "source": "tool-yue-word"
+  },
+  {
    "text": "月亮",
    "roman": "jyut6 loeng6",
    "source": "seed"
+  },
+  {
+   "text": "有事",
+   "roman": "jau5 si6",
+   "source": "tool-yue-word"
+  },
+  {
+   "text": "有人",
+   "roman": "jau5 jan4",
+   "source": "tool-yue-word"
   },
   {
    "text": "朋友",
@@ -159,6 +504,16 @@
    "source": "seed"
   },
   {
+   "text": "未来",
+   "roman": "mei6 loi4",
+   "source": "tool-yue-word"
+  },
+  {
+   "text": "梦想",
+   "roman": "mung6 soeng2",
+   "source": "tool-yue-word"
+  },
+  {
    "text": "歲月",
    "roman": "seoi3 jyut6",
    "source": "seed"
@@ -167,6 +522,11 @@
    "text": "永恆",
    "roman": "wing5 hang4",
    "source": "seed"
+  },
+  {
+   "text": "永远",
+   "roman": "wing5 jyun5",
+   "source": "tool-yue-word"
   },
   {
    "text": "永遠",
@@ -189,9 +549,29 @@
    "source": "seed"
   },
   {
+   "text": "澳門",
+   "roman": "ou3 mun4",
+   "source": "tool-yue-word"
+  },
+  {
+   "text": "澳门",
+   "roman": "ou3 mun4",
+   "source": "tool-yue-word"
+  },
+  {
+   "text": "爱情",
+   "roman": "oi3 cing4",
+   "source": "tool-yue-word"
+  },
+  {
    "text": "現實",
    "roman": "jin6 sat6",
    "source": "seed"
+  },
+  {
+   "text": "生日",
+   "roman": "saang1 jat6",
+   "source": "tool-yue-word"
   },
   {
    "text": "留低",
@@ -204,6 +584,31 @@
    "source": "seed"
   },
   {
+   "text": "相愛",
+   "roman": "soeng1 oi3",
+   "source": "tool-yue-word"
+  },
+  {
+   "text": "相爱",
+   "roman": "soeng1 oi3",
+   "source": "tool-yue-word"
+  },
+  {
+   "text": "真係",
+   "roman": "zan1 hai6",
+   "source": "tool-yue-word"
+  },
+  {
+   "text": "真系",
+   "roman": "zan1 hai6",
+   "source": "tool-yue-word"
+  },
+  {
+   "text": "眼泪",
+   "roman": "ngaan5 leoi6",
+   "source": "tool-yue-word"
+  },
+  {
    "text": "眼淚",
    "roman": "ngaan5 leoi6",
    "source": "seed"
@@ -214,9 +619,34 @@
    "source": "seed"
   },
   {
+   "text": "离开",
+   "roman": "lei4 hoi1",
+   "source": "tool-yue-word"
+  },
+  {
+   "text": "秋風",
+   "roman": "cau1 fung1",
+   "source": "tool-yue-word"
+  },
+  {
+   "text": "等你",
+   "roman": "dang2 nei5",
+   "source": "tool-yue-word"
+  },
+  {
    "text": "等待",
    "roman": "dang2 doi6",
    "source": "seed"
+  },
+  {
+   "text": "等我",
+   "roman": "dang2 ngo5",
+   "source": "tool-yue-word"
+  },
+  {
+   "text": "系咪",
+   "roman": "hai6 mai6",
+   "source": "tool-yue-word"
   },
   {
    "text": "絕望",
@@ -227,6 +657,21 @@
    "text": "緣分",
    "roman": "jyun4 fan6",
    "source": "seed"
+  },
+  {
+   "text": "而家",
+   "roman": "ji4 gaa1",
+   "source": "tool-yue-word"
+  },
+  {
+   "text": "聽日",
+   "roman": "ting1 jat6",
+   "source": "tool-yue-word"
+  },
+  {
+   "text": "聽晚",
+   "roman": "ting1 maan5",
+   "source": "tool-yue-word"
   },
   {
    "text": "自己",
@@ -244,9 +689,24 @@
    "source": "seed"
   },
   {
+   "text": "記得",
+   "roman": "gei3 dak1",
+   "source": "tool-yue-word"
+  },
+  {
    "text": "誓言",
    "roman": "sai6 jin4",
    "source": "seed"
+  },
+  {
+   "text": "记得",
+   "roman": "gei3 dak1",
+   "source": "tool-yue-word"
+  },
+  {
+   "text": "过去",
+   "roman": "gwo3 heoi3",
+   "source": "tool-yue-word"
   },
   {
    "text": "返嚟",
@@ -254,14 +714,64 @@
    "source": "seed"
   },
   {
+   "text": "過去",
+   "roman": "gwo3 heoi3",
+   "source": "tool-yue-word"
+  },
+  {
    "text": "遠方",
    "roman": "jyun5 fong1",
    "source": "seed"
   },
   {
+   "text": "邊個",
+   "roman": "bin1 go3",
+   "source": "tool-yue-word"
+  },
+  {
+   "text": "邊度",
+   "roman": "bin1 dou6",
+   "source": "tool-yue-word"
+  },
+  {
+   "text": "邊度2",
+   "roman": "bin1 dou6",
+   "source": "tool-yue-word"
+  },
+  {
+   "text": "長夜",
+   "roman": "coeng4 je6",
+   "source": "tool-yue-word"
+  },
+  {
+   "text": "長大",
+   "roman": "zoeng2 daai6",
+   "source": "tool-yue-word"
+  },
+  {
+   "text": "长夜",
+   "roman": "coeng4 je6",
+   "source": "tool-yue-word"
+  },
+  {
+   "text": "长大",
+   "roman": "zoeng2 daai6",
+   "source": "tool-yue-word"
+  },
+  {
+   "text": "開心",
+   "roman": "hoi1 sam1",
+   "source": "tool-yue-word"
+  },
+  {
    "text": "陪你",
    "roman": "pui4 nei5",
    "source": "seed"
+  },
+  {
+   "text": "陪我",
+   "roman": "pui4 ngo5",
+   "source": "tool-yue-word"
   },
   {
    "text": "離開",
@@ -274,14 +784,49 @@
    "source": "seed"
   },
   {
+   "text": "音乐",
+   "roman": "jam1 ngok6",
+   "source": "tool-yue-word"
+  },
+  {
+   "text": "音樂",
+   "roman": "jam1 ngok6",
+   "source": "tool-yue-word"
+  },
+  {
    "text": "風雨",
    "roman": "fung1 jyu5",
    "source": "seed"
   },
   {
+   "text": "风雨",
+   "roman": "fung1 jyu5",
+   "source": "tool-yue-word"
+  },
+  {
+   "text": "香港",
+   "roman": "hoeng1 gong2",
+   "source": "tool-yue-word"
+  },
+  {
    "text": "黑暗",
    "roman": "hak1 am3",
    "source": "seed"
+  },
+  {
+   "text": "點樣",
+   "roman": "dim2 joeng2",
+   "source": "tool-yue-word"
+  },
+  {
+   "text": "點算",
+   "roman": "dim2 syun3",
+   "source": "tool-yue-word"
+  },
+  {
+   "text": "點解",
+   "roman": "dim2 gaai2",
+   "source": "tool-yue-word"
   }
  ]
 }

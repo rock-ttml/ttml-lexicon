@@ -1,0 +1,3440 @@
+{
+ "lang": "yue",
+ "name": "粤语",
+ "count": 572,
+ "source": "工具内置粤拼单字表",
+ "entries": [
+  {
+   "text": "一",
+   "roman": [
+    "jat1"
+   ]
+  },
+  {
+   "text": "丑",
+   "roman": [
+    "cau2"
+   ]
+  },
+  {
+   "text": "世",
+   "roman": [
+    "sai3"
+   ]
+  },
+  {
+   "text": "东",
+   "roman": [
+    "dung1"
+   ]
+  },
+  {
+   "text": "两",
+   "roman": [
+    "loeng5"
+   ]
+  },
+  {
+   "text": "个",
+   "roman": [
+    "go3"
+   ]
+  },
+  {
+   "text": "中",
+   "roman": [
+    "zung1"
+   ]
+  },
+  {
+   "text": "丽",
+   "roman": [
+    "lai6"
+   ]
+  },
+  {
+   "text": "乐",
+   "roman": [
+    "ngok6"
+   ]
+  },
+  {
+   "text": "乜",
+   "roman": [
+    "mat1"
+   ]
+  },
+  {
+   "text": "书",
+   "roman": [
+    "syu1"
+   ]
+  },
+  {
+   "text": "乾",
+   "roman": [
+    "gon1"
+   ]
+  },
+  {
+   "text": "争",
+   "roman": [
+    "zang1"
+   ]
+  },
+  {
+   "text": "事",
+   "roman": [
+    "si6"
+   ]
+  },
+  {
+   "text": "亮",
+   "roman": [
+    "loeng6"
+   ]
+  },
+  {
+   "text": "人",
+   "roman": [
+    "jan4"
+   ]
+  },
+  {
+   "text": "今",
+   "roman": [
+    "gam1"
+   ]
+  },
+  {
+   "text": "仔",
+   "roman": [
+    "zai2"
+   ]
+  },
+  {
+   "text": "仔2",
+   "roman": [
+    "zai2"
+   ]
+  },
+  {
+   "text": "企",
+   "roman": [
+    "kei5"
+   ]
+  },
+  {
+   "text": "伤",
+   "roman": [
+    "soeng1"
+   ]
+  },
+  {
+   "text": "你",
+   "roman": [
+    "nei5"
+   ]
+  },
+  {
+   "text": "佢",
+   "roman": [
+    "keoi5"
+   ]
+  },
+  {
+   "text": "來",
+   "roman": [
+    "loi4"
+   ]
+  },
+  {
+   "text": "依",
+   "roman": [
+    "ji1"
+   ]
+  },
+  {
+   "text": "係",
+   "roman": [
+    "hai6"
+   ]
+  },
+  {
+   "text": "俊",
+   "roman": [
+    "zeon3"
+   ]
+  },
+  {
+   "text": "俏",
+   "roman": [
+    "ciu3"
+   ]
+  },
+  {
+   "text": "俾",
+   "roman": [
+    "bei2"
+   ]
+  },
+  {
+   "text": "個",
+   "roman": [
+    "go3"
+   ]
+  },
+  {
+   "text": "借",
+   "roman": [
+    "ze3"
+   ]
+  },
+  {
+   "text": "做",
+   "roman": [
+    "zou6"
+   ]
+  },
+  {
+   "text": "偷",
+   "roman": [
+    "tau1"
+   ]
+  },
+  {
+   "text": "傷",
+   "roman": [
+    "soeng1"
+   ]
+  },
+  {
+   "text": "傻",
+   "roman": [
+    "so4"
+   ]
+  },
+  {
+   "text": "光",
+   "roman": [
+    "gwong1"
+   ]
+  },
+  {
+   "text": "兔",
+   "roman": [
+    "tou3"
+   ]
+  },
+  {
+   "text": "兩",
+   "roman": [
+    "loeng5"
+   ]
+  },
+  {
+   "text": "公",
+   "roman": [
+    "gung1"
+   ]
+  },
+  {
+   "text": "冇",
+   "roman": [
+    "mou5"
+   ]
+  },
+  {
+   "text": "再",
+   "roman": [
+    "zoi3"
+   ]
+  },
+  {
+   "text": "冬",
+   "roman": [
+    "dung1"
+   ]
+  },
+  {
+   "text": "冷",
+   "roman": [
+    "laang5"
+   ]
+  },
+  {
+   "text": "凉",
+   "roman": [
+    "loeng4"
+   ]
+  },
+  {
+   "text": "几",
+   "roman": [
+    "gei2"
+   ]
+  },
+  {
+   "text": "凤",
+   "roman": [
+    "fung6"
+   ]
+  },
+  {
+   "text": "分",
+   "roman": [
+    "fan1"
+   ]
+  },
+  {
+   "text": "別",
+   "roman": [
+    "bit6"
+   ]
+  },
+  {
+   "text": "别",
+   "roman": [
+    "bit6"
+   ]
+  },
+  {
+   "text": "力",
+   "roman": [
+    "lik6"
+   ]
+  },
+  {
+   "text": "勇",
+   "roman": [
+    "jung5"
+   ]
+  },
+  {
+   "text": "勝",
+   "roman": [
+    "sing3"
+   ]
+  },
+  {
+   "text": "勤",
+   "roman": [
+    "kan4"
+   ]
+  },
+  {
+   "text": "区",
+   "roman": [
+    "keoi1"
+   ]
+  },
+  {
+   "text": "医",
+   "roman": [
+    "ji1"
+   ]
+  },
+  {
+   "text": "區",
+   "roman": [
+    "keoi1"
+   ]
+  },
+  {
+   "text": "单",
+   "roman": [
+    "daan1"
+   ]
+  },
+  {
+   "text": "卖",
+   "roman": [
+    "maai6"
+   ]
+  },
+  {
+   "text": "去",
+   "roman": [
+    "heoi3"
+   ]
+  },
+  {
+   "text": "友",
+   "roman": [
+    "jau5"
+   ]
+  },
+  {
+   "text": "发",
+   "roman": [
+    "faat3"
+   ]
+  },
+  {
+   "text": "口",
+   "roman": [
+    "hau2"
+   ]
+  },
+  {
+   "text": "叫",
+   "roman": [
+    "giu3"
+   ]
+  },
+  {
+   "text": "叻",
+   "roman": [
+    "lek1"
+   ]
+  },
+  {
+   "text": "合",
+   "roman": [
+    "hap6"
+   ]
+  },
+  {
+   "text": "听",
+   "roman": [
+    "ting1"
+   ]
+  },
+  {
+   "text": "呀",
+   "roman": [
+    "aa3"
+   ]
+  },
+  {
+   "text": "呃",
+   "roman": [
+    "ngaak1"
+   ]
+  },
+  {
+   "text": "呢",
+   "roman": [
+    "ni1"
+   ]
+  },
+  {
+   "text": "命",
+   "roman": [
+    "meng6"
+   ]
+  },
+  {
+   "text": "咁",
+   "roman": [
+    "gam3"
+   ]
+  },
+  {
+   "text": "咗",
+   "roman": [
+    "zo2"
+   ]
+  },
+  {
+   "text": "咩",
+   "roman": [
+    "me1"
+   ]
+  },
+  {
+   "text": "咪",
+   "roman": [
+    "mai6"
+   ]
+  },
+  {
+   "text": "咯",
+   "roman": [
+    "lo3"
+   ]
+  },
+  {
+   "text": "咸",
+   "roman": [
+    "haam4"
+   ]
+  },
+  {
+   "text": "哀",
+   "roman": [
+    "oi1"
+   ]
+  },
+  {
+   "text": "哇",
+   "roman": [
+    "waa1"
+   ]
+  },
+  {
+   "text": "哋",
+   "roman": [
+    "dei6"
+   ]
+  },
+  {
+   "text": "哎",
+   "roman": [
+    "aai1"
+   ]
+  },
+  {
+   "text": "哥",
+   "roman": [
+    "go1"
+   ]
+  },
+  {
+   "text": "哦",
+   "roman": [
+    "o4"
+   ]
+  },
+  {
+   "text": "哭",
+   "roman": [
+    "huk1"
+   ]
+  },
+  {
+   "text": "哼",
+   "roman": [
+    "hang1"
+   ]
+  },
+  {
+   "text": "唉",
+   "roman": [
+    "aai1"
+   ]
+  },
+  {
+   "text": "唔",
+   "roman": [
+    "m4"
+   ]
+  },
+  {
+   "text": "唱",
+   "roman": [
+    "coeng3"
+   ]
+  },
+  {
+   "text": "唷",
+   "roman": [
+    "jo1"
+   ]
+  },
+  {
+   "text": "啊",
+   "roman": [
+    "aa3"
+   ]
+  },
+  {
+   "text": "問",
+   "roman": [
+    "man6"
+   ]
+  },
+  {
+   "text": "啦",
+   "roman": [
+    "laa1"
+   ]
+  },
+  {
+   "text": "啩",
+   "roman": [
+    "gwaa3"
+   ]
+  },
+  {
+   "text": "啫",
+   "roman": [
+    "ze1"
+   ]
+  },
+  {
+   "text": "啱",
+   "roman": [
+    "ngaam1"
+   ]
+  },
+  {
+   "text": "啲",
+   "roman": [
+    "di1"
+   ]
+  },
+  {
+   "text": "啵",
+   "roman": [
+    "bo3"
+   ]
+  },
+  {
+   "text": "喂",
+   "roman": [
+    "wai2"
+   ]
+  },
+  {
+   "text": "喇",
+   "roman": [
+    "laa3"
+   ]
+  },
+  {
+   "text": "喊",
+   "roman": [
+    "haam3"
+   ]
+  },
+  {
+   "text": "喎",
+   "roman": [
+    "wo3"
+   ]
+  },
+  {
+   "text": "喔",
+   "roman": [
+    "o1"
+   ]
+  },
+  {
+   "text": "喜",
+   "roman": [
+    "hei2"
+   ]
+  },
+  {
+   "text": "喜2",
+   "roman": [
+    "hei2"
+   ]
+  },
+  {
+   "text": "單",
+   "roman": [
+    "daan1"
+   ]
+  },
+  {
+   "text": "喺",
+   "roman": [
+    "hai2"
+   ]
+  },
+  {
+   "text": "嗅",
+   "roman": [
+    "cau3"
+   ]
+  },
+  {
+   "text": "嗨",
+   "roman": [
+    "haai1"
+   ]
+  },
+  {
+   "text": "嗯",
+   "roman": [
+    "ng6"
+   ]
+  },
+  {
+   "text": "嗰",
+   "roman": [
+    "go2"
+   ]
+  },
+  {
+   "text": "嗱",
+   "roman": [
+    "naa4"
+   ]
+  },
+  {
+   "text": "嘅",
+   "roman": [
+    "ge3"
+   ]
+  },
+  {
+   "text": "嘢",
+   "roman": [
+    "je5"
+   ]
+  },
+  {
+   "text": "嘥",
+   "roman": [
+    "saai1"
+   ]
+  },
+  {
+   "text": "噉",
+   "roman": [
+    "gam2"
+   ]
+  },
+  {
+   "text": "噢",
+   "roman": [
+    "ou1"
+   ]
+  },
+  {
+   "text": "嚟",
+   "roman": [
+    "lai4"
+   ]
+  },
+  {
+   "text": "囉",
+   "roman": [
+    "lo3"
+   ]
+  },
+  {
+   "text": "回",
+   "roman": [
+    "wui4"
+   ]
+  },
+  {
+   "text": "囡",
+   "roman": [
+    "naam4"
+   ]
+  },
+  {
+   "text": "国",
+   "roman": [
+    "gwok3"
+   ]
+  },
+  {
+   "text": "國",
+   "roman": [
+    "gwok3"
+   ]
+  },
+  {
+   "text": "土",
+   "roman": [
+    "tou2"
+   ]
+  },
+  {
+   "text": "场",
+   "roman": [
+    "coeng4"
+   ]
+  },
+  {
+   "text": "坐",
+   "roman": [
+    "co5"
+   ]
+  },
+  {
+   "text": "城",
+   "roman": [
+    "sing4"
+   ]
+  },
+  {
+   "text": "場",
+   "roman": [
+    "coeng4"
+   ]
+  },
+  {
+   "text": "声",
+   "roman": [
+    "seng1"
+   ]
+  },
+  {
+   "text": "夏",
+   "roman": [
+    "haa6"
+   ]
+  },
+  {
+   "text": "多",
+   "roman": [
+    "do1"
+   ]
+  },
+  {
+   "text": "夜",
+   "roman": [
+    "je6"
+   ]
+  },
+  {
+   "text": "夢",
+   "roman": [
+    "mung6"
+   ]
+  },
+  {
+   "text": "夢2",
+   "roman": [
+    "mung6"
+   ]
+  },
+  {
+   "text": "大",
+   "roman": [
+    "daai6"
+   ]
+  },
+  {
+   "text": "天",
+   "roman": [
+    "tin1"
+   ]
+  },
+  {
+   "text": "太",
+   "roman": [
+    "taai3"
+   ]
+  },
+  {
+   "text": "夫",
+   "roman": [
+    "fu1"
+   ]
+  },
+  {
+   "text": "失",
+   "roman": [
+    "sat1"
+   ]
+  },
+  {
+   "text": "头",
+   "roman": [
+    "tau4"
+   ]
+  },
+  {
+   "text": "女",
+   "roman": [
+    "neoi5"
+   ]
+  },
+  {
+   "text": "好",
+   "roman": [
+    "hou2"
+   ]
+  },
+  {
+   "text": "妈",
+   "roman": [
+    "maa1"
+   ]
+  },
+  {
+   "text": "妹",
+   "roman": [
+    "mui6"
+   ]
+  },
+  {
+   "text": "妻",
+   "roman": [
+    "cai1"
+   ]
+  },
+  {
+   "text": "姐",
+   "roman": [
+    "ze2"
+   ]
+  },
+  {
+   "text": "娶",
+   "roman": [
+    "ceoi2"
+   ]
+  },
+  {
+   "text": "婆",
+   "roman": [
+    "po4"
+   ]
+  },
+  {
+   "text": "婚",
+   "roman": [
+    "fan1"
+   ]
+  },
+  {
+   "text": "媽",
+   "roman": [
+    "maa1"
+   ]
+  },
+  {
+   "text": "嫁",
+   "roman": [
+    "gaa3"
+   ]
+  },
+  {
+   "text": "嫲",
+   "roman": [
+    "maa4"
+   ]
+  },
+  {
+   "text": "字",
+   "roman": [
+    "zi6"
+   ]
+  },
+  {
+   "text": "孙",
+   "roman": [
+    "syun1"
+   ]
+  },
+  {
+   "text": "孤",
+   "roman": [
+    "gu1"
+   ]
+  },
+  {
+   "text": "学",
+   "roman": [
+    "hok6"
+   ]
+  },
+  {
+   "text": "孫",
+   "roman": [
+    "syun1"
+   ]
+  },
+  {
+   "text": "學",
+   "roman": [
+    "hok6"
+   ]
+  },
+  {
+   "text": "安",
+   "roman": [
+    "on1"
+   ]
+  },
+  {
+   "text": "家",
+   "roman": [
+    "gaa1"
+   ]
+  },
+  {
+   "text": "寂",
+   "roman": [
+    "zik6"
+   ]
+  },
+  {
+   "text": "寄",
+   "roman": [
+    "gei3"
+   ]
+  },
+  {
+   "text": "寞",
+   "roman": [
+    "mok6"
+   ]
+  },
+  {
+   "text": "小",
+   "roman": [
+    "siu2"
+   ]
+  },
+  {
+   "text": "少",
+   "roman": [
+    "siu2"
+   ]
+  },
+  {
+   "text": "屋",
+   "roman": [
+    "uk1"
+   ]
+  },
+  {
+   "text": "山",
+   "roman": [
+    "saan1"
+   ]
+  },
+  {
+   "text": "岛",
+   "roman": [
+    "dou2"
+   ]
+  },
+  {
+   "text": "島",
+   "roman": [
+    "dou2"
+   ]
+  },
+  {
+   "text": "州",
+   "roman": [
+    "zau1"
+   ]
+  },
+  {
+   "text": "己",
+   "roman": [
+    "gei2"
+   ]
+  },
+  {
+   "text": "市",
+   "roman": [
+    "si5"
+   ]
+  },
+  {
+   "text": "希",
+   "roman": [
+    "hei1"
+   ]
+  },
+  {
+   "text": "干",
+   "roman": [
+    "gon1"
+   ]
+  },
+  {
+   "text": "平",
+   "roman": [
+    "ping4"
+   ]
+  },
+  {
+   "text": "幸",
+   "roman": [
+    "hang6"
+   ]
+  },
+  {
+   "text": "幾",
+   "roman": [
+    "gei2"
+   ]
+  },
+  {
+   "text": "广",
+   "roman": [
+    "gwong2"
+   ]
+  },
+  {
+   "text": "店",
+   "roman": [
+    "dim3"
+   ]
+  },
+  {
+   "text": "度",
+   "roman": [
+    "dou6"
+   ]
+  },
+  {
+   "text": "廣",
+   "roman": [
+    "gwong2"
+   ]
+  },
+  {
+   "text": "开",
+   "roman": [
+    "hoi1"
+   ]
+  },
+  {
+   "text": "弟",
+   "roman": [
+    "dai6"
+   ]
+  },
+  {
+   "text": "弱",
+   "roman": [
+    "joek6"
+   ]
+  },
+  {
+   "text": "強",
+   "roman": [
+    "koeng4"
+   ]
+  },
+  {
+   "text": "强",
+   "roman": [
+    "koeng4"
+   ]
+  },
+  {
+   "text": "影",
+   "roman": [
+    "jing2"
+   ]
+  },
+  {
+   "text": "後生",
+   "roman": [
+    "hau6 saang1"
+   ]
+  },
+  {
+   "text": "得",
+   "roman": [
+    "dak1"
+   ]
+  },
+  {
+   "text": "心",
+   "roman": [
+    "sam1"
+   ]
+  },
+  {
+   "text": "忆",
+   "roman": [
+    "jik1"
+   ]
+  },
+  {
+   "text": "忘",
+   "roman": [
+    "mong4"
+   ]
+  },
+  {
+   "text": "忙",
+   "roman": [
+    "mong4"
+   ]
+  },
+  {
+   "text": "忧",
+   "roman": [
+    "jau1"
+   ]
+  },
+  {
+   "text": "快",
+   "roman": [
+    "faai3"
+   ]
+  },
+  {
+   "text": "怒",
+   "roman": [
+    "nou6"
+   ]
+  },
+  {
+   "text": "怕",
+   "roman": [
+    "paa3"
+   ]
+  },
+  {
+   "text": "思",
+   "roman": [
+    "si1"
+   ]
+  },
+  {
+   "text": "悲",
+   "roman": [
+    "bei1"
+   ]
+  },
+  {
+   "text": "悶",
+   "roman": [
+    "mun6"
+   ]
+  },
+  {
+   "text": "情",
+   "roman": [
+    "cing4"
+   ]
+  },
+  {
+   "text": "惊",
+   "roman": [
+    "geng1"
+   ]
+  },
+  {
+   "text": "想",
+   "roman": [
+    "soeng2"
+   ]
+  },
+  {
+   "text": "愁",
+   "roman": [
+    "sau4"
+   ]
+  },
+  {
+   "text": "意",
+   "roman": [
+    "ji3"
+   ]
+  },
+  {
+   "text": "愛",
+   "roman": [
+    "oi3"
+   ]
+  },
+  {
+   "text": "憂",
+   "roman": [
+    "jau1"
+   ]
+  },
+  {
+   "text": "憶",
+   "roman": [
+    "jik1"
+   ]
+  },
+  {
+   "text": "懒",
+   "roman": [
+    "laan5"
+   ]
+  },
+  {
+   "text": "懶",
+   "roman": [
+    "laan5"
+   ]
+  },
+  {
+   "text": "戏",
+   "roman": [
+    "hei3"
+   ]
+  },
+  {
+   "text": "我",
+   "roman": [
+    "ngo5"
+   ]
+  },
+  {
+   "text": "戲",
+   "roman": [
+    "hei3"
+   ]
+  },
+  {
+   "text": "房",
+   "roman": [
+    "fong4"
+   ]
+  },
+  {
+   "text": "手",
+   "roman": [
+    "sau2"
+   ]
+  },
+  {
+   "text": "抌",
+   "roman": [
+    "dam2"
+   ]
+  },
+  {
+   "text": "抢",
+   "roman": [
+    "coeng2"
+   ]
+  },
+  {
+   "text": "拎",
+   "roman": [
+    "ling1"
+   ]
+  },
+  {
+   "text": "拜",
+   "roman": [
+    "baai1"
+   ]
+  },
+  {
+   "text": "指",
+   "roman": [
+    "zi2"
+   ]
+  },
+  {
+   "text": "捉",
+   "roman": [
+    "zuk1"
+   ]
+  },
+  {
+   "text": "掂",
+   "roman": [
+    "dim6"
+   ]
+  },
+  {
+   "text": "揸",
+   "roman": [
+    "zaa1"
+   ]
+  },
+  {
+   "text": "搶",
+   "roman": [
+    "coeng2"
+   ]
+  },
+  {
+   "text": "摸",
+   "roman": [
+    "mok1"
+   ]
+  },
+  {
+   "text": "撳",
+   "roman": [
+    "gam6"
+   ]
+  },
+  {
+   "text": "攞",
+   "roman": [
+    "lo2"
+   ]
+  },
+  {
+   "text": "攰",
+   "roman": [
+    "gui6"
+   ]
+  },
+  {
+   "text": "攰2",
+   "roman": [
+    "gui6"
+   ]
+  },
+  {
+   "text": "收",
+   "roman": [
+    "sau1"
+   ]
+  },
+  {
+   "text": "放",
+   "roman": [
+    "fong3"
+   ]
+  },
+  {
+   "text": "敗",
+   "roman": [
+    "baai6"
+   ]
+  },
+  {
+   "text": "敢",
+   "roman": [
+    "gam2"
+   ]
+  },
+  {
+   "text": "散2",
+   "roman": [
+    "saan3"
+   ]
+  },
+  {
+   "text": "文",
+   "roman": [
+    "man4"
+   ]
+  },
+  {
+   "text": "斗",
+   "roman": [
+    "dau3"
+   ]
+  },
+  {
+   "text": "新",
+   "roman": [
+    "san1"
+   ]
+  },
+  {
+   "text": "日",
+   "roman": [
+    "jat6"
+   ]
+  },
+  {
+   "text": "旧",
+   "roman": [
+    "gau6"
+   ]
+  },
+  {
+   "text": "早",
+   "roman": [
+    "zou2"
+   ]
+  },
+  {
+   "text": "时",
+   "roman": [
+    "si4"
+   ]
+  },
+  {
+   "text": "明",
+   "roman": [
+    "ming4"
+   ]
+  },
+  {
+   "text": "明2",
+   "roman": [
+    "ming4"
+   ]
+  },
+  {
+   "text": "星",
+   "roman": [
+    "sing1"
+   ]
+  },
+  {
+   "text": "春",
+   "roman": [
+    "ceon1"
+   ]
+  },
+  {
+   "text": "昨",
+   "roman": [
+    "zok6"
+   ]
+  },
+  {
+   "text": "時",
+   "roman": [
+    "si4"
+   ]
+  },
+  {
+   "text": "晒",
+   "roman": [
+    "saai3"
+   ]
+  },
+  {
+   "text": "晚",
+   "roman": [
+    "maan5"
+   ]
+  },
+  {
+   "text": "晨",
+   "roman": [
+    "san4"
+   ]
+  },
+  {
+   "text": "暖",
+   "roman": [
+    "nyun5"
+   ]
+  },
+  {
+   "text": "暗",
+   "roman": [
+    "am3"
+   ]
+  },
+  {
+   "text": "曲",
+   "roman": [
+    "kuk1"
+   ]
+  },
+  {
+   "text": "書",
+   "roman": [
+    "syu1"
+   ]
+  },
+  {
+   "text": "月",
+   "roman": [
+    "jyut6"
+   ]
+  },
+  {
+   "text": "有",
+   "roman": [
+    "jau5"
+   ]
+  },
+  {
+   "text": "朋",
+   "roman": [
+    "pang4"
+   ]
+  },
+  {
+   "text": "望",
+   "roman": [
+    "mong6"
+   ]
+  },
+  {
+   "text": "望2",
+   "roman": [
+    "mong6"
+   ]
+  },
+  {
+   "text": "望3",
+   "roman": [
+    "mong6"
+   ]
+  },
+  {
+   "text": "木",
+   "roman": [
+    "muk6"
+   ]
+  },
+  {
+   "text": "未",
+   "roman": [
+    "mei6"
+   ]
+  },
+  {
+   "text": "机",
+   "roman": [
+    "gei1"
+   ]
+  },
+  {
+   "text": "村",
+   "roman": [
+    "cyun1"
+   ]
+  },
+  {
+   "text": "来",
+   "roman": [
+    "loi4"
+   ]
+  },
+  {
+   "text": "東",
+   "roman": [
+    "dung1"
+   ]
+  },
+  {
+   "text": "校",
+   "roman": [
+    "haau6"
+   ]
+  },
+  {
+   "text": "样",
+   "roman": [
+    "joeng2"
+   ]
+  },
+  {
+   "text": "桥",
+   "roman": [
+    "kiu4"
+   ]
+  },
+  {
+   "text": "梦",
+   "roman": [
+    "mung6"
+   ]
+  },
+  {
+   "text": "楼",
+   "roman": [
+    "lau4"
+   ]
+  },
+  {
+   "text": "樂",
+   "roman": [
+    "ngok6"
+   ]
+  },
+  {
+   "text": "樂2",
+   "roman": [
+    "lok6"
+   ]
+  },
+  {
+   "text": "樓",
+   "roman": [
+    "lau4"
+   ]
+  },
+  {
+   "text": "樣",
+   "roman": [
+    "joeng2"
+   ]
+  },
+  {
+   "text": "橋",
+   "roman": [
+    "kiu4"
+   ]
+  },
+  {
+   "text": "機",
+   "roman": [
+    "gei1"
+   ]
+  },
+  {
+   "text": "機2",
+   "roman": [
+    "gei1"
+   ]
+  },
+  {
+   "text": "欠",
+   "roman": [
+    "him3"
+   ]
+  },
+  {
+   "text": "欢",
+   "roman": [
+    "fun1"
+   ]
+  },
+  {
+   "text": "歌",
+   "roman": [
+    "go1"
+   ]
+  },
+  {
+   "text": "歡",
+   "roman": [
+    "fun1"
+   ]
+  },
+  {
+   "text": "歡2",
+   "roman": [
+    "fun1"
+   ]
+  },
+  {
+   "text": "死",
+   "roman": [
+    "sei2"
+   ]
+  },
+  {
+   "text": "母",
+   "roman": [
+    "mou5"
+   ]
+  },
+  {
+   "text": "气",
+   "roman": [
+    "hei3"
+   ]
+  },
+  {
+   "text": "氣",
+   "roman": [
+    "hei3"
+   ]
+  },
+  {
+   "text": "水",
+   "roman": [
+    "seoi2"
+   ]
+  },
+  {
+   "text": "永",
+   "roman": [
+    "wing5"
+   ]
+  },
+  {
+   "text": "汗",
+   "roman": [
+    "hon6"
+   ]
+  },
+  {
+   "text": "江",
+   "roman": [
+    "gong1"
+   ]
+  },
+  {
+   "text": "河",
+   "roman": [
+    "ho4"
+   ]
+  },
+  {
+   "text": "泪",
+   "roman": [
+    "leoi6"
+   ]
+  },
+  {
+   "text": "活",
+   "roman": [
+    "wut6"
+   ]
+  },
+  {
+   "text": "海",
+   "roman": [
+    "hoi2"
+   ]
+  },
+  {
+   "text": "涼",
+   "roman": [
+    "loeng4"
+   ]
+  },
+  {
+   "text": "淚",
+   "roman": [
+    "leoi6"
+   ]
+  },
+  {
+   "text": "淡",
+   "roman": [
+    "taam5"
+   ]
+  },
+  {
+   "text": "港",
+   "roman": [
+    "gong2"
+   ]
+  },
+  {
+   "text": "港2",
+   "roman": [
+    "gong2"
+   ]
+  },
+  {
+   "text": "渴",
+   "roman": [
+    "hot3"
+   ]
+  },
+  {
+   "text": "湖",
+   "roman": [
+    "wu4"
+   ]
+  },
+  {
+   "text": "湿",
+   "roman": [
+    "sap1"
+   ]
+  },
+  {
+   "text": "澳",
+   "roman": [
+    "ou3"
+   ]
+  },
+  {
+   "text": "濕",
+   "roman": [
+    "sap1"
+   ]
+  },
+  {
+   "text": "火",
+   "roman": [
+    "fo2"
+   ]
+  },
+  {
+   "text": "灰",
+   "roman": [
+    "fui1"
+   ]
+  },
+  {
+   "text": "点",
+   "roman": [
+    "dim2"
+   ]
+  },
+  {
+   "text": "烦",
+   "roman": [
+    "faan4"
+   ]
+  },
+  {
+   "text": "热",
+   "roman": [
+    "jit6"
+   ]
+  },
+  {
+   "text": "煩",
+   "roman": [
+    "faan4"
+   ]
+  },
+  {
+   "text": "熊",
+   "roman": [
+    "hung4"
+   ]
+  },
+  {
+   "text": "熱",
+   "roman": [
+    "jit6"
+   ]
+  },
+  {
+   "text": "爭",
+   "roman": [
+    "zang1"
+   ]
+  },
+  {
+   "text": "爱",
+   "roman": [
+    "oi3"
+   ]
+  },
+  {
+   "text": "父",
+   "roman": [
+    "fu6"
+   ]
+  },
+  {
+   "text": "爷",
+   "roman": [
+    "je4"
+   ]
+  },
+  {
+   "text": "爸",
+   "roman": [
+    "baa1"
+   ]
+  },
+  {
+   "text": "爺",
+   "roman": [
+    "je4"
+   ]
+  },
+  {
+   "text": "爽",
+   "roman": [
+    "song2"
+   ]
+  },
+  {
+   "text": "片",
+   "roman": [
+    "pin2"
+   ]
+  },
+  {
+   "text": "牙",
+   "roman": [
+    "ngaa4"
+   ]
+  },
+  {
+   "text": "牛",
+   "roman": [
+    "ngau4"
+   ]
+  },
+  {
+   "text": "狗",
+   "roman": [
+    "gau2"
+   ]
+  },
+  {
+   "text": "独",
+   "roman": [
+    "duk6"
+   ]
+  },
+  {
+   "text": "狼",
+   "roman": [
+    "long4"
+   ]
+  },
+  {
+   "text": "猪",
+   "roman": [
+    "zyu1"
+   ]
+  },
+  {
+   "text": "猫",
+   "roman": [
+    "maau1"
+   ]
+  },
+  {
+   "text": "猴",
+   "roman": [
+    "hau4"
+   ]
+  },
+  {
+   "text": "獨",
+   "roman": [
+    "duk6"
+   ]
+  },
+  {
+   "text": "甜",
+   "roman": [
+    "tim4"
+   ]
+  },
+  {
+   "text": "生",
+   "roman": [
+    "saang1"
+   ]
+  },
+  {
+   "text": "电",
+   "roman": [
+    "din6"
+   ]
+  },
+  {
+   "text": "男",
+   "roman": [
+    "naam4"
+   ]
+  },
+  {
+   "text": "画",
+   "roman": [
+    "waa2"
+   ]
+  },
+  {
+   "text": "畀",
+   "roman": [
+    "bei2"
+   ]
+  },
+  {
+   "text": "畀2",
+   "roman": [
+    "bei2"
+   ]
+  },
+  {
+   "text": "界",
+   "roman": [
+    "gaai3"
+   ]
+  },
+  {
+   "text": "畫",
+   "roman": [
+    "waa2"
+   ]
+  },
+  {
+   "text": "病",
+   "roman": [
+    "beng6"
+   ]
+  },
+  {
+   "text": "痛",
+   "roman": [
+    "tung3"
+   ]
+  },
+  {
+   "text": "白",
+   "roman": [
+    "baak6"
+   ]
+  },
+  {
+   "text": "皮",
+   "roman": [
+    "pei4"
+   ]
+  },
+  {
+   "text": "相",
+   "roman": [
+    "soeng1"
+   ]
+  },
+  {
+   "text": "相2",
+   "roman": [
+    "soeng3"
+   ]
+  },
+  {
+   "text": "看",
+   "roman": [
+    "hon3"
+   ]
+  },
+  {
+   "text": "真",
+   "roman": [
+    "zan1"
+   ]
+  },
+  {
+   "text": "眼",
+   "roman": [
+    "ngaan5"
+   ]
+  },
+  {
+   "text": "睇",
+   "roman": [
+    "tai2"
+   ]
+  },
+  {
+   "text": "睇2",
+   "roman": [
+    "tai2"
+   ]
+  },
+  {
+   "text": "瞓",
+   "roman": [
+    "fan3"
+   ]
+  },
+  {
+   "text": "瞓2",
+   "roman": [
+    "fan3"
+   ]
+  },
+  {
+   "text": "瞧",
+   "roman": [
+    "ciu4"
+   ]
+  },
+  {
+   "text": "知",
+   "roman": [
+    "zi1"
+   ]
+  },
+  {
+   "text": "碎",
+   "roman": [
+    "seoi3"
+   ]
+  },
+  {
+   "text": "票",
+   "roman": [
+    "piu3"
+   ]
+  },
+  {
+   "text": "福",
+   "roman": [
+    "fuk1"
+   ]
+  },
+  {
+   "text": "离",
+   "roman": [
+    "lei4"
+   ]
+  },
+  {
+   "text": "秋",
+   "roman": [
+    "cau1"
+   ]
+  },
+  {
+   "text": "空",
+   "roman": [
+    "hung1"
+   ]
+  },
+  {
+   "text": "站",
+   "roman": [
+    "zaam6"
+   ]
+  },
+  {
+   "text": "章",
+   "roman": [
+    "zoeng1"
+   ]
+  },
+  {
+   "text": "笑",
+   "roman": [
+    "siu3"
+   ]
+  },
+  {
+   "text": "笨",
+   "roman": [
+    "ban6"
+   ]
+  },
+  {
+   "text": "等",
+   "roman": [
+    "dang2"
+   ]
+  },
+  {
+   "text": "算",
+   "roman": [
+    "syun3"
+   ]
+  },
+  {
+   "text": "粉",
+   "roman": [
+    "fan2"
+   ]
+  },
+  {
+   "text": "系",
+   "roman": [
+    "hai6"
+   ]
+  },
+  {
+   "text": "紅",
+   "roman": [
+    "hung4"
+   ]
+  },
+  {
+   "text": "紫",
+   "roman": [
+    "zi2"
+   ]
+  },
+  {
+   "text": "累",
+   "roman": [
+    "leoi6"
+   ]
+  },
+  {
+   "text": "綠",
+   "roman": [
+    "luk6"
+   ]
+  },
+  {
+   "text": "红",
+   "roman": [
+    "hung4"
+   ]
+  },
+  {
+   "text": "绿",
+   "roman": [
+    "luk6"
+   ]
+  },
+  {
+   "text": "羊",
+   "roman": [
+    "joeng4"
+   ]
+  },
+  {
+   "text": "美",
+   "roman": [
+    "mei5"
+   ]
+  },
+  {
+   "text": "老",
+   "roman": [
+    "lou5"
+   ]
+  },
+  {
+   "text": "而",
+   "roman": [
+    "ji4"
+   ]
+  },
+  {
+   "text": "耳",
+   "roman": [
+    "ji5"
+   ]
+  },
+  {
+   "text": "聚",
+   "roman": [
+    "zeoi6"
+   ]
+  },
+  {
+   "text": "聞",
+   "roman": [
+    "man4"
+   ]
+  },
+  {
+   "text": "聪",
+   "roman": [
+    "cung1"
+   ]
+  },
+  {
+   "text": "聰",
+   "roman": [
+    "cung1"
+   ]
+  },
+  {
+   "text": "聲",
+   "roman": [
+    "seng1"
+   ]
+  },
+  {
+   "text": "聽",
+   "roman": [
+    "ting1"
+   ]
+  },
+  {
+   "text": "聽2",
+   "roman": [
+    "teng1"
+   ]
+  },
+  {
+   "text": "聽3",
+   "roman": [
+    "teng1"
+   ]
+  },
+  {
+   "text": "肉",
+   "roman": [
+    "juk6"
+   ]
+  },
+  {
+   "text": "肩",
+   "roman": [
+    "gin1"
+   ]
+  },
+  {
+   "text": "背",
+   "roman": [
+    "bui3"
+   ]
+  },
+  {
+   "text": "胜",
+   "roman": [
+    "sing3"
+   ]
+  },
+  {
+   "text": "胸",
+   "roman": [
+    "hung1"
+   ]
+  },
+  {
+   "text": "脑",
+   "roman": [
+    "nou5"
+   ]
+  },
+  {
+   "text": "脚",
+   "roman": [
+    "goek3"
+   ]
+  },
+  {
+   "text": "腦",
+   "roman": [
+    "nou5"
+   ]
+  },
+  {
+   "text": "腰",
+   "roman": [
+    "jiu1"
+   ]
+  },
+  {
+   "text": "腳",
+   "roman": [
+    "goek3"
+   ]
+  },
+  {
+   "text": "膝",
+   "roman": [
+    "sat1"
+   ]
+  },
+  {
+   "text": "自",
+   "roman": [
+    "zi6"
+   ]
+  },
+  {
+   "text": "臭",
+   "roman": [
+    "cau3"
+   ]
+  },
+  {
+   "text": "舊",
+   "roman": [
+    "gau6"
+   ]
+  },
+  {
+   "text": "舌",
+   "roman": [
+    "sit6"
+   ]
+  },
+  {
+   "text": "舖",
+   "roman": [
+    "pou3"
+   ]
+  },
+  {
+   "text": "船",
+   "roman": [
+    "syun4"
+   ]
+  },
+  {
+   "text": "苦",
+   "roman": [
+    "fu2"
+   ]
+  },
+  {
+   "text": "药",
+   "roman": [
+    "joek6"
+   ]
+  },
+  {
+   "text": "落2",
+   "roman": [
+    "lok6"
+   ]
+  },
+  {
+   "text": "蓝",
+   "roman": [
+    "laam4"
+   ]
+  },
+  {
+   "text": "藍",
+   "roman": [
+    "laam4"
+   ]
+  },
+  {
+   "text": "藥",
+   "roman": [
+    "joek6"
+   ]
+  },
+  {
+   "text": "虎",
+   "roman": [
+    "fu2"
+   ]
+  },
+  {
+   "text": "虫",
+   "roman": [
+    "cung4"
+   ]
+  },
+  {
+   "text": "虾",
+   "roman": [
+    "haa1"
+   ]
+  },
+  {
+   "text": "蛇",
+   "roman": [
+    "se4"
+   ]
+  },
+  {
+   "text": "蜂",
+   "roman": [
+    "fung1"
+   ]
+  },
+  {
+   "text": "蝦",
+   "roman": [
+    "haa1"
+   ]
+  },
+  {
+   "text": "蝶",
+   "roman": [
+    "dip6"
+   ]
+  },
+  {
+   "text": "蟲",
+   "roman": [
+    "cung4"
+   ]
+  },
+  {
+   "text": "蟹",
+   "roman": [
+    "haai5"
+   ]
+  },
+  {
+   "text": "蠢",
+   "roman": [
+    "ceon2"
+   ]
+  },
+  {
+   "text": "血",
+   "roman": [
+    "hyut3"
+   ]
+  },
+  {
+   "text": "行",
+   "roman": [
+    "haang4"
+   ]
+  },
+  {
+   "text": "街",
+   "roman": [
+    "gaai1"
+   ]
+  },
+  {
+   "text": "見",
+   "roman": [
+    "gin3"
+   ]
+  },
+  {
+   "text": "見2",
+   "roman": [
+    "gin3"
+   ]
+  },
+  {
+   "text": "視",
+   "roman": [
+    "si6"
+   ]
+  },
+  {
+   "text": "见",
+   "roman": [
+    "gin3"
+   ]
+  },
+  {
+   "text": "视",
+   "roman": [
+    "si6"
+   ]
+  },
+  {
+   "text": "解",
+   "roman": [
+    "gaai2"
+   ]
+  },
+  {
+   "text": "記",
+   "roman": [
+    "gei3"
+   ]
+  },
+  {
+   "text": "詞",
+   "roman": [
+    "ci4"
+   ]
+  },
+  {
+   "text": "詩",
+   "roman": [
+    "si1"
+   ]
+  },
+  {
+   "text": "話",
+   "roman": [
+    "waa6"
+   ]
+  },
+  {
+   "text": "該",
+   "roman": [
+    "goi1"
+   ]
+  },
+  {
+   "text": "說",
+   "roman": [
+    "syut3"
+   ]
+  },
+  {
+   "text": "諗",
+   "roman": [
+    "nam2"
+   ]
+  },
+  {
+   "text": "講",
+   "roman": [
+    "gong2"
+   ]
+  },
+  {
+   "text": "謝",
+   "roman": [
+    "ze6"
+   ]
+  },
+  {
+   "text": "记",
+   "roman": [
+    "gei3"
+   ]
+  },
+  {
+   "text": "讲",
+   "roman": [
+    "gong2"
+   ]
+  },
+  {
+   "text": "词",
+   "roman": [
+    "ci4"
+   ]
+  },
+  {
+   "text": "诗",
+   "roman": [
+    "si1"
+   ]
+  },
+  {
+   "text": "话",
+   "roman": [
+    "waa6"
+   ]
+  },
+  {
+   "text": "该",
+   "roman": [
+    "goi1"
+   ]
+  },
+  {
+   "text": "说",
+   "roman": [
+    "syut3"
+   ]
+  },
+  {
+   "text": "谢",
+   "roman": [
+    "ze6"
+   ]
+  },
+  {
+   "text": "豬",
+   "roman": [
+    "zyu1"
+   ]
+  },
+  {
+   "text": "豹",
+   "roman": [
+    "paau3"
+   ]
+  },
+  {
+   "text": "貓",
+   "roman": [
+    "maau1"
+   ]
+  },
+  {
+   "text": "貴",
+   "roman": [
+    "gwai3"
+   ]
+  },
+  {
+   "text": "買",
+   "roman": [
+    "maai5"
+   ]
+  },
+  {
+   "text": "買2",
+   "roman": [
+    "maai5"
+   ]
+  },
+  {
+   "text": "賣",
+   "roman": [
+    "maai6"
+   ]
+  },
+  {
+   "text": "賣2",
+   "roman": [
+    "maai6"
+   ]
+  },
+  {
+   "text": "賺",
+   "roman": [
+    "zaan6"
+   ]
+  },
+  {
+   "text": "贏",
+   "roman": [
+    "jeng4"
+   ]
+  },
+  {
+   "text": "败",
+   "roman": [
+    "baai6"
+   ]
+  },
+  {
+   "text": "贵",
+   "roman": [
+    "gwai3"
+   ]
+  },
+  {
+   "text": "赚",
+   "roman": [
+    "zaan6"
+   ]
+  },
+  {
+   "text": "赢",
+   "roman": [
+    "jeng4"
+   ]
+  },
+  {
+   "text": "走",
+   "roman": [
+    "zau2"
+   ]
+  },
+  {
+   "text": "起",
+   "roman": [
+    "hei2"
+   ]
+  },
+  {
+   "text": "路",
+   "roman": [
+    "lou6"
+   ]
+  },
+  {
+   "text": "身",
+   "roman": [
+    "san1"
+   ]
+  },
+  {
+   "text": "車",
+   "roman": [
+    "ce1"
+   ]
+  },
+  {
+   "text": "輸",
+   "roman": [
+    "syu1"
+   ]
+  },
+  {
+   "text": "车",
+   "roman": [
+    "ce1"
+   ]
+  },
+  {
+   "text": "输",
+   "roman": [
+    "syu1"
+   ]
+  },
+  {
+   "text": "辣",
+   "roman": [
+    "laat6"
+   ]
+  },
+  {
+   "text": "边",
+   "roman": [
+    "bin1"
+   ]
+  },
+  {
+   "text": "过",
+   "roman": [
+    "gwo3"
+   ]
+  },
+  {
+   "text": "运",
+   "roman": [
+    "wan6"
+   ]
+  },
+  {
+   "text": "返",
+   "roman": [
+    "faan1"
+   ]
+  },
+  {
+   "text": "还",
+   "roman": [
+    "waan4"
+   ]
+  },
+  {
+   "text": "远",
+   "roman": [
+    "jyun5"
+   ]
+  },
+  {
+   "text": "迷",
+   "roman": [
+    "mai4"
+   ]
+  },
+  {
+   "text": "送",
+   "roman": [
+    "sung3"
+   ]
+  },
+  {
+   "text": "逢",
+   "roman": [
+    "fung4"
+   ]
+  },
+  {
+   "text": "遇",
+   "roman": [
+    "jyu6"
+   ]
+  },
+  {
+   "text": "運",
+   "roman": [
+    "wan6"
+   ]
+  },
+  {
+   "text": "過",
+   "roman": [
+    "gwo3"
+   ]
+  },
+  {
+   "text": "遠",
+   "roman": [
+    "jyun5"
+   ]
+  },
+  {
+   "text": "還",
+   "roman": [
+    "waan4"
+   ]
+  },
+  {
+   "text": "邊",
+   "roman": [
+    "bin1"
+   ]
+  },
+  {
+   "text": "酸",
+   "roman": [
+    "syun1"
+   ]
+  },
+  {
+   "text": "醉",
+   "roman": [
+    "zeoi3"
+   ]
+  },
+  {
+   "text": "醒",
+   "roman": [
+    "sing2"
+   ]
+  },
+  {
+   "text": "醒2",
+   "roman": [
+    "sing2"
+   ]
+  },
+  {
+   "text": "醜",
+   "roman": [
+    "cau2"
+   ]
+  },
+  {
+   "text": "醫",
+   "roman": [
+    "ji1"
+   ]
+  },
+  {
+   "text": "金",
+   "roman": [
+    "gam1"
+   ]
+  },
+  {
+   "text": "銀",
+   "roman": [
+    "ngan4"
+   ]
+  },
+  {
+   "text": "銅",
+   "roman": [
+    "tung4"
+   ]
+  },
+  {
+   "text": "錢",
+   "roman": [
+    "cin4"
+   ]
+  },
+  {
+   "text": "鎮",
+   "roman": [
+    "zan3"
+   ]
+  },
+  {
+   "text": "鐵",
+   "roman": [
+    "tit3"
+   ]
+  },
+  {
+   "text": "钱",
+   "roman": [
+    "cin4"
+   ]
+  },
+  {
+   "text": "铁",
+   "roman": [
+    "tit3"
+   ]
+  },
+  {
+   "text": "铜",
+   "roman": [
+    "tung4"
+   ]
+  },
+  {
+   "text": "银",
+   "roman": [
+    "ngan4"
+   ]
+  },
+  {
+   "text": "铺",
+   "roman": [
+    "pou3"
+   ]
+  },
+  {
+   "text": "镇",
+   "roman": [
+    "zan3"
+   ]
+  },
+  {
+   "text": "長",
+   "roman": [
+    "coeng4"
+   ]
+  },
+  {
+   "text": "长",
+   "roman": [
+    "coeng4"
+   ]
+  },
+  {
+   "text": "門",
+   "roman": [
+    "mun4"
+   ]
+  },
+  {
+   "text": "開",
+   "roman": [
+    "hoi1"
+   ]
+  },
+  {
+   "text": "閒",
+   "roman": [
+    "haan4"
+   ]
+  },
+  {
+   "text": "门",
+   "roman": [
+    "mun4"
+   ]
+  },
+  {
+   "text": "问",
+   "roman": [
+    "man6"
+   ]
+  },
+  {
+   "text": "闲",
+   "roman": [
+    "haan4"
+   ]
+  },
+  {
+   "text": "闷",
+   "roman": [
+    "mun6"
+   ]
+  },
+  {
+   "text": "闻",
+   "roman": [
+    "man4"
+   ]
+  },
+  {
+   "text": "阳",
+   "roman": [
+    "joeng4"
+   ]
+  },
+  {
+   "text": "院",
+   "roman": [
+    "jyun2"
+   ]
+  },
+  {
+   "text": "陪",
+   "roman": [
+    "pui4"
+   ]
+  },
+  {
+   "text": "陽",
+   "roman": [
+    "joeng4"
+   ]
+  },
+  {
+   "text": "雞",
+   "roman": [
+    "gai1"
+   ]
+  },
+  {
+   "text": "離",
+   "roman": [
+    "lei4"
+   ]
+  },
+  {
+   "text": "離2",
+   "roman": [
+    "lei4"
+   ]
+  },
+  {
+   "text": "雨",
+   "roman": [
+    "jyu5"
+   ]
+  },
+  {
+   "text": "電",
+   "roman": [
+    "din6"
+   ]
+  },
+  {
+   "text": "靚",
+   "roman": [
+    "leng3"
+   ]
+  },
+  {
+   "text": "靚2",
+   "roman": [
+    "leng3"
+   ]
+  },
+  {
+   "text": "靚仔",
+   "roman": [
+    "leng3 zai2"
+   ]
+  },
+  {
+   "text": "靚女",
+   "roman": [
+    "leng3 neoi5"
+   ]
+  },
+  {
+   "text": "面",
+   "roman": [
+    "min6"
+   ]
+  },
+  {
+   "text": "音",
+   "roman": [
+    "jam1"
+   ]
+  },
+  {
+   "text": "頭",
+   "roman": [
+    "tau4"
+   ]
+  },
+  {
+   "text": "頸",
+   "roman": [
+    "geng2"
+   ]
+  },
+  {
+   "text": "題",
+   "roman": [
+    "tai4"
+   ]
+  },
+  {
+   "text": "颈",
+   "roman": [
+    "geng2"
+   ]
+  },
+  {
+   "text": "题",
+   "roman": [
+    "tai4"
+   ]
+  },
+  {
+   "text": "風",
+   "roman": [
+    "fung1"
+   ]
+  },
+  {
+   "text": "风",
+   "roman": [
+    "fung1"
+   ]
+  },
+  {
+   "text": "飛",
+   "roman": [
+    "fei1"
+   ]
+  },
+  {
+   "text": "飞",
+   "roman": [
+    "fei1"
+   ]
+  },
+  {
+   "text": "食",
+   "roman": [
+    "sik6"
+   ]
+  },
+  {
+   "text": "飲",
+   "roman": [
+    "jam2"
+   ]
+  },
+  {
+   "text": "飽",
+   "roman": [
+    "baau2"
+   ]
+  },
+  {
+   "text": "餓",
+   "roman": [
+    "ngo6"
+   ]
+  },
+  {
+   "text": "饮",
+   "roman": [
+    "jam2"
+   ]
+  },
+  {
+   "text": "饱",
+   "roman": [
+    "baau2"
+   ]
+  },
+  {
+   "text": "饿",
+   "roman": [
+    "ngo6"
+   ]
+  },
+  {
+   "text": "香",
+   "roman": [
+    "hoeng1"
+   ]
+  },
+  {
+   "text": "香2",
+   "roman": [
+    "hoeng1"
+   ]
+  },
+  {
+   "text": "馬",
+   "roman": [
+    "maa5"
+   ]
+  },
+  {
+   "text": "騙",
+   "roman": [
+    "pin3"
+   ]
+  },
+  {
+   "text": "驚",
+   "roman": [
+    "geng1"
+   ]
+  },
+  {
+   "text": "马",
+   "roman": [
+    "maa5"
+   ]
+  },
+  {
+   "text": "骗",
+   "roman": [
+    "pin3"
+   ]
+  },
+  {
+   "text": "骨",
+   "roman": [
+    "gwat1"
+   ]
+  },
+  {
+   "text": "髮",
+   "roman": [
+    "faat3"
+   ]
+  },
+  {
+   "text": "鬥",
+   "roman": [
+    "dau3"
+   ]
+  },
+  {
+   "text": "魚",
+   "roman": [
+    "jyu4"
+   ]
+  },
+  {
+   "text": "鱼",
+   "roman": [
+    "jyu4"
+   ]
+  },
+  {
+   "text": "鳥",
+   "roman": [
+    "niu5"
+   ]
+  },
+  {
+   "text": "鳳",
+   "roman": [
+    "fung6"
+   ]
+  },
+  {
+   "text": "鴨",
+   "roman": [
+    "aap3"
+   ]
+  },
+  {
+   "text": "鸟",
+   "roman": [
+    "niu5"
+   ]
+  },
+  {
+   "text": "鸡",
+   "roman": [
+    "gai1"
+   ]
+  },
+  {
+   "text": "鸭",
+   "roman": [
+    "aap3"
+   ]
+  },
+  {
+   "text": "鹹",
+   "roman": [
+    "haam4"
+   ]
+  },
+  {
+   "text": "麗",
+   "roman": [
+    "lai6"
+   ]
+  },
+  {
+   "text": "黃",
+   "roman": [
+    "wong4"
+   ]
+  },
+  {
+   "text": "黄",
+   "roman": [
+    "wong4"
+   ]
+  },
+  {
+   "text": "黑",
+   "roman": [
+    "hak1"
+   ]
+  },
+  {
+   "text": "點",
+   "roman": [
+    "dim2"
+   ]
+  },
+  {
+   "text": "鼻",
+   "roman": [
+    "bei6"
+   ]
+  },
+  {
+   "text": "齊",
+   "roman": [
+    "cai4"
+   ]
+  },
+  {
+   "text": "齐",
+   "roman": [
+    "cai4"
+   ]
+  },
+  {
+   "text": "龍",
+   "roman": [
+    "lung4"
+   ]
+  },
+  {
+   "text": "龙",
+   "roman": [
+    "lung4"
+   ]
+  },
+  {
+   "text": "龜",
+   "roman": [
+    "gwai1"
+   ]
+  },
+  {
+   "text": "龟",
+   "roman": [
+    "gwai1"
+   ]
+  }
+ ]
+}

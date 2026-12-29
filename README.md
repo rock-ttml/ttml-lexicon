@@ -12,11 +12,13 @@ data/
   <lang>.json       词表：{lang, name, count, entries:[{text, roman, source}]}
   char/<lang>.json  单字读音表：{lang, name, count, source, entries:[{text, roman:[...]}]}
 contrib/            用户导出的学习词库放这里提 PR（文件名 <lang>-<用户名>.json）
+scripts/            validate.py 结构校验、build_index.py 统计索引
+.github/            校验工作流、PR 模板、词条纠错 Issue 模板
 ```
 
 语言代码与工具一致：`yue` 粤语、`nan` 闽南语、`hak` 客家话、`wuu` 吴语、`zhuji` 蛮讲话（温州泰顺）、`sichuan` 四川话、`hsn` 湘语、`gan` 赣语、`cjy` 晋语、`dongbei` 东北话、`hmn` 苗语、`gumiao` 古苗语、`ja` 日语、`ko` 韩语、`th` 泰语、`vi` 越南语、`ru` 俄语。`shaoxing`/`suzhou`/`shanghai`/`yuebai` 是旧表（已并入吴语），保留作历史数据，新词条请进 `wuu`。
 
-当前种子数据（2026-12-29 从工具内置表导出）：词表 21 个语言共 2335 条，单字表 11 个方言共 60262 字。其中古苗语 174 条、苗语 142 条。
+当前种子数据（2026-12-29 从工具内置表导出）：词表 21 个语言共 2833 条，单字表 15 个语言共 61672 字。其中古苗语 174 条、苗语 142 条、日语词表 436 条、粤语词表 165 条。统计见 `data/index.json` 的 `stats`，改数据后跑 `python3 scripts/build_index.py` 重建，`python3 scripts/validate.py` 校验结构（CI 同步校验，索引不一致会拦截）。
 
 ## 导出 / 导入格式
 

@@ -1,7 +1,7 @@
 {
  "lang": "ja",
  "name": "日语",
- "count": 47,
+ "count": 436,
  "entries": [
   {
    "text": "ありがとう",
@@ -9,9 +9,134 @@
    "source": "seed"
   },
   {
+   "text": "いつか",
+   "roman": "itsuka",
+   "source": "tool-ja-word"
+  },
+  {
+   "text": "いつも",
+   "roman": "itsumo",
+   "source": "tool-ja-word"
+  },
+  {
+   "text": "おはよう",
+   "roman": "ohayou",
+   "source": "tool-ja-word"
+  },
+  {
+   "text": "おやすみ",
+   "roman": "oyasumi",
+   "source": "tool-ja-word"
+  },
+  {
+   "text": "きっと",
+   "roman": "kitto",
+   "source": "tool-ja-word"
+  },
+  {
+   "text": "こんちは",
+   "roman": "konchiwa",
+   "source": "tool-ja-word"
+  },
+  {
+   "text": "こんにちは",
+   "roman": "konnichiwa",
+   "source": "tool-ja-word"
+  },
+  {
+   "text": "こんばんは",
+   "roman": "konbanwa",
+   "source": "tool-ja-word"
+  },
+  {
    "text": "さようなら",
    "roman": "sayounara",
    "source": "seed"
+  },
+  {
+   "text": "さよなら",
+   "roman": "sayonara",
+   "source": "tool-ja-word"
+  },
+  {
+   "text": "すべて",
+   "roman": "subete",
+   "source": "tool-ja-word"
+  },
+  {
+   "text": "ずっと",
+   "roman": "zutto",
+   "source": "tool-ja-word"
+  },
+  {
+   "text": "そっと",
+   "roman": "sotto",
+   "source": "tool-ja-word"
+  },
+  {
+   "text": "ただいま",
+   "roman": "tadaima",
+   "source": "tool-ja-word"
+  },
+  {
+   "text": "たのは",
+   "roman": "tanowa",
+   "source": "tool-ja-word"
+  },
+  {
+   "text": "ためらう",
+   "roman": "tamerau",
+   "source": "tool-ja-word"
+  },
+  {
+   "text": "ちゃんと",
+   "roman": "chanto",
+   "source": "tool-ja-word"
+  },
+  {
+   "text": "ときめき",
+   "roman": "tokimeki",
+   "source": "tool-ja-word"
+  },
+  {
+   "text": "どこか",
+   "roman": "dokoka",
+   "source": "tool-ja-word"
+  },
+  {
+   "text": "のは",
+   "roman": "nowa",
+   "source": "tool-ja-word"
+  },
+  {
+   "text": "はぐらかす",
+   "roman": "hagurakasu",
+   "source": "tool-ja-word"
+  },
+  {
+   "text": "もっと",
+   "roman": "motto",
+   "source": "tool-ja-word"
+  },
+  {
+   "text": "やっと",
+   "roman": "yatto",
+   "source": "tool-ja-word"
+  },
+  {
+   "text": "一人",
+   "roman": "hitori",
+   "source": "tool-ja-word"
+  },
+  {
+   "text": "一人で",
+   "roman": "hitoride",
+   "source": "tool-ja-word"
+  },
+  {
+   "text": "一度",
+   "roman": "ichido",
+   "source": "tool-ja-word"
   },
   {
    "text": "一生",
@@ -19,9 +144,89 @@
    "source": "seed"
   },
   {
+   "text": "一生懸命",
+   "roman": "isshoukenmei",
+   "source": "tool-ja-word"
+  },
+  {
+   "text": "一緒",
+   "roman": "issho",
+   "source": "tool-ja-word"
+  },
+  {
    "text": "世界",
    "roman": "sekai",
    "source": "seed"
+  },
+  {
+   "text": "並び",
+   "roman": "narabi",
+   "source": "tool-ja-word"
+  },
+  {
+   "text": "並ぶ",
+   "roman": "narabu",
+   "source": "tool-ja-word"
+  },
+  {
+   "text": "並べる",
+   "roman": "naraberu",
+   "source": "tool-ja-word"
+  },
+  {
+   "text": "並んだ",
+   "roman": "naranda",
+   "source": "tool-ja-word"
+  },
+  {
+   "text": "並んで",
+   "roman": "narande",
+   "source": "tool-ja-word"
+  },
+  {
+   "text": "乱れた",
+   "roman": "midareta",
+   "source": "tool-ja-word"
+  },
+  {
+   "text": "乱れる",
+   "roman": "midareru",
+   "source": "tool-ja-word"
+  },
+  {
+   "text": "乾く",
+   "roman": "kawaku",
+   "source": "tool-ja-word"
+  },
+  {
+   "text": "二人",
+   "roman": "futari",
+   "source": "tool-ja-word"
+  },
+  {
+   "text": "二人で",
+   "roman": "futaride",
+   "source": "tool-ja-word"
+  },
+  {
+   "text": "仆",
+   "roman": "boku",
+   "source": "tool-ja-word"
+  },
+  {
+   "text": "今",
+   "roman": "ima",
+   "source": "tool-ja-word"
+  },
+  {
+   "text": "今にも",
+   "roman": "imanimo",
+   "source": "tool-ja-word"
+  },
+  {
+   "text": "今日",
+   "roman": "kyou",
+   "source": "tool-ja-word"
   },
   {
    "text": "会いたい",
@@ -29,9 +234,64 @@
    "source": "seed"
   },
   {
+   "text": "会う",
+   "roman": "au",
+   "source": "tool-ja-word"
+  },
+  {
+   "text": "伝えて",
+   "roman": "tsutaete",
+   "source": "tool-ja-word"
+  },
+  {
+   "text": "体温",
+   "roman": "taion",
+   "source": "tool-ja-word"
+  },
+  {
+   "text": "何か",
+   "roman": "nanika",
+   "source": "tool-ja-word"
+  },
+  {
+   "text": "何もかも",
+   "roman": "nanikamo",
+   "source": "tool-ja-word"
+  },
+  {
+   "text": "何億",
+   "roman": "nan'oku",
+   "source": "tool-ja-word"
+  },
+  {
+   "text": "何度も",
+   "roman": "nandomo",
+   "source": "tool-ja-word"
+  },
+  {
+   "text": "余所",
+   "roman": "yoso",
+   "source": "tool-ja-word"
+  },
+  {
+   "text": "信じて",
+   "roman": "shinjite",
+   "source": "tool-ja-word"
+  },
+  {
+   "text": "信じる",
+   "roman": "shinjiru",
+   "source": "tool-ja-word"
+  },
+  {
    "text": "傷心",
    "roman": "kanashii",
    "source": "seed"
+  },
+  {
+   "text": "僕",
+   "roman": "boku",
+   "source": "tool-ja-word"
   },
   {
    "text": "優しい",
@@ -39,9 +299,59 @@
    "source": "seed"
   },
   {
+   "text": "先",
+   "roman": "saki",
+   "source": "tool-ja-word"
+  },
+  {
    "text": "光",
    "roman": "hikari",
    "source": "seed"
+  },
+  {
+   "text": "光る",
+   "roman": "hikaru",
+   "source": "tool-ja-word"
+  },
+  {
+   "text": "入り浸った",
+   "roman": "iribitatta",
+   "source": "tool-ja-word"
+  },
+  {
+   "text": "入り浸る",
+   "roman": "iribitaru",
+   "source": "tool-ja-word"
+  },
+  {
+   "text": "全て",
+   "roman": "subete",
+   "source": "tool-ja-word"
+  },
+  {
+   "text": "全部",
+   "roman": "zenbu",
+   "source": "tool-ja-word"
+  },
+  {
+   "text": "冬",
+   "roman": "fuyu",
+   "source": "tool-ja-word"
+  },
+  {
+   "text": "出して",
+   "roman": "dashite",
+   "source": "tool-ja-word"
+  },
+  {
+   "text": "出会い",
+   "roman": "deai",
+   "source": "tool-ja-word"
+  },
+  {
+   "text": "出会う",
+   "roman": "deau",
+   "source": "tool-ja-word"
   },
   {
    "text": "分手",
@@ -49,9 +359,129 @@
    "source": "seed"
   },
   {
+   "text": "別れ",
+   "roman": "wakare",
+   "source": "tool-ja-word"
+  },
+  {
+   "text": "別れる",
+   "roman": "wakareru",
+   "source": "tool-ja-word"
+  },
+  {
+   "text": "刹那",
+   "roman": "setsuna",
+   "source": "tool-ja-word"
+  },
+  {
+   "text": "刻む",
+   "roman": "kizamu",
+   "source": "tool-ja-word"
+  },
+  {
+   "text": "刻もう",
+   "roman": "kizamou",
+   "source": "tool-ja-word"
+  },
+  {
+   "text": "力",
+   "roman": "chikara",
+   "source": "tool-ja-word"
+  },
+  {
    "text": "勇気",
    "roman": "yuuki",
    "source": "seed"
+  },
+  {
+   "text": "動機",
+   "roman": "douki",
+   "source": "tool-ja-word"
+  },
+  {
+   "text": "包む",
+   "roman": "tsutsumu",
+   "source": "tool-ja-word"
+  },
+  {
+   "text": "叫ぶ",
+   "roman": "sakebu",
+   "source": "tool-ja-word"
+  },
+  {
+   "text": "向日葵",
+   "roman": "himawari",
+   "source": "tool-ja-word"
+  },
+  {
+   "text": "君",
+   "roman": "kimi",
+   "source": "tool-ja-word"
+  },
+  {
+   "text": "吹いて",
+   "roman": "fuite",
+   "source": "tool-ja-word"
+  },
+  {
+   "text": "吹きすさぶ",
+   "roman": "fukisusabu",
+   "source": "tool-ja-word"
+  },
+  {
+   "text": "吹く",
+   "roman": "fuku",
+   "source": "tool-ja-word"
+  },
+  {
+   "text": "呟いた",
+   "roman": "tsubuyaita",
+   "source": "tool-ja-word"
+  },
+  {
+   "text": "呟いて",
+   "roman": "tsubuyaite",
+   "source": "tool-ja-word"
+  },
+  {
+   "text": "呟く",
+   "roman": "tsubuyaku",
+   "source": "tool-ja-word"
+  },
+  {
+   "text": "呼吸",
+   "roman": "kokyuu",
+   "source": "tool-ja-word"
+  },
+  {
+   "text": "命",
+   "roman": "inochi",
+   "source": "tool-ja-word"
+  },
+  {
+   "text": "咲く",
+   "roman": "saku",
+   "source": "tool-ja-word"
+  },
+  {
+   "text": "唇",
+   "roman": "kuchibiru",
+   "source": "tool-ja-word"
+  },
+  {
+   "text": "嘆く",
+   "roman": "nageku",
+   "source": "tool-ja-word"
+  },
+  {
+   "text": "囁いて",
+   "roman": "sasayaite",
+   "source": "tool-ja-word"
+  },
+  {
+   "text": "囁く",
+   "roman": "sasayaku",
+   "source": "tool-ja-word"
   },
   {
    "text": "回憶",
@@ -59,9 +489,79 @@
    "source": "seed"
   },
   {
+   "text": "困難",
+   "roman": "konnan",
+   "source": "tool-ja-word"
+  },
+  {
+   "text": "声",
+   "roman": "koe",
+   "source": "tool-ja-word"
+  },
+  {
+   "text": "変わら",
+   "roman": "kawara",
+   "source": "tool-ja-word"
+  },
+  {
+   "text": "変わらない",
+   "roman": "kawaranai",
+   "source": "tool-ja-word"
+  },
+  {
+   "text": "変わる",
+   "roman": "kawaru",
+   "source": "tool-ja-word"
+  },
+  {
+   "text": "夏",
+   "roman": "natsu",
+   "source": "tool-ja-word"
+  },
+  {
+   "text": "夕日",
+   "roman": "yuuhi",
+   "source": "tool-ja-word"
+  },
+  {
+   "text": "夕焼け",
+   "roman": "yuuyake",
+   "source": "tool-ja-word"
+  },
+  {
+   "text": "夜",
+   "roman": "yoru",
+   "source": "tool-ja-word"
+  },
+  {
+   "text": "夜空",
+   "roman": "yozora",
+   "source": "tool-ja-word"
+  },
+  {
    "text": "夢",
    "roman": "yume",
    "source": "seed"
+  },
+  {
+   "text": "夢中",
+   "roman": "muchuu",
+   "source": "tool-ja-word"
+  },
+  {
+   "text": "大丈夫",
+   "roman": "daijoubu",
+   "source": "tool-ja-word"
+  },
+  {
+   "text": "大人",
+   "roman": "otona",
+   "source": "tool-ja-word"
+  },
+  {
+   "text": "天使",
+   "roman": "tenshi",
+   "source": "tool-ja-word"
   },
   {
    "text": "太陽",
@@ -69,9 +569,69 @@
    "source": "seed"
   },
   {
+   "text": "失くす",
+   "roman": "nakusu",
+   "source": "tool-ja-word"
+  },
+  {
+   "text": "奇跡",
+   "roman": "kiseki",
+   "source": "tool-ja-word"
+  },
+  {
+   "text": "奏でる",
+   "roman": "kanaderu",
+   "source": "tool-ja-word"
+  },
+  {
+   "text": "始まり",
+   "roman": "hajimari",
+   "source": "tool-ja-word"
+  },
+  {
+   "text": "始まる",
+   "roman": "hajimaru",
+   "source": "tool-ja-word"
+  },
+  {
+   "text": "始めて",
+   "roman": "hajimete",
+   "source": "tool-ja-word"
+  },
+  {
+   "text": "始める",
+   "roman": "hajimeru",
+   "source": "tool-ja-word"
+  },
+  {
+   "text": "子供",
+   "roman": "kodomo",
+   "source": "tool-ja-word"
+  },
+  {
+   "text": "季節",
+   "roman": "kisetsu",
+   "source": "tool-ja-word"
+  },
+  {
    "text": "孤独",
    "roman": "kodoku",
    "source": "seed"
+  },
+  {
+   "text": "守って",
+   "roman": "mamotte",
+   "source": "tool-ja-word"
+  },
+  {
+   "text": "守る",
+   "roman": "mamoru",
+   "source": "tool-ja-word"
+  },
+  {
+   "text": "宿命",
+   "roman": "shukumei",
+   "source": "tool-ja-word"
   },
   {
    "text": "寂しい",
@@ -79,14 +639,54 @@
    "source": "seed"
   },
   {
+   "text": "届いて",
+   "roman": "todoite",
+   "source": "tool-ja-word"
+  },
+  {
+   "text": "届く",
+   "roman": "todoku",
+   "source": "tool-ja-word"
+  },
+  {
    "text": "希望",
    "roman": "kibou",
    "source": "seed"
   },
   {
+   "text": "帰る",
+   "roman": "kaeru",
+   "source": "tool-ja-word"
+  },
+  {
+   "text": "常に",
+   "roman": "tsuneni",
+   "source": "tool-ja-word"
+  },
+  {
+   "text": "年",
+   "roman": "toshi",
+   "source": "tool-ja-word"
+  },
+  {
    "text": "幸福",
    "roman": "shiawase",
    "source": "seed"
+  },
+  {
+   "text": "引きずって",
+   "roman": "hikizutte",
+   "source": "tool-ja-word"
+  },
+  {
+   "text": "引きずる",
+   "roman": "hikizuru",
+   "source": "tool-ja-word"
+  },
+  {
+   "text": "影",
+   "roman": "kage",
+   "source": "tool-ja-word"
   },
   {
    "text": "待つ",
@@ -99,9 +699,24 @@
    "source": "seed"
   },
   {
+   "text": "微笑む",
+   "roman": "hohoemu",
+   "source": "tool-ja-word"
+  },
+  {
+   "text": "心",
+   "roman": "kokoro",
+   "source": "tool-ja-word"
+  },
+  {
    "text": "心の中",
    "roman": "kokoro no naka",
    "source": "seed"
+  },
+  {
+   "text": "心臓",
+   "roman": "shinzou",
+   "source": "tool-ja-word"
   },
   {
    "text": "忘れない",
@@ -109,9 +724,39 @@
    "source": "seed"
   },
   {
+   "text": "忘れる",
+   "roman": "wasureru",
+   "source": "tool-ja-word"
+  },
+  {
    "text": "忘記",
    "roman": "wasureru",
    "source": "seed"
+  },
+  {
+   "text": "怒る",
+   "roman": "okoru",
+   "source": "tool-ja-word"
+  },
+  {
+   "text": "思い",
+   "roman": "omoi",
+   "source": "tool-ja-word"
+  },
+  {
+   "text": "思い出",
+   "roman": "omoide",
+   "source": "tool-ja-word"
+  },
+  {
+   "text": "思い出して",
+   "roman": "omoidashite",
+   "source": "tool-ja-word"
+  },
+  {
+   "text": "思う",
+   "roman": "omou",
+   "source": "tool-ja-word"
   },
   {
    "text": "思念",
@@ -119,9 +764,24 @@
    "source": "seed"
   },
   {
+   "text": "息",
+   "roman": "iki",
+   "source": "tool-ja-word"
+  },
+  {
    "text": "悲しい",
    "roman": "kanashii",
    "source": "seed"
+  },
+  {
+   "text": "愛",
+   "roman": "ai",
+   "source": "tool-ja-word"
+  },
+  {
+   "text": "愛して",
+   "roman": "aishite",
+   "source": "tool-ja-word"
   },
   {
    "text": "愛してる",
@@ -129,9 +789,129 @@
    "source": "seed"
   },
   {
+   "text": "愛情",
+   "roman": "aijou",
+   "source": "tool-ja-word"
+  },
+  {
+   "text": "感じる",
+   "roman": "kanjiru",
+   "source": "tool-ja-word"
+  },
+  {
+   "text": "感情",
+   "roman": "kanjou",
+   "source": "tool-ja-word"
+  },
+  {
+   "text": "戦おう",
+   "roman": "tatakaou",
+   "source": "tool-ja-word"
+  },
+  {
+   "text": "戻る",
+   "roman": "modoru",
+   "source": "tool-ja-word"
+  },
+  {
+   "text": "扉",
+   "roman": "tobira",
+   "source": "tool-ja-word"
+  },
+  {
+   "text": "抜け",
+   "roman": "nuke",
+   "source": "tool-ja-word"
+  },
+  {
+   "text": "抜ける",
+   "roman": "nukeru",
+   "source": "tool-ja-word"
+  },
+  {
+   "text": "抜け出し",
+   "roman": "nukedashi",
+   "source": "tool-ja-word"
+  },
+  {
+   "text": "抜け出して",
+   "roman": "nukedashite",
+   "source": "tool-ja-word"
+  },
+  {
+   "text": "抜け出す",
+   "roman": "nukedasu",
+   "source": "tool-ja-word"
+  },
+  {
+   "text": "抱いて",
+   "roman": "daite",
+   "source": "tool-ja-word"
+  },
+  {
    "text": "抱きしめる",
    "roman": "dakishimeru",
    "source": "seed"
+  },
+  {
+   "text": "抱く",
+   "roman": "daku",
+   "source": "tool-ja-word"
+  },
+  {
+   "text": "掠れた",
+   "roman": "kasureta",
+   "source": "tool-ja-word"
+  },
+  {
+   "text": "探さず",
+   "roman": "sagasazu",
+   "source": "tool-ja-word"
+  },
+  {
+   "text": "探して",
+   "roman": "sagashite",
+   "source": "tool-ja-word"
+  },
+  {
+   "text": "探す",
+   "roman": "sagasu",
+   "source": "tool-ja-word"
+  },
+  {
+   "text": "掴む",
+   "roman": "tsukamu",
+   "source": "tool-ja-word"
+  },
+  {
+   "text": "揃い",
+   "roman": "soroi",
+   "source": "tool-ja-word"
+  },
+  {
+   "text": "揃う",
+   "roman": "sorou",
+   "source": "tool-ja-word"
+  },
+  {
+   "text": "描く",
+   "roman": "egaku",
+   "source": "tool-ja-word"
+  },
+  {
+   "text": "握る",
+   "roman": "nigiru",
+   "source": "tool-ja-word"
+  },
+  {
+   "text": "揺れる",
+   "roman": "yureru",
+   "source": "tool-ja-word"
+  },
+  {
+   "text": "撫でる",
+   "roman": "naderu",
+   "source": "tool-ja-word"
   },
   {
    "text": "故郷",
@@ -139,9 +919,69 @@
    "source": "seed"
   },
   {
+   "text": "散らかる",
+   "roman": "chirakaru",
+   "source": "tool-ja-word"
+  },
+  {
+   "text": "新しい",
+   "roman": "atarashii",
+   "source": "tool-ja-word"
+  },
+  {
+   "text": "日々",
+   "roman": "hibi",
+   "source": "tool-ja-word"
+  },
+  {
+   "text": "明け",
+   "roman": "ake",
+   "source": "tool-ja-word"
+  },
+  {
+   "text": "明日",
+   "roman": "ashita",
+   "source": "tool-ja-word"
+  },
+  {
+   "text": "明日へ",
+   "roman": "ashitae",
+   "source": "tool-ja-word"
+  },
+  {
    "text": "星",
    "roman": "hoshi",
    "source": "seed"
+  },
+  {
+   "text": "星空",
+   "roman": "hoshizora",
+   "source": "tool-ja-word"
+  },
+  {
+   "text": "春",
+   "roman": "haru",
+   "source": "tool-ja-word"
+  },
+  {
+   "text": "昨日",
+   "roman": "kinou",
+   "source": "tool-ja-word"
+  },
+  {
+   "text": "時間",
+   "roman": "jikan",
+   "source": "tool-ja-word"
+  },
+  {
+   "text": "最初",
+   "roman": "saisho",
+   "source": "tool-ja-word"
+  },
+  {
+   "text": "最後",
+   "roman": "saigo",
+   "source": "tool-ja-word"
   },
   {
    "text": "月",
@@ -154,14 +994,149 @@
    "source": "seed"
   },
   {
+   "text": "朝",
+   "roman": "asa",
+   "source": "tool-ja-word"
+  },
+  {
+   "text": "朝焼け",
+   "roman": "asayake",
+   "source": "tool-ja-word"
+  },
+  {
    "text": "未來",
    "roman": "mirai",
    "source": "seed"
   },
   {
+   "text": "未来",
+   "roman": "mirai",
+   "source": "tool-ja-word"
+  },
+  {
+   "text": "未来へ",
+   "roman": "miraie",
+   "source": "tool-ja-word"
+  },
+  {
+   "text": "本当",
+   "roman": "hontou",
+   "source": "tool-ja-word"
+  },
+  {
+   "text": "朽ち",
+   "roman": "kuchi",
+   "source": "tool-ja-word"
+  },
+  {
+   "text": "来る",
+   "roman": "kuru",
+   "source": "tool-ja-word"
+  },
+  {
+   "text": "松",
+   "roman": "matsu",
+   "source": "tool-ja-word"
+  },
+  {
+   "text": "果て",
+   "roman": "hate",
+   "source": "tool-ja-word"
+  },
+  {
+   "text": "枯れる",
+   "roman": "kareru",
+   "source": "tool-ja-word"
+  },
+  {
+   "text": "染まる",
+   "roman": "somaru",
+   "source": "tool-ja-word"
+  },
+  {
+   "text": "柳",
+   "roman": "yanagi",
+   "source": "tool-ja-word"
+  },
+  {
+   "text": "桃",
+   "roman": "momo",
+   "source": "tool-ja-word"
+  },
+  {
+   "text": "桜",
+   "roman": "sakura",
+   "source": "tool-ja-word"
+  },
+  {
+   "text": "梅",
+   "roman": "ume",
+   "source": "tool-ja-word"
+  },
+  {
+   "text": "椿",
+   "roman": "tsubaki",
+   "source": "tool-ja-word"
+  },
+  {
+   "text": "楓",
+   "roman": "kaede",
+   "source": "tool-ja-word"
+  },
+  {
    "text": "楽しい",
    "roman": "tanoshii",
    "source": "seed"
+  },
+  {
+   "text": "歌",
+   "roman": "uta",
+   "source": "tool-ja-word"
+  },
+  {
+   "text": "止まっ",
+   "roman": "tomat",
+   "source": "tool-ja-word"
+  },
+  {
+   "text": "止まった",
+   "roman": "tomatta",
+   "source": "tool-ja-word"
+  },
+  {
+   "text": "止まり",
+   "roman": "tomari",
+   "source": "tool-ja-word"
+  },
+  {
+   "text": "止まる",
+   "roman": "tomaru",
+   "source": "tool-ja-word"
+  },
+  {
+   "text": "歩く",
+   "roman": "aruku",
+   "source": "tool-ja-word"
+  },
+  {
+   "text": "歳",
+   "roman": "toshi",
+   "source": "tool-ja-word"
+  },
+  {
+   "text": "残って",
+   "roman": "nokotte",
+   "source": "tool-ja-word"
+  },
+  {
+   "text": "残る",
+   "roman": "nokoru",
+   "source": "tool-ja-word"
+  },
+  {
+   "text": "気持ち",
+   "roman": "kimochi",
+   "source": "tool-ja-word"
   },
   {
    "text": "永遠",
@@ -174,9 +1149,189 @@
    "source": "seed"
   },
   {
+   "text": "決めた",
+   "roman": "kimeta",
+   "source": "tool-ja-word"
+  },
+  {
+   "text": "決める",
+   "roman": "kimeru",
+   "source": "tool-ja-word"
+  },
+  {
+   "text": "決め手",
+   "roman": "kimete",
+   "source": "tool-ja-word"
+  },
+  {
+   "text": "沈んで",
+   "roman": "shizunde",
+   "source": "tool-ja-word"
+  },
+  {
+   "text": "泣いて",
+   "roman": "naite",
+   "source": "tool-ja-word"
+  },
+  {
+   "text": "泣く",
+   "roman": "naku",
+   "source": "tool-ja-word"
+  },
+  {
+   "text": "泳いで",
+   "roman": "oyoide",
+   "source": "tool-ja-word"
+  },
+  {
+   "text": "流した",
+   "roman": "nagashita",
+   "source": "tool-ja-word"
+  },
+  {
+   "text": "流す",
+   "roman": "nagasu",
+   "source": "tool-ja-word"
+  },
+  {
+   "text": "浮つく",
+   "roman": "uwatsuku",
+   "source": "tool-ja-word"
+  },
+  {
+   "text": "海",
+   "roman": "umi",
+   "source": "tool-ja-word"
+  },
+  {
+   "text": "消えて",
+   "roman": "kiete",
+   "source": "tool-ja-word"
+  },
+  {
+   "text": "消える",
+   "roman": "kieru",
+   "source": "tool-ja-word"
+  },
+  {
+   "text": "涙",
+   "roman": "namida",
+   "source": "tool-ja-word"
+  },
+  {
+   "text": "混ざり",
+   "roman": "mazari",
+   "source": "tool-ja-word"
+  },
+  {
+   "text": "渡って",
+   "roman": "watatte",
+   "source": "tool-ja-word"
+  },
+  {
+   "text": "溢れる",
+   "roman": "afureru",
+   "source": "tool-ja-word"
+  },
+  {
+   "text": "溺れて",
+   "roman": "oborete",
+   "source": "tool-ja-word"
+  },
+  {
+   "text": "溺れる",
+   "roman": "oboreru",
+   "source": "tool-ja-word"
+  },
+  {
+   "text": "潤う",
+   "roman": "uruou",
+   "source": "tool-ja-word"
+  },
+  {
+   "text": "澄む",
+   "roman": "sumu",
+   "source": "tool-ja-word"
+  },
+  {
+   "text": "濁る",
+   "roman": "nigoru",
+   "source": "tool-ja-word"
+  },
+  {
+   "text": "濡れる",
+   "roman": "nureru",
+   "source": "tool-ja-word"
+  },
+  {
+   "text": "無くす",
+   "roman": "nakusu",
+   "source": "tool-ja-word"
+  },
+  {
+   "text": "無邪気",
+   "roman": "mujaki",
+   "source": "tool-ja-word"
+  },
+  {
+   "text": "無駄",
+   "roman": "muda",
+   "source": "tool-ja-word"
+  },
+  {
+   "text": "無駄話",
+   "roman": "mudabanashi",
+   "source": "tool-ja-word"
+  },
+  {
+   "text": "煌",
+   "roman": "kira",
+   "source": "tool-ja-word"
+  },
+  {
+   "text": "煌めき",
+   "roman": "kirameki",
+   "source": "tool-ja-word"
+  },
+  {
+   "text": "照らして",
+   "roman": "terashite",
+   "source": "tool-ja-word"
+  },
+  {
+   "text": "照らす",
+   "roman": "terasu",
+   "source": "tool-ja-word"
+  },
+  {
+   "text": "狂う",
+   "roman": "kuruu",
+   "source": "tool-ja-word"
+  },
+  {
+   "text": "現在",
+   "roman": "genzai",
+   "source": "tool-ja-word"
+  },
+  {
    "text": "現実",
    "roman": "genjitsu",
    "source": "seed"
+  },
+  {
+   "text": "生きる",
+   "roman": "ikiru",
+   "source": "tool-ja-word"
+  },
+  {
+   "text": "白い",
+   "roman": "shiroi",
+   "source": "tool-ja-word"
+  },
+  {
+   "text": "百合",
+   "roman": "yuri",
+   "source": "tool-ja-word"
   },
   {
    "text": "眼淚",
@@ -184,9 +1339,59 @@
    "source": "seed"
   },
   {
+   "text": "瞑る",
+   "roman": "tsumuru",
+   "source": "tool-ja-word"
+  },
+  {
+   "text": "瞬く",
+   "roman": "matataku",
+   "source": "tool-ja-word"
+  },
+  {
    "text": "瞬間",
    "roman": "shunkan",
    "source": "seed"
+  },
+  {
+   "text": "瞳",
+   "roman": "hitomi",
+   "source": "tool-ja-word"
+  },
+  {
+   "text": "知る",
+   "roman": "shiru",
+   "source": "tool-ja-word"
+  },
+  {
+   "text": "祈って",
+   "roman": "inotte",
+   "source": "tool-ja-word"
+  },
+  {
+   "text": "祈り",
+   "roman": "inori",
+   "source": "tool-ja-word"
+  },
+  {
+   "text": "祈る",
+   "roman": "inoru",
+   "source": "tool-ja-word"
+  },
+  {
+   "text": "私",
+   "roman": "watashi",
+   "source": "tool-ja-word"
+  },
+  {
+   "text": "秋",
+   "roman": "aki",
+   "source": "tool-ja-word"
+  },
+  {
+   "text": "秘密",
+   "roman": "himitsu",
+   "source": "tool-ja-word"
   },
   {
    "text": "空",
@@ -194,9 +1399,89 @@
    "source": "seed"
   },
   {
+   "text": "窓",
+   "roman": "mado",
+   "source": "tool-ja-word"
+  },
+  {
+   "text": "竹",
+   "roman": "take",
+   "source": "tool-ja-word"
+  },
+  {
+   "text": "笑い",
+   "roman": "warai",
+   "source": "tool-ja-word"
+  },
+  {
+   "text": "笑う",
+   "roman": "warau",
+   "source": "tool-ja-word"
+  },
+  {
+   "text": "笑っ",
+   "roman": "warat",
+   "source": "tool-ja-word"
+  },
+  {
+   "text": "笑った",
+   "roman": "waratta",
+   "source": "tool-ja-word"
+  },
+  {
+   "text": "笑って",
+   "roman": "waratte",
+   "source": "tool-ja-word"
+  },
+  {
+   "text": "笑顔",
+   "roman": "egao",
+   "source": "tool-ja-word"
+  },
+  {
    "text": "約束",
    "roman": "yakusoku",
    "source": "seed"
+  },
+  {
+   "text": "純情",
+   "roman": "junjou",
+   "source": "tool-ja-word"
+  },
+  {
+   "text": "終わり",
+   "roman": "owari",
+   "source": "tool-ja-word"
+  },
+  {
+   "text": "結ぶ",
+   "roman": "musubu",
+   "source": "tool-ja-word"
+  },
+  {
+   "text": "翔ぶ",
+   "roman": "tobu",
+   "source": "tool-ja-word"
+  },
+  {
+   "text": "聞き",
+   "roman": "kiki",
+   "source": "tool-ja-word"
+  },
+  {
+   "text": "聞き飽きる",
+   "roman": "kikiakiru",
+   "source": "tool-ja-word"
+  },
+  {
+   "text": "聞く",
+   "roman": "kiku",
+   "source": "tool-ja-word"
+  },
+  {
+   "text": "肌",
+   "roman": "hada",
+   "source": "tool-ja-word"
   },
   {
    "text": "自分",
@@ -209,9 +1494,369 @@
    "source": "seed"
   },
   {
+   "text": "舞う",
+   "roman": "mau",
+   "source": "tool-ja-word"
+  },
+  {
+   "text": "色",
+   "roman": "iro",
+   "source": "tool-ja-word"
+  },
+  {
+   "text": "色めき",
+   "roman": "iromeki",
+   "source": "tool-ja-word"
+  },
+  {
+   "text": "花",
+   "roman": "hana",
+   "source": "tool-ja-word"
+  },
+  {
    "text": "苦しい",
    "roman": "kurushii",
    "source": "seed"
+  },
+  {
+   "text": "荒れ",
+   "roman": "are",
+   "source": "tool-ja-word"
+  },
+  {
+   "text": "菊",
+   "roman": "kiku",
+   "source": "tool-ja-word"
+  },
+  {
+   "text": "萎れる",
+   "roman": "shioreru",
+   "source": "tool-ja-word"
+  },
+  {
+   "text": "落とす",
+   "roman": "otosu",
+   "source": "tool-ja-word"
+  },
+  {
+   "text": "葵",
+   "roman": "aoi",
+   "source": "tool-ja-word"
+  },
+  {
+   "text": "蓮",
+   "roman": "hasu",
+   "source": "tool-ja-word"
+  },
+  {
+   "text": "薔薇",
+   "roman": "bara",
+   "source": "tool-ja-word"
+  },
+  {
+   "text": "藤",
+   "roman": "fuji",
+   "source": "tool-ja-word"
+  },
+  {
+   "text": "蘭",
+   "roman": "ran",
+   "source": "tool-ja-word"
+  },
+  {
+   "text": "虹",
+   "roman": "niji",
+   "source": "tool-ja-word"
+  },
+  {
+   "text": "行く",
+   "roman": "iku",
+   "source": "tool-ja-word"
+  },
+  {
+   "text": "行こう",
+   "roman": "ikou",
+   "source": "tool-ja-word"
+  },
+  {
+   "text": "行った",
+   "roman": "itta",
+   "source": "tool-ja-word"
+  },
+  {
+   "text": "行って",
+   "roman": "itte",
+   "source": "tool-ja-word"
+  },
+  {
+   "text": "街",
+   "roman": "machi",
+   "source": "tool-ja-word"
+  },
+  {
+   "text": "表情",
+   "roman": "hyoujou",
+   "source": "tool-ja-word"
+  },
+  {
+   "text": "覆う",
+   "roman": "oou",
+   "source": "tool-ja-word"
+  },
+  {
+   "text": "見た",
+   "roman": "mita",
+   "source": "tool-ja-word"
+  },
+  {
+   "text": "見たい",
+   "roman": "mitai",
+   "source": "tool-ja-word"
+  },
+  {
+   "text": "見つける",
+   "roman": "mitsukeru",
+   "source": "tool-ja-word"
+  },
+  {
+   "text": "見つめる",
+   "roman": "mitsumeru",
+   "source": "tool-ja-word"
+  },
+  {
+   "text": "見て",
+   "roman": "mite",
+   "source": "tool-ja-word"
+  },
+  {
+   "text": "見る",
+   "roman": "miru",
+   "source": "tool-ja-word"
+  },
+  {
+   "text": "覚える",
+   "roman": "oboeru",
+   "source": "tool-ja-word"
+  },
+  {
+   "text": "解く",
+   "roman": "toku",
+   "source": "tool-ja-word"
+  },
+  {
+   "text": "触れ",
+   "roman": "fure",
+   "source": "tool-ja-word"
+  },
+  {
+   "text": "触れた",
+   "roman": "fureta",
+   "source": "tool-ja-word"
+  },
+  {
+   "text": "触れる",
+   "roman": "fureru",
+   "source": "tool-ja-word"
+  },
+  {
+   "text": "言葉",
+   "roman": "kotoba",
+   "source": "tool-ja-word"
+  },
+  {
+   "text": "討",
+   "roman": "u",
+   "source": "tool-ja-word"
+  },
+  {
+   "text": "討ち",
+   "roman": "uchi",
+   "source": "tool-ja-word"
+  },
+  {
+   "text": "記憶",
+   "roman": "kioku",
+   "source": "tool-ja-word"
+  },
+  {
+   "text": "記録",
+   "roman": "kiroku",
+   "source": "tool-ja-word"
+  },
+  {
+   "text": "証明",
+   "roman": "shoumei",
+   "source": "tool-ja-word"
+  },
+  {
+   "text": "詠う",
+   "roman": "utau",
+   "source": "tool-ja-word"
+  },
+  {
+   "text": "話",
+   "roman": "hanashi",
+   "source": "tool-ja-word"
+  },
+  {
+   "text": "誓い",
+   "roman": "chikai",
+   "source": "tool-ja-word"
+  },
+  {
+   "text": "語る",
+   "roman": "kataru",
+   "source": "tool-ja-word"
+  },
+  {
+   "text": "誰か",
+   "roman": "dareka",
+   "source": "tool-ja-word"
+  },
+  {
+   "text": "誰も",
+   "roman": "daremo",
+   "source": "tool-ja-word"
+  },
+  {
+   "text": "赤い",
+   "roman": "akai",
+   "source": "tool-ja-word"
+  },
+  {
+   "text": "走る",
+   "roman": "hashiru",
+   "source": "tool-ja-word"
+  },
+  {
+   "text": "越えて",
+   "roman": "koete",
+   "source": "tool-ja-word"
+  },
+  {
+   "text": "越える",
+   "roman": "koeru",
+   "source": "tool-ja-word"
+  },
+  {
+   "text": "足踏み",
+   "roman": "ashibumi",
+   "source": "tool-ja-word"
+  },
+  {
+   "text": "足踏みして",
+   "roman": "ashibumishite",
+   "source": "tool-ja-word"
+  },
+  {
+   "text": "踊",
+   "roman": "odo",
+   "source": "tool-ja-word"
+  },
+  {
+   "text": "踊る",
+   "roman": "odoru",
+   "source": "tool-ja-word"
+  },
+  {
+   "text": "踊ろう",
+   "roman": "odorou",
+   "source": "tool-ja-word"
+  },
+  {
+   "text": "輝いて",
+   "roman": "kagayaite",
+   "source": "tool-ja-word"
+  },
+  {
+   "text": "輝き",
+   "roman": "kagayaki",
+   "source": "tool-ja-word"
+  },
+  {
+   "text": "輝く",
+   "roman": "kagayaku",
+   "source": "tool-ja-word"
+  },
+  {
+   "text": "込ん",
+   "roman": "kon",
+   "source": "tool-ja-word"
+  },
+  {
+   "text": "込んだ",
+   "roman": "konda",
+   "source": "tool-ja-word"
+  },
+  {
+   "text": "迎えて",
+   "roman": "mukaete",
+   "source": "tool-ja-word"
+  },
+  {
+   "text": "近づく",
+   "roman": "chikazuku",
+   "source": "tool-ja-word"
+  },
+  {
+   "text": "返り討ち",
+   "roman": "kaeriuchi",
+   "source": "tool-ja-word"
+  },
+  {
+   "text": "逃げた",
+   "roman": "nigeta",
+   "source": "tool-ja-word"
+  },
+  {
+   "text": "逃げて",
+   "roman": "nigete",
+   "source": "tool-ja-word"
+  },
+  {
+   "text": "逃げる",
+   "roman": "nigeru",
+   "source": "tool-ja-word"
+  },
+  {
+   "text": "逃避",
+   "roman": "touhi",
+   "source": "tool-ja-word"
+  },
+  {
+   "text": "逃避行",
+   "roman": "touhikou",
+   "source": "tool-ja-word"
+  },
+  {
+   "text": "透き",
+   "roman": "suki",
+   "source": "tool-ja-word"
+  },
+  {
+   "text": "透き通った",
+   "roman": "sukitootta",
+   "source": "tool-ja-word"
+  },
+  {
+   "text": "透き通る",
+   "roman": "sukitouru",
+   "source": "tool-ja-word"
+  },
+  {
+   "text": "通っ",
+   "roman": "toot",
+   "source": "tool-ja-word"
+  },
+  {
+   "text": "通った",
+   "roman": "tootta",
+   "source": "tool-ja-word"
+  },
+  {
+   "text": "逢う",
+   "roman": "au",
+   "source": "tool-ja-word"
   },
   {
    "text": "運命",
@@ -219,9 +1864,104 @@
    "source": "seed"
   },
   {
+   "text": "過去",
+   "roman": "kako",
+   "source": "tool-ja-word"
+  },
+  {
+   "text": "道",
+   "roman": "michi",
+   "source": "tool-ja-word"
+  },
+  {
+   "text": "遠ざかる",
+   "roman": "toozakaru",
+   "source": "tool-ja-word"
+  },
+  {
+   "text": "部屋",
+   "roman": "heya",
+   "source": "tool-ja-word"
+  },
+  {
+   "text": "酔い",
+   "roman": "yoi",
+   "source": "tool-ja-word"
+  },
+  {
+   "text": "酔う",
+   "roman": "you",
+   "source": "tool-ja-word"
+  },
+  {
+   "text": "酔って",
+   "roman": "yotte",
+   "source": "tool-ja-word"
+  },
+  {
+   "text": "醒め",
+   "roman": "same",
+   "source": "tool-ja-word"
+  },
+  {
+   "text": "醒めない",
+   "roman": "samenai",
+   "source": "tool-ja-word"
+  },
+  {
+   "text": "醒める",
+   "roman": "sameru",
+   "source": "tool-ja-word"
+  },
+  {
+   "text": "重ねて",
+   "roman": "kasanete",
+   "source": "tool-ja-word"
+  },
+  {
+   "text": "重ねる",
+   "roman": "kasaneru",
+   "source": "tool-ja-word"
+  },
+  {
+   "text": "針",
+   "roman": "hari",
+   "source": "tool-ja-word"
+  },
+  {
+   "text": "長い",
+   "roman": "nagai",
+   "source": "tool-ja-word"
+  },
+  {
+   "text": "長く",
+   "roman": "nagaku",
+   "source": "tool-ja-word"
+  },
+  {
    "text": "闇",
    "roman": "yami",
    "source": "seed"
+  },
+  {
+   "text": "集まる",
+   "roman": "atsumaru",
+   "source": "tool-ja-word"
+  },
+  {
+   "text": "集める",
+   "roman": "atsumeru",
+   "source": "tool-ja-word"
+  },
+  {
+   "text": "離す",
+   "roman": "hanasu",
+   "source": "tool-ja-word"
+  },
+  {
+   "text": "離れる",
+   "roman": "hanareru",
+   "source": "tool-ja-word"
   },
   {
    "text": "離開",
@@ -229,14 +1969,219 @@
    "source": "seed"
   },
   {
+   "text": "難",
+   "roman": "nan",
+   "source": "tool-ja-word"
+  },
+  {
+   "text": "雨",
+   "roman": "ame",
+   "source": "tool-ja-word"
+  },
+  {
+   "text": "雪",
+   "roman": "yuki",
+   "source": "tool-ja-word"
+  },
+  {
+   "text": "雲",
+   "roman": "kumo",
+   "source": "tool-ja-word"
+  },
+  {
+   "text": "震える",
+   "roman": "furueru",
+   "source": "tool-ja-word"
+  },
+  {
+   "text": "青い",
+   "roman": "aoi",
+   "source": "tool-ja-word"
+  },
+  {
    "text": "青春",
    "roman": "seishun",
    "source": "seed"
   },
   {
+   "text": "青空",
+   "roman": "aozora",
+   "source": "tool-ja-word"
+  },
+  {
+   "text": "音",
+   "roman": "oto",
+   "source": "tool-ja-word"
+  },
+  {
+   "text": "音楽",
+   "roman": "ongaku",
+   "source": "tool-ja-word"
+  },
+  {
+   "text": "音樂",
+   "roman": "ongaku",
+   "source": "tool-ja-word"
+  },
+  {
+   "text": "響",
+   "roman": "hibiki",
+   "source": "tool-ja-word"
+  },
+  {
+   "text": "響いて",
+   "roman": "hibiite",
+   "source": "tool-ja-word"
+  },
+  {
+   "text": "響く",
+   "roman": "hibiku",
+   "source": "tool-ja-word"
+  },
+  {
+   "text": "響めき",
+   "roman": "hibimeki",
+   "source": "tool-ja-word"
+  },
+  {
+   "text": "頑張って",
+   "roman": "ganbatte",
+   "source": "tool-ja-word"
+  },
+  {
+   "text": "頑張っている",
+   "roman": "ganbatteiru",
+   "source": "tool-ja-word"
+  },
+  {
+   "text": "頑張る",
+   "roman": "ganbaru",
+   "source": "tool-ja-word"
+  },
+  {
+   "text": "頑張れ",
+   "roman": "ganbare",
+   "source": "tool-ja-word"
+  },
+  {
+   "text": "頬",
+   "roman": "hoo",
+   "source": "tool-ja-word"
+  },
+  {
+   "text": "頭",
+   "roman": "atama",
+   "source": "tool-ja-word"
+  },
+  {
+   "text": "顔",
+   "roman": "kao",
+   "source": "tool-ja-word"
+  },
+  {
+   "text": "願い",
+   "roman": "negai",
+   "source": "tool-ja-word"
+  },
+  {
+   "text": "願う",
+   "roman": "negau",
+   "source": "tool-ja-word"
+  },
+  {
+   "text": "願って",
+   "roman": "negatte",
+   "source": "tool-ja-word"
+  },
+  {
+   "text": "風",
+   "roman": "kaze",
+   "source": "tool-ja-word"
+  },
+  {
    "text": "風雨",
    "roman": "kaze ame",
    "source": "seed"
+  },
+  {
+   "text": "飛び",
+   "roman": "tobi",
+   "source": "tool-ja-word"
+  },
+  {
+   "text": "飛び出し",
+   "roman": "tobidashi",
+   "source": "tool-ja-word"
+  },
+  {
+   "text": "飛び出した",
+   "roman": "tobidashita",
+   "source": "tool-ja-word"
+  },
+  {
+   "text": "飛び出す",
+   "roman": "tobidasu",
+   "source": "tool-ja-word"
+  },
+  {
+   "text": "飛び込む",
+   "roman": "tobikomu",
+   "source": "tool-ja-word"
+  },
+  {
+   "text": "飛び込ん",
+   "roman": "tobikon",
+   "source": "tool-ja-word"
+  },
+  {
+   "text": "飛び込んだ",
+   "roman": "tobikonda",
+   "source": "tool-ja-word"
+  },
+  {
+   "text": "飽きる",
+   "roman": "akiru",
+   "source": "tool-ja-word"
+  },
+  {
+   "text": "飾る",
+   "roman": "kazaru",
+   "source": "tool-ja-word"
+  },
+  {
+   "text": "駆けて",
+   "roman": "kakete",
+   "source": "tool-ja-word"
+  },
+  {
+   "text": "駆ける",
+   "roman": "kakeru",
+   "source": "tool-ja-word"
+  },
+  {
+   "text": "魔法",
+   "roman": "mahou",
+   "source": "tool-ja-word"
+  },
+  {
+   "text": "鳴る",
+   "roman": "naru",
+   "source": "tool-ja-word"
+  },
+  {
+   "text": "黒い",
+   "roman": "kuroi",
+   "source": "tool-ja-word"
+  },
+  {
+   "text": "黙る",
+   "roman": "damaru",
+   "source": "tool-ja-word"
+  },
+  {
+   "text": "鼓動",
+   "roman": "kodou",
+   "source": "tool-ja-word"
   }
  ]
 }

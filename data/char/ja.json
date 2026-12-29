@@ -1,0 +1,4538 @@
+{
+ "lang": "ja",
+ "name": "日语",
+ "count": 755,
+ "source": "工具内置假名表+汉字读音兜底表",
+ "entries": [
+  {
+   "text": "ぁ",
+   "roman": [
+    "a"
+   ]
+  },
+  {
+   "text": "あ",
+   "roman": [
+    "a"
+   ]
+  },
+  {
+   "text": "ぃ",
+   "roman": [
+    "i"
+   ]
+  },
+  {
+   "text": "い",
+   "roman": [
+    "i"
+   ]
+  },
+  {
+   "text": "いぇ",
+   "roman": [
+    "ye"
+   ]
+  },
+  {
+   "text": "ぅ",
+   "roman": [
+    "u"
+   ]
+  },
+  {
+   "text": "う",
+   "roman": [
+    "u"
+   ]
+  },
+  {
+   "text": "うぃ",
+   "roman": [
+    "wi"
+   ]
+  },
+  {
+   "text": "うぇ",
+   "roman": [
+    "we"
+   ]
+  },
+  {
+   "text": "うぉ",
+   "roman": [
+    "wo"
+   ]
+  },
+  {
+   "text": "ぇ",
+   "roman": [
+    "e"
+   ]
+  },
+  {
+   "text": "え",
+   "roman": [
+    "e"
+   ]
+  },
+  {
+   "text": "ぉ",
+   "roman": [
+    "o"
+   ]
+  },
+  {
+   "text": "お",
+   "roman": [
+    "o"
+   ]
+  },
+  {
+   "text": "か",
+   "roman": [
+    "ka"
+   ]
+  },
+  {
+   "text": "が",
+   "roman": [
+    "ga"
+   ]
+  },
+  {
+   "text": "き",
+   "roman": [
+    "ki"
+   ]
+  },
+  {
+   "text": "きゃ",
+   "roman": [
+    "kya"
+   ]
+  },
+  {
+   "text": "きゅ",
+   "roman": [
+    "kyu"
+   ]
+  },
+  {
+   "text": "きょ",
+   "roman": [
+    "kyo"
+   ]
+  },
+  {
+   "text": "ぎ",
+   "roman": [
+    "gi"
+   ]
+  },
+  {
+   "text": "ぎゃ",
+   "roman": [
+    "gya"
+   ]
+  },
+  {
+   "text": "ぎゅ",
+   "roman": [
+    "gyu"
+   ]
+  },
+  {
+   "text": "ぎょ",
+   "roman": [
+    "gyo"
+   ]
+  },
+  {
+   "text": "く",
+   "roman": [
+    "ku"
+   ]
+  },
+  {
+   "text": "くぁ",
+   "roman": [
+    "kwa"
+   ]
+  },
+  {
+   "text": "くぃ",
+   "roman": [
+    "kwi"
+   ]
+  },
+  {
+   "text": "くぇ",
+   "roman": [
+    "kwe"
+   ]
+  },
+  {
+   "text": "くぉ",
+   "roman": [
+    "kwo"
+   ]
+  },
+  {
+   "text": "ぐ",
+   "roman": [
+    "gu"
+   ]
+  },
+  {
+   "text": "ぐぁ",
+   "roman": [
+    "gwa"
+   ]
+  },
+  {
+   "text": "け",
+   "roman": [
+    "ke"
+   ]
+  },
+  {
+   "text": "げ",
+   "roman": [
+    "ge"
+   ]
+  },
+  {
+   "text": "こ",
+   "roman": [
+    "ko"
+   ]
+  },
+  {
+   "text": "ご",
+   "roman": [
+    "go"
+   ]
+  },
+  {
+   "text": "さ",
+   "roman": [
+    "sa"
+   ]
+  },
+  {
+   "text": "ざ",
+   "roman": [
+    "za"
+   ]
+  },
+  {
+   "text": "し",
+   "roman": [
+    "shi"
+   ]
+  },
+  {
+   "text": "しぇ",
+   "roman": [
+    "she"
+   ]
+  },
+  {
+   "text": "しゃ",
+   "roman": [
+    "sha"
+   ]
+  },
+  {
+   "text": "しゅ",
+   "roman": [
+    "shu"
+   ]
+  },
+  {
+   "text": "しょ",
+   "roman": [
+    "sho"
+   ]
+  },
+  {
+   "text": "じ",
+   "roman": [
+    "ji"
+   ]
+  },
+  {
+   "text": "じぇ",
+   "roman": [
+    "je"
+   ]
+  },
+  {
+   "text": "じゃ",
+   "roman": [
+    "ja"
+   ]
+  },
+  {
+   "text": "じゅ",
+   "roman": [
+    "ju"
+   ]
+  },
+  {
+   "text": "じょ",
+   "roman": [
+    "jo"
+   ]
+  },
+  {
+   "text": "す",
+   "roman": [
+    "su"
+   ]
+  },
+  {
+   "text": "ず",
+   "roman": [
+    "zu"
+   ]
+  },
+  {
+   "text": "せ",
+   "roman": [
+    "se"
+   ]
+  },
+  {
+   "text": "ぜ",
+   "roman": [
+    "ze"
+   ]
+  },
+  {
+   "text": "そ",
+   "roman": [
+    "so"
+   ]
+  },
+  {
+   "text": "ぞ",
+   "roman": [
+    "zo"
+   ]
+  },
+  {
+   "text": "た",
+   "roman": [
+    "ta"
+   ]
+  },
+  {
+   "text": "だ",
+   "roman": [
+    "da"
+   ]
+  },
+  {
+   "text": "ち",
+   "roman": [
+    "chi"
+   ]
+  },
+  {
+   "text": "ちぇ",
+   "roman": [
+    "che"
+   ]
+  },
+  {
+   "text": "ちゃ",
+   "roman": [
+    "cha"
+   ]
+  },
+  {
+   "text": "ちゅ",
+   "roman": [
+    "chu"
+   ]
+  },
+  {
+   "text": "ちょ",
+   "roman": [
+    "cho"
+   ]
+  },
+  {
+   "text": "ぢ",
+   "roman": [
+    "ji"
+   ]
+  },
+  {
+   "text": "ぢゃ",
+   "roman": [
+    "ja"
+   ]
+  },
+  {
+   "text": "ぢゅ",
+   "roman": [
+    "ju"
+   ]
+  },
+  {
+   "text": "ぢょ",
+   "roman": [
+    "jo"
+   ]
+  },
+  {
+   "text": "つ",
+   "roman": [
+    "tsu"
+   ]
+  },
+  {
+   "text": "つぁ",
+   "roman": [
+    "tsa"
+   ]
+  },
+  {
+   "text": "つぃ",
+   "roman": [
+    "tsi"
+   ]
+  },
+  {
+   "text": "つぇ",
+   "roman": [
+    "tse"
+   ]
+  },
+  {
+   "text": "つぉ",
+   "roman": [
+    "tso"
+   ]
+  },
+  {
+   "text": "づ",
+   "roman": [
+    "zu"
+   ]
+  },
+  {
+   "text": "て",
+   "roman": [
+    "te"
+   ]
+  },
+  {
+   "text": "てぃ",
+   "roman": [
+    "ti"
+   ]
+  },
+  {
+   "text": "てゅ",
+   "roman": [
+    "tyu"
+   ]
+  },
+  {
+   "text": "で",
+   "roman": [
+    "de"
+   ]
+  },
+  {
+   "text": "でぃ",
+   "roman": [
+    "di"
+   ]
+  },
+  {
+   "text": "でゅ",
+   "roman": [
+    "dyu"
+   ]
+  },
+  {
+   "text": "と",
+   "roman": [
+    "to"
+   ]
+  },
+  {
+   "text": "とぅ",
+   "roman": [
+    "tu"
+   ]
+  },
+  {
+   "text": "ど",
+   "roman": [
+    "do"
+   ]
+  },
+  {
+   "text": "どぅ",
+   "roman": [
+    "du"
+   ]
+  },
+  {
+   "text": "な",
+   "roman": [
+    "na"
+   ]
+  },
+  {
+   "text": "に",
+   "roman": [
+    "ni"
+   ]
+  },
+  {
+   "text": "にゃ",
+   "roman": [
+    "nya"
+   ]
+  },
+  {
+   "text": "にゅ",
+   "roman": [
+    "nyu"
+   ]
+  },
+  {
+   "text": "にょ",
+   "roman": [
+    "nyo"
+   ]
+  },
+  {
+   "text": "ぬ",
+   "roman": [
+    "nu"
+   ]
+  },
+  {
+   "text": "ね",
+   "roman": [
+    "ne"
+   ]
+  },
+  {
+   "text": "の",
+   "roman": [
+    "no"
+   ]
+  },
+  {
+   "text": "は",
+   "roman": [
+    "ha"
+   ]
+  },
+  {
+   "text": "ば",
+   "roman": [
+    "ba"
+   ]
+  },
+  {
+   "text": "ぱ",
+   "roman": [
+    "pa"
+   ]
+  },
+  {
+   "text": "ひ",
+   "roman": [
+    "hi"
+   ]
+  },
+  {
+   "text": "ひゃ",
+   "roman": [
+    "hya"
+   ]
+  },
+  {
+   "text": "ひゅ",
+   "roman": [
+    "hyu"
+   ]
+  },
+  {
+   "text": "ひょ",
+   "roman": [
+    "hyo"
+   ]
+  },
+  {
+   "text": "び",
+   "roman": [
+    "bi"
+   ]
+  },
+  {
+   "text": "びゃ",
+   "roman": [
+    "bya"
+   ]
+  },
+  {
+   "text": "びゅ",
+   "roman": [
+    "byu"
+   ]
+  },
+  {
+   "text": "びょ",
+   "roman": [
+    "byo"
+   ]
+  },
+  {
+   "text": "ぴ",
+   "roman": [
+    "pi"
+   ]
+  },
+  {
+   "text": "ぴゃ",
+   "roman": [
+    "pya"
+   ]
+  },
+  {
+   "text": "ぴゅ",
+   "roman": [
+    "pyu"
+   ]
+  },
+  {
+   "text": "ぴょ",
+   "roman": [
+    "pyo"
+   ]
+  },
+  {
+   "text": "ふ",
+   "roman": [
+    "fu"
+   ]
+  },
+  {
+   "text": "ふぁ",
+   "roman": [
+    "fa"
+   ]
+  },
+  {
+   "text": "ふぃ",
+   "roman": [
+    "fi"
+   ]
+  },
+  {
+   "text": "ふぇ",
+   "roman": [
+    "fe"
+   ]
+  },
+  {
+   "text": "ふぉ",
+   "roman": [
+    "fo"
+   ]
+  },
+  {
+   "text": "ふゅ",
+   "roman": [
+    "fyu"
+   ]
+  },
+  {
+   "text": "ぶ",
+   "roman": [
+    "bu"
+   ]
+  },
+  {
+   "text": "ぷ",
+   "roman": [
+    "pu"
+   ]
+  },
+  {
+   "text": "へ",
+   "roman": [
+    "he"
+   ]
+  },
+  {
+   "text": "べ",
+   "roman": [
+    "be"
+   ]
+  },
+  {
+   "text": "ぺ",
+   "roman": [
+    "pe"
+   ]
+  },
+  {
+   "text": "ほ",
+   "roman": [
+    "ho"
+   ]
+  },
+  {
+   "text": "ぼ",
+   "roman": [
+    "bo"
+   ]
+  },
+  {
+   "text": "ぽ",
+   "roman": [
+    "po"
+   ]
+  },
+  {
+   "text": "ま",
+   "roman": [
+    "ma"
+   ]
+  },
+  {
+   "text": "み",
+   "roman": [
+    "mi"
+   ]
+  },
+  {
+   "text": "みゃ",
+   "roman": [
+    "mya"
+   ]
+  },
+  {
+   "text": "みゅ",
+   "roman": [
+    "myu"
+   ]
+  },
+  {
+   "text": "みょ",
+   "roman": [
+    "myo"
+   ]
+  },
+  {
+   "text": "む",
+   "roman": [
+    "mu"
+   ]
+  },
+  {
+   "text": "め",
+   "roman": [
+    "me"
+   ]
+  },
+  {
+   "text": "も",
+   "roman": [
+    "mo"
+   ]
+  },
+  {
+   "text": "ゃ",
+   "roman": [
+    "ya"
+   ]
+  },
+  {
+   "text": "や",
+   "roman": [
+    "ya"
+   ]
+  },
+  {
+   "text": "ゅ",
+   "roman": [
+    "yu"
+   ]
+  },
+  {
+   "text": "ゆ",
+   "roman": [
+    "yu"
+   ]
+  },
+  {
+   "text": "ょ",
+   "roman": [
+    "yo"
+   ]
+  },
+  {
+   "text": "よ",
+   "roman": [
+    "yo"
+   ]
+  },
+  {
+   "text": "ら",
+   "roman": [
+    "ra"
+   ]
+  },
+  {
+   "text": "り",
+   "roman": [
+    "ri"
+   ]
+  },
+  {
+   "text": "りゃ",
+   "roman": [
+    "rya"
+   ]
+  },
+  {
+   "text": "りゅ",
+   "roman": [
+    "ryu"
+   ]
+  },
+  {
+   "text": "りょ",
+   "roman": [
+    "ryo"
+   ]
+  },
+  {
+   "text": "る",
+   "roman": [
+    "ru"
+   ]
+  },
+  {
+   "text": "れ",
+   "roman": [
+    "re"
+   ]
+  },
+  {
+   "text": "ろ",
+   "roman": [
+    "ro"
+   ]
+  },
+  {
+   "text": "ゎ",
+   "roman": [
+    "wa"
+   ]
+  },
+  {
+   "text": "わ",
+   "roman": [
+    "wa"
+   ]
+  },
+  {
+   "text": "ゐ",
+   "roman": [
+    "wi"
+   ]
+  },
+  {
+   "text": "ゑ",
+   "roman": [
+    "we"
+   ]
+  },
+  {
+   "text": "を",
+   "roman": [
+    "o"
+   ]
+  },
+  {
+   "text": "ん",
+   "roman": [
+    "n"
+   ]
+  },
+  {
+   "text": "ゔ",
+   "roman": [
+    "vu"
+   ]
+  },
+  {
+   "text": "ゔぁ",
+   "roman": [
+    "va"
+   ]
+  },
+  {
+   "text": "ゔぃ",
+   "roman": [
+    "vi"
+   ]
+  },
+  {
+   "text": "ゔぇ",
+   "roman": [
+    "ve"
+   ]
+  },
+  {
+   "text": "ゔぉ",
+   "roman": [
+    "vo"
+   ]
+  },
+  {
+   "text": "ゔゅ",
+   "roman": [
+    "vyu"
+   ]
+  },
+  {
+   "text": "ゕ",
+   "roman": [
+    "ka"
+   ]
+  },
+  {
+   "text": "ゖ",
+   "roman": [
+    "ke"
+   ]
+  },
+  {
+   "text": "一",
+   "roman": [
+    "hito"
+   ]
+  },
+  {
+   "text": "七",
+   "roman": [
+    "nana"
+   ]
+  },
+  {
+   "text": "万",
+   "roman": [
+    "man"
+   ]
+  },
+  {
+   "text": "丈",
+   "roman": [
+    "jou"
+   ]
+  },
+  {
+   "text": "三",
+   "roman": [
+    "mi"
+   ]
+  },
+  {
+   "text": "上",
+   "roman": [
+    "ue"
+   ]
+  },
+  {
+   "text": "下",
+   "roman": [
+    "shita"
+   ]
+  },
+  {
+   "text": "不安",
+   "roman": [
+    "fuan"
+   ]
+  },
+  {
+   "text": "世",
+   "roman": [
+    "yo"
+   ]
+  },
+  {
+   "text": "両",
+   "roman": [
+    "ryou"
+   ]
+  },
+  {
+   "text": "並",
+   "roman": [
+    "nara"
+   ]
+  },
+  {
+   "text": "中",
+   "roman": [
+    "naka"
+   ]
+  },
+  {
+   "text": "丸",
+   "roman": [
+    "maru"
+   ]
+  },
+  {
+   "text": "九",
+   "roman": [
+    "kokono"
+   ]
+  },
+  {
+   "text": "乱",
+   "roman": [
+    "mida"
+   ]
+  },
+  {
+   "text": "乾",
+   "roman": [
+    "kawa"
+   ]
+  },
+  {
+   "text": "事",
+   "roman": [
+    "koto"
+   ]
+  },
+  {
+   "text": "事実",
+   "roman": [
+    "jijitsu"
+   ]
+  },
+  {
+   "text": "二",
+   "roman": [
+    "fu"
+   ]
+  },
+  {
+   "text": "五",
+   "roman": [
+    "itsu"
+   ]
+  },
+  {
+   "text": "人",
+   "roman": [
+    "hito"
+   ]
+  },
+  {
+   "text": "仆",
+   "roman": [
+    "boku"
+   ]
+  },
+  {
+   "text": "今",
+   "roman": [
+    "ima"
+   ]
+  },
+  {
+   "text": "今2",
+   "roman": [
+    "ima"
+   ]
+  },
+  {
+   "text": "仏",
+   "roman": [
+    "hotoke"
+   ]
+  },
+  {
+   "text": "他",
+   "roman": [
+    "hoka"
+   ]
+  },
+  {
+   "text": "会",
+   "roman": [
+    "a"
+   ]
+  },
+  {
+   "text": "伝",
+   "roman": [
+    "tsuta"
+   ]
+  },
+  {
+   "text": "伸",
+   "roman": [
+    "no"
+   ]
+  },
+  {
+   "text": "低",
+   "roman": [
+    "hiku"
+   ]
+  },
+  {
+   "text": "何",
+   "roman": [
+    "nani"
+   ]
+  },
+  {
+   "text": "余",
+   "roman": [
+    "yo"
+   ]
+  },
+  {
+   "text": "使",
+   "roman": [
+    "shi"
+   ]
+  },
+  {
+   "text": "來",
+   "roman": [
+    "ku"
+   ]
+  },
+  {
+   "text": "供",
+   "roman": [
+    "domo"
+   ]
+  },
+  {
+   "text": "俺",
+   "roman": [
+    "ore"
+   ]
+  },
+  {
+   "text": "倍",
+   "roman": [
+    "bai"
+   ]
+  },
+  {
+   "text": "側",
+   "roman": [
+    "soba"
+   ]
+  },
+  {
+   "text": "側2",
+   "roman": [
+    "gawa"
+   ]
+  },
+  {
+   "text": "偽",
+   "roman": [
+    "itsuwa"
+   ]
+  },
+  {
+   "text": "傷",
+   "roman": [
+    "kizu"
+   ]
+  },
+  {
+   "text": "傷2",
+   "roman": [
+    "kizu"
+   ]
+  },
+  {
+   "text": "僕",
+   "roman": [
+    "boku"
+   ]
+  },
+  {
+   "text": "僕2",
+   "roman": [
+    "boku"
+   ]
+  },
+  {
+   "text": "億",
+   "roman": [
+    "oku"
+   ]
+  },
+  {
+   "text": "償",
+   "roman": [
+    "shou"
+   ]
+  },
+  {
+   "text": "優",
+   "roman": [
+    "yasa"
+   ]
+  },
+  {
+   "text": "兆",
+   "roman": [
+    "chou"
+   ]
+  },
+  {
+   "text": "先",
+   "roman": [
+    "saki"
+   ]
+  },
+  {
+   "text": "光",
+   "roman": [
+    "hikari"
+   ]
+  },
+  {
+   "text": "入",
+   "roman": [
+    "iri"
+   ]
+  },
+  {
+   "text": "全",
+   "roman": [
+    "zen"
+   ]
+  },
+  {
+   "text": "八",
+   "roman": [
+    "ya"
+   ]
+  },
+  {
+   "text": "六",
+   "roman": [
+    "mu"
+   ]
+  },
+  {
+   "text": "円",
+   "roman": [
+    "en"
+   ]
+  },
+  {
+   "text": "写真",
+   "roman": [
+    "shashin"
+   ]
+  },
+  {
+   "text": "冬",
+   "roman": [
+    "fuyu"
+   ]
+  },
+  {
+   "text": "冷",
+   "roman": [
+    "tsume"
+   ]
+  },
+  {
+   "text": "出",
+   "roman": [
+    "da"
+   ]
+  },
+  {
+   "text": "分",
+   "roman": [
+    "fun"
+   ]
+  },
+  {
+   "text": "初",
+   "roman": [
+    "sho"
+   ]
+  },
+  {
+   "text": "別",
+   "roman": [
+    "waka"
+   ]
+  },
+  {
+   "text": "刻",
+   "roman": [
+    "kiza"
+   ]
+  },
+  {
+   "text": "刻2",
+   "roman": [
+    "koku"
+   ]
+  },
+  {
+   "text": "前",
+   "roman": [
+    "mae"
+   ]
+  },
+  {
+   "text": "割",
+   "roman": [
+    "wari"
+   ]
+  },
+  {
+   "text": "力",
+   "roman": [
+    "chikara"
+   ]
+  },
+  {
+   "text": "助",
+   "roman": [
+    "tasu"
+   ]
+  },
+  {
+   "text": "勇",
+   "roman": [
+    "yuu"
+   ]
+  },
+  {
+   "text": "動",
+   "roman": [
+    "ugo"
+   ]
+  },
+  {
+   "text": "動2",
+   "roman": [
+    "ugo"
+   ]
+  },
+  {
+   "text": "勝",
+   "roman": [
+    "ka"
+   ]
+  },
+  {
+   "text": "匂",
+   "roman": [
+    "nio"
+   ]
+  },
+  {
+   "text": "包",
+   "roman": [
+    "tsutsu"
+   ]
+  },
+  {
+   "text": "北",
+   "roman": [
+    "kita"
+   ]
+  },
+  {
+   "text": "十",
+   "roman": [
+    "too"
+   ]
+  },
+  {
+   "text": "千",
+   "roman": [
+    "sen"
+   ]
+  },
+  {
+   "text": "半",
+   "roman": [
+    "han"
+   ]
+  },
+  {
+   "text": "南",
+   "roman": [
+    "minami"
+   ]
+  },
+  {
+   "text": "去",
+   "roman": [
+    "ko"
+   ]
+  },
+  {
+   "text": "口",
+   "roman": [
+    "kuchi"
+   ]
+  },
+  {
+   "text": "古",
+   "roman": [
+    "furu"
+   ]
+  },
+  {
+   "text": "叫",
+   "roman": [
+    "sake"
+   ]
+  },
+  {
+   "text": "右",
+   "roman": [
+    "migi"
+   ]
+  },
+  {
+   "text": "号",
+   "roman": [
+    "gou"
+   ]
+  },
+  {
+   "text": "各",
+   "roman": [
+    "kaku"
+   ]
+  },
+  {
+   "text": "名",
+   "roman": [
+    "na"
+   ]
+  },
+  {
+   "text": "向",
+   "roman": [
+    "mu"
+   ]
+  },
+  {
+   "text": "君",
+   "roman": [
+    "kimi"
+   ]
+  },
+  {
+   "text": "吹",
+   "roman": [
+    "fu"
+   ]
+  },
+  {
+   "text": "呟",
+   "roman": [
+    "tsubuya"
+   ]
+  },
+  {
+   "text": "周",
+   "roman": [
+    "shuu"
+   ]
+  },
+  {
+   "text": "味",
+   "roman": [
+    "aji"
+   ]
+  },
+  {
+   "text": "命",
+   "roman": [
+    "inochi"
+   ]
+  },
+  {
+   "text": "咲",
+   "roman": [
+    "sa"
+   ]
+  },
+  {
+   "text": "哀",
+   "roman": [
+    "ai"
+   ]
+  },
+  {
+   "text": "唇",
+   "roman": [
+    "kuchibiru"
+   ]
+  },
+  {
+   "text": "善",
+   "roman": [
+    "zen"
+   ]
+  },
+  {
+   "text": "喉",
+   "roman": [
+    "nodo"
+   ]
+  },
+  {
+   "text": "喜",
+   "roman": [
+    "yoroko"
+   ]
+  },
+  {
+   "text": "嘆",
+   "roman": [
+    "nage"
+   ]
+  },
+  {
+   "text": "嘘",
+   "roman": [
+    "uso"
+   ]
+  },
+  {
+   "text": "嘘2",
+   "roman": [
+    "uso"
+   ]
+  },
+  {
+   "text": "囁",
+   "roman": [
+    "sasaya"
+   ]
+  },
+  {
+   "text": "四",
+   "roman": [
+    "yo"
+   ]
+  },
+  {
+   "text": "回",
+   "roman": [
+    "kai"
+   ]
+  },
+  {
+   "text": "國",
+   "roman": [
+    "kuni"
+   ]
+  },
+  {
+   "text": "園",
+   "roman": [
+    "en"
+   ]
+  },
+  {
+   "text": "圓",
+   "roman": [
+    "en"
+   ]
+  },
+  {
+   "text": "圖",
+   "roman": [
+    "zu"
+   ]
+  },
+  {
+   "text": "團",
+   "roman": [
+    "dan"
+   ]
+  },
+  {
+   "text": "城",
+   "roman": [
+    "shiro"
+   ]
+  },
+  {
+   "text": "場",
+   "roman": [
+    "ba"
+   ]
+  },
+  {
+   "text": "塔",
+   "roman": [
+    "tou"
+   ]
+  },
+  {
+   "text": "塗",
+   "roman": [
+    "nu"
+   ]
+  },
+  {
+   "text": "塩",
+   "roman": [
+    "shio"
+   ]
+  },
+  {
+   "text": "壁",
+   "roman": [
+    "kabe"
+   ]
+  },
+  {
+   "text": "壊",
+   "roman": [
+    "kowa"
+   ]
+  },
+  {
+   "text": "声",
+   "roman": [
+    "koe"
+   ]
+  },
+  {
+   "text": "変",
+   "roman": [
+    "ka"
+   ]
+  },
+  {
+   "text": "夏",
+   "roman": [
+    "natsu"
+   ]
+  },
+  {
+   "text": "夕",
+   "roman": [
+    "yuu"
+   ]
+  },
+  {
+   "text": "外",
+   "roman": [
+    "soto"
+   ]
+  },
+  {
+   "text": "夜",
+   "roman": [
+    "yoru"
+   ]
+  },
+  {
+   "text": "夢",
+   "roman": [
+    "yume"
+   ]
+  },
+  {
+   "text": "夢2",
+   "roman": [
+    "yume"
+   ]
+  },
+  {
+   "text": "夢3",
+   "roman": [
+    "yume"
+   ]
+  },
+  {
+   "text": "大",
+   "roman": [
+    "oo"
+   ]
+  },
+  {
+   "text": "天",
+   "roman": [
+    "ten"
+   ]
+  },
+  {
+   "text": "天使2",
+   "roman": [
+    "tenshi"
+   ]
+  },
+  {
+   "text": "太",
+   "roman": [
+    "tai"
+   ]
+  },
+  {
+   "text": "太2",
+   "roman": [
+    "futo"
+   ]
+  },
+  {
+   "text": "夫",
+   "roman": [
+    "bu"
+   ]
+  },
+  {
+   "text": "失望",
+   "roman": [
+    "shitsubou"
+   ]
+  },
+  {
+   "text": "奇",
+   "roman": [
+    "ki"
+   ]
+  },
+  {
+   "text": "奏",
+   "roman": [
+    "kana"
+   ]
+  },
+  {
+   "text": "奥",
+   "roman": [
+    "oku"
+   ]
+  },
+  {
+   "text": "奴",
+   "roman": [
+    "yatsu"
+   ]
+  },
+  {
+   "text": "妖精",
+   "roman": [
+    "yousei"
+   ]
+  },
+  {
+   "text": "始",
+   "roman": [
+    "haji"
+   ]
+  },
+  {
+   "text": "始2",
+   "roman": [
+    "hajime"
+   ]
+  },
+  {
+   "text": "姿",
+   "roman": [
+    "sugata"
+   ]
+  },
+  {
+   "text": "嬉",
+   "roman": [
+    "ure"
+   ]
+  },
+  {
+   "text": "子",
+   "roman": [
+    "ko"
+   ]
+  },
+  {
+   "text": "字",
+   "roman": [
+    "ji"
+   ]
+  },
+  {
+   "text": "孤",
+   "roman": [
+    "ko"
+   ]
+  },
+  {
+   "text": "守",
+   "roman": [
+    "mamo"
+   ]
+  },
+  {
+   "text": "実",
+   "roman": [
+    "mi"
+   ]
+  },
+  {
+   "text": "家",
+   "roman": [
+    "ie"
+   ]
+  },
+  {
+   "text": "寂",
+   "roman": [
+    "sabi"
+   ]
+  },
+  {
+   "text": "寄",
+   "roman": [
+    "yo"
+   ]
+  },
+  {
+   "text": "密",
+   "roman": [
+    "mitsu"
+   ]
+  },
+  {
+   "text": "寒",
+   "roman": [
+    "samu"
+   ]
+  },
+  {
+   "text": "寝",
+   "roman": [
+    "ne"
+   ]
+  },
+  {
+   "text": "實",
+   "roman": [
+    "jitsu"
+   ]
+  },
+  {
+   "text": "寫",
+   "roman": [
+    "sha"
+   ]
+  },
+  {
+   "text": "小",
+   "roman": [
+    "chii"
+   ]
+  },
+  {
+   "text": "届",
+   "roman": [
+    "todo"
+   ]
+  },
+  {
+   "text": "屋",
+   "roman": [
+    "ya"
+   ]
+  },
+  {
+   "text": "屋根",
+   "roman": [
+    "yane"
+   ]
+  },
+  {
+   "text": "履",
+   "roman": [
+    "ha"
+   ]
+  },
+  {
+   "text": "山",
+   "roman": [
+    "yama"
+   ]
+  },
+  {
+   "text": "岸",
+   "roman": [
+    "kishi"
+   ]
+  },
+  {
+   "text": "島",
+   "roman": [
+    "shima"
+   ]
+  },
+  {
+   "text": "崩",
+   "roman": [
+    "kuzu"
+   ]
+  },
+  {
+   "text": "嵐",
+   "roman": [
+    "arashi"
+   ]
+  },
+  {
+   "text": "川",
+   "roman": [
+    "kawa"
+   ]
+  },
+  {
+   "text": "左",
+   "roman": [
+    "hidari"
+   ]
+  },
+  {
+   "text": "己",
+   "roman": [
+    "onore"
+   ]
+  },
+  {
+   "text": "希",
+   "roman": [
+    "ki"
+   ]
+  },
+  {
+   "text": "希望2",
+   "roman": [
+    "kibou"
+   ]
+  },
+  {
+   "text": "年",
+   "roman": [
+    "toshi"
+   ]
+  },
+  {
+   "text": "幹",
+   "roman": [
+    "miki"
+   ]
+  },
+  {
+   "text": "幻",
+   "roman": [
+    "maboroshi"
+   ]
+  },
+  {
+   "text": "幼",
+   "roman": [
+    "osana"
+   ]
+  },
+  {
+   "text": "幾",
+   "roman": [
+    "iku"
+   ]
+  },
+  {
+   "text": "広",
+   "roman": [
+    "hiro"
+   ]
+  },
+  {
+   "text": "床",
+   "roman": [
+    "yuka"
+   ]
+  },
+  {
+   "text": "底",
+   "roman": [
+    "soko"
+   ]
+  },
+  {
+   "text": "店",
+   "roman": [
+    "mise"
+   ]
+  },
+  {
+   "text": "度",
+   "roman": [
+    "do"
+   ]
+  },
+  {
+   "text": "度2",
+   "roman": [
+    "tabi"
+   ]
+  },
+  {
+   "text": "庭",
+   "roman": [
+    "niwa"
+   ]
+  },
+  {
+   "text": "引",
+   "roman": [
+    "hi"
+   ]
+  },
+  {
+   "text": "弱",
+   "roman": [
+    "yowa"
+   ]
+  },
+  {
+   "text": "強",
+   "roman": [
+    "tsuyo"
+   ]
+  },
+  {
+   "text": "当",
+   "roman": [
+    "tou"
+   ]
+  },
+  {
+   "text": "形",
+   "roman": [
+    "katachi"
+   ]
+  },
+  {
+   "text": "彫",
+   "roman": [
+    "ho"
+   ]
+  },
+  {
+   "text": "影",
+   "roman": [
+    "kage"
+   ]
+  },
+  {
+   "text": "彼",
+   "roman": [
+    "kare"
+   ]
+  },
+  {
+   "text": "彼女",
+   "roman": [
+    "kanojo"
+   ]
+  },
+  {
+   "text": "後",
+   "roman": [
+    "go"
+   ]
+  },
+  {
+   "text": "心",
+   "roman": [
+    "kokoro"
+   ]
+  },
+  {
+   "text": "心配",
+   "roman": [
+    "shinpai"
+   ]
+  },
+  {
+   "text": "志",
+   "roman": [
+    "kokorozashi"
+   ]
+  },
+  {
+   "text": "忘",
+   "roman": [
+    "wasu"
+   ]
+  },
+  {
+   "text": "念",
+   "roman": [
+    "nen"
+   ]
+  },
+  {
+   "text": "怒2",
+   "roman": [
+    "ikari"
+   ]
+  },
+  {
+   "text": "思",
+   "roman": [
+    "omo"
+   ]
+  },
+  {
+   "text": "恋",
+   "roman": [
+    "koi"
+   ]
+  },
+  {
+   "text": "恐怖",
+   "roman": [
+    "kyoufu"
+   ]
+  },
+  {
+   "text": "息",
+   "roman": [
+    "iki"
+   ]
+  },
+  {
+   "text": "悪",
+   "roman": [
+    "waru"
+   ]
+  },
+  {
+   "text": "悪魔",
+   "roman": [
+    "akuma"
+   ]
+  },
+  {
+   "text": "悲",
+   "roman": [
+    "kana"
+   ]
+  },
+  {
+   "text": "情",
+   "roman": [
+    "jou"
+   ]
+  },
+  {
+   "text": "想",
+   "roman": [
+    "omoi"
+   ]
+  },
+  {
+   "text": "意",
+   "roman": [
+    "i"
+   ]
+  },
+  {
+   "text": "愛",
+   "roman": [
+    "ai"
+   ]
+  },
+  {
+   "text": "愛2",
+   "roman": [
+    "ai"
+   ]
+  },
+  {
+   "text": "感",
+   "roman": [
+    "kan"
+   ]
+  },
+  {
+   "text": "憶",
+   "roman": [
+    "oku"
+   ]
+  },
+  {
+   "text": "戦",
+   "roman": [
+    "tataka"
+   ]
+  },
+  {
+   "text": "所",
+   "roman": [
+    "tokoro"
+   ]
+  },
+  {
+   "text": "扉",
+   "roman": [
+    "tobira"
+   ]
+  },
+  {
+   "text": "手",
+   "roman": [
+    "te"
+   ]
+  },
+  {
+   "text": "手紙",
+   "roman": [
+    "tegami"
+   ]
+  },
+  {
+   "text": "折",
+   "roman": [
+    "o"
+   ]
+  },
+  {
+   "text": "折2",
+   "roman": [
+    "ori"
+   ]
+  },
+  {
+   "text": "抜",
+   "roman": [
+    "nu"
+   ]
+  },
+  {
+   "text": "持",
+   "roman": [
+    "mo"
+   ]
+  },
+  {
+   "text": "指",
+   "roman": [
+    "yubi"
+   ]
+  },
+  {
+   "text": "掠",
+   "roman": [
+    "kasu"
+   ]
+  },
+  {
+   "text": "掴",
+   "roman": [
+    "tsuka"
+   ]
+  },
+  {
+   "text": "揃",
+   "roman": [
+    "soro"
+   ]
+  },
+  {
+   "text": "描",
+   "roman": [
+    "ega"
+   ]
+  },
+  {
+   "text": "握",
+   "roman": [
+    "nigi"
+   ]
+  },
+  {
+   "text": "揺",
+   "roman": [
+    "yu"
+   ]
+  },
+  {
+   "text": "撫",
+   "roman": [
+    "na"
+   ]
+  },
+  {
+   "text": "擦",
+   "roman": [
+    "su"
+   ]
+  },
+  {
+   "text": "攻",
+   "roman": [
+    "se"
+   ]
+  },
+  {
+   "text": "故",
+   "roman": [
+    "yue"
+   ]
+  },
+  {
+   "text": "救",
+   "roman": [
+    "suku"
+   ]
+  },
+  {
+   "text": "散",
+   "roman": [
+    "chi"
+   ]
+  },
+  {
+   "text": "数",
+   "roman": [
+    "kazu"
+   ]
+  },
+  {
+   "text": "文",
+   "roman": [
+    "bun"
+   ]
+  },
+  {
+   "text": "新",
+   "roman": [
+    "atara"
+   ]
+  },
+  {
+   "text": "方",
+   "roman": [
+    "kata"
+   ]
+  },
+  {
+   "text": "日",
+   "roman": [
+    "hi"
+   ]
+  },
+  {
+   "text": "早",
+   "roman": [
+    "haya"
+   ]
+  },
+  {
+   "text": "明",
+   "roman": [
+    "a"
+   ]
+  },
+  {
+   "text": "明2",
+   "roman": [
+    "ashita"
+   ]
+  },
+  {
+   "text": "昔",
+   "roman": [
+    "mukashi"
+   ]
+  },
+  {
+   "text": "星",
+   "roman": [
+    "hoshi"
+   ]
+  },
+  {
+   "text": "春",
+   "roman": [
+    "haru"
+   ]
+  },
+  {
+   "text": "昨",
+   "roman": [
+    "kinou"
+   ]
+  },
+  {
+   "text": "昼",
+   "roman": [
+    "hiru"
+   ]
+  },
+  {
+   "text": "時",
+   "roman": [
+    "toki"
+   ]
+  },
+  {
+   "text": "晩",
+   "roman": [
+    "ban"
+   ]
+  },
+  {
+   "text": "暁",
+   "roman": [
+    "akatsuki"
+   ]
+  },
+  {
+   "text": "暑",
+   "roman": [
+    "atsu"
+   ]
+  },
+  {
+   "text": "暖",
+   "roman": [
+    "atata"
+   ]
+  },
+  {
+   "text": "曲",
+   "roman": [
+    "ma"
+   ]
+  },
+  {
+   "text": "曲2",
+   "roman": [
+    "kyoku"
+   ]
+  },
+  {
+   "text": "書",
+   "roman": [
+    "sho"
+   ]
+  },
+  {
+   "text": "最",
+   "roman": [
+    "sai"
+   ]
+  },
+  {
+   "text": "會",
+   "roman": [
+    "a"
+   ]
+  },
+  {
+   "text": "月",
+   "roman": [
+    "tsuki"
+   ]
+  },
+  {
+   "text": "月2",
+   "roman": [
+    "tsuki"
+   ]
+  },
+  {
+   "text": "望",
+   "roman": [
+    "bou"
+   ]
+  },
+  {
+   "text": "朝",
+   "roman": [
+    "asa"
+   ]
+  },
+  {
+   "text": "期",
+   "roman": [
+    "ki"
+   ]
+  },
+  {
+   "text": "期待",
+   "roman": [
+    "kitai"
+   ]
+  },
+  {
+   "text": "木",
+   "roman": [
+    "ki"
+   ]
+  },
+  {
+   "text": "未",
+   "roman": [
+    "mi"
+   ]
+  },
+  {
+   "text": "本",
+   "roman": [
+    "hon"
+   ]
+  },
+  {
+   "text": "本2",
+   "roman": [
+    "hon"
+   ]
+  },
+  {
+   "text": "束",
+   "roman": [
+    "soku"
+   ]
+  },
+  {
+   "text": "来",
+   "roman": [
+    "ku"
+   ]
+  },
+  {
+   "text": "東",
+   "roman": [
+    "higashi"
+   ]
+  },
+  {
+   "text": "松",
+   "roman": [
+    "matsu"
+   ]
+  },
+  {
+   "text": "林",
+   "roman": [
+    "hayashi"
+   ]
+  },
+  {
+   "text": "枝",
+   "roman": [
+    "eda"
+   ]
+  },
+  {
+   "text": "枯",
+   "roman": [
+    "ka"
+   ]
+  },
+  {
+   "text": "染",
+   "roman": [
+    "so"
+   ]
+  },
+  {
+   "text": "柳",
+   "roman": [
+    "yanagi"
+   ]
+  },
+  {
+   "text": "根",
+   "roman": [
+    "ne"
+   ]
+  },
+  {
+   "text": "桃",
+   "roman": [
+    "momo"
+   ]
+  },
+  {
+   "text": "桜",
+   "roman": [
+    "sakura"
+   ]
+  },
+  {
+   "text": "梅",
+   "roman": [
+    "ume"
+   ]
+  },
+  {
+   "text": "森",
+   "roman": [
+    "mori"
+   ]
+  },
+  {
+   "text": "椿",
+   "roman": [
+    "tsubaki"
+   ]
+  },
+  {
+   "text": "楓",
+   "roman": [
+    "kaede"
+   ]
+  },
+  {
+   "text": "楽",
+   "roman": [
+    "tano"
+   ]
+  },
+  {
+   "text": "様",
+   "roman": [
+    "sama"
+   ]
+  },
+  {
+   "text": "樂",
+   "roman": [
+    "gaku"
+   ]
+  },
+  {
+   "text": "横",
+   "roman": [
+    "yoko"
+   ]
+  },
+  {
+   "text": "橋",
+   "roman": [
+    "hashi"
+   ]
+  },
+  {
+   "text": "歌",
+   "roman": [
+    "uta"
+   ]
+  },
+  {
+   "text": "歡",
+   "roman": [
+    "kan"
+   ]
+  },
+  {
+   "text": "止",
+   "roman": [
+    "to"
+   ]
+  },
+  {
+   "text": "止2",
+   "roman": [
+    "yame"
+   ]
+  },
+  {
+   "text": "正",
+   "roman": [
+    "tada"
+   ]
+  },
+  {
+   "text": "歳",
+   "roman": [
+    "toshi"
+   ]
+  },
+  {
+   "text": "死",
+   "roman": [
+    "shi"
+   ]
+  },
+  {
+   "text": "殺",
+   "roman": [
+    "koro"
+   ]
+  },
+  {
+   "text": "毎",
+   "roman": [
+    "mai"
+   ]
+  },
+  {
+   "text": "気",
+   "roman": [
+    "ki"
+   ]
+  },
+  {
+   "text": "氣",
+   "roman": [
+    "ki"
+   ]
+  },
+  {
+   "text": "永",
+   "roman": [
+    "ei"
+   ]
+  },
+  {
+   "text": "汗",
+   "roman": [
+    "ase"
+   ]
+  },
+  {
+   "text": "池",
+   "roman": [
+    "ike"
+   ]
+  },
+  {
+   "text": "決",
+   "roman": [
+    "ki"
+   ]
+  },
+  {
+   "text": "沈",
+   "roman": [
+    "shizu"
+   ]
+  },
+  {
+   "text": "河",
+   "roman": [
+    "kawa"
+   ]
+  },
+  {
+   "text": "泉",
+   "roman": [
+    "izumi"
+   ]
+  },
+  {
+   "text": "法",
+   "roman": [
+    "hou"
+   ]
+  },
+  {
+   "text": "波",
+   "roman": [
+    "nami"
+   ]
+  },
+  {
+   "text": "泳",
+   "roman": [
+    "oyo"
+   ]
+  },
+  {
+   "text": "流",
+   "roman": [
+    "naga"
+   ]
+  },
+  {
+   "text": "浅",
+   "roman": [
+    "asa"
+   ]
+  },
+  {
+   "text": "浜",
+   "roman": [
+    "hama"
+   ]
+  },
+  {
+   "text": "浮",
+   "roman": [
+    "u"
+   ]
+  },
+  {
+   "text": "海",
+   "roman": [
+    "umi"
+   ]
+  },
+  {
+   "text": "浸",
+   "roman": [
+    "hita"
+   ]
+  },
+  {
+   "text": "涙",
+   "roman": [
+    "namida"
+   ]
+  },
+  {
+   "text": "涼",
+   "roman": [
+    "suzu"
+   ]
+  },
+  {
+   "text": "深",
+   "roman": [
+    "fuka"
+   ]
+  },
+  {
+   "text": "深夜",
+   "roman": [
+    "shin'ya"
+   ]
+  },
+  {
+   "text": "混",
+   "roman": [
+    "ma"
+   ]
+  },
+  {
+   "text": "清",
+   "roman": [
+    "kiyo"
+   ]
+  },
+  {
+   "text": "渡",
+   "roman": [
+    "wata"
+   ]
+  },
+  {
+   "text": "温",
+   "roman": [
+    "atata"
+   ]
+  },
+  {
+   "text": "湖",
+   "roman": [
+    "mizuumi"
+   ]
+  },
+  {
+   "text": "溢",
+   "roman": [
+    "afu"
+   ]
+  },
+  {
+   "text": "溺",
+   "roman": [
+    "obo"
+   ]
+  },
+  {
+   "text": "滅",
+   "roman": [
+    "horo"
+   ]
+  },
+  {
+   "text": "滝",
+   "roman": [
+    "taki"
+   ]
+  },
+  {
+   "text": "潜",
+   "roman": [
+    "mogu"
+   ]
+  },
+  {
+   "text": "潤",
+   "roman": [
+    "uruo"
+   ]
+  },
+  {
+   "text": "潮",
+   "roman": [
+    "shio"
+   ]
+  },
+  {
+   "text": "澄",
+   "roman": [
+    "su"
+   ]
+  },
+  {
+   "text": "濁",
+   "roman": [
+    "nigo"
+   ]
+  },
+  {
+   "text": "濡",
+   "roman": [
+    "nu"
+   ]
+  },
+  {
+   "text": "灣",
+   "roman": [
+    "wan"
+   ]
+  },
+  {
+   "text": "点",
+   "roman": [
+    "ten"
+   ]
+  },
+  {
+   "text": "為",
+   "roman": [
+    "tame"
+   ]
+  },
+  {
+   "text": "無",
+   "roman": [
+    "mu"
+   ]
+  },
+  {
+   "text": "煌",
+   "roman": [
+    "kira"
+   ]
+  },
+  {
+   "text": "熟",
+   "roman": [
+    "u"
+   ]
+  },
+  {
+   "text": "熱",
+   "roman": [
+    "netsu"
+   ]
+  },
+  {
+   "text": "熱2",
+   "roman": [
+    "netsu"
+   ]
+  },
+  {
+   "text": "爪",
+   "roman": [
+    "tsume"
+   ]
+  },
+  {
+   "text": "片",
+   "roman": [
+    "kata"
+   ]
+  },
+  {
+   "text": "物",
+   "roman": [
+    "mono"
+   ]
+  },
+  {
+   "text": "犬",
+   "roman": [
+    "inu"
+   ]
+  },
+  {
+   "text": "独",
+   "roman": [
+    "doku"
+   ]
+  },
+  {
+   "text": "狭",
+   "roman": [
+    "sema"
+   ]
+  },
+  {
+   "text": "猫",
+   "roman": [
+    "neko"
+   ]
+  },
+  {
+   "text": "現",
+   "roman": [
+    "arawa"
+   ]
+  },
+  {
+   "text": "現実",
+   "roman": [
+    "genjitsu"
+   ]
+  },
+  {
+   "text": "理想",
+   "roman": [
+    "risou"
+   ]
+  },
+  {
+   "text": "甘",
+   "roman": [
+    "ama"
+   ]
+  },
+  {
+   "text": "生",
+   "roman": [
+    "i"
+   ]
+  },
+  {
+   "text": "由",
+   "roman": [
+    "yuu"
+   ]
+  },
+  {
+   "text": "界",
+   "roman": [
+    "kai"
+   ]
+  },
+  {
+   "text": "番",
+   "roman": [
+    "ban"
+   ]
+  },
+  {
+   "text": "畫",
+   "roman": [
+    "ga"
+   ]
+  },
+  {
+   "text": "痛",
+   "roman": [
+    "ita"
+   ]
+  },
+  {
+   "text": "白",
+   "roman": [
+    "shiro"
+   ]
+  },
+  {
+   "text": "百",
+   "roman": [
+    "hyaku"
+   ]
+  },
+  {
+   "text": "皆",
+   "roman": [
+    "mina"
+   ]
+  },
+  {
+   "text": "目",
+   "roman": [
+    "me"
+   ]
+  },
+  {
+   "text": "眉",
+   "roman": [
+    "mayu"
+   ]
+  },
+  {
+   "text": "真",
+   "roman": [
+    "shin"
+   ]
+  },
+  {
+   "text": "真夜中",
+   "roman": [
+    "mayonaka"
+   ]
+  },
+  {
+   "text": "真実",
+   "roman": [
+    "shinjitsu"
+   ]
+  },
+  {
+   "text": "眠",
+   "roman": [
+    "nemu"
+   ]
+  },
+  {
+   "text": "着",
+   "roman": [
+    "ki"
+   ]
+  },
+  {
+   "text": "瞑",
+   "roman": [
+    "tsumu"
+   ]
+  },
+  {
+   "text": "瞬",
+   "roman": [
+    "matata"
+   ]
+  },
+  {
+   "text": "瞳",
+   "roman": [
+    "hitomi"
+   ]
+  },
+  {
+   "text": "知",
+   "roman": [
+    "shi"
+   ]
+  },
+  {
+   "text": "砕",
+   "roman": [
+    "kuda"
+   ]
+  },
+  {
+   "text": "磨",
+   "roman": [
+    "miga"
+   ]
+  },
+  {
+   "text": "神",
+   "roman": [
+    "kami"
+   ]
+  },
+  {
+   "text": "私",
+   "roman": [
+    "watashi"
+   ]
+  },
+  {
+   "text": "秋",
+   "roman": [
+    "aki"
+   ]
+  },
+  {
+   "text": "秒",
+   "roman": [
+    "byou"
+   ]
+  },
+  {
+   "text": "秘",
+   "roman": [
+    "hi"
+   ]
+  },
+  {
+   "text": "種",
+   "roman": [
+    "tane"
+   ]
+  },
+  {
+   "text": "空",
+   "roman": [
+    "sora"
+   ]
+  },
+  {
+   "text": "窓",
+   "roman": [
+    "mado"
+   ]
+  },
+  {
+   "text": "端",
+   "roman": [
+    "hashi"
+   ]
+  },
+  {
+   "text": "竹",
+   "roman": [
+    "take"
+   ]
+  },
+  {
+   "text": "笑",
+   "roman": [
+    "wara"
+   ]
+  },
+  {
+   "text": "第",
+   "roman": [
+    "dai"
+   ]
+  },
+  {
+   "text": "等",
+   "roman": [
+    "nado"
+   ]
+  },
+  {
+   "text": "約",
+   "roman": [
+    "yaku"
+   ]
+  },
+  {
+   "text": "純",
+   "roman": [
+    "jun"
+   ]
+  },
+  {
+   "text": "紙",
+   "roman": [
+    "kami"
+   ]
+  },
+  {
+   "text": "細",
+   "roman": [
+    "hoso"
+   ]
+  },
+  {
+   "text": "終",
+   "roman": [
+    "owa"
+   ]
+  },
+  {
+   "text": "終2",
+   "roman": [
+    "owari"
+   ]
+  },
+  {
+   "text": "結",
+   "roman": [
+    "musu"
+   ]
+  },
+  {
+   "text": "絡",
+   "roman": [
+    "kara"
+   ]
+  },
+  {
+   "text": "絵",
+   "roman": [
+    "e"
+   ]
+  },
+  {
+   "text": "絶望",
+   "roman": [
+    "zetsubou"
+   ]
+  },
+  {
+   "text": "続",
+   "roman": [
+    "tsuzu"
+   ]
+  },
+  {
+   "text": "総",
+   "roman": [
+    "sou"
+   ]
+  },
+  {
+   "text": "線",
+   "roman": [
+    "sen"
+   ]
+  },
+  {
+   "text": "編",
+   "roman": [
+    "a"
+   ]
+  },
+  {
+   "text": "縫",
+   "roman": [
+    "nu"
+   ]
+  },
+  {
+   "text": "縮",
+   "roman": [
+    "chiji"
+   ]
+  },
+  {
+   "text": "織",
+   "roman": [
+    "o"
+   ]
+  },
+  {
+   "text": "罪",
+   "roman": [
+    "tsumi"
+   ]
+  },
+  {
+   "text": "罰",
+   "roman": [
+    "batsu"
+   ]
+  },
+  {
+   "text": "美",
+   "roman": [
+    "utsuku"
+   ]
+  },
+  {
+   "text": "羽",
+   "roman": [
+    "hane"
+   ]
+  },
+  {
+   "text": "翔",
+   "roman": [
+    "to"
+   ]
+  },
+  {
+   "text": "翼",
+   "roman": [
+    "tsubasa"
+   ]
+  },
+  {
+   "text": "老",
+   "roman": [
+    "o"
+   ]
+  },
+  {
+   "text": "者",
+   "roman": [
+    "mono"
+   ]
+  },
+  {
+   "text": "耳",
+   "roman": [
+    "mimi"
+   ]
+  },
+  {
+   "text": "聞",
+   "roman": [
+    "ki"
+   ]
+  },
+  {
+   "text": "聲",
+   "roman": [
+    "koe"
+   ]
+  },
+  {
+   "text": "聽",
+   "roman": [
+    "ki"
+   ]
+  },
+  {
+   "text": "肌",
+   "roman": [
+    "hada"
+   ]
+  },
+  {
+   "text": "肩",
+   "roman": [
+    "kata"
+   ]
+  },
+  {
+   "text": "背",
+   "roman": [
+    "se"
+   ]
+  },
+  {
+   "text": "胸",
+   "roman": [
+    "mune"
+   ]
+  },
+  {
+   "text": "脱",
+   "roman": [
+    "nu"
+   ]
+  },
+  {
+   "text": "腐",
+   "roman": [
+    "kusa"
+   ]
+  },
+  {
+   "text": "腕",
+   "roman": [
+    "ude"
+   ]
+  },
+  {
+   "text": "腰",
+   "roman": [
+    "koshi"
+   ]
+  },
+  {
+   "text": "膝",
+   "roman": [
+    "hiza"
+   ]
+  },
+  {
+   "text": "自",
+   "roman": [
+    "ji"
+   ]
+  },
+  {
+   "text": "自2",
+   "roman": [
+    "mizuka"
+   ]
+  },
+  {
+   "text": "舞",
+   "roman": [
+    "ma"
+   ]
+  },
+  {
+   "text": "色",
+   "roman": [
+    "iro"
+   ]
+  },
+  {
+   "text": "花",
+   "roman": [
+    "hana"
+   ]
+  },
+  {
+   "text": "芽",
+   "roman": [
+    "me"
+   ]
+  },
+  {
+   "text": "若",
+   "roman": [
+    "waka"
+   ]
+  },
+  {
+   "text": "苦",
+   "roman": [
+    "kuru"
+   ]
+  },
+  {
+   "text": "草",
+   "roman": [
+    "kusa"
+   ]
+  },
+  {
+   "text": "菊",
+   "roman": [
+    "kiku"
+   ]
+  },
+  {
+   "text": "萎",
+   "roman": [
+    "shio"
+   ]
+  },
+  {
+   "text": "落",
+   "roman": [
+    "o"
+   ]
+  },
+  {
+   "text": "葉",
+   "roman": [
+    "ha"
+   ]
+  },
+  {
+   "text": "葉2",
+   "roman": [
+    "ha"
+   ]
+  },
+  {
+   "text": "葵",
+   "roman": [
+    "aoi"
+   ]
+  },
+  {
+   "text": "蓮",
+   "roman": [
+    "hasu"
+   ]
+  },
+  {
+   "text": "蕾",
+   "roman": [
+    "tsubomi"
+   ]
+  },
+  {
+   "text": "藤",
+   "roman": [
+    "fuji"
+   ]
+  },
+  {
+   "text": "蘭",
+   "roman": [
+    "ran"
+   ]
+  },
+  {
+   "text": "虫",
+   "roman": [
+    "mushi"
+   ]
+  },
+  {
+   "text": "虹",
+   "roman": [
+    "niji"
+   ]
+  },
+  {
+   "text": "蜂",
+   "roman": [
+    "hachi"
+   ]
+  },
+  {
+   "text": "蝶",
+   "roman": [
+    "chou"
+   ]
+  },
+  {
+   "text": "血",
+   "roman": [
+    "chi"
+   ]
+  },
+  {
+   "text": "行",
+   "roman": [
+    "i"
+   ]
+  },
+  {
+   "text": "街",
+   "roman": [
+    "machi"
+   ]
+  },
+  {
+   "text": "被",
+   "roman": [
+    "kabu"
+   ]
+  },
+  {
+   "text": "裂",
+   "roman": [
+    "sa"
+   ]
+  },
+  {
+   "text": "西",
+   "roman": [
+    "nishi"
+   ]
+  },
+  {
+   "text": "覆",
+   "roman": [
+    "oo"
+   ]
+  },
+  {
+   "text": "見",
+   "roman": [
+    "mi"
+   ]
+  },
+  {
+   "text": "覚",
+   "roman": [
+    "obo"
+   ]
+  },
+  {
+   "text": "覚2",
+   "roman": [
+    "same"
+   ]
+  },
+  {
+   "text": "角",
+   "roman": [
+    "kado"
+   ]
+  },
+  {
+   "text": "触",
+   "roman": [
+    "fure"
+   ]
+  },
+  {
+   "text": "言",
+   "roman": [
+    "koto"
+   ]
+  },
+  {
+   "text": "記",
+   "roman": [
+    "ki"
+   ]
+  },
+  {
+   "text": "記2",
+   "roman": [
+    "ki"
+   ]
+  },
+  {
+   "text": "訳",
+   "roman": [
+    "wake"
+   ]
+  },
+  {
+   "text": "詞",
+   "roman": [
+    "kotoba"
+   ]
+  },
+  {
+   "text": "詠",
+   "roman": [
+    "uta"
+   ]
+  },
+  {
+   "text": "詩",
+   "roman": [
+    "shi"
+   ]
+  },
+  {
+   "text": "話",
+   "roman": [
+    "hanashi"
+   ]
+  },
+  {
+   "text": "話2",
+   "roman": [
+    "hanashi"
+   ]
+  },
+  {
+   "text": "話3",
+   "roman": [
+    "wa"
+   ]
+  },
+  {
+   "text": "語",
+   "roman": [
+    "kata"
+   ]
+  },
+  {
+   "text": "說",
+   "roman": [
+    "to"
+   ]
+  },
+  {
+   "text": "誰",
+   "roman": [
+    "dare"
+   ]
+  },
+  {
+   "text": "讀",
+   "roman": [
+    "yo"
+   ]
+  },
+  {
+   "text": "負",
+   "roman": [
+    "ma"
+   ]
+  },
+  {
+   "text": "贈",
+   "roman": [
+    "oku"
+   ]
+  },
+  {
+   "text": "赤",
+   "roman": [
+    "aka"
+   ]
+  },
+  {
+   "text": "起",
+   "roman": [
+    "o"
+   ]
+  },
+  {
+   "text": "超",
+   "roman": [
+    "ko"
+   ]
+  },
+  {
+   "text": "越",
+   "roman": [
+    "ko"
+   ]
+  },
+  {
+   "text": "足",
+   "roman": [
+    "ashi"
+   ]
+  },
+  {
+   "text": "跡",
+   "roman": [
+    "seki"
+   ]
+  },
+  {
+   "text": "踊",
+   "roman": [
+    "odo"
+   ]
+  },
+  {
+   "text": "踏",
+   "roman": [
+    "fumi"
+   ]
+  },
+  {
+   "text": "車",
+   "roman": [
+    "kuruma"
+   ]
+  },
+  {
+   "text": "輝",
+   "roman": [
+    "kagaya"
+   ]
+  },
+  {
+   "text": "辛",
+   "roman": [
+    "tsura"
+   ]
+  },
+  {
+   "text": "辺",
+   "roman": [
+    "atari"
+   ]
+  },
+  {
+   "text": "込",
+   "roman": [
+    "ko"
+   ]
+  },
+  {
+   "text": "迎",
+   "roman": [
+    "muka"
+   ]
+  },
+  {
+   "text": "近",
+   "roman": [
+    "chika"
+   ]
+  },
+  {
+   "text": "送",
+   "roman": [
+    "oku"
+   ]
+  },
+  {
+   "text": "逃",
+   "roman": [
+    "ni"
+   ]
+  },
+  {
+   "text": "透",
+   "roman": [
+    "su"
+   ]
+  },
+  {
+   "text": "通",
+   "roman": [
+    "too"
+   ]
+  },
+  {
+   "text": "速",
+   "roman": [
+    "haya"
+   ]
+  },
+  {
+   "text": "逢",
+   "roman": [
+    "a"
+   ]
+  },
+  {
+   "text": "週",
+   "roman": [
+    "shuu"
+   ]
+  },
+  {
+   "text": "進",
+   "roman": [
+    "susu"
+   ]
+  },
+  {
+   "text": "遅",
+   "roman": [
+    "oso"
+   ]
+  },
+  {
+   "text": "運",
+   "roman": [
+    "un"
+   ]
+  },
+  {
+   "text": "運2",
+   "roman": [
+    "un"
+   ]
+  },
+  {
+   "text": "遍",
+   "roman": [
+    "hen"
+   ]
+  },
+  {
+   "text": "過",
+   "roman": [
+    "su"
+   ]
+  },
+  {
+   "text": "道",
+   "roman": [
+    "michi"
+   ]
+  },
+  {
+   "text": "達",
+   "roman": [
+    "tachi"
+   ]
+  },
+  {
+   "text": "遠",
+   "roman": [
+    "too"
+   ]
+  },
+  {
+   "text": "遠2",
+   "roman": [
+    "too"
+   ]
+  },
+  {
+   "text": "避",
+   "roman": [
+    "sa"
+   ]
+  },
+  {
+   "text": "邊",
+   "roman": [
+    "hen"
+   ]
+  },
+  {
+   "text": "部",
+   "roman": [
+    "he"
+   ]
+  },
+  {
+   "text": "部屋2",
+   "roman": [
+    "heya"
+   ]
+  },
+  {
+   "text": "酔",
+   "roman": [
+    "yo"
+   ]
+  },
+  {
+   "text": "酸",
+   "roman": [
+    "su"
+   ]
+  },
+  {
+   "text": "醒",
+   "roman": [
+    "sa"
+   ]
+  },
+  {
+   "text": "重",
+   "roman": [
+    "kasa"
+   ]
+  },
+  {
+   "text": "量",
+   "roman": [
+    "ryou"
+   ]
+  },
+  {
+   "text": "針",
+   "roman": [
+    "hari"
+   ]
+  },
+  {
+   "text": "銀",
+   "roman": [
+    "gin"
+   ]
+  },
+  {
+   "text": "銅",
+   "roman": [
+    "dou"
+   ]
+  },
+  {
+   "text": "錆",
+   "roman": [
+    "sa"
+   ]
+  },
+  {
+   "text": "鍛",
+   "roman": [
+    "kita"
+   ]
+  },
+  {
+   "text": "鍵",
+   "roman": [
+    "kagi"
+   ]
+  },
+  {
+   "text": "鏡",
+   "roman": [
+    "kagami"
+   ]
+  },
+  {
+   "text": "鐵",
+   "roman": [
+    "tetsu"
+   ]
+  },
+  {
+   "text": "長",
+   "roman": [
+    "naga"
+   ]
+  },
+  {
+   "text": "長2",
+   "roman": [
+    "naga"
+   ]
+  },
+  {
+   "text": "門",
+   "roman": [
+    "mon"
+   ]
+  },
+  {
+   "text": "閉",
+   "roman": [
+    "to"
+   ]
+  },
+  {
+   "text": "開",
+   "roman": [
+    "hira"
+   ]
+  },
+  {
+   "text": "間",
+   "roman": [
+    "aida"
+   ]
+  },
+  {
+   "text": "間2",
+   "roman": [
+    "aida"
+   ]
+  },
+  {
+   "text": "闇",
+   "roman": [
+    "yami"
+   ]
+  },
+  {
+   "text": "關",
+   "roman": [
+    "kan"
+   ]
+  },
+  {
+   "text": "陽",
+   "roman": [
+    "you"
+   ]
+  },
+  {
+   "text": "隅",
+   "roman": [
+    "sumi"
+   ]
+  },
+  {
+   "text": "際",
+   "roman": [
+    "kiwa"
+   ]
+  },
+  {
+   "text": "際2",
+   "roman": [
+    "sai"
+   ]
+  },
+  {
+   "text": "隣",
+   "roman": [
+    "tonari"
+   ]
+  },
+  {
+   "text": "集",
+   "roman": [
+    "atsu"
+   ]
+  },
+  {
+   "text": "離",
+   "roman": [
+    "hana"
+   ]
+  },
+  {
+   "text": "雨",
+   "roman": [
+    "ame"
+   ]
+  },
+  {
+   "text": "雪",
+   "roman": [
+    "yuki"
+   ]
+  },
+  {
+   "text": "雲",
+   "roman": [
+    "kumo"
+   ]
+  },
+  {
+   "text": "雷",
+   "roman": [
+    "kaminari"
+   ]
+  },
+  {
+   "text": "電",
+   "roman": [
+    "den"
+   ]
+  },
+  {
+   "text": "震",
+   "roman": [
+    "furu"
+   ]
+  },
+  {
+   "text": "霊",
+   "roman": [
+    "rei"
+   ]
+  },
+  {
+   "text": "霧",
+   "roman": [
+    "kiri"
+   ]
+  },
+  {
+   "text": "青",
+   "roman": [
+    "ao"
+   ]
+  },
+  {
+   "text": "静",
+   "roman": [
+    "shizu"
+   ]
+  },
+  {
+   "text": "静2",
+   "roman": [
+    "shizuka"
+   ]
+  },
+  {
+   "text": "靜",
+   "roman": [
+    "shizu"
+   ]
+  },
+  {
+   "text": "面",
+   "roman": [
+    "men"
+   ]
+  },
+  {
+   "text": "音",
+   "roman": [
+    "oto"
+   ]
+  },
+  {
+   "text": "響",
+   "roman": [
+    "hibiki"
+   ]
+  },
+  {
+   "text": "頃",
+   "roman": [
+    "koro"
+   ]
+  },
+  {
+   "text": "頑",
+   "roman": [
+    "gan"
+   ]
+  },
+  {
+   "text": "頬",
+   "roman": [
+    "hoo"
+   ]
+  },
+  {
+   "text": "頭",
+   "roman": [
+    "atama"
+   ]
+  },
+  {
+   "text": "頭2",
+   "roman": [
+    "atama"
+   ]
+  },
+  {
+   "text": "頷",
+   "roman": [
+    "unazu"
+   ]
+  },
+  {
+   "text": "額",
+   "roman": [
+    "hitai"
+   ]
+  },
+  {
+   "text": "顎",
+   "roman": [
+    "ago"
+   ]
+  },
+  {
+   "text": "顏",
+   "roman": [
+    "kao"
+   ]
+  },
+  {
+   "text": "顔",
+   "roman": [
+    "kao"
+   ]
+  },
+  {
+   "text": "願",
+   "roman": [
+    "nega"
+   ]
+  },
+  {
+   "text": "願2",
+   "roman": [
+    "nega"
+   ]
+  },
+  {
+   "text": "風",
+   "roman": [
+    "kaze"
+   ]
+  },
+  {
+   "text": "風2",
+   "roman": [
+    "kaze"
+   ]
+  },
+  {
+   "text": "飛",
+   "roman": [
+    "to"
+   ]
+  },
+  {
+   "text": "飽",
+   "roman": [
+    "a"
+   ]
+  },
+  {
+   "text": "飾",
+   "roman": [
+    "kaza"
+   ]
+  },
+  {
+   "text": "馬",
+   "roman": [
+    "uma"
+   ]
+  },
+  {
+   "text": "馬2",
+   "roman": [
+    "uma"
+   ]
+  },
+  {
+   "text": "駄",
+   "roman": [
+    "da"
+   ]
+  },
+  {
+   "text": "駅",
+   "roman": [
+    "eki"
+   ]
+  },
+  {
+   "text": "駆",
+   "roman": [
+    "ka"
+   ]
+  },
+  {
+   "text": "騒",
+   "roman": [
+    "sawa"
+   ]
+  },
+  {
+   "text": "驚",
+   "roman": [
+    "odoro"
+   ]
+  },
+  {
+   "text": "體",
+   "roman": [
+    "karada"
+   ]
+  },
+  {
+   "text": "高",
+   "roman": [
+    "taka"
+   ]
+  },
+  {
+   "text": "髪",
+   "roman": [
+    "kami"
+   ]
+  },
+  {
+   "text": "髮",
+   "roman": [
+    "kami"
+   ]
+  },
+  {
+   "text": "魂",
+   "roman": [
+    "tamashii"
+   ]
+  },
+  {
+   "text": "魔",
+   "roman": [
+    "ma"
+   ]
+  },
+  {
+   "text": "魔法2",
+   "roman": [
+    "mahou"
+   ]
+  },
+  {
+   "text": "魚",
+   "roman": [
+    "sakana"
+   ]
+  },
+  {
+   "text": "魚2",
+   "roman": [
+    "sakana"
+   ]
+  },
+  {
+   "text": "鳥",
+   "roman": [
+    "tori"
+   ]
+  },
+  {
+   "text": "鳥2",
+   "roman": [
+    "tori"
+   ]
+  },
+  {
+   "text": "鳴",
+   "roman": [
+    "na"
+   ]
+  },
+  {
+   "text": "麗",
+   "roman": [
+    "rei"
+   ]
+  },
+  {
+   "text": "黄昏",
+   "roman": [
+    "tasogare"
+   ]
+  },
+  {
+   "text": "黒",
+   "roman": [
+    "kuro"
+   ]
+  },
+  {
+   "text": "黙",
+   "roman": [
+    "dama"
+   ]
+  },
+  {
+   "text": "點",
+   "roman": [
+    "ten"
+   ]
+  },
+  {
+   "text": "齒",
+   "roman": [
+    "ha"
+   ]
+  },
+  {
+   "text": "龍",
+   "roman": [
+    "ryuu"
+   ]
+  },
+  {
+   "text": "龜",
+   "roman": [
+    "kame"
+   ]
+  }
+ ]
+}

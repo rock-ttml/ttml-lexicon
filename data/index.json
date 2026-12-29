@@ -1,6 +1,13 @@
 {
  "generated": "2026-12-29",
  "tool": "https://rock-ttml.github.io/ttml-editor/",
+ "stats": {
+  "word_langs": 21,
+  "word_entries": 2833,
+  "char_langs": 15,
+  "char_entries": 61672,
+  "contrib_files": 0
+ },
  "word_tables": [
   {
    "lang": "cjy",
@@ -47,7 +54,7 @@
   {
    "lang": "ja",
    "name": "日语",
-   "count": 47,
+   "count": 436,
    "file": "data/ja.json"
   },
   {
@@ -113,7 +120,7 @@
   {
    "lang": "yue",
    "name": "粤语",
-   "count": 56,
+   "count": 165,
    "file": "data/yue.json"
   },
   {
@@ -143,6 +150,12 @@
    "file": "data/char/dongbei.json"
   },
   {
+   "lang": "el",
+   "name": "希腊语",
+   "count": 36,
+   "file": "data/char/el.json"
+  },
+  {
    "lang": "gan",
    "name": "赣语",
    "count": 3859,
@@ -159,6 +172,18 @@
    "name": "湘语",
    "count": 4979,
    "file": "data/char/hsn.json"
+  },
+  {
+   "lang": "ja",
+   "name": "日语",
+   "count": 755,
+   "file": "data/char/ja.json"
+  },
+  {
+   "lang": "ru",
+   "name": "俄语",
+   "count": 47,
+   "file": "data/char/ru.json"
   },
   {
    "lang": "shanghai",
@@ -189,6 +214,12 @@
    "name": "吴语",
    "count": 8060,
    "file": "data/char/wuu.json"
+  },
+  {
+   "lang": "yue",
+   "name": "粤语",
+   "count": 572,
+   "file": "data/char/yue.json"
   },
   {
    "lang": "zhuji",

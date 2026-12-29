@@ -1,0 +1,24 @@
+name: 词条纠错 / 补词
+description: 报告读音错误或请求补某个语言的词条
+title: "[词条] "
+labels: ["词条"]
+body:
+  - type: input
+    id: lang
+    attributes:
+      label: 语言
+      placeholder: 如 gumiao 古苗语 / wuu 吴语 / ja 日语
+    validations:
+      required: true
+  - type: textarea
+    id: entries
+    attributes:
+      label: 词条（每行一条：原文 = 注音）
+      placeholder: "蝴蝶妈妈 = mais bangx mais lief"
+    validations:
+      required: true
+  - type: textarea
+    id: source
+    attributes:
+      label: 依据
+      description: 词典/古歌原文/母语者确认等，注明出处
