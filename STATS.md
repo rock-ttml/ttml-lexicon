@@ -2,9 +2,9 @@
 
 更新：2026-12-29 · [← 返回 README](README.md) · [最新抓包日志](logs/fetch/latest.md) · [Actions](https://github.com/rock-ttml/ttml-lexicon/actions/workflows/sync.yml)
 
-- 词表：22 种语言 · 2853 条
+- 词表：25 种语言 · 3153 条
 - 单字表：15 种语言 · 61672 字
-- 覆盖：19/46 种注音语言，缺口 27 种（zh、ar、he、hi、fa、mr、bg、sr、mk、be、id、ms、tl、fr、de、es、pt、it、nl、sv、tr、pl、cs、da、fi、ro、hu）
+- 覆盖：22/46 种注音语言，缺口 24 种（zh、ar、he、hi、fa、mr、bg、sr、mk、be、id、ms、tl、fr、de、es、pt、tr、pl、cs、da、fi、ro、hu）
 - 词表/单字表冲突：740 处（以词表为准，逐步核对）
 
 ## 词表
@@ -28,6 +28,9 @@
 | 晋语 | `cjy` | 109 | [data/cjy.json](data/cjy.json) |
 | 赣语 | `gan` | 109 | [data/gan.json](data/gan.json) |
 | 客家话 | `hak` | 104 | [data/hak.json](data/hak.json) |
+| 意大利语 | `it` | 100 | [data/it.json](data/it.json) |
+| 荷兰语 | `nl` | 100 | [data/nl.json](data/nl.json) |
+| 瑞典语 | `sv` | 100 | [data/sv.json](data/sv.json) |
 | 韩语 | `ko` | 45 | [data/ko.json](data/ko.json) |
 | 泰语 | `th` | 40 | [data/th.json](data/th.json) |
 | 越南语 | `vi` | 40 | [data/vi.json](data/vi.json) |
