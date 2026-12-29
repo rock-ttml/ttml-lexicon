@@ -60,6 +60,22 @@ def robots_ok(url):
     try: rp.read()
     except Exception: return False
     return rp.can_fetch(UA,url)
+# 口语化选词权重(2026-12-29定版):各语言国家日常口语高频词/歌词常用词/
+# 口语表达俚语优先(维基词典 colloquial/slang/informal 标记),生僻书面词与
+# 纯语法变形形式(属格/复数等 form-of)降权且占比压到增量10%以内。
+FORM_OF=re.compile(r"^(genitive|dative|accusative|nominative|locative|instrumental|vocative|ablative|inessive|elative|illative|adessive|allative|partitive|essive|translative|comitative|abessive|ergative|absolutive|prepositional|singular|plural|first-person|second-person|third-person|past|present|future|alternative form|alternative spelling|diminutive|augmentative|comparative|superlative|feminine|masculine|neuter|definite|indefinite|obsolete form|archaic form|misspelling|da-infinitive|infinitive) .* of ",re.I)
+def colloquial_score(e,gloss):
+    score=0; tags=set()
+    for se in e.get("senses") or []:
+        tags.update(t.lower() for t in (se.get("tags") or []))
+        for g in se.get("glosses") or []:
+            gl=str(g).lower()
+            if any(w in gl for w in ("colloquial","slang","informal","spoken")): score+=3
+    if tags & {"colloquial","slang","informal","spoken","vernacular"}: score+=4
+    if tags & {"archaic","obsolete","rare","literary","formal","dated"}: score-=3
+    if FORM_OF.match(str(gloss or "")): score-=6
+    if gloss and len(gloss)<=40: score+=1  # 短释义多为日常词
+    return score
 def fetch_lang(lang,limit,chunk):
     name,zh=LANGS[lang]
     q=urllib.parse.quote(name); f=urllib.parse.quote(name.replace(" ","").replace("-","")); url=f"https://kaikki.org/dictionary/{q}/kaikki.org-dictionary-{f}.jsonl"
@@ -75,9 +91,8 @@ def fetch_lang(lang,limit,chunk):
         raw=r.read().decode("utf-8","ignore")
     path=ROOT/"data"/f"{lang}.json"
     d=json.loads(path.read_text(encoding="utf-8")) if path.exists() else {"lang":lang,"name":zh,"count":0,"entries":[]}
-    seen={e["text"] for e in d["entries"]}; added=0; samples=[]; added_entries=[]
+    seen={e["text"] for e in d["entries"]}; added=0; samples=[]; added_entries=[]; cand=[]
     for line in raw.splitlines()[1:]:  # 首行可能被 Range 截断
-        if added>=limit: break
         try: e=json.loads(line)
         except Exception: continue
         word=str(e.get("word") or "").strip()
@@ -108,13 +123,21 @@ def fetch_lang(lang,limit,chunk):
         if not roman or not re.fullmatch(r"[a-z'-]+|[a-z]+[1-6]( [a-z]+[1-6])*",roman): continue
         entry={"text":word,"roman":roman,"source":"wiktionary-kaikki-cc-by-sa"}
         if gloss: entry["gloss"]=gloss
-        d["entries"].append(entry)
-        seen.add(word); added+=1; added_entries.append(entry)
-        if len(samples)<20: samples.append(f"{word} = {roman}")
+        cand.append((colloquial_score(e,gloss),entry))
+    cand.sort(key=lambda x:-x[0])
+    form_cap=max(1,limit//10); form_n=0; colloq=0
+    for score,entry in cand:
+        if added>=limit: break
+        if FORM_OF.match(str(entry.get("gloss") or "")):
+            if form_n>=form_cap: continue
+            form_n+=1
+        if score>=3: colloq+=1
+        d["entries"].append(entry); seen.add(entry["text"]); added+=1; added_entries.append(entry)
+        if len(samples)<20: samples.append(f"{entry['text']} = {entry['roman']}")
     if added:
         d["count"]=len(d["entries"])
         path.write_text(json.dumps(d,ensure_ascii=False,indent=1)+"\n",encoding="utf-8")
-    print(f"{lang} {zh}: 新增 {added} 条 (offset {offset})")
+    print(f"{lang} {zh}: 新增 {added} 条 (offset {offset}) 口语优先 {colloq} 变形形式 {form_n}")
     return {"lang":lang,"name":zh,"added":added,"url":url,"offset":offset,"size":size,"note":"","samples":samples,"entries":added_entries}
 def write_log(results,total):
     """每天一份抓包日志按日期归档: logs/fetch/YYYY-MM-DD.md(北京时间),

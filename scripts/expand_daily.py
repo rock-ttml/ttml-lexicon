@@ -31,7 +31,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT / "scripts"))
-from fetch_sources import LANGS, UA, deaccent, robots_ok, write_log  # noqa: E402
+from fetch_sources import LANGS, UA, deaccent, robots_ok, write_log, colloquial_score, FORM_OF  # noqa: E402
 
 CAP = 12000            # 单表封顶（与粤语抓包优先口径一致，防工具端过大）
 PER_LANG = 3000        # 每语言每天最多新增
@@ -245,8 +245,15 @@ def expand_kaikki(lang, limit, state):
             for g in se.get("glosses") or []:
                 if str(g).strip(): gloss = str(g).strip()[:120]; break
             if gloss: break
-        cand.append((word, roman, "wiktionary-kaikki-cc-by-sa", gloss))
-    added = add_entries(lang, cand, limit)
+        cand.append((colloquial_score(e, gloss), word, roman, "wiktionary-kaikki-cc-by-sa", gloss))
+    cand.sort(key=lambda x: -x[0])
+    form_cap = max(1, limit // 10); form_n = 0; ordered = []
+    for score, word, roman, source, gloss in cand:
+        if FORM_OF.match(gloss or ""):
+            if form_n >= form_cap: continue
+            form_n += 1
+        ordered.append((word, roman, source, gloss))
+    added = add_entries(lang, ordered, limit)
     note = f"kaikki 顺序段 {offset}-{end}（共 {size} 字节）"
     return added, note
 

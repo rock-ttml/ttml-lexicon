@@ -59,7 +59,7 @@ def optimize_index_html(index, check=False):
     # 翻译列自愈：只显示简体中文真释义，没有或非中文显示 —，
     # 绝不回退原文/英文冒充翻译（英文 gloss 由 translate_gloss_zh.py 译中）
     s = re.sub(r"// 翻译列:[^\n]*\n(?:const ZH_TEXT=new Set\(\[[^\]]*\]\);\n)?const transOf=\(e,lang\)=>\{[^}]*\};",
-               "// 翻译列:只显示简体中文真释义,没有或非中文显示 —,绝不回退原文/英文冒充翻译\nconst transOf=(e,lang)=>{const t=String(e.translation||e.gloss||e.meaning||'').trim();\n return t&&t!==String(e.text||'').trim()&&/[\\u4e00-\\u9fff]/.test(t)?t:'—'};", s)
+               lambda m: "// 翻译列:只显示简体中文真释义,没有或非中文显示 —,绝不回退原文/英文冒充翻译\nconst transOf=(e,lang)=>{const t=String(e.translation||e.gloss||e.meaning||'').trim();\n return t&&t!==String(e.text||'').trim()&&/[\\u4e00-\\u9fff]/.test(t)?t:'—'};", s)
     # 表格列宽自愈：语言列不逐字竖排（nowrap+日期小字单独一行），
     # 原文/翻译可断行、音译可断词，手机端四列可读
     if "td:last-child,th:last-child{white-space:nowrap" not in s:
