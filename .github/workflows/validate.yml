@@ -1,8 +1,8 @@
 name: 词库结构校验
 
 on:
-  push:
-    paths: ["data/**", "!data/index.json", "!data/meta/**", "contrib/**", "scripts/**"]
+  # 不再 push 触发：数据分批推送中途校验必红刷屏，且词库同步工作流提交前已跑同一校验；
+  # PR 仍校验把关，手动可随时跑
   pull_request:
     paths: ["data/**", "contrib/**", "scripts/**"]
   workflow_dispatch:
