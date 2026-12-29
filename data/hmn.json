@@ -7,19 +7,21 @@
    "text": "一起",
    "roman": "koom siab",
    "source": "seed",
-   "gloss": "(in) the same place"
+   "gloss": "(在) 同一个地方",
+   "gloss_en": "(in) the same place"
   },
   {
    "text": "人",
    "roman": "neeg",
    "source": "seed",
-   "gloss": "person; people (CL:個|个,位,名)"
+   "gloss": "person; people (CL:个|个,位,名)"
   },
   {
    "text": "來",
    "roman": "tuaj",
    "source": "seed",
-   "gloss": "to come"
+   "gloss": "为了来",
+   "gloss_en": "to come"
   },
   {
    "text": "光",
@@ -31,31 +33,36 @@
    "text": "入",
    "roman": "nkag",
    "source": "seed",
-   "gloss": "to enter; to go into"
+   "gloss": "进入",
+   "gloss_en": "to enter; to go into"
   },
   {
    "text": "出",
    "roman": "tawm",
    "source": "seed",
-   "gloss": "(adjective) outside; (verb) to pay (salary)"
+   "gloss": "(形容词) 外面；(动词) 付出 (工资)",
+   "gloss_en": "(adjective) outside; (verb) to pay (salary)"
   },
   {
    "text": "刀",
    "roman": "riam",
    "source": "seed",
-   "gloss": "surname Dao"
+   "gloss": "姓名 达",
+   "gloss_en": "surname Dao"
   },
   {
    "text": "刺繡",
    "roman": "paj ntaub",
    "source": "seed",
-   "gloss": "to embroider"
+   "gloss": "织",
+   "gloss_en": "to embroider"
   },
   {
    "text": "去",
    "roman": "mus",
    "source": "seed",
-   "gloss": "(adjective) passed away"
+   "gloss": "现在，我们已经离开了",
+   "gloss_en": "(adjective) passed away"
   },
   {
    "text": "古歌",
@@ -66,31 +73,36 @@
    "text": "名字",
    "roman": "npe",
    "source": "seed",
-   "gloss": "name (of a person or thing)"
+   "gloss": "名称 (一个人或物品)",
+   "gloss_en": "name (of a person or thing)"
   },
   {
    "text": "吻",
    "roman": "hnia",
    "source": "seed",
-   "gloss": "kiss"
+   "gloss": "亲吻",
+   "gloss_en": "kiss"
   },
   {
    "text": "命",
    "roman": "txoj sia",
    "source": "seed",
-   "gloss": "life"
+   "gloss": "生命",
+   "gloss_en": "life"
   },
   {
    "text": "哭",
    "roman": "quaj",
    "source": "seed",
-   "gloss": "to cry; to weep"
+   "gloss": "哭泣",
+   "gloss_en": "to cry; to weep"
   },
   {
    "text": "唱歌",
    "roman": "hu nkauj",
    "source": "seed",
-   "gloss": "to sing a song"
+   "gloss": "唱歌",
+   "gloss_en": "to sing a song"
   },
   {
    "text": "地",
@@ -102,151 +114,174 @@
    "text": "坐",
    "roman": "zaum",
    "source": "seed",
-   "gloss": "surname Zuo"
+   "gloss": "姓氏: 苏",
+   "gloss_en": "surname Zuo"
   },
   {
    "text": "夜",
    "roman": "hmo",
    "source": "seed",
-   "gloss": "(slang) 1. late; 2. night shift"
+   "gloss": "晚上",
+   "gloss_en": "(slang) 1. late; 2. night shift"
   },
   {
    "text": "夢",
    "roman": "npau suav",
    "source": "seed",
-   "gloss": "dream (CL:場|场)"
+   "gloss": "dream (CL:场|场)"
   },
   {
    "text": "大",
    "roman": "loj",
    "source": "seed",
-   "gloss": "big; large; great"
+   "gloss": "大，伟大",
+   "gloss_en": "big; large; great"
   },
   {
    "text": "天",
    "roman": "ntuj",
    "source": "seed",
-   "gloss": "(noun) my God!"
+   "gloss": "我的上帝!",
+   "gloss_en": "(noun) my God!"
   },
   {
    "text": "太陽",
    "roman": "hnub",
    "source": "seed",
-   "gloss": "sun"
+   "gloss": "太阳",
+   "gloss_en": "sun"
   },
   {
    "text": "女孩",
    "roman": "ntxhais",
    "source": "seed",
-   "gloss": "girl; lass"
+   "gloss": "女孩，女生",
+   "gloss_en": "girl; lass"
   },
   {
    "text": "好",
    "roman": "zoo",
    "source": "seed",
-   "gloss": "good"
+   "gloss": "很好",
+   "gloss_en": "good"
   },
   {
    "text": "媽媽",
    "roman": "niam",
    "source": "seed",
-   "gloss": "mama"
+   "gloss": "妈妈",
+   "gloss_en": "mama"
   },
   {
    "text": "孤單",
    "roman": "twm",
    "source": "seed",
-   "gloss": "lone"
+   "gloss": "孤独",
+   "gloss_en": "lone"
   },
   {
    "text": "孩子",
    "roman": "menyuam",
    "source": "seed",
-   "gloss": "child"
+   "gloss": "儿童",
+   "gloss_en": "child"
   },
   {
    "text": "家",
    "roman": "tsev",
    "source": "seed",
-   "gloss": "used in 傢伙|家伙 and 傢俱|家俱"
+   "gloss": "used in 家伙|家伙 and 家俱|家俱"
   },
   {
    "text": "小",
    "roman": "me",
    "source": "seed",
-   "gloss": "(slang) (curse language) fuck"
+   "gloss": "(shlan) (诅咒语言)操",
+   "gloss_en": "(slang) (curse language) fuck"
   },
   {
    "text": "山",
    "roman": "roob",
    "source": "seed",
-   "gloss": "surname Shan"
+   "gloss": "姓名 珊",
+   "gloss_en": "surname Shan"
   },
   {
    "text": "布",
    "roman": "ntaub",
    "source": "seed",
-   "gloss": "cloth"
+   "gloss": "布料",
+   "gloss_en": "cloth"
   },
   {
    "text": "希望",
    "roman": "kev cia siab",
    "source": "seed",
-   "gloss": "to hope"
+   "gloss": "为了希望",
+   "gloss_en": "to hope"
   },
   {
    "text": "帽",
    "roman": "mom",
    "source": "seed",
-   "gloss": "hat"
+   "gloss": "帽子",
+   "gloss_en": "hat"
   },
   {
    "text": "年",
    "roman": "xyoo",
    "source": "seed",
-   "gloss": "surname Nian"
+   "gloss": "姓名 尼安",
+   "gloss_en": "surname Nian"
   },
   {
    "text": "年輕",
    "roman": "hluas",
    "source": "seed",
-   "gloss": "young"
+   "gloss": "年轻",
+   "gloss_en": "young"
   },
   {
    "text": "幸福",
    "roman": "kev zoo siab",
    "source": "seed",
-   "gloss": "(noun) well-being"
+   "gloss": "幸福感",
+   "gloss_en": "(noun) well-being"
   },
   {
    "text": "弓",
    "roman": "hneev",
    "source": "seed",
-   "gloss": "surname Gong"
+   "gloss": "姓名 贡",
+   "gloss_en": "surname Gong"
   },
   {
    "text": "心",
    "roman": "siab",
    "source": "seed",
-   "gloss": "heart"
+   "gloss": "灵魂",
+   "gloss_en": "heart"
   },
   {
    "text": "快樂",
    "roman": "qab siab",
    "source": "seed",
-   "gloss": "happy; joyful"
+   "gloss": "快乐；欢乐",
+   "gloss_en": "happy; joyful"
   },
   {
    "text": "思念",
    "roman": "nco ntsoov",
    "source": "seed",
-   "gloss": "to think of"
+   "gloss": "想想",
+   "gloss_en": "to think of"
   },
   {
    "text": "情",
    "roman": "kev hlub",
    "source": "seed",
-   "gloss": "affection"
+   "gloss": "亲切",
+   "gloss_en": "affection"
   },
   {
    "text": "情蛊",
@@ -257,193 +292,225 @@
    "text": "想",
    "roman": "nco",
    "source": "seed",
-   "gloss": "to imagine"
+   "gloss": "想象",
+   "gloss_en": "to imagine"
   },
   {
    "text": "愛",
    "roman": "hlub",
    "source": "seed",
-   "gloss": "(slang) want"
+   "gloss": "想做什么?",
+   "gloss_en": "(slang) want"
   },
   {
    "text": "感謝",
    "roman": "ua tsaug",
    "source": "seed",
-   "gloss": "to thank; to be grateful"
+   "gloss": "感谢；感恩",
+   "gloss_en": "to thank; to be grateful"
   },
   {
    "text": "手",
    "roman": "tes",
    "source": "seed",
-   "gloss": "(noun) 1. classifier for used goods (firsthand, second-hand); 2. (financial terminology) the unit of tradable stocks"
+   "gloss": "(名词) 1.二手商品分类器 (第一手，二手)；2. (金融术语) 交易可供库存的单位",
+   "gloss_en": "(noun) 1. classifier for used goods (firsthand, second-hand); 2. (financial terminology) the unit of tradable stocks"
   },
   {
    "text": "故事",
    "roman": "dab neeg",
    "source": "seed",
-   "gloss": "old practice"
+   "gloss": "旧的做法",
+   "gloss_en": "old practice"
   },
   {
    "text": "新",
    "roman": "tshiab",
    "source": "seed",
-   "gloss": "new"
+   "gloss": "新的",
+   "gloss_en": "new"
   },
   {
    "text": "新年",
    "roman": "xyoo tshiab",
    "source": "seed",
-   "gloss": "(noun) Lunar New Year"
+   "gloss": "农历新年",
+   "gloss_en": "(noun) Lunar New Year"
   },
   {
    "text": "日",
    "roman": "hnub",
    "source": "seed",
-   "gloss": "(bound form) sun"
+   "gloss": "太阳",
+   "gloss_en": "(bound form) sun"
   },
   {
    "text": "早",
    "roman": "ncaim",
    "source": "seed",
-   "gloss": "early"
+   "gloss": "早期",
+   "gloss_en": "early"
   },
   {
    "text": "早上",
    "roman": "sawv ntxov",
    "source": "seed",
-   "gloss": "(noun) Morning"
+   "gloss": "清晨",
+   "gloss_en": "(noun) Morning"
   },
   {
    "text": "明天",
    "roman": "taskis",
    "source": "seed",
-   "gloss": "tomorrow"
+   "gloss": "明天",
+   "gloss_en": "tomorrow"
   },
   {
    "text": "星",
    "roman": "hnub qub",
    "source": "seed",
-   "gloss": "(noun) 1. planet; 2. Sparks; 3. Celebrity; (slang) to slap (someone's face)"
+   "gloss": "星球",
+   "gloss_en": "(noun) 1. planet; 2. Sparks; 3. Celebrity; (slang) to slap (someone's face)"
   },
   {
    "text": "時間",
    "roman": "sij hawm",
    "source": "seed",
-   "gloss": "(concept of) time"
+   "gloss": "时间的概念",
+   "gloss_en": "(concept of) time"
   },
   {
    "text": "晚上",
    "roman": "tsaus ntuj",
    "source": "seed",
-   "gloss": "(adverb) at night"
+   "gloss": "晚上",
+   "gloss_en": "(adverb) at night"
   },
   {
    "text": "書",
    "roman": "ntawv",
    "source": "seed",
-   "gloss": "(noun) calligraphy style"
+   "gloss": "(名声)书法风格",
+   "gloss_en": "(noun) calligraphy style"
   },
   {
    "text": "月",
    "roman": "hli",
    "source": "seed",
-   "gloss": "moon"
+   "gloss": "月亮",
+   "gloss_en": "moon"
   },
   {
    "text": "月亮",
    "roman": "hli",
    "source": "seed",
-   "gloss": "the moon"
+   "gloss": "月亮",
+   "gloss_en": "the moon"
   },
   {
    "text": "朋友",
    "roman": "phooj ywg",
    "source": "seed",
-   "gloss": "friend"
+   "gloss": "朋友",
+   "gloss_en": "friend"
   },
   {
    "text": "村",
    "roman": "zos",
    "source": "seed",
-   "gloss": "village"
+   "gloss": "村庄",
+   "gloss_en": "village"
   },
   {
    "text": "楓樹",
    "roman": "ntoo",
    "source": "seed",
-   "gloss": "maple"
+   "gloss": "子",
+   "gloss_en": "maple"
   },
   {
    "text": "樹",
    "roman": "ntoo",
    "source": "seed",
-   "gloss": "tree"
+   "gloss": "树木",
+   "gloss_en": "tree"
   },
   {
    "text": "橋",
    "roman": "choj",
    "source": "seed",
-   "gloss": "bridge"
+   "gloss": "桥梁",
+   "gloss_en": "bridge"
   },
   {
    "text": "歌",
    "roman": "nkauj",
    "source": "seed",
-   "gloss": "(verb) praise"
+   "gloss": "赞美",
+   "gloss_en": "(verb) praise"
   },
   {
    "text": "死",
    "roman": "tuag",
    "source": "seed",
-   "gloss": "to die"
+   "gloss": "死亡",
+   "gloss_en": "to die"
   },
   {
    "text": "水",
    "roman": "dej",
    "source": "seed",
-   "gloss": "(slang) 1. money; (of person)"
+   "gloss": "钱，(人)",
+   "gloss_en": "(slang) 1. money; (of person)"
   },
   {
    "text": "永遠",
    "roman": "mus ib txhis",
    "source": "seed",
-   "gloss": "forever"
+   "gloss": "永远",
+   "gloss_en": "forever"
   },
   {
    "text": "河",
    "roman": "dej",
    "source": "seed",
-   "gloss": "(noun) 1. canal; 2. stream; 3. creek"
+   "gloss": "(名词) 1.运河；2.流河；3.溪流",
+   "gloss_en": "(noun) 1. canal; 2. stream; 3. creek"
   },
   {
    "text": "海",
    "roman": "dej hiav txwv",
    "source": "seed",
-   "gloss": "surname Hai"
+   "gloss": "姓氏: 哈伊",
+   "gloss_en": "surname Hai"
   },
   {
    "text": "淚",
    "roman": "kua muag",
    "source": "seed",
-   "gloss": "(bound form) tears; teardrops"
+   "gloss": "水",
+   "gloss_en": "(bound form) tears; teardrops"
   },
   {
    "text": "火",
    "roman": "hluav taws",
    "source": "seed",
-   "gloss": "surname Huo"
+   "gloss": "姓名 胡",
+   "gloss_en": "surname Huo"
   },
   {
    "text": "熊",
    "roman": "dais",
    "source": "seed",
-   "gloss": "surname Xiong"
+   "gloss": "姓氏:",
+   "gloss_en": "surname Xiong"
   },
   {
    "text": "燈",
    "roman": "teeb",
    "source": "seed",
-   "gloss": "lamp"
+   "gloss": "灯具",
+   "gloss_en": "lamp"
   },
   {
    "text": "爸爸",
@@ -455,55 +522,64 @@
    "text": "狗",
    "roman": "dev",
    "source": "seed",
-   "gloss": "(noun) 1. flunkey; 2. servile follower; 3. lackey; (coarse language) to curse"
+   "gloss": "(名词) 1.子；2.奴隶的追随者；3.子；(粗鲁的语言) 诅咒",
+   "gloss_en": "(noun) 1. flunkey; 2. servile follower; 3. lackey; (coarse language) to curse"
   },
   {
    "text": "玉米",
    "roman": "pob kws",
    "source": "seed",
-   "gloss": "corn"
+   "gloss": "玉米",
+   "gloss_en": "corn"
   },
   {
    "text": "甜",
    "roman": "qab",
    "source": "seed",
-   "gloss": "(adjective) (of feelings) 1. happy; 2.sweet"
+   "gloss": "感觉的. 1. 快乐. 2. 甜蜜",
+   "gloss_en": "(adjective) (of feelings) 1. happy; 2.sweet"
   },
   {
    "text": "生",
    "roman": "muaj sia",
    "source": "seed",
-   "gloss": "to grow; to give birth; to produce; to be born"
+   "gloss": "长大，生育",
+   "gloss_en": "to grow; to give birth; to produce; to be born"
   },
   {
    "text": "白",
    "roman": "dawb",
    "source": "seed",
-   "gloss": "surname Bai"
+   "gloss": "姓氏: Bai",
+   "gloss_en": "surname Bai"
   },
   {
    "text": "相信",
    "roman": "ntseeg",
    "source": "seed",
-   "gloss": "(verb) trust"
+   "gloss": "信任",
+   "gloss_en": "(verb) trust"
   },
   {
    "text": "看",
    "roman": "saib",
    "source": "seed",
-   "gloss": "to look after; to take care of"
+   "gloss": "照顾",
+   "gloss_en": "to look after; to take care of"
   },
   {
    "text": "真",
    "roman": "muaj tiag",
    "source": "seed",
-   "gloss": "really"
+   "gloss": "非常重要",
+   "gloss_en": "really"
   },
   {
    "text": "眼",
    "roman": "qhov muag",
    "source": "seed",
-   "gloss": "(noun) 1. the unit of needles; 2. eyesight"
+   "gloss": "(名词) 1.针的单位；2.视力",
+   "gloss_en": "(noun) 1. the unit of needles; 2. eyesight"
   },
   {
    "text": "眼淚",
@@ -515,61 +591,71 @@
    "text": "睡",
    "roman": "pw tsaug zog",
    "source": "seed",
-   "gloss": "to sleep"
+   "gloss": "睡觉",
+   "gloss_en": "to sleep"
   },
   {
    "text": "知道",
    "roman": "paub",
    "source": "seed",
-   "gloss": "to know; to become aware of"
+   "gloss": "了解",
+   "gloss_en": "to know; to become aware of"
   },
   {
    "text": "神",
    "roman": "dab",
    "source": "seed",
-   "gloss": "(slang) (of person) 1. crazy; 2. ridiculous; 3. weird (of machine) out of order"
+   "gloss": "语: 1.疯狂；2.荒谬；3.怪异 (机器)",
+   "gloss_en": "(slang) (of person) 1. crazy; 2. ridiculous; 3. weird (of machine) out of order"
   },
   {
    "text": "稻",
    "roman": "nplej",
    "source": "seed",
-   "gloss": "paddy"
+   "gloss": "菜",
+   "gloss_en": "paddy"
   },
   {
    "text": "笑",
    "roman": "luag ntxhi",
    "source": "seed",
-   "gloss": "to laugh; to smile"
+   "gloss": "笑",
+   "gloss_en": "to laugh; to smile"
   },
   {
    "text": "等待",
    "roman": "tos",
    "source": "seed",
-   "gloss": "to wait; to wait for"
+   "gloss": "等待",
+   "gloss_en": "to wait; to wait for"
   },
   {
    "text": "米",
    "roman": "mov",
    "source": "seed",
-   "gloss": "surname Mi"
+   "gloss": "姓名 李",
+   "gloss_en": "surname Mi"
   },
   {
    "text": "紅",
    "roman": "liab",
    "source": "seed",
-   "gloss": "(figurative noun) blood (usually it refers to bleeding)"
+   "gloss": "(形容名词) 血液 (通常指出血)",
+   "gloss_en": "(figurative noun) blood (usually it refers to bleeding)"
   },
   {
    "text": "結婚",
    "roman": "yuav",
    "source": "seed",
-   "gloss": "to marry; to get married"
+   "gloss": "结婚",
+   "gloss_en": "to marry; to get married"
   },
   {
    "text": "綠",
    "roman": "ntsuab",
    "source": "seed",
-   "gloss": "used in names"
+   "gloss": "在名称中使用",
+   "gloss_en": "used in names"
   },
   {
    "text": "美",
@@ -581,571 +667,663 @@
    "text": "老",
    "roman": "laus",
    "source": "seed",
-   "gloss": "(adjective) overlooked"
+   "gloss": "忽视了",
+   "gloss_en": "(adjective) overlooked"
   },
   {
    "text": "聽",
    "roman": "mloog",
    "source": "seed",
-   "gloss": "to listen to; to hear"
+   "gloss": "听取",
+   "gloss_en": "to listen to; to hear"
   },
   {
    "text": "自由",
    "roman": "kev ywj pheej",
    "source": "seed",
-   "gloss": "freedom; liberty"
+   "gloss": "自由",
+   "gloss_en": "freedom; liberty"
   },
   {
    "text": "花",
    "roman": "paj",
    "source": "seed",
-   "gloss": "(noun) 1. female; (adjective)"
+   "gloss": "(名词) 1.女；(形容词)",
+   "gloss_en": "(noun) 1. female; (adjective)"
   },
   {
    "text": "苗",
    "roman": "hmong",
    "source": "seed",
-   "gloss": "(adjective) 1. Slim; 2. Fit; (noun) Chinese surname; (of medicine) 1. Vaccine; (Chinese minority) The Miao; (plant) Youn"
+   "gloss": "(形容词) 1.瘦；2.适合；(名词) 汉语姓氏；(药物) 1.疫苗；(中国少数民族) 苗族；(植物)",
+   "gloss_en": "(adjective) 1. Slim; 2. Fit; (noun) Chinese surname; (of medicine) 1. Vaccine; (Chinese minority) The Miao; (plant) Youn"
   },
   {
    "text": "苦",
    "roman": "iab",
    "source": "seed",
-   "gloss": "bitter"
+   "gloss": "苦",
+   "gloss_en": "bitter"
   },
   {
    "text": "茶",
    "roman": "tshuaj yej",
    "source": "seed",
-   "gloss": "tea"
+   "gloss": "茶",
+   "gloss_en": "tea"
   },
   {
    "text": "葉",
    "roman": "nplooj",
    "source": "seed",
-   "gloss": "(noun) Chinese surname"
+   "gloss": "(名词) 中文姓氏",
+   "gloss_en": "(noun) Chinese surname"
   },
   {
    "text": "藍",
    "roman": "xiav",
    "source": "seed",
-   "gloss": "surname Lan"
+   "gloss": "姓名兰",
+   "gloss_en": "surname Lan"
   },
   {
    "text": "蘆笙",
    "roman": "qeej",
    "source": "seed",
-   "gloss": "reed-pipe wind instrument"
+   "gloss": "管风仪器",
+   "gloss_en": "reed-pipe wind instrument"
   },
   {
    "text": "虎",
    "roman": "tsov",
    "source": "seed",
-   "gloss": "(slang) wife (who is savage and mean usually)"
+   "gloss": "妻子 (通常是野蛮的，很卑的)",
+   "gloss_en": "(slang) wife (who is savage and mean usually)"
   },
   {
    "text": "蛇",
    "roman": "nab",
    "source": "seed",
-   "gloss": "(slang) 1. to take a break; (slang)"
+   "gloss": "为了休息",
+   "gloss_en": "(slang) 1. to take a break; (slang)"
   },
   {
    "text": "蛙",
    "roman": "qav",
    "source": "seed",
-   "gloss": "frog"
+   "gloss": "青",
+   "gloss_en": "frog"
   },
   {
    "text": "蜂",
    "roman": "muv",
    "source": "seed",
-   "gloss": "bee"
+   "gloss": "蜂",
+   "gloss_en": "bee"
   },
   {
    "text": "蝴蝶",
    "roman": "npauj npaim",
    "source": "seed",
-   "gloss": "butterfly (CL:隻|只)"
+   "gloss": "butterfly (CL:只|只)"
   },
   {
    "text": "螞蟻",
    "roman": "ntsaum",
    "source": "seed",
-   "gloss": "ant"
+   "gloss": "蚂",
+   "gloss_en": "ant"
   },
   {
    "text": "行",
    "roman": "taug kev",
    "source": "seed",
-   "gloss": "(noun) 1. Company; (of career classifier) 1.trade; 2. Industry; 3. Profession; (of unit) 1. row; 2. Line"
+   "gloss": "(名词) 1.公司 (职业分类) 1.贸易；2.行业；3.职业；(单位) 1.行；2.行",
+   "gloss_en": "(noun) 1. Company; (of career classifier) 1.trade; 2. Industry; 3. Profession; (of unit) 1. row; 2. Line"
   },
   {
    "text": "衣",
    "roman": "khaub ncaws",
    "source": "seed",
-   "gloss": "clothes"
+   "gloss": "服装",
+   "gloss_en": "clothes"
   },
   {
    "text": "話",
    "roman": "lus",
    "source": "seed",
-   "gloss": "(verb) in charge"
+   "gloss": "负责人",
+   "gloss_en": "(verb) in charge"
   },
   {
    "text": "貓",
    "roman": "miv",
    "source": "seed",
-   "gloss": "cat (CL:隻|只)"
+   "gloss": "cat (CL:只|只)"
   },
   {
    "text": "走",
    "roman": "mus",
    "source": "seed",
-   "gloss": "(verb) to miss (deals, opportunity)"
+   "gloss": "错过 (交易，机会)",
+   "gloss_en": "(verb) to miss (deals, opportunity)"
   },
   {
    "text": "路",
    "roman": "kev",
    "source": "seed",
-   "gloss": "surname Lu"
+   "gloss": "姓名 卢",
+   "gloss_en": "surname Lu"
   },
   {
    "text": "辣椒",
    "roman": "kua txob",
    "source": "seed",
-   "gloss": "hot pepper"
+   "gloss": "热",
+   "gloss_en": "hot pepper"
   },
   {
    "text": "近",
    "roman": "ze",
    "source": "seed",
-   "gloss": "near"
+   "gloss": "附近",
+   "gloss_en": "near"
   },
   {
    "text": "遠",
    "roman": "deb",
    "source": "seed",
-   "gloss": "far"
+   "gloss": "远处",
+   "gloss_en": "far"
   },
   {
    "text": "酒",
    "roman": "cawv",
    "source": "seed",
-   "gloss": "wine (esp. rice wine)"
+   "gloss": "葡萄酒 (尤其是酒)",
+   "gloss_en": "wine (esp. rice wine)"
   },
   {
    "text": "醒",
    "roman": "tsav",
    "source": "seed",
-   "gloss": "(adjective) 1. smart; 2. clever; (slang) give (money, advice, somethings as gift)"
+   "gloss": "(形容词) 1.聪明；2.聪明；(口语) 给 (钱，建议，作为礼物)",
+   "gloss_en": "(adjective) 1. smart; 2. clever; (slang) give (money, advice, somethings as gift)"
   },
   {
    "text": "金",
    "roman": "kub",
    "source": "seed",
-   "gloss": "(slang) faeces; (noun) Chinese surname"
+   "gloss": "子 (语) 子 (名词) 汉语姓氏",
+   "gloss_en": "(slang) faeces; (noun) Chinese surname"
   },
   {
    "text": "銀",
    "roman": "nyiaj",
    "source": "seed",
-   "gloss": "(noun) coin; cash"
+   "gloss": "货币；现金",
+   "gloss_en": "(noun) coin; cash"
   },
   {
    "text": "開",
    "roman": "qhib",
    "source": "seed",
-   "gloss": "(verb) (of meeting, exhibition or events) to hold"
+   "gloss": "(动词) (会议，展览或活动)",
+   "gloss_en": "(verb) (of meeting, exhibition or events) to hold"
   },
   {
    "text": "關",
    "roman": "kaw",
    "source": "seed",
-   "gloss": "(noun) 1. gateway; 2. Chinese surname; 3. customs; 4. (adjective) 1. relate to; (adverb) regarding"
+   "gloss": "(名词) 1.门口；2.中文姓氏；3.海关；4. (形容词) 1.与；(动词) 相关",
+   "gloss_en": "(noun) 1. gateway; 2. Chinese surname; 3. customs; 4. (adjective) 1. relate to; (adverb) regarding"
   },
   {
    "text": "雨",
    "roman": "nag",
    "source": "seed",
-   "gloss": "rain"
+   "gloss": "雨",
+   "gloss_en": "rain"
   },
   {
    "text": "雪",
    "roman": "daus",
    "source": "seed",
-   "gloss": "(verb) to storage thing in a fringe"
+   "gloss": "置在一个边缘的东西",
+   "gloss_en": "(verb) to storage thing in a fringe"
   },
   {
    "text": "雲",
    "roman": "huab",
    "source": "seed",
-   "gloss": "surname Yun"
+   "gloss": "姓氏: 云",
+   "gloss_en": "surname Yun"
   },
   {
    "text": "鞋",
    "roman": "khau",
    "source": "seed",
-   "gloss": "shoe"
+   "gloss": "鞋子",
+   "gloss_en": "shoe"
   },
   {
    "text": "風",
    "roman": "cua",
    "source": "seed",
-   "gloss": "wind"
+   "gloss": "风",
+   "gloss_en": "wind"
   },
   {
    "text": "飛",
    "roman": "ya",
    "source": "seed",
-   "gloss": "(verb) (of relationship) 1. to break up (with a boy"
+   "gloss": "1.与男孩分手",
+   "gloss_en": "(verb) (of relationship) 1. to break up (with a boy"
   },
   {
    "text": "馬",
    "roman": "nees",
    "source": "seed",
-   "gloss": "surname Ma"
+   "gloss": "姓名马",
+   "gloss_en": "surname Ma"
   },
   {
    "text": "魂",
    "roman": "plig",
    "source": "seed",
-   "gloss": "(noun) Ghost"
+   "gloss": "鬼魂",
+   "gloss_en": "(noun) Ghost"
   },
   {
    "text": "魚",
    "roman": "ntses",
    "source": "seed",
-   "gloss": "surname Yu"
+   "gloss": "姓氏: 尤",
+   "gloss_en": "surname Yu"
   },
   {
    "text": "鳥",
    "roman": "noog",
    "source": "seed",
-   "gloss": "bird"
+   "gloss": "鸟",
+   "gloss_en": "bird"
   },
   {
    "text": "鹽",
    "roman": "ntsev",
    "source": "seed",
-   "gloss": "salt"
+   "gloss": "盐",
+   "gloss_en": "salt"
   },
   {
    "text": "黃",
    "roman": "daj",
    "source": "seed",
-   "gloss": "(noun) 1. Chinese surname; (adjective) yellowish"
+   "gloss": "(名词) 1.中文姓氏；(形容词) 黄色",
+   "gloss_en": "(noun) 1. Chinese surname; (adjective) yellowish"
   },
   {
    "text": "黑",
    "roman": "dub",
    "source": "seed",
-   "gloss": "(slang) 1. bad luck; (of countenance) irate; gloomy; long face (because of angry)"
+   "gloss": "(语) 1.不好运；(脸上) 愤怒；阴暗；长脸 (因为愤怒)",
+   "gloss_en": "(slang) 1. bad luck; (of countenance) irate; gloomy; long face (because of angry)"
   },
   {
    "text": "鼓",
    "roman": "nruas",
    "source": "seed",
-   "gloss": "drum"
+   "gloss": "鼓",
+   "gloss_en": "drum"
   },
   {
    "text": "龍",
    "roman": "zaj",
    "source": "seed",
-   "gloss": "(noun) (of people) line"
+   "gloss": "姓名: (人) 线",
+   "gloss_en": "(noun) (of people) line"
   },
   {
    "text": "os",
    "roman": "os",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "a duck"
+   "gloss": "一个子",
+   "gloss_en": "a duck"
   },
   {
    "text": "ci",
    "roman": "ci",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "to cook, to roast, to toast"
+   "gloss": "烤",
+   "gloss_en": "to cook, to roast, to toast"
   },
   {
    "text": "thee",
    "roman": "thee",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "charcoal, coal"
+   "gloss": "煤炭",
+   "gloss_en": "charcoal, coal"
   },
   {
    "text": "pom",
    "roman": "pom",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "to see"
+   "gloss": "看到",
+   "gloss_en": "to see"
   },
   {
    "text": "dub",
    "roman": "dub",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "black"
+   "gloss": "黑色",
+   "gloss_en": "black"
   },
   {
    "text": "me",
    "roman": "me",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "little; small (size or quantity)"
+   "gloss": "很小；很小 (大小或数量)",
+   "gloss_en": "little; small (size or quantity)"
   },
   {
    "text": "dua",
    "roman": "dua",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "to tear, to rip (intentionally)"
+   "gloss": "撕裂，撕裂 (故意)",
+   "gloss_en": "to tear, to rip (intentionally)"
   },
   {
    "text": "lem",
    "roman": "lem",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "to turn (to change direction of travel)"
+   "gloss": "转向 (改变行程方向)",
+   "gloss_en": "to turn (to change direction of travel)"
   },
   {
    "text": "du",
    "roman": "du",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "smooth"
+   "gloss": "滑滑",
+   "gloss_en": "smooth"
   },
   {
    "text": "pos",
    "roman": "pos",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "thorn"
+   "gloss": "棘",
+   "gloss_en": "thorn"
   },
   {
    "text": "w",
    "roman": "w",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "(Internet slang) ten thousand (abbr. for 萬|万)"
+   "gloss": "(Internet slang) ten thousand (abbr. for 万|万)"
   },
   {
    "text": "dev",
    "roman": "dev",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "dog"
+   "gloss": "狗",
+   "gloss_en": "dog"
   },
   {
    "text": "dag",
    "roman": "dag",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "to deceive"
+   "gloss": "欺骗",
+   "gloss_en": "to deceive"
   },
   {
    "text": "po",
    "roman": "po",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "spleen"
+   "gloss": "子",
+   "gloss_en": "spleen"
   },
   {
    "text": "tu",
    "roman": "tu",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "to snap, break apart"
+   "gloss": "破裂",
+   "gloss_en": "to snap, break apart"
   },
   {
    "text": "zes",
    "roman": "zes",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "nest"
+   "gloss": "巢",
+   "gloss_en": "nest"
   },
   {
    "text": "mus",
    "roman": "mus",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "to go"
+   "gloss": "走了",
+   "gloss_en": "to go"
   },
   {
    "text": "laus",
    "roman": "laus",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "old"
+   "gloss": "旧的",
+   "gloss_en": "old"
   },
   {
    "text": "kaj",
    "roman": "kaj",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "bright, characterized by light"
+   "gloss": "亮，具有光的特征",
+   "gloss_en": "bright, characterized by light"
   },
   {
    "text": "zoo",
    "roman": "zoo",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "good, fair, fine, well"
+   "gloss": "很好，公平，好",
+   "gloss_en": "good, fair, fine, well"
   },
   {
    "text": "tau",
    "roman": "tau",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "to get, gain, obtain"
+   "gloss": "获得，获取",
+   "gloss_en": "to get, gain, obtain"
   },
   {
    "text": "kim",
    "roman": "kim",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "expensive"
+   "gloss": "价格高昂",
+   "gloss_en": "expensive"
   },
   {
    "text": "los",
    "roman": "los",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "to come, return (to one's home or to a place where one resides)"
+   "gloss": "返回 (回家或居住的地方)",
+   "gloss_en": "to come, return (to one's home or to a place where one resides)"
   },
   {
    "text": "da",
    "roman": "da",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "to submerge"
+   "gloss": "沉没",
+   "gloss_en": "to submerge"
   },
   {
    "text": "log",
    "roman": "log",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "wheel; tire (of a vehicle)"
+   "gloss": "轮胎 (车辆)",
+   "gloss_en": "wheel; tire (of a vehicle)"
   },
   {
    "text": "ob",
    "roman": "ob",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "two"
+   "gloss": "两人",
+   "gloss_en": "two"
   },
   {
    "text": "tom",
    "roman": "tom",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "to bite"
+   "gloss": "咬人",
+   "gloss_en": "to bite"
   },
   {
    "text": "mos",
    "roman": "mos",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "fine, small (of writing, embroidery, etc.)"
+   "gloss": "细小 (写作，织等)",
+   "gloss_en": "fine, small (of writing, embroidery, etc.)"
   },
   {
    "text": "kam",
    "roman": "kam",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "to be willing, agreeable"
+   "gloss": "愿意，乐意",
+   "gloss_en": "to be willing, agreeable"
   },
   {
    "text": "di",
    "roman": "di",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "used in di ncauj (“lip(s)”)"
+   "gloss": "在 di ncauj (lip(s) 中使用",
+   "gloss_en": "used in di ncauj (“lip(s)”)"
   },
   {
    "text": "dos",
    "roman": "dos",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "onion, leek"
+   "gloss": "洋葱，利叶",
+   "gloss_en": "onion, leek"
   },
   {
    "text": "ua",
    "roman": "ua",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "to do"
+   "gloss": "工作",
+   "gloss_en": "to do"
   },
   {
    "text": "dav",
    "roman": "dav",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "hawk."
+   "gloss": "鱼",
+   "gloss_en": "hawk."
   },
   {
    "text": "nej",
    "roman": "nej",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "you (three or more: second person plural)"
+   "gloss": "你 (三或多:二人多)",
+   "gloss_en": "you (three or more: second person plural)"
   },
   {
    "text": "dab",
    "roman": "dab",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "neck or other narrow object"
+   "gloss": "子或其他狭窄物体",
+   "gloss_en": "neck or other narrow object"
   },
   {
    "text": "fab",
    "roman": "fab",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "weedy, overgrown"
+   "gloss": "草，过长",
+   "gloss_en": "weedy, overgrown"
   },
   {
    "text": "nab",
    "roman": "nab",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "snake"
+   "gloss": "蛇",
+   "gloss_en": "snake"
   },
   {
    "text": "ko",
    "roman": "ko",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "a handle (of any hand tool or implement, etc.)"
+   "gloss": "手 (任何手工工具或工具等)",
+   "gloss_en": "a handle (of any hand tool or implement, etc.)"
   },
   {
    "text": "su",
    "roman": "su",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "noon"
+   "gloss": "午后",
+   "gloss_en": "noon"
   },
   {
    "text": "tag",
    "roman": "tag",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "alternative form of tas (“day segment”)"
+   "gloss": "tas (“day segment”) 的异体",
+   "gloss_en": "alternative form of tas (“day segment”)"
   },
   {
    "text": "sov",
    "roman": "sov",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "warm"
+   "gloss": "热",
+   "gloss_en": "warm"
   },
   {
    "text": "dais",
    "roman": "dais",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "bear (mammal)."
+   "gloss": "熊 (哺乳动物)",
+   "gloss_en": "bear (mammal)."
   },
   {
    "text": "hub",
    "roman": "hub",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "a clay pot or vase, especially as used for storing food or water"
+   "gloss": "子或子，特别是用于储存食物或水",
+   "gloss_en": "a clay pot or vase, especially as used for storing food or water"
   },
   {
    "text": "sib",
    "roman": "sib",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "light, not heavy"
+   "gloss": "轻，不重",
+   "gloss_en": "light, not heavy"
   },
   {
    "text": "tas",
    "roman": "tas",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "segments (of days)"
+   "gloss": "部分 (日数)",
+   "gloss_en": "segments (of days)"
   },
   {
    "text": "nag",
    "roman": "nag",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "rain"
+   "gloss": "雨",
+   "gloss_en": "rain"
   },
   {
    "text": "neb",
    "roman": "neb",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "you two (second person dual)"
+   "gloss": "你两个 (第二人双)",
+   "gloss_en": "you two (second person dual)"
   },
   {
    "text": "tav",
    "roman": "tav",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "rib"
+   "gloss": "肋骨",
+   "gloss_en": "rib"
   },
   {
    "text": "sia",
    "roman": "sia",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "to wrap around the waist"
+   "gloss": "绕腰子",
+   "gloss_en": "to wrap around the waist"
   },
   {
    "text": "noob",
@@ -1156,2635 +1334,3073 @@
    "text": "mis",
    "roman": "mis",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "the breast"
+   "gloss": "乳房",
+   "gloss_en": "the breast"
   },
   {
    "text": "ze",
    "roman": "ze",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "near, close by, around"
+   "gloss": "附近，周围",
+   "gloss_en": "near, close by, around"
   },
   {
    "text": "pov",
    "roman": "pov",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "to throw"
+   "gloss": "投",
+   "gloss_en": "to throw"
   },
   {
    "text": "foob",
    "roman": "foob",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "to sue (someone)"
+   "gloss": "起诉 (某人)",
+   "gloss_en": "to sue (someone)"
   },
   {
    "text": "ya",
    "roman": "ya",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "to fly"
+   "gloss": "飞行",
+   "gloss_en": "to fly"
   },
   {
    "text": "tig",
    "roman": "tig",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "to turn"
+   "gloss": "转向",
+   "gloss_en": "to turn"
   },
   {
    "text": "mob",
    "roman": "mob",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "to be ill/sick; to hurt; to be unwell"
+   "gloss": "病/病；伤害；不健康",
+   "gloss_en": "to be ill/sick; to hurt; to be unwell"
   },
   {
    "text": "tug",
    "roman": "tug",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "alternative form of tus (“classifier for long objects (such as rods or sticks) and animals or beings”)"
+   "gloss": "tus (“classifier for long objects (such as rods or sticks) and animals or beings”) 的异体",
+   "gloss_en": "alternative form of tus (“classifier for long objects (such as rods or sticks) and animals or beings”)"
   },
   {
    "text": "tes",
    "roman": "tes",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "hand"
+   "gloss": "手",
+   "gloss_en": "hand"
   },
   {
    "text": "mom",
    "roman": "mom",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "used in kaus mom (“hat, cap, helmet”)"
+   "gloss": "在 kaus mom (帽，帽子，头盔) 中使用",
+   "gloss_en": "used in kaus mom (“hat, cap, helmet”)"
   },
   {
    "text": "dib",
    "roman": "dib",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "cucumber; melon"
+   "gloss": "黄瓜；瓜",
+   "gloss_en": "cucumber; melon"
   },
   {
    "text": "hais",
    "roman": "hais",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "to say; to speak; to talk"
+   "gloss": "说话",
+   "gloss_en": "to say; to speak; to talk"
   },
   {
    "text": "tsi",
    "roman": "tsi",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "used in dab tsi (“what”)"
+   "gloss": "在 dab tsi (什么) 中使用",
+   "gloss_en": "used in dab tsi (“what”)"
   },
   {
    "text": "ev",
    "roman": "ev",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "to carry (a child, basket, etc.) on the back"
+   "gloss": "背上携带 (儿童，篮子等)",
+   "gloss_en": "to carry (a child, basket, etc.) on the back"
   },
   {
    "text": "xu",
    "roman": "xu",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "to miss, miss the mark, miss the target"
+   "gloss": "错过目标",
+   "gloss_en": "to miss, miss the mark, miss the target"
   },
   {
    "text": "hu",
    "roman": "hu",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "to call"
+   "gloss": "打电话",
+   "gloss_en": "to call"
   },
   {
    "text": "hau",
    "roman": "hau",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "to boil (something in water or in liquid)"
+   "gloss": "煮 (在水或液体中煮物)",
+   "gloss_en": "to boil (something in water or in liquid)"
   },
   {
    "text": "tub",
    "roman": "tub",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "son"
+   "gloss": "儿子",
+   "gloss_en": "son"
   },
   {
    "text": "tiam",
    "roman": "tiam",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "a generation (of people, etc.)"
+   "gloss": "一代人 (人类等)",
+   "gloss_en": "a generation (of people, etc.)"
   },
   {
    "text": "haus",
    "roman": "haus",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "to drink"
+   "gloss": "喝酒",
+   "gloss_en": "to drink"
   },
   {
    "text": "deb",
    "roman": "deb",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "far"
+   "gloss": "远处",
+   "gloss_en": "far"
   },
   {
    "text": "leeg",
    "roman": "leeg",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "green"
+   "gloss": "绿色",
+   "gloss_en": "green"
   },
   {
    "text": "lus",
    "roman": "lus",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "words, speech"
+   "gloss": "语音，言语",
+   "gloss_en": "words, speech"
   },
   {
    "text": "luv",
    "roman": "luv",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "short"
+   "gloss": "短暂",
+   "gloss_en": "short"
   },
   {
    "text": "mij",
    "roman": "mij",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "vermicelli, noodle(s)"
+   "gloss": "菜",
+   "gloss_en": "vermicelli, noodle(s)"
   },
   {
    "text": "tais",
    "roman": "tais",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "basin"
+   "gloss": "盆地",
+   "gloss_en": "basin"
   },
   {
    "text": "tus",
    "roman": "tus",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "classifier for long objects (such as rods or sticks) and animals or beings"
+   "gloss": "长物体 (如棒或棒) 和动物或生物的分类器",
+   "gloss_en": "classifier for long objects (such as rods or sticks) and animals or beings"
   },
   {
    "text": "zaj",
    "roman": "zaj",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "dragon"
+   "gloss": "龙",
+   "gloss_en": "dragon"
   },
   {
    "text": "vaj",
    "roman": "vaj",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "king, ruler"
+   "gloss": "国王，统治者",
+   "gloss_en": "king, ruler"
   },
   {
    "text": "roj",
    "roman": "roj",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "fat"
+   "gloss": "肥胖",
+   "gloss_en": "fat"
   },
   {
    "text": "taub",
    "roman": "taub",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "gourd, squash"
+   "gloss": "瓜",
+   "gloss_en": "gourd, squash"
   },
   {
    "text": "nas",
    "roman": "nas",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "rat"
+   "gloss": "鼠标",
+   "gloss_en": "rat"
   },
   {
    "text": "ru",
    "roman": "ru",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "roof"
+   "gloss": "屋顶",
+   "gloss_en": "roof"
   },
   {
    "text": "rov",
    "roman": "rov",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "again"
+   "gloss": "再一次",
+   "gloss_en": "again"
   },
   {
    "text": "kaum",
    "roman": "kaum",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "ten"
+   "gloss": "十个",
+   "gloss_en": "ten"
   },
   {
    "text": "kaus",
    "roman": "kaus",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "a fang, tusk, beak"
+   "gloss": "牙，口",
+   "gloss_en": "a fang, tusk, beak"
   },
   {
    "text": "qau",
    "roman": "qau",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "the penis"
+   "gloss": "阴茎",
+   "gloss_en": "the penis"
   },
   {
    "text": "cev",
    "roman": "cev",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "body, trunk, main frame"
+   "gloss": "机身，箱子，主",
+   "gloss_en": "body, trunk, main frame"
   },
   {
    "text": "rau",
    "roman": "rau",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "six"
+   "gloss": "六个",
+   "gloss_en": "six"
   },
   {
    "text": "nanej",
    "roman": "nanej",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "a heroine, such as a leading female actress in a movie"
+   "gloss": "一个女英雄，例如电影中的女主角",
+   "gloss_en": "a heroine, such as a leading female actress in a movie"
   },
   {
    "text": "ris",
    "roman": "ris",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "to carry on the back, to bear"
+   "gloss": "背上",
+   "gloss_en": "to carry on the back, to bear"
   },
   {
    "text": "tij",
    "roman": "tij",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "older brother, elder brother"
+   "gloss": "长哥",
+   "gloss_en": "older brother, elder brother"
   },
   {
    "text": "lau",
    "roman": "lau",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "male"
+   "gloss": "雄性",
+   "gloss_en": "male"
   },
   {
    "text": "nus",
    "roman": "nus",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "brother (as called by his sister)"
+   "gloss": "兄弟 (他的妹妹所叫)",
+   "gloss_en": "brother (as called by his sister)"
   },
   {
    "text": "ib",
    "roman": "ib",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "one (1)"
+   "gloss": "一个 (1)",
+   "gloss_en": "one (1)"
   },
   {
    "text": "kub",
    "roman": "kub",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "gold"
+   "gloss": "黄金",
+   "gloss_en": "gold"
   },
   {
    "text": "wb",
    "roman": "wb",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "we two (first person dual)"
+   "gloss": "我们两个 (第一人双)",
+   "gloss_en": "we two (first person dual)"
   },
   {
    "text": "pab",
    "roman": "pab",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "to help, aid, assist, serve, support"
+   "gloss": "帮助，协助，服务，支持",
+   "gloss_en": "to help, aid, assist, serve, support"
   },
   {
    "text": "cais",
    "roman": "cais",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "to separate from, exclude, segregate, split"
+   "gloss": "分离，排除",
+   "gloss_en": "to separate from, exclude, segregate, split"
   },
   {
    "text": "cem",
    "roman": "cem",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "to scold; to curse; to revile"
+   "gloss": "责备，诅咒，辱骂",
+   "gloss_en": "to scold; to curse; to revile"
   },
   {
    "text": "paj",
    "roman": "paj",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "flower"
+   "gloss": "花",
+   "gloss_en": "flower"
   },
   {
    "text": "dej",
    "roman": "dej",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "water"
+   "gloss": "水",
+   "gloss_en": "water"
   },
   {
    "text": "no",
    "roman": "no",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "cold"
+   "gloss": "寒冷",
+   "gloss_en": "cold"
   },
   {
    "text": "hlub",
    "roman": "hlub",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "to love"
+   "gloss": "爱上",
+   "gloss_en": "to love"
   },
   {
    "text": "ntxub",
    "roman": "ntxub",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "to hate"
+   "gloss": "恨恶",
+   "gloss_en": "to hate"
   },
   {
    "text": "muaj",
    "roman": "muaj",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "to have, to possess"
+   "gloss": "拥有",
+   "gloss_en": "to have, to possess"
   },
   {
    "text": "pua",
    "roman": "pua",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "hundred"
+   "gloss": "一百个",
+   "gloss_en": "hundred"
   },
   {
    "text": "cai",
    "roman": "cai",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "law; rule; custom"
+   "gloss": "法律，规则，习俗",
+   "gloss_en": "law; rule; custom"
   },
   {
    "text": "kua",
    "roman": "kua",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "runny liquid, fluid"
+   "gloss": "流动的液体，流动",
+   "gloss_en": "runny liquid, fluid"
   },
   {
    "text": "puas",
    "roman": "puas",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "interrogative particle, inserted in front of a verb to turn a declarative sentence into a question"
+   "gloss": "问答粒子，插入动词前面，将声明句子变成问题",
+   "gloss_en": "interrogative particle, inserted in front of a verb to turn a declarative sentence into a question"
   },
   {
    "text": "zog",
    "roman": "zog",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "might, strength, energy, force, power"
+   "gloss": "力量，能量",
+   "gloss_en": "might, strength, energy, force, power"
   },
   {
    "text": "zis",
    "roman": "zis",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "urine"
+   "gloss": "尿液",
+   "gloss_en": "urine"
   },
   {
    "text": "kho",
    "roman": "kho",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "to heal"
+   "gloss": "治愈",
+   "gloss_en": "to heal"
   },
   {
    "text": "taw",
    "roman": "taw",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "foot"
+   "gloss": "脚",
+   "gloss_en": "foot"
   },
   {
    "text": "taws",
    "roman": "taws",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "fire"
+   "gloss": "燃烧",
+   "gloss_en": "fire"
   },
   {
    "text": "cua",
    "roman": "cua",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "to chew hard, bite hard (on something)"
+   "gloss": "硬，咬硬 (在某种东西上)",
+   "gloss_en": "to chew hard, bite hard (on something)"
   },
   {
    "text": "zos",
    "roman": "zos",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "village"
+   "gloss": "村庄",
+   "gloss_en": "village"
   },
   {
    "text": "chim",
    "roman": "chim",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "to hate, be angry at, be incensed"
+   "gloss": "恨，愤怒",
+   "gloss_en": "to hate, be angry at, be incensed"
   },
   {
    "text": "noj",
    "roman": "noj",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "to eat"
+   "gloss": "吃饭",
+   "gloss_en": "to eat"
   },
   {
    "text": "siv",
    "roman": "siv",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "a sash, belt, band"
+   "gloss": "带",
+   "gloss_en": "a sash, belt, band"
   },
   {
    "text": "loj",
    "roman": "loj",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "big"
+   "gloss": "很大",
+   "gloss_en": "big"
   },
   {
    "text": "rab",
    "roman": "rab",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "classifier for implements tools, utensils, i.e. for things with a handle and used with the hands"
+   "gloss": "工具，器具，即手柄和手工用品的分类器",
+   "gloss_en": "classifier for implements tools, utensils, i.e. for things with a handle and used with the hands"
   },
   {
    "text": "nyom",
    "roman": "nyom",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "grass"
+   "gloss": "草",
+   "gloss_en": "grass"
   },
   {
    "text": "tov",
    "roman": "tov",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "bite"
+   "gloss": "咬人",
+   "gloss_en": "bite"
   },
   {
    "text": "qa",
    "roman": "qa",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "back of the throat"
+   "gloss": "喉后面",
+   "gloss_en": "back of the throat"
   },
   {
    "text": "lub",
    "roman": "lub",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "classifier for objects characterized by bulk or roundness:"
+   "gloss": "标记物体的分类器:",
+   "gloss_en": "classifier for objects characterized by bulk or roundness:"
   },
   {
    "text": "taum",
    "roman": "taum",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "bean"
+   "gloss": "豆子",
+   "gloss_en": "bean"
   },
   {
    "text": "mov",
    "roman": "mov",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "rice"
+   "gloss": "子",
+   "gloss_en": "rice"
   },
   {
    "text": "taus",
    "roman": "taus",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "ax, axe; hatchet"
+   "gloss": "斧头",
+   "gloss_en": "ax, axe; hatchet"
   },
   {
    "text": "daug",
    "roman": "daug",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "to hatch (of an egg, etc.)"
+   "gloss": "卵 (卵子等)",
+   "gloss_en": "to hatch (of an egg, etc.)"
   },
   {
    "text": "Hmoob",
    "roman": "hmoob",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "Hmong people or language"
+   "gloss": "民或语言",
+   "gloss_en": "Hmong people or language"
   },
   {
    "text": "daim",
    "roman": "daim",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "used for objects that are flat, such as sheets and pages"
+   "gloss": "用于平面物体，如页面和页面",
+   "gloss_en": "used for objects that are flat, such as sheets and pages"
   },
   {
    "text": "cag",
    "roman": "cag",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "root"
+   "gloss": "根",
+   "gloss_en": "root"
   },
   {
    "text": "peb",
    "roman": "peb",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "we (three or more: first person plural)"
+   "gloss": "我们 (三或多:第一人多)",
+   "gloss_en": "we (three or more: first person plural)"
   },
   {
    "text": "tob",
    "roman": "tob",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "deep."
+   "gloss": "很深",
+   "gloss_en": "deep."
   },
   {
    "text": "teev",
    "roman": "teev",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "scale, scales, balance (measuring device)"
+   "gloss": "尺度，平衡 (测量装置)",
+   "gloss_en": "scale, scales, balance (measuring device)"
   },
   {
    "text": "kais",
    "roman": "kais",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "spout; pipe"
+   "gloss": "管",
+   "gloss_en": "spout; pipe"
   },
   {
    "text": "yau",
    "roman": "yau",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "younger (than), smaller (than), lesser (than)"
+   "gloss": "年轻 (比)，小 (比)",
+   "gloss_en": "younger (than), smaller (than), lesser (than)"
   },
   {
    "text": "muas",
    "roman": "muas",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "to buy"
+   "gloss": "购买",
+   "gloss_en": "to buy"
   },
   {
    "text": "plas",
    "roman": "plas",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "owl (bird)"
+   "gloss": "猫头 (鸟)",
+   "gloss_en": "owl (bird)"
   },
   {
    "text": "taskis",
    "roman": "taskis",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "tomorrow"
+   "gloss": "明天",
+   "gloss_en": "tomorrow"
   },
   {
    "text": "qij",
    "roman": "qij",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "garlic"
+   "gloss": "子",
+   "gloss_en": "garlic"
   },
   {
    "text": "faus",
    "roman": "faus",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "to bury"
+   "gloss": "埋葬",
+   "gloss_en": "to bury"
   },
   {
    "text": "neeg",
    "roman": "neeg",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "person (or people) (classifier: tus)"
+   "gloss": "人 (或人) (分类器: tus)",
+   "gloss_en": "person (or people) (classifier: tus)"
   },
   {
    "text": "qe",
    "roman": "qe",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "egg (classifier: lub)"
+   "gloss": "蛋 (分类:滑)",
+   "gloss_en": "egg (classifier: lub)"
   },
   {
    "text": "tw",
    "roman": "tw",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "tail"
+   "gloss": "尾巴",
+   "gloss_en": "tail"
   },
   {
    "text": "nug",
    "roman": "nug",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "to ask; to question"
+   "gloss": "问问",
+   "gloss_en": "to ask; to question"
   },
   {
    "text": "pliaj",
    "roman": "pliaj",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "the forehead"
+   "gloss": "额头",
+   "gloss_en": "the forehead"
   },
   {
    "text": "daus",
    "roman": "daus",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "snow"
+   "gloss": "雪",
+   "gloss_en": "snow"
   },
   {
    "text": "uab",
    "roman": "uab",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "black bird, crow"
+   "gloss": "黑鸟，乌",
+   "gloss_en": "black bird, crow"
   },
   {
    "text": "dhau",
    "roman": "dhau",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "through"
+   "gloss": "通过",
+   "gloss_en": "through"
   },
   {
    "text": "koj",
    "roman": "koj",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "you (second person singular)"
+   "gloss": "你 (第二个单词)",
+   "gloss_en": "you (second person singular)"
   },
   {
    "text": "tias",
    "roman": "tias",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "restricted post-verbal intensifier used after verbs involving speech, sound, or thought, similar to the English usage of"
+   "gloss": "语音，声音或思想的动词后使用的后面口头加剧器，类似于英语使用的",
+   "gloss_en": "restricted post-verbal intensifier used after verbs involving speech, sound, or thought, similar to the English usage of"
   },
   {
    "text": "pw",
    "roman": "pw",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "to sleep"
+   "gloss": "睡觉",
+   "gloss_en": "to sleep"
   },
   {
    "text": "huv",
    "roman": "huv",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "clean"
+   "gloss": "清洁",
+   "gloss_en": "clean"
   },
   {
    "text": "zom",
    "roman": "zom",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "grind"
+   "gloss": "磨砂",
+   "gloss_en": "grind"
   },
   {
    "text": "ub",
    "roman": "ub",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "of an extreme limit:"
+   "gloss": "极限的:",
+   "gloss_en": "of an extreme limit:"
   },
   {
    "text": "nees",
    "roman": "nees",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "a horse"
+   "gloss": "一匹马",
+   "gloss_en": "a horse"
   },
   {
    "text": "teeb",
    "roman": "teeb",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "lamp"
+   "gloss": "灯具",
+   "gloss_en": "lamp"
   },
   {
    "text": "poj",
    "roman": "poj",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "female"
+   "gloss": "女",
+   "gloss_en": "female"
   },
   {
    "text": "kaw",
    "roman": "kaw",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "to close; to shut."
+   "gloss": "关闭",
+   "gloss_en": "to close; to shut."
   },
   {
    "text": "kaws",
    "roman": "kaws",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "to gnaw, to chew upon"
+   "gloss": "以至咬咬，以至嚼",
+   "gloss_en": "to gnaw, to chew upon"
   },
   {
    "text": "pim",
    "roman": "pim",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "the (external) female genitals, the female sex member, the vulva"
+   "gloss": "雌性生殖器，雌性成体，膜",
+   "gloss_en": "the (external) female genitals, the female sex member, the vulva"
   },
   {
    "text": "daj",
    "roman": "daj",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "yellow"
+   "gloss": "黄色",
+   "gloss_en": "yellow"
   },
   {
    "text": "kav",
    "roman": "kav",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "to manage, govern, rule"
+   "gloss": "管理，统治",
+   "gloss_en": "to manage, govern, rule"
   },
   {
    "text": "kev",
    "roman": "kev",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "road, street"
+   "gloss": "道路，街道",
+   "gloss_en": "road, street"
   },
   {
    "text": "pem",
    "roman": "pem",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "uphill from, above"
+   "gloss": "起升，从上面",
+   "gloss_en": "uphill from, above"
   },
   {
    "text": "sev",
    "roman": "sev",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "an apron"
+   "gloss": "一个前",
+   "gloss_en": "an apron"
   },
   {
    "text": "teb",
    "roman": "teb",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "field"
+   "gloss": "领域",
+   "gloss_en": "field"
   },
   {
    "text": "ciaj",
    "roman": "ciaj",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "pliers, tongs"
+   "gloss": "子",
+   "gloss_en": "pliers, tongs"
   },
   {
    "text": "pob",
    "roman": "pob",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "ball"
+   "gloss": "球",
+   "gloss_en": "ball"
   },
   {
    "text": "liag",
    "roman": "liag",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "sickle (e.g. for harvesting rice)"
+   "gloss": "(例如用于收获)",
+   "gloss_en": "sickle (e.g. for harvesting rice)"
   },
   {
    "text": "quaj",
    "roman": "quaj",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "to cry aloud, to weep aloud, to cry out"
+   "gloss": "喊大声",
+   "gloss_en": "to cry aloud, to weep aloud, to cry out"
   },
   {
    "text": "yim",
    "roman": "yim",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "eight"
+   "gloss": "八个",
+   "gloss_en": "eight"
   },
   {
    "text": "neej",
    "roman": "neej",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "human being, person"
+   "gloss": "人",
+   "gloss_en": "human being, person"
   },
   {
    "text": "plig",
    "roman": "plig",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "ghost"
+   "gloss": "鬼魂",
+   "gloss_en": "ghost"
   },
   {
    "text": "qos",
    "roman": "qos",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "any of a large variety of tubers"
+   "gloss": "子的种类",
+   "gloss_en": "any of a large variety of tubers"
   },
   {
    "text": "hneev",
    "roman": "hneev",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "Hmong crossbow"
+   "gloss": "族人",
+   "gloss_en": "Hmong crossbow"
   },
   {
    "text": "ntaiv",
    "roman": "ntaiv",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "ladder, stairs, steps"
+   "gloss": "梯子，楼梯",
+   "gloss_en": "ladder, stairs, steps"
   },
   {
    "text": "riam",
    "roman": "riam",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "knife, small sword"
+   "gloss": "刀，小剑",
+   "gloss_en": "knife, small sword"
   },
   {
    "text": "hwj",
    "roman": "hwj",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "bottle; flask"
+   "gloss": "瓶子",
+   "gloss_en": "bottle; flask"
   },
   {
    "text": "piab",
    "roman": "piab",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "adz, adze"
+   "gloss": "子",
+   "gloss_en": "adz, adze"
   },
   {
    "text": "thaiv",
    "roman": "thaiv",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "anvil"
+   "gloss": "子",
+   "gloss_en": "anvil"
   },
   {
    "text": "ciblaug",
    "roman": "ciblaug",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "open basket for carrying dirt"
+   "gloss": "开放的物物篮",
+   "gloss_en": "open basket for carrying dirt"
   },
   {
    "text": "lwj",
    "roman": "lwj",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "rotten; decayed"
+   "gloss": "腐烂",
+   "gloss_en": "rotten; decayed"
   },
   {
    "text": "pog",
    "roman": "pog",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "paternal grandmother"
+   "gloss": "父亲的祖母",
+   "gloss_en": "paternal grandmother"
   },
   {
    "text": "txaug",
    "roman": "txaug",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "chisel"
+   "gloss": "子",
+   "gloss_en": "chisel"
   },
   {
    "text": "txhuam",
    "roman": "txhuam",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "to brush"
+   "gloss": "刷毛",
+   "gloss_en": "to brush"
   },
   {
    "text": "thoob",
    "roman": "thoob",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "bucket"
+   "gloss": "桶",
+   "gloss_en": "bucket"
   },
   {
    "text": "rawg",
    "roman": "rawg",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "chopsticks"
+   "gloss": "子",
+   "gloss_en": "chopsticks"
   },
   {
    "text": "rauj",
    "roman": "rauj",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "hammer; mallet"
+   "gloss": "子",
+   "gloss_en": "hammer; mallet"
   },
   {
    "text": "phom",
    "roman": "phom",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "gun; firearm; cannon"
+   "gloss": "枪支；炮",
+   "gloss_en": "gun; firearm; cannon"
   },
   {
    "text": "hwvtaus",
    "roman": "hwvtaus",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "hatchet"
+   "gloss": "斧头",
+   "gloss_en": "hatchet"
   },
   {
    "text": "hlau",
    "roman": "hlau",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "hoe, spade"
+   "gloss_en": "hoe, spade"
   },
   {
    "text": "ntos",
    "roman": "ntos",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "loom (device used for weaving)"
+   "gloss": "织物 (用于织物设备)",
+   "gloss_en": "loom (device used for weaving)"
   },
   {
    "text": "duav",
    "roman": "duav",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "spatula, paddle"
+   "gloss": "子",
+   "gloss_en": "spatula, paddle"
   },
   {
    "text": "txiab",
    "roman": "txiab",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "scissors"
+   "gloss": "刀具",
+   "gloss_en": "scissors"
   },
   {
    "text": "ntseeg",
    "roman": "ntseeg",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "believe; trust"
+   "gloss": "相信；信任",
+   "gloss_en": "believe; trust"
   },
   {
    "text": "ntuav",
    "roman": "ntuav",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "vomit"
+   "gloss": "排气",
+   "gloss_en": "vomit"
   },
   {
    "text": "txhav",
    "roman": "txhav",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "stiff"
+   "gloss": "硬",
+   "gloss_en": "stiff"
   },
   {
    "text": "qab",
    "roman": "qab",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "behind, of that which is behind"
+   "gloss": "在后面的东西",
+   "gloss_en": "behind, of that which is behind"
   },
   {
    "text": "qaub",
    "roman": "qaub",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "sour"
+   "gloss": "酸",
+   "gloss_en": "sour"
   },
   {
    "text": "hmos",
    "roman": "hmos",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "night"
+   "gloss": "晚上",
+   "gloss_en": "night"
   },
   {
    "text": "hnub",
    "roman": "hnub",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "day"
+   "gloss": "日",
+   "gloss_en": "day"
   },
   {
    "text": "xyoos",
    "roman": "xyoos",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "alternative form of xyoo (“year”)"
+   "gloss": "xyoo (“year”) 的异体",
+   "gloss_en": "alternative form of xyoo (“year”)"
   },
   {
    "text": "pliag",
    "roman": "pliag",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "instant, moment, second (very short period of time)"
+   "gloss": "瞬间，秒 (非常短的时间)",
+   "gloss_en": "instant, moment, second (very short period of time)"
   },
   {
    "text": "nqaij",
    "roman": "nqaij",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "meat, flesh"
+   "gloss": "肉类",
+   "gloss_en": "meat, flesh"
   },
   {
    "text": "zaub",
    "roman": "zaub",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "leafy greens; leafy vegetables"
+   "gloss": "叶绿菜；叶蔬菜",
+   "gloss_en": "leafy greens; leafy vegetables"
   },
   {
    "text": "tsev",
    "roman": "tsev",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "house; dwelling; building"
+   "gloss": "房屋，住宅，建筑",
+   "gloss_en": "house; dwelling; building"
   },
   {
    "text": "qaib",
    "roman": "qaib",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "chicken"
+   "gloss": "鸡鸡鸡",
+   "gloss_en": "chicken"
   },
   {
    "text": "npua",
    "roman": "npua",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "pig, hog"
+   "gloss": "猪",
+   "gloss_en": "pig, hog"
   },
   {
    "text": "ntawv",
    "roman": "ntawv",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "paper"
+   "gloss": "纸",
+   "gloss_en": "paper"
   },
   {
    "text": "npe",
    "roman": "npe",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "name (classifier: lub)"
+   "gloss": "名称 (分类: lub)",
+   "gloss_en": "name (classifier: lub)"
   },
   {
    "text": "ntoo",
    "roman": "ntoo",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "tree"
+   "gloss": "树木",
+   "gloss_en": "tree"
   },
   {
    "text": "roob",
    "roman": "roob",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "mountain; hill"
+   "gloss": "山",
+   "gloss_en": "mountain; hill"
   },
   {
    "text": "hluas",
    "roman": "hluas",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "young"
+   "gloss": "年轻",
+   "gloss_en": "young"
   },
   {
    "text": "nqos",
    "roman": "nqos",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "swallow"
+   "gloss": "吞",
+   "gloss_en": "swallow"
   },
   {
    "text": "nyuj",
    "roman": "nyuj",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "cow or bull"
+   "gloss": "牛或公牛",
+   "gloss_en": "cow or bull"
   },
   {
    "text": "nqov",
    "roman": "nqov",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "bellow (like a cow)"
+   "gloss": "(像牛一样)",
+   "gloss_en": "bellow (like a cow)"
   },
   {
    "text": "nquab",
    "roman": "nquab",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "dove, pigeon"
+   "gloss": "子",
+   "gloss_en": "dove, pigeon"
   },
   {
    "text": "nqus",
    "roman": "nqus",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "inhale"
+   "gloss": "吸入",
+   "gloss_en": "inhale"
   },
   {
    "text": "nquag",
    "roman": "nquag",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "recover (from an illness), get well, get better"
+   "gloss": "恢复 (从疾病)，恢复健康，变得更好",
+   "gloss_en": "recover (from an illness), get well, get better"
   },
   {
    "text": "nrau",
    "roman": "nrau",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "bump, butt (with one's head or horns)"
+   "gloss": "(有头或角)",
+   "gloss_en": "bump, butt (with one's head or horns)"
   },
   {
    "text": "nrauj",
    "roman": "nrauj",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "divorce; separate from"
+   "gloss": "离婚",
+   "gloss_en": "divorce; separate from"
   },
   {
    "text": "kuv",
    "roman": "kuv",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "I"
+   "gloss": "我",
+   "gloss_en": "I"
   },
   {
    "text": "nws",
    "roman": "nws",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "he, she, it"
+   "gloss": "他，她，它",
+   "gloss_en": "he, she, it"
   },
   {
    "text": "lawv",
    "roman": "lawv",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "they"
+   "gloss": "他们",
+   "gloss_en": "they"
   },
   {
    "text": "plaub",
    "roman": "plaub",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "four"
+   "gloss": "其他",
+   "gloss_en": "four"
   },
   {
    "text": "tsib",
    "roman": "tsib",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "five"
+   "gloss": "五个",
+   "gloss_en": "five"
   },
   {
    "text": "xya",
    "roman": "xya",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "seven"
+   "gloss": "七个",
+   "gloss_en": "seven"
   },
   {
    "text": "cuaj",
    "roman": "cuaj",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "nine"
+   "gloss": "九个",
+   "gloss_en": "nine"
   },
   {
    "text": "paub",
    "roman": "paub",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "to know"
+   "gloss": "了解",
+   "gloss_en": "to know"
   },
   {
    "text": "yuav",
    "roman": "yuav",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "to want, to desire"
+   "gloss": "想要，渴望",
+   "gloss_en": "to want, to desire"
   },
   {
    "text": "ntxuav",
    "roman": "ntxuav",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "to wash"
+   "gloss": "洗衣",
+   "gloss_en": "to wash"
   },
   {
    "text": "tuaj",
    "roman": "tuaj",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "to come (to a place which is not one's home / a place where one does not reside)"
+   "gloss": "来到一个不属于自己的家乡/不居住的地方",
+   "gloss_en": "to come (to a place which is not one's home / a place where one does not reside)"
   },
   {
    "text": "txwm",
    "roman": "txwm",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "verse, stanza"
+   "gloss": "诗句，句子",
+   "gloss_en": "verse, stanza"
   },
   {
    "text": "tshee",
    "roman": "tshee",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "shiver"
+   "gloss": "颤动",
+   "gloss_en": "shiver"
   },
   {
    "text": "saht-supahp",
    "roman": "saht-supahp",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "saola; the placid ruminant Pseudoryx nghetinhensis"
+   "gloss": "沙拉；白板反射抗振素",
+   "gloss_en": "saola; the placid ruminant Pseudoryx nghetinhensis"
   },
   {
    "text": "laim",
    "roman": "laim",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "used in xob laim (“lightning”)"
+   "gloss": "在 xob laim (闪) 中使用",
+   "gloss_en": "used in xob laim (“lightning”)"
   },
   {
    "text": "neeb",
    "roman": "neeb",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "a Hmong shaman"
+   "gloss": "一个姆 shaman",
+   "gloss_en": "a Hmong shaman"
   },
   {
    "text": "nto",
    "roman": "nto",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "to spit"
+   "gloss": "吐",
+   "gloss_en": "to spit"
   },
   {
    "text": "ceg",
    "roman": "ceg",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "leg, limb, branch, stick"
+   "gloss": "腿，肢体，枝，棒",
+   "gloss_en": "leg, limb, branch, stick"
   },
   {
    "text": "dawb",
    "roman": "dawb",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "white"
+   "gloss": "白色",
+   "gloss_en": "white"
   },
   {
    "text": "fawm",
    "roman": "fawm",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "pho; beef broth soup with rice noodles and usually beef, meatballs, or other meat."
+   "gloss": "牛肉，含米面，通常是牛肉，肉丸或其他肉类",
+   "gloss_en": "pho; beef broth soup with rice noodles and usually beef, meatballs, or other meat."
   },
   {
    "text": "tsov",
    "roman": "tsov",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "tiger"
+   "gloss": "虎",
+   "gloss_en": "tiger"
   },
   {
    "text": "nplhaib",
    "roman": "nplhaib",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "ring (piece of jewelry)."
+   "gloss": "戒指 (珠宝)",
+   "gloss_en": "ring (piece of jewelry)."
   },
   {
    "text": "txoj",
    "roman": "txoj",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "classifier used for nouns that are in lengths or abstract, such as:"
+   "gloss": "用于长度或抽象的名词的分类符，例如:",
+   "gloss_en": "classifier used for nouns that are in lengths or abstract, such as:"
   },
   {
    "text": "leej",
    "roman": "leej",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "used for people (especially honored people)"
+   "gloss": "用于人 (尤其是受尊敬的人)",
+   "gloss_en": "used for people (especially honored people)"
   },
   {
    "text": "tsob",
    "roman": "tsob",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "used for nouns like plants or foliage"
+   "gloss": "用于植物或叶子等名词",
+   "gloss_en": "used for nouns like plants or foliage"
   },
   {
    "text": "yav",
    "roman": "yav",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "a time, a period (of time)"
+   "gloss": "一个时间，一个时间 (时间)",
+   "gloss_en": "a time, a period (of time)"
   },
   {
    "text": "noog",
    "roman": "noog",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "bird"
+   "gloss": "鸟",
+   "gloss_en": "bird"
   },
   {
    "text": "koob",
    "roman": "koob",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "needle; pin; quill"
+   "gloss": "针",
+   "gloss_en": "needle; pin; quill"
   },
   {
    "text": "qhuav",
    "roman": "qhuav",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "dry"
+   "gloss": "干燥",
+   "gloss_en": "dry"
   },
   {
    "text": "nyiam",
    "roman": "nyiam",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "to like, to favor, to care for"
+   "gloss": "喜欢，赞同，关心",
+   "gloss_en": "to like, to favor, to care for"
   },
   {
    "text": "koom",
    "roman": "koom",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "shared; together"
+   "gloss": "共同使用",
+   "gloss_en": "shared; together"
   },
   {
    "text": "chij",
    "roman": "chij",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "flag"
+   "gloss": "旗",
+   "gloss_en": "flag"
   },
   {
    "text": "xoo",
    "roman": "xoo",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "thumb, big toe"
+   "gloss": "指，大指",
+   "gloss_en": "thumb, big toe"
   },
   {
    "text": "ntse",
    "roman": "ntse",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "sharp"
+   "gloss": "的",
+   "gloss_en": "sharp"
   },
   {
    "text": "zeb",
    "roman": "zeb",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "stone, rock"
+   "gloss": "石头",
+   "gloss_en": "stone, rock"
   },
   {
    "text": "huab",
    "roman": "huab",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "cloud"
+   "gloss": "云",
+   "gloss_en": "cloud"
   },
   {
    "text": "yoojyim",
    "roman": "yoojyim",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "easy"
+   "gloss": "简单",
+   "gloss_en": "easy"
   },
   {
    "text": "suav",
    "roman": "suav",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "to count"
+   "gloss": "计数",
+   "gloss_en": "to count"
   },
   {
    "text": "thiab",
    "roman": "thiab",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "and, also"
+   "gloss": "并且",
+   "gloss_en": "and, also"
   },
   {
    "text": "nwj",
    "roman": "nwj",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "to kiss."
+   "gloss": "亲吻",
+   "gloss_en": "to kiss."
   },
   {
    "text": "ntshiab",
    "roman": "ntshiab",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "clear, fresh"
+   "gloss": "清晰，清新",
+   "gloss_en": "clear, fresh"
   },
   {
    "text": "ntxov",
    "roman": "ntxov",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "early"
+   "gloss": "早期",
+   "gloss_en": "early"
   },
   {
    "text": "ntxhw",
    "roman": "ntxhw",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "elephant"
+   "gloss": "象",
+   "gloss_en": "elephant"
   },
   {
    "text": "kovyeej",
    "roman": "kovyeej",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "to defeat, win, beat (win against), overcome"
+   "gloss": "击败，赢得，击败 (胜过)，克服",
+   "gloss_en": "to defeat, win, beat (win against), overcome"
   },
   {
    "text": "diav",
    "roman": "diav",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "a spoon or spoon-like object; a scooped utensil for eating or serving"
+   "gloss": "子或类似子的物体；用于吃或服务的子器具",
+   "gloss_en": "a spoon or spoon-like object; a scooped utensil for eating or serving"
   },
   {
    "text": "qhov",
    "roman": "qhov",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "hole, pit"
+   "gloss": "洞穴，坑",
+   "gloss_en": "hole, pit"
   },
   {
    "text": "tshuab",
    "roman": "tshuab",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "to blow"
+   "gloss": "吹风",
+   "gloss_en": "to blow"
   },
   {
    "text": "hnov",
    "roman": "hnov",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "to hear"
+   "gloss": "听到",
+   "gloss_en": "to hear"
   },
   {
    "text": "khw",
    "roman": "khw",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "market"
+   "gloss": "市场",
+   "gloss_en": "market"
   },
   {
    "text": "tshaib",
    "roman": "tshaib",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "hungry"
+   "gloss": "饥饿",
+   "gloss_en": "hungry"
   },
   {
    "text": "ntses",
    "roman": "ntses",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "fish"
+   "gloss": "鱼",
+   "gloss_en": "fish"
   },
   {
    "text": "twb",
    "roman": "twb",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "a preverbal particle that draws attention to the state of affairs at the time"
+   "gloss": "一个预体粒子，引起人注意当时的情况",
+   "gloss_en": "a preverbal particle that draws attention to the state of affairs at the time"
   },
   {
    "text": "dauslas",
    "roman": "dauslas",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "dollar"
+   "gloss": "美元",
+   "gloss_en": "dollar"
   },
   {
    "text": "tawv",
    "roman": "tawv",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "hard, tough, stiff"
+   "gloss": "坚硬",
+   "gloss_en": "hard, tough, stiff"
   },
   {
    "text": "plhu",
    "roman": "plhu",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "cheek"
+   "gloss": "脸",
+   "gloss_en": "cheek"
   },
   {
    "text": "ntev",
    "roman": "ntev",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "long; lengthy"
+   "gloss": "长",
+   "gloss_en": "long; lengthy"
   },
   {
    "text": "tuab",
    "roman": "tuab",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "thick (as of books, boards, etc.)"
+   "gloss": "厚度 (如书，板等)",
+   "gloss_en": "thick (as of books, boards, etc.)"
   },
   {
    "text": "hnyav",
    "roman": "hnyav",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "heavy"
+   "gloss": "沉重",
+   "gloss_en": "heavy"
   },
   {
    "text": "nqaim",
    "roman": "nqaim",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "narrow"
+   "gloss": "狭窄",
+   "gloss_en": "narrow"
   },
   {
    "text": "nyias",
    "roman": "nyias",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "thin, not thick"
+   "gloss": "薄，不厚",
+   "gloss_en": "thin, not thick"
   },
   {
    "text": "pojniam",
    "roman": "pojniam",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "woman"
+   "gloss": "女人",
+   "gloss_en": "woman"
   },
   {
    "text": "menyuam",
    "roman": "menyuam",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "a child (classifier: tug, tus)"
+   "gloss": "儿童 (分类:拖拉机，拖拉机)",
+   "gloss_en": "a child (classifier: tug, tus)"
   },
   {
    "text": "txiv",
    "roman": "txiv",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "husband"
+   "gloss": "丈夫",
+   "gloss_en": "husband"
   },
   {
    "text": "niam",
    "roman": "niam",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "mother, woman"
+   "gloss": "母亲，女人",
+   "gloss_en": "mother, woman"
   },
   {
    "text": "tsiaj",
    "roman": "tsiaj",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "animal"
+   "gloss": "动物",
+   "gloss_en": "animal"
   },
   {
    "text": "tuv",
    "roman": "tuv",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "louse"
+   "gloss": "子",
+   "gloss_en": "louse"
   },
   {
    "text": "zoov",
    "roman": "zoov",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "forest, jungle, woods"
+   "gloss": "森林，林",
+   "gloss_en": "forest, jungle, woods"
   },
   {
    "text": "nplooj",
    "roman": "nplooj",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "leaf"
+   "gloss": "叶子",
+   "gloss_en": "leaf"
   },
   {
    "text": "hlua",
    "roman": "hlua",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "rope"
+   "gloss": "绳子",
+   "gloss_en": "rope"
   },
   {
    "text": "ntshav",
    "roman": "ntshav",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "blood"
+   "gloss": "血",
+   "gloss_en": "blood"
   },
   {
    "text": "qub",
    "roman": "qub",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "old"
+   "gloss": "旧的",
+   "gloss_en": "old"
   },
   {
    "text": "qhiav",
    "roman": "qhiav",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "ginger"
+   "gloss": "子",
+   "gloss_en": "ginger"
   },
   {
    "text": "ntxhais",
    "roman": "ntxhais",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "young girl, girl"
+   "gloss": "个年轻女孩，一个女孩",
+   "gloss_en": "young girl, girl"
   },
   {
    "text": "npluag",
    "roman": "npluag",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "chaff"
+   "gloss": "子",
+   "gloss_en": "chaff"
   },
   {
    "text": "nplaig",
    "roman": "nplaig",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "tongue"
+   "gloss": "语言",
+   "gloss_en": "tongue"
   },
   {
    "text": "xyoo",
    "roman": "xyoo",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "year"
+   "gloss": "年",
+   "gloss_en": "year"
   },
   {
    "text": "nco",
    "roman": "nco",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "to remember, to memorize"
+   "gloss": "记住",
+   "gloss_en": "to remember, to memorize"
   },
   {
    "text": "caug",
    "roman": "caug",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "knee"
+   "gloss": "膝盖",
+   "gloss_en": "knee"
   },
   {
    "text": "tsho",
    "roman": "tsho",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "shirt, jacket, coat, upper garment with sleeves"
+   "gloss": "衣衫，外套，上衣，袖子",
+   "gloss_en": "shirt, jacket, coat, upper garment with sleeves"
   },
   {
    "text": "khej",
    "roman": "khej",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "crocodile, alligator"
+   "gloss": "鱼",
+   "gloss_en": "crocodile, alligator"
   },
   {
    "text": "cw",
    "roman": "cw",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "shrimp; lobster; prawn."
+   "gloss": "龙，类动物",
+   "gloss_en": "shrimp; lobster; prawn."
   },
   {
    "text": "kotaw",
    "roman": "kotaw",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "alternative form of ko taw (“foot”)"
+   "gloss": "ko taw (“foot”) 的异体",
+   "gloss_en": "alternative form of ko taw (“foot”)"
   },
   {
    "text": "ntsws",
    "roman": "ntsws",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "lung(s)"
+   "gloss": "肺部",
+   "gloss_en": "lung(s)"
   },
   {
    "text": "muag",
    "roman": "muag",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "face"
+   "gloss": "面部",
+   "gloss_en": "face"
   },
   {
    "text": "nlom",
    "roman": "nlom",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "idol; image"
+   "gloss": "偶像；图像",
+   "gloss_en": "idol; image"
   },
   {
    "text": "mloog",
    "roman": "mloog",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "to listen; to hearken"
+   "gloss": "听取",
+   "gloss_en": "to listen; to hearken"
   },
   {
    "text": "npam",
    "roman": "npam",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "baht (the currency of Thailand)"
+   "gloss": "泰国巴赫 (泰国货币)",
+   "gloss_en": "baht (the currency of Thailand)"
   },
   {
    "text": "tuamham",
    "roman": "tuamham",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "a Thai soldier."
+   "gloss": "一个泰国士兵",
+   "gloss_en": "a Thai soldier."
   },
   {
    "text": "nalika",
    "roman": "nalika",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "clock; watch."
+   "gloss": "时间",
+   "gloss_en": "clock; watch."
   },
   {
    "text": "huabxeeb",
    "roman": "huabxeeb",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "peanut"
+   "gloss": "子",
+   "gloss_en": "peanut"
   },
   {
    "text": "toobxib",
    "roman": "toobxib",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "thing"
+   "gloss": "什么东西",
+   "gloss_en": "thing"
   },
   {
    "text": "huablab",
    "roman": "huablab",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "farang; westerner."
+   "gloss": "佛兰格；西方",
+   "gloss_en": "farang; westerner."
   },
   {
    "text": "meejpem",
    "roman": "meejpem",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "to understand; to know."
+   "gloss": "了解",
+   "gloss_en": "to understand; to know."
   },
   {
    "text": "meej",
    "roman": "meej",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "clear (of idea, speech, sight, etc)."
+   "gloss": "清晰 (思想，言语，视觉等)",
+   "gloss_en": "clear (of idea, speech, sight, etc)."
   },
   {
    "text": "tauv",
    "roman": "tauv",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "classifier for clouds and for clusters of fruit"
+   "gloss": "云和水果群的分类器",
+   "gloss_en": "classifier for clouds and for clusters of fruit"
   },
   {
    "text": "hmab",
    "roman": "hmab",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "vine, creeper"
+   "gloss": "葡萄，的",
+   "gloss_en": "vine, creeper"
   },
   {
    "text": "hmo",
    "roman": "hmo",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "night"
+   "gloss": "晚上",
+   "gloss_en": "night"
   },
   {
    "text": "hlob",
    "roman": "hlob",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "to become big, to grow"
+   "gloss": "为了成长",
+   "gloss_en": "to become big, to grow"
   },
   {
    "text": "nruas",
    "roman": "nruas",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "drum, gong"
+   "gloss": "鼓",
+   "gloss_en": "drum, gong"
   },
   {
    "text": "ncauj",
    "roman": "ncauj",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "mouth"
+   "gloss": "嘴",
+   "gloss_en": "mouth"
   },
   {
    "text": "nyiag",
    "roman": "nyiag",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "to steal"
+   "gloss": "偷窃",
+   "gloss_en": "to steal"
   },
   {
    "text": "khaus",
    "roman": "khaus",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "itchy"
+   "gloss": "痒痒",
+   "gloss_en": "itchy"
   },
   {
    "text": "iab",
    "roman": "iab",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "bitter"
+   "gloss": "苦",
+   "gloss_en": "bitter"
   },
   {
    "text": "nqe",
    "roman": "nqe",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "to hook (a finger or toe on something)"
+   "gloss": "住 (指或脚指在某种东西上)",
+   "gloss_en": "to hook (a finger or toe on something)"
   },
   {
    "text": "xeev",
    "roman": "xeev",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "province"
+   "gloss": "省份",
+   "gloss_en": "province"
   },
   {
    "text": "hmuv",
    "roman": "hmuv",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "spear, lance"
+   "gloss": "枪",
+   "gloss_en": "spear, lance"
   },
   {
    "text": "rooj",
    "roman": "rooj",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "table"
+   "gloss": "桌子",
+   "gloss_en": "table"
   },
   {
    "text": "yaj",
    "roman": "yaj",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "to melt"
+   "gloss": "化",
+   "gloss_en": "to melt"
   },
   {
    "text": "saib",
    "roman": "saib",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "to see"
+   "gloss": "看到",
+   "gloss_en": "to see"
   },
   {
    "text": "Tswv",
    "roman": "tswv",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "Lord; God"
+   "gloss": "主，上帝",
+   "gloss_en": "Lord; God"
   },
   {
    "text": "kawg",
    "roman": "kawg",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "of an extremity, end of, finish"
+   "gloss": "极端，端，终点",
+   "gloss_en": "of an extremity, end of, finish"
   },
   {
    "text": "hauv",
    "roman": "hauv",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "in, within, inside"
+   "gloss": "在",
+   "gloss_en": "in, within, inside"
   },
   {
    "text": "nplej",
    "roman": "nplej",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "unhulled rice, unhusked rice"
+   "gloss": "米，未米",
+   "gloss_en": "unhulled rice, unhusked rice"
   },
   {
    "text": "yoov",
    "roman": "yoov",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "a generic name for flies and other fly-like insects"
+   "gloss": "和其他类似的昆虫的通用名称",
+   "gloss_en": "a generic name for flies and other fly-like insects"
   },
   {
    "text": "yaim",
    "roman": "yaim",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "to lick"
+   "gloss": "舔舔",
+   "gloss_en": "to lick"
   },
   {
    "text": "khau",
    "roman": "khau",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "shoe, shoes; footwear"
+   "gloss": "鞋子",
+   "gloss_en": "shoe, shoes; footwear"
   },
   {
    "text": "caj",
    "roman": "caj",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "used to indicate a part of the body, as if it were a ridge, bridge, or joint"
+   "gloss": "用于表示身体的一部分，就像是山脊，桥梁或关节",
+   "gloss_en": "used to indicate a part of the body, as if it were a ridge, bridge, or joint"
   },
   {
    "text": "ntswg",
    "roman": "ntswg",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "nose"
+   "gloss": "鼻子",
+   "gloss_en": "nose"
   },
   {
    "text": "choj",
    "roman": "choj",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "bridge"
+   "gloss": "桥梁",
+   "gloss_en": "bridge"
   },
   {
    "text": "luj",
    "roman": "luj",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "to measure, weigh"
+   "gloss": "衡量，权衡",
+   "gloss_en": "to measure, weigh"
   },
   {
    "text": "tiv",
    "roman": "tiv",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "to oppose, to resist, to meet or endure opposition"
+   "gloss": "抵制，遇见或忍受反对",
+   "gloss_en": "to oppose, to resist, to meet or endure opposition"
   },
   {
    "text": "qeej",
    "roman": "qeej",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "Hmong reed mouth organ, also known as a lusheng"
+   "gloss": "木嘴器官，也称为木器官",
+   "gloss_en": "Hmong reed mouth organ, also known as a lusheng"
   },
   {
    "text": "tsheb",
    "roman": "tsheb",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "vehicle; car; automobile"
+   "gloss": "车辆；汽车",
+   "gloss_en": "vehicle; car; automobile"
   },
   {
    "text": "xob",
    "roman": "xob",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "Xob: a creature in the heavens supposedly responsible for thunder and lightning"
+   "gloss": "博:天上的生物，据说是雷电的原因",
+   "gloss_en": "Xob: a creature in the heavens supposedly responsible for thunder and lightning"
   },
   {
    "text": "Amelika",
    "roman": "amelika",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "America (a continent)"
+   "gloss": "美国 (一个大陆)",
+   "gloss_en": "America (a continent)"
   },
   {
    "text": "raum",
    "roman": "raum",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "kidney"
+   "gloss": "脏",
+   "gloss_en": "kidney"
   },
   {
    "text": "caij",
    "roman": "caij",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "to ride"
+   "gloss": "骑马",
+   "gloss_en": "to ride"
   },
   {
    "text": "hma",
    "roman": "hma",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "refers to wild dog-like animals, such as wolves, jackals, foxes, coyotes, etc."
+   "gloss": "指狼，狐，类等等野生狗类动物",
+   "gloss_en": "refers to wild dog-like animals, such as wolves, jackals, foxes, coyotes, etc."
   },
   {
    "text": "siab",
    "roman": "siab",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "high, tall"
+   "gloss": "高",
+   "gloss_en": "high, tall"
   },
   {
    "text": "tsis",
    "roman": "tsis",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "not"
+   "gloss": "没有",
+   "gloss_en": "not"
   },
   {
    "text": "caiv",
    "roman": "caiv",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "prohibition"
+   "gloss": "禁止",
+   "gloss_en": "prohibition"
   },
   {
    "text": "ntaj",
    "roman": "ntaj",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "sword; knife"
+   "gloss": "剑，刀",
+   "gloss_en": "sword; knife"
   },
   {
    "text": "liab",
    "roman": "liab",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "monkey"
+   "gloss": "子",
+   "gloss_en": "monkey"
   },
   {
    "text": "heev",
    "roman": "heev",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "very much"
+   "gloss": "非常多",
+   "gloss_en": "very much"
   },
   {
    "text": "tseeb",
    "roman": "tseeb",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "true"
+   "gloss": "实实",
+   "gloss_en": "true"
   },
   {
    "text": "miv",
    "roman": "miv",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "cat"
+   "gloss": "猫",
+   "gloss_en": "cat"
   },
   {
    "text": "muam",
    "roman": "muam",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "sister (as called by her brothers)"
+   "gloss": "妹妹 (兄弟们所说)",
+   "gloss_en": "sister (as called by her brothers)"
   },
   {
    "text": "neev",
    "roman": "neev",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "marking; print (as in footprint)"
+   "gloss": "标记；打印 (如足迹)",
+   "gloss_en": "marking; print (as in footprint)"
   },
   {
    "text": "Fav",
    "roman": "fav",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "France (a country located primarily in Western Europe)"
+   "gloss": "法国 (主要位于西欧的一国)",
+   "gloss_en": "France (a country located primarily in Western Europe)"
   },
   {
    "text": "thawj",
    "roman": "thawj",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "chief"
+   "gloss": "总裁",
+   "gloss_en": "chief"
   },
   {
    "text": "toj",
    "roman": "toj",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "hill; small mountain"
+   "gloss": "丘陵；小山",
+   "gloss_en": "hill; small mountain"
   },
   {
    "text": "ntsoov",
    "roman": "ntsoov",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "to remember, to memorize"
+   "gloss": "记住",
+   "gloss_en": "to remember, to memorize"
   },
   {
    "text": "tshis",
    "roman": "tshis",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "goat (animal)."
+   "gloss": "羊 (动物)",
+   "gloss_en": "goat (animal)."
   },
   {
    "text": "tsoo",
    "roman": "tsoo",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "collision"
+   "gloss": "碰撞",
+   "gloss_en": "collision"
   },
   {
    "text": "txha",
    "roman": "txha",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "skeleton"
+   "gloss": "骨架",
+   "gloss_en": "skeleton"
   },
   {
    "text": "xiav",
    "roman": "xiav",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "grue"
+   "gloss": "子",
+   "gloss_en": "grue"
   },
   {
    "text": "khawb",
    "roman": "khawb",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "to dig"
+   "gloss": "挖掘",
+   "gloss_en": "to dig"
   },
   {
    "text": "qav",
    "roman": "qav",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "frog"
+   "gloss": "青",
+   "gloss_en": "frog"
   },
   {
    "text": "tshoj",
    "roman": "tshoj",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "suffix added to form names of Chinese dynasties"
+   "gloss": "添加到中国朝代的形状名称的后音",
+   "gloss_en": "suffix added to form names of Chinese dynasties"
   },
   {
    "text": "Thaib",
    "roman": "thaib",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "Thai people or language"
+   "gloss": "泰国人或语言",
+   "gloss_en": "Thai people or language"
   },
   {
    "text": "Viaj",
    "roman": "viaj",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "Vietnamese"
+   "gloss": "越南人",
+   "gloss_en": "Vietnamese"
   },
   {
    "text": "xav",
    "roman": "xav",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "to think, to wish, to desire, to want to"
+   "gloss": "想，渴望",
+   "gloss_en": "to think, to wish, to desire, to want to"
   },
   {
    "text": "xeem",
    "roman": "xeem",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "clan, last name, family name"
+   "gloss": "姓氏",
+   "gloss_en": "clan, last name, family name"
   },
   {
    "text": "nyob",
    "roman": "nyob",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "to reside, occupy, dwell, live, stay"
+   "gloss": "居住，占据，生活，留",
+   "gloss_en": "to reside, occupy, dwell, live, stay"
   },
   {
    "text": "yog",
    "roman": "yog",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "to be: am, are, is, was, were"
+   "gloss": "成为:是，是",
+   "gloss_en": "to be: am, are, is, was, were"
   },
   {
    "text": "nyuam",
    "roman": "nyuam",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "child, baby, kid"
+   "gloss": "孩子",
+   "gloss_en": "child, baby, kid"
   },
   {
    "text": "nyeem",
    "roman": "nyeem",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "to read"
+   "gloss": "阅读",
+   "gloss_en": "to read"
   },
   {
    "text": "tsawb",
    "roman": "tsawb",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "banana (plant)"
+   "gloss": "香 (植物)",
+   "gloss_en": "banana (plant)"
   },
   {
    "text": "nkauj",
    "roman": "nkauj",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "a young unmarried female (classifier: tus)"
+   "gloss": "年轻未婚女性 (分类器: tus)",
+   "gloss_en": "a young unmarried female (classifier: tus)"
   },
   {
    "text": "nraug",
    "roman": "nraug",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "of a young, single male"
+   "gloss": "青少年单身男性",
+   "gloss_en": "of a young, single male"
   },
   {
    "text": "nkawv",
    "roman": "nkawv",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "third person dual pronoun: they (two), the two of them"
+   "gloss": "第三人双代名词:他们 (两个)，他们两个",
+   "gloss_en": "third person dual pronoun: they (two), the two of them"
   },
   {
    "text": "xwb",
    "roman": "xwb",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "only, alone"
+   "gloss": "只有，独自",
+   "gloss_en": "only, alone"
   },
   {
    "text": "kwv",
    "roman": "kwv",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "younger brother, little brother"
+   "gloss": "弟弟",
+   "gloss_en": "younger brother, little brother"
   },
   {
    "text": "cov",
    "roman": "cov",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "classifier for groups and plurals: a class, group, kind, bunch"
+   "gloss": "群体和多元的分类符:一个类，一个群体，一种",
+   "gloss_en": "classifier for groups and plurals: a class, group, kind, bunch"
   },
   {
    "text": "khoom",
    "roman": "khoom",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "an object, thing, matter, product"
+   "gloss": "一个物体，物体，物质，产品",
+   "gloss_en": "an object, thing, matter, product"
   },
   {
    "text": "nkaub",
    "roman": "nkaub",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "yolk (of an egg)"
+   "gloss": "黄 (蛋)",
+   "gloss_en": "yolk (of an egg)"
   },
   {
    "text": "hli",
    "roman": "hli",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "moon"
+   "gloss": "月亮",
+   "gloss_en": "moon"
   },
   {
    "text": "ntsev",
    "roman": "ntsev",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "salt"
+   "gloss": "盐",
+   "gloss_en": "salt"
   },
   {
    "text": "npaj",
    "roman": "npaj",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "to devise, prepare, get ready"
+   "gloss": "想想，准备",
+   "gloss_en": "to devise, prepare, get ready"
   },
   {
    "text": "xyuas",
    "roman": "xyuas",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "to visit, check, observe, watch"
+   "gloss": "访问，检查，观察",
+   "gloss_en": "to visit, check, observe, watch"
   },
   {
    "text": "ncuav",
    "roman": "ncuav",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "rice cake"
+   "gloss": "饼",
+   "gloss_en": "rice cake"
   },
   {
    "text": "pauv",
    "roman": "pauv",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "used only in taum pauv (“soybean”)"
+   "gloss": "仅用于豆 (豆)",
+   "gloss_en": "used only in taum pauv (“soybean”)"
   },
   {
    "text": "ntsuab",
    "roman": "ntsuab",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "green (color/colour)"
+   "gloss": "绿色 (颜色/颜色)",
+   "gloss_en": "green (color/colour)"
   },
   {
    "text": "qhwv",
    "roman": "qhwv",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "to wrap up, bind, bandage, cover"
+   "gloss": "包装，绑定，带，盖",
+   "gloss_en": "to wrap up, bind, bandage, cover"
   },
   {
    "text": "ntug",
    "roman": "ntug",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "the light of day, bright day, morning (the time when daylight appears)"
+   "gloss": "清晨",
+   "gloss_en": "the light of day, bright day, morning (the time when daylight appears)"
   },
   {
    "text": "kws",
    "roman": "kws",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "corn, maize"
+   "gloss": "玉米",
+   "gloss_en": "corn, maize"
   },
   {
    "text": "ntsim",
    "roman": "ntsim",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "spicy, peppery, pungent, stinging"
+   "gloss": "刺",
+   "gloss_en": "spicy, peppery, pungent, stinging"
   },
   {
    "text": "txob",
    "roman": "txob",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "pepper"
+   "gloss": "胡椒辣椒",
+   "gloss_en": "pepper"
   },
   {
    "text": "lws",
    "roman": "lws",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "eggplant"
+   "gloss": "子",
+   "gloss_en": "eggplant"
   },
   {
    "text": "qej",
    "roman": "qej",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "garlic"
+   "gloss": "子",
+   "gloss_en": "garlic"
   },
   {
    "text": "tauj",
    "roman": "tauj",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "any of a variety of coarse grasses"
+   "gloss": "任何一种大草",
+   "gloss_en": "any of a variety of coarse grasses"
   },
   {
    "text": "xyoob",
    "roman": "xyoob",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "bamboo"
+   "gloss": "竹子",
+   "gloss_en": "bamboo"
   },
   {
    "text": "xim",
    "roman": "xim",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "color"
+   "gloss": "颜色",
+   "gloss_en": "color"
   },
   {
    "text": "quav",
    "roman": "quav",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "feces, excrement, poop, dung, manure"
+   "gloss": "排便，便，肥料",
+   "gloss_en": "feces, excrement, poop, dung, manure"
   },
   {
    "text": "cawv",
    "roman": "cawv",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "alcoholic beverage, liquor, whiskey, beer, wine"
+   "gloss": "酒精饮料，酒精，威士忌，酒，葡萄酒",
+   "gloss_en": "alcoholic beverage, liquor, whiskey, beer, wine"
   },
   {
    "text": "txhais",
    "roman": "txhais",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "classifier for arms, hands, and feet"
+   "gloss": "武器，手和脚的分类器",
+   "gloss_en": "classifier for arms, hands, and feet"
   },
   {
    "text": "ntiv",
    "roman": "ntiv",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "digit (of the limb extremities)"
+   "gloss": "位数 (肢端)",
+   "gloss_en": "digit (of the limb extremities)"
   },
   {
    "text": "ntsej",
    "roman": "ntsej",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "ear"
+   "gloss": "耳朵",
+   "gloss_en": "ear"
   },
   {
    "text": "ntseg",
    "roman": "ntseg",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "alternative form of ntsej (“ear”) under tone sandhi"
+   "gloss": "ntsej (“ear”) under tone sandhi 的异体",
+   "gloss_en": "alternative form of ntsej (“ear”) under tone sandhi"
   },
   {
    "text": "plawv",
    "roman": "plawv",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "heart"
+   "gloss": "灵魂",
+   "gloss_en": "heart"
   },
   {
    "text": "npab",
    "roman": "npab",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "arm"
+   "gloss": "子",
+   "gloss_en": "arm"
   },
   {
    "text": "plab",
    "roman": "plab",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "stomach"
+   "gloss": "胃",
+   "gloss_en": "stomach"
   },
   {
    "text": "hnyuv",
    "roman": "hnyuv",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "intestines, guts, intestine-like objects"
+   "gloss": "肠道，肠道类似物体",
+   "gloss_en": "intestines, guts, intestine-like objects"
   },
   {
    "text": "ncej",
    "roman": "ncej",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "frame"
+   "gloss": "框架",
+   "gloss_en": "frame"
   },
   {
    "text": "hlwb",
    "roman": "hlwb",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "brain"
+   "gloss": "脑部",
+   "gloss_en": "brain"
   },
   {
    "text": "thooj",
    "roman": "thooj",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "the same, equal"
+   "gloss": "相同，等等",
+   "gloss_en": "the same, equal"
   },
   {
    "text": "hniav",
    "roman": "hniav",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "tooth"
+   "gloss": "牙",
+   "gloss_en": "tooth"
   },
   {
    "text": "puab",
    "roman": "puab",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "used in puab tsaig (“chin, jaw”)"
+   "gloss": "在 puab tsaig (，) 中使用",
+   "gloss_en": "used in puab tsaig (“chin, jaw”)"
   },
   {
    "text": "ntsag",
    "roman": "ntsag",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "the hips"
+   "gloss": "部",
+   "gloss_en": "the hips"
   },
   {
    "text": "pwg",
    "roman": "pwg",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "used in xub pwg (“shoulder”)"
+   "gloss": "在 xub pwg (肩) 中使用",
+   "gloss_en": "used in xub pwg (“shoulder”)"
   },
   {
    "text": "qaum",
    "roman": "qaum",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "the back"
+   "gloss": "后面",
+   "gloss_en": "the back"
   },
   {
    "text": "duab",
    "roman": "duab",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "shadow"
+   "gloss": "阴影",
+   "gloss_en": "shadow"
   },
   {
    "text": "ntais",
    "roman": "ntais",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "to break off (a piece)"
+   "gloss": "打断 (一块)",
+   "gloss_en": "to break off (a piece)"
   },
   {
    "text": "ncaj",
    "roman": "ncaj",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "straight"
+   "gloss": "直接的",
+   "gloss_en": "straight"
   },
   {
    "text": "nkhaus",
    "roman": "nkhaus",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "bent, crooked, curled, curved"
+   "gloss": "曲，曲曲",
+   "gloss_en": "bent, crooked, curled, curved"
   },
   {
    "text": "nkag",
    "roman": "nkag",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "to crawl, to go beneath"
+   "gloss": "爬下去",
+   "gloss_en": "to crawl, to go beneath"
   },
   {
    "text": "nthuav",
    "roman": "nthuav",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "to unfold, open out (as a book), unroll"
+   "gloss": "打开",
+   "gloss_en": "to unfold, open out (as a book), unroll"
   },
   {
    "text": "txiav",
    "roman": "txiav",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "to cut, cut off, chop"
+   "gloss": "切割",
+   "gloss_en": "to cut, cut off, chop"
   },
   {
    "text": "txaus",
    "roman": "txaus",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "enough, sufficient"
+   "gloss": "足够",
+   "gloss_en": "enough, sufficient"
   },
   {
    "text": "tshiab",
    "roman": "tshiab",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "new, fresh, bright"
+   "gloss": "新鲜，鲜明",
+   "gloss_en": "new, fresh, bright"
   },
   {
    "text": "ceev",
    "roman": "ceev",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "tight"
+   "gloss": "紧紧",
+   "gloss_en": "tight"
   },
   {
    "text": "npau",
    "roman": "npau",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "to bubble up, to boil"
+   "gloss": "起",
+   "gloss_en": "to bubble up, to boil"
   },
   {
    "text": "raug",
    "roman": "raug",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "to encounter, to meet up with"
+   "gloss": "为了满足",
+   "gloss_en": "to encounter, to meet up with"
   },
   {
    "text": "ncig",
    "roman": "ncig",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "to encircle, to go completely around"
+   "gloss": "绕着，彻底绕着",
+   "gloss_en": "to encircle, to go completely around"
   },
   {
    "text": "poob",
    "roman": "poob",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "to drop, to fall down, to fall from a height"
+   "gloss": "跌倒，从一个高度下跌",
+   "gloss_en": "to drop, to fall down, to fall from a height"
   },
   {
    "text": "nphau",
    "roman": "nphau",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "to tip over"
+   "gloss": "转身",
+   "gloss_en": "to tip over"
   },
   {
    "text": "txaj",
    "roman": "txaj",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "ashamed, embarrassed"
+   "gloss": "羞愧，尬",
+   "gloss_en": "ashamed, embarrassed"
   },
   {
    "text": "tiab",
    "roman": "tiab",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "skirt"
+   "gloss": "子",
+   "gloss_en": "skirt"
   },
   {
    "text": "hnia",
    "roman": "hnia",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "to sniff at, to smell something intentionally"
+   "gloss": "想闻到，想闻到一些事",
+   "gloss_en": "to sniff at, to smell something intentionally"
   },
   {
    "text": "hnab",
    "roman": "hnab",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "bag, sack, sheath"
+   "gloss": "包，袋子，子",
+   "gloss_en": "bag, sack, sheath"
   },
   {
    "text": "ntxhua",
    "roman": "ntxhua",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "to scrub, to wash by scrubbing or pressing"
+   "gloss": "洗，洗或压洗",
+   "gloss_en": "to scrub, to wash by scrubbing or pressing"
   },
   {
    "text": "ntaub",
    "roman": "ntaub",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "cloth, fabric"
+   "gloss": "布料，织物",
+   "gloss_en": "cloth, fabric"
   },
   {
    "text": "nyiaj",
    "roman": "nyiaj",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "silver"
+   "gloss": "银",
+   "gloss_en": "silver"
   },
   {
    "text": "khaub",
    "roman": "khaub",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "used in khaub lig (“to cross, intertwine; a cross”)"
+   "gloss": "在 khaub lig 中使用 (交叉，交织；交叉)",
+   "gloss_en": "used in khaub lig (“to cross, intertwine; a cross”)"
   },
   {
    "text": "phuam",
    "roman": "phuam",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "a cloth, a rag"
+   "gloss": "一件布",
+   "gloss_en": "a cloth, a rag"
   },
   {
    "text": "hlab",
    "roman": "hlab",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "to encircle (as a belt or sash)"
+   "gloss": "围绕 (作为带或带)",
+   "gloss_en": "to encircle (as a belt or sash)"
   },
   {
    "text": "xaws",
    "roman": "xaws",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "to sew (clothing, etc.), to fasten by sewing"
+   "gloss": "(服装等)，() 固定",
+   "gloss_en": "to sew (clothing, etc.), to fasten by sewing"
   },
   {
    "text": "nyuaj",
    "roman": "nyuaj",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "difficult"
+   "gloss": "难以实现",
+   "gloss_en": "difficult"
   },
   {
    "text": "nyuab",
    "roman": "nyuab",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "difficult"
+   "gloss": "难以实现",
+   "gloss_en": "difficult"
   },
   {
    "text": "kawm",
    "roman": "kawm",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "to study, to learn"
+   "gloss": "学习",
+   "gloss_en": "to study, to learn"
   },
   {
    "text": "qhia",
    "roman": "qhia",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "to teach, to instruct"
+   "gloss": "教导",
+   "gloss_en": "to teach, to instruct"
   },
   {
    "text": "hnav",
    "roman": "hnav",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "refers to certain kinds of grains and seeds:"
+   "gloss": "指某些种类的谷物和种子:",
+   "gloss_en": "refers to certain kinds of grains and seeds:"
   },
   {
    "text": "nkawm",
    "roman": "nkawm",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "a couple, a pair (of things)"
+   "gloss": "一对",
+   "gloss_en": "a couple, a pair (of things)"
   },
   {
    "text": "nqa",
    "roman": "nqa",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "to lift with the hand, to carry in the hand or hands, to hold in the hand, take in the hand"
+   "gloss": "举起手，拿着手或手，握着手，拿着手",
+   "gloss_en": "to lift with the hand, to carry in the hand or hands, to hold in the hand, take in the hand"
   },
   {
    "text": "nqi",
    "roman": "nqi",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "alternative form of nqe (“price”)"
+   "gloss": "nqe (“price”) 的异体",
+   "gloss_en": "alternative form of nqe (“price”)"
   },
   {
    "text": "tsawg",
    "roman": "tsawg",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "few, least, not many, a little, puny"
+   "gloss": "很少，不多，很小",
+   "gloss_en": "few, least, not many, a little, puny"
   },
   {
    "text": "twm",
    "roman": "twm",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "buffalo, water buffalo"
+   "gloss": "牛，水牛",
+   "gloss_en": "buffalo, water buffalo"
   },
   {
    "text": "luav",
    "roman": "luav",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "a rabbit, hare, bunny"
+   "gloss": "一只子，子",
+   "gloss_en": "a rabbit, hare, bunny"
   },
   {
    "text": "npauj",
    "roman": "npauj",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "moth"
+   "gloss": "子",
+   "gloss_en": "moth"
   },
   {
    "text": "muv",
    "roman": "muv",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "bee, honeybee"
+   "gloss": "蜜蜂",
+   "gloss_en": "bee, honeybee"
   },
   {
    "text": "nkawj",
    "roman": "nkawj",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "wasp"
+   "gloss": "黄蜂",
+   "gloss_en": "wasp"
   },
   {
    "text": "ntsaum",
    "roman": "ntsaum",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "ant"
+   "gloss": "蚂",
+   "gloss_en": "ant"
   },
   {
    "text": "tsuag",
    "roman": "tsuag",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "saltless, flat in taste, flavorless, bland"
+   "gloss": "无盐，味道平，无味，淡淡",
+   "gloss_en": "saltless, flat in taste, flavorless, bland"
   },
   {
    "text": "qwj",
    "roman": "qwj",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "a snail"
+   "gloss": "一个子",
+   "gloss_en": "a snail"
   },
   {
    "text": "puav",
    "roman": "puav",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "a bat (mammal with wings)"
+   "gloss": "一只蝙蝠 (有翅膀的哺乳动物)",
+   "gloss_en": "a bat (mammal with wings)"
   },
   {
    "text": "ntxhuav",
    "roman": "ntxhuav",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "clumps of moss or short grass"
+   "gloss": "或短草的子",
+   "gloss_en": "clumps of moss or short grass"
   },
   {
    "text": "ntshuab",
    "roman": "ntshuab",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "otter"
+   "gloss": "子",
+   "gloss_en": "otter"
   },
   {
    "text": "laib",
    "roman": "laib",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "gang, outlaw"
+   "gloss": "黑帮，违法者",
+   "gloss_en": "gang, outlaw"
   },
   {
    "text": "sawv",
    "roman": "sawv",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "to arise, get up"
+   "gloss": "起身",
+   "gloss_en": "to arise, get up"
   },
   {
    "text": "tshav",
    "roman": "tshav",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "the light of the heavens, sunlight, moonlight"
+   "gloss": "天上的光，阳光，月光",
+   "gloss_en": "the light of the heavens, sunlight, moonlight"
   },
   {
    "text": "ntuj",
    "roman": "ntuj",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "the sky, the heavens"
+   "gloss": "天空",
+   "gloss_en": "the sky, the heavens"
   },
   {
    "text": "thaum",
    "roman": "thaum",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "the time when; at, during"
+   "gloss": "在",
+   "gloss_en": "the time when; at, during"
   },
   {
    "text": "twg",
    "roman": "twg",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "which?"
+   "gloss": "什么是?",
+   "gloss_en": "which?"
   },
   {
    "text": "qaij",
    "roman": "qaij",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "to lean, to be inclined to one side"
+   "gloss": "倾向于一边",
+   "gloss_en": "to lean, to be inclined to one side"
   },
   {
    "text": "tsaus",
    "roman": "tsaus",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "the dark, darkness"
+   "gloss": "黑暗",
+   "gloss_en": "the dark, darkness"
   },
   {
    "text": "zuag",
    "roman": "zuag",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "a comb, brush"
+   "gloss": "一个，一笔刷",
+   "gloss_en": "a comb, brush"
   },
   {
    "text": "tsaib",
    "roman": "tsaib",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "used in nouns pertaining to the year or years previous"
+   "gloss": "用于与前一年或前年有关的名词",
+   "gloss_en": "used in nouns pertaining to the year or years previous"
   },
   {
    "text": "lawm",
    "roman": "lawm",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "perfective marker, sign of completed action or past tense"
+   "gloss": "完美标志，完成行动或过去时的标志",
+   "gloss_en": "perfective marker, sign of completed action or past tense"
   },
   {
    "text": "lwm",
    "roman": "lwm",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "second, another"
+   "gloss": "第二，另一个",
+   "gloss_en": "second, another"
   },
   {
    "text": "nram",
    "roman": "nram",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "the period of time up until now"
+   "gloss": "截至目前的时间",
+   "gloss_en": "the period of time up until now"
   },
   {
    "text": "ntej",
    "roman": "ntej",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "the fore, the front"
+   "gloss": "前面",
+   "gloss_en": "the fore, the front"
   },
   {
    "text": "tsaug",
    "roman": "tsaug",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "a porcupine, especially a large long-quilled one"
+   "gloss": "一只鱼，尤其是一个长的鱼",
+   "gloss_en": "a porcupine, especially a large long-quilled one"
   },
   {
    "text": "hlais",
    "roman": "hlais",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "to cut, to slice, to cut with a slicing motion"
+   "gloss": "切割，切割的运动",
+   "gloss_en": "to cut, to slice, to cut with a slicing motion"
   },
   {
    "text": "ntxoog",
    "roman": "ntxoog",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "A dwarf being like human who has spiritual power and often accompanies Asian tiger."
+   "gloss": "矮人像人类，有精神力量，经常陪伴亚洲虎",
+   "gloss_en": "A dwarf being like human who has spiritual power and often accompanies Asian tiger."
   },
   {
    "text": "yuj",
    "roman": "yuj",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "circle, hover, orbit"
+   "gloss": "圆，浮动，轨道",
+   "gloss_en": "circle, hover, orbit"
   }
  ]
 }
