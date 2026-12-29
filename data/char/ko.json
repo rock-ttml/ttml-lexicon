@@ -1,7 +1,7 @@
 {
  "lang": "ko",
  "name": "韩语",
- "count": 207,
+ "count": 210,
  "source": "词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）",
  "entries": [
   {
@@ -1244,6 +1244,24 @@
    "text": "y",
    "roman": [
     "y"
+   ]
+  },
+  {
+   "text": "G",
+   "roman": [
+    "g"
+   ]
+  },
+  {
+   "text": "h",
+   "roman": [
+    "h"
+   ]
+  },
+  {
+   "text": "r",
+   "roman": [
+    "r"
    ]
   }
  ]

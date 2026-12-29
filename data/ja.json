@@ -1788,7 +1788,8 @@
   {
    "text": "笑った",
    "roman": "waratta",
-   "source": "tool-ja-word"
+   "source": "tool-ja-word",
+   "gloss": "past tense form of 笑う (warau)"
   },
   {
    "text": "笑って",
@@ -1836,12 +1837,14 @@
   {
    "text": "聞き",
    "roman": "kiki",
-   "source": "tool-ja-word"
+   "source": "tool-ja-word",
+   "gloss": "stem or continuative form of 聞く (kiku)"
   },
   {
    "text": "聞き飽きる",
    "roman": "kikiakiru",
-   "source": "tool-ja-word"
+   "source": "tool-ja-word",
+   "gloss_en": "to get tired of hearing"
   },
   {
    "text": "聞く",
@@ -1919,7 +1922,8 @@
   {
    "text": "萎れる",
    "roman": "shioreru",
-   "source": "tool-ja-word"
+   "source": "tool-ja-word",
+   "gloss_en": "to wilt, to wither"
   },
   {
    "text": "落とす",
@@ -2257,7 +2261,8 @@
   {
    "text": "逃げて",
    "roman": "nigete",
-   "source": "tool-ja-word"
+   "source": "tool-ja-word",
+   "gloss": "conjunctive form of 逃げる (nigeru)"
   },
   {
    "text": "逃げる",

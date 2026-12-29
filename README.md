@@ -10,7 +10,7 @@
 <!-- lexicon-auto:start -->
 ## 词库一览
 
-**126,341** 条词表（去重） · **60,146** 字单字表（去重） · 覆盖 **46/46** 种语言 · 更新 2026-12-29
+**126,387** 条词表（去重） · **60,149** 字单字表（去重） · 覆盖 **46/46** 种语言 · 更新 2026-12-29
 
 ### 🆕 最近新增
 
@@ -18,16 +18,16 @@
 
 | 原文 | 翻译 | 音译 | 语言 |
 | --- | --- | --- | --- |
-| 一 | 一个 | chi̍t | 闽⁠南⁠语 |
-| 七 | 七个 | tshit | 闽⁠南⁠语 |
-| 了 | (完成的行动标志) | liáu | 闽⁠南⁠语 |
-| 亲 | 亲子 | tshin | 闽⁠南⁠语 |
-| 人生海海甘需要拢了解 | — | lâng senn hái hái kam su ài lóng liáu kái | 闽⁠南⁠语 |
-| 人生短短好亲像块七逃 | — | jin senn té té hó tshin tshiūnn tī tshit thâu | 闽⁠南⁠语 |
-| 仔 | used in 仔肩 | á | 闽⁠南⁠语 |
-| 会 | 能；能有技能；能知道如何 | ē | 闽⁠南⁠语 |
-| 偷 | 偷窃 | thau | 闽⁠南⁠语 |
-| 像 | 像一个 | tshiūnn | 闽⁠南⁠语 |
+| 1년전으로갈수있다면 | — | 1nyeon jeoneuro gal su itdamyeon | 韩⁠语 |
+| Yeah바보같은소리지 | — | babo gateun soriji | 韩⁠语 |
+| 걸수만있다면기쁠텐데 | — | geol su man itdamyeon gippeultende | 韩⁠语 |
+| 그래도만약 | — | geurae do manyak | 韩⁠语 |
+| 그크리스마스 | — | geu keuriseumaseu | 韩⁠语 |
+| 난아직미련가득해서 | — | nan ajik miryeon gadeuk hae seo | 韩⁠语 |
+| 내가너무미안해 | — | nae ga neo mu mianhae | 韩⁠语 |
+| 너는언제나공기처럼 | — | neo neun eonje na gonggicheoreom | 韩⁠语 |
+| 너를만나면눈물차올라 | — | neoreul mannamyeon nunmul cha olla | 韩⁠语 |
+| 너무흔한얘기 | — | neo mu heunhan yaegi | 韩⁠语 |
 
 ### ✨ 优化变化
 
@@ -60,7 +60,7 @@
 | [俄语](data/ru.json) | 2,064 | 51 |
 | [闽南语](data/nan.json) | 1,707 | 208 |
 | [英语](data/en.json) | 1,870 | 28 |
-| [韩语](data/ko.json) | 1,572 | 207 |
+| [韩语](data/ko.json) | 1,618 | 210 |
 | [切罗基语](data/chr.json) | 1,650 | 85 |
 | [越南语](data/vi.json) | 1,534 | 160 |
 | [格陵兰语](data/kl.json) | 1,643 | 29 |
