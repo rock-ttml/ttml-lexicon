@@ -3,11 +3,11 @@
  "tool": "https://rock-ttml.github.io/ttml-editor/",
  "stats": {
   "word_langs": 86,
-  "word_entries": 127073,
-  "word_entries_dedup": 126541,
+  "word_entries": 127179,
+  "word_entries_dedup": 126647,
   "char_langs": 86,
-  "char_entries": 80052,
-  "char_entries_dedup": 60172,
+  "char_entries": 80109,
+  "char_entries_dedup": 60229,
   "wuu_display": {
    "word": 3077,
    "word_multi": 87,
@@ -16,7 +16,7 @@
    "char": 9668,
    "char_raw_sum": 29548
   },
-  "gloss_entries": 117478,
+  "gloss_entries": 117489,
   "expression_entries": 1544,
   "contrib_files": 1,
   "expected_langs": 46,
@@ -188,10 +188,10 @@
   {
    "lang": "fr",
    "name": "法语",
-   "count": 1500,
+   "count": 1517,
    "file": "data/fr.json",
-   "sha256": "54b73b0c7a08640c",
-   "bytes": 238372
+   "sha256": "21b69cb9d0a36771",
+   "bytes": 240219
   },
   {
    "lang": "ga",
@@ -316,10 +316,10 @@
   {
    "lang": "ja",
    "name": "日语",
-   "count": 2599,
+   "count": 2688,
    "file": "data/ja.json",
-   "sha256": "3063a7464b1c518d",
-   "bytes": 429867
+   "sha256": "085230dc79cb574e",
+   "bytes": 440063
   },
   {
    "lang": "kl",
@@ -590,8 +590,8 @@
    "name": "瑞典语",
    "count": 1526,
    "file": "data/sv.json",
-   "sha256": "3f2df4b5472d402b",
-   "bytes": 245227
+   "sha256": "ab43e07b91a7d72e",
+   "bytes": 256546
   },
   {
    "lang": "tg",
@@ -702,8 +702,8 @@
    "name": "普通话",
    "count": 3000,
    "file": "data/zh.json",
-   "sha256": "cda7168afb11361b",
-   "bytes": 495364
+   "sha256": "c80036a705d3c292",
+   "bytes": 495795
   },
   {
    "lang": "zu",
@@ -1006,10 +1006,10 @@
   {
    "lang": "ja",
    "name": "日语",
-   "count": 1861,
+   "count": 1918,
    "file": "data/char/ja.json",
-   "sha256": "bfe8d8d41b7b886e",
-   "bytes": 105506
+   "sha256": "e57d21574ba5db29",
+   "bytes": 108688
   },
   {
    "lang": "kl",

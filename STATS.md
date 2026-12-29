@@ -2,8 +2,8 @@
 
 更新：2026-12-29 · [← 返回 README](README.md) · [最新抓包日志](logs/fetch/latest.md) · [Actions](https://github.com/rock-ttml/ttml-lexicon/actions/workflows/sync.yml)
 
-- 词表：82 种语言 · 126,541 条（去重）
-- 单字表：82 种语言 · 60,172 字（去重）
+- 词表：82 种语言 · 126,647 条（去重）
+- 单字表：82 种语言 · 60,229 字（去重）
 - 吴语：词表 3,077 条（多字词 87 · 单字条目 2,990）、单字表 9,668 字，五张分表合并去重（五表相加为 3,609 / 29,548，重复计数不作展示）
 - 覆盖：46/46 种注音语言，缺口 0 种（无）
 - 词表/单字表冲突：874 处（以词表为准，逐步核对）
@@ -28,8 +28,8 @@
 | 白俄罗斯语 | `be` | 2,999 | [data/be.json](data/be.json) |
 | 马其顿语 | `mk` | 2,999 | [data/mk.json](data/mk.json) |
 | 印地语 | `hi` | 2,876 | [data/hi.json](data/hi.json) |
+| 日语 | `ja` | 2,688 | [data/ja.json](data/ja.json) |
 | 乌克兰语 | `uk` | 2,686 | [data/uk.json](data/uk.json) |
-| 日语 | `ja` | 2,599 | [data/ja.json](data/ja.json) |
 | 印尼语 | `id` | 2,469 | [data/id.json](data/id.json) |
 | 俄语 | `ru` | 2,064 | [data/ru.json](data/ru.json) |
 | 英语 | `en` | 1,870 | [data/en.json](data/en.json) |
@@ -41,6 +41,7 @@
 | 越南语 | `vi` | 1,534 | [data/vi.json](data/vi.json) |
 | 纳瓦霍语 | `nv` | 1,531 | [data/nv.json](data/nv.json) |
 | 瑞典语 | `sv` | 1,526 | [data/sv.json](data/sv.json) |
+| 法语 | `fr` | 1,517 | [data/fr.json](data/fr.json) |
 | 维吾尔语 | `ug` | 1,513 | [data/ug.json](data/ug.json) |
 | 保加利亚语 | `bg` | 1,500 | [data/bg.json](data/bg.json) |
 | 捷克语 | `cs` | 1,500 | [data/cs.json](data/cs.json) |
@@ -49,7 +50,6 @@
 | 西班牙语 | `es` | 1,500 | [data/es.json](data/es.json) |
 | 波斯语 | `fa` | 1,500 | [data/fa.json](data/fa.json) |
 | 芬兰语 | `fi` | 1,500 | [data/fi.json](data/fi.json) |
-| 法语 | `fr` | 1,500 | [data/fr.json](data/fr.json) |
 | 匈牙利语 | `hu` | 1,500 | [data/hu.json](data/hu.json) |
 | 意大利语 | `it` | 1,500 | [data/it.json](data/it.json) |
 | 马拉地语 | `mr` | 1,500 | [data/mr.json](data/mr.json) |
@@ -109,7 +109,7 @@
 | 四川话 | `sichuan` | 4,151 | [data/char/sichuan.json](data/char/sichuan.json) |
 | 赣语 | `gan` | 3,867 | [data/char/gan.json](data/char/gan.json) |
 | 蛮讲话（温州泰顺） | `manjiang` | 3,565 | [data/char/manjiang.json](data/char/manjiang.json) |
-| 日语 | `ja` | 1,861 | [data/char/ja.json](data/char/ja.json) |
+| 日语 | `ja` | 1,918 | [data/char/ja.json](data/char/ja.json) |
 | 韩语 | `ko` | 230 | [data/char/ko.json](data/char/ko.json) |
 | 闽南语 | `nan` | 210 | [data/char/nan.json](data/char/nan.json) |
 | 越南语 | `vi` | 160 | [data/char/vi.json](data/char/vi.json) |

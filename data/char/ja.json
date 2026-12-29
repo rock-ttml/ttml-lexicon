@@ -1,7 +1,7 @@
 {
  "lang": "ja",
  "name": "日语",
- "count": 1861,
+ "count": 1918,
  "source": "工具内置假名表+汉字读音兜底表",
  "entries": [
   {
@@ -11168,6 +11168,348 @@
    "text": "z",
    "roman": [
     "z"
+   ]
+  },
+  {
+   "text": "っ",
+   "roman": [
+    "t"
+   ]
+  },
+  {
+   "text": "ィ",
+   "roman": [
+    "i"
+   ]
+  },
+  {
+   "text": "イ",
+   "roman": [
+    "i"
+   ]
+  },
+  {
+   "text": "ェ",
+   "roman": [
+    "e"
+   ]
+  },
+  {
+   "text": "ガ",
+   "roman": [
+    "ga"
+   ]
+  },
+  {
+   "text": "シ",
+   "roman": [
+    "sh"
+   ]
+  },
+  {
+   "text": "ゼ",
+   "roman": [
+    "ze"
+   ]
+  },
+  {
+   "text": "ト",
+   "roman": [
+    "to"
+   ]
+  },
+  {
+   "text": "ナ",
+   "roman": [
+    "na"
+   ]
+  },
+  {
+   "text": "フ",
+   "roman": [
+    "f"
+   ]
+  },
+  {
+   "text": "ペ",
+   "roman": [
+    "pe"
+   ]
+  },
+  {
+   "text": "レ",
+   "roman": [
+    "re"
+   ]
+  },
+  {
+   "text": "ン",
+   "roman": [
+    "n"
+   ]
+  },
+  {
+   "text": "ー",
+   "roman": [
+    "a"
+   ]
+  },
+  {
+   "text": "不",
+   "roman": [
+    "fu"
+   ]
+  },
+  {
+   "text": "乞",
+   "roman": [
+    "ko"
+   ]
+  },
+  {
+   "text": "些",
+   "roman": [
+    "sa"
+   ]
+  },
+  {
+   "text": "以",
+   "roman": [
+    "n"
+   ]
+  },
+  {
+   "text": "伴",
+   "roman": [
+    "han"
+   ]
+  },
+  {
+   "text": "侣",
+   "roman": [
+    "ryo"
+   ]
+  },
+  {
+   "text": "充",
+   "roman": [
+    "a"
+   ]
+  },
+  {
+   "text": "养",
+   "roman": [
+    "you"
+   ]
+  },
+  {
+   "text": "卧",
+   "roman": [
+    "fu"
+   ]
+  },
+  {
+   "text": "反",
+   "roman": [
+    "kae"
+   ]
+  },
+  {
+   "text": "吊",
+   "roman": [
+    "tomura"
+   ]
+  },
+  {
+   "text": "吸",
+   "roman": [
+    "kyuu"
+   ]
+  },
+  {
+   "text": "固",
+   "roman": [
+    "kata"
+   ]
+  },
+  {
+   "text": "待",
+   "roman": [
+    "tai"
+   ]
+  },
+  {
+   "text": "成",
+   "roman": [
+    "na"
+   ]
+  },
+  {
+   "text": "扶",
+   "roman": [
+    "fu"
+   ]
+  },
+  {
+   "text": "放",
+   "roman": [
+    "ho"
+   ]
+  },
+  {
+   "text": "梦",
+   "roman": [
+    "yume"
+   ]
+  },
+  {
+   "text": "沟",
+   "roman": [
+    "mizo"
+   ]
+  },
+  {
+   "text": "治",
+   "roman": [
+    "chi"
+   ]
+  },
+  {
+   "text": "热",
+   "roman": [
+    "netsu"
+   ]
+  },
+  {
+   "text": "然",
+   "roman": [
+    "sa"
+   ]
+  },
+  {
+   "text": "爱",
+   "roman": [
+    "ai"
+   ]
+  },
+  {
+   "text": "犯",
+   "roman": [
+    "han"
+   ]
+  },
+  {
+   "text": "疗",
+   "roman": [
+    "ryou"
+   ]
+  },
+  {
+   "text": "祟",
+   "roman": [
+    "tatari"
+   ]
+  },
+  {
+   "text": "结",
+   "roman": [
+    "musubi"
+   ]
+  },
+  {
+   "text": "绝",
+   "roman": [
+    "ta"
+   ]
+  },
+  {
+   "text": "绞",
+   "roman": [
+    "shi"
+   ]
+  },
+  {
+   "text": "缒",
+   "roman": [
+    "sugaru"
+   ]
+  },
+  {
+   "text": "缓",
+   "roman": [
+    "kan"
+   ]
+  },
+  {
+   "text": "耐",
+   "roman": [
+    "ta"
+   ]
+  },
+  {
+   "text": "荒",
+   "roman": [
+    "ara"
+   ]
+  },
+  {
+   "text": "见",
+   "roman": [
+    "mi"
+   ]
+  },
+  {
+   "text": "解",
+   "roman": [
+    "to"
+   ]
+  },
+  {
+   "text": "踌",
+   "roman": [
+    "cho"
+   ]
+  },
+  {
+   "text": "躇",
+   "roman": [
+    "uchou"
+   ]
+  },
+  {
+   "text": "达",
+   "roman": [
+    "tachi"
+   ]
+  },
+  {
+   "text": "违",
+   "roman": [
+    "chigai"
+   ]
+  },
+  {
+   "text": "迫",
+   "roman": [
+    "sema"
+   ]
+  },
+  {
+   "text": "首",
+   "roman": [
+    "kubi"
+   ]
+  },
+  {
+   "text": "骗",
+   "roman": [
+    "saga"
+   ]
+  },
+  {
+   "text": "麻",
+   "roman": [
+    "ma"
    ]
   }
  ]

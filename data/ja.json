@@ -1,7 +1,7 @@
 {
  "lang": "ja",
  "name": "日语",
- "count": 2599,
+ "count": 2688,
  "entries": [
   {
    "text": "ありがとう",
@@ -17539,6 +17539,459 @@
    "text": "末廣健一郎",
    "roman": "kenichiro suehiro",
    "source": "musicbrainz-cc0"
+  },
+  {
+   "text": "この心に穴が空いたくらいなのに",
+   "roman": "ko no kokoro ni ana ga sora i ta ku ra i na no ni",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "ただ心の沟をそっと覆いたくて",
+   "roman": "ta da kokoro no mizo o so t to oo i ta ku te",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "たったそれだけの违いなのに",
+   "roman": "ta t ta so re da ke no chigai i na no ni",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "っ",
+   "roman": "t",
+   "source": "contrib:zjbenjamin",
+   "gloss_en": "The そくおん (sokuon): a small form of つ (tsu). In romanization, this is represented by doubling the following consonant. Th"
+  },
+  {
+   "text": "どのガーゼを充てたとしても",
+   "roman": "do no ga a ze o a te ta to shi te mo",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "ィ",
+   "roman": "i",
+   "source": "contrib:zjbenjamin",
+   "gloss_en": "Small combining form of katakana イ (i) used to explicitly specify the vowel part of the previous katakana character, or"
+  },
+  {
+   "text": "イ",
+   "roman": "i",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "ェ",
+   "roman": "e",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "ガ",
+   "roman": "ga",
+   "source": "contrib:zjbenjamin",
+   "gloss_en": "The katakana syllable ガ (ga). Its equivalent in hiragana is が (ga)."
+  },
+  {
+   "text": "シ",
+   "roman": "sh",
+   "source": "contrib:zjbenjamin",
+   "gloss_en": "The katakana syllable シ (shi). Its equivalent in hiragana is し (shi). It is the twelfth syllable in the gojūon order; it"
+  },
+  {
+   "text": "ゼ",
+   "roman": "ze",
+   "source": "contrib:zjbenjamin",
+   "gloss_en": "The katakana syllable ゼ (ze). Its equivalent in hiragana is ぜ (ze)."
+  },
+  {
+   "text": "ト",
+   "roman": "to",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "ナ",
+   "roman": "na",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "フ",
+   "roman": "f",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "フィナーレのように见违える",
+   "roman": "f i na a re no yo u ni mi chigae e ru",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "ペ",
+   "roman": "pe",
+   "source": "contrib:zjbenjamin",
+   "gloss_en": "The katakana syllable ペ (pe). Its equivalent in hiragana is ぺ (pe)."
+  },
+  {
+   "text": "レ",
+   "roman": "re",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "ン",
+   "roman": "n",
+   "source": "contrib:zjbenjamin",
+   "gloss_en": "The katakana syllable ン (n). Its equivalent in hiragana is ん (n). It is the forty-eighth syllable in the gojūon order."
+  },
+  {
+   "text": "ー",
+   "roman": "a",
+   "source": "contrib:zjbenjamin",
+   "gloss_en": "The long-vowel mark, which marks a long vowel in katakana (and less commonly in hiragana) when placed after a syllable."
+  },
+  {
+   "text": "不",
+   "roman": "fu",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "不例な病に祟られて",
+   "roman": "fu rei na yamai ni tatari ra re te",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "乞",
+   "roman": "ko",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "些",
+   "roman": "sa",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "些事な延命を乞う患者达",
+   "roman": "sa ji na e nmei o ko u kan ja tachi",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "今はもはや持ち腐れの恋に",
+   "roman": "ima ha mo ha ya mo chi kusa re no koi ni",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "代えられない",
+   "roman": "shiro e ra re na i",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "以",
+   "roman": "n",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "会に合わぬ花に成り果てて",
+   "roman": "a ni a wa nu hana ni na ri ha te te",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "伴",
+   "roman": "han",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "伴侣たる者はと覚るペイシェント",
+   "roman": "han ryo ta ru mono ha to obo ru pe i sh e n to",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "余命数か月ばかりの恋に",
+   "roman": "yo mei kazu ka tsuki ba ka ri no koi ni",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "侣",
+   "roman": "ryo",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "充",
+   "roman": "a",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "养",
+   "roman": "you",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "加害者の荒い治疗に耐えたい",
+   "roman": "ka ga isha no ara i chi ryou ni ta e ta i",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "卧",
+   "roman": "fu",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "反",
+   "roman": "kae",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "吊",
+   "roman": "tomura",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "吸",
+   "roman": "kyuu",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "呼吸が出来ない然れど解けない",
+   "roman": "ko kyuu ga de ki na i sa re do to ke na i",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "固",
+   "roman": "kata",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "待",
+   "roman": "tai",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "息も绝え绝えな恋心",
+   "roman": "iki mo ta e ta e na koi kokoro",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "悔悟の机会を踌躇うドクター",
+   "roman": "ka igo no kika i o chouchou u do ku ta a",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "成",
+   "roman": "na",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "所以など行方知らず",
+   "roman": "yue n na do y u kue ra zu",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "扶",
+   "roman": "fu",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "放",
+   "roman": "ho",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "故に首を绞め合う患者达",
+   "roman": "yue ni kubi o shi me a u kan ja tachi",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "未知の病巣に卧す患者达",
+   "roman": "mi chi no byo usou ni fu su kan ja tachi",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "本旨に反す麻酔に缒っている",
+   "roman": "hon shi ni kae su ma sui ni sugaru t te i ru",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "枯れそうもないのはどうしてなの",
+   "roman": "ka re so u mo na i no wa do u shi te na no",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "梦",
+   "roman": "yume",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "沟",
+   "roman": "mizo",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "治",
+   "roman": "chi",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "浅ましい梦に化かされて",
+   "roman": "asa ma shi i yume ni ka ka sa re te",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "点滴で扶养する患者达",
+   "roman": "ten shizuku de fu you su ru kan ja tachi",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "热",
+   "roman": "netsu",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "然",
+   "roman": "sa",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "爱",
+   "roman": "ai",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "犯",
+   "roman": "han",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "疗",
+   "roman": "ryou",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "病名は爱だった",
+   "roman": "yamai na wa ai da t ta",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "発热が死因然れば早期に",
+   "roman": "hatsu netsu ga shi in sa re ba sou ki ni",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "祟",
+   "roman": "tatari",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "结",
+   "roman": "musubi",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "绝",
+   "roman": "ta",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "绞",
+   "roman": "shi",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "缒",
+   "roman": "sugaru",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "缓",
+   "roman": "kan",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "缓やかに迫る死期ですら",
+   "roman": "kan ya ka ni sema ru shi ki de su ra",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "美しい嘘に骗されて",
+   "roman": "utsuku shi i uso ni saga sa re te",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "耐",
+   "roman": "ta",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "荒",
+   "roman": "ara",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "被害者の甘い期待を吊い",
+   "roman": "hig a isha no ama i ki tai o tomura i",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "见",
+   "roman": "mi",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "解",
+   "roman": "to",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "贵方の温もりを待っている",
+   "roman": "anata no atata mo ri o ma t te i ru",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "贵方の背中に渗んでく涙痕が",
+   "roman": "anata no se naka ni nijin n de ku namida kon ga",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "赤い糸を固结び",
+   "roman": "aka i ito o kata musubi bi",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "踌",
+   "roman": "cho",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "踌躇すべきだったと知る放火犯",
+   "roman": "cho uchou su be ki da t ta to shi ru ho uka han",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "躇",
+   "roman": "uchou",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "达",
+   "roman": "tachi",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "违",
+   "roman": "chigai",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "迫",
+   "roman": "sema",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "首",
+   "roman": "kubi",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "骗",
+   "roman": "saga",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "麻",
+   "roman": "ma",
+   "source": "contrib:zjbenjamin"
   }
  ]
 }

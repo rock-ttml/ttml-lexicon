@@ -1,6 +1,153 @@
 {
  "conflicts": [
   {
+   "lang": "ja",
+   "text": "は",
+   "keep": "ha",
+   "contrib": "wa",
+   "from": "zjbenjamin.json"
+  },
+  {
+   "lang": "ja",
+   "text": "事",
+   "keep": "koto",
+   "contrib": "ji",
+   "from": "zjbenjamin.json"
+  },
+  {
+   "lang": "ja",
+   "text": "出",
+   "keep": "da",
+   "contrib": "de",
+   "from": "zjbenjamin.json"
+  },
+  {
+   "lang": "ja",
+   "text": "合",
+   "keep": "go",
+   "contrib": "a",
+   "from": "zjbenjamin.json"
+  },
+  {
+   "lang": "ja",
+   "text": "命",
+   "keep": "inochi",
+   "contrib": "mei",
+   "from": "zjbenjamin.json"
+  },
+  {
+   "lang": "ja",
+   "text": "害",
+   "keep": "gai",
+   "contrib": "a",
+   "from": "zjbenjamin.json"
+  },
+  {
+   "lang": "ja",
+   "text": "巣",
+   "keep": "su",
+   "contrib": "usou",
+   "from": "zjbenjamin.json"
+  },
+  {
+   "lang": "ja",
+   "text": "延",
+   "keep": "en",
+   "contrib": "e",
+   "from": "zjbenjamin.json"
+  },
+  {
+   "lang": "ja",
+   "text": "所",
+   "keep": "tokoro",
+   "contrib": "yue",
+   "from": "zjbenjamin.json"
+  },
+  {
+   "lang": "ja",
+   "text": "方",
+   "keep": "kata",
+   "contrib": "u",
+   "from": "zjbenjamin.json"
+  },
+  {
+   "lang": "ja",
+   "text": "旨",
+   "keep": "mune",
+   "contrib": "shi",
+   "from": "zjbenjamin.json"
+  },
+  {
+   "lang": "ja",
+   "text": "早",
+   "keep": "haya",
+   "contrib": "sou",
+   "from": "zjbenjamin.json"
+  },
+  {
+   "lang": "ja",
+   "text": "来",
+   "keep": "ku",
+   "contrib": "ki",
+   "from": "zjbenjamin.json"
+  },
+  {
+   "lang": "ja",
+   "text": "果",
+   "keep": "kwa",
+   "contrib": "ha",
+   "from": "zjbenjamin.json"
+  },
+  {
+   "lang": "ja",
+   "text": "火",
+   "keep": "hi",
+   "contrib": "uka",
+   "from": "zjbenjamin.json"
+  },
+  {
+   "lang": "ja",
+   "text": "病",
+   "keep": "yamai",
+   "contrib": "byo",
+   "from": "zjbenjamin.json"
+  },
+  {
+   "lang": "ja",
+   "text": "知",
+   "keep": "shi",
+   "contrib": "kue",
+   "from": "zjbenjamin.json"
+  },
+  {
+   "lang": "ja",
+   "text": "者",
+   "keep": "mono",
+   "contrib": "ja",
+   "from": "zjbenjamin.json"
+  },
+  {
+   "lang": "ja",
+   "text": "行",
+   "keep": "i",
+   "contrib": "y",
+   "from": "zjbenjamin.json"
+  },
+  {
+   "lang": "ja",
+   "text": "被",
+   "keep": "kabu",
+   "contrib": "hig",
+   "from": "zjbenjamin.json"
+  },
+  {
+   "lang": "ja",
+   "text": "酔",
+   "keep": "yo",
+   "contrib": "sui",
+   "from": "zjbenjamin.json"
+  },
+  {
    "lang": "ko",
    "text": "해",
    "keep": "hae",

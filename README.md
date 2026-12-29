@@ -10,7 +10,7 @@
 <!-- lexicon-auto:start -->
 ## 词库一览
 
-**126,541** 条词表（去重） · **60,172** 字单字表（去重） · 覆盖 **46/46** 种语言 · 更新 2026-12-29
+**126,647** 条词表（去重） · **60,229** 字单字表（去重） · 覆盖 **46/46** 种语言 · 更新 2026-12-29
 
 ### 🆕 最近新增
 
@@ -18,20 +18,20 @@
 
 | 原文 | 翻译 | 音译 | 语言 |
 | --- | --- | --- | --- |
-| O | — | o | 瑞⁠典⁠语 |
-| 고 | — | go | 韩⁠语 |
-| 단 | — | dan | 韩⁠语 |
-| 던 | — | deon | 韩⁠语 |
-| 들 | — | deul | 韩⁠语 |
-| 랑 | — | rang | 韩⁠语 |
-| 로 | — | ro | 韩⁠语 |
-| 리 | — | ri | 韩⁠语 |
-| 못 | — | mot | 韩⁠语 |
-| 봐 | — | bwa | 韩⁠语 |
+| AyaNakamuraohyeah | — | a y a n a k a mu r a, | 法⁠语 |
+| Commentfaire | — | c o m me n t fa i r e | 法⁠语 |
+| Couchée | — | c ouch e e | 法⁠语 |
+| Cracheencoreyar | — | c r ache en cor e, y a r | 法⁠语 |
+| Encatchanababyoui | — | e n catch an a o u i | 法⁠语 |
+| Encatchanababytudeadça | — | e n catch an a tu dead c a | 法⁠语 |
+| Hellopapimaisquépasa | — | p a pi m ai s q u e p as a? | 法⁠语 |
+| JsuispastacatinDjadjanon | — | j ' s u i s p as ta c a tin d j a d j a, non | 法⁠语 |
+| OhDjadja | — | d j a d j a | 法⁠语 |
+| Ohyeahgnayeah | — | g n a, | 法⁠语 |
 
 ### ✨ 优化变化
 
-均分 75.2 · 淘汰 0 · 择优 1 · 同字异读 874 处（合法异读 679 · 疑似普通话混入待核 195）（[明细](data/meta/conflicts.json)）
+均分 75.2 · 淘汰 0 · 择优 2 · 同字异读 874 处（合法异读 679 · 疑似普通话混入待核 195）（[明细](data/meta/conflicts.json)）
 
 <details>
 <summary><b>🌐 各语言条数（82 种，点开看）</b></summary>
@@ -48,7 +48,7 @@
 | [四川话](data/sichuan.json) | 3,000 | 4,151 |
 | [赣语](data/gan.json) | 3,000 | 3,867 |
 | [蛮讲话（温州泰顺）](data/manjiang.json) | 3,000 | 3,565 |
-| [日语](data/ja.json) | 2,599 | 1,861 |
+| [日语](data/ja.json) | 2,688 | 1,918 |
 | [泰语](data/th.json) | 3,085 | 51 |
 | [希腊语](data/el.json) | 3,076 | 41 |
 | [希伯来语](data/he.json) | 3,063 | 27 |
@@ -71,10 +71,10 @@
 | [阿拉伯语](data/ar.json) | 1,499 | 57 |
 | [土库曼语](data/tk.json) | 1,481 | 73 |
 | [塞尔维亚语](data/sr.json) | 1,500 | 53 |
+| [法语](data/fr.json) | 1,517 | 35 |
 | [马拉地语](data/mr.json) | 1,500 | 45 |
 | [波斯语](data/fa.json) | 1,500 | 43 |
 | [葡萄牙语](data/pt.json) | 1,500 | 36 |
-| [法语](data/fr.json) | 1,500 | 35 |
 | [西班牙语](data/es.json) | 1,500 | 34 |
 | [匈牙利语](data/hu.json) | 1,500 | 33 |
 | [捷克语](data/cs.json) | 1,500 | 32 |
