@@ -1,6 +1,7507 @@
 {
  "lang": "en",
  "name": "英语",
- "count": 0,
- "entries": []
+ "count": 1500,
+ "entries": [
+  {
+   "text": "dictionary",
+   "roman": "dictionary",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "free",
+   "roman": "free",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "thesaurus",
+   "roman": "thesaurus",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "encyclopedia",
+   "roman": "encyclopedia",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "portmanteau",
+   "roman": "portmanteau",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "encyclopaedia",
+   "roman": "encyclopaedia",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "cat",
+   "roman": "cat",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "gratis",
+   "roman": "gratis",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "word",
+   "roman": "word",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "livre",
+   "roman": "livre",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "book",
+   "roman": "book",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "pound",
+   "roman": "pound",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "GDP",
+   "roman": "gdp",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "pond",
+   "roman": "pond",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "pies",
+   "roman": "pies",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "nonsense",
+   "roman": "nonsense",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "pie",
+   "roman": "pie",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "A",
+   "roman": "a",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "crow",
+   "roman": "crow",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "raven",
+   "roman": "raven",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "elephant",
+   "roman": "elephant",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "brown",
+   "roman": "brown",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "month",
+   "roman": "month",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "march",
+   "roman": "march",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "may",
+   "roman": "may",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "august",
+   "roman": "august",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "October",
+   "roman": "october",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "multiculturalism",
+   "roman": "multiculturalism",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "day",
+   "roman": "day",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "Monday",
+   "roman": "monday",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "Tuesday",
+   "roman": "tuesday",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "Wednesday",
+   "roman": "wednesday",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "Thursday",
+   "roman": "thursday",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "Friday",
+   "roman": "friday",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "Saturday",
+   "roman": "saturday",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "Sunday",
+   "roman": "sunday",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "lexicography",
+   "roman": "lexicography",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "antonym",
+   "roman": "antonym",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "connotation",
+   "roman": "connotation",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "denotation",
+   "roman": "denotation",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "synonym",
+   "roman": "synonym",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "dialect",
+   "roman": "dialect",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "hyponym",
+   "roman": "hyponym",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "semantics",
+   "roman": "semantics",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "noun",
+   "roman": "noun",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "hour",
+   "roman": "hour",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "alphabetical",
+   "roman": "alphabetical",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "minute",
+   "roman": "minute",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "barter",
+   "roman": "barter",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "etymology",
+   "roman": "etymology",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "swap",
+   "roman": "swap",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "swop",
+   "roman": "swop",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "polysemic",
+   "roman": "polysemic",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "trade",
+   "roman": "trade",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "verb",
+   "roman": "verb",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "adjective",
+   "roman": "adjective",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "craft",
+   "roman": "craft",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "adjectival",
+   "roman": "adjectival",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "substantive",
+   "roman": "substantive",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "patronage",
+   "roman": "patronage",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "deal",
+   "roman": "deal",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "merchandise",
+   "roman": "merchandise",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "wares",
+   "roman": "wares",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "product",
+   "roman": "product",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "eagle",
+   "roman": "eagle",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "sesquipedalianism",
+   "roman": "sesquipedalianism",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "head",
+   "roman": "head",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "pumpkin",
+   "roman": "pumpkin",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "name",
+   "roman": "name",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "f",
+   "roman": "f",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "fa",
+   "roman": "fa",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "fabaceous",
+   "roman": "fabaceous",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "fabella",
+   "roman": "fabella",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "Fabian",
+   "roman": "fabian",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "fable",
+   "roman": "fable",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "aam",
+   "roman": "aam",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "aardvark",
+   "roman": "aardvark",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "aardwolf",
+   "roman": "aardwolf",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "Aaronic",
+   "roman": "aaronic",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "aard-vark",
+   "roman": "aard-vark",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ab",
+   "roman": "ab",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "abaca",
+   "roman": "abaca",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "abacinate",
+   "roman": "abacinate",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "abacination",
+   "roman": "abacination",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "abaciscus",
+   "roman": "abaciscus",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "abacist",
+   "roman": "abacist",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "aback",
+   "roman": "aback",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "abactinal",
+   "roman": "abactinal",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "abaction",
+   "roman": "abaction",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "abactor",
+   "roman": "abactor",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "abaculus",
+   "roman": "abaculus",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "abacus",
+   "roman": "abacus",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "abada",
+   "roman": "abada",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "abaft",
+   "roman": "abaft",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "abaisance",
+   "roman": "abaisance",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "abaiser",
+   "roman": "abaiser",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "abalienate",
+   "roman": "abalienate",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "abalienation",
+   "roman": "abalienation",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "abalone",
+   "roman": "abalone",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "aband",
+   "roman": "aband",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "abandon",
+   "roman": "abandon",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "abandoned",
+   "roman": "abandoned",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "abandonedly",
+   "roman": "abandonedly",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "abandonee",
+   "roman": "abandonee",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "abandoner",
+   "roman": "abandoner",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "abandonment",
+   "roman": "abandonment",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "abarticulation",
+   "roman": "abarticulation",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "abase",
+   "roman": "abase",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "abased",
+   "roman": "abased",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "abasedly",
+   "roman": "abasedly",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "abasement",
+   "roman": "abasement",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "abaser",
+   "roman": "abaser",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "abash",
+   "roman": "abash",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "abashedly",
+   "roman": "abashedly",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "abashment",
+   "roman": "abashment",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "abassi",
+   "roman": "abassi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "abatable",
+   "roman": "abatable",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "abate",
+   "roman": "abate",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "abatement",
+   "roman": "abatement",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "abater",
+   "roman": "abater",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "abatis",
+   "roman": "abatis",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "abatised",
+   "roman": "abatised",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "abator",
+   "roman": "abator",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "abattoir",
+   "roman": "abattoir",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "abature",
+   "roman": "abature",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "abatvoix",
+   "roman": "abatvoix",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "abaxial",
+   "roman": "abaxial",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "abay",
+   "roman": "abay",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "abb",
+   "roman": "abb",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "abba",
+   "roman": "abba",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "abbacy",
+   "roman": "abbacy",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "abbatial",
+   "roman": "abbatial",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "abbatical",
+   "roman": "abbatical",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "abbess",
+   "roman": "abbess",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "abbey",
+   "roman": "abbey",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "abbot",
+   "roman": "abbot",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "abbotship",
+   "roman": "abbotship",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "abbreviate",
+   "roman": "abbreviate",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "abbreviated",
+   "roman": "abbreviated",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "abbreviation",
+   "roman": "abbreviation",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "abbreviator",
+   "roman": "abbreviator",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "abbreviatory",
+   "roman": "abbreviatory",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "abbreviature",
+   "roman": "abbreviature",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "abdal",
+   "roman": "abdal",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "Abderian",
+   "roman": "abderian",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "Abderite",
+   "roman": "abderite",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "abdest",
+   "roman": "abdest",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "abdicable",
+   "roman": "abdicable",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "abdicant",
+   "roman": "abdicant",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "abdicate",
+   "roman": "abdicate",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "abdication",
+   "roman": "abdication",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "abdicative",
+   "roman": "abdicative",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "abdicator",
+   "roman": "abdicator",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "abditive",
+   "roman": "abditive",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "abditory",
+   "roman": "abditory",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "abdomen",
+   "roman": "abdomen",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "abdominal",
+   "roman": "abdominal",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "abdominalia",
+   "roman": "abdominalia",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "abdominoscopy",
+   "roman": "abdominoscopy",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "abdominothoracic",
+   "roman": "abdominothoracic",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "abdominous",
+   "roman": "abdominous",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "abduce",
+   "roman": "abduce",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "abduct",
+   "roman": "abduct",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "abduction",
+   "roman": "abduction",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "abductor",
+   "roman": "abductor",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "abeam",
+   "roman": "abeam",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "abear",
+   "roman": "abear",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "abearance",
+   "roman": "abearance",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "abearing",
+   "roman": "abearing",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "abecedarian",
+   "roman": "abecedarian",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "abecedary",
+   "roman": "abecedary",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "abed",
+   "roman": "abed",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "abegge",
+   "roman": "abegge",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "abele",
+   "roman": "abele",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "abelian",
+   "roman": "abelian",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "abelmosk",
+   "roman": "abelmosk",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "aberr",
+   "roman": "aberr",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "aberrance",
+   "roman": "aberrance",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "aberrant",
+   "roman": "aberrant",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "aberrate",
+   "roman": "aberrate",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "aberration",
+   "roman": "aberration",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "aberrational",
+   "roman": "aberrational",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "aberuncate",
+   "roman": "aberuncate",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "aberuncator",
+   "roman": "aberuncator",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "abet",
+   "roman": "abet",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "abetment",
+   "roman": "abetment",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "abettal",
+   "roman": "abettal",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "abetter",
+   "roman": "abetter",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "abevacuation",
+   "roman": "abevacuation",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "abeyance",
+   "roman": "abeyance",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "abeyancy",
+   "roman": "abeyancy",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "abeyant",
+   "roman": "abeyant",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "abhal",
+   "roman": "abhal",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "abhominable",
+   "roman": "abhominable",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "abhominal",
+   "roman": "abhominal",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "abhor",
+   "roman": "abhor",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "abhorrence",
+   "roman": "abhorrence",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "abhorrency",
+   "roman": "abhorrency",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "abhorrent",
+   "roman": "abhorrent",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "abhorrently",
+   "roman": "abhorrently",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "abhorrer",
+   "roman": "abhorrer",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "abhorrible",
+   "roman": "abhorrible",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "abhorring",
+   "roman": "abhorring",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "abidance",
+   "roman": "abidance",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "abide",
+   "roman": "abide",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "abider",
+   "roman": "abider",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "abiding",
+   "roman": "abiding",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "abidingly",
+   "roman": "abidingly",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "abietene",
+   "roman": "abietene",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "abietic",
+   "roman": "abietic",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "abietin",
+   "roman": "abietin",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "abietinic",
+   "roman": "abietinic",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "abietite",
+   "roman": "abietite",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "abigail",
+   "roman": "abigail",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "abiliment",
+   "roman": "abiliment",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ability",
+   "roman": "ability",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "abime",
+   "roman": "abime",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "abiogenesis",
+   "roman": "abiogenesis",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "abiogenetic",
+   "roman": "abiogenetic",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "abiogenist",
+   "roman": "abiogenist",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "abiogenous",
+   "roman": "abiogenous",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "abiogeny",
+   "roman": "abiogeny",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "abiological",
+   "roman": "abiological",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "abirritant",
+   "roman": "abirritant",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "abirritate",
+   "roman": "abirritate",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "abirritation",
+   "roman": "abirritation",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "abirritative",
+   "roman": "abirritative",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "abit",
+   "roman": "abit",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "abject",
+   "roman": "abject",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "abjectedness",
+   "roman": "abjectedness",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "abjection",
+   "roman": "abjection",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "abjectly",
+   "roman": "abjectly",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "abjectness",
+   "roman": "abjectness",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "abjudge",
+   "roman": "abjudge",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "abjudicate",
+   "roman": "abjudicate",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "abjudication",
+   "roman": "abjudication",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "abjugate",
+   "roman": "abjugate",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "abjunctive",
+   "roman": "abjunctive",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "abjuration",
+   "roman": "abjuration",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "abjuratory",
+   "roman": "abjuratory",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "abjure",
+   "roman": "abjure",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "abjurement",
+   "roman": "abjurement",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "abjurer",
+   "roman": "abjurer",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ablactate",
+   "roman": "ablactate",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ablactation",
+   "roman": "ablactation",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ablaqueate",
+   "roman": "ablaqueate",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ablaqueation",
+   "roman": "ablaqueation",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ablastemic",
+   "roman": "ablastemic",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ablation",
+   "roman": "ablation",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ablatitious",
+   "roman": "ablatitious",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ablative",
+   "roman": "ablative",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ablaut",
+   "roman": "ablaut",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ablaze",
+   "roman": "ablaze",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "able",
+   "roman": "able",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "able-bodied",
+   "roman": "able-bodied",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ablegate",
+   "roman": "ablegate",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ablegation",
+   "roman": "ablegation",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "able-minded",
+   "roman": "able-minded",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ableness",
+   "roman": "ableness",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ablepsy",
+   "roman": "ablepsy",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "abler",
+   "roman": "abler",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ablet",
+   "roman": "ablet",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "abligate",
+   "roman": "abligate",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "abligurition",
+   "roman": "abligurition",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "abloom",
+   "roman": "abloom",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ablude",
+   "roman": "ablude",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "abluent",
+   "roman": "abluent",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ablush",
+   "roman": "ablush",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ablution",
+   "roman": "ablution",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ablutionary",
+   "roman": "ablutionary",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "abluvion",
+   "roman": "abluvion",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ably",
+   "roman": "ably",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "abnegate",
+   "roman": "abnegate",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "abnegation",
+   "roman": "abnegation",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "abnegative",
+   "roman": "abnegative",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "abnegator",
+   "roman": "abnegator",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "abnet",
+   "roman": "abnet",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "abnormal",
+   "roman": "abnormal",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "abnormality",
+   "roman": "abnormality",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "abnormally",
+   "roman": "abnormally",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "abnormity",
+   "roman": "abnormity",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "abnormous",
+   "roman": "abnormous",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "aboard",
+   "roman": "aboard",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "abodance",
+   "roman": "abodance",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "abode",
+   "roman": "abode",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "abodement",
+   "roman": "abodement",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "aboding",
+   "roman": "aboding",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "abolish",
+   "roman": "abolish",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "abolishable",
+   "roman": "abolishable",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "abolisher",
+   "roman": "abolisher",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "abolishment",
+   "roman": "abolishment",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "abolition",
+   "roman": "abolition",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "abolitionism",
+   "roman": "abolitionism",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "abolitionist",
+   "roman": "abolitionist",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "abolitionize",
+   "roman": "abolitionize",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "aboma",
+   "roman": "aboma",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "abomasum",
+   "roman": "abomasum",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "abominable",
+   "roman": "abominable",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "abominableness",
+   "roman": "abominableness",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "abominably",
+   "roman": "abominably",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "abominate",
+   "roman": "abominate",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "abomination",
+   "roman": "abomination",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "aboon",
+   "roman": "aboon",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "aboral",
+   "roman": "aboral",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "abord",
+   "roman": "abord",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "aboriginal",
+   "roman": "aboriginal",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "aboriginality",
+   "roman": "aboriginality",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "aboriginally",
+   "roman": "aboriginally",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "aborsement",
+   "roman": "aborsement",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "aborsive",
+   "roman": "aborsive",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "abort",
+   "roman": "abort",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "aborted",
+   "roman": "aborted",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "aborticide",
+   "roman": "aborticide",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "abortifacient",
+   "roman": "abortifacient",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "abortion",
+   "roman": "abortion",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "abortional",
+   "roman": "abortional",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "abortionist",
+   "roman": "abortionist",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "abortive",
+   "roman": "abortive",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "abortively",
+   "roman": "abortively",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "abortiveness",
+   "roman": "abortiveness",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "abortment",
+   "roman": "abortment",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "abought",
+   "roman": "abought",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "abound",
+   "roman": "abound",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "about",
+   "roman": "about",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "about-sledge",
+   "roman": "about-sledge",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "above",
+   "roman": "above",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "aboveboard",
+   "roman": "aboveboard",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "above-cited",
+   "roman": "above-cited",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "abovedeck",
+   "roman": "abovedeck",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "above-mentioned",
+   "roman": "above-mentioned",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "abovesaid",
+   "roman": "abovesaid",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "abox",
+   "roman": "abox",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "abracadabra",
+   "roman": "abracadabra",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "abradant",
+   "roman": "abradant",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "abrade",
+   "roman": "abrade",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "Abrahamic",
+   "roman": "abrahamic",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "Abrahamitic",
+   "roman": "abrahamitic",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "abraid",
+   "roman": "abraid",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "abranchial",
+   "roman": "abranchial",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "abranchiata",
+   "roman": "abranchiata",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "abranchiate",
+   "roman": "abranchiate",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "abrase",
+   "roman": "abrase",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "abrasion",
+   "roman": "abrasion",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "abrasive",
+   "roman": "abrasive",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "abraum",
+   "roman": "abraum",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "abraxas",
+   "roman": "abraxas",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "abray",
+   "roman": "abray",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "abreast",
+   "roman": "abreast",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "abrenounce",
+   "roman": "abrenounce",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "abrenunciation",
+   "roman": "abrenunciation",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "abreption",
+   "roman": "abreption",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "abreuvoir",
+   "roman": "abreuvoir",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "abricock",
+   "roman": "abricock",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "abridge",
+   "roman": "abridge",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "abridger",
+   "roman": "abridger",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "abridgment",
+   "roman": "abridgment",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "abroach",
+   "roman": "abroach",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "abroad",
+   "roman": "abroad",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "abrogable",
+   "roman": "abrogable",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "abrogate",
+   "roman": "abrogate",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "abrogation",
+   "roman": "abrogation",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "abrogative",
+   "roman": "abrogative",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "abrogator",
+   "roman": "abrogator",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "abrood",
+   "roman": "abrood",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "abrook",
+   "roman": "abrook",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "abrupt",
+   "roman": "abrupt",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "abruption",
+   "roman": "abruption",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "abruptly",
+   "roman": "abruptly",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "abruptness",
+   "roman": "abruptness",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "abscess",
+   "roman": "abscess",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "abscession",
+   "roman": "abscession",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "abscind",
+   "roman": "abscind",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "abscision",
+   "roman": "abscision",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "absciss",
+   "roman": "absciss",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "abscissa",
+   "roman": "abscissa",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "on",
+   "roman": "on",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "kun",
+   "roman": "kun",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "abscission",
+   "roman": "abscission",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "abscond",
+   "roman": "abscond",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "abscondence",
+   "roman": "abscondence",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "absconder",
+   "roman": "absconder",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "odd",
+   "roman": "odd",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "quiz",
+   "roman": "quiz",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "calendar",
+   "roman": "calendar",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "millennium",
+   "roman": "millennium",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "raptor",
+   "roman": "raptor",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "week",
+   "roman": "week",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "abashed",
+   "roman": "abashed",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "leap",
+   "roman": "leap",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "nu",
+   "roman": "nu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "watchlist",
+   "roman": "watchlist",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "lente",
+   "roman": "lente",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "winter",
+   "roman": "winter",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "bone",
+   "roman": "bone",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "punkin",
+   "roman": "punkin",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "servant",
+   "roman": "servant",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "robot",
+   "roman": "robot",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "English",
+   "roman": "english",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "today",
+   "roman": "today",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "y",
+   "roman": "y",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "bpd",
+   "roman": "bpd",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "the",
+   "roman": "the",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "absent",
+   "roman": "absent",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "absentaneous",
+   "roman": "absentaneous",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "absentation",
+   "roman": "absentation",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "absentee",
+   "roman": "absentee",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "absenteeism",
+   "roman": "absenteeism",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "absenter",
+   "roman": "absenter",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "absently",
+   "roman": "absently",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "absentment",
+   "roman": "absentment",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "absent-minded",
+   "roman": "absent-minded",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "absentness",
+   "roman": "absentness",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "absey-book",
+   "roman": "absey-book",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "absinth",
+   "roman": "absinth",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "absinthate",
+   "roman": "absinthate",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "absinthial",
+   "roman": "absinthial",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "absinthian",
+   "roman": "absinthian",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "absinthiate",
+   "roman": "absinthiate",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "absinthiated",
+   "roman": "absinthiated",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "absinthic",
+   "roman": "absinthic",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "absinthin",
+   "roman": "absinthin",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "absinthism",
+   "roman": "absinthism",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "absinthium",
+   "roman": "absinthium",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "absis",
+   "roman": "absis",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "absist",
+   "roman": "absist",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "absistence",
+   "roman": "absistence",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "absolutely",
+   "roman": "absolutely",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "absoluteness",
+   "roman": "absoluteness",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "absolution",
+   "roman": "absolution",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "absolutism",
+   "roman": "absolutism",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "absolutist",
+   "roman": "absolutist",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "absolutistic",
+   "roman": "absolutistic",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "absolutory",
+   "roman": "absolutory",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "absolvable",
+   "roman": "absolvable",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "absolvatory",
+   "roman": "absolvatory",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "absolve",
+   "roman": "absolve",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "absolvent",
+   "roman": "absolvent",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "absolver",
+   "roman": "absolver",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "absonant",
+   "roman": "absonant",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "absonous",
+   "roman": "absonous",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "absorbability",
+   "roman": "absorbability",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "absorbable",
+   "roman": "absorbable",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "absorbedly",
+   "roman": "absorbedly",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "absorber",
+   "roman": "absorber",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "absorbing",
+   "roman": "absorbing",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "absorbition",
+   "roman": "absorbition",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "absorpt",
+   "roman": "absorpt",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "absorptive",
+   "roman": "absorptive",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "absorptiveness",
+   "roman": "absorptiveness",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "absorptivity",
+   "roman": "absorptivity",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "absquatulate",
+   "roman": "absquatulate",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "abstain",
+   "roman": "abstain",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "abstainer",
+   "roman": "abstainer",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "abstemious",
+   "roman": "abstemious",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "abstemiousness",
+   "roman": "abstemiousness",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "abstentious",
+   "roman": "abstentious",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "absterge",
+   "roman": "absterge",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "absterse",
+   "roman": "absterse",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "abstersion",
+   "roman": "abstersion",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "abstersive",
+   "roman": "abstersive",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "abstersiveness",
+   "roman": "abstersiveness",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "abstinency",
+   "roman": "abstinency",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "abstinent",
+   "roman": "abstinent",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "abstinently",
+   "roman": "abstinently",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "abstorted",
+   "roman": "abstorted",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "abstracted",
+   "roman": "abstracted",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "abstractedly",
+   "roman": "abstractedly",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "abstractedness",
+   "roman": "abstractedness",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "abstracter",
+   "roman": "abstracter",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "abstractional",
+   "roman": "abstractional",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "abstractionist",
+   "roman": "abstractionist",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "abstractitious",
+   "roman": "abstractitious",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "abstractive",
+   "roman": "abstractive",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "abstractively",
+   "roman": "abstractively",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "abstractiveness",
+   "roman": "abstractiveness",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "abstractly",
+   "roman": "abstractly",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "abstractness",
+   "roman": "abstractness",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "abstringe",
+   "roman": "abstringe",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "abstrude",
+   "roman": "abstrude",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "abstruse",
+   "roman": "abstruse",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "abstrusely",
+   "roman": "abstrusely",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "abstruseness",
+   "roman": "abstruseness",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "abstrusion",
+   "roman": "abstrusion",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "abstrusity",
+   "roman": "abstrusity",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "absume",
+   "roman": "absume",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "absumption",
+   "roman": "absumption",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "absurdity",
+   "roman": "absurdity",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "absurdly",
+   "roman": "absurdly",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "absurdness",
+   "roman": "absurdness",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "abuna",
+   "roman": "abuna",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "abundantly",
+   "roman": "abundantly",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "aburst",
+   "roman": "aburst",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "abusable",
+   "roman": "abusable",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "abusage",
+   "roman": "abusage",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "abuseful",
+   "roman": "abuseful",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "abuser",
+   "roman": "abuser",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "abusion",
+   "roman": "abusion",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "abusive",
+   "roman": "abusive",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "abusively",
+   "roman": "abusively",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "abusiveness",
+   "roman": "abusiveness",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "abut",
+   "roman": "abut",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "abuttal",
+   "roman": "abuttal",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "abutter",
+   "roman": "abutter",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "abuzz",
+   "roman": "abuzz",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "aby",
+   "roman": "aby",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "abysmal",
+   "roman": "abysmal",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "abysmally",
+   "roman": "abysmally",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "abyssal",
+   "roman": "abyssal",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "Abyssinian",
+   "roman": "abyssinian",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "acacin",
+   "roman": "acacin",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "academe",
+   "roman": "academe",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "academial",
+   "roman": "academial",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "academian",
+   "roman": "academian",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "academically",
+   "roman": "academically",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "academicism",
+   "roman": "academicism",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "academism",
+   "roman": "academism",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "academist",
+   "roman": "academist",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "Acadian",
+   "roman": "acadian",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "acajou",
+   "roman": "acajou",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "acaleph",
+   "roman": "acaleph",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "acalephoid",
+   "roman": "acalephoid",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "acalycine",
+   "roman": "acalycine",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "acanth",
+   "roman": "acanth",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "acantha",
+   "roman": "acantha",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "acanthaceous",
+   "roman": "acanthaceous",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "acanthine",
+   "roman": "acanthine",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "acanthocarpous",
+   "roman": "acanthocarpous",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "acanthocephalous",
+   "roman": "acanthocephalous",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "acanthopodious",
+   "roman": "acanthopodious",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "acanthopterous",
+   "roman": "acanthopterous",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "acanthopterygian",
+   "roman": "acanthopterygian",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "acanthopterygious",
+   "roman": "acanthopterygious",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "acapsular",
+   "roman": "acapsular",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "acardiac",
+   "roman": "acardiac",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "acaridan",
+   "roman": "acaridan",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "acarine",
+   "roman": "acarine",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "acaroid",
+   "roman": "acaroid",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "acarus",
+   "roman": "acarus",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "acaulous",
+   "roman": "acaulous",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "Accadian",
+   "roman": "accadian",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "accend",
+   "roman": "accend",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "accensor",
+   "roman": "accensor",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "accept",
+   "roman": "accept",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "acceptability",
+   "roman": "acceptability",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "acceptable",
+   "roman": "acceptable",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "acceptableness",
+   "roman": "acceptableness",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "acceptably",
+   "roman": "acceptably",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "acceptance",
+   "roman": "acceptance",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "acceptancy",
+   "roman": "acceptancy",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "acceptant",
+   "roman": "acceptant",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "acceptation",
+   "roman": "acceptation",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "acceptedly",
+   "roman": "acceptedly",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "accepter",
+   "roman": "accepter",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "acceptilation",
+   "roman": "acceptilation",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "acception",
+   "roman": "acception",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "acceptive",
+   "roman": "acceptive",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "acceptor",
+   "roman": "acceptor",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "accessarily",
+   "roman": "accessarily",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "accessariness",
+   "roman": "accessariness",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "accessary",
+   "roman": "accessary",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "accessibility",
+   "roman": "accessibility",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "accessible",
+   "roman": "accessible",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "accessibly",
+   "roman": "accessibly",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "accessional",
+   "roman": "accessional",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "accessive",
+   "roman": "accessive",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "accessorial",
+   "roman": "accessorial",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "accessorily",
+   "roman": "accessorily",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "accessoriness",
+   "roman": "accessoriness",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "acciaccatura",
+   "roman": "acciaccatura",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "accidence",
+   "roman": "accidence",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "accidental",
+   "roman": "accidental",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "accidentally",
+   "roman": "accidentally",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "accidie",
+   "roman": "accidie",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "accipient",
+   "roman": "accipient",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "accipiter",
+   "roman": "accipiter",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "accipitrine",
+   "roman": "accipitrine",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "accismus",
+   "roman": "accismus",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "accite",
+   "roman": "accite",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "acclamation",
+   "roman": "acclamation",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "acclimatation",
+   "roman": "acclimatation",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "acclimate",
+   "roman": "acclimate",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "acclimature",
+   "roman": "acclimature",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "acclive",
+   "roman": "acclive",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "acclivitous",
+   "roman": "acclivitous",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "acclivity",
+   "roman": "acclivity",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "acclivous",
+   "roman": "acclivous",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "accloy",
+   "roman": "accloy",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "accoast",
+   "roman": "accoast",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "accolade",
+   "roman": "accolade",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "accombination",
+   "roman": "accombination",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "accommodable",
+   "roman": "accommodable",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "accommodately",
+   "roman": "accommodately",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "accommodateness",
+   "roman": "accommodateness",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "accommodating",
+   "roman": "accommodating",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "accommodator",
+   "roman": "accommodator",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "accompt",
+   "roman": "accompt",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "accordable",
+   "roman": "accordable",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "accordancy",
+   "roman": "accordancy",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "accordant",
+   "roman": "accordant",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "accordantly",
+   "roman": "accordantly",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "accorder",
+   "roman": "accorder",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "according",
+   "roman": "according",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "accordingly",
+   "roman": "accordingly",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "accordion",
+   "roman": "accordion",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "accordment",
+   "roman": "accordment",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "accostable",
+   "roman": "accostable",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "accoucheur",
+   "roman": "accoucheur",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "accountableness",
+   "roman": "accountableness",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "accountantship",
+   "roman": "accountantship",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "accoy",
+   "roman": "accoy",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "accrementitial",
+   "roman": "accrementitial",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "accrementition",
+   "roman": "accrementition",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "accresce",
+   "roman": "accresce",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "accroach",
+   "roman": "accroach",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "accroachment",
+   "roman": "accroachment",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "accrual",
+   "roman": "accrual",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "accruer",
+   "roman": "accruer",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "accrument",
+   "roman": "accrument",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "accumulative",
+   "roman": "accumulative",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "accurate",
+   "roman": "accurate",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "accurately",
+   "roman": "accurately",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "acetary",
+   "roman": "acetary",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "Achean",
+   "roman": "achean",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "achene",
+   "roman": "achene",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "plural",
+   "roman": "plural",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "homeworld",
+   "roman": "homeworld",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "avatar",
+   "roman": "avatar",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "alien",
+   "roman": "alien",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "definition",
+   "roman": "definition",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "season",
+   "roman": "season",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "autumn",
+   "roman": "autumn",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "summer",
+   "roman": "summer",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "spring",
+   "roman": "spring",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "libre",
+   "roman": "libre",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "de",
+   "roman": "de",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "color",
+   "roman": "color",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "en",
+   "roman": "en",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "het",
+   "roman": "het",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "van",
+   "roman": "van",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "hoed",
+   "roman": "hoed",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "te",
+   "roman": "te",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "dat",
+   "roman": "dat",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "die",
+   "roman": "die",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "in",
+   "roman": "in",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "een",
+   "roman": "een",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "niet",
+   "roman": "niet",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "google",
+   "roman": "google",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "lens",
+   "roman": "lens",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "whatever",
+   "roman": "whatever",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "transvestite",
+   "roman": "transvestite",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "debt",
+   "roman": "debt",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "orange",
+   "roman": "orange",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "EBITA",
+   "roman": "ebita",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "Polish",
+   "roman": "polish",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "bbl",
+   "roman": "bbl",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "seven",
+   "roman": "seven",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "premature",
+   "roman": "premature",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "birth",
+   "roman": "birth",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "accord",
+   "roman": "accord",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "wolf",
+   "roman": "wolf",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "craggy",
+   "roman": "craggy",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "planet",
+   "roman": "planet",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "star",
+   "roman": "star",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "sky",
+   "roman": "sky",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "obfuscate",
+   "roman": "obfuscate",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "can",
+   "roman": "can",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "o",
+   "roman": "o",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ppl",
+   "roman": "ppl",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "zero",
+   "roman": "zero",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "number",
+   "roman": "number",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "oxymoron",
+   "roman": "oxymoron",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "numeral",
+   "roman": "numeral",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "LDP",
+   "roman": "ldp",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "bureaucrat",
+   "roman": "bureaucrat",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "alphabet",
+   "roman": "alphabet",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "achievement",
+   "roman": "achievement",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "achronic",
+   "roman": "achronic",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "achroous",
+   "roman": "achroous",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "achylous",
+   "roman": "achylous",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "achymous",
+   "roman": "achymous",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "acicula",
+   "roman": "acicula",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "acid",
+   "roman": "acid",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "tachygraphy",
+   "roman": "tachygraphy",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "polytheistic",
+   "roman": "polytheistic",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "lightspeed",
+   "roman": "lightspeed",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "Trekkie",
+   "roman": "trekkie",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "teleport",
+   "roman": "teleport",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "growth",
+   "roman": "growth",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "quarter",
+   "roman": "quarter",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "tadago-pie",
+   "roman": "tadago-pie",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "parole",
+   "roman": "parole",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "taghairm",
+   "roman": "taghairm",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "shapeshift",
+   "roman": "shapeshift",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "everywhen",
+   "roman": "everywhen",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "futurism",
+   "roman": "futurism",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "dies",
+   "roman": "dies",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "German",
+   "roman": "german",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "Tagliacotian",
+   "roman": "tagliacotian",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "slushpile",
+   "roman": "slushpile",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "holophrastic",
+   "roman": "holophrastic",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "pre-Columbian",
+   "roman": "pre-columbian",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "FAQ",
+   "roman": "faq",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "FTP",
+   "roman": "ftp",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "decade",
+   "roman": "decade",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "fortnight",
+   "roman": "fortnight",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "PM",
+   "roman": "pm",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "bioterror",
+   "roman": "bioterror",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "dotcom",
+   "roman": "dotcom",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "dollarization",
+   "roman": "dollarization",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "bellgirl",
+   "roman": "bellgirl",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "contemporisation",
+   "roman": "contemporisation",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "frankenfood",
+   "roman": "frankenfood",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "alphabetism",
+   "roman": "alphabetism",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "Lemko",
+   "roman": "lemko",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "Carpatho-Rusyn",
+   "roman": "carpatho-rusyn",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "e-text",
+   "roman": "e-text",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "grass",
+   "roman": "grass",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "one",
+   "roman": "one",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "two",
+   "roman": "two",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "three",
+   "roman": "three",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "four",
+   "roman": "four",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "five",
+   "roman": "five",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "CBE",
+   "roman": "cbe",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "DBE",
+   "roman": "dbe",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "KBE",
+   "roman": "kbe",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "MBE",
+   "roman": "mbe",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "OBE",
+   "roman": "obe",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "CIA",
+   "roman": "cia",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "GUI",
+   "roman": "gui",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "YMCA",
+   "roman": "ymca",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "OS",
+   "roman": "os",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "AD",
+   "roman": "ad",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "FBI",
+   "roman": "fbi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "seme",
+   "roman": "seme",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "KGB",
+   "roman": "kgb",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "crude",
+   "roman": "crude",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "spacer",
+   "roman": "spacer",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "i",
+   "roman": "i",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "letter",
+   "roman": "letter",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "medicine",
+   "roman": "medicine",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "year",
+   "roman": "year",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "decrypt",
+   "roman": "decrypt",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "tables",
+   "roman": "tables",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "Irish",
+   "roman": "irish",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "archaeastronomy",
+   "roman": "archaeastronomy",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "second",
+   "roman": "second",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "century",
+   "roman": "century",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "clock",
+   "roman": "clock",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "millisecond",
+   "roman": "millisecond",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "polytheism",
+   "roman": "polytheism",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "IRC",
+   "roman": "irc",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "few",
+   "roman": "few",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "meat",
+   "roman": "meat",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "beer",
+   "roman": "beer",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "EBITDA",
+   "roman": "ebitda",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "encrypt",
+   "roman": "encrypt",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "OCR",
+   "roman": "ocr",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ASAP",
+   "roman": "asap",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "mann",
+   "roman": "mann",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "pseudo",
+   "roman": "pseudo",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "FAC",
+   "roman": "fac",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "umbrella",
+   "roman": "umbrella",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "white-collar",
+   "roman": "white-collar",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "chairman",
+   "roman": "chairman",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "bit",
+   "roman": "bit",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "steganography",
+   "roman": "steganography",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "mondegreen",
+   "roman": "mondegreen",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "BCE",
+   "roman": "bce",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "BC",
+   "roman": "bc",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "CE",
+   "roman": "ce",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "point",
+   "roman": "point",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "sun",
+   "roman": "sun",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "man",
+   "roman": "man",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "vivify",
+   "roman": "vivify",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "monotheism",
+   "roman": "monotheism",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "resile",
+   "roman": "resile",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "be",
+   "roman": "be",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "is",
+   "roman": "is",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "are",
+   "roman": "are",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "metric",
+   "roman": "metric",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "Thanatos",
+   "roman": "thanatos",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "Lethean",
+   "roman": "lethean",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "quotidian",
+   "roman": "quotidian",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "prolix",
+   "roman": "prolix",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "quality",
+   "roman": "quality",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "qualitative",
+   "roman": "qualitative",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "nigger",
+   "roman": "nigger",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "cunt",
+   "roman": "cunt",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "comitology",
+   "roman": "comitology",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "dick",
+   "roman": "dick",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "dickhead",
+   "roman": "dickhead",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "motherfucker",
+   "roman": "motherfucker",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "biblical",
+   "roman": "biblical",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "flatulent",
+   "roman": "flatulent",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "fart",
+   "roman": "fart",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "rape",
+   "roman": "rape",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "cataphora",
+   "roman": "cataphora",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "cum",
+   "roman": "cum",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "transfinite",
+   "roman": "transfinite",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "uncountable",
+   "roman": "uncountable",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "subsidiarity",
+   "roman": "subsidiarity",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "proportionality",
+   "roman": "proportionality",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "amoral",
+   "roman": "amoral",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "subjectivism",
+   "roman": "subjectivism",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "doctrine",
+   "roman": "doctrine",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "port",
+   "roman": "port",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "cod",
+   "roman": "cod",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "pissed",
+   "roman": "pissed",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "six",
+   "roman": "six",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "comity",
+   "roman": "comity",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "Edward",
+   "roman": "edward",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "anti-Semitism",
+   "roman": "anti-semitism",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "hundo",
+   "roman": "hundo",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "accordionist",
+   "roman": "accordionist",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "queef",
+   "roman": "queef",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "jiffy",
+   "roman": "jiffy",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "date",
+   "roman": "date",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "occultation",
+   "roman": "occultation",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "kutya",
+   "roman": "kutya",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ISBN",
+   "roman": "isbn",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "BTW",
+   "roman": "btw",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "lol",
+   "roman": "lol",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "language",
+   "roman": "language",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "bot",
+   "roman": "bot",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "yo-ho-ho",
+   "roman": "yo-ho-ho",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "adverb",
+   "roman": "adverb",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "transitive",
+   "roman": "transitive",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "peccaminous",
+   "roman": "peccaminous",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "because",
+   "roman": "because",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "feist",
+   "roman": "feist",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "Carborundum",
+   "roman": "carborundum",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "flute",
+   "roman": "flute",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "interwiki",
+   "roman": "interwiki",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "railway",
+   "roman": "railway",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "woodwind",
+   "roman": "woodwind",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "tighten",
+   "roman": "tighten",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "peso",
+   "roman": "peso",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "centavo",
+   "roman": "centavo",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "billion",
+   "roman": "billion",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "trillion",
+   "roman": "trillion",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "epizootic",
+   "roman": "epizootic",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "libero",
+   "roman": "libero",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "morpheme",
+   "roman": "morpheme",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "tetrachromat",
+   "roman": "tetrachromat",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "eight",
+   "roman": "eight",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "nine",
+   "roman": "nine",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ten",
+   "roman": "ten",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "singular",
+   "roman": "singular",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "grok",
+   "roman": "grok",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "gnosis",
+   "roman": "gnosis",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "bumf",
+   "roman": "bumf",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "crap",
+   "roman": "crap",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "everybody",
+   "roman": "everybody",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "fnord",
+   "roman": "fnord",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ananke",
+   "roman": "ananke",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "reality",
+   "roman": "reality",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "tao",
+   "roman": "tao",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "lexicographer",
+   "roman": "lexicographer",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "musician",
+   "roman": "musician",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "andante",
+   "roman": "andante",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "brassiere",
+   "roman": "brassiere",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "brassière",
+   "roman": "brassiere",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "jitter",
+   "roman": "jitter",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "weapon",
+   "roman": "weapon",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "stock",
+   "roman": "stock",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "aria",
+   "roman": "aria",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "arietta",
+   "roman": "arietta",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "poppycock",
+   "roman": "poppycock",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "hell",
+   "roman": "hell",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "pencil",
+   "roman": "pencil",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "conceal",
+   "roman": "conceal",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "Dutch",
+   "roman": "dutch",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "Netherlands",
+   "roman": "netherlands",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "RAM",
+   "roman": "ram",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "acronym",
+   "roman": "acronym",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "PVA",
+   "roman": "pva",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "music",
+   "roman": "music",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "secret",
+   "roman": "secret",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "most",
+   "roman": "most",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "fere",
+   "roman": "fere",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "POSSLQ",
+   "roman": "posslq",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "jour",
+   "roman": "jour",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "langue",
+   "roman": "langue",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "DOD",
+   "roman": "dod",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "BM",
+   "roman": "bm",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "AL",
+   "roman": "al",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "war",
+   "roman": "war",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "dls",
+   "roman": "dls",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "sela",
+   "roman": "sela",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "BBC",
+   "roman": "bbc",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "DOS",
+   "roman": "dos",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "EU",
+   "roman": "eu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "LED",
+   "roman": "led",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "DVD",
+   "roman": "dvd",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "peace",
+   "roman": "peace",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "SpA",
+   "roman": "spa",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "and",
+   "roman": "and",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "country",
+   "roman": "country",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "conjunction",
+   "roman": "conjunction",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "euro",
+   "roman": "euro",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "lifetime",
+   "roman": "lifetime",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "AFAIK",
+   "roman": "afaik",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "maquiladora",
+   "roman": "maquiladora",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "IME",
+   "roman": "ime",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "nullify",
+   "roman": "nullify",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "perfunctory",
+   "roman": "perfunctory",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "embellish",
+   "roman": "embellish",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "hamper",
+   "roman": "hamper",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "relegate",
+   "roman": "relegate",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "laconic",
+   "roman": "laconic",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "meticulous",
+   "roman": "meticulous",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "viable",
+   "roman": "viable",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "Pythonesque",
+   "roman": "pythonesque",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "European",
+   "roman": "european",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "Norway",
+   "roman": "norway",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "treaty",
+   "roman": "treaty",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "inflation",
+   "roman": "inflation",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "stickiness",
+   "roman": "stickiness",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "unemployment",
+   "roman": "unemployment",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "wage",
+   "roman": "wage",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "currently",
+   "roman": "currently",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "now",
+   "roman": "now",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "bank",
+   "roman": "bank",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "deficit",
+   "roman": "deficit",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "fiscal",
+   "roman": "fiscal",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "tax",
+   "roman": "tax",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "apple",
+   "roman": "apple",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "economics",
+   "roman": "economics",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "urban",
+   "roman": "urban",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "open",
+   "roman": "open",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "consensus",
+   "roman": "consensus",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "slow",
+   "roman": "slow",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "policy",
+   "roman": "policy",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "mandapa",
+   "roman": "mandapa",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "scarp",
+   "roman": "scarp",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "AM",
+   "roman": "am",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "fruit",
+   "roman": "fruit",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "gratuitous",
+   "roman": "gratuitous",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "mammal",
+   "roman": "mammal",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "hardwareman",
+   "roman": "hardwareman",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "metadata",
+   "roman": "metadata",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "vapourware",
+   "roman": "vapourware",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "webmaster",
+   "roman": "webmaster",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "Aborigine",
+   "roman": "aborigine",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "AA",
+   "roman": "aa",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "husband",
+   "roman": "husband",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "religion",
+   "roman": "religion",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "derecho",
+   "roman": "derecho",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "government",
+   "roman": "government",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "big",
+   "roman": "big",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "wall",
+   "roman": "wall",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "OMC",
+   "roman": "omc",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "morning",
+   "roman": "morning",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "Mexican",
+   "roman": "mexican",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "send",
+   "roman": "send",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "market",
+   "roman": "market",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "food",
+   "roman": "food",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "meeting",
+   "roman": "meeting",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "global",
+   "roman": "global",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "globalisation",
+   "roman": "globalisation",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "aflare",
+   "roman": "aflare",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "aliveness",
+   "roman": "aliveness",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "world",
+   "roman": "world",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "appeaser",
+   "roman": "appeaser",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "take",
+   "roman": "take",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "quisling",
+   "roman": "quisling",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "infotopia",
+   "roman": "infotopia",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "Macaddict",
+   "roman": "macaddict",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "macrovirus",
+   "roman": "macrovirus",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "but",
+   "roman": "but",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "say",
+   "roman": "say",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "investment",
+   "roman": "investment",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "last",
+   "roman": "last",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "increase",
+   "roman": "increase",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "yesterday",
+   "roman": "yesterday",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "company",
+   "roman": "company",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "forecast",
+   "roman": "forecast",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "also",
+   "roman": "also",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "add",
+   "roman": "add",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "acacia",
+   "roman": "acacia",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "accommodation",
+   "roman": "accommodation",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "gleaming",
+   "roman": "gleaming",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "bollocks",
+   "roman": "bollocks",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "hiding",
+   "roman": "hiding",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "TDMA",
+   "roman": "tdma",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "network",
+   "roman": "network",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "frequency",
+   "roman": "frequency",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "mobile",
+   "roman": "mobile",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "CDMA",
+   "roman": "cdma",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "AMPS",
+   "roman": "amps",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "SMS",
+   "roman": "sms",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "wireless",
+   "roman": "wireless",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "work",
+   "roman": "work",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "first",
+   "roman": "first",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "GSM",
+   "roman": "gsm",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "digital",
+   "roman": "digital",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "SIM",
+   "roman": "sim",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "PSTN",
+   "roman": "pstn",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ISDN",
+   "roman": "isdn",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "radio",
+   "roman": "radio",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "IMEI",
+   "roman": "imei",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "IMSI",
+   "roman": "imsi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "nanosecond",
+   "roman": "nanosecond",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "Asian",
+   "roman": "asian",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "barcode",
+   "roman": "barcode",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "UPC",
+   "roman": "upc",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ci",
+   "roman": "ci",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "um",
+   "roman": "um",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "consent",
+   "roman": "consent",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "careful",
+   "roman": "careful",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ROI",
+   "roman": "roi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "incorporated",
+   "roman": "incorporated",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "BSS",
+   "roman": "bss",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "FDMA",
+   "roman": "fdma",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "time",
+   "roman": "time",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "RPE-LPC",
+   "roman": "rpe-lpc",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "FSK",
+   "roman": "fsk",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "shadowing",
+   "roman": "shadowing",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "PCS",
+   "roman": "pcs",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "deceptive",
+   "roman": "deceptive",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "CLL",
+   "roman": "cll",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "shrink",
+   "roman": "shrink",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "thou",
+   "roman": "thou",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "Angola",
+   "roman": "angola",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "Brazil",
+   "roman": "brazil",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "Canada",
+   "roman": "canada",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "Switzerland",
+   "roman": "switzerland",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "Cameroon",
+   "roman": "cameroon",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "China",
+   "roman": "china",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "Cyprus",
+   "roman": "cyprus",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "sect",
+   "roman": "sect",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "political",
+   "roman": "political",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "pseudonym",
+   "roman": "pseudonym",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "false",
+   "roman": "false",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "Ecuador",
+   "roman": "ecuador",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "blood",
+   "roman": "blood",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "AIDS",
+   "roman": "aids",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "disease",
+   "roman": "disease",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "epidemic",
+   "roman": "epidemic",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "comma",
+   "roman": "comma",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "colon",
+   "roman": "colon",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "early",
+   "roman": "early",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "welcome",
+   "roman": "welcome",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "new",
+   "roman": "new",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "gas",
+   "roman": "gas",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "Laos",
+   "roman": "laos",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "Liechtenstein",
+   "roman": "liechtenstein",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "Madagascar",
+   "roman": "madagascar",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "Mali",
+   "roman": "mali",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "Mozambique",
+   "roman": "mozambique",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "mars",
+   "roman": "mars",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "mi",
+   "roman": "mi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "translation",
+   "roman": "translation",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ami",
+   "roman": "ami",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "love",
+   "roman": "love",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "mardo",
+   "roman": "mardo",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "proprietary",
+   "roman": "proprietary",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "indice",
+   "roman": "indice",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "French",
+   "roman": "french",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "standard",
+   "roman": "standard",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "vi",
+   "roman": "vi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "feature",
+   "roman": "feature",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "Panama",
+   "roman": "panama",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "Portugal",
+   "roman": "portugal",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "Singapore",
+   "roman": "singapore",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "Chad",
+   "roman": "chad",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "turkey",
+   "roman": "turkey",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "Venezuela",
+   "roman": "venezuela",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "Vietnam",
+   "roman": "vietnam",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "skillful",
+   "roman": "skillful",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "skill",
+   "roman": "skill",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "mortar",
+   "roman": "mortar",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "current",
+   "roman": "current",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "industrial",
+   "roman": "industrial",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "financial",
+   "roman": "financial",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "pollution",
+   "roman": "pollution",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "automatic",
+   "roman": "automatic",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "pollutant",
+   "roman": "pollutant",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "pollute",
+   "roman": "pollute",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "software",
+   "roman": "software",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "computer",
+   "roman": "computer",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "Spanish",
+   "roman": "spanish",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "offset",
+   "roman": "offset",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "board",
+   "roman": "board",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "amigo",
+   "roman": "amigo",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "abettor",
+   "roman": "abettor",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "Portuguese",
+   "roman": "portuguese",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "abridgement",
+   "roman": "abridgement",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "precipitously",
+   "roman": "precipitously",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "absence",
+   "roman": "absence",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "absorbency",
+   "roman": "absorbency",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "absolute",
+   "roman": "absolute",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "absorption",
+   "roman": "absorption",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "absorbent",
+   "roman": "absorbent",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "abstention",
+   "roman": "abstention",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "abstergent",
+   "roman": "abstergent",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "abstinence",
+   "roman": "abstinence",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "abstract",
+   "roman": "abstract",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "absorb",
+   "roman": "absorb",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "abstraction",
+   "roman": "abstraction",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "abstractionism",
+   "roman": "abstractionism",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "absurd",
+   "roman": "absurd",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "abuse",
+   "roman": "abuse",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "abundance",
+   "roman": "abundance",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "abundant",
+   "roman": "abundant",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "abutment",
+   "roman": "abutment",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "abyss",
+   "roman": "abyss",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "abysm",
+   "roman": "abysm",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "academic",
+   "roman": "academic",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "academy",
+   "roman": "academy",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "acanthus",
+   "roman": "acanthus",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "accelerate",
+   "roman": "accelerate",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "acceleration",
+   "roman": "acceleration",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "accelerator",
+   "roman": "accelerator",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "accomplished",
+   "roman": "accomplished",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "accomplish",
+   "roman": "accomplish",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "accent",
+   "roman": "accent",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "accentuate",
+   "roman": "accentuate",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "access",
+   "roman": "access",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "acclaim",
+   "roman": "acclaim",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "accomplice",
+   "roman": "accomplice",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "accompany",
+   "roman": "accompany",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "acclimatize",
+   "roman": "acclimatize",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "acclimatization",
+   "roman": "acclimatization",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "accompaniment",
+   "roman": "accompaniment",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "accession",
+   "roman": "accession",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "accessory",
+   "roman": "accessory",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "eo",
+   "roman": "eo",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "affix",
+   "roman": "affix",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "bio",
+   "roman": "bio",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "Greek",
+   "roman": "greek",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "lapidation",
+   "roman": "lapidation",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "XXXX",
+   "roman": "xxxx",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "WYSIWYG",
+   "roman": "wysiwyg",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "UFO",
+   "roman": "ufo",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "smiley",
+   "roman": "smiley",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "accost",
+   "roman": "accost",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "accountability",
+   "roman": "accountability",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "accountable",
+   "roman": "accountable",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "accountancy",
+   "roman": "accountancy",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "accountant",
+   "roman": "accountant",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "accredit",
+   "roman": "accredit",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "accreditation",
+   "roman": "accreditation",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "accretion",
+   "roman": "accretion",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "accrue",
+   "roman": "accrue",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "accumulate",
+   "roman": "accumulate",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "accumulation",
+   "roman": "accumulation",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "accumulator",
+   "roman": "accumulator",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "accuracy",
+   "roman": "accuracy",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "accusation",
+   "roman": "accusation",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "accusative",
+   "roman": "accusative",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "accuse",
+   "roman": "accuse",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "accustom",
+   "roman": "accustom",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "Barbados",
+   "roman": "barbados",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "burp",
+   "roman": "burp",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "curvaceous",
+   "roman": "curvaceous",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "fuddy-duddy",
+   "roman": "fuddy-duddy",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ace",
+   "roman": "ace",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "acerbity",
+   "roman": "acerbity",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "acetate",
+   "roman": "acetate",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "acerbate",
+   "roman": "acerbate",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "acetylene",
+   "roman": "acetylene",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ache",
+   "roman": "ache",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "achieve",
+   "roman": "achieve",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "achromatism",
+   "roman": "achromatism",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "acidic",
+   "roman": "acidic",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "acidification",
+   "roman": "acidification",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "acidify",
+   "roman": "acidify",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "acidosis",
+   "roman": "acidosis",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "IPO",
+   "roman": "ipo",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "accomplishable",
+   "roman": "accomplishable",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "poison",
+   "roman": "poison",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "quotation",
+   "roman": "quotation",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "general",
+   "roman": "general",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "choir",
+   "roman": "choir",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "shuttle",
+   "roman": "shuttle",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "phoenix",
+   "roman": "phoenix",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "map",
+   "roman": "map",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "index",
+   "roman": "index",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "Afghan",
+   "roman": "afghan",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "Albanian",
+   "roman": "albanian",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "Algerian",
+   "roman": "algerian",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "inc",
+   "roman": "inc",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "storm",
+   "roman": "storm",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "Russia",
+   "roman": "russia",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "CDC",
+   "roman": "cdc",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "retrovirus",
+   "roman": "retrovirus",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "gp",
+   "roman": "gp",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "genome",
+   "roman": "genome",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "capsid",
+   "roman": "capsid",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "gag",
+   "roman": "gag",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "Indo-European",
+   "roman": "indo-european",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "money",
+   "roman": "money",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ask",
+   "roman": "ask",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "night",
+   "roman": "night",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "army",
+   "roman": "army",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "win",
+   "roman": "win",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "drink",
+   "roman": "drink",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "cow",
+   "roman": "cow",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "Jupiter",
+   "roman": "jupiter",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "brotus",
+   "roman": "brotus",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "stylized",
+   "roman": "stylized",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "reminiscent",
+   "roman": "reminiscent",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "koomkie",
+   "roman": "koomkie",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "spilikin",
+   "roman": "spilikin",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "Congo",
+   "roman": "congo",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "Myanmar",
+   "roman": "myanmar",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "baby",
+   "roman": "baby",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "yes",
+   "roman": "yes",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "Samoa",
+   "roman": "samoa",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "Bermuda",
+   "roman": "bermuda",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "translationary",
+   "roman": "translationary",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "queachy",
+   "roman": "queachy",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "skirmish",
+   "roman": "skirmish",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "scrimmage",
+   "roman": "scrimmage",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "stand",
+   "roman": "stand",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "emoticon",
+   "roman": "emoticon",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "bunk",
+   "roman": "bunk",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "it",
+   "roman": "it",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "pronunciation",
+   "roman": "pronunciation",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "derivative",
+   "roman": "derivative",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "yeti",
+   "roman": "yeti",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "Bigfoot",
+   "roman": "bigfoot",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "sasquatch",
+   "roman": "sasquatch",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "yowie",
+   "roman": "yowie",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "touring",
+   "roman": "touring",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "radar",
+   "roman": "radar",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "Icelandic",
+   "roman": "icelandic",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "Yiddish",
+   "roman": "yiddish",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "DDT",
+   "roman": "ddt",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "BOF",
+   "roman": "bof",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "EOF",
+   "roman": "eof",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ID",
+   "roman": "id",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "IOC",
+   "roman": "ioc",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "QED",
+   "roman": "qed",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "HIV",
+   "roman": "hiv",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "neologisms",
+   "roman": "neologisms",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "debt-laden",
+   "roman": "debt-laden",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "president",
+   "roman": "president",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "presidente",
+   "roman": "presidente",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "security",
+   "roman": "security",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "fuck",
+   "roman": "fuck",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "thin",
+   "roman": "thin",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ground",
+   "roman": "ground",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "DNA",
+   "roman": "dna",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "close",
+   "roman": "close",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "Kropotkinist",
+   "roman": "kropotkinist",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "picosecond",
+   "roman": "picosecond",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "know",
+   "roman": "know",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "Indian",
+   "roman": "indian",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "o'clock",
+   "roman": "o'clock",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "gismu",
+   "roman": "gismu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "mither",
+   "roman": "mither",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "create",
+   "roman": "create",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "Aaronical",
+   "roman": "aaronical",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "abscissin",
+   "roman": "abscissin",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "maskin",
+   "roman": "maskin",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "insusurration",
+   "roman": "insusurration",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "outdoors",
+   "roman": "outdoors",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "phillumenist",
+   "roman": "phillumenist",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "efficacy",
+   "roman": "efficacy",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "toddick",
+   "roman": "toddick",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "baglo",
+   "roman": "baglo",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "baggala",
+   "roman": "baggala",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "dilettante",
+   "roman": "dilettante",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "kill",
+   "roman": "kill",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "buy",
+   "roman": "buy",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "drug",
+   "roman": "drug",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "after",
+   "roman": "after",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "here",
+   "roman": "here",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "next",
+   "roman": "next",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ao",
+   "roman": "ao",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "defer",
+   "roman": "defer",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "plant",
+   "roman": "plant",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "absinthe",
+   "roman": "absinthe",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "Finnish",
+   "roman": "finnish",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "stylus",
+   "roman": "stylus",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "Catalan",
+   "roman": "catalan",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "dar",
+   "roman": "dar",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "give",
+   "roman": "give",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "donner",
+   "roman": "donner",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "dare",
+   "roman": "dare",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "banana",
+   "roman": "banana",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "paralipsis",
+   "roman": "paralipsis",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "paraskavedekatriaphobia",
+   "roman": "paraskavedekatriaphobia",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "tiger",
+   "roman": "tiger",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "protester",
+   "roman": "protester",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "eleven",
+   "roman": "eleven",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "twelve",
+   "roman": "twelve",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "tigre",
+   "roman": "tigre",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "bomb",
+   "roman": "bomb",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "henna",
+   "roman": "henna",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "Brazilian",
+   "roman": "brazilian",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "fy",
+   "roman": "fy",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "Jacobian",
+   "roman": "jacobian",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "BID",
+   "roman": "bid",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "kindling",
+   "roman": "kindling",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "pulpit",
+   "roman": "pulpit",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "church",
+   "roman": "church",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "small",
+   "roman": "small",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "smalls",
+   "roman": "smalls",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "smallgoods",
+   "roman": "smallgoods",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "minuscule",
+   "roman": "minuscule",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "nuisance",
+   "roman": "nuisance",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "supersede",
+   "roman": "supersede",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "mental",
+   "roman": "mental",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "tomato",
+   "roman": "tomato",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "cherry",
+   "roman": "cherry",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "Japanese",
+   "roman": "japanese",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "Slovene",
+   "roman": "slovene",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "rupophobia",
+   "roman": "rupophobia",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "bench",
+   "roman": "bench",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "academician",
+   "roman": "academician",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "beige",
+   "roman": "beige",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "black",
+   "roman": "black",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "blue",
+   "roman": "blue",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "gold",
+   "roman": "gold",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "green",
+   "roman": "green",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "grey",
+   "roman": "grey",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "magenta",
+   "roman": "magenta",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "mauve",
+   "roman": "mauve",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "pink",
+   "roman": "pink",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "purple",
+   "roman": "purple",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "red",
+   "roman": "red",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "silver",
+   "roman": "silver",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "violet",
+   "roman": "violet",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "white",
+   "roman": "white",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "yellow",
+   "roman": "yellow",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "grapefruit",
+   "roman": "grapefruit",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "citrus",
+   "roman": "citrus",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "fourth",
+   "roman": "fourth",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "third",
+   "roman": "third",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "fifth",
+   "roman": "fifth",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ontology",
+   "roman": "ontology",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "metaphysics",
+   "roman": "metaphysics",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "SARS",
+   "roman": "sars",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "Chinese",
+   "roman": "chinese",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "trumpet",
+   "roman": "trumpet",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "tuba",
+   "roman": "tuba",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "cowbell",
+   "roman": "cowbell",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "clapper",
+   "roman": "clapper",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "cane",
+   "roman": "cane",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "tempo",
+   "roman": "tempo",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "sixth",
+   "roman": "sixth",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "seventh",
+   "roman": "seventh",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "secondo",
+   "roman": "secondo",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "eighth",
+   "roman": "eighth",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ninth",
+   "roman": "ninth",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "tenth",
+   "roman": "tenth",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "duel",
+   "roman": "duel",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "Italian",
+   "roman": "italian",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "musical",
+   "roman": "musical",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "soccer",
+   "roman": "soccer",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "football",
+   "roman": "football",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "zipper",
+   "roman": "zipper",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "yourself",
+   "roman": "yourself",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "yours",
+   "roman": "yours",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "your",
+   "roman": "your",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "younger",
+   "roman": "younger",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "young",
+   "roman": "young",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "you",
+   "roman": "you",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "yet",
+   "roman": "yet",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "wrung",
+   "roman": "wrung",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "copacetic",
+   "roman": "copacetic",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "wrought",
+   "roman": "wrought",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "wrote",
+   "roman": "wrote",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "wrong",
+   "roman": "wrong",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "heinous",
+   "roman": "heinous",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "written",
+   "roman": "written",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "writer",
+   "roman": "writer",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "write",
+   "roman": "write",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "wring",
+   "roman": "wring",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "weave",
+   "roman": "weave",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "wove",
+   "roman": "wove",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "wound",
+   "roman": "wound",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "would",
+   "roman": "would",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "worthwhile",
+   "roman": "worthwhile",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "worst",
+   "roman": "worst",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "edible",
+   "roman": "edible",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "throne",
+   "roman": "throne",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "woman",
+   "roman": "woman",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "women",
+   "roman": "women",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "laugh",
+   "roman": "laugh",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "twig",
+   "roman": "twig",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "kindle",
+   "roman": "kindle",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "king",
+   "roman": "king",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "queen",
+   "roman": "queen",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "sausage",
+   "roman": "sausage",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "Korean",
+   "roman": "korean",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "dollar",
+   "roman": "dollar",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "colloquial",
+   "roman": "colloquial",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "Hawaiian",
+   "roman": "hawaiian",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "cast",
+   "roman": "cast",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "see",
+   "roman": "see",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "midnight",
+   "roman": "midnight",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "mouse",
+   "roman": "mouse",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "router",
+   "roman": "router",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "noon",
+   "roman": "noon",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "keyboard",
+   "roman": "keyboard",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "dual",
+   "roman": "dual",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "age",
+   "roman": "age",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "weekend",
+   "roman": "weekend",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "weekday",
+   "roman": "weekday",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "hourglass",
+   "roman": "hourglass",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "been",
+   "roman": "been",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "Saxon",
+   "roman": "saxon",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "penny",
+   "roman": "penny",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "nickel",
+   "roman": "nickel",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "counterfeit",
+   "roman": "counterfeit",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "morph",
+   "roman": "morph",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "aloha",
+   "roman": "aloha",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "symptom",
+   "roman": "symptom",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "Zuni",
+   "roman": "zuni",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "pip",
+   "roman": "pip",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "pit",
+   "roman": "pit",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "nature",
+   "roman": "nature",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "krill",
+   "roman": "krill",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "plankton",
+   "roman": "plankton",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "person",
+   "roman": "person",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "Welsh",
+   "roman": "welsh",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "imperfect",
+   "roman": "imperfect",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "Hebrew",
+   "roman": "hebrew",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "Turkish",
+   "roman": "turkish",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "Frisian",
+   "roman": "frisian",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "Danish",
+   "roman": "danish",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "Russian",
+   "roman": "russian",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "Swedish",
+   "roman": "swedish",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "of",
+   "roman": "of",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "Slovak",
+   "roman": "slovak",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "or",
+   "roman": "or",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "Hungarian",
+   "roman": "hungarian",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "Flemish",
+   "roman": "flemish",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "chook",
+   "roman": "chook",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "centillion",
+   "roman": "centillion",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "thirteen",
+   "roman": "thirteen",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "fourteen",
+   "roman": "fourteen",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "million",
+   "roman": "million",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "Czech",
+   "roman": "czech",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "cube",
+   "roman": "cube",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "hexahedron",
+   "roman": "hexahedron",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "parallel",
+   "roman": "parallel",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "eleventh",
+   "roman": "eleventh",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "twelfth",
+   "roman": "twelfth",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "thirteenth",
+   "roman": "thirteenth",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "fourteenth",
+   "roman": "fourteenth",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "fifteenth",
+   "roman": "fifteenth",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "perpendicular",
+   "roman": "perpendicular",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "triangle",
+   "roman": "triangle",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "polygonal",
+   "roman": "polygonal",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "polygon",
+   "roman": "polygon",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "rational",
+   "roman": "rational",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "square",
+   "roman": "square",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "trapezoid",
+   "roman": "trapezoid",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "quine",
+   "roman": "quine",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "qubit",
+   "roman": "qubit",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "hemisphere",
+   "roman": "hemisphere",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "quaff",
+   "roman": "quaff",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "irrational",
+   "roman": "irrational",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "fifteen",
+   "roman": "fifteen",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "sixteen",
+   "roman": "sixteen",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "nineteen",
+   "roman": "nineteen",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "twenty",
+   "roman": "twenty",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "thirty",
+   "roman": "thirty",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "forty",
+   "roman": "forty",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "fifty",
+   "roman": "fifty",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "pi",
+   "roman": "pi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "sixty",
+   "roman": "sixty",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "seventy",
+   "roman": "seventy",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "eighty",
+   "roman": "eighty",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ninety",
+   "roman": "ninety",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "hundred",
+   "roman": "hundred",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "thousand",
+   "roman": "thousand",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "stye",
+   "roman": "stye",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "symbol",
+   "roman": "symbol",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "jack",
+   "roman": "jack",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "X",
+   "roman": "x",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "invest",
+   "roman": "invest",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "cloath",
+   "roman": "cloath",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "thee",
+   "roman": "thee",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "shew",
+   "roman": "shew",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "design",
+   "roman": "design",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "sol",
+   "roman": "sol",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "humor",
+   "roman": "humor",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "perspicuity",
+   "roman": "perspicuity",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "hydraulic",
+   "roman": "hydraulic",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "expence",
+   "roman": "expence",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "zeal",
+   "roman": "zeal",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "league",
+   "roman": "league",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "compass",
+   "roman": "compass",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "tetrahedron",
+   "roman": "tetrahedron",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "eighteen",
+   "roman": "eighteen",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ICQ",
+   "roman": "icq",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "deuce",
+   "roman": "deuce",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "tennis",
+   "roman": "tennis",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "chess",
+   "roman": "chess",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "knight",
+   "roman": "knight",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "skew",
+   "roman": "skew",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "currency",
+   "roman": "currency",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "existence",
+   "roman": "existence",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "polyglot",
+   "roman": "polyglot",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  }
+ ]
 }
