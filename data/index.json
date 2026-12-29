@@ -3,11 +3,11 @@
  "tool": "https://rock-ttml.github.io/ttml-editor/",
  "stats": {
   "word_langs": 86,
-  "word_entries": 126793,
-  "word_entries_dedup": 126261,
+  "word_entries": 126873,
+  "word_entries_dedup": 126341,
   "char_langs": 86,
-  "char_entries": 79958,
-  "char_entries_dedup": 60078,
+  "char_entries": 80026,
+  "char_entries_dedup": 60146,
   "wuu_display": {
    "word": 3077,
    "word_multi": 87,
@@ -16,9 +16,9 @@
    "char": 9668,
    "char_raw_sum": 29548
   },
-  "gloss_entries": 117351,
+  "gloss_entries": 117400,
   "expression_entries": 1544,
-  "contrib_files": 0,
+  "contrib_files": 1,
   "expected_langs": 46,
   "covered_langs": 46,
   "missing_langs": [],
@@ -412,10 +412,10 @@
   {
    "lang": "nan",
    "name": "闽南语",
-   "count": 1627,
+   "count": 1707,
    "file": "data/nan.json",
-   "sha256": "b6f77cdd0fed92d2",
-   "bytes": 170345
+   "sha256": "54591dfb019ab890",
+   "bytes": 181263
   },
   {
    "lang": "nl",
@@ -1102,10 +1102,10 @@
   {
    "lang": "nan",
    "name": "闽南语",
-   "count": 140,
+   "count": 208,
    "file": "data/char/nan.json",
-   "sha256": "05ac36503c48978a",
-   "bytes": 8039
+   "sha256": "11d78c6a923df56c",
+   "bytes": 11951
   },
   {
    "lang": "nl",

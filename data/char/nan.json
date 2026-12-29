@@ -1,7 +1,7 @@
 {
  "lang": "nan",
  "name": "闽南语",
- "count": 140,
+ "count": 208,
  "source": "词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）",
  "entries": [
   {
@@ -842,6 +842,414 @@
    "text": "û",
    "roman": [
     "u"
+   ]
+  },
+  {
+   "text": "一",
+   "roman": [
+    "chi̍t"
+   ]
+  },
+  {
+   "text": "七",
+   "roman": [
+    "tshit"
+   ]
+  },
+  {
+   "text": "了",
+   "roman": [
+    "liáu"
+   ]
+  },
+  {
+   "text": "亲",
+   "roman": [
+    "tshin"
+   ]
+  },
+  {
+   "text": "仔",
+   "roman": [
+    "á"
+   ]
+  },
+  {
+   "text": "会",
+   "roman": [
+    "ē"
+   ]
+  },
+  {
+   "text": "偷",
+   "roman": [
+    "thau"
+   ]
+  },
+  {
+   "text": "像",
+   "roman": [
+    "tshiūnn"
+   ]
+  },
+  {
+   "text": "兑",
+   "roman": [
+    "tuè"
+   ]
+  },
+  {
+   "text": "其",
+   "roman": [
+    "kî"
+   ]
+  },
+  {
+   "text": "内",
+   "roman": [
+    "pak-lāi"
+   ]
+  },
+  {
+   "text": "到",
+   "roman": [
+    "kàu-té"
+   ]
+  },
+  {
+   "text": "卡",
+   "roman": [
+    "khah"
+   ]
+  },
+  {
+   "text": "压",
+   "roman": [
+    "at"
+   ]
+  },
+  {
+   "text": "厝",
+   "roman": [
+    "tsù"
+   ]
+  },
+  {
+   "text": "叭",
+   "roman": [
+    "pah"
+   ]
+  },
+  {
+   "text": "可",
+   "roman": [
+    "khó"
+   ]
+  },
+  {
+   "text": "吃",
+   "roman": [
+    "tsia̍h"
+   ]
+  },
+  {
+   "text": "吓",
+   "roman": [
+    "heh"
+   ]
+  },
+  {
+   "text": "咱",
+   "roman": [
+    "lán"
+   ]
+  },
+  {
+   "text": "啥",
+   "roman": [
+    "siánn-mih"
+   ]
+  },
+  {
+   "text": "喜",
+   "roman": [
+    "hí"
+   ]
+  },
+  {
+   "text": "在",
+   "roman": [
+    "tsāi"
+   ]
+  },
+  {
+   "text": "块",
+   "roman": [
+    "tī"
+   ]
+  },
+  {
+   "text": "多",
+   "roman": [
+    "tse"
+   ]
+  },
+  {
+   "text": "够",
+   "roman": [
+    "kàu"
+   ]
+  },
+  {
+   "text": "嫌",
+   "roman": [
+    "hiâm"
+   ]
+  },
+  {
+   "text": "定",
+   "roman": [
+    "tīng"
+   ]
+  },
+  {
+   "text": "宝",
+   "roman": [
+    "hoat-pó"
+   ]
+  },
+  {
+   "text": "实",
+   "roman": [
+    "si̍t"
+   ]
+  },
+  {
+   "text": "尚",
+   "roman": [
+    "siōng"
+   ]
+  },
+  {
+   "text": "就",
+   "roman": [
+    "tiō"
+   ]
+  },
+  {
+   "text": "工",
+   "roman": [
+    "kang"
+   ]
+  },
+  {
+   "text": "底",
+   "roman": [
+    "kàu-té"
+   ]
+  },
+  {
+   "text": "归",
+   "roman": [
+    "kui"
+   ]
+  },
+  {
+   "text": "恼",
+   "roman": [
+    "ló"
+   ]
+  },
+  {
+   "text": "惊",
+   "roman": [
+    "kiann"
+   ]
+  },
+  {
+   "text": "扫",
+   "roman": [
+    "sò"
+   ]
+  },
+  {
+   "text": "拢",
+   "roman": [
+    "lóng"
+   ]
+  },
+  {
+   "text": "拼",
+   "roman": [
+    "piànn"
+   ]
+  },
+  {
+   "text": "撇",
+   "roman": [
+    "phiat"
+   ]
+  },
+  {
+   "text": "无",
+   "roman": [
+    "bô"
+   ]
+  },
+  {
+   "text": "时",
+   "roman": [
+    "sî"
+   ]
+  },
+  {
+   "text": "某",
+   "roman": [
+    "bóo"
+   ]
+  },
+  {
+   "text": "欢",
+   "roman": [
+    "hoan"
+   ]
+  },
+  {
+   "text": "步",
+   "roman": [
+    "pōo"
+   ]
+  },
+  {
+   "text": "法",
+   "roman": [
+    "hoat-pó"
+   ]
+  },
+  {
+   "text": "清",
+   "roman": [
+    "tshing"
+   ]
+  },
+  {
+   "text": "烦",
+   "roman": [
+    "hân"
+   ]
+  },
+  {
+   "text": "煮",
+   "roman": [
+    "tsí"
+   ]
+  },
+  {
+   "text": "甘",
+   "roman": [
+    "kam"
+   ]
+  },
+  {
+   "text": "甲",
+   "roman": [
+    "kah"
+   ]
+  },
+  {
+   "text": "腹",
+   "roman": [
+    "pak-lāi"
+   ]
+  },
+  {
+   "text": "自",
+   "roman": [
+    "chū"
+   ]
+  },
+  {
+   "text": "若",
+   "roman": [
+    "nā"
+   ]
+  },
+  {
+   "text": "菜",
+   "roman": [
+    "tshài"
+   ]
+  },
+  {
+   "text": "血",
+   "roman": [
+    "huih"
+   ]
+  },
+  {
+   "text": "要",
+   "roman": [
+    "ài"
+   ]
+  },
+  {
+   "text": "解",
+   "roman": [
+    "kái"
+   ]
+  },
+  {
+   "text": "讲",
+   "roman": [
+    "kóng"
+   ]
+  },
+  {
+   "text": "车",
+   "roman": [
+    "tshia"
+   ]
+  },
+  {
+   "text": "轻",
+   "roman": [
+    "khing"
+   ]
+  },
+  {
+   "text": "逃",
+   "roman": [
+    "thâu"
+   ]
+  },
+  {
+   "text": "问",
+   "roman": [
+    "bān"
+   ]
+  },
+  {
+   "text": "需",
+   "roman": [
+    "su"
+   ]
+  },
+  {
+   "text": "驶",
+   "roman": [
+    "sái"
+   ]
+  },
+  {
+   "text": "高",
+   "roman": [
+    "ko"
+   ]
+  },
+  {
+   "text": "麦",
+   "roman": [
+    "mài"
    ]
   }
  ]

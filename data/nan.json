@@ -1,7 +1,7 @@
 {
  "lang": "nan",
  "name": "闽南语",
- "count": 1627,
+ "count": 1707,
  "entries": [
   {
    "text": "一生",
@@ -8613,6 +8613,513 @@
    "text": "lâu-súi",
    "roman": "lau-sui",
    "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "一",
+   "roman": "chi̍t",
+   "source": "contrib:zjbenjamin",
+   "gloss": "一个",
+   "gloss_en": "one"
+  },
+  {
+   "text": "七",
+   "roman": "tshit",
+   "source": "contrib:zjbenjamin",
+   "gloss": "七个",
+   "gloss_en": "seven"
+  },
+  {
+   "text": "了",
+   "roman": "liáu",
+   "source": "contrib:zjbenjamin",
+   "gloss": "(完成的行动标志)",
+   "gloss_en": "(completed action marker)"
+  },
+  {
+   "text": "亲",
+   "roman": "tshin",
+   "source": "contrib:zjbenjamin",
+   "gloss": "亲子",
+   "gloss_en": "parent"
+  },
+  {
+   "text": "人生海海甘需要拢了解",
+   "roman": "lâng senn hái hái kam su ài lóng liáu kái",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "人生短短好亲像块七逃",
+   "roman": "jin senn té té hó tshin tshiūnn tī tshit thâu",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "仔",
+   "roman": "á",
+   "source": "contrib:zjbenjamin",
+   "gloss": "used in 仔肩"
+  },
+  {
+   "text": "会",
+   "roman": "ē",
+   "source": "contrib:zjbenjamin",
+   "gloss": "能；能有技能；能知道如何",
+   "gloss_en": "can; to have the skill; to know how to"
+  },
+  {
+   "text": "偷",
+   "roman": "thau",
+   "source": "contrib:zjbenjamin",
+   "gloss": "偷窃",
+   "gloss_en": "to steal"
+  },
+  {
+   "text": "像",
+   "roman": "tshiūnn",
+   "source": "contrib:zjbenjamin",
+   "gloss": "像一个",
+   "gloss_en": "to resemble"
+  },
+  {
+   "text": "兑",
+   "roman": "tuè",
+   "source": "contrib:zjbenjamin",
+   "gloss": "姓名杜伊",
+   "gloss_en": "surname Dui"
+  },
+  {
+   "text": "其",
+   "roman": "kî",
+   "source": "contrib:zjbenjamin",
+   "gloss": "自己的",
+   "gloss_en": "his"
+  },
+  {
+   "text": "其实无撇步欢喜就好",
+   "roman": "kî si̍t bô phiat pōo hoan hí tiō hó",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "内",
+   "roman": "pak-lāi",
+   "source": "contrib:zjbenjamin",
+   "gloss": "在内",
+   "gloss_en": "inside"
+  },
+  {
+   "text": "到",
+   "roman": "kàu-té",
+   "source": "contrib:zjbenjamin",
+   "gloss_en": "to reach; to arrive"
+  },
+  {
+   "text": "卡",
+   "roman": "khah",
+   "source": "contrib:zjbenjamin",
+   "gloss": "停止",
+   "gloss_en": "to stop"
+  },
+  {
+   "text": "压",
+   "roman": "at",
+   "source": "contrib:zjbenjamin",
+   "gloss": "按下",
+   "gloss_en": "to press"
+  },
+  {
+   "text": "厝",
+   "roman": "tsù",
+   "source": "contrib:zjbenjamin",
+   "gloss": "家/房子"
+  },
+  {
+   "text": "叭",
+   "roman": "pah",
+   "source": "contrib:zjbenjamin",
+   "gloss": "表示声音或的噪音 (枪击等)",
+   "gloss_en": "denote a sound or sharp noise (gunfire etc)"
+  },
+  {
+   "text": "可",
+   "roman": "khó",
+   "source": "contrib:zjbenjamin",
+   "gloss": "(前) 可以；可能；能；-能",
+   "gloss_en": "(prefix) can; may; able to; -able"
+  },
+  {
+   "text": "吃",
+   "roman": "tsia̍h",
+   "source": "contrib:zjbenjamin",
+   "gloss": "吃，消费",
+   "gloss_en": "to eat; to consume"
+  },
+  {
+   "text": "吃甲尚好惊血压高水某会兑人走",
+   "roman": "tsia̍h kah siōng hó kiann huih at ko tsuí bóo ē tuè lâng tsáu",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "吓",
+   "roman": "heh",
+   "source": "contrib:zjbenjamin",
+   "gloss_en": "to scare"
+  },
+  {
+   "text": "咱",
+   "roman": "lán",
+   "source": "contrib:zjbenjamin",
+   "gloss": "咱们"
+  },
+  {
+   "text": "啥",
+   "roman": "siánn-mih",
+   "source": "contrib:zjbenjamin",
+   "gloss": "什么"
+  },
+  {
+   "text": "喜",
+   "roman": "hí",
+   "source": "contrib:zjbenjamin",
+   "gloss_en": "to be fond of"
+  },
+  {
+   "text": "在",
+   "roman": "tsāi",
+   "source": "contrib:zjbenjamin",
+   "gloss_en": "to exist; to be alive"
+  },
+  {
+   "text": "块",
+   "roman": "tī",
+   "source": "contrib:zjbenjamin",
+   "gloss": "子，碎片",
+   "gloss_en": "lump; chunk; piece"
+  },
+  {
+   "text": "多",
+   "roman": "tse",
+   "source": "contrib:zjbenjamin",
+   "gloss": "许多；很多；更多",
+   "gloss_en": "many; much; more; a lot of"
+  },
+  {
+   "text": "够",
+   "roman": "kàu",
+   "source": "contrib:zjbenjamin",
+   "gloss_en": "enough (sufficient)"
+  },
+  {
+   "text": "嫌",
+   "roman": "hiâm",
+   "source": "contrib:zjbenjamin",
+   "gloss": "讨厌",
+   "gloss_en": "to dislike"
+  },
+  {
+   "text": "嫌菜煮了无好吃嫌某尚歹看",
+   "roman": "hiâm tshài tsí liáu bô hó tsia̍h hiâm bóo siōng pháinn khuànn",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "定",
+   "roman": "tīng",
+   "source": "contrib:zjbenjamin",
+   "gloss_en": "to fix; to set; to make definite"
+  },
+  {
+   "text": "宝",
+   "roman": "hoat-pó",
+   "source": "contrib:zjbenjamin",
+   "gloss": "珠宝",
+   "gloss_en": "jewel"
+  },
+  {
+   "text": "实",
+   "roman": "si̍t",
+   "source": "contrib:zjbenjamin",
+   "gloss": "实实",
+   "gloss_en": "real"
+  },
+  {
+   "text": "尚",
+   "roman": "siōng",
+   "source": "contrib:zjbenjamin",
+   "gloss": "姓名: 香格",
+   "gloss_en": "surname Shang"
+  },
+  {
+   "text": "就",
+   "roman": "tiō",
+   "source": "contrib:zjbenjamin",
+   "gloss_en": "(after a suppositional clause) in that case; then"
+  },
+  {
+   "text": "工",
+   "roman": "kang",
+   "source": "contrib:zjbenjamin",
+   "gloss": "工作",
+   "gloss_en": "work"
+  },
+  {
+   "text": "底",
+   "roman": "kàu-té",
+   "source": "contrib:zjbenjamin",
+   "gloss": "(equivalent to 的 as possessive particle)"
+  },
+  {
+   "text": "归",
+   "roman": "kui",
+   "source": "contrib:zjbenjamin",
+   "gloss": "姓名Gui",
+   "gloss_en": "surname Gui"
+  },
+  {
+   "text": "归工嫌车无够叭嫌厝无够大",
+   "roman": "kui kang hiâm tshia bô kàu pah hiâm tsù bô kàu tuā",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "恼",
+   "roman": "ló",
+   "source": "contrib:zjbenjamin",
+   "gloss": "为了生气",
+   "gloss_en": "to get angry"
+  },
+  {
+   "text": "惊",
+   "roman": "kiann",
+   "source": "contrib:zjbenjamin",
+   "gloss": "怕"
+  },
+  {
+   "text": "扫",
+   "roman": "sò",
+   "source": "contrib:zjbenjamin",
+   "gloss_en": "to sweep (with a brush or broom)"
+  },
+  {
+   "text": "拢",
+   "roman": "lóng",
+   "source": "contrib:zjbenjamin",
+   "gloss": "收集",
+   "gloss_en": "to gather together; to collect"
+  },
+  {
+   "text": "拼",
+   "roman": "piànn",
+   "source": "contrib:zjbenjamin",
+   "gloss_en": "to piece together; to put together"
+  },
+  {
+   "text": "撇",
+   "roman": "phiat",
+   "source": "contrib:zjbenjamin",
+   "gloss_en": "to cast away"
+  },
+  {
+   "text": "无",
+   "roman": "bô",
+   "source": "contrib:zjbenjamin",
+   "gloss": "没有"
+  },
+  {
+   "text": "时",
+   "roman": "sî",
+   "source": "contrib:zjbenjamin",
+   "gloss": "姓名 希",
+   "gloss_en": "surname Shi"
+  },
+  {
+   "text": "有人讲好一定有人讲歹",
+   "roman": "ū lâng kóng hó chi̍t tīng ū lâng kóng pháinn",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "有时仔清醒有时青菜",
+   "roman": "ū sî á tshing tshénn ū sî tshenn tshài",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "有时仔烦恼有时轻可",
+   "roman": "ū sî á hân ló ū sî khing khó",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "某",
+   "roman": "bóo",
+   "source": "contrib:zjbenjamin",
+   "gloss": "一些",
+   "gloss_en": "some"
+  },
+  {
+   "text": "欢",
+   "roman": "hoan",
+   "source": "contrib:zjbenjamin",
+   "gloss": "欢乐",
+   "gloss_en": "joyous"
+  },
+  {
+   "text": "步",
+   "roman": "pōo",
+   "source": "contrib:zjbenjamin",
+   "gloss": "姓氏: 布",
+   "gloss_en": "surname Bu"
+  },
+  {
+   "text": "法",
+   "roman": "hoat-pó",
+   "source": "contrib:zjbenjamin",
+   "gloss_en": "France"
+  },
+  {
+   "text": "清",
+   "roman": "tshing",
+   "source": "contrib:zjbenjamin",
+   "gloss_en": "Qing (Wade-Giles: Ch'ing) dynasty of China (1644–1911)"
+  },
+  {
+   "text": "烦",
+   "roman": "hân",
+   "source": "contrib:zjbenjamin",
+   "gloss": "感到烦",
+   "gloss_en": "to feel vexed"
+  },
+  {
+   "text": "煮",
+   "roman": "tsí",
+   "source": "contrib:zjbenjamin",
+   "gloss": "要煮饭",
+   "gloss_en": "to cook"
+  },
+  {
+   "text": "甘",
+   "roman": "kam",
+   "source": "contrib:zjbenjamin",
+   "gloss_en": "surname Gan"
+  },
+  {
+   "text": "甲",
+   "roman": "kah",
+   "source": "contrib:zjbenjamin",
+   "gloss": "first of the ten Heavenly Stems 十天干"
+  },
+  {
+   "text": "腹",
+   "roman": "pak-lāi",
+   "source": "contrib:zjbenjamin",
+   "gloss": "腹部",
+   "gloss_en": "abdomen"
+  },
+  {
+   "text": "自",
+   "roman": "chū",
+   "source": "contrib:zjbenjamin",
+   "gloss": "(结合形式) 自己；自己",
+   "gloss_en": "(bound form) self; oneself"
+  },
+  {
+   "text": "若",
+   "roman": "nā",
+   "source": "contrib:zjbenjamin",
+   "gloss": "used in 般若"
+  },
+  {
+   "text": "若麦想吓多咱生活卡自在",
+   "roman": "nā mài siūnn heh tse lán senn ua̍h khah chū tsāi",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "菜",
+   "roman": "tshài",
+   "source": "contrib:zjbenjamin",
+   "gloss_en": "vegetable; greens"
+  },
+  {
+   "text": "血",
+   "roman": "huih",
+   "source": "contrib:zjbenjamin",
+   "gloss": "血",
+   "gloss_en": "blood"
+  },
+  {
+   "text": "要",
+   "roman": "ài",
+   "source": "contrib:zjbenjamin",
+   "gloss": "要求；强制",
+   "gloss_en": "(bound form) to demand; to coerce"
+  },
+  {
+   "text": "解",
+   "roman": "kái",
+   "source": "contrib:zjbenjamin",
+   "gloss": "姓氏: 谢",
+   "gloss_en": "surname Xie"
+  },
+  {
+   "text": "讲",
+   "roman": "kóng",
+   "source": "contrib:zjbenjamin",
+   "gloss": "说"
+  },
+  {
+   "text": "车",
+   "roman": "tshia",
+   "source": "contrib:zjbenjamin",
+   "gloss_en": "surname Che"
+  },
+  {
+   "text": "轻",
+   "roman": "khing",
+   "source": "contrib:zjbenjamin",
+   "gloss": "灯光",
+   "gloss_en": "light"
+  },
+  {
+   "text": "逃",
+   "roman": "thâu",
+   "source": "contrib:zjbenjamin",
+   "gloss": "逃离",
+   "gloss_en": "to escape"
+  },
+  {
+   "text": "问",
+   "roman": "bān",
+   "source": "contrib:zjbenjamin",
+   "gloss_en": "to ask; to inquire"
+  },
+  {
+   "text": "问我到底腹内有啥法宝",
+   "roman": "bān guá kàu-té kàu-té pak-lāi pak-lāi ū siánn-mih hoat-pó hoat-pó",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "需",
+   "roman": "su",
+   "source": "contrib:zjbenjamin",
+   "gloss_en": "to require"
+  },
+  {
+   "text": "驶",
+   "roman": "sái",
+   "source": "contrib:zjbenjamin",
+   "gloss_en": "(of a vehicle, horse etc) to go fast; to speed"
+  },
+  {
+   "text": "驶到好车惊人偷大厝歹拼扫",
+   "roman": "sái kàu-té hó tshia kiann lâng thau tuā tsù pháinn piànn sò",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "高",
+   "roman": "ko",
+   "source": "contrib:zjbenjamin",
+   "gloss_en": "surname Gao"
+  },
+  {
+   "text": "麦",
+   "roman": "mài",
+   "source": "contrib:zjbenjamin",
+   "gloss": "姓名 梅",
+   "gloss_en": "surname Mai"
   }
  ]
 }
