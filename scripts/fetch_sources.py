@@ -10,9 +10,9 @@ from pathlib import Path
 ROOT=Path(__file__).resolve().parent.parent
 UA="ttml-lexicon-bot/1.0 (+https://github.com/rock-ttml/ttml-lexicon)"
 # lang -> (kaikki 语言名, 中文名)
-LANGS={"zh":("Chinese","普通话"),"uk":("Ukrainian","乌克兰语"),"ar":("Arabic","阿拉伯语"),
+LANGS={"en":("English","英语"),"hmn":("White Hmong","苗语"),"zh":("Chinese","普通话"),"uk":("Ukrainian","乌克兰语"),"ar":("Arabic","阿拉伯语"),
 "he":("Hebrew","希伯来语"),"hi":("Hindi","印地语"),"fa":("Persian","波斯语"),
-"mr":("Marathi","马拉地语"),"bg":("Bulgarian","保加利亚语"),"sr":("Serbian","塞尔维亚语"),
+"mr":("Marathi","马拉地语"),"bg":("Bulgarian","保加利亚语"),"sr":("Serbo-Croatian","塞尔维亚语"),
 "mk":("Macedonian","马其顿语"),"be":("Belarusian","白俄罗斯语"),"id":("Indonesian","印尼语"),
 "ms":("Malay","马来语"),"tl":("Tagalog","他加禄语"),"fr":("French","法语"),"de":("German","德语"),
 "es":("Spanish","西班牙语"),"pt":("Portuguese","葡萄牙语"),"it":("Italian","意大利语"),
@@ -62,7 +62,7 @@ def robots_ok(url):
     return rp.can_fetch(UA,url)
 def fetch_lang(lang,limit,chunk):
     name,zh=LANGS[lang]
-    q=urllib.parse.quote(name); url=f"https://kaikki.org/dictionary/{q}/kaikki.org-dictionary-{q}.jsonl"
+    q=urllib.parse.quote(name); f=urllib.parse.quote(name.replace(" ","").replace("-","")); url=f"https://kaikki.org/dictionary/{q}/kaikki.org-dictionary-{f}.jsonl"
     if not robots_ok(url):
         print(f"{lang} robots 不允许,跳过")
         return {"lang":lang,"name":zh,"added":0,"url":url,"note":"robots 不允许，跳过","samples":[]}

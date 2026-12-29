@@ -40,7 +40,7 @@ LANGS_PER_DAY = 6  # 所有语言自动学习进化：每日6种深扩+12种广�
 CHUNK = 24_000_000     # kaikki 每段 24MB（广度抓包是 4MB）
 STATE = ROOT / "data" / "meta" / "expand-state.json"
 # 拉丁文字为主、注音价值低的语言不占大扩名额（广度抓包仍覆盖）
-SKIP_BULK = {"en", "es"}
+SKIP_BULK = set()  # en/es 已建表,同样每日进化
 NAMES = {k: v[1] for k, v in LANGS.items()}
 NAMES.update({"wuu": "吴语", "zhuji": "蛮讲话（温州泰顺）", "sichuan": "四川话",
               "dongbei": "东北话", "gan": "赣语", "hsn": "湘语", "cjy": "晋语",
@@ -191,7 +191,8 @@ SKIP_POS = {"name", "character", "suffix", "prefix", "infix", "circumfix", "phra
 def expand_kaikki(lang, limit, state):
     name, zh = LANGS[lang]
     q = urllib.parse.quote(name)
-    url = f"https://kaikki.org/dictionary/{q}/kaikki.org-dictionary-{q}.jsonl"
+    f = urllib.parse.quote(name.replace(" ", "").replace("-", ""))
+    url = f"https://kaikki.org/dictionary/{q}/kaikki.org-dictionary-{f}.jsonl"
     if not robots_ok(url):
         print(f"{lang} robots 不允许，跳过")
         return [], "robots 不允许，跳过"
