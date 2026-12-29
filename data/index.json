@@ -2,15 +2,14 @@
  "generated": "2026-12-29",
  "tool": "https://rock-ttml.github.io/ttml-editor/",
  "stats": {
-  "word_langs": 27,
+  "word_langs": 30,
   "word_entries": 3788,
   "char_langs": 15,
   "char_entries": 61672,
   "contrib_files": 0,
   "expected_langs": 46,
-  "covered_langs": 23,
+  "covered_langs": 25,
   "missing_langs": [
-   "zh",
    "ar",
    "he",
    "hi",
@@ -25,7 +24,6 @@
    "tl",
    "fr",
    "de",
-   "es",
    "pt",
    "tr",
    "pl",
@@ -60,6 +58,22 @@
    "file": "data/el.json",
    "sha256": "be19a790385581b4",
    "bytes": 3603
+  },
+  {
+   "lang": "en",
+   "name": "英语",
+   "count": 0,
+   "file": "data/en.json",
+   "sha256": "67bb09626ed025ed",
+   "bytes": 66
+  },
+  {
+   "lang": "es",
+   "name": "西班牙语",
+   "count": 0,
+   "file": "data/es.json",
+   "sha256": "98d0c25c35681ffd",
+   "bytes": 72
   },
   {
    "lang": "gan",
@@ -244,6 +258,14 @@
    "file": "data/yuebai.json",
    "sha256": "d6bd4ca10984a167",
    "bytes": 14842
+  },
+  {
+   "lang": "zh",
+   "name": "普通话",
+   "count": 0,
+   "file": "data/zh.json",
+   "sha256": "6da35482c365dfef",
+   "bytes": 69
   },
   {
    "lang": "zhuji",
