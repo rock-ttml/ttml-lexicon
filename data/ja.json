@@ -135,7 +135,8 @@
   {
    "text": "はぐらかす",
    "roman": "hagurakasu",
-   "source": "tool-ja-word"
+   "source": "tool-ja-word",
+   "gloss_en": "to dodge (a question), to evade, to sidestep"
   },
   {
    "text": "もっと",
@@ -1109,7 +1110,8 @@
   {
    "text": "揃い",
    "roman": "soroi",
-   "source": "tool-ja-word"
+   "source": "tool-ja-word",
+   "gloss_en": "matching"
   },
   {
    "text": "揃う",
@@ -7228,7 +7230,8 @@
   {
    "text": "ゔぃ",
    "roman": "vi",
-   "source": "char-table:工具内置假名表+汉字读音兜底表"
+   "source": "char-table:工具内置假名表+汉字读音兜底表",
+   "gloss_en": "The hiragana syllable ゔぃ (vi). Its equivalent in katakana is ヴィ (vi)."
   },
   {
    "text": "ゔぇ",
@@ -7245,7 +7248,8 @@
   {
    "text": "ゔゅ",
    "roman": "vyu",
-   "source": "char-table:工具内置假名表+汉字读音兜底表"
+   "source": "char-table:工具内置假名表+汉字读音兜底表",
+   "gloss_en": "The hiragana syllable ゔゅ (vyu). Its equivalent in katakana is ヴュ (vyu)."
   },
   {
    "text": "事実",
