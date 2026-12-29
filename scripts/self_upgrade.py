@@ -7,23 +7,31 @@ from pathlib import Path
 ROOT=Path(__file__).resolve().parent.parent
 NAMES={"zh":"普通话","uk":"乌克兰语","ar":"阿拉伯语","he":"希伯来语","hi":"印地语","fa":"波斯语","mr":"马拉地语","bg":"保加利亚语","sr":"塞尔维亚语","mk":"马其顿语","be":"白俄罗斯语","id":"印尼语","ms":"马来语","tl":"他加禄语","fr":"法语","de":"德语","es":"西班牙语","pt":"葡萄牙语","it":"意大利语","nl":"荷兰语","sv":"瑞典语","tr":"土耳其语","pl":"波兰语","cs":"捷克语","da":"丹麦语","fi":"芬兰语","ro":"罗马尼亚语","hu":"匈牙利语","el":"希腊语"}
 def norm(r): return " ".join(r) if isinstance(r,list) else str(r)
-def score(e):
-    # 来源分级 + 读音合法性。拼音/闽南语声调符号、粤拼声调数字都是合法读音,不扣分
-    # (旧版一律扣分,普通话/粤语条目均分被严重低估)。
+def score(e,is_char=False):
+    # 评分口径 v2(满分100):来源30+读音30+中文释义25+词频/文本15。
+    # 单字表条目多无 source 字段(汉字音典等整表导入),按 char-table 计,不再打0分;
+    # 翻译列已简体中文化,中文释义计入;单字无释义不重扣(单字靠读音兜底)。
     s=0; src=str(e.get("source",""))
-    if src in ("seed","manual") or src.startswith("tool-"): s+=40
-    elif src=="dialect-words": s+=35
-    elif src.startswith("cc-") or src.startswith("musicbrainz"): s+=30
-    elif src.startswith("wiktionary"): s+=25
-    elif src.startswith("char-table"): s+=20
-    elif src: s+=15
-    s+= min(int(e.get("n") or e.get("freq") or 0),20)
+    if src in ("seed","manual") or src.startswith("tool-"): s+=30
+    elif src=="dialect-words" or src.startswith("cc-"): s+=26
+    elif src.startswith(("wiktionary","musicbrainz","wikisource")): s+=22
+    elif src.startswith("char-table") or (not src and is_char): s+=20
+    elif src: s+=12
+    else: s+=5
     r=norm(e.get("roman",""))
-    if r and r==r.lower() and not re.search(r"[\u3400-\u9fff，。！？、；：]",r): s+=30
-    if r and re.search(r"[^\W\d_]",r): s+=10
+    if r and re.search(r"[^\W\d_]",r) and not re.search(r"[\u3400-\u9fff，。！？、；：]",r): s+=30
+    elif r.strip("'\u02bc"): s+=10
+    elif r: s+=18  # 硬音符号等合法转写(如 ъ -> ')
+    g=str(e.get("gloss","") or "")
+    if re.search(r"[\u4e00-\u9fff]",g): s+=25
+    elif g: s+=10
+    elif is_char: s+=12
+    s+=min(int(e.get("n") or e.get("freq") or 0),10)
+    t=str(e.get("text","")).strip()
+    if t and len(t)<=30: s+=5
     return s
 def main():
-    import optimize_lexicon; optimize_lexicon.main()  # 先清理/去重/冲突登记,再评分
+    import optimize_lexicon; opt_report=optimize_lexicon.main() or {}  # 先清理/去重/冲突登记,再评分
     # 翻译列真释义回填:所有语言补 gloss(粤语口语译普通话/CC词典/kaikki续扫),
     # 挂在每日同步工作流已有的自升级步内,失败不阻断同步
     try:
@@ -37,13 +45,16 @@ def main():
         print(f"释义回填跳过: {e}")
     pruned=resolved=0; scores=[]; pruned_list=[]; resolved_list=[]
     for p in sorted((ROOT/"data").rglob("*.json")):
-        if p.name=="index.json" or "meta" in p.parts: continue
+        if p.name=="index.json" or "meta" in p.parts or "expressions" in p.parts: continue
+        is_char="char" in p.parts
         d=json.loads(p.read_text(encoding="utf-8")); best={}
         for e in d["entries"]:
-            sc=score(e); scores.append(sc)
+            sc=score(e,is_char); scores.append(sc)
             src=str(e.get("source",""))
-            if src in ("ai","contrib") and sc<20:
-                pruned+=1; pruned_list.append({"lang":d.get("lang",""),"name":d.get("name",""),"text":e.get("text",""),"roman":norm(e.get("roman","")),"source":src,"score":sc,"reason":"低质淘汰"}); continue
+            r=norm(e.get("roman",""))
+            invalid=(not str(e.get("text","")).strip()) or (not r.strip()) or bool(re.search(r"[\u3400-\u9fff，。！？、；：]",r))
+            if (src in ("ai","contrib") and sc<20) or (invalid and src not in ("seed","manual") and not src.startswith("tool-")):
+                pruned+=1; pruned_list.append({"lang":d.get("lang",""),"name":d.get("name",""),"text":e.get("text",""),"roman":norm(e.get("roman","")),"source":src,"score":sc,"reason":"无效条目淘汰" if invalid else "低质淘汰"}); continue
             k=str(e["text"]).strip().lower()
             if k in best:
                 resolved+=1
@@ -71,9 +82,13 @@ def main():
     have={p.stem for p in (ROOT/"data").glob("*.json") if p.name!="index.json"}|{p.stem for p in (ROOT/"data"/"char").glob("*.json")}
     missing=[l for l in expected if l not in have]
     meta=ROOT/"data"/"meta"; meta.mkdir(exist_ok=True)
+    dedup=int(opt_report.get("dedup_removed",0)); junk=int(opt_report.get("junk_removed",0))
     quality={"entries_scored":len(scores),"avg_score":round(sum(scores)/len(scores),1) if scores else 0,
-      "pruned_low_quality":pruned,"conflicts_resolved_high_freq":resolved,
-      "word_char_conflicts":wc,"word_char_resolution":"词表读音优先(更具体),单字表保留作兜底",
+      "score_note":"来源30+读音30+中文释义25+词频文本15;单字表无source按整表来源计,表达式不计分",
+      "pruned_low_quality":pruned+junk,"conflicts_resolved_high_freq":resolved+dedup,
+      "dedup_removed":dedup,"junk_removed":junk,
+      "word_char_conflicts":wc,"word_char_by_kind":opt_report.get("conflicts_by_kind",{}),
+      "word_char_resolution":"合法多音/文白异读词表优先;疑似普通话混入单字表优先待核",
       "missing_langs":missing}
     (meta/"changes.json").write_text(json.dumps({"updated":datetime.now(timezone(timedelta(hours=8))).strftime("%Y-%m-%d"),"summary":quality,"pruned":pruned_list[:200],"resolved":resolved_list[:200],"note":"淘汰/择优明细(各保留最近200条);词表/单字表冲突以词表读音优先,单字表保留兜底。"},ensure_ascii=False,indent=1)+"\n",encoding="utf-8")
     (meta/"quality.json").write_text(json.dumps(quality,ensure_ascii=False,indent=1)+"\n",encoding="utf-8")

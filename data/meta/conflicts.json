@@ -1,7 +1,7 @@
 {
  "updated": "2026-12-29",
  "note": "词表/单字表同字异读登记:不删数据,工具取词表读音优先、单字表兜底;方言多为口语读vs文读、粤语多为多音字,两边都可能是对的,供人工核对。",
- "word_char_conflicts": 919,
+ "word_char_conflicts": 829,
  "by_lang": {
   "cjy": 87,
   "dongbei": 52,
@@ -14,8 +14,12 @@
   "sichuan": 71,
   "suzhou": 72,
   "wuu": 65,
-  "yue": 89,
-  "zhuji": 90
+  "yue": 89
+ },
+ "by_kind": {
+  "疑似普通话读音混入方言词表(单字表优先,待核)": 195,
+  "文白/口语异读(两读皆可,词表优先)": 545,
+  "合法多音(粤语,按词取词表)": 89
  },
  "samples": [
   {
@@ -24,7 +28,7 @@
    "word_roman": "mai",
    "word_source": "dialect-words",
    "char_roman": "maee",
-   "kind": "方言口语读(词表)vs文读(单字表)"
+   "kind": "疑似普通话读音混入方言词表(单字表优先,待核)"
   },
   {
    "lang": "cjy",
@@ -32,7 +36,7 @@
    "word_roman": "ren",
    "word_source": "dialect-words",
    "char_roman": "zeng",
-   "kind": "方言口语读(词表)vs文读(单字表)"
+   "kind": "疑似普通话读音混入方言词表(单字表优先,待核)"
   },
   {
    "lang": "cjy",
@@ -40,7 +44,7 @@
    "word_roman": "lai",
    "word_source": "dialect-words",
    "char_roman": "laee",
-   "kind": "方言口语读(词表)vs文读(单字表)"
+   "kind": "文白/口语异读(两读皆可,词表优先)"
   },
   {
    "lang": "cjy",
@@ -48,7 +52,7 @@
    "word_roman": "guan",
    "word_source": "dialect-words",
    "char_roman": "guaen",
-   "kind": "方言口语读(词表)vs文读(单字表)"
+   "kind": "疑似普通话读音混入方言词表(单字表优先,待核)"
   },
   {
    "lang": "cjy",
@@ -56,7 +60,7 @@
    "word_roman": "chu",
    "word_source": "dialect-words",
    "char_roman": "zhueq",
-   "kind": "方言口语读(词表)vs文读(单字表)"
+   "kind": "疑似普通话读音混入方言词表(单字表优先,待核)"
   },
   {
    "lang": "cjy",
@@ -64,7 +68,7 @@
    "word_roman": "qu",
    "word_source": "dialect-words",
    "char_roman": "keq",
-   "kind": "方言口语读(词表)vs文读(单字表)"
+   "kind": "疑似普通话读音混入方言词表(单字表优先,待核)"
   },
   {
    "lang": "cjy",
@@ -72,7 +76,7 @@
    "word_roman": "chi",
    "word_source": "dialect-words",
    "char_roman": "zheq",
-   "kind": "方言口语读(词表)vs文读(单字表)"
+   "kind": "疑似普通话读音混入方言词表(单字表优先,待核)"
   },
   {
    "lang": "cjy",
@@ -80,7 +84,7 @@
    "word_roman": "ting",
    "word_source": "dialect-words",
    "char_roman": "ti",
-   "kind": "方言口语读(词表)vs文读(单字表)"
+   "kind": "文白/口语异读(两读皆可,词表优先)"
   },
   {
    "lang": "cjy",
@@ -88,7 +92,7 @@
    "word_roman": "ming",
    "word_source": "dialect-words",
    "char_roman": "mi",
-   "kind": "方言口语读(词表)vs文读(单字表)"
+   "kind": "疑似普通话读音混入方言词表(单字表优先,待核)"
   },
   {
    "lang": "cjy",
@@ -96,7 +100,7 @@
    "word_roman": "ku",
    "word_source": "dialect-words",
    "char_roman": "kueq",
-   "kind": "方言口语读(词表)vs文读(单字表)"
+   "kind": "疑似普通话读音混入方言词表(单字表优先,待核)"
   },
   {
    "lang": "cjy",
@@ -104,7 +108,7 @@
    "word_roman": "ge",
    "word_source": "dialect-words",
    "char_roman": "keq",
-   "kind": "方言口语读(词表)vs文读(单字表)"
+   "kind": "疑似普通话读音混入方言词表(单字表优先,待核)"
   },
   {
    "lang": "cjy",
@@ -112,7 +116,7 @@
    "word_roman": "zuo",
    "word_source": "dialect-words",
    "char_roman": "zue",
-   "kind": "方言口语读(词表)vs文读(单字表)"
+   "kind": "疑似普通话读音混入方言词表(单字表优先,待核)"
   },
   {
    "lang": "cjy",
@@ -120,7 +124,7 @@
    "word_roman": "seng",
    "word_source": "dialect-words",
    "char_roman": "si",
-   "kind": "方言口语读(词表)vs文读(单字表)"
+   "kind": "文白/口语异读(两读皆可,词表优先)"
   },
   {
    "lang": "cjy",
@@ -128,7 +132,7 @@
    "word_roman": "ye",
    "word_source": "dialect-words",
    "char_roman": "ie",
-   "kind": "方言口语读(词表)vs文读(单字表)"
+   "kind": "疑似普通话读音混入方言词表(单字表优先,待核)"
   },
   {
    "lang": "cjy",
@@ -136,7 +140,7 @@
    "word_roman": "da",
    "word_source": "dialect-words",
    "char_roman": "ta",
-   "kind": "方言口语读(词表)vs文读(单字表)"
+   "kind": "疑似普通话读音混入方言词表(单字表优先,待核)"
   },
   {
    "lang": "cjy",
@@ -144,7 +148,7 @@
    "word_roman": "tian",
    "word_source": "dialect-words",
    "char_roman": "tie",
-   "kind": "方言口语读(词表)vs文读(单字表)"
+   "kind": "疑似普通话读音混入方言词表(单字表优先,待核)"
   },
   {
    "lang": "cjy",
@@ -152,7 +156,7 @@
    "word_roman": "tou",
    "word_source": "dialect-words",
    "char_roman": "teu",
-   "kind": "方言口语读(词表)vs文读(单字表)"
+   "kind": "疑似普通话读音混入方言词表(单字表优先,待核)"
   },
   {
    "lang": "cjy",
@@ -160,7 +164,7 @@
    "word_roman": "hao",
    "word_source": "dialect-words",
    "char_roman": "hoo",
-   "kind": "方言口语读(词表)vs文读(单字表)"
+   "kind": "疑似普通话读音混入方言词表(单字表优先,待核)"
   },
   {
    "lang": "cjy",
@@ -168,7 +172,7 @@
    "word_roman": "jia",
    "word_source": "dialect-words",
    "char_roman": "a",
-   "kind": "方言口语读(词表)vs文读(单字表)"
+   "kind": "疑似普通话读音混入方言词表(单字表优先,待核)"
   },
   {
    "lang": "cjy",
@@ -176,7 +180,7 @@
    "word_roman": "xiao",
    "word_source": "dialect-words",
    "char_roman": "shioo",
-   "kind": "方言口语读(词表)vs文读(单字表)"
+   "kind": "疑似普通话读音混入方言词表(单字表优先,待核)"
   },
   {
    "lang": "cjy",
@@ -184,7 +188,7 @@
    "word_roman": "shan",
    "word_source": "dialect-words",
    "char_roman": "saen",
-   "kind": "方言口语读(词表)vs文读(单字表)"
+   "kind": "疑似普通话读音混入方言词表(单字表优先,待核)"
   },
   {
    "lang": "cjy",
@@ -192,7 +196,7 @@
    "word_roman": "nian",
    "word_source": "dialect-words",
    "char_roman": "nie",
-   "kind": "方言口语读(词表)vs文读(单字表)"
+   "kind": "疑似普通话读音混入方言词表(单字表优先,待核)"
   },
   {
    "lang": "cjy",
@@ -200,7 +204,7 @@
    "word_roman": "kai",
    "word_source": "dialect-words",
    "char_roman": "kaee",
-   "kind": "方言口语读(词表)vs文读(单字表)"
+   "kind": "疑似普通话读音混入方言词表(单字表优先,待核)"
   },
   {
    "lang": "cjy",
@@ -208,7 +212,7 @@
    "word_roman": "xin",
    "word_source": "dialect-words",
    "char_roman": "shing",
-   "kind": "方言口语读(词表)vs文读(单字表)"
+   "kind": "疑似普通话读音混入方言词表(单字表优先,待核)"
   },
   {
    "lang": "cjy",
@@ -216,7 +220,7 @@
    "word_roman": "qing",
    "word_source": "dialect-words",
    "char_roman": "ing",
-   "kind": "方言口语读(词表)vs文读(单字表)"
+   "kind": "疑似普通话读音混入方言词表(单字表优先,待核)"
   },
   {
    "lang": "cjy",
@@ -224,7 +228,7 @@
    "word_roman": "xiang",
    "word_source": "dialect-words",
    "char_roman": "shion",
-   "kind": "方言口语读(词表)vs文读(单字表)"
+   "kind": "疑似普通话读音混入方言词表(单字表优先,待核)"
   },
   {
    "lang": "cjy",
@@ -232,7 +236,7 @@
    "word_roman": "ai",
    "word_source": "dialect-words",
    "char_roman": "ghaee",
-   "kind": "方言口语读(词表)vs文读(单字表)"
+   "kind": "文白/口语异读(两读皆可,词表优先)"
   },
   {
    "lang": "cjy",
@@ -240,7 +244,7 @@
    "word_roman": "wo",
    "word_source": "dialect-words",
    "char_roman": "gha",
-   "kind": "方言口语读(词表)vs文读(单字表)"
+   "kind": "疑似普通话读音混入方言词表(单字表优先,待核)"
   },
   {
    "lang": "cjy",
@@ -248,7 +252,7 @@
    "word_roman": "shou",
    "word_source": "dialect-words",
    "char_roman": "seu",
-   "kind": "方言口语读(词表)vs文读(单字表)"
+   "kind": "疑似普通话读音混入方言词表(单字表优先,待核)"
   },
   {
    "lang": "cjy",
@@ -256,7 +260,7 @@
    "word_roman": "xin",
    "word_source": "dialect-words",
    "char_roman": "shing",
-   "kind": "方言口语读(词表)vs文读(单字表)"
+   "kind": "疑似普通话读音混入方言词表(单字表优先,待核)"
   },
   {
    "lang": "cjy",
@@ -264,7 +268,7 @@
    "word_roman": "ri",
    "word_source": "dialect-words",
    "char_roman": "zeng",
-   "kind": "方言口语读(词表)vs文读(单字表)"
+   "kind": "疑似普通话读音混入方言词表(单字表优先,待核)"
   },
   {
    "lang": "cjy",
@@ -272,7 +276,7 @@
    "word_roman": "jiu",
    "word_source": "dialect-words",
    "char_roman": "ieu",
-   "kind": "方言口语读(词表)vs文读(单字表)"
+   "kind": "疑似普通话读音混入方言词表(单字表优先,待核)"
   },
   {
    "lang": "cjy",
@@ -280,7 +284,7 @@
    "word_roman": "zao",
    "word_source": "dialect-words",
    "char_roman": "zoo",
-   "kind": "方言口语读(词表)vs文读(单字表)"
+   "kind": "疑似普通话读音混入方言词表(单字表优先,待核)"
   },
   {
    "lang": "cjy",
@@ -288,7 +292,7 @@
    "word_roman": "xing",
    "word_source": "dialect-words",
    "char_roman": "shi",
-   "kind": "方言口语读(词表)vs文读(单字表)"
+   "kind": "疑似普通话读音混入方言词表(单字表优先,待核)"
   },
   {
    "lang": "cjy",
@@ -296,7 +300,7 @@
    "word_roman": "yue",
    "word_source": "dialect-words",
    "char_roman": "yeq",
-   "kind": "方言口语读(词表)vs文读(单字表)"
+   "kind": "疑似普通话读音混入方言词表(单字表优先,待核)"
   },
   {
    "lang": "cjy",
@@ -304,7 +308,7 @@
    "word_roman": "you",
    "word_source": "dialect-words",
    "char_roman": "ieu",
-   "kind": "方言口语读(词表)vs文读(单字表)"
+   "kind": "疑似普通话读音混入方言词表(单字表优先,待核)"
   },
   {
    "lang": "cjy",
@@ -312,7 +316,7 @@
    "word_roman": "lai",
    "word_source": "dialect-words",
    "char_roman": "laee",
-   "kind": "方言口语读(词表)vs文读(单字表)"
+   "kind": "疑似普通话读音混入方言词表(单字表优先,待核)"
   },
   {
    "lang": "cjy",
@@ -320,7 +324,7 @@
    "word_roman": "ge",
    "word_source": "dialect-words",
    "char_roman": "ke",
-   "kind": "方言口语读(词表)vs文读(单字表)"
+   "kind": "疑似普通话读音混入方言词表(单字表优先,待核)"
   },
   {
    "lang": "cjy",
@@ -328,7 +332,7 @@
    "word_roman": "shui",
    "word_source": "dialect-words",
    "char_roman": "suei",
-   "kind": "方言口语读(词表)vs文读(单字表)"
+   "kind": "疑似普通话读音混入方言词表(单字表优先,待核)"
   },
   {
    "lang": "cjy",
@@ -336,7 +340,7 @@
    "word_roman": "me",
    "word_source": "dialect-words",
    "char_roman": "meq",
-   "kind": "方言口语读(词表)vs文读(单字表)"
+   "kind": "文白/口语异读(两读皆可,词表优先)"
   },
   {
    "lang": "cjy",
@@ -344,7 +348,7 @@
    "word_roman": "me",
    "word_source": "dialect-words",
    "char_roman": "meq",
-   "kind": "方言口语读(词表)vs文读(单字表)"
+   "kind": "文白/口语异读(两读皆可,词表优先)"
   },
   {
    "lang": "cjy",
@@ -352,7 +356,7 @@
    "word_roman": "hai",
    "word_source": "dialect-words",
    "char_roman": "haee",
-   "kind": "方言口语读(词表)vs文读(单字表)"
+   "kind": "疑似普通话读音混入方言词表(单字表优先,待核)"
   },
   {
    "lang": "cjy",
@@ -360,7 +364,7 @@
    "word_roman": "huo",
    "word_source": "dialect-words",
    "char_roman": "huaq",
-   "kind": "方言口语读(词表)vs文读(单字表)"
+   "kind": "疑似普通话读音混入方言词表(单字表优先,待核)"
   },
   {
    "lang": "cjy",
@@ -368,7 +372,7 @@
    "word_roman": "ai",
    "word_source": "dialect-words",
    "char_roman": "ghaee",
-   "kind": "方言口语读(词表)vs文读(单字表)"
+   "kind": "疑似普通话读音混入方言词表(单字表优先,待核)"
   },
   {
    "lang": "cjy",
@@ -376,7 +380,7 @@
    "word_roman": "sen",
    "word_source": "dialect-words",
    "char_roman": "seng",
-   "kind": "方言口语读(词表)vs文读(单字表)"
+   "kind": "文白/口语异读(两读皆可,词表优先)"
   },
   {
    "lang": "cjy",
@@ -384,7 +388,7 @@
    "word_roman": "bai",
    "word_source": "dialect-words",
    "char_roman": "paee",
-   "kind": "方言口语读(词表)vs文读(单字表)"
+   "kind": "疑似普通话读音混入方言词表(单字表优先,待核)"
   },
   {
    "lang": "cjy",
@@ -392,7 +396,7 @@
    "word_roman": "kan",
    "word_source": "dialect-words",
    "char_roman": "kaen",
-   "kind": "方言口语读(词表)vs文读(单字表)"
+   "kind": "疑似普通话读音混入方言词表(单字表优先,待核)"
   },
   {
    "lang": "cjy",
@@ -400,7 +404,7 @@
    "word_roman": "zhen",
    "word_source": "dialect-words",
    "char_roman": "zeng",
-   "kind": "方言口语读(词表)vs文读(单字表)"
+   "kind": "疑似普通话读音混入方言词表(单字表优先,待核)"
   },
   {
    "lang": "cjy",
@@ -408,7 +412,7 @@
    "word_roman": "yan",
    "word_source": "dialect-words",
    "char_roman": "ie",
-   "kind": "方言口语读(词表)vs文读(单字表)"
+   "kind": "疑似普通话读音混入方言词表(单字表优先,待核)"
   },
   {
    "lang": "cjy",
@@ -416,7 +420,7 @@
    "word_roman": "shui",
    "word_source": "dialect-words",
    "char_roman": "suei",
-   "kind": "方言口语读(词表)vs文读(单字表)"
+   "kind": "疑似普通话读音混入方言词表(单字表优先,待核)"
   },
   {
    "lang": "cjy",
@@ -424,7 +428,7 @@
    "word_roman": "zhi",
    "word_source": "dialect-words",
    "char_roman": "zi",
-   "kind": "方言口语读(词表)vs文读(单字表)"
+   "kind": "疑似普通话读音混入方言词表(单字表优先,待核)"
   },
   {
    "lang": "cjy",
@@ -432,7 +436,7 @@
    "word_roman": "xiao",
    "word_source": "dialect-words",
    "char_roman": "shioo",
-   "kind": "方言口语读(词表)vs文读(单字表)"
+   "kind": "疑似普通话读音混入方言词表(单字表优先,待核)"
   },
   {
    "lang": "cjy",
@@ -440,7 +444,7 @@
    "word_roman": "hong",
    "word_source": "dialect-words",
    "char_roman": "hung",
-   "kind": "方言口语读(词表)vs文读(单字表)"
+   "kind": "文白/口语异读(两读皆可,词表优先)"
   },
   {
    "lang": "cjy",
@@ -448,7 +452,7 @@
    "word_roman": "hong",
    "word_source": "dialect-words",
    "char_roman": "hung",
-   "kind": "方言口语读(词表)vs文读(单字表)"
+   "kind": "疑似普通话读音混入方言词表(单字表优先,待核)"
   },
   {
    "lang": "cjy",
@@ -456,7 +460,7 @@
    "word_roman": "seng",
    "word_source": "dialect-words",
    "char_roman": "zheng",
-   "kind": "方言口语读(词表)vs文读(单字表)"
+   "kind": "文白/口语异读(两读皆可,词表优先)"
   },
   {
    "lang": "cjy",
@@ -464,7 +468,7 @@
    "word_roman": "ting",
    "word_source": "dialect-words",
    "char_roman": "ti",
-   "kind": "方言口语读(词表)vs文读(单字表)"
+   "kind": "文白/口语异读(两读皆可,词表优先)"
   },
   {
    "lang": "cjy",
@@ -472,7 +476,7 @@
    "word_roman": "jiu",
    "word_source": "dialect-words",
    "char_roman": "ieu",
-   "kind": "方言口语读(词表)vs文读(单字表)"
+   "kind": "文白/口语异读(两读皆可,词表优先)"
   },
   {
    "lang": "cjy",
@@ -480,7 +484,7 @@
    "word_roman": "cha",
    "word_source": "dialect-words",
    "char_roman": "zha",
-   "kind": "方言口语读(词表)vs文读(单字表)"
+   "kind": "疑似普通话读音混入方言词表(单字表优先,待核)"
   },
   {
    "lang": "cjy",
@@ -488,7 +492,7 @@
    "word_roman": "luo",
    "word_source": "dialect-words",
    "char_roman": "la",
-   "kind": "方言口语读(词表)vs文读(单字表)"
+   "kind": "文白/口语异读(两读皆可,词表优先)"
   },
   {
    "lang": "cjy",
@@ -496,7 +500,7 @@
    "word_roman": "xing",
    "word_source": "dialect-words",
    "char_roman": "hon",
-   "kind": "方言口语读(词表)vs文读(单字表)"
+   "kind": "文白/口语异读(两读皆可,词表优先)"
   },
   {
    "lang": "cjy",
@@ -504,7 +508,7 @@
    "word_roman": "ji",
    "word_source": "dialect-words",
    "char_roman": "i",
-   "kind": "方言口语读(词表)vs文读(单字表)"
+   "kind": "文白/口语异读(两读皆可,词表优先)"
   },
   {
    "lang": "cjy",
@@ -512,7 +516,7 @@
    "word_roman": "jiang",
    "word_source": "dialect-words",
    "char_roman": "ion",
-   "kind": "方言口语读(词表)vs文读(单字表)"
+   "kind": "文白/口语异读(两读皆可,词表优先)"
   },
   {
    "lang": "cjy",
@@ -520,7 +524,7 @@
    "word_roman": "ji",
    "word_source": "dialect-words",
    "char_roman": "i",
-   "kind": "方言口语读(词表)vs文读(单字表)"
+   "kind": "疑似普通话读音混入方言词表(单字表优先,待核)"
   },
   {
    "lang": "cjy",
@@ -528,7 +532,7 @@
    "word_roman": "jiang",
    "word_source": "dialect-words",
    "char_roman": "ion",
-   "kind": "方言口语读(词表)vs文读(单字表)"
+   "kind": "疑似普通话读音混入方言词表(单字表优先,待核)"
   },
   {
    "lang": "cjy",
@@ -536,7 +540,7 @@
    "word_roman": "mai",
    "word_source": "dialect-words",
    "char_roman": "maee",
-   "kind": "方言口语读(词表)vs文读(单字表)"
+   "kind": "文白/口语异读(两读皆可,词表优先)"
   },
   {
    "lang": "cjy",
@@ -544,7 +548,7 @@
    "word_roman": "zou",
    "word_source": "dialect-words",
    "char_roman": "zeu",
-   "kind": "方言口语读(词表)vs文读(单字表)"
+   "kind": "疑似普通话读音混入方言词表(单字表优先,待核)"
   },
   {
    "lang": "cjy",
@@ -552,7 +556,7 @@
    "word_roman": "qi",
    "word_source": "dialect-words",
    "char_roman": "i",
-   "kind": "方言口语读(词表)vs文读(单字表)"
+   "kind": "疑似普通话读音混入方言词表(单字表优先,待核)"
   },
   {
    "lang": "cjy",
@@ -560,7 +564,7 @@
    "word_roman": "lu",
    "word_source": "dialect-words",
    "char_roman": "leu",
-   "kind": "方言口语读(词表)vs文读(单字表)"
+   "kind": "疑似普通话读音混入方言词表(单字表优先,待核)"
   },
   {
    "lang": "cjy",
@@ -568,7 +572,7 @@
    "word_roman": "jin",
    "word_source": "dialect-words",
    "char_roman": "ing",
-   "kind": "方言口语读(词表)vs文读(单字表)"
+   "kind": "疑似普通话读音混入方言词表(单字表优先,待核)"
   },
   {
    "lang": "cjy",
@@ -576,7 +580,7 @@
    "word_roman": "yuan",
    "word_source": "dialect-words",
    "char_roman": "ye",
-   "kind": "方言口语读(词表)vs文读(单字表)"
+   "kind": "疑似普通话读音混入方言词表(单字表优先,待核)"
   },
   {
    "lang": "cjy",
@@ -584,7 +588,7 @@
    "word_roman": "yuan",
    "word_source": "dialect-words",
    "char_roman": "ye",
-   "kind": "方言口语读(词表)vs文读(单字表)"
+   "kind": "文白/口语异读(两读皆可,词表优先)"
   },
   {
    "lang": "cjy",
@@ -592,7 +596,7 @@
    "word_roman": "jiu",
    "word_source": "dialect-words",
    "char_roman": "ieu",
-   "kind": "方言口语读(词表)vs文读(单字表)"
+   "kind": "疑似普通话读音混入方言词表(单字表优先,待核)"
   },
   {
    "lang": "cjy",
@@ -600,7 +604,7 @@
    "word_roman": "zui",
    "word_source": "dialect-words",
    "char_roman": "zuei",
-   "kind": "方言口语读(词表)vs文读(单字表)"
+   "kind": "疑似普通话读音混入方言词表(单字表优先,待核)"
   },
   {
    "lang": "cjy",
@@ -608,7 +612,7 @@
    "word_roman": "xing",
    "word_source": "dialect-words",
    "char_roman": "shi",
-   "kind": "方言口语读(词表)vs文读(单字表)"
+   "kind": "疑似普通话读音混入方言词表(单字表优先,待核)"
   },
   {
    "lang": "cjy",
@@ -616,7 +620,7 @@
    "word_roman": "jin",
    "word_source": "dialect-words",
    "char_roman": "ing",
-   "kind": "方言口语读(词表)vs文读(单字表)"
+   "kind": "疑似普通话读音混入方言词表(单字表优先,待核)"
   },
   {
    "lang": "cjy",
@@ -624,7 +628,7 @@
    "word_roman": "yin",
    "word_source": "dialect-words",
    "char_roman": "ing",
-   "kind": "方言口语读(词表)vs文读(单字表)"
+   "kind": "文白/口语异读(两读皆可,词表优先)"
   },
   {
    "lang": "cjy",
@@ -632,7 +636,7 @@
    "word_roman": "qian",
    "word_source": "dialect-words",
    "char_roman": "ie",
-   "kind": "方言口语读(词表)vs文读(单字表)"
+   "kind": "文白/口语异读(两读皆可,词表优先)"
   },
   {
    "lang": "cjy",
@@ -640,7 +644,7 @@
    "word_roman": "qian",
    "word_source": "dialect-words",
    "char_roman": "ie",
-   "kind": "方言口语读(词表)vs文读(单字表)"
+   "kind": "疑似普通话读音混入方言词表(单字表优先,待核)"
   },
   {
    "lang": "cjy",
@@ -648,7 +652,7 @@
    "word_roman": "yin",
    "word_source": "dialect-words",
    "char_roman": "ing",
-   "kind": "方言口语读(词表)vs文读(单字表)"
+   "kind": "文白/口语异读(两读皆可,词表优先)"
   },
   {
    "lang": "cjy",
@@ -656,7 +660,7 @@
    "word_roman": "chang",
    "word_source": "dialect-words",
    "char_roman": "zon",
-   "kind": "方言口语读(词表)vs文读(单字表)"
+   "kind": "文白/口语异读(两读皆可,词表优先)"
   },
   {
    "lang": "cjy",
@@ -664,7 +668,7 @@
    "word_roman": "chang",
    "word_source": "dialect-words",
    "char_roman": "zon",
-   "kind": "方言口语读(词表)vs文读(单字表)"
+   "kind": "文白/口语异读(两读皆可,词表优先)"
   },
   {
    "lang": "cjy",
@@ -672,7 +676,7 @@
    "word_roman": "kai",
    "word_source": "dialect-words",
    "char_roman": "kaee",
-   "kind": "方言口语读(词表)vs文读(单字表)"
+   "kind": "文白/口语异读(两读皆可,词表优先)"
   },
   {
    "lang": "cjy",
@@ -680,7 +684,7 @@
    "word_roman": "guan",
    "word_source": "dialect-words",
    "char_roman": "guaen",
-   "kind": "方言口语读(词表)vs文读(单字表)"
+   "kind": "文白/口语异读(两读皆可,词表优先)"
   },
   {
    "lang": "cjy",
@@ -688,7 +692,7 @@
    "word_roman": "yu",
    "word_source": "dialect-words",
    "char_roman": "y",
-   "kind": "方言口语读(词表)vs文读(单字表)"
+   "kind": "文白/口语异读(两读皆可,词表优先)"
   },
   {
    "lang": "cjy",
@@ -696,7 +700,7 @@
    "word_roman": "tou",
    "word_source": "dialect-words",
    "char_roman": "teu",
-   "kind": "方言口语读(词表)vs文读(单字表)"
+   "kind": "文白/口语异读(两读皆可,词表优先)"
   },
   {
    "lang": "cjy",
@@ -704,7 +708,7 @@
    "word_roman": "fan",
    "word_source": "dialect-words",
    "char_roman": "faen",
-   "kind": "方言口语读(词表)vs文读(单字表)"
+   "kind": "文白/口语异读(两读皆可,词表优先)"
   },
   {
    "lang": "cjy",
@@ -712,7 +716,7 @@
    "word_roman": "fan",
    "word_source": "dialect-words",
    "char_roman": "faen",
-   "kind": "方言口语读(词表)vs文读(单字表)"
+   "kind": "文白/口语异读(两读皆可,词表优先)"
   },
   {
    "lang": "dongbei",
@@ -720,7 +724,7 @@
    "word_roman": "ta",
    "word_source": "dialect-words",
    "char_roman": "tha",
-   "kind": "方言口语读(词表)vs文读(单字表)"
+   "kind": "疑似普通话读音混入方言词表(单字表优先,待核)"
   },
   {
    "lang": "dongbei",
@@ -728,7 +732,7 @@
    "word_roman": "chu",
    "word_source": "dialect-words",
    "char_roman": "jhu",
-   "kind": "方言口语读(词表)vs文读(单字表)"
+   "kind": "疑似普通话读音混入方言词表(单字表优先,待核)"
   },
   {
    "lang": "dongbei",
@@ -736,7 +740,7 @@
    "word_roman": "qu",
    "word_source": "dialect-words",
    "char_roman": "y",
-   "kind": "方言口语读(词表)vs文读(单字表)"
+   "kind": "疑似普通话读音混入方言词表(单字表优先,待核)"
   },
   {
    "lang": "dongbei",
@@ -744,7 +748,7 @@
    "word_roman": "chi",
    "word_source": "dialect-words",
    "char_roman": "jhi",
-   "kind": "方言口语读(词表)vs文读(单字表)"
+   "kind": "疑似普通话读音混入方言词表(单字表优先,待核)"
   },
   {
    "lang": "dongbei",
@@ -752,7 +756,7 @@
    "word_roman": "ting",
    "word_source": "dialect-words",
    "char_roman": "thing",
-   "kind": "方言口语读(词表)vs文读(单字表)"
+   "kind": "文白/口语异读(两读皆可,词表优先)"
   },
   {
    "lang": "dongbei",
@@ -760,7 +764,7 @@
    "word_roman": "za",
    "word_source": "dialect-words",
    "char_roman": "a",
-   "kind": "方言口语读(词表)vs文读(单字表)"
+   "kind": "疑似普通话读音混入方言词表(单字表优先,待核)"
   },
   {
    "lang": "dongbei",
@@ -768,7 +772,7 @@
    "word_roman": "ku",
    "word_source": "dialect-words",
    "char_roman": "khu",
-   "kind": "方言口语读(词表)vs文读(单字表)"
+   "kind": "疑似普通话读音混入方言词表(单字表优先,待核)"
   },
   {
    "lang": "dongbei",
@@ -776,7 +780,7 @@
    "word_roman": "zuo",
    "word_source": "dialect-words",
    "char_roman": "uo",
-   "kind": "方言口语读(词表)vs文读(单字表)"
+   "kind": "疑似普通话读音混入方言词表(单字表优先,待核)"
   },
   {
    "lang": "dongbei",
@@ -784,7 +788,7 @@
    "word_roman": "ye",
    "word_source": "dialect-words",
    "char_roman": "ie",
-   "kind": "方言口语读(词表)vs文读(单字表)"
+   "kind": "疑似普通话读音混入方言词表(单字表优先,待核)"
   },
   {
    "lang": "dongbei",
@@ -792,7 +796,7 @@
    "word_roman": "tian",
    "word_source": "dialect-words",
    "char_roman": "thian",
-   "kind": "方言口语读(词表)vs文读(单字表)"
+   "kind": "疑似普通话读音混入方言词表(单字表优先,待核)"
   },
   {
    "lang": "dongbei",
@@ -800,7 +804,7 @@
    "word_roman": "tou",
    "word_source": "dialect-words",
    "char_roman": "thou",
-   "kind": "方言口语读(词表)vs文读(单字表)"
+   "kind": "疑似普通话读音混入方言词表(单字表优先,待核)"
   },
   {
    "lang": "dongbei",
@@ -808,7 +812,7 @@
    "word_roman": "hao",
    "word_source": "dialect-words",
    "char_roman": "hau",
-   "kind": "方言口语读(词表)vs文读(单字表)"
+   "kind": "疑似普通话读音混入方言词表(单字表优先,待核)"
   },
   {
    "lang": "dongbei",
@@ -816,7 +820,7 @@
    "word_roman": "jia",
    "word_source": "dialect-words",
    "char_roman": "ia",
-   "kind": "方言口语读(词表)vs文读(单字表)"
+   "kind": "疑似普通话读音混入方言词表(单字表优先,待核)"
   },
   {
    "lang": "dongbei",
@@ -824,7 +828,7 @@
    "word_roman": "xiao",
    "word_source": "dialect-words",
    "char_roman": "shiau",
-   "kind": "方言口语读(词表)vs文读(单字表)"
+   "kind": "疑似普通话读音混入方言词表(单字表优先,待核)"
   },
   {
    "lang": "dongbei",
@@ -832,7 +836,7 @@
    "word_roman": "kai",
    "word_source": "dialect-words",
    "char_roman": "khai",
-   "kind": "方言口语读(词表)vs文读(单字表)"
+   "kind": "疑似普通话读音混入方言词表(单字表优先,待核)"
   },
   {
    "lang": "dongbei",
@@ -840,7 +844,7 @@
    "word_roman": "xin",
    "word_source": "dialect-words",
    "char_roman": "shin",
-   "kind": "方言口语读(词表)vs文读(单字表)"
+   "kind": "疑似普通话读音混入方言词表(单字表优先,待核)"
   },
   {
    "lang": "dongbei",
@@ -848,7 +852,7 @@
    "word_roman": "qing",
    "word_source": "dialect-words",
    "char_roman": "ing",
-   "kind": "方言口语读(词表)vs文读(单字表)"
+   "kind": "疑似普通话读音混入方言词表(单字表优先,待核)"
   },
   {
    "lang": "dongbei",
@@ -856,7 +860,7 @@
    "word_roman": "xiang",
    "word_source": "dialect-words",
    "char_roman": "shiang",
-   "kind": "方言口语读(词表)vs文读(单字表)"
+   "kind": "疑似普通话读音混入方言词表(单字表优先,待核)"
   },
   {
    "lang": "dongbei",
@@ -864,7 +868,7 @@
    "word_roman": "wo",
    "word_source": "dialect-words",
    "char_roman": "uo",
-   "kind": "方言口语读(词表)vs文读(单字表)"
+   "kind": "疑似普通话读音混入方言词表(单字表优先,待核)"
   },
   {
    "lang": "dongbei",
@@ -872,7 +876,7 @@
    "word_roman": "xin",
    "word_source": "dialect-words",
    "char_roman": "shin",
-   "kind": "方言口语读(词表)vs文读(单字表)"
+   "kind": "疑似普通话读音混入方言词表(单字表优先,待核)"
   },
   {
    "lang": "dongbei",
@@ -880,7 +884,7 @@
    "word_roman": "jiu",
    "word_source": "dialect-words",
    "char_roman": "iou",
-   "kind": "方言口语读(词表)vs文读(单字表)"
+   "kind": "疑似普通话读音混入方言词表(单字表优先,待核)"
   },
   {
    "lang": "dongbei",
@@ -888,7 +892,7 @@
    "word_roman": "zao",
    "word_source": "dialect-words",
    "char_roman": "au",
-   "kind": "方言口语读(词表)vs文读(单字表)"
+   "kind": "疑似普通话读音混入方言词表(单字表优先,待核)"
   },
   {
    "lang": "dongbei",
@@ -896,7 +900,7 @@
    "word_roman": "xing",
    "word_source": "dialect-words",
    "char_roman": "shing",
-   "kind": "方言口语读(词表)vs文读(单字表)"
+   "kind": "疑似普通话读音混入方言词表(单字表优先,待核)"
   },
   {
    "lang": "dongbei",
@@ -904,7 +908,7 @@
    "word_roman": "si",
    "word_source": "dialect-words",
    "char_roman": "shi",
-   "kind": "方言口语读(词表)vs文读(单字表)"
+   "kind": "文白/口语异读(两读皆可,词表优先)"
   },
   {
    "lang": "dongbei",
@@ -912,7 +916,7 @@
    "word_roman": "yue",
    "word_source": "dialect-words",
    "char_roman": "ye",
-   "kind": "方言口语读(词表)vs文读(单字表)"
+   "kind": "疑似普通话读音混入方言词表(单字表优先,待核)"
   },
   {
    "lang": "dongbei",
@@ -920,7 +924,7 @@
    "word_roman": "you",
    "word_source": "dialect-words",
    "char_roman": "iou",
-   "kind": "方言口语读(词表)vs文读(单字表)"
+   "kind": "疑似普通话读音混入方言词表(单字表优先,待核)"
   },
   {
    "lang": "dongbei",
@@ -928,7 +932,7 @@
    "word_roman": "ge",
    "word_source": "dialect-words",
    "char_roman": "ke",
-   "kind": "方言口语读(词表)vs文读(单字表)"
+   "kind": "疑似普通话读音混入方言词表(单字表优先,待核)"
   },
   {
    "lang": "dongbei",
@@ -936,7 +940,7 @@
    "word_roman": "shui",
    "word_source": "dialect-words",
    "char_roman": "suei",
-   "kind": "方言口语读(词表)vs文读(单字表)"
+   "kind": "疑似普通话读音混入方言词表(单字表优先,待核)"
   },
   {
    "lang": "dongbei",
@@ -944,7 +948,7 @@
    "word_roman": "mei",
    "word_source": "dialect-words",
    "char_roman": "me",
-   "kind": "方言口语读(词表)vs文读(单字表)"
+   "kind": "疑似普通话读音混入方言词表(单字表优先,待核)"
   },
   {
    "lang": "dongbei",
@@ -952,7 +956,7 @@
    "word_roman": "ai",
    "word_source": "dialect-words",
    "char_roman": "nai",
-   "kind": "方言口语读(词表)vs文读(单字表)"
+   "kind": "疑似普通话读音混入方言词表(单字表优先,待核)"
   },
   {
    "lang": "dongbei",
@@ -960,7 +964,7 @@
    "word_roman": "kan",
    "word_source": "dialect-words",
    "char_roman": "khan",
-   "kind": "方言口语读(词表)vs文读(单字表)"
+   "kind": "疑似普通话读音混入方言词表(单字表优先,待核)"
   },
   {
    "lang": "dongbei",
@@ -968,7 +972,7 @@
    "word_roman": "yan",
    "word_source": "dialect-words",
    "char_roman": "ian",
-   "kind": "方言口语读(词表)vs文读(单字表)"
+   "kind": "疑似普通话读音混入方言词表(单字表优先,待核)"
   },
   {
    "lang": "dongbei",
@@ -976,7 +980,7 @@
    "word_roman": "shui",
    "word_source": "dialect-words",
    "char_roman": "suei",
-   "kind": "方言口语读(词表)vs文读(单字表)"
+   "kind": "疑似普通话读音混入方言词表(单字表优先,待核)"
   },
   {
    "lang": "dongbei",
@@ -984,7 +988,7 @@
    "word_roman": "xiao",
    "word_source": "dialect-words",
    "char_roman": "shiau",
-   "kind": "方言口语读(词表)vs文读(单字表)"
+   "kind": "疑似普通话读音混入方言词表(单字表优先,待核)"
   },
   {
    "lang": "dongbei",
@@ -992,7 +996,7 @@
    "word_roman": "hong",
    "word_source": "dialect-words",
    "char_roman": "hung",
-   "kind": "方言口语读(词表)vs文读(单字表)"
+   "kind": "疑似普通话读音混入方言词表(单字表优先,待核)"
   },
   {
    "lang": "dongbei",
@@ -1000,7 +1004,7 @@
    "word_roman": "cha",
    "word_source": "dialect-words",
    "char_roman": "jha",
-   "kind": "方言口语读(词表)vs文读(单字表)"
+   "kind": "疑似普通话读音混入方言词表(单字表优先,待核)"
   },
   {
    "lang": "dongbei",
@@ -1008,7 +1012,7 @@
    "word_roman": "luo",
    "word_source": "dialect-words",
    "char_roman": "la",
-   "kind": "方言口语读(词表)vs文读(单字表)"
+   "kind": "文白/口语异读(两读皆可,词表优先)"
   },
   {
    "lang": "dongbei",
@@ -1016,7 +1020,7 @@
    "word_roman": "xing",
    "word_source": "dialect-words",
    "char_roman": "hang",
-   "kind": "方言口语读(词表)vs文读(单字表)"
+   "kind": "文白/口语异读(两读皆可,词表优先)"
   },
   {
    "lang": "dongbei",
@@ -1024,7 +1028,7 @@
    "word_roman": "ji",
    "word_source": "dialect-words",
    "char_roman": "i",
-   "kind": "方言口语读(词表)vs文读(单字表)"
+   "kind": "疑似普通话读音混入方言词表(单字表优先,待核)"
   },
   {
    "lang": "dongbei",
@@ -1032,7 +1036,7 @@
    "word_roman": "jiang",
    "word_source": "dialect-words",
    "char_roman": "iang",
-   "kind": "方言口语读(词表)vs文读(单字表)"
+   "kind": "疑似普通话读音混入方言词表(单字表优先,待核)"
   },
   {
    "lang": "dongbei",
@@ -1040,7 +1044,7 @@
    "word_roman": "zou",
    "word_source": "dialect-words",
    "char_roman": "ou",
-   "kind": "方言口语读(词表)vs文读(单字表)"
+   "kind": "疑似普通话读音混入方言词表(单字表优先,待核)"
   },
   {
    "lang": "dongbei",
@@ -1048,7 +1052,7 @@
    "word_roman": "qi",
    "word_source": "dialect-words",
    "char_roman": "i",
-   "kind": "方言口语读(词表)vs文读(单字表)"
+   "kind": "疑似普通话读音混入方言词表(单字表优先,待核)"
   },
   {
    "lang": "dongbei",
@@ -1056,7 +1060,7 @@
    "word_roman": "jin",
    "word_source": "dialect-words",
    "char_roman": "in",
-   "kind": "方言口语读(词表)vs文读(单字表)"
+   "kind": "疑似普通话读音混入方言词表(单字表优先,待核)"
   },
   {
    "lang": "dongbei",
@@ -1064,7 +1068,7 @@
    "word_roman": "yuan",
    "word_source": "dialect-words",
    "char_roman": "yan",
-   "kind": "方言口语读(词表)vs文读(单字表)"
+   "kind": "疑似普通话读音混入方言词表(单字表优先,待核)"
   },
   {
    "lang": "dongbei",
@@ -1072,7 +1076,7 @@
    "word_roman": "jiu",
    "word_source": "dialect-words",
    "char_roman": "iou",
-   "kind": "方言口语读(词表)vs文读(单字表)"
+   "kind": "疑似普通话读音混入方言词表(单字表优先,待核)"
   },
   {
    "lang": "dongbei",
@@ -1080,7 +1084,7 @@
    "word_roman": "zui",
    "word_source": "dialect-words",
    "char_roman": "uei",
-   "kind": "方言口语读(词表)vs文读(单字表)"
+   "kind": "疑似普通话读音混入方言词表(单字表优先,待核)"
   },
   {
    "lang": "dongbei",
@@ -1088,7 +1092,7 @@
    "word_roman": "xing",
    "word_source": "dialect-words",
    "char_roman": "shing",
-   "kind": "方言口语读(词表)vs文读(单字表)"
+   "kind": "疑似普通话读音混入方言词表(单字表优先,待核)"
   },
   {
    "lang": "dongbei",
@@ -1096,7 +1100,7 @@
    "word_roman": "jin",
    "word_source": "dialect-words",
    "char_roman": "in",
-   "kind": "方言口语读(词表)vs文读(单字表)"
+   "kind": "疑似普通话读音混入方言词表(单字表优先,待核)"
   },
   {
    "lang": "dongbei",
@@ -1104,7 +1108,7 @@
    "word_roman": "qian",
    "word_source": "dialect-words",
    "char_roman": "ian",
-   "kind": "方言口语读(词表)vs文读(单字表)"
+   "kind": "疑似普通话读音混入方言词表(单字表优先,待核)"
   },
   {
    "lang": "dongbei",
@@ -1112,7 +1116,7 @@
    "word_roman": "yin",
    "word_source": "dialect-words",
    "char_roman": "in",
-   "kind": "方言口语读(词表)vs文读(单字表)"
+   "kind": "文白/口语异读(两读皆可,词表优先)"
   },
   {
    "lang": "dongbei",
@@ -1120,7 +1124,7 @@
    "word_roman": "chang",
    "word_source": "dialect-words",
    "char_roman": "zhang",
-   "kind": "方言口语读(词表)vs文读(单字表)"
+   "kind": "文白/口语异读(两读皆可,词表优先)"
   },
   {
    "lang": "dongbei",
@@ -1128,7 +1132,7 @@
    "word_roman": "yu",
    "word_source": "dialect-words",
    "char_roman": "y",
-   "kind": "方言口语读(词表)vs文读(单字表)"
+   "kind": "文白/口语异读(两读皆可,词表优先)"
   },
   {
    "lang": "gan",
@@ -1136,7 +1140,7 @@
    "word_roman": "nin",
    "word_source": "dialect-words",
    "char_roman": "lin",
-   "kind": "方言口语读(词表)vs文读(单字表)"
+   "kind": "文白/口语异读(两读皆可,词表优先)"
   },
   {
    "lang": "gan",
@@ -1144,7 +1148,7 @@
    "word_roman": "ta",
    "word_source": "dialect-words",
    "char_roman": "tha",
-   "kind": "方言口语读(词表)vs文读(单字表)"
+   "kind": "疑似普通话读音混入方言词表(单字表优先,待核)"
   },
   {
    "lang": "gan",
@@ -1152,7 +1156,7 @@
    "word_roman": "loi",
    "word_source": "dialect-words",
    "char_roman": "lai",
-   "kind": "方言口语读(词表)vs文读(单字表)"
+   "kind": "文白/口语异读(两读皆可,词表优先)"
   },
   {
    "lang": "gan",
@@ -1160,7 +1164,7 @@
    "word_roman": "cud",
    "word_source": "dialect-words",
    "char_roman": "zhit",
-   "kind": "方言口语读(词表)vs文读(单字表)"
+   "kind": "文白/口语异读(两读皆可,词表优先)"
   },
   {
    "lang": "gan",
@@ -1168,7 +1172,7 @@
    "word_roman": "qia",
    "word_source": "dialect-words",
    "char_roman": "qiaq",
-   "kind": "方言口语读(词表)vs文读(单字表)"
+   "kind": "文白/口语异读(两读皆可,词表优先)"
   },
   {
    "lang": "gan",
@@ -1176,7 +1180,7 @@
    "word_roman": "tang",
    "word_source": "dialect-words",
    "char_roman": "thin",
-   "kind": "方言口语读(词表)vs文读(单字表)"
+   "kind": "文白/口语异读(两读皆可,词表优先)"
   },
   {
    "lang": "gan",
@@ -1184,7 +1188,7 @@
    "word_roman": "miang",
    "word_source": "dialect-words",
    "char_roman": "min",
-   "kind": "方言口语读(词表)vs文读(单字表)"
+   "kind": "文白/口语异读(两读皆可,词表优先)"
   },
   {
    "lang": "gan",
@@ -1192,7 +1196,7 @@
    "word_roman": "ku",
    "word_source": "dialect-words",
    "char_roman": "khuq",
-   "kind": "方言口语读(词表)vs文读(单字表)"
+   "kind": "疑似普通话读音混入方言词表(单字表优先,待核)"
   },
   {
    "lang": "gan",
@@ -1200,7 +1204,7 @@
    "word_roman": "co",
    "word_source": "dialect-words",
    "char_roman": "zho",
-   "kind": "方言口语读(词表)vs文读(单字表)"
+   "kind": "文白/口语异读(两读皆可,词表优先)"
   },
   {
    "lang": "gan",
@@ -1208,7 +1212,7 @@
    "word_roman": "sang",
    "word_source": "dialect-words",
    "char_roman": "sin",
-   "kind": "方言口语读(词表)vs文读(单字表)"
+   "kind": "文白/口语异读(两读皆可,词表优先)"
   },
   {
    "lang": "gan",
@@ -1216,7 +1220,7 @@
    "word_roman": "tai",
    "word_source": "dialect-words",
    "char_roman": "tho",
-   "kind": "方言口语读(词表)vs文读(单字表)"
+   "kind": "文白/口语异读(两读皆可,词表优先)"
   },
   {
    "lang": "gan",
@@ -1224,7 +1228,7 @@
    "word_roman": "tien",
    "word_source": "dialect-words",
    "char_roman": "thien",
-   "kind": "方言口语读(词表)vs文读(单字表)"
+   "kind": "文白/口语异读(两读皆可,词表优先)"
   },
   {
    "lang": "gan",
@@ -1232,7 +1236,7 @@
    "word_roman": "teu",
    "word_source": "dialect-words",
    "char_roman": "theu",
-   "kind": "方言口语读(词表)vs文读(单字表)"
+   "kind": "文白/口语异读(两读皆可,词表优先)"
   },
   {
    "lang": "gan",
@@ -1240,7 +1244,7 @@
    "word_roman": "hao",
    "word_source": "dialect-words",
    "char_roman": "hau",
-   "kind": "方言口语读(词表)vs文读(单字表)"
+   "kind": "疑似普通话读音混入方言词表(单字表优先,待核)"
   },
   {
    "lang": "gan",
@@ -1248,7 +1252,7 @@
    "word_roman": "xiao",
    "word_source": "dialect-words",
    "char_roman": "shieu",
-   "kind": "方言口语读(词表)vs文读(单字表)"
+   "kind": "疑似普通话读音混入方言词表(单字表优先,待核)"
   },
   {
    "lang": "gan",
@@ -1256,7 +1260,7 @@
    "word_roman": "nien",
    "word_source": "dialect-words",
    "char_roman": "nyien",
-   "kind": "方言口语读(词表)vs文读(单字表)"
+   "kind": "文白/口语异读(两读皆可,词表优先)"
   },
   {
    "lang": "gan",
@@ -1264,7 +1268,7 @@
    "word_roman": "koi",
    "word_source": "dialect-words",
    "char_roman": "khai",
-   "kind": "方言口语读(词表)vs文读(单字表)"
+   "kind": "文白/口语异读(两读皆可,词表优先)"
   },
   {
    "lang": "gan",
@@ -1272,7 +1276,7 @@
    "word_roman": "xin",
    "word_source": "dialect-words",
    "char_roman": "shin",
-   "kind": "方言口语读(词表)vs文读(单字表)"
+   "kind": "疑似普通话读音混入方言词表(单字表优先,待核)"
   },
   {
    "lang": "gan",
@@ -1280,7 +1284,7 @@
    "word_roman": "qia",
    "word_source": "dialect-words",
    "char_roman": "khat",
-   "kind": "方言口语读(词表)vs文读(单字表)"
+   "kind": "疑似普通话读音混入方言词表(单字表优先,待核)"
   },
   {
    "lang": "gan",
@@ -1288,7 +1292,7 @@
    "word_roman": "cin",
    "word_source": "dialect-words",
    "char_roman": "qin",
-   "kind": "方言口语读(词表)vs文读(单字表)"
+   "kind": "文白/口语异读(两读皆可,词表优先)"
   },
   {
    "lang": "gan",
@@ -1296,7 +1300,7 @@
    "word_roman": "siong",
    "word_source": "dialect-words",
    "char_roman": "shiong",
-   "kind": "方言口语读(词表)vs文读(单字表)"
+   "kind": "文白/口语异读(两读皆可,词表优先)"
   },
   {
    "lang": "gan",
@@ -1304,7 +1308,7 @@
    "word_roman": "su",
    "word_source": "dialect-words",
    "char_roman": "siu",
-   "kind": "方言口语读(词表)vs文读(单字表)"
+   "kind": "文白/口语异读(两读皆可,词表优先)"
   },
   {
    "lang": "gan",
@@ -1312,7 +1316,7 @@
    "word_roman": "xin",
    "word_source": "dialect-words",
    "char_roman": "shin",
-   "kind": "方言口语读(词表)vs文读(单字表)"
+   "kind": "疑似普通话读音混入方言词表(单字表优先,待核)"
   },
   {
    "lang": "gan",
@@ -1320,7 +1324,7 @@
    "word_roman": "ngid",
    "word_source": "dialect-words",
    "char_roman": "lit",
-   "kind": "方言口语读(词表)vs文读(单字表)"
+   "kind": "文白/口语异读(两读皆可,词表优先)"
   },
   {
    "lang": "gan",
@@ -1328,7 +1332,7 @@
    "word_roman": "zao",
    "word_source": "dialect-words",
    "char_roman": "zau",
-   "kind": "方言口语读(词表)vs文读(单字表)"
+   "kind": "疑似普通话读音混入方言词表(单字表优先,待核)"
   },
   {
    "lang": "gan",
@@ -1336,7 +1340,7 @@
    "word_roman": "xin",
    "word_source": "dialect-words",
    "char_roman": "shin",
-   "kind": "方言口语读(词表)vs文读(单字表)"
+   "kind": "文白/口语异读(两读皆可,词表优先)"
   },
   {
    "lang": "gan",
@@ -1344,7 +1348,7 @@
    "word_roman": "ngiet",
    "word_source": "dialect-words",
    "char_roman": "nyyot",
-   "kind": "方言口语读(词表)vs文读(单字表)"
+   "kind": "文白/口语异读(两读皆可,词表优先)"
   },
   {
    "lang": "gan",
@@ -1352,7 +1356,7 @@
    "word_roman": "loi",
    "word_source": "dialect-words",
    "char_roman": "lai",
-   "kind": "方言口语读(词表)vs文读(单字表)"
+   "kind": "文白/口语异读(两读皆可,词表优先)"
   },
   {
    "lang": "gan",
@@ -1360,7 +1364,7 @@
    "word_roman": "hoi",
    "word_source": "dialect-words",
    "char_roman": "hai",
-   "kind": "方言口语读(词表)vs文读(单字表)"
+   "kind": "文白/口语异读(两读皆可,词表优先)"
   },
   {
    "lang": "gan",
@@ -1368,7 +1372,7 @@
    "word_roman": "sang",
    "word_source": "dialect-words",
    "char_roman": "sen",
-   "kind": "方言口语读(词表)vs文读(单字表)"
+   "kind": "文白/口语异读(两读皆可,词表优先)"
   },
   {
    "lang": "gan",
@@ -1376,7 +1380,7 @@
    "word_roman": "pag",
    "word_source": "dialect-words",
    "char_roman": "phet",
-   "kind": "方言口语读(词表)vs文读(单字表)"
+   "kind": "文白/口语异读(两读皆可,词表优先)"
   },
   {
    "lang": "gan",
@@ -1384,7 +1388,7 @@
    "word_roman": "kon",
    "word_source": "dialect-words",
    "char_roman": "khon",
-   "kind": "方言口语读(词表)vs文读(单字表)"
+   "kind": "文白/口语异读(两读皆可,词表优先)"
   },
   {
    "lang": "gan",
@@ -1392,7 +1396,7 @@
    "word_roman": "soi",
    "word_source": "dialect-words",
    "char_roman": "sui",
-   "kind": "方言口语读(词表)vs文读(单字表)"
+   "kind": "文白/口语异读(两读皆可,词表优先)"
   },
   {
    "lang": "gan",
@@ -1400,7 +1404,7 @@
    "word_roman": "xiao",
    "word_source": "dialect-words",
    "char_roman": "shieu",
-   "kind": "方言口语读(词表)vs文读(单字表)"
+   "kind": "疑似普通话读音混入方言词表(单字表优先,待核)"
   },
   {
    "lang": "gan",
@@ -1408,7 +1412,7 @@
    "word_roman": "sang",
    "word_source": "dialect-words",
    "char_roman": "sin",
-   "kind": "方言口语读(词表)vs文读(单字表)"
+   "kind": "文白/口语异读(两读皆可,词表优先)"
   },
   {
    "lang": "gan",
@@ -1416,7 +1420,7 @@
    "word_roman": "tang",
    "word_source": "dialect-words",
    "char_roman": "thin",
-   "kind": "方言口语读(词表)vs文读(单字表)"
+   "kind": "文白/口语异读(两读皆可,词表优先)"
   },
   {
    "lang": "gan",
@@ -1424,7 +1428,7 @@
    "word_roman": "log",
    "word_source": "dialect-words",
    "char_roman": "loq",
-   "kind": "方言口语读(词表)vs文读(单字表)"
+   "kind": "文白/口语异读(两读皆可,词表优先)"
   },
   {
    "lang": "gan",
@@ -1432,7 +1436,7 @@
    "word_roman": "hang",
    "word_source": "dialect-words",
    "char_roman": "hen",
-   "kind": "方言口语读(词表)vs文读(单字表)"
+   "kind": "疑似普通话读音混入方言词表(单字表优先,待核)"
   },
   {
    "lang": "gan",
@@ -1440,7 +1444,7 @@
    "word_roman": "gong",
    "word_source": "dialect-words",
    "char_roman": "kong",
-   "kind": "方言口语读(词表)vs文读(单字表)"
+   "kind": "文白/口语异读(两读皆可,词表优先)"
   },
   {
    "lang": "gan",
@@ -1448,7 +1452,7 @@
    "word_roman": "gong",
    "word_source": "dialect-words",
    "char_roman": "kong",
-   "kind": "方言口语读(词表)vs文读(单字表)"
+   "kind": "文白/口语异读(两读皆可,词表优先)"
   },
   {
    "lang": "gan",
@@ -1456,7 +1460,7 @@
    "word_roman": "xiang",
    "word_source": "dialect-words",
    "char_roman": "shiang",
-   "kind": "方言口语读(词表)vs文读(单字表)"
+   "kind": "文白/口语异读(两读皆可,词表优先)"
   },
   {
    "lang": "gan",
@@ -1464,7 +1468,7 @@
    "word_roman": "ngin",
    "word_source": "dialect-words",
    "char_roman": "nyin",
-   "kind": "方言口语读(词表)vs文读(单字表)"
+   "kind": "文白/口语异读(两读皆可,词表优先)"
   },
   {
    "lang": "gan",
@@ -1472,7 +1476,7 @@
    "word_roman": "ngin",
    "word_source": "dialect-words",
    "char_roman": "nyin",
-   "kind": "方言口语读(词表)vs文读(单字表)"
+   "kind": "文白/口语异读(两读皆可,词表优先)"
   },
   {
    "lang": "gan",
@@ -1480,7 +1484,7 @@
    "word_roman": "cong",
    "word_source": "dialect-words",
    "char_roman": "zong",
-   "kind": "方言口语读(词表)vs文读(单字表)"
+   "kind": "文白/口语异读(两读皆可,词表优先)"
   },
   {
    "lang": "gan",
@@ -1488,7 +1492,7 @@
    "word_roman": "cong",
    "word_source": "dialect-words",
    "char_roman": "zong",
-   "kind": "方言口语读(词表)vs文读(单字表)"
+   "kind": "文白/口语异读(两读皆可,词表优先)"
   },
   {
    "lang": "gan",
@@ -1496,7 +1500,7 @@
    "word_roman": "koi",
    "word_source": "dialect-words",
    "char_roman": "khai",
-   "kind": "方言口语读(词表)vs文读(单字表)"
+   "kind": "文白/口语异读(两读皆可,词表优先)"
   },
   {
    "lang": "gan",
@@ -1504,7 +1508,7 @@
    "word_roman": "teu",
    "word_source": "dialect-words",
    "char_roman": "theu",
-   "kind": "方言口语读(词表)vs文读(单字表)"
+   "kind": "文白/口语异读(两读皆可,词表优先)"
   },
   {
    "lang": "gan",
@@ -1512,7 +1516,7 @@
    "word_roman": "bi",
    "word_source": "dialect-words",
    "char_roman": "fii",
-   "kind": "方言口语读(词表)vs文读(单字表)"
+   "kind": "文白/口语异读(两读皆可,词表优先)"
   },
   {
    "lang": "gan",
@@ -1520,7 +1524,7 @@
    "word_roman": "bi",
    "word_source": "dialect-words",
    "char_roman": "fii",
-   "kind": "方言口语读(词表)vs文读(单字表)"
+   "kind": "文白/口语异读(两读皆可,词表优先)"
   },
   {
    "lang": "hak",
@@ -1528,7 +1532,7 @@
    "word_roman": "ngi",
    "word_source": "dialect-words",
    "char_roman": "ni",
-   "kind": "方言口语读(词表)vs文读(单字表)"
+   "kind": "文白/口语异读(两读皆可,词表优先)"
   },
   {
    "lang": "hak",
@@ -1536,7 +1540,7 @@
    "word_roman": "ngib",
    "word_source": "dialect-words",
    "char_roman": "ngip",
-   "kind": "方言口语读(词表)vs文读(单字表)"
+   "kind": "文白/口语异读(两读皆可,词表优先)"
   },
   {
    "lang": "hak",
@@ -1544,7 +1548,7 @@
    "word_roman": "cud",
    "word_source": "dialect-words",
    "char_roman": "zhut",
-   "kind": "方言口语读(词表)vs文读(单字表)"
+   "kind": "文白/口语异读(两读皆可,词表优先)"
   },
   {
    "lang": "hak",
@@ -1552,7 +1556,7 @@
    "word_roman": "miang",
    "word_source": "dialect-words",
    "char_roman": "min",
-   "kind": "方言口语读(词表)vs文读(单字表)"
+   "kind": "文白/口语异读(两读皆可,词表优先)"
   },
   {
    "lang": "hak",
@@ -1560,7 +1564,7 @@
    "word_roman": "kug",
    "word_source": "dialect-words",
    "char_roman": "khuk",
-   "kind": "方言口语读(词表)vs文读(单字表)"
+   "kind": "文白/口语异读(两读皆可,词表优先)"
   },
   {
    "lang": "hak",
@@ -1568,7 +1572,7 @@
    "word_roman": "co",
    "word_source": "dialect-words",
    "char_roman": "zho",
-   "kind": "方言口语读(词表)vs文读(单字表)"
+   "kind": "文白/口语异读(两读皆可,词表优先)"
   },
   {
    "lang": "hak",
@@ -1576,7 +1580,7 @@
    "word_roman": "ya",
    "word_source": "dialect-words",
    "char_roman": "ia",
-   "kind": "方言口语读(词表)vs文读(单字表)"
+   "kind": "文白/口语异读(两读皆可,词表优先)"
   },
   {
    "lang": "hak",
@@ -1584,7 +1588,7 @@
    "word_roman": "tai",
    "word_source": "dialect-words",
    "char_roman": "thai",
-   "kind": "方言口语读(词表)vs文读(单字表)"
+   "kind": "文白/口语异读(两读皆可,词表优先)"
   },
   {
    "lang": "hak",
@@ -1592,7 +1596,7 @@
    "word_roman": "tien",
    "word_source": "dialect-words",
    "char_roman": "thien",
-   "kind": "方言口语读(词表)vs文读(单字表)"
+   "kind": "文白/口语异读(两读皆可,词表优先)"
   },
   {
    "lang": "hak",
@@ -1600,7 +1604,7 @@
    "word_roman": "ho",
    "word_source": "dialect-words",
    "char_roman": "hau",
-   "kind": "方言口语读(词表)vs文读(单字表)"
+   "kind": "文白/口语异读(两读皆可,词表优先)"
   },
   {
    "lang": "hak",
@@ -1608,7 +1612,7 @@
    "word_roman": "nien",
    "word_source": "dialect-words",
    "char_roman": "ngian",
-   "kind": "方言口语读(词表)vs文读(单字表)"
+   "kind": "文白/口语异读(两读皆可,词表优先)"
   },
   {
    "lang": "hak",
@@ -1616,7 +1620,7 @@
    "word_roman": "cin",
    "word_source": "dialect-words",
    "char_roman": "zhin",
-   "kind": "方言口语读(词表)vs文读(单字表)"
+   "kind": "文白/口语异读(两读皆可,词表优先)"
   }
  ],
  "dedup_removed": 0,

@@ -59,6 +59,9 @@ def readme_section(index,words,chars):
   _seen.add(k); recent.append(e)
   if len(recent)>=10: break
  ch=load_meta("changes.json"); summ=ch.get("summary",{})
+ _bk=(load_meta("conflicts.json") or {}).get("by_kind",{})
+ _sus=sum(v for k,v in _bk.items() if "疑似" in k); _legit=sum(v for k,v in _bk.items() if "疑似" not in k)
+ _kind_note=f"（合法异读 {_legit} · 疑似普通话混入待核 {_sus}）" if _bk else ""
  pruned=ch.get("pruned",[])[:10]; resolved=ch.get("resolved",[])[:10]
  L=["<!-- lexicon-auto:start -->\n","## 词库一览\n\n",
  f"**{fmt(st.get('word_entries_dedup',st['word_entries']))}** 条词表（去重） · **{fmt(st.get('char_entries_dedup',st['char_entries']))}** 字单字表（去重） · 覆盖 **{st['covered_langs']}/{st['expected_langs']}** 种语言 · 更新 {index['generated']}\n\n",
@@ -74,7 +77,7 @@ def readme_section(index,words,chars):
   L+=[f"| {esc(e.get('text',''))} | {esc(trans_of(e))} | {esc(norm(e.get('roman','')))} | {esc(entry_name(e))} |\n" for e in recent]
  else: L+=["暂无新增记录。\n"]
  L+=["\n### ✨ 优化变化\n\n",
- f"均分 {summ.get('avg_score','-')} · 淘汰 {summ.get('pruned_low_quality',len(pruned))} · 择优 {summ.get('conflicts_resolved_high_freq',len(resolved))} · 同字异读 {st['word_char_conflicts']} 处（[明细](data/meta/conflicts.json)）\n"]
+ f"均分 {summ.get('avg_score','-')} · 淘汰 {summ.get('pruned_low_quality',len(pruned))} · 择优 {summ.get('conflicts_resolved_high_freq',len(resolved))} · 同字异读 {st['word_char_conflicts']} 处{_kind_note}（[明细](data/meta/conflicts.json)）\n"]
  for title,items in [("淘汰",pruned),("择优",resolved)]:
   if items:
    L+=[f"\n{title}：\n\n| 词 | 保留 | 淘汰 | 语言 |\n| --- | --- | --- | --- |\n"]

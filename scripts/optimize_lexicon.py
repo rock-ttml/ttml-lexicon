@@ -156,8 +156,19 @@ def conflict_registry():
         for e in d["entries"]:
             wmap[(d["lang"], e["text"])] = (norm(e["roman"]), e.get("source", ""))
     by_lang = {}
+    by_kind = {}
     samples = []
     total = 0
+    # 普通话单字读音(去声调),用于识别方言词表混入普通话拼音
+    import unicodedata
+    def strip_tone(x):
+        x = unicodedata.normalize("NFD", x)
+        return "".join(c for c in x if not unicodedata.combining(c)).replace("ü", "u").lower()
+    zh_map = {}
+    zp = ROOT / "data" / "char" / "zh.json"
+    if zp.exists():
+        for e in json.loads(zp.read_text(encoding="utf-8"))["entries"]:
+            zh_map[e["text"]] = strip_tone(norm(e["roman"]))
     for p in sorted((ROOT / "data" / "char").glob("*.json")):
         d = json.loads(p.read_text(encoding="utf-8"))
         for e in d["entries"]:
@@ -165,14 +176,20 @@ def conflict_registry():
             if w and w[0] != norm(e["roman"]):
                 total += 1
                 by_lang[d["lang"]] = by_lang.get(d["lang"], 0) + 1
+                if d["lang"] == "yue":
+                    kind = "合法多音(粤语,按词取词表)"
+                elif zh_map.get(e["text"]) and strip_tone(w[0]) == zh_map[e["text"]]:
+                    kind = "疑似普通话读音混入方言词表(单字表优先,待核)"
+                elif d["lang"] in DIALECTS:
+                    kind = "文白/口语异读(两读皆可,词表优先)"
+                else:
+                    kind = "同字异读(词表优先)"
+                by_kind[kind] = by_kind.get(kind, 0) + 1
                 if len(samples) < 200:
-                    kind = ("粤语多音字(两读皆可,按词取词表)" if d["lang"] == "yue"
-                            else "方言口语读(词表)vs文读(单字表)" if d["lang"] in DIALECTS
-                            else "同字异读(词表优先)")
                     samples.append({"lang": d["lang"], "text": e["text"],
                                     "word_roman": w[0], "word_source": w[1],
                                     "char_roman": norm(e["roman"]), "kind": kind})
-    return total, by_lang, samples
+    return total, by_lang, samples, by_kind
 
 def main(check=False):
     report = {"normalized": 0, "junk_removed": 0, "junk_samples": [],
@@ -199,9 +216,10 @@ def main(check=False):
             if not check:
                 d["entries"] = out; d["count"] = len(out)
                 p.write_text(json.dumps(d, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
-    total, by_lang, samples = conflict_registry()
+    total, by_lang, samples, by_kind = conflict_registry()
     report["word_char_conflicts"] = total
     report["conflicts_by_lang"] = by_lang
+    report["conflicts_by_kind"] = by_kind
     if not check:
         meta = ROOT / "data" / "meta"; meta.mkdir(exist_ok=True)
         day = datetime.now(timezone(timedelta(hours=8))).strftime("%Y-%m-%d")
@@ -209,7 +227,7 @@ def main(check=False):
             "updated": day,
             "note": "词表/单字表同字异读登记:不删数据,工具取词表读音优先、单字表兜底;"
                     "方言多为口语读vs文读、粤语多为多音字,两边都可能是对的,供人工核对。",
-            "word_char_conflicts": total, "by_lang": by_lang, "samples": samples,
+            "word_char_conflicts": total, "by_lang": by_lang, "by_kind": by_kind, "samples": samples,
             "dedup_removed": report["dedup_removed"], "dedup_samples": report["dedup_samples"],
             "junk_removed": report["junk_removed"], "junk_samples": report["junk_samples"],
         }, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
