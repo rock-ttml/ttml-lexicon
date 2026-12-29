@@ -34,14 +34,11 @@
 质量评分 65325 条（均分 20.6）· 淘汰低质 0 条 · 冲突择优 0 处 · 词表/单字表冲突 740 处（以词表为准）
 
 <details>
-<summary><b>🌐 各语言条数（27 种，点开看）</b></summary>
+<summary><b>🌐 各语言条数（23 种，点开看）</b></summary>
 
 | 语言 | 词表 | 单字表 |
 | --- | ---: | ---: |
-| [苏州话（旧表，已并入吴语）](data/suzhou.json) | 139 | 8206 |
-| [吴语](data/wuu.json) | 126 | 8060 |
-| [上海话（旧表，已并入吴语）](data/shanghai.json) | 132 | 6731 |
-| [绍兴话（旧表，已并入吴语）](data/shaoxing.json) | 141 | 6423 |
+| [吴语](data/wuu.json) | 735 | 29420 |
 | [晋语](data/cjy.json) | 109 | 5036 |
 | [湘语](data/hsn.json) | 111 | 4979 |
 | [东北话](data/dongbei.json) | 118 | 4900 |
@@ -54,7 +51,6 @@
 | [意大利语](data/it.json) | 200 | 0 |
 | [荷兰语](data/nl.json) | 200 | 0 |
 | [瑞典语](data/sv.json) | 200 | 0 |
-| [越白（旧表，已并入吴语）](data/yuebai.json) | 197 | 0 |
 | [闽南语](data/nan.json) | 178 | 0 |
 | [古苗语](data/gumiao.json) | 174 | 0 |
 | [苗语](data/hmn.json) | 142 | 0 |
@@ -99,7 +95,7 @@ logs/fetch/            每日抓包日志（latest.md 为最新）
 scripts/               校验、索引、抓包、自我升级
 ```
 
-语言代码与工具一致：`yue` 粤语、`nan` 闽南语、`hak` 客家话、`wuu` 吴语、`zhuji` 蛮讲话（温州泰顺）、`sichuan` 四川话、`hsn` 湘语、`gan` 赣语、`cjy` 晋语、`dongbei` 东北话、`hmn` 苗语、`gumiao` 古苗语、`ja` 日语、`ko` 韩语、`th` 泰语、`vi` 越南语、`ru` 俄语、`uk` 乌克兰语。`shaoxing`/`suzhou`/`shanghai`/`yuebai` 为旧表（已并入吴语），新词条进 `wuu`。
+语言代码与工具一致：`yue` 粤语、`nan` 闽南语、`hak` 客家话、`wuu` 吴语、`zhuji` 蛮讲话（温州泰顺）、`sichuan` 四川话、`hsn` 湘语、`gan` 赣语、`cjy` 晋语、`dongbei` 东北话、`hmn` 苗语、`gumiao` 古苗语、`ja` 日语、`ko` 韩语、`th` 泰语、`vi` 越南语、`ru` 俄语、`uk` 乌克兰语。吴语新词条进 `wuu`。
 
 工具导出格式：`{"format":"ttml-lexicon","version":1,"langs":{"gumiao":{"蝴蝶妈妈":"mais bangx mais lief"}},"translations":{...}}`，导入同格式合并（冲突保留本机并报告）。
 

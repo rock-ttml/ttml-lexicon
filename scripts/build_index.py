@@ -4,6 +4,19 @@ import json, hashlib, re
 from datetime import date
 from pathlib import Path
 ROOT=Path(__file__).resolve().parent.parent
+# 旧吴语分表已并入吴语：数据文件保留后台兼容，README/STATS 展示只列吴语一项（条数合并）
+HIDDEN_ALIAS={"suzhou":"wuu","shanghai":"wuu","shaoxing":"wuu","yuebai":"wuu"}
+def disp_lang(lang): return HIDDEN_ALIAS.get(lang,lang)
+def disp_name(lang,name=None): return "吴语" if disp_lang(lang)=="wuu" else (name or lang)
+def entry_name(e): return disp_name(e.get("lang",""),e.get("name") or e.get("lang",""))
+def aggregate(tables):
+ out={}
+ for x in tables:
+  k=disp_lang(x["lang"])
+  if k not in out: out[k]={**x,"lang":k,"name":disp_name(x["lang"],x["name"]),"count":0}
+  out[k]["count"]+=x["count"]
+  if x["lang"]==k: out[k].update({"name":x["name"],"file":x["file"]})
+ return list(out.values())
 EXPECTED=["yue","nan","hak","wuu","zhuji","sichuan","hsn","gan","cjy","dongbei","hmn","gumiao","zh","ja","ko","ru","uk","el","ar","he","th","hi","fa","mr","bg","sr","mk","be","vi","id","ms","tl","fr","de","es","pt","it","nl","sv","tr","pl","cs","da","fi","ro","hu"]
 def scan(folder,prefix):
  out=[]
@@ -29,7 +42,7 @@ def readme_section(index,words,chars):
   dates=sorted({e.get("date","") for e in recent if e.get("date")})
   srcs=sorted({e.get("source","") for e in recent if e.get("source")})
   L+=[f"{'、'.join(dates)} · 来源 {'、'.join(srcs)}\n\n","| 词 | 读音 | 语言 |\n| --- | --- | --- |\n"]
-  L+=[f"| {esc(e.get('text',''))} | {esc(norm(e.get('roman','')))} | {esc(e.get('name') or e.get('lang',''))} |\n" for e in recent]
+  L+=[f"| {esc(e.get('text',''))} | {esc(norm(e.get('roman','')))} | {esc(entry_name(e))} |\n" for e in recent]
  else: L+=["暂无新增记录。\n"]
  L+=["\n### ✨ 优化变化\n\n",
  f"质量评分 {summ.get('entries_scored','-')} 条（均分 {summ.get('avg_score','-')}）· 淘汰低质 {summ.get('pruned_low_quality',len(pruned))} 条 · 冲突择优 {summ.get('conflicts_resolved_high_freq',len(resolved))} 处 · 词表/单字表冲突 {st['word_char_conflicts']} 处（以词表为准）\n"]
@@ -39,10 +52,10 @@ def readme_section(index,words,chars):
    for e in items:
     keep=e.get("keep") or e.get("kept") or e.get("roman") or e.get("winner") or ""
     drop=e.get("drop") or e.get("dropped") or e.get("removed") or e.get("loser") or ""
-    L+=[f"| {esc(e.get('text',''))} | {esc(norm(keep))} | {esc(norm(drop))} | {esc(e.get('name') or e.get('lang',''))} |\n"]
- cmap={x["lang"]:x for x in chars}; langs={}
- for x in words: langs[x["lang"]]={"name":x["name"],"word":x["count"],"char":cmap.get(x["lang"],{}).get("count",0),"file":x["file"]}
- for x in chars:
+    L+=[f"| {esc(e.get('text',''))} | {esc(norm(keep))} | {esc(norm(drop))} | {esc(entry_name(e))} |\n"]
+ cmap={x["lang"]:x for x in aggregate(chars)}; langs={}
+ for x in aggregate(words): langs[x["lang"]]={"name":x["name"],"word":x["count"],"char":cmap.get(x["lang"],{}).get("count",0),"file":x["file"]}
+ for x in aggregate(chars):
   if x["lang"] not in langs: langs[x["lang"]]={"name":x["name"],"word":0,"char":x["count"],"file":x["file"]}
  L+=[f"\n<details>\n<summary><b>🌐 各语言条数（{len(langs)} 种，点开看）</b></summary>\n\n","| 语言 | 词表 | 单字表 |\n| --- | ---: | ---: |\n"]
  L+=[f"| [{esc(v['name'])}]({v['file']}) | {v['word']} | {v['char']} |\n" for k,v in sorted(langs.items(),key=lambda kv:-(kv[1]["word"]+kv[1]["char"]))]
@@ -80,10 +93,10 @@ def main():
  (ROOT/"data"/"index.json").write_text(json.dumps(index,ensure_ascii=False,indent=1)+"\n",encoding="utf-8")
  st=index["stats"]
  lines=["# 词库统计\n\n",f"更新：{index['generated']} · [← 返回 README](README.md) · [最新抓包日志](logs/fetch/latest.md) · [Actions](https://github.com/rock-ttml/ttml-lexicon/actions/workflows/sync.yml)\n\n",
- f"- 词表：{st['word_langs']} 种语言 · {st['word_entries']} 条\n- 单字表：{st['char_langs']} 种语言 · {st['char_entries']} 字\n- 覆盖：{st['covered_langs']}/{st['expected_langs']} 种注音语言，缺口 {len(st['missing_langs'])} 种（{'、'.join(st['missing_langs']) or '无'}）\n- 词表/单字表冲突：{st['word_char_conflicts']} 处（以词表为准，逐步核对）\n\n## 词表\n\n| 语言 | 代码 | 条数 | 文件 |\n| --- | --- | ---: | --- |\n"]
- lines+=[f"| {x['name']} | `{x['lang']}` | {x['count']} | [{x['file']}]({x['file']}) |\n" for x in sorted(words,key=lambda x:-x['count'])]
+ f"- 词表：{len(aggregate(words))} 种语言 · {st['word_entries']} 条\n- 单字表：{len(aggregate(chars))} 种语言 · {st['char_entries']} 字\n- 覆盖：{st['covered_langs']}/{st['expected_langs']} 种注音语言，缺口 {len(st['missing_langs'])} 种（{'、'.join(st['missing_langs']) or '无'}）\n- 词表/单字表冲突：{st['word_char_conflicts']} 处（以词表为准，逐步核对）\n\n## 词表\n\n| 语言 | 代码 | 条数 | 文件 |\n| --- | --- | ---: | --- |\n"]
+ lines+=[f"| {x['name']} | `{x['lang']}` | {x['count']} | [{x['file']}]({x['file']}) |\n" for x in sorted(aggregate(words),key=lambda x:-x['count'])]
  lines+=["\n## 单字表\n\n| 语言 | 代码 | 字数 | 文件 |\n| --- | --- | ---: | --- |\n"]
- lines+=[f"| {x['name']} | `{x['lang']}` | {x['count']} | [{x['file']}]({x['file']}) |\n" for x in sorted(chars,key=lambda x:-x['count'])]
+ lines+=[f"| {x['name']} | `{x['lang']}` | {x['count']} | [{x['file']}]({x['file']}) |\n" for x in sorted(aggregate(chars),key=lambda x:-x['count'])]
  (ROOT/"STATS.md").write_text("".join(lines),encoding="utf-8")
  update_readme(index,words,chars)
  print(json.dumps(index["stats"],ensure_ascii=False))
