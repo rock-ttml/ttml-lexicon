@@ -1058,7 +1058,8 @@
   {
    "text": "抜け出す",
    "roman": "nukedasu",
-   "source": "tool-ja-word"
+   "source": "tool-ja-word",
+   "gloss_en": "to sneak away from an activity or a location"
   },
   {
    "text": "抱いて",
@@ -5529,22 +5530,26 @@
   {
    "text": "いぇ",
    "roman": "ye",
-   "source": "char-table:工具内置假名表+汉字读音兜底表"
+   "source": "char-table:工具内置假名表+汉字读音兜底表",
+   "gloss_en": "The hiragana syllable いぇ (ye). Its equivalent in katakana is イェ (ye)."
   },
   {
    "text": "うぃ",
    "roman": "wi",
-   "source": "char-table:工具内置假名表+汉字读音兜底表"
+   "source": "char-table:工具内置假名表+汉字读音兜底表",
+   "gloss_en": "The hiragana syllable うぃ (wi). Its equivalent in katakana is ウィ (wi)."
   },
   {
    "text": "うぇ",
    "roman": "we",
-   "source": "char-table:工具内置假名表+汉字读音兜底表"
+   "source": "char-table:工具内置假名表+汉字读音兜底表",
+   "gloss_en": "The hiragana syllable うぇ (we). Its equivalent in katakana is ウェ (we)."
   },
   {
    "text": "うぉ",
    "roman": "wo",
-   "source": "char-table:工具内置假名表+汉字读音兜底表"
+   "source": "char-table:工具内置假名表+汉字读音兜底表",
+   "gloss_en": "The hiragana syllable うぉ (wo). Its equivalent in katakana is ウォ (wo)."
   },
   {
    "text": "きゃ",
@@ -5588,32 +5593,38 @@
   {
    "text": "くぁ",
    "roman": "kwa",
-   "source": "char-table:工具内置假名表+汉字读音兜底表"
+   "source": "char-table:工具内置假名表+汉字读音兜底表",
+   "gloss_en": "The hiragana syllable くぁ (kwa). Its equivalent in katakana is クァ (kwa)."
   },
   {
    "text": "くぃ",
    "roman": "kwi",
-   "source": "char-table:工具内置假名表+汉字读音兜底表"
+   "source": "char-table:工具内置假名表+汉字读音兜底表",
+   "gloss_en": "The hiragana syllable くぃ (kwi). Its equivalent in katakana is クィ (kwi)."
   },
   {
    "text": "くぇ",
    "roman": "kwe",
-   "source": "char-table:工具内置假名表+汉字读音兜底表"
+   "source": "char-table:工具内置假名表+汉字读音兜底表",
+   "gloss_en": "The hiragana syllable くぇ (kwe). Its equivalent in katakana is クェ (kwe)."
   },
   {
    "text": "くぉ",
    "roman": "kwo",
-   "source": "char-table:工具内置假名表+汉字读音兜底表"
+   "source": "char-table:工具内置假名表+汉字读音兜底表",
+   "gloss_en": "The hiragana syllable くぉ (kwo). Its equivalent in katakana is クォ (kwo)."
   },
   {
    "text": "ぐぁ",
    "roman": "gwa",
-   "source": "char-table:工具内置假名表+汉字读音兜底表"
+   "source": "char-table:工具内置假名表+汉字读音兜底表",
+   "gloss_en": "The hiragana syllable ぐぁ (gwa). Its equivalent in katakana is グァ (gwa)."
   },
   {
    "text": "しぇ",
    "roman": "she",
-   "source": "char-table:工具内置假名表+汉字读音兜底表"
+   "source": "char-table:工具内置假名表+汉字读音兜底表",
+   "gloss_en": "The hiragana syllable しぇ (she). Its equivalent in katakana is シェ (she)."
   },
   {
    "text": "しゃ",
@@ -5639,7 +5650,8 @@
   {
    "text": "じぇ",
    "roman": "je",
-   "source": "char-table:工具内置假名表+汉字读音兜底表"
+   "source": "char-table:工具内置假名表+汉字读音兜底表",
+   "gloss_en": "The hiragana syllable じぇ (je). Its equivalent in katakana is ジェ (je)."
   },
   {
    "text": "じゃ",
@@ -5709,42 +5721,50 @@
   {
    "text": "つぁ",
    "roman": "tsa",
-   "source": "char-table:工具内置假名表+汉字读音兜底表"
+   "source": "char-table:工具内置假名表+汉字读音兜底表",
+   "gloss_en": "The hiragana syllable つぁ (tsa). Its equivalent in katakana is ツァ (tsa)."
   },
   {
    "text": "つぃ",
    "roman": "tsi",
-   "source": "char-table:工具内置假名表+汉字读音兜底表"
+   "source": "char-table:工具内置假名表+汉字读音兜底表",
+   "gloss_en": "The hiragana syllable つぃ (tsi). Its equivalent in katakana is ツィ (tsi)."
   },
   {
    "text": "つぇ",
    "roman": "tse",
-   "source": "char-table:工具内置假名表+汉字读音兜底表"
+   "source": "char-table:工具内置假名表+汉字读音兜底表",
+   "gloss_en": "The hiragana syllable つぇ (tse). Its equivalent in katakana is ツェ (tse)."
   },
   {
    "text": "つぉ",
    "roman": "tso",
-   "source": "char-table:工具内置假名表+汉字读音兜底表"
+   "source": "char-table:工具内置假名表+汉字读音兜底表",
+   "gloss_en": "The hiragana syllable つぉ (tso). Its equivalent in katakana is ツォ (tso)."
   },
   {
    "text": "てぃ",
    "roman": "ti",
-   "source": "char-table:工具内置假名表+汉字读音兜底表"
+   "source": "char-table:工具内置假名表+汉字读音兜底表",
+   "gloss_en": "The hiragana syllable てぃ (ti). Its equivalent in katakana is ティ (ti)."
   },
   {
    "text": "てゅ",
    "roman": "tyu",
-   "source": "char-table:工具内置假名表+汉字读音兜底表"
+   "source": "char-table:工具内置假名表+汉字读音兜底表",
+   "gloss_en": "The hiragana syllable てゅ (tyu). Its equivalent in katakana is テュ (tyu)."
   },
   {
    "text": "でぃ",
    "roman": "di",
-   "source": "char-table:工具内置假名表+汉字读音兜底表"
+   "source": "char-table:工具内置假名表+汉字读音兜底表",
+   "gloss_en": "The hiragana syllable でぃ (di). Its equivalent in katakana is ディ (di)."
   },
   {
    "text": "でゅ",
    "roman": "dyu",
-   "source": "char-table:工具内置假名表+汉字读音兜底表"
+   "source": "char-table:工具内置假名表+汉字读音兜底表",
+   "gloss_en": "The hiragana syllable でゅ (dyu). Its equivalent in katakana is デュ (dyu)."
   },
   {
    "text": "とぅ",
@@ -5755,7 +5775,8 @@
   {
    "text": "どぅ",
    "roman": "du",
-   "source": "char-table:工具内置假名表+汉字读音兜底表"
+   "source": "char-table:工具内置假名表+汉字读音兜底表",
+   "gloss_en": "The hiragana syllable どぅ (du). Its equivalent in katakana is ドゥ (du)."
   },
   {
    "text": "にゃ",
@@ -5858,7 +5879,8 @@
   {
    "text": "ふゅ",
    "roman": "fyu",
-   "source": "char-table:工具内置假名表+汉字读音兜底表"
+   "source": "char-table:工具内置假名表+汉字读音兜底表",
+   "gloss_en": "The hiragana syllable ふゅ (fyu). Its equivalent in katakana is フュ (fyu)."
   },
   {
    "text": "みゃ",
@@ -7200,7 +7222,8 @@
   {
    "text": "ゔぁ",
    "roman": "va",
-   "source": "char-table:工具内置假名表+汉字读音兜底表"
+   "source": "char-table:工具内置假名表+汉字读音兜底表",
+   "gloss_en": "The hiragana syllable ゔぁ (va). Its equivalent in katakana is ヴァ (va)."
   },
   {
    "text": "ゔぃ",
@@ -7210,12 +7233,14 @@
   {
    "text": "ゔぇ",
    "roman": "ve",
-   "source": "char-table:工具内置假名表+汉字读音兜底表"
+   "source": "char-table:工具内置假名表+汉字读音兜底表",
+   "gloss_en": "The hiragana syllable ゔぇ (ve). Its equivalent in katakana is ヴェ (ve)."
   },
   {
    "text": "ゔぉ",
    "roman": "vo",
-   "source": "char-table:工具内置假名表+汉字读音兜底表"
+   "source": "char-table:工具内置假名表+汉字读音兜底表",
+   "gloss_en": "The hiragana syllable ゔぉ (vo). Its equivalent in katakana is ヴォ (vo)."
   },
   {
    "text": "ゔゅ",
