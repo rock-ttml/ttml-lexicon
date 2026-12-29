@@ -7,19 +7,21 @@
    "text": "一生",
    "roman": "it-sing",
    "source": "seed",
-   "gloss": "all one's life; throughout one's life"
+   "gloss": "一个人一生",
+   "gloss_en": "all one's life; throughout one's life"
   },
   {
    "text": "世界",
    "roman": "sè-kài",
    "source": "seed",
-   "gloss": "world"
+   "gloss": "世界",
+   "gloss_en": "world"
   },
   {
    "text": "人",
    "roman": "lâng",
    "source": "dialect-words",
-   "gloss": "person; people (CL:個|个,位,名)"
+   "gloss": "person; people (CL:个|个,位,名)"
   },
   {
    "text": "伊",
@@ -31,7 +33,8 @@
    "text": "佇",
    "roman": "tī",
    "source": "dialect-words",
-   "gloss": "to stand for a long time"
+   "gloss": "长时间站着",
+   "gloss_en": "to stand for a long time"
   },
   {
    "text": "你",
@@ -48,7 +51,8 @@
    "text": "來",
    "roman": "lâi",
    "source": "dialect-words",
-   "gloss": "to come"
+   "gloss": "为了来",
+   "gloss_en": "to come"
   },
   {
    "text": "來去",
@@ -65,67 +69,78 @@
    "text": "傷",
    "roman": "siong",
    "source": "dialect-words",
-   "gloss": "to injure"
+   "gloss": "伤害",
+   "gloss_en": "to injure"
   },
   {
    "text": "傷心",
    "roman": "siong-sim",
    "source": "seed",
-   "gloss": "sorrow; sadness"
+   "gloss": "悲伤",
+   "gloss_en": "sorrow; sadness"
   },
   {
    "text": "光明",
    "roman": "kong-bîng",
    "source": "seed",
-   "gloss": "guileless"
+   "gloss": "无",
+   "gloss_en": "guileless"
   },
   {
    "text": "入",
    "roman": "ji̍p",
    "source": "dialect-words",
-   "gloss": "to enter; to go into"
+   "gloss": "进入",
+   "gloss_en": "to enter; to go into"
   },
   {
    "text": "出",
    "roman": "tshut",
    "source": "dialect-words",
-   "gloss": "(adjective) outside; (verb) to pay (salary)"
+   "gloss": "(形容词) 外面；(动词) 付出 (工资)",
+   "gloss_en": "(adjective) outside; (verb) to pay (salary)"
   },
   {
    "text": "分手",
    "roman": "hun-tshiú",
    "source": "seed",
-   "gloss": "to part company"
+   "gloss": "公司分公司",
+   "gloss_en": "to part company"
   },
   {
    "text": "勇氣",
    "roman": "ióng-khì",
    "source": "seed",
-   "gloss": "courage"
+   "gloss": "勇气",
+   "gloss_en": "courage"
   },
   {
    "text": "去",
    "roman": "khì",
    "source": "dialect-words",
-   "gloss": "to go"
+   "gloss": "走了",
+   "gloss_en": "to go"
   },
   {
    "text": "命",
    "roman": "miā",
    "source": "dialect-words",
-   "gloss": "life"
+   "gloss": "生命",
+   "gloss_en": "life"
   },
   {
    "text": "命運",
    "roman": "miā-ūn",
    "source": "seed",
-   "gloss": "fate; destiny"
+   "gloss": "命运",
+   "gloss_en": "fate; destiny"
   },
   {
    "text": "哭",
    "roman": "khàu",
    "source": "dialect-words",
-   "gloss": "to cry; to weep"
+   "gloss": "哭泣",
+   "gloss_en": "to cry; to weep"
   },
   {
    "text": "啥人",
@@ -142,127 +157,146 @@
    "text": "回憶",
    "roman": "huê-ik",
    "source": "seed",
-   "gloss": "to recall"
+   "gloss": "提醒",
+   "gloss_en": "to recall"
   },
   {
    "text": "坐",
    "roman": "tsē",
    "source": "dialect-words",
-   "gloss": "surname Zuo"
+   "gloss": "姓氏: 苏",
+   "gloss_en": "surname Zuo"
   },
   {
    "text": "夜",
    "roman": "iā",
    "source": "dialect-words",
-   "gloss": "(slang) 1. late; 2. night shift"
+   "gloss": "晚上",
+   "gloss_en": "(slang) 1. late; 2. night shift"
   },
   {
    "text": "夢",
    "roman": "bāng",
    "source": "dialect-words",
-   "gloss": "dream (CL:場|场)"
+   "gloss": "dream (CL:场|场)"
   },
   {
    "text": "夢想",
    "roman": "bāng-sióng",
    "source": "seed",
-   "gloss": "(fig.) to dream of"
+   "gloss": "梦想中的",
+   "gloss_en": "(fig.) to dream of"
   },
   {
    "text": "大",
    "roman": "tuā",
    "source": "dialect-words",
-   "gloss": "big; large; great"
+   "gloss": "大，伟大",
+   "gloss_en": "big; large; great"
   },
   {
    "text": "天",
    "roman": "thinn",
    "source": "dialect-words",
-   "gloss": "(noun) my God!"
+   "gloss": "我的上帝!",
+   "gloss_en": "(noun) my God!"
   },
   {
    "text": "天公",
    "roman": "thinn-kong",
    "source": "dialect-words",
-   "gloss": "heaven"
+   "gloss": "天堂",
+   "gloss_en": "heaven"
   },
   {
    "text": "天空",
    "roman": "thinn-khong",
    "source": "seed",
-   "gloss": "sky"
+   "gloss": "天空",
+   "gloss_en": "sky"
   },
   {
    "text": "太陽",
    "roman": "thài-iông",
    "source": "seed",
-   "gloss": "sun"
+   "gloss": "太阳",
+   "gloss_en": "sun"
   },
   {
    "text": "好",
    "roman": "hó",
    "source": "dialect-words",
-   "gloss": "good"
+   "gloss": "很好",
+   "gloss_en": "good"
   },
   {
    "text": "孤單",
    "roman": "koo-tuann",
    "source": "seed",
-   "gloss": "lone"
+   "gloss": "孤独",
+   "gloss_en": "lone"
   },
   {
    "text": "守候",
    "roman": "siú-hāu",
    "source": "seed",
-   "gloss": "to wait for"
+   "gloss": "待待",
+   "gloss_en": "to wait for"
   },
   {
    "text": "家",
    "roman": "ke",
    "source": "dialect-words",
-   "gloss": "used in 傢伙|家伙 and 傢俱|家俱"
+   "gloss": "used in 家伙|家伙 and 家俱|家俱"
   },
   {
    "text": "寂寞",
    "roman": "tsik-bo̍k",
    "source": "seed",
-   "gloss": "lonely"
+   "gloss": "孤独",
+   "gloss_en": "lonely"
   },
   {
    "text": "山",
    "roman": "suann",
    "source": "dialect-words",
-   "gloss": "surname Shan"
+   "gloss": "姓名 珊",
+   "gloss_en": "surname Shan"
   },
   {
    "text": "希望",
    "roman": "hi-bōng",
    "source": "seed",
-   "gloss": "to hope"
+   "gloss": "为了希望",
+   "gloss_en": "to hope"
   },
   {
    "text": "年",
    "roman": "nî",
    "source": "dialect-words",
-   "gloss": "surname Nian"
+   "gloss": "姓名 尼安",
+   "gloss_en": "surname Nian"
   },
   {
    "text": "幸福",
    "roman": "hīng-hok",
    "source": "seed",
-   "gloss": "(noun) well-being"
+   "gloss": "幸福感",
+   "gloss_en": "(noun) well-being"
   },
   {
    "text": "微笑",
    "roman": "bî-tshiò",
    "source": "seed",
-   "gloss": "smile"
+   "gloss": "微笑",
+   "gloss_en": "smile"
   },
   {
    "text": "心",
    "roman": "sim",
    "source": "dialect-words",
-   "gloss": "heart"
+   "gloss": "灵魂",
+   "gloss_en": "heart"
   },
   {
    "text": "心內",
@@ -273,31 +307,36 @@
    "text": "心肝",
    "roman": "sim-kuann",
    "source": "dialect-words",
-   "gloss": "precious"
+   "gloss": "珍贵的",
+   "gloss_en": "precious"
   },
   {
    "text": "忘記",
    "roman": "bōng-kì",
    "source": "seed",
-   "gloss": "to forget"
+   "gloss": "忘记",
+   "gloss_en": "to forget"
   },
   {
    "text": "快",
    "roman": "kuài",
    "source": "dialect-words",
-   "gloss": "rapid"
+   "gloss": "快速",
+   "gloss_en": "rapid"
   },
   {
    "text": "快樂",
    "roman": "kuài-lo̍k",
    "source": "seed",
-   "gloss": "happy; joyful"
+   "gloss": "快乐；欢乐",
+   "gloss_en": "happy; joyful"
   },
   {
    "text": "思念",
    "roman": "su-liām",
    "source": "seed",
-   "gloss": "to think of"
+   "gloss": "想想",
+   "gloss_en": "to think of"
   },
   {
    "text": "恁",
@@ -309,19 +348,22 @@
    "text": "悲傷",
    "roman": "pi-siong",
    "source": "seed",
-   "gloss": "sad; sorrowful"
+   "gloss": "悲伤",
+   "gloss_en": "sad; sorrowful"
   },
   {
    "text": "情",
    "roman": "tsîng",
    "source": "dialect-words",
-   "gloss": "affection"
+   "gloss": "亲切",
+   "gloss_en": "affection"
   },
   {
    "text": "想",
    "roman": "siūnn",
    "source": "dialect-words",
-   "gloss": "to imagine"
+   "gloss": "想象",
+   "gloss_en": "to imagine"
   },
   {
    "text": "想你",
@@ -332,7 +374,8 @@
    "text": "愛",
    "roman": "ài",
    "source": "dialect-words",
-   "gloss": "(slang) want"
+   "gloss": "想做什么?",
+   "gloss_en": "(slang) want"
   },
   {
    "text": "愛你",
@@ -343,37 +386,43 @@
    "text": "感謝",
    "roman": "kám-siā",
    "source": "seed",
-   "gloss": "to thank; to be grateful"
+   "gloss": "感谢；感恩",
+   "gloss_en": "to thank; to be grateful"
   },
   {
    "text": "慢",
    "roman": "bān",
    "source": "dialect-words",
-   "gloss": "(adverb) 1. eventually; 2. slowly"
+   "gloss": "(动词) 1.最终；2.慢慢",
+   "gloss_en": "(adverb) 1. eventually; 2. slowly"
   },
   {
    "text": "我",
    "roman": "guá",
    "source": "dialect-words",
-   "gloss": "I; me; my"
+   "gloss": "我，我的",
+   "gloss_en": "I; me; my"
   },
   {
    "text": "我愛你",
    "roman": "guá ài lí",
    "source": "dialect-words",
-   "gloss": "I love you"
+   "gloss": "我爱你",
+   "gloss_en": "I love you"
   },
   {
    "text": "手",
    "roman": "tshiú",
    "source": "dialect-words",
-   "gloss": "(noun) 1. classifier for used goods (firsthand, second-hand); 2. (financial terminology) the unit of tradable stocks"
+   "gloss": "(名词) 1.二手商品分类器 (第一手，二手)；2. (金融术语) 交易可供库存的单位",
+   "gloss_en": "(noun) 1. classifier for used goods (firsthand, second-hand); 2. (financial terminology) the unit of tradable stocks"
   },
   {
    "text": "承諾",
    "roman": "sîng-lo̍k",
    "source": "seed",
-   "gloss": "to commit"
+   "gloss": "承诺",
+   "gloss_en": "to commit"
   },
   {
    "text": "按呢",
@@ -391,19 +440,22 @@
    "text": "掛念",
    "roman": "kuà-liām",
    "source": "seed",
-   "gloss": "to feel anxious about; to have (sth) weighing on one's mind"
+   "gloss": "担心自己；对自己的心有着 (th) 沉重的",
+   "gloss_en": "to feel anxious about; to have (sth) weighing on one's mind"
   },
   {
    "text": "擁抱",
    "roman": "ióng-phāu",
    "source": "seed",
-   "gloss": "(verb) Cuddle"
+   "gloss": "抱",
+   "gloss_en": "(verb) Cuddle"
   },
   {
    "text": "攏",
    "roman": "lóng",
    "source": "dialect-words",
-   "gloss": "to gather together; to collect"
+   "gloss": "收集",
+   "gloss_en": "to gather together; to collect"
   },
   {
    "text": "攏袂",
@@ -414,61 +466,71 @@
    "text": "故鄉",
    "roman": "kòo-hiong",
    "source": "seed",
-   "gloss": "(noun) Hometown"
+   "gloss": "自己的家乡",
+   "gloss_en": "(noun) Hometown"
   },
   {
    "text": "新",
    "roman": "sin",
    "source": "dialect-words",
-   "gloss": "new"
+   "gloss": "新的",
+   "gloss_en": "new"
   },
   {
    "text": "日",
    "roman": "ji̍t",
    "source": "dialect-words",
-   "gloss": "(bound form) sun"
+   "gloss": "太阳",
+   "gloss_en": "(bound form) sun"
   },
   {
    "text": "早",
    "roman": "tsá",
    "source": "dialect-words",
-   "gloss": "early"
+   "gloss": "早期",
+   "gloss_en": "early"
   },
   {
    "text": "星",
    "roman": "tshenn",
    "source": "dialect-words",
-   "gloss": "(noun) 1. planet; 2. Sparks; 3. Celebrity; (slang) to slap (someone's face)"
+   "gloss": "星球",
+   "gloss_en": "(noun) 1. planet; 2. Sparks; 3. Celebrity; (slang) to slap (someone's face)"
   },
   {
    "text": "星星",
    "roman": "tshenn-tshenn",
    "source": "seed",
-   "gloss": "stars"
+   "gloss": "星星",
+   "gloss_en": "stars"
   },
   {
    "text": "是",
    "roman": "sī",
    "source": "dialect-words",
-   "gloss": "to be (followed by substantives only)"
+   "gloss": "应 (仅仅由实体字母接下来)",
+   "gloss_en": "to be (followed by substantives only)"
   },
   {
    "text": "時",
    "roman": "sî",
    "source": "dialect-words",
-   "gloss": "surname Shi"
+   "gloss": "姓名 希",
+   "gloss_en": "surname Shi"
   },
   {
    "text": "月",
    "roman": "gue̍h",
    "source": "dialect-words",
-   "gloss": "moon"
+   "gloss": "月亮",
+   "gloss_en": "moon"
   },
   {
    "text": "月亮",
    "roman": "gue̍h-niû",
    "source": "seed",
-   "gloss": "the moon"
+   "gloss": "月亮",
+   "gloss_en": "the moon"
   },
   {
    "text": "月娘",
@@ -479,19 +541,22 @@
    "text": "有",
    "roman": "ū",
    "source": "dialect-words",
-   "gloss": "to have; there is"
+   "gloss": "必须有",
+   "gloss_en": "to have; there is"
   },
   {
    "text": "朋友",
    "roman": "pîng-iú",
    "source": "seed",
-   "gloss": "friend"
+   "gloss": "朋友",
+   "gloss_en": "friend"
   },
   {
    "text": "未來",
    "roman": "bī-lâi",
    "source": "seed",
-   "gloss": "future"
+   "gloss": "未来",
+   "gloss_en": "future"
   },
   {
    "text": "欲",
@@ -503,19 +568,22 @@
    "text": "歌",
    "roman": "kua",
    "source": "dialect-words",
-   "gloss": "(verb) praise"
+   "gloss": "赞美",
+   "gloss_en": "(verb) praise"
   },
   {
    "text": "歡喜",
    "roman": "huann-hí",
    "source": "dialect-words",
-   "gloss": "happy"
+   "gloss": "幸福",
+   "gloss_en": "happy"
   },
   {
    "text": "歲月",
    "roman": "suè-gue̍h",
    "source": "seed",
-   "gloss": "years"
+   "gloss": "年",
+   "gloss_en": "years"
   },
   {
    "text": "歹",
@@ -527,7 +595,8 @@
    "text": "死",
    "roman": "sí",
    "source": "dialect-words",
-   "gloss": "to die"
+   "gloss": "死亡",
+   "gloss_en": "to die"
   },
   {
    "text": "毋",
@@ -544,85 +613,98 @@
    "text": "水",
    "roman": "tsuí",
    "source": "dialect-words",
-   "gloss": "surname Shui"
+   "gloss": "姓氏: 苏伊",
+   "gloss_en": "surname Shui"
   },
   {
    "text": "永恆",
    "roman": "íng-hîng",
    "source": "seed",
-   "gloss": "forever"
+   "gloss": "永远",
+   "gloss_en": "forever"
   },
   {
    "text": "永遠",
    "roman": "íng-uán",
    "source": "seed",
-   "gloss": "forever"
+   "gloss": "永远",
+   "gloss_en": "forever"
   },
   {
    "text": "活",
    "roman": "ua̍h",
    "source": "dialect-words",
-   "gloss": "to live"
+   "gloss": "为了生活",
+   "gloss_en": "to live"
   },
   {
    "text": "海",
    "roman": "hái",
    "source": "dialect-words",
-   "gloss": "surname Hai"
+   "gloss": "姓氏: 哈伊",
+   "gloss_en": "surname Hai"
   },
   {
    "text": "淚",
    "roman": "luī",
    "source": "dialect-words",
-   "gloss": "(bound form) tears; teardrops"
+   "gloss": "水",
+   "gloss_en": "(bound form) tears; teardrops"
   },
   {
    "text": "溫柔",
    "roman": "un-jiû",
    "source": "seed",
-   "gloss": "gentle and soft; tender; sweet (commonly used to describe a girl or woman)"
+   "gloss": "温柔和柔软；温柔；甜蜜 (通常用于描述女孩或女人)",
+   "gloss_en": "gentle and soft; tender; sweet (commonly used to describe a girl or woman)"
   },
   {
    "text": "火",
    "roman": "hué",
    "source": "dialect-words",
-   "gloss": "surname Huo"
+   "gloss": "姓名 胡",
+   "gloss_en": "surname Huo"
   },
   {
    "text": "無",
    "roman": "bô",
    "source": "dialect-words",
-   "gloss": "used in 南無|南无"
+   "gloss": "used in 南无|南无"
   },
   {
    "text": "無奈",
    "roman": "bô-nāi",
    "source": "seed",
-   "gloss": "to have no alternative"
+   "gloss": "没有其他选择",
+   "gloss_en": "to have no alternative"
   },
   {
    "text": "猶",
    "roman": "iáu",
    "source": "dialect-words",
-   "gloss": "as if"
+   "gloss": "像是",
+   "gloss_en": "as if"
   },
   {
    "text": "珍惜",
    "roman": "tin-sioh",
    "source": "seed",
-   "gloss": "to treasure"
+   "gloss": "为了珍藏",
+   "gloss_en": "to treasure"
   },
   {
    "text": "現實",
    "roman": "hiān-si̍t",
    "source": "seed",
-   "gloss": "reality; actuality"
+   "gloss": "现实",
+   "gloss_en": "reality; actuality"
   },
   {
    "text": "生",
    "roman": "senn",
    "source": "dialect-words",
-   "gloss": "to grow; to give birth; to produce; to be born"
+   "gloss": "长大，生育",
+   "gloss_en": "to grow; to give birth; to produce; to be born"
   },
   {
    "text": "留下來",
@@ -633,31 +715,36 @@
    "text": "疼",
    "roman": "thiànn",
    "source": "dialect-words",
-   "gloss": "(it) hurts; sore"
+   "gloss": "(它) 疼痛；疼痛",
+   "gloss_en": "(it) hurts; sore"
   },
   {
    "text": "痛",
    "roman": "thàng",
    "source": "dialect-words",
-   "gloss": "(adjective) painful"
+   "gloss": "痛苦的",
+   "gloss_en": "(adjective) painful"
   },
   {
    "text": "痛苦",
    "roman": "thàng-khóo",
    "source": "seed",
-   "gloss": "pain; suffering; anguish"
+   "gloss": "痛苦",
+   "gloss_en": "pain; suffering; anguish"
   },
   {
    "text": "白",
    "roman": "pe̍h",
    "source": "dialect-words",
-   "gloss": "surname Bai"
+   "gloss": "姓氏: Bai",
+   "gloss_en": "surname Bai"
   },
   {
    "text": "目",
    "roman": "ba̍k",
    "source": "dialect-words",
-   "gloss": "eye"
+   "gloss": "眼睛",
+   "gloss_en": "eye"
   },
   {
    "text": "目屎",
@@ -668,13 +755,15 @@
    "text": "看",
    "roman": "khuànn",
    "source": "dialect-words",
-   "gloss": "to look after; to take care of"
+   "gloss": "照顾",
+   "gloss_en": "to look after; to take care of"
   },
   {
    "text": "真",
    "roman": "tsin",
    "source": "dialect-words",
-   "gloss": "really"
+   "gloss": "非常重要",
+   "gloss_en": "really"
   },
   {
    "text": "眼淚",
@@ -692,109 +781,126 @@
    "text": "瞬間",
    "roman": "sùn-kan",
    "source": "seed",
-   "gloss": "in an instant; in a flash"
+   "gloss": "在一瞬间",
+   "gloss_en": "in an instant; in a flash"
   },
   {
    "text": "知",
    "roman": "tsai",
    "source": "dialect-words",
-   "gloss": "(adverb) 1. yes; (noun)"
+   "gloss": "(动词) 1.是的；(名词)",
+   "gloss_en": "(adverb) 1. yes; (noun)"
   },
   {
    "text": "短",
    "roman": "té",
    "source": "dialect-words",
-   "gloss": "(adjective) deficient"
+   "gloss": "缺陷",
+   "gloss_en": "(adjective) deficient"
   },
   {
    "text": "笑",
    "roman": "tshiò",
    "source": "dialect-words",
-   "gloss": "to laugh; to smile"
+   "gloss": "笑",
+   "gloss_en": "to laugh; to smile"
   },
   {
    "text": "等待",
    "roman": "tán-thāi",
    "source": "seed",
-   "gloss": "to wait; to wait for"
+   "gloss": "等待",
+   "gloss_en": "to wait; to wait for"
   },
   {
    "text": "紅",
    "roman": "âng",
    "source": "dialect-words",
-   "gloss": "(figurative noun) blood (usually it refers to bleeding)"
+   "gloss": "(形容名词) 血液 (通常指出血)",
+   "gloss_en": "(figurative noun) blood (usually it refers to bleeding)"
   },
   {
    "text": "細",
    "roman": "sè",
    "source": "dialect-words",
-   "gloss": "(adjective) 1. small; 2. tiny"
+   "gloss": "(形容词) 1.小；2.小",
+   "gloss_en": "(adjective) 1. small; 2. tiny"
   },
   {
    "text": "緣",
    "roman": "iân",
    "source": "dialect-words",
-   "gloss": "cause"
+   "gloss": "原因",
+   "gloss_en": "cause"
   },
   {
    "text": "緣分",
    "roman": "iân-hūn",
    "source": "seed",
-   "gloss": "fate or chance that brings people together"
+   "gloss": "结合的人的命运或偶然",
+   "gloss_en": "fate or chance that brings people together"
   },
   {
    "text": "聲",
    "roman": "siann",
    "source": "dialect-words",
-   "gloss": "(noun) 1. reputation; (verb)"
+   "gloss": "声誉 (名词)",
+   "gloss_en": "(noun) 1. reputation; (verb)"
   },
   {
    "text": "聽",
    "roman": "thiann",
    "source": "dialect-words",
-   "gloss": "to listen to; to hear"
+   "gloss": "听取",
+   "gloss_en": "to listen to; to hear"
   },
   {
    "text": "自己",
    "roman": "tsū-kí",
    "source": "seed",
-   "gloss": "oneself; (attributive) one's own"
+   "gloss": "自己的；(属性)",
+   "gloss_en": "oneself; (attributive) one's own"
   },
   {
    "text": "自由",
    "roman": "tsū-iû",
    "source": "seed",
-   "gloss": "freedom; liberty"
+   "gloss": "自由",
+   "gloss_en": "freedom; liberty"
   },
   {
    "text": "舊",
    "roman": "kū",
    "source": "dialect-words",
-   "gloss": "(adjective) 1. ex-; (adjective) general term of something that is solid \"一舊\""
+   "gloss": "(adjective) 1. ex-; (adjective) general term of something that is solid \"一旧\""
   },
   {
    "text": "花",
    "roman": "hue",
    "source": "dialect-words",
-   "gloss": "(noun) 1. female; (adjective)"
+   "gloss": "(名词) 1.女；(形容词)",
+   "gloss_en": "(noun) 1. female; (adjective)"
   },
   {
    "text": "茶",
    "roman": "tê",
    "source": "dialect-words",
-   "gloss": "tea"
+   "gloss": "茶",
+   "gloss_en": "tea"
   },
   {
    "text": "落",
    "roman": "lo̍h",
    "source": "dialect-words",
-   "gloss": "(verb) to climb down (stairs)"
+   "gloss": "爬下楼梯",
+   "gloss_en": "(verb) to climb down (stairs)"
   },
   {
    "text": "著",
    "roman": "tio̍h",
    "source": "dialect-words",
-   "gloss": "(verb) 1. wear (clothes, shoes, etc.); (verb)"
+   "gloss": "1.穿着 (服装，鞋类等)；(动词)",
+   "gloss_en": "(verb) 1. wear (clothes, shoes, etc.); (verb)"
   },
   {
    "text": "行",
@@ -817,37 +923,43 @@
    "text": "記",
    "roman": "kì",
    "source": "dialect-words",
-   "gloss": "address after one's name who is very close"
+   "gloss": "接着一个非常接近的人的名字的地址",
+   "gloss_en": "address after one's name who is very close"
   },
   {
    "text": "話",
    "roman": "uē",
    "source": "dialect-words",
-   "gloss": "(verb) in charge"
+   "gloss": "负责人",
+   "gloss_en": "(verb) in charge"
   },
   {
    "text": "講",
    "roman": "kóng",
    "source": "dialect-words",
-   "gloss": "(verb) to tell"
+   "gloss": "告诉",
+   "gloss_en": "(verb) to tell"
   },
   {
    "text": "講話",
    "roman": "kóng-uē",
    "source": "dialect-words",
-   "gloss": "a speech"
+   "gloss": "一个演讲",
+   "gloss_en": "a speech"
   },
   {
    "text": "買",
    "roman": "bé",
    "source": "dialect-words",
-   "gloss": "to buy"
+   "gloss": "购买",
+   "gloss_en": "to buy"
   },
   {
    "text": "賣",
    "roman": "bē",
    "source": "dialect-words",
-   "gloss": "to sell"
+   "gloss": "卖掉",
+   "gloss_en": "to sell"
   },
   {
    "text": "走",
@@ -859,25 +971,29 @@
    "text": "起",
    "roman": "khí",
    "source": "dialect-words",
-   "gloss": "to rise"
+   "gloss": "升起",
+   "gloss_en": "to rise"
   },
   {
    "text": "路",
    "roman": "lōo",
    "source": "dialect-words",
-   "gloss": "surname Lu"
+   "gloss": "姓名 卢",
+   "gloss_en": "surname Lu"
   },
   {
    "text": "轉去",
    "roman": "tńg-khì",
    "source": "dialect-words",
-   "gloss": "to return"
+   "gloss": "返回",
+   "gloss_en": "to return"
   },
   {
    "text": "近",
    "roman": "kīn",
    "source": "dialect-words",
-   "gloss": "near"
+   "gloss": "附近",
+   "gloss_en": "near"
   },
   {
    "text": "遐",
@@ -889,13 +1005,15 @@
    "text": "遠",
    "roman": "hn̄g",
    "source": "dialect-words",
-   "gloss": "far"
+   "gloss": "远处",
+   "gloss_en": "far"
   },
   {
    "text": "遠方",
    "roman": "hn̄g-hong",
    "source": "seed",
-   "gloss": "In far distance"
+   "gloss": "在远处",
+   "gloss_en": "In far distance"
   },
   {
    "text": "遮",
@@ -907,67 +1025,78 @@
    "text": "酒",
    "roman": "tsiú",
    "source": "dialect-words",
-   "gloss": "wine (esp. rice wine)"
+   "gloss": "葡萄酒 (尤其是酒)",
+   "gloss_en": "wine (esp. rice wine)"
   },
   {
    "text": "醉",
    "roman": "tsuì",
    "source": "dialect-words",
-   "gloss": "drunk"
+   "gloss": "醉酒",
+   "gloss_en": "drunk"
   },
   {
    "text": "醒",
    "roman": "tshénn",
    "source": "dialect-words",
-   "gloss": "(adjective) 1. smart; 2. clever; (slang) give (money, advice, somethings as gift)"
+   "gloss": "(形容词) 1.聪明；2.聪明；(口语) 给 (钱，建议，作为礼物)",
+   "gloss_en": "(adjective) 1. smart; 2. clever; (slang) give (money, advice, somethings as gift)"
   },
   {
    "text": "金",
    "roman": "kim",
    "source": "dialect-words",
-   "gloss": "(slang) faeces; (noun) Chinese surname"
+   "gloss": "子 (语) 子 (名词) 汉语姓氏",
+   "gloss_en": "(slang) faeces; (noun) Chinese surname"
   },
   {
    "text": "銀",
    "roman": "gîn",
    "source": "dialect-words",
-   "gloss": "(noun) coin; cash"
+   "gloss": "货币；现金",
+   "gloss_en": "(noun) coin; cash"
   },
   {
    "text": "錢",
    "roman": "tsînn",
    "source": "dialect-words",
-   "gloss": "surname Qian"
+   "gloss": "姓氏",
+   "gloss_en": "surname Qian"
   },
   {
    "text": "長",
    "roman": "tn̂g",
    "source": "dialect-words",
-   "gloss": "(noun) (of skills) forte; strength (of time or distance) 1. length; (adjective) long"
+   "gloss": "(名词) (技能) 强度；强度 (时间或距离) 1.长度；(形容词) 长度",
+   "gloss_en": "(noun) (of skills) forte; strength (of time or distance) 1. length; (adjective) long"
   },
   {
    "text": "門",
    "roman": "mn̂g",
    "source": "dialect-words",
-   "gloss": "surname Men"
+   "gloss": "姓氏 男人",
+   "gloss_en": "surname Men"
   },
   {
    "text": "開",
    "roman": "khui",
    "source": "dialect-words",
-   "gloss": "(verb) (of meeting, exhibition or events) to hold"
+   "gloss": "(动词) (会议，展览或活动)",
+   "gloss_en": "(verb) (of meeting, exhibition or events) to hold"
   },
   {
    "text": "閣",
    "roman": "koh",
    "source": "dialect-words",
-   "gloss": "pavilion (usu. two-storied)"
+   "gloss": "展馆 (通常是两层)",
+   "gloss_en": "pavilion (usu. two-storied)"
   },
   {
    "text": "關",
    "roman": "kuainn",
    "source": "dialect-words",
-   "gloss": "(noun) 1. gateway; 2. Chinese surname; 3. customs; 4. (adjective) 1. relate to; (adverb) regarding"
+   "gloss": "(名词) 1.门口；2.中文姓氏；3.海关；4. (形容词) 1.与；(动词) 相关",
+   "gloss_en": "(noun) 1. gateway; 2. Chinese surname; 3. customs; 4. (adjective) 1. relate to; (adverb) regarding"
   },
   {
    "text": "阮",
@@ -984,49 +1113,57 @@
    "text": "離開",
    "roman": "lī-khui",
    "source": "seed",
-   "gloss": "quit"
+   "gloss": "放弃",
+   "gloss_en": "quit"
   },
   {
    "text": "雨",
    "roman": "hōo",
    "source": "dialect-words",
-   "gloss": "rain"
+   "gloss": "雨",
+   "gloss_en": "rain"
   },
   {
    "text": "青",
    "roman": "tshenn",
    "source": "dialect-words",
-   "gloss": "(adjective) (of someone's face) pale (because of scared or sick)"
+   "gloss": "(形容词) (某人的脸) 白 (因为害怕或生病)",
+   "gloss_en": "(adjective) (of someone's face) pale (because of scared or sick)"
   },
   {
    "text": "青春",
    "roman": "tshing-tshun",
    "source": "seed",
-   "gloss": "youth"
+   "gloss": "年轻人",
+   "gloss_en": "youth"
   },
   {
    "text": "頭",
    "roman": "thâu",
    "source": "dialect-words",
-   "gloss": "head"
+   "gloss": "头",
+   "gloss_en": "head"
   },
   {
    "text": "風",
    "roman": "hong",
    "source": "dialect-words",
-   "gloss": "wind"
+   "gloss": "风",
+   "gloss_en": "wind"
   },
   {
    "text": "風雨",
    "roman": "hong-hōo",
    "source": "seed",
-   "gloss": "wind and rain"
+   "gloss": "风和雨",
+   "gloss_en": "wind and rain"
   },
   {
    "text": "飛",
    "roman": "pue",
    "source": "dialect-words",
-   "gloss": "(verb) (of relationship) 1. to break up (with a boy"
+   "gloss": "1.与男孩分手",
+   "gloss_en": "(verb) (of relationship) 1. to break up (with a boy"
   },
   {
    "text": "食",
@@ -1038,25 +1175,29 @@
    "text": "食飯",
    "roman": "tsia̍h-pn̄g",
    "source": "dialect-words",
-   "gloss": "to have a meal"
+   "gloss": "吃饭",
+   "gloss_en": "to have a meal"
   },
   {
    "text": "飯",
    "roman": "pn̄g",
    "source": "dialect-words",
-   "gloss": "cooked rice"
+   "gloss": "米",
+   "gloss_en": "cooked rice"
   },
   {
    "text": "黑",
    "roman": "oo",
    "source": "dialect-words",
-   "gloss": "(slang) 1. bad luck; (of countenance) irate; gloomy; long face (because of angry)"
+   "gloss": "(语) 1.不好运；(脸上) 愤怒；阴暗；长脸 (因为愤怒)",
+   "gloss_en": "(slang) 1. bad luck; (of countenance) irate; gloomy; long face (because of angry)"
   },
   {
    "text": "黑暗",
    "roman": "oo-àm",
    "source": "seed",
-   "gloss": "dark"
+   "gloss": "黑暗",
+   "gloss_en": "dark"
   },
   {
    "text": "in",
@@ -1092,7 +1233,8 @@
    "text": "bat",
    "roman": "bat",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "bus"
+   "gloss": "公共汽车",
+   "gloss_en": "bus"
   },
   {
    "text": "chat",
@@ -1428,7 +1570,8 @@
    "text": "アイ",
    "roman": "ai",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "Taiwanese kana form of ㄞ (a Zhuyin fuhao letter)"
+   "gloss": "(一个朱福字母) 的台湾卡纳形式",
+   "gloss_en": "Taiwanese kana form of ㄞ (a Zhuyin fuhao letter)"
   },
   {
    "text": "é",
@@ -1479,7 +1622,8 @@
    "text": "bâng",
    "roman": "bang",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "do not; don't"
+   "gloss": "没有",
+   "gloss_en": "do not; don't"
   },
   {
    "text": "lâng",
@@ -3140,7 +3284,8 @@
    "text": "pha",
    "roman": "pha",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "percent"
+   "gloss": "百分比",
+   "gloss_en": "percent"
   },
   {
    "text": "châu",
@@ -3161,7 +3306,8 @@
    "text": "phe",
    "roman": "phe",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "to drive fast; to race"
+   "gloss": "快速驾驶，奔跑",
+   "gloss_en": "to drive fast; to race"
   },
   {
    "text": "kì",
@@ -3372,7 +3518,8 @@
    "text": "ne-kut-tái",
    "roman": "ne-kut-tai",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "necktie"
+   "gloss": "领带",
+   "gloss_en": "necktie"
   },
   {
    "text": "bû",
@@ -3398,13 +3545,15 @@
    "text": "sak-khù",
    "roman": "sak-khu",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "alternative form of sak-khuh"
+   "gloss": "sak-khuh 的异体",
+   "gloss_en": "alternative form of sak-khuh"
   },
   {
    "text": "sak-khuh",
    "roman": "sak-khuh",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "condom"
+   "gloss": "避孕套",
+   "gloss_en": "condom"
   },
   {
    "text": "phiat-á",
@@ -3420,7 +3569,8 @@
    "text": "kha-báng",
    "roman": "kha-bang",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "personal bag (such as purses, handbags, or briefcases)"
+   "gloss": "个人包 (如钱包，手提包或 briefcase)",
+   "gloss_en": "personal bag (such as purses, handbags, or briefcases)"
   },
   {
    "text": "giok",
@@ -3461,7 +3611,8 @@
    "text": "a-phá-tò",
    "roman": "a-pha-to",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "apartment building, apartment block"
+   "gloss": "公寓楼，公寓区",
+   "gloss_en": "apartment building, apartment block"
   },
   {
    "text": "sái",
@@ -3487,7 +3638,8 @@
    "text": "khe-jí-báng",
    "roman": "khe-ji-bang",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "playing card"
+   "gloss": "玩卡",
+   "gloss_en": "playing card"
   },
   {
    "text": "Siam-lô",
@@ -3558,7 +3710,8 @@
    "text": "jiak-kuh",
    "roman": "jiak-kuh",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "zipper"
+   "gloss": "门",
+   "gloss_en": "zipper"
   },
   {
    "text": "chhim",
@@ -3669,7 +3822,8 @@
    "text": "kha-mé-lah",
    "roman": "kha-me-lah",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "camera"
+   "gloss": "摄像头",
+   "gloss_en": "camera"
   },
   {
    "text": "khoah",
@@ -3750,7 +3904,8 @@
    "text": "tha-khú-sih",
    "roman": "tha-khu-sih",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "taxi; cab"
+   "gloss": "租车",
+   "gloss_en": "taxi; cab"
   },
   {
    "text": "jîn-ài",
@@ -4336,13 +4491,15 @@
    "text": "e-pú-lóng",
    "roman": "e-pu-long",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "apron"
+   "gloss": "子",
+   "gloss_en": "apron"
   },
   {
    "text": "bi-tá-bín",
    "roman": "bi-ta-bin",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "vitamin"
+   "gloss": "维生素",
+   "gloss_en": "vitamin"
   },
   {
    "text": "chhài",
@@ -6258,7 +6415,8 @@
    "text": "siat-chuh",
    "roman": "siat-chuh",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "shirt"
+   "gloss": "衫",
+   "gloss_en": "shirt"
   },
   {
    "text": "Tang-soa",
@@ -6374,7 +6532,8 @@
    "text": "gá-suh",
    "roman": "ga-suh",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "natural gas"
+   "gloss": "天然气",
+   "gloss_en": "natural gas"
   },
   {
    "text": "thâng-á",
@@ -6490,7 +6649,8 @@
    "text": "iú-lih",
    "roman": "iu-lih",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "lily (flower)"
+   "gloss": "子 (花)",
+   "gloss_en": "lily (flower)"
   },
   {
    "text": "Lióng-kong",
@@ -6511,7 +6671,8 @@
    "text": "lài-tah",
    "roman": "lai-tah",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "lighter (fire making device)"
+   "gloss": "灯具 (制造火器)",
+   "gloss_en": "lighter (fire making device)"
   },
   {
    "text": "ang-á-phiau",
@@ -6577,13 +6738,15 @@
    "text": "há-muh",
    "roman": "ha-muh",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "ham"
+   "gloss": "子",
+   "gloss_en": "ham"
   },
   {
    "text": "su-pú-lín-guh",
    "roman": "su-pu-lin-guh",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "spring (mechanical device)"
+   "gloss": "弹 (机械装置)",
+   "gloss_en": "spring (mechanical device)"
   },
   {
    "text": "lap-sap",
@@ -6684,13 +6847,15 @@
    "text": "a-lú-mih",
    "roman": "a-lu-mih",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "aluminium; aluminum"
+   "gloss": "铝",
+   "gloss_en": "aluminium; aluminum"
   },
   {
    "text": "tauh",
    "roman": "tauh",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "to click; to tick"
+   "gloss": "点击",
+   "gloss_en": "to click; to tick"
   },
   {
    "text": "chhioh",
@@ -6926,7 +7091,8 @@
    "text": "pha-tái",
    "roman": "pha-tai",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "stupid"
+   "gloss": "愚蠢的",
+   "gloss_en": "stupid"
   },
   {
    "text": "sáng-sè",
@@ -7212,13 +7378,15 @@
    "text": "oa-lù-chuh",
    "roman": "oa-lu-chuh",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "waltz"
+   "gloss": "瓦尔士",
+   "gloss_en": "waltz"
   },
   {
    "text": "àu-chuh",
    "roman": "au-chuh",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "to be eliminated (in a competition or game)"
+   "gloss": "必须被淘汰 (在比赛或比赛中)",
+   "gloss_en": "to be eliminated (in a competition or game)"
   },
   {
    "text": "hui-hêng-chûn",
@@ -7234,25 +7402,29 @@
    "text": "chit-puh",
    "roman": "chit-puh",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "tip; gratuity"
+   "gloss": "免费",
+   "gloss_en": "tip; gratuity"
   },
   {
    "text": "chiok-kih",
    "roman": "chiok-kih",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "scissors"
+   "gloss": "刀具",
+   "gloss_en": "scissors"
   },
   {
    "text": "sir-tián-lè-sù",
    "roman": "sir-tian-le-su",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "stainless steel"
+   "gloss": "钢铁",
+   "gloss_en": "stainless steel"
   },
   {
    "text": "sir-bé-lí-lái",
    "roman": "sir-be-li-lai",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "slide (play equipment)"
+   "gloss": "滑板 (玩具)",
+   "gloss_en": "slide (play equipment)"
   },
   {
    "text": "chòe-hé",
@@ -7588,7 +7760,8 @@
    "text": "làng-suh",
    "roman": "lang-suh",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "a dance"
+   "gloss": "一个舞蹈",
+   "gloss_en": "a dance"
   },
   {
    "text": "tàn-sak",
@@ -7609,13 +7782,15 @@
    "text": "ha-sí-khah",
    "roman": "ha-si-khah",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "measles"
+   "gloss": "麻疹",
+   "gloss_en": "measles"
   },
   {
    "text": "bá-luh",
    "roman": "ba-luh",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "crowbar"
+   "gloss": "子",
+   "gloss_en": "crowbar"
   },
   {
    "text": "kín-sok",
@@ -7661,19 +7836,22 @@
    "text": "ji-siá-kuh",
    "roman": "ji-sia-kuh",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "magnet"
+   "gloss": "磁铁",
+   "gloss_en": "magnet"
   },
   {
    "text": "mi-só-sí-luh",
    "roman": "mi-so-si-luh",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "miso (fermenting soybean paste)"
+   "gloss": "豆 (豆粉)",
+   "gloss_en": "miso (fermenting soybean paste)"
   },
   {
    "text": "bak-kuh",
    "roman": "bak-kuh",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "to reverse; to back up a vehicle"
+   "gloss": "转换；备用车辆",
+   "gloss_en": "to reverse; to back up a vehicle"
   },
   {
    "text": "chhng",
@@ -7684,7 +7862,8 @@
    "text": "sàn-bah",
    "roman": "san-bah",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "Pacific saury (Cololabis saira)"
+   "gloss": "太平洋酸盐(科罗拉比沙拉)",
+   "gloss_en": "Pacific saury (Cololabis saira)"
   },
   {
    "text": "tng",
@@ -7805,7 +7984,8 @@
    "text": "a-geh",
    "roman": "a-geh",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "A-gei"
+   "gloss": "子",
+   "gloss_en": "A-gei"
   },
   {
    "text": "mi-mi-mauh-mauh",
@@ -7851,25 +8031,29 @@
    "text": "bá-tah",
    "roman": "ba-tah",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "butter"
+   "gloss": "黄油",
+   "gloss_en": "butter"
   },
   {
    "text": "bàn-bà",
    "roman": "ban-ba",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "bumper"
+   "gloss": "车",
+   "gloss_en": "bumper"
   },
   {
    "text": "bat-tah",
    "roman": "bat-tah",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "bat (of baseball or cricket)"
+   "gloss": "蝙蝠 (棒球或板球)",
+   "gloss_en": "bat (of baseball or cricket)"
   },
   {
    "text": "gá-lah",
    "roman": "ga-lah",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "coke (coal product)"
+   "gloss": "(煤炭产品)",
+   "gloss_en": "coke (coal product)"
   },
   {
    "text": "ku-á",
@@ -7925,13 +8109,15 @@
    "text": "si-á-geh",
    "roman": "si-a-geh",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "to adorn, to embellish, to decorate"
+   "gloss": "装饰",
+   "gloss_en": "to adorn, to embellish, to decorate"
   },
   {
    "text": "há-ti",
    "roman": "ha-ti",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "hard disk; hard drive"
+   "gloss": "硬盘",
+   "gloss_en": "hard disk; hard drive"
   },
   {
    "text": "ô-â-tau",
@@ -8027,7 +8213,8 @@
    "text": "lè-sìr",
    "roman": "le-sir",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "lace (fabric)"
+   "gloss": "子 (织品)",
+   "gloss_en": "lace (fabric)"
   },
   {
    "text": "iàu",
@@ -8088,13 +8275,15 @@
    "text": "イイ",
    "roman": "i",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "Taiwanese kana form of ㄧ (a Zhuyin fuhao letter)"
+   "gloss": "(一个朱福字母) 的台湾卡纳形式",
+   "gloss_en": "Taiwanese kana form of ㄧ (a Zhuyin fuhao letter)"
   },
   {
    "text": "アヌ",
    "roman": "an",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "Taiwanese kana form of ㄢ (a Zhuyin fuhao letter)"
+   "gloss": "(一个朱福字母) 的台湾卡纳形式",
+   "gloss_en": "Taiwanese kana form of ㄢ (a Zhuyin fuhao letter)"
   },
   {
    "text": "jiám",
@@ -8105,7 +8294,8 @@
    "text": "thòng-bì",
    "roman": "thong-bi",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "eagle"
+   "gloss": "鹰鹰",
+   "gloss_en": "eagle"
   },
   {
    "text": "tông-liâu",
@@ -8121,25 +8311,29 @@
    "text": "chiak-kuh",
    "roman": "chiak-kuh",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "alternative form of jiak-kuh (“zipper”)"
+   "gloss": "jiak-kuh (“zipper”) 的异体",
+   "gloss_en": "alternative form of jiak-kuh (“zipper”)"
   },
   {
    "text": "jiá-kuh",
    "roman": "jia-kuh",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "alternative form of jiak-kuh (“zipper”)"
+   "gloss": "jiak-kuh (“zipper”) 的异体",
+   "gloss_en": "alternative form of jiak-kuh (“zipper”)"
   },
   {
    "text": "jiá-khuh",
    "roman": "jia-khuh",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "alternative form of jiak-kuh (“zipper”)"
+   "gloss": "jiak-kuh (“zipper”) 的异体",
+   "gloss_en": "alternative form of jiak-kuh (“zipper”)"
   },
   {
    "text": "jiak-khuh",
    "roman": "jiak-khuh",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "alternative form of jiak-kuh (“zipper”)"
+   "gloss": "jiak-kuh (“zipper”) 的异体",
+   "gloss_en": "alternative form of jiak-kuh (“zipper”)"
   },
   {
    "text": "thèr-hiu",
@@ -8165,37 +8359,43 @@
    "text": "me-lí-á",
    "roman": "me-li-a",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "plywood; three-ply board"
+   "gloss": "lywood；三层板",
+   "gloss_en": "plywood; three-ply board"
   },
   {
    "text": "me-lóng",
    "roman": "me-long",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "muskmelon; cantaloupe"
+   "gloss": "子，菜",
+   "gloss_en": "muskmelon; cantaloupe"
   },
   {
    "text": "khè-sìr",
    "roman": "khe-sir",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "case (in law, research, etc.)"
+   "gloss": "案件 (法律，研究等)",
+   "gloss_en": "case (in law, research, etc.)"
   },
   {
    "text": "khè-sù",
    "roman": "khe-su",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "alternative form of khè-sìr"
+   "gloss": "khè-sìr 的异体",
+   "gloss_en": "alternative form of khè-sìr"
   },
   {
    "text": "khok-puh",
    "roman": "khok-puh",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "drinkware; cup; glass"
+   "gloss": "饮料器；杯；玻璃",
+   "gloss_en": "drinkware; cup; glass"
   },
   {
    "text": "khu-lá-chih",
    "roman": "khu-la-chih",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "clutch"
+   "gloss": "合并器",
+   "gloss_en": "clutch"
   },
   {
    "text": "khu-lì-mù",
@@ -8206,55 +8406,64 @@
    "text": "la-mú-neh",
    "roman": "la-mu-neh",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "ramune (a type of Japanese carbonated soft drink)"
+   "gloss": "拉穆尼 (一种日本碳酸饮料)",
+   "gloss_en": "ramune (a type of Japanese carbonated soft drink)"
   },
   {
    "text": "khe-chiap-puh",
    "roman": "khe-chiap-puh",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "ketchup"
+   "gloss": "菜",
+   "gloss_en": "ketchup"
   },
   {
    "text": "khà-chiàng",
    "roman": "kha-chiang",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "mother"
+   "gloss": "母亲",
+   "gloss_en": "mother"
   },
   {
    "text": "kha-tián",
    "roman": "kha-tian",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "window curtain"
+   "gloss": "窗",
+   "gloss_en": "window curtain"
   },
   {
    "text": "kha-tá-lok-guh",
    "roman": "kha-ta-lok-guh",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "directory; list; catalogue"
+   "gloss": "目录；列表",
+   "gloss_en": "directory; list; catalogue"
   },
   {
    "text": "jiàn-bà",
    "roman": "jian-ba",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "jacket"
+   "gloss": "克",
+   "gloss_en": "jacket"
   },
   {
    "text": "iá-mih",
    "roman": "ia-mih",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "black market; illicit market; under the counter business"
+   "gloss": "黑市，非法市场，反交易",
+   "gloss_en": "black market; illicit market; under the counter business"
   },
   {
    "text": "hài-ià",
    "roman": "hai-ia",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "privately hired car"
+   "gloss": "租私人车",
+   "gloss_en": "privately hired car"
   },
   {
    "text": "the-ní-suh",
    "roman": "the-ni-suh",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "tennis"
+   "gloss": "网球",
+   "gloss_en": "tennis"
   },
   {
    "text": "that-bí",
@@ -8265,91 +8474,106 @@
    "text": "thài-lù",
    "roman": "thai-lu",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "ceramic tile"
+   "gloss": "陶",
+   "gloss_en": "ceramic tile"
   },
   {
    "text": "thài-ià",
    "roman": "thai-ia",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "(pneumatic) tyre"
+   "gloss": "轮",
+   "gloss_en": "(pneumatic) tyre"
   },
   {
    "text": "tha-khú-áng",
    "roman": "tha-khu-ang",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "takuan (half-dried daikon radish pickled with rice bran and salt)"
+   "gloss": "塔库安 (半干的戴康卜，米和盐)",
+   "gloss_en": "takuan (half-dried daikon radish pickled with rice bran and salt)"
   },
   {
    "text": "su-tó-lip-puh",
    "roman": "su-to-lip-puh",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "striptease"
+   "gloss": "排行榜",
+   "gloss_en": "striptease"
   },
   {
    "text": "su-lit-pah",
    "roman": "su-lit-pah",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "slippers"
+   "gloss": "鞋子",
+   "gloss_en": "slippers"
   },
   {
    "text": "su-lí-pah",
    "roman": "su-li-pah",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "alternative form of su-lit-pah (“slippers”)"
+   "gloss": "su-lit-pah (“slippers”) 的异体",
+   "gloss_en": "alternative form of su-lit-pah (“slippers”)"
   },
   {
    "text": "sir-lit-pah",
    "roman": "sir-lit-pah",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "alternative form of su-lit-pah (“slippers”)"
+   "gloss": "su-lit-pah (“slippers”) 的异体",
+   "gloss_en": "alternative form of su-lit-pah (“slippers”)"
   },
   {
    "text": "sir-lí-pah",
    "roman": "sir-li-pah",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "alternative form of su-lit-pah (“slippers”)"
+   "gloss": "su-lit-pah (“slippers”) 的异体",
+   "gloss_en": "alternative form of su-lit-pah (“slippers”)"
   },
   {
    "text": "ló-lí-á",
    "roman": "lo-li-a",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "alternative form of ló͘-lí-á (“(rubber) slippers”)"
+   "gloss": "ló͘-lí-á (“(rubber) slippers”) 的异体",
+   "gloss_en": "alternative form of ló͘-lí-á (“(rubber) slippers”)"
   },
   {
    "text": "sè-hù",
    "roman": "se-hu",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "safe; secure"
+   "gloss": "安全",
+   "gloss_en": "safe; secure"
   },
   {
    "text": "sài-sù",
    "roman": "sai-su",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "size (typically of clothes); dimensions (of an object); measurement; fitting"
+   "gloss": "尺寸 (通常是衣服)；尺寸 (对象)；尺寸；装饰",
+   "gloss_en": "size (typically of clothes); dimensions (of an object); measurement; fitting"
   },
   {
    "text": "sa-khú-lah",
    "roman": "sa-khu-lah",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "cherry blossom; sakura"
+   "gloss": "桃花；萨古拉",
+   "gloss_en": "cherry blossom; sakura"
   },
   {
    "text": "phàng-kù",
    "roman": "phang-ku",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "to get a flat tyre"
+   "gloss": "为了获得一个平板的轮胎",
+   "gloss_en": "to get a flat tyre"
   },
   {
    "text": "phiàn-chih",
    "roman": "phian-chih",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "pliers; pincers; tongs; forceps; vise; clamp"
+   "gloss": "子",
+   "gloss_en": "pliers; pincers; tongs; forceps; vise; clamp"
   },
   {
    "text": "nè-chiàng",
    "roman": "ne-chiang",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "female servant; maid; maidservant"
+   "gloss": "女仆",
+   "gloss_en": "female servant; maid; maidservant"
   },
   {
    "text": "á-geh",
@@ -8360,7 +8584,8 @@
    "text": "hò-suh-kóng",
    "roman": "ho-suh-kong",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "alternative form of hò͘-sù-kóng (“hose”)"
+   "gloss": "hò͘-sù-kóng (“hose”) 的异体",
+   "gloss_en": "alternative form of hò͘-sù-kóng (“hose”)"
   },
   {
    "text": "chá-nî",
@@ -8371,7 +8596,8 @@
    "text": "hi-sá-sih",
    "roman": "hi-sa-sih",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss": "rain shed; canopy; awning"
+   "gloss": "雨棚，天窗",
+   "gloss_en": "rain shed; canopy; awning"
   },
   {
    "text": "lâu-chúi",
