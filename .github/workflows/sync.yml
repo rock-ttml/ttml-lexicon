@@ -3,7 +3,7 @@ name: 词库同步
 on:
   push:
     branches: [main]
-    paths: ["data/**", "!data/index.json", "!data/meta/**", "contrib/**", "scripts/**", "logs/**", "README.md", "STATS.md", "index.html"]
+    paths: ["data/**", "!data/index.json", "!data/meta/**", "contrib/**", "scripts/**"]
   schedule:
     - cron: "30 0 * * *"
   workflow_dispatch:
@@ -13,7 +13,7 @@ permissions:
 
 concurrency:
   group: lexicon-sync
-  cancel-in-progress: false
+  cancel-in-progress: ${{ github.event_name == 'push' }}
 
 jobs:
   sync:
@@ -71,5 +71,9 @@ jobs:
           git add data logs/ README.md STATS.md index.html
           if git diff --cached --quiet; then echo "无变更"; exit 0; fi
           git commit -m "chore(sync): 每日词库同步与统计更新"
-          git pull --rebase origin main
-          git push
+          for i in 1 2 3; do
+            if git push origin HEAD:main; then exit 0; fi
+            echo "push 被拒（第 $i 次），rebase 后重试"
+            git pull --rebase -X theirs origin main || { git rebase --abort; echo "::warning::rebase 冲突，放弃本次提交，下次同步自动补"; exit 0; }
+          done
+          git push origin HEAD:main
