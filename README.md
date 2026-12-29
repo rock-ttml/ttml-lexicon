@@ -31,22 +31,7 @@
 
 ### ✨ 优化变化
 
-质量评分 98536 条（均分 18.0）· 淘汰低质 0 条 · 冲突择优 11 处 · 词表/单字表冲突 829 处（以词表为准）
-
-择优：
-
-| 词 | 保留 | 淘汰 | 语言 |
-| --- | --- | --- | --- |
-| inuq | inuq | inuq | 因纽特语 |
-| inuktitut | inuktitut | inuktitut | 因纽特语 |
-| nunavut | nunavut | nunavut | 因纽特语 |
-| inuit | inuit | inuit | 因纽特语 |
-| inuk | inuk | inuk | 因纽特语 |
-| nunatsiavut | nunatsiavut | nunatsiavut | 因纽特语 |
-| nunavik | nunavik | nunavik | 因纽特语 |
-| inuk | inuk | inuk | 格陵兰语 |
-| wááshindoon | waashindoon | waashindoon | 纳瓦霍语 |
-| papiamento | papiamento | papiamento | 帕皮阿门托语 |
+质量评分 113301 条（均分 19.6）· 淘汰低质 0 条 · 冲突择优 0 处 · 词表/单字表冲突 829 处（以词表为准）
 
 <details>
 <summary><b>🌐 各语言条数（38 种，点开看）</b></summary>
