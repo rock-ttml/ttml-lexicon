@@ -12,11 +12,11 @@ input,select{width:100%;padding:12px 14px;border-radius:999px;border:1px solid r
 .row{display:flex;gap:10px}.row select{width:38%}.chips{display:flex;flex-wrap:wrap;gap:8px}
 .chip{border:1px solid rgba(255,255,255,.16);background:rgba(255,255,255,.06);color:#fff;border-radius:999px;padding:7px 12px;cursor:pointer;font-size:14px}
 .chip.on{background:#fa2d48;border-color:#fa2d48}.chip small{opacity:.75}
-table{width:100%;border-collapse:collapse;font-size:14px}td,th{padding:8px 6px;border-bottom:1px solid rgba(255,255,255,.08);text-align:left;vertical-align:top}
+table{width:100%;border-collapse:collapse;font-size:14px;table-layout:auto}td,th{padding:8px 6px;border-bottom:1px solid rgba(255,255,255,.08);text-align:left;vertical-align:top}td:nth-child(1),td:nth-child(2){word-break:break-word;overflow-wrap:anywhere}td.roman{word-break:break-all}td:last-child,th:last-child{white-space:nowrap;width:1%}td:last-child .muted{display:block;white-space:nowrap;font-size:12px}
 th{color:#a1a1aa;font-weight:500}.roman{color:#7dd3fc}.muted{color:#a1a1aa;font-size:13px}
 a{color:#fa2d48;text-decoration:none}.links{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
 .links a{border:1px solid rgba(255,255,255,.16);padding:7px 13px;border-radius:999px;color:#fff;background:rgba(255,255,255,.06);font-size:14px}
-.empty{color:#a1a1aa;padding:14px 0}@media(max-width:560px){.row{flex-direction:column}.row select{width:100%}table{font-size:13px}td,th{padding:7px 4px;word-break:break-word}}
+.empty{color:#a1a1aa;padding:14px 0}@media(max-width:560px){.row{flex-direction:column}.row select{width:100%}table{font-size:13px}td,th{padding:7px 4px}td:last-child,th:last-child{white-space:nowrap}td:last-child .muted{font-size:11px}}
 </style><!-- lexicon-page-auto:2026-12-29 word=124856 char=59869 covered=46/46 --></head><body><div class="wrap">
 <header><a href="https://rock-ttml.github.io/ttml-lexicon/"><img src="assets/logo-rounded.svg" alt="TTML Lexicon"></a>
 <h1>TTML Lexicon · AI 注音词库</h1><div class="sub">中国方言 + 国际语言 · 每天自动抓包、自我升级 · 点语言浏览，表格按原文 · 翻译 · 音译 · 语言四列展示</div>
@@ -55,9 +55,9 @@ let tables=[],rawTables=[],cache={},displayStats=null;const fmt=n=>Number(n||0).
 const HIDDEN=new Set(['suzhou','shanghai','shaoxing','yuebai']);
 const dispLang=l=>HIDDEN.has(l)?'wuu':l;
 const dispName=(l,n)=>dispLang(l)==='wuu'?'吴语':(n||l);
-// 翻译列:只显示真释义 translation/gloss/meaning,没有显示 —,绝不回退原文冒充翻译
+// 翻译列:只显示简体中文真释义,没有或非中文显示 —,绝不回退原文/英文冒充翻译
 const transOf=(e,lang)=>{const t=String(e.translation||e.gloss||e.meaning||'').trim();
- return t&&t!==String(e.text||'').trim()?t:'—'};
+ return t&&t!==String(e.text||'').trim()&&/[\u4e00-\u9fff]/.test(t)?t:'—'};
 function aggregate(list,kind,st){const m=new Map();for(const t of list){const k=dispLang(t.lang);
  if(!m.has(k))m.set(k,{...t,lang:k,name:dispName(t.lang,t.name),count:0});
  const o=m.get(k);o.count+=t.count;if(t.lang===k){o.name=t.name;o.file=t.file}}

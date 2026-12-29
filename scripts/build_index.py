@@ -40,7 +40,7 @@ ZH_TEXT_LANGS={"zh","yue","nan","hak","wuu","suzhou","shanghai","shaoxing","yueb
 def trans_of(e):
  # 翻译列:只显示真释义 translation/gloss/meaning,没有显示 —,绝不回退原文冒充翻译
  t=str(e.get("translation") or e.get("gloss") or e.get("meaning") or "").strip()
- return t if t and t!=str(e.get("text","")).strip() else "—"
+ return t if t and t!=str(e.get("text","")).strip() and re.search(r"[\u4e00-\u9fff]",t) else "—"
 
 def fmt(n):
  try: return f"{int(n):,}"
