@@ -1,4 +1,4 @@
-<p align="center"><a href="https://rock-ttml.github.io/ttml-editor/"><img src="assets/logo-rounded.svg" width="96" alt="TTML Editor"></a></p>
+<p align="center"><a href="https://rock-ttml.github.io/ttml-lexicon/"><img src="assets/logo-rounded.svg" width="96" alt="TTML Lexicon"></a></p>
 
 <h1 align="center">TTML Lexicon</h1>
 
