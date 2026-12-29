@@ -10,7 +10,7 @@
 <!-- lexicon-auto:start -->
 ## 词库一览
 
-**126,647** 条词表（去重） · **60,229** 字单字表（去重） · 覆盖 **46/46** 种语言 · 更新 2026-12-29
+**126,674** 条词表（去重） · **60,229** 字单字表（去重） · 覆盖 **46/46** 种语言 · 更新 2026-12-29
 
 ### 🆕 最近新增
 
@@ -18,20 +18,20 @@
 
 | 原文 | 翻译 | 音译 | 语言 |
 | --- | --- | --- | --- |
-| AyaNakamuraohyeah | — | a y a n a k a mu r a, | 法⁠语 |
-| Commentfaire | — | c o m me n t fa i r e | 法⁠语 |
-| Couchée | — | c ouch e e | 法⁠语 |
-| Cracheencoreyar | — | c r ache en cor e, y a r | 法⁠语 |
-| Encatchanababyoui | — | e n catch an a o u i | 法⁠语 |
-| Encatchanababytudeadça | — | e n catch an a tu dead c a | 法⁠语 |
-| Hellopapimaisquépasa | — | p a pi m ai s q u e p as a? | 法⁠语 |
-| JsuispastacatinDjadjanon | — | j ' s u i s p as ta c a tin d j a d j a, non | 法⁠语 |
-| OhDjadja | — | d j a d j a | 法⁠语 |
-| Ohyeahgnayeah | — | g n a, | 法⁠语 |
+| Y | — | y | 法⁠语 |
+| В | — | v | 俄⁠语 |
+| Ввидепоцелуевжарких | — | v v i d e p o ts je l u e v zh a r k i x | 俄⁠语 |
+| Г | — | g | 俄⁠语 |
+| Говорюдостанузвезды | — | g o v o r yu d o s t a n u z v e z d y | 俄⁠语 |
+| Е | — | e | 俄⁠语 |
+| Еслибудувнастроенье | — | e s l i b u d u v n a s t r o e n ' e | 俄⁠语 |
+| З | — | z | 俄⁠语 |
+| Заскочилначайначасик | — | z a s k o ch i l n a c a j n a c a s i k | 俄⁠语 |
+| Заяоттогочтознаю | — | z a ya o t t o g o s t o z n a yu | 俄⁠语 |
 
 ### ✨ 优化变化
 
-均分 75.2 · 淘汰 0 · 择优 2 · 同字异读 874 处（合法异读 679 · 疑似普通话混入待核 195）（[明细](data/meta/conflicts.json)）
+均分 75.1 · 淘汰 0 · 择优 14 · 同字异读 874 处（合法异读 679 · 疑似普通话混入待核 195）（[明细](data/meta/conflicts.json)）
 
 <details>
 <summary><b>🌐 各语言条数（82 种，点开看）</b></summary>
@@ -57,7 +57,7 @@
 | [印地语](data/hi.json) | 2,876 | 45 |
 | [乌克兰语](data/uk.json) | 2,686 | 36 |
 | [印尼语](data/id.json) | 2,469 | 32 |
-| [俄语](data/ru.json) | 2,064 | 51 |
+| [俄语](data/ru.json) | 2,091 | 51 |
 | [闽南语](data/nan.json) | 1,737 | 210 |
 | [英语](data/en.json) | 1,870 | 28 |
 | [韩语](data/ko.json) | 1,643 | 230 |

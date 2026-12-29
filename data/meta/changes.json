@@ -1,12 +1,12 @@
 {
  "updated": "2026-12-30",
  "summary": {
-  "entries_scored": 207231,
-  "avg_score": 75.2,
+  "entries_scored": 207315,
+  "avg_score": 75.1,
   "score_note": "来源30+读音30+中文释义25+词频文本15;单字表无source按整表来源计,表达式不计分",
   "pruned_low_quality": 0,
-  "conflicts_resolved_high_freq": 2,
-  "dedup_removed": 2,
+  "conflicts_resolved_high_freq": 14,
+  "dedup_removed": 14,
   "junk_removed": 0,
   "word_char_conflicts": 874,
   "word_char_by_kind": {

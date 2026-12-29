@@ -2,7 +2,7 @@
 
 更新：2026-12-29 · [← 返回 README](README.md) · [最新抓包日志](logs/fetch/latest.md) · [Actions](https://github.com/rock-ttml/ttml-lexicon/actions/workflows/sync.yml)
 
-- 词表：82 种语言 · 126,647 条（去重）
+- 词表：82 种语言 · 126,674 条（去重）
 - 单字表：82 种语言 · 60,229 字（去重）
 - 吴语：词表 3,077 条（多字词 87 · 单字条目 2,990）、单字表 9,668 字，五张分表合并去重（五表相加为 3,609 / 29,548，重复计数不作展示）
 - 覆盖：46/46 种注音语言，缺口 0 种（无）
@@ -31,7 +31,7 @@
 | 日语 | `ja` | 2,688 | [data/ja.json](data/ja.json) |
 | 乌克兰语 | `uk` | 2,686 | [data/uk.json](data/uk.json) |
 | 印尼语 | `id` | 2,469 | [data/id.json](data/id.json) |
-| 俄语 | `ru` | 2,064 | [data/ru.json](data/ru.json) |
+| 俄语 | `ru` | 2,091 | [data/ru.json](data/ru.json) |
 | 英语 | `en` | 1,870 | [data/en.json](data/en.json) |
 | 闽南语 | `nan` | 1,737 | [data/nan.json](data/nan.json) |
 | 切罗基语 | `chr` | 1,650 | [data/chr.json](data/chr.json) |

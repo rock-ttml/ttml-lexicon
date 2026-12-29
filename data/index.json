@@ -3,8 +3,8 @@
  "tool": "https://rock-ttml.github.io/ttml-editor/",
  "stats": {
   "word_langs": 86,
-  "word_entries": 127179,
-  "word_entries_dedup": 126647,
+  "word_entries": 127206,
+  "word_entries_dedup": 126674,
   "char_langs": 86,
   "char_entries": 80109,
   "char_entries_dedup": 60229,
@@ -16,7 +16,7 @@
    "char": 9668,
    "char_raw_sum": 29548
   },
-  "gloss_entries": 117489,
+  "gloss_entries": 117477,
   "expression_entries": 1544,
   "contrib_files": 1,
   "expected_langs": 46,
@@ -318,8 +318,8 @@
    "name": "日语",
    "count": 2688,
    "file": "data/ja.json",
-   "sha256": "085230dc79cb574e",
-   "bytes": 440063
+   "sha256": "e80bb007ae5401ab",
+   "bytes": 440203
   },
   {
    "lang": "kl",
@@ -500,10 +500,10 @@
   {
    "lang": "ru",
    "name": "俄语",
-   "count": 2064,
+   "count": 2091,
    "file": "data/ru.json",
-   "sha256": "4840b84ca89b4477",
-   "bytes": 377374
+   "sha256": "c7b2d9d2e58d67fb",
+   "bytes": 378515
   },
   {
    "lang": "sd",
