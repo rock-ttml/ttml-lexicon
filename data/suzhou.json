@@ -6,72 +6,86 @@
   {
    "text": "一",
    "roman": "iq",
-   "source": "dialect-words"
+   "source": "dialect-words",
+   "gloss": "one"
   },
   {
    "text": "一道",
    "roman": "iq dau",
-   "source": "dialect-words"
+   "source": "dialect-words",
+   "gloss": "together"
   },
   {
    "text": "买",
    "roman": "ma",
-   "source": "dialect-words"
+   "source": "dialect-words",
+   "gloss": "to buy"
   },
   {
    "text": "事体",
    "roman": "zy ti",
-   "source": "dialect-words"
+   "source": "dialect-words",
+   "gloss": "事情"
   },
   {
    "text": "人",
    "roman": "nin",
-   "source": "dialect-words"
+   "source": "dialect-words",
+   "gloss": "person; people (CL:個|个,位,名)"
   },
   {
    "text": "今朝",
    "roman": "jin zau",
-   "source": "dialect-words"
+   "source": "dialect-words",
+   "gloss": "今天"
   },
   {
    "text": "他",
    "roman": "li",
-   "source": "dialect-words"
+   "source": "dialect-words",
+   "gloss": "(third-person singular) (since the early 20th century, usu. male) he; him; his"
   },
   {
    "text": "伊",
    "roman": "li",
-   "source": "dialect-words"
+   "source": "dialect-words",
+   "gloss": "他/她"
   },
   {
    "text": "伊拉",
    "roman": "yi la",
-   "source": "dialect-words"
+   "source": "dialect-words",
+   "gloss": "他们"
   },
   {
    "text": "伲",
    "roman": "gni",
-   "source": "dialect-words"
+   "source": "dialect-words",
+   "gloss": "(dialect) I"
   },
   {
    "text": "你",
    "roman": "ne",
-   "source": "dialect-words"
+   "source": "dialect-words",
+   "gloss": "you (informal, as opposed to courteous 您)"
   },
   {
    "text": "來",
    "roman": "le",
-   "source": "dialect-words"
+   "source": "dialect-words",
+   "gloss": "to come"
   },
   {
    "text": "侬",
    "roman": "ne",
-   "source": "dialect-words"
+   "source": "dialect-words",
+   "gloss": "你"
   },
   {
    "text": "俚",
    "roman": "li",
-   "source": "dialect-words"
+   "source": "dialect-words",
+   "gloss": "old name for the 黎 ethnic group"
   },
   {
    "text": "俚倷",
@@ -86,52 +100,62 @@
   {
    "text": "倷",
    "roman": "na",
-   "source": "dialect-words"
+   "source": "dialect-words",
+   "gloss": "you (dialect)"
   },
   {
    "text": "入",
    "roman": "zeq",
-   "source": "dialect-words"
+   "source": "dialect-words",
+   "gloss": "to enter; to go into"
   },
   {
    "text": "关",
    "roman": "kue",
-   "source": "dialect-words"
+   "source": "dialect-words",
+   "gloss": "(noun) 1. gateway; 2. Chinese surname; 3. customs; 4. (adjective) 1. relate to; (adverb) regarding"
   },
   {
    "text": "出",
    "roman": "tseq",
-   "source": "dialect-words"
+   "source": "dialect-words",
+   "gloss": "(adjective) outside; (verb) to pay (salary)"
   },
   {
    "text": "勿",
    "roman": "veq",
-   "source": "dialect-words"
+   "source": "dialect-words",
+   "gloss": "不"
   },
   {
    "text": "去",
    "roman": "qi",
-   "source": "dialect-words"
+   "source": "dialect-words",
+   "gloss": "to go"
   },
   {
    "text": "吃",
    "roman": "qieq",
-   "source": "dialect-words"
+   "source": "dialect-words",
+   "gloss": "to eat; to consume"
   },
   {
    "text": "听",
    "roman": "thin",
-   "source": "dialect-words"
+   "source": "dialect-words",
+   "gloss": "smile (archaic)"
   },
   {
    "text": "吾",
    "roman": "ngou",
-   "source": "dialect-words"
+   "source": "dialect-words",
+   "gloss": "(pronoun) Oneself"
   },
   {
    "text": "命",
    "roman": "min",
-   "source": "dialect-words"
+   "source": "dialect-words",
+   "gloss": "life"
   },
   {
    "text": "哀搭",
@@ -146,7 +170,8 @@
   {
    "text": "哭",
    "roman": "khoq",
-   "source": "dialect-words"
+   "source": "dialect-words",
+   "gloss": "to cry; to weep"
   },
   {
    "text": "唔笃",
@@ -156,7 +181,8 @@
   {
    "text": "啥",
    "roman": "sa",
-   "source": "dialect-words"
+   "source": "dialect-words",
+   "gloss": "什么"
   },
   {
    "text": "啥体",
@@ -171,22 +197,26 @@
   {
    "text": "啥物事",
    "roman": "sa meq sy",
-   "source": "dialect-words"
+   "source": "dialect-words",
+   "gloss": "什么东西"
   },
   {
    "text": "坐",
    "roman": "zu",
-   "source": "dialect-words"
+   "source": "dialect-words",
+   "gloss": "surname Zuo"
   },
   {
    "text": "声",
    "roman": "san",
-   "source": "dialect-words"
+   "source": "dialect-words",
+   "gloss": "(noun) 1. reputation; (verb)"
   },
   {
    "text": "夜",
    "roman": "ya",
-   "source": "dialect-words"
+   "source": "dialect-words",
+   "gloss": "(slang) 1. late; 2. night shift"
   },
   {
    "text": "夜到",
@@ -196,262 +226,314 @@
   {
    "text": "夢",
    "roman": "mon",
-   "source": "dialect-words"
+   "source": "dialect-words",
+   "gloss": "dream (CL:場|场)"
   },
   {
    "text": "大",
    "roman": "du",
-   "source": "dialect-words"
+   "source": "dialect-words",
+   "gloss": "big; large; great"
   },
   {
    "text": "天",
    "roman": "ti",
-   "source": "dialect-words"
+   "source": "dialect-words",
+   "gloss": "(noun) my God!"
   },
   {
    "text": "头",
    "roman": "deu",
-   "source": "dialect-words"
+   "source": "dialect-words",
+   "gloss": "head"
   },
   {
    "text": "好",
    "roman": "hau",
-   "source": "dialect-words"
+   "source": "dialect-words",
+   "gloss": "good"
   },
   {
    "text": "家",
    "roman": "ka",
-   "source": "dialect-words"
+   "source": "dialect-words",
+   "gloss": "used in 傢伙|家伙 and 傢俱|家俱"
   },
   {
    "text": "小",
    "roman": "shiau",
-   "source": "dialect-words"
+   "source": "dialect-words",
+   "gloss": "(slang) (curse language) fuck"
   },
   {
    "text": "山",
    "roman": "se",
-   "source": "dialect-words"
+   "source": "dialect-words",
+   "gloss": "surname Shan"
   },
   {
    "text": "年",
    "roman": "ni",
-   "source": "dialect-words"
+   "source": "dialect-words",
+   "gloss": "surname Nian"
   },
   {
    "text": "开",
    "roman": "khe",
-   "source": "dialect-words"
+   "source": "dialect-words",
+   "gloss": "(verb) (of meeting, exhibition or events) to hold"
   },
   {
    "text": "弗",
    "roman": "feq",
-   "source": "dialect-words"
+   "source": "dialect-words",
+   "gloss": "(literary) not"
   },
   {
    "text": "心",
    "roman": "shin",
-   "source": "dialect-words"
+   "source": "dialect-words",
+   "gloss": "heart"
   },
   {
    "text": "情",
    "roman": "zin",
-   "source": "dialect-words"
+   "source": "dialect-words",
+   "gloss": "affection"
   },
   {
    "text": "想",
    "roman": "shian",
-   "source": "dialect-words"
+   "source": "dialect-words",
+   "gloss": "to imagine"
   },
   {
    "text": "愛",
    "roman": "e",
-   "source": "dialect-words"
+   "source": "dialect-words",
+   "gloss": "(slang) want"
   },
   {
    "text": "我",
    "roman": "ngou",
-   "source": "dialect-words"
+   "source": "dialect-words",
+   "gloss": "I; me; my"
   },
   {
    "text": "手",
    "roman": "seu",
-   "source": "dialect-words"
+   "source": "dialect-words",
+   "gloss": "(noun) 1. classifier for used goods (firsthand, second-hand); 2. (financial terminology) the unit of tradable stocks"
   },
   {
    "text": "搿",
    "roman": "geq",
-   "source": "dialect-words"
+   "source": "dialect-words",
+   "gloss": "to hug"
   },
   {
    "text": "新",
    "roman": "shin",
-   "source": "dialect-words"
+   "source": "dialect-words",
+   "gloss": "new"
   },
   {
    "text": "无",
    "roman": "vu",
-   "source": "dialect-words"
+   "source": "dialect-words",
+   "gloss": "used in 南無|南无"
   },
   {
    "text": "日",
    "roman": "nieq",
-   "source": "dialect-words"
+   "source": "dialect-words",
+   "gloss": "(bound form) sun"
   },
   {
    "text": "旧",
    "roman": "jieu",
-   "source": "dialect-words"
+   "source": "dialect-words",
+   "gloss": "(adjective) 1. ex-; (adjective) general term of something that is solid \"一舊\""
   },
   {
    "text": "早",
    "roman": "zau",
-   "source": "dialect-words"
+   "source": "dialect-words",
+   "gloss": "early"
   },
   {
    "text": "时",
    "roman": "zy",
-   "source": "dialect-words"
+   "source": "dialect-words",
+   "gloss": "surname Shi"
   },
   {
    "text": "星",
    "roman": "shin",
-   "source": "dialect-words"
+   "source": "dialect-words",
+   "gloss": "(noun) 1. planet; 2. Sparks; 3. Celebrity; (slang) to slap (someone's face)"
   },
   {
    "text": "是",
    "roman": "zy",
-   "source": "dialect-words"
+   "source": "dialect-words",
+   "gloss": "to be (followed by substantives only)"
   },
   {
    "text": "時",
    "roman": "zy",
-   "source": "dialect-words"
+   "source": "dialect-words",
+   "gloss": "surname Shi"
   },
   {
    "text": "月",
    "roman": "yueq",
-   "source": "dialect-words"
+   "source": "dialect-words",
+   "gloss": "moon"
   },
   {
    "text": "有",
    "roman": "yeu",
-   "source": "dialect-words"
+   "source": "dialect-words",
+   "gloss": "to have; there is"
   },
   {
    "text": "来",
    "roman": "le",
-   "source": "dialect-words"
+   "source": "dialect-words",
+   "gloss": "to come"
   },
   {
    "text": "梦",
    "roman": "mon",
-   "source": "dialect-words"
+   "source": "dialect-words",
+   "gloss": "dream (CL:場|场)"
   },
   {
    "text": "欢喜",
    "roman": "huoe shi",
-   "source": "dialect-words"
+   "source": "dialect-words",
+   "gloss": "happy"
   },
   {
    "text": "歌",
    "roman": "ku",
-   "source": "dialect-words"
+   "source": "dialect-words",
+   "gloss": "(verb) praise"
   },
   {
    "text": "歡喜",
    "roman": "huoe shi",
-   "source": "dialect-words"
+   "source": "dialect-words",
+   "gloss": "happy"
   },
   {
    "text": "死",
    "roman": "shi",
-   "source": "dialect-words"
+   "source": "dialect-words",
+   "gloss": "to die"
   },
   {
    "text": "水",
    "roman": "sy",
-   "source": "dialect-words"
+   "source": "dialect-words",
+   "gloss": "(slang) 1. money; (of person)"
   },
   {
    "text": "海",
    "roman": "he",
-   "source": "dialect-words"
+   "source": "dialect-words",
+   "gloss": "surname Hai"
   },
   {
    "text": "火",
    "roman": "hu",
-   "source": "dialect-words"
+   "source": "dialect-words",
+   "gloss": "surname Huo"
   },
   {
    "text": "無",
    "roman": "vu",
-   "source": "dialect-words"
+   "source": "dialect-words",
+   "gloss": "used in 南無|南无"
   },
   {
    "text": "爱",
    "roman": "e",
-   "source": "dialect-words"
+   "source": "dialect-words",
+   "gloss": "(slang) want"
   },
   {
    "text": "物事",
    "roman": "veq zy",
-   "source": "dialect-words"
+   "source": "dialect-words",
+   "gloss": "东西"
   },
   {
    "text": "生",
    "roman": "san",
-   "source": "dialect-words"
+   "source": "dialect-words",
+   "gloss": "to grow; to give birth; to produce; to be born"
   },
   {
    "text": "白",
    "roman": "baq",
-   "source": "dialect-words"
+   "source": "dialect-words",
+   "gloss": "surname Bai"
   },
   {
    "text": "看",
    "roman": "kho",
-   "source": "dialect-words"
+   "source": "dialect-words",
+   "gloss": "to look after; to take care of"
   },
   {
    "text": "真",
    "roman": "zen",
-   "source": "dialect-words"
+   "source": "dialect-words",
+   "gloss": "really"
   },
   {
    "text": "眼",
    "roman": "nge",
-   "source": "dialect-words"
+   "source": "dialect-words",
+   "gloss": "(noun) 1. the unit of needles; 2. eyesight"
   },
   {
    "text": "睏",
    "roman": "khuen",
-   "source": "dialect-words"
+   "source": "dialect-words",
+   "gloss": "sleepy"
   },
   {
    "text": "知",
    "roman": "zy",
-   "source": "dialect-words"
+   "source": "dialect-words",
+   "gloss": "(adverb) 1. yes; (noun)"
   },
   {
    "text": "笑",
    "roman": "shiau",
-   "source": "dialect-words"
+   "source": "dialect-words",
+   "gloss": "to laugh; to smile"
   },
   {
    "text": "紅",
    "roman": "ghon",
-   "source": "dialect-words"
+   "source": "dialect-words",
+   "gloss": "(figurative noun) blood (usually it refers to bleeding)"
   },
   {
    "text": "緣",
    "roman": "yoe",
-   "source": "dialect-words"
+   "source": "dialect-words",
+   "gloss": "cause"
   },
   {
    "text": "红",
    "roman": "ghon",
-   "source": "dialect-words"
+   "source": "dialect-words",
+   "gloss": "(figurative noun) blood (usually it refers to bleeding)"
   },
   {
    "text": "纳哼",
@@ -461,117 +543,140 @@
   {
    "text": "缘",
    "roman": "yoe",
-   "source": "dialect-words"
+   "source": "dialect-words",
+   "gloss": "cause"
   },
   {
    "text": "聲",
    "roman": "san",
-   "source": "dialect-words"
+   "source": "dialect-words",
+   "gloss": "(noun) 1. reputation; (verb)"
   },
   {
    "text": "聽",
    "roman": "thin",
-   "source": "dialect-words"
+   "source": "dialect-words",
+   "gloss": "to listen to; to hear"
   },
   {
    "text": "舊",
    "roman": "jieu",
-   "source": "dialect-words"
+   "source": "dialect-words",
+   "gloss": "(adjective) 1. ex-; (adjective) general term of something that is solid \"一舊\""
   },
   {
    "text": "花",
    "roman": "ho",
-   "source": "dialect-words"
+   "source": "dialect-words",
+   "gloss": "(noun) 1. female; (adjective)"
   },
   {
    "text": "茶",
    "roman": "zo",
-   "source": "dialect-words"
+   "source": "dialect-words",
+   "gloss": "tea"
   },
   {
    "text": "落",
    "roman": "loq",
-   "source": "dialect-words"
+   "source": "dialect-words",
+   "gloss": "(verb) to climb down (stairs)"
   },
   {
    "text": "行",
    "roman": "ghan",
-   "source": "dialect-words"
+   "source": "dialect-words",
+   "gloss": "(noun) 1. Company; (of career classifier) 1.trade; 2. Industry; 3. Profession; (of unit) 1. row; 2. Line"
   },
   {
    "text": "覅",
    "roman": "fiao",
-   "source": "dialect-words"
+   "source": "dialect-words",
+   "gloss": "(dialect) must not; please don't (contracted form of 勿要)"
   },
   {
    "text": "記",
    "roman": "ji",
-   "source": "dialect-words"
+   "source": "dialect-words",
+   "gloss": "address after one's name who is very close"
   },
   {
    "text": "話",
    "roman": "gho",
-   "source": "dialect-words"
+   "source": "dialect-words",
+   "gloss": "(verb) in charge"
   },
   {
    "text": "講",
    "roman": "kaon",
-   "source": "dialect-words"
+   "source": "dialect-words",
+   "gloss": "(verb) to tell"
   },
   {
    "text": "记",
    "roman": "ji",
-   "source": "dialect-words"
+   "source": "dialect-words",
+   "gloss": "address after one's name who is very close"
   },
   {
    "text": "讲",
    "roman": "kaon",
-   "source": "dialect-words"
+   "source": "dialect-words",
+   "gloss": "说"
   },
   {
    "text": "话",
    "roman": "gho",
-   "source": "dialect-words"
+   "source": "dialect-words",
+   "gloss": "(verb) in charge"
   },
   {
    "text": "買",
    "roman": "ma",
-   "source": "dialect-words"
+   "source": "dialect-words",
+   "gloss": "to buy"
   },
   {
    "text": "賣",
    "roman": "ma",
-   "source": "dialect-words"
+   "source": "dialect-words",
+   "gloss": "to sell"
   },
   {
    "text": "走",
    "roman": "zeu",
-   "source": "dialect-words"
+   "source": "dialect-words",
+   "gloss": "to walk"
   },
   {
    "text": "起",
    "roman": "qi",
-   "source": "dialect-words"
+   "source": "dialect-words",
+   "gloss": "to rise"
   },
   {
    "text": "路",
    "roman": "lu",
-   "source": "dialect-words"
+   "source": "dialect-words",
+   "gloss": "surname Lu"
   },
   {
    "text": "辰光",
    "roman": "zen guaon",
-   "source": "dialect-words"
+   "source": "dialect-words",
+   "gloss": "时候"
   },
   {
    "text": "近",
    "roman": "jin",
-   "source": "dialect-words"
+   "source": "dialect-words",
+   "gloss": "near"
   },
   {
    "text": "远",
    "roman": "yoe",
-   "source": "dialect-words"
+   "source": "dialect-words",
+   "gloss": "far"
   },
   {
    "text": "迭个",
@@ -581,122 +686,146 @@
   {
    "text": "道",
    "roman": "dau",
-   "source": "dialect-words"
+   "source": "dialect-words",
+   "gloss": "road; path (CL:條|条,股)"
   },
   {
    "text": "遠",
    "roman": "yoe",
-   "source": "dialect-words"
+   "source": "dialect-words",
+   "gloss": "far"
   },
   {
    "text": "酒",
    "roman": "jieu",
-   "source": "dialect-words"
+   "source": "dialect-words",
+   "gloss": "wine (esp. rice wine)"
   },
   {
    "text": "醉",
    "roman": "zoe",
-   "source": "dialect-words"
+   "source": "dialect-words",
+   "gloss": "drunk"
   },
   {
    "text": "醒",
    "roman": "shin",
-   "source": "dialect-words"
+   "source": "dialect-words",
+   "gloss": "(adjective) 1. smart; 2. clever; (slang) give (money, advice, somethings as gift)"
   },
   {
    "text": "金",
    "roman": "jin",
-   "source": "dialect-words"
+   "source": "dialect-words",
+   "gloss": "(slang) faeces; (noun) Chinese surname"
   },
   {
    "text": "銀",
    "roman": "nin",
-   "source": "dialect-words"
+   "source": "dialect-words",
+   "gloss": "(noun) coin; cash"
   },
   {
    "text": "錢",
    "roman": "zi",
-   "source": "dialect-words"
+   "source": "dialect-words",
+   "gloss": "surname Qian"
   },
   {
    "text": "钱",
    "roman": "zi",
-   "source": "dialect-words"
+   "source": "dialect-words",
+   "gloss": "surname Qian"
   },
   {
    "text": "银",
    "roman": "nin",
-   "source": "dialect-words"
+   "source": "dialect-words",
+   "gloss": "(noun) coin; cash"
   },
   {
    "text": "長",
    "roman": "zan",
-   "source": "dialect-words"
+   "source": "dialect-words",
+   "gloss": "(noun) (of skills) forte; strength (of time or distance) 1. length; (adjective) long"
   },
   {
    "text": "长",
    "roman": "zan",
-   "source": "dialect-words"
+   "source": "dialect-words",
+   "gloss": "(noun) (of skills) forte; strength (of time or distance) 1. length; (adjective) long"
   },
   {
    "text": "門",
    "roman": "men",
-   "source": "dialect-words"
+   "source": "dialect-words",
+   "gloss": "surname Men"
   },
   {
    "text": "開",
    "roman": "khe",
-   "source": "dialect-words"
+   "source": "dialect-words",
+   "gloss": "(verb) (of meeting, exhibition or events) to hold"
   },
   {
    "text": "關",
    "roman": "kue",
-   "source": "dialect-words"
+   "source": "dialect-words",
+   "gloss": "(noun) 1. gateway; 2. Chinese surname; 3. customs; 4. (adjective) 1. relate to; (adverb) regarding"
   },
   {
    "text": "门",
    "roman": "men",
-   "source": "dialect-words"
+   "source": "dialect-words",
+   "gloss": "surname Men"
   },
   {
    "text": "雨",
    "roman": "yu",
-   "source": "dialect-words"
+   "source": "dialect-words",
+   "gloss": "rain"
   },
   {
    "text": "頭",
    "roman": "deu",
-   "source": "dialect-words"
+   "source": "dialect-words",
+   "gloss": "head"
   },
   {
    "text": "風",
    "roman": "fon",
-   "source": "dialect-words"
+   "source": "dialect-words",
+   "gloss": "wind"
   },
   {
    "text": "风",
    "roman": "fon",
-   "source": "dialect-words"
+   "source": "dialect-words",
+   "gloss": "wind"
   },
   {
    "text": "飛",
    "roman": "fi",
-   "source": "dialect-words"
+   "source": "dialect-words",
+   "gloss": "(verb) (of relationship) 1. to break up (with a boy"
   },
   {
    "text": "飞",
    "roman": "fi",
-   "source": "dialect-words"
+   "source": "dialect-words",
+   "gloss": "(verb) (of relationship) 1. to break up (with a boy"
   },
   {
    "text": "飯",
    "roman": "ve",
-   "source": "dialect-words"
+   "source": "dialect-words",
+   "gloss": "cooked rice"
   },
   {
    "text": "饭",
    "roman": "ve",
-   "source": "dialect-words"
+   "source": "dialect-words",
+   "gloss": "cooked rice"
   }
  ]
 }

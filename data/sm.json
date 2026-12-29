@@ -1,247 +1,295 @@
 {
  "lang": "sm",
  "name": "萨摩亚语",
- "count": 410,
+ "count": 425,
  "entries": [
   {
    "text": "o",
    "roman": "o",
-   "source": "wiktionary-kaikki-cc-by-sa"
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "of"
   },
   {
    "text": "one",
    "roman": "one",
-   "source": "wiktionary-kaikki-cc-by-sa"
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "gunpowder"
   },
   {
    "text": "tao",
    "roman": "tao",
-   "source": "wiktionary-kaikki-cc-by-sa"
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "to cook, to bake"
   },
   {
    "text": "Samoa",
    "roman": "samoa",
-   "source": "wiktionary-kaikki-cc-by-sa"
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "alternative form of Sāmoa: Samoa (a country consisting of the western part of the Samoan archipelago in Polynesia, in Oc"
   },
   {
    "text": "ao",
    "roman": "ao",
-   "source": "wiktionary-kaikki-cc-by-sa"
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "day"
   },
   {
    "text": "lama",
    "roman": "lama",
-   "source": "wiktionary-kaikki-cc-by-sa"
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "torch"
   },
   {
    "text": "ate",
    "roman": "ate",
-   "source": "wiktionary-kaikki-cc-by-sa"
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "liver"
   },
   {
    "text": "alo",
    "roman": "alo",
-   "source": "wiktionary-kaikki-cc-by-sa"
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "smooth, soft side of a thing"
   },
   {
    "text": "pato",
    "roman": "pato",
-   "source": "wiktionary-kaikki-cc-by-sa"
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "duck"
   },
   {
    "text": "ia",
    "roman": "ia",
-   "source": "wiktionary-kaikki-cc-by-sa"
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "he, she"
   },
   {
    "text": "foe",
    "roman": "foe",
-   "source": "wiktionary-kaikki-cc-by-sa"
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "oar"
   },
   {
    "text": "e",
    "roman": "e",
-   "source": "wiktionary-kaikki-cc-by-sa"
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "by (a person or animate object)"
   },
   {
    "text": "mana",
    "roman": "mana",
-   "source": "wiktionary-kaikki-cc-by-sa"
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "mana (religious or spiritual power)"
   },
   {
    "text": "ni",
    "roman": "ni",
-   "source": "wiktionary-kaikki-cc-by-sa"
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "some (plural indefinite article)"
   },
   {
    "text": "talo",
    "roman": "talo",
-   "source": "wiktionary-kaikki-cc-by-sa"
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "taro"
   },
   {
    "text": "na",
    "roman": "na",
-   "source": "wiktionary-kaikki-cc-by-sa"
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "he, she"
   },
   {
    "text": "se",
    "roman": "se",
-   "source": "wiktionary-kaikki-cc-by-sa"
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "a (singular indefinite article)"
   },
   {
    "text": "mate",
    "roman": "mate",
-   "source": "wiktionary-kaikki-cc-by-sa"
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "to die"
   },
   {
    "text": "ola",
    "roman": "ola",
-   "source": "wiktionary-kaikki-cc-by-sa"
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "to live, to be alive"
   },
   {
    "text": "motu",
    "roman": "motu",
-   "source": "wiktionary-kaikki-cc-by-sa"
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "island"
   },
   {
    "text": "tuna",
    "roman": "tuna",
-   "source": "wiktionary-kaikki-cc-by-sa"
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "eel"
   },
   {
    "text": "papa",
    "roman": "papa",
-   "source": "wiktionary-kaikki-cc-by-sa"
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "board, plank"
   },
   {
    "text": "leo",
    "roman": "leo",
-   "source": "wiktionary-kaikki-cc-by-sa"
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "voice, sound"
   },
   {
    "text": "mano",
    "roman": "mano",
-   "source": "wiktionary-kaikki-cc-by-sa"
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "ten thousand"
   },
   {
    "text": "fuga",
    "roman": "fuga",
-   "source": "wiktionary-kaikki-cc-by-sa"
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "flower"
   },
   {
    "text": "lago",
    "roman": "lago",
-   "source": "wiktionary-kaikki-cc-by-sa"
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "fly (insect)"
   },
   {
    "text": "manu",
    "roman": "manu",
-   "source": "wiktionary-kaikki-cc-by-sa"
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "bird (animal)"
   },
   {
    "text": "ago",
    "roman": "ago",
-   "source": "wiktionary-kaikki-cc-by-sa"
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "turmeric"
   },
   {
    "text": "mau",
    "roman": "mau",
-   "source": "wiktionary-kaikki-cc-by-sa"
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "to keep, to hold, to retain"
   },
   {
    "text": "lagi",
    "roman": "lagi",
-   "source": "wiktionary-kaikki-cc-by-sa"
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "sky (atmosphere above a point)"
   },
   {
    "text": "ane",
    "roman": "ane",
-   "source": "wiktionary-kaikki-cc-by-sa"
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "termite"
   },
   {
    "text": "ono",
    "roman": "ono",
-   "source": "wiktionary-kaikki-cc-by-sa"
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "six"
   },
   {
    "text": "ua",
    "roman": "ua",
-   "source": "wiktionary-kaikki-cc-by-sa"
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "rain"
   },
   {
    "text": "toga",
    "roman": "toga",
-   "source": "wiktionary-kaikki-cc-by-sa"
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "south"
   },
   {
    "text": "lua",
    "roman": "lua",
-   "source": "wiktionary-kaikki-cc-by-sa"
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "two"
   },
   {
    "text": "inu",
    "roman": "inu",
-   "source": "wiktionary-kaikki-cc-by-sa"
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "to drink"
   },
   {
    "text": "Italia",
    "roman": "italia",
-   "source": "wiktionary-kaikki-cc-by-sa"
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "Italy (a country in Southern Europe)"
   },
   {
    "text": "meli",
    "roman": "meli",
-   "source": "wiktionary-kaikki-cc-by-sa"
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "mail"
   },
   {
    "text": "tei",
    "roman": "tei",
-   "source": "wiktionary-kaikki-cc-by-sa"
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "younger sibling"
   },
   {
    "text": "kitara",
    "roman": "kitara",
-   "source": "wiktionary-kaikki-cc-by-sa"
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "guitar"
   },
   {
    "text": "le",
    "roman": "le",
-   "source": "wiktionary-kaikki-cc-by-sa"
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "the (the definite article)"
   },
   {
    "text": "fou",
    "roman": "fou",
-   "source": "wiktionary-kaikki-cc-by-sa"
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "new (recently made or created)"
   },
   {
    "text": "ma",
    "roman": "ma",
-   "source": "wiktionary-kaikki-cc-by-sa"
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "and"
   },
   {
    "text": "tio",
    "roman": "tio",
-   "source": "wiktionary-kaikki-cc-by-sa"
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "worm snail (family Vermetidae)"
   },
   {
    "text": "lima",
    "roman": "lima",
-   "source": "wiktionary-kaikki-cc-by-sa"
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "five"
   },
   {
    "text": "pule",
    "roman": "pule",
-   "source": "wiktionary-kaikki-cc-by-sa"
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "shell"
   },
   {
    "text": "moa",
    "roman": "moa",
-   "source": "wiktionary-kaikki-cc-by-sa"
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "chicken or similar fowl"
   },
   {
    "text": "tala",
    "roman": "tala",
-   "source": "wiktionary-kaikki-cc-by-sa"
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "to tell, to recount"
   },
   {
    "text": "aloe",
@@ -251,1807 +299,2243 @@
   {
    "text": "lulu",
    "roman": "lulu",
-   "source": "wiktionary-kaikki-cc-by-sa"
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "barn owl"
   },
   {
    "text": "poi",
    "roman": "poi",
-   "source": "wiktionary-kaikki-cc-by-sa"
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "Samoan poi (dessert of bananas mashed with coconut cream)"
   },
   {
    "text": "logo",
    "roman": "logo",
-   "source": "wiktionary-kaikki-cc-by-sa"
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "to hear (to perceive with the ear)"
   },
   {
    "text": "tai",
    "roman": "tai",
-   "source": "wiktionary-kaikki-cc-by-sa"
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "tide (the daily fluctuation in the level of the sea caused by the gravitational influence of the moon and the sun)"
   },
   {
    "text": "masi",
    "roman": "masi",
-   "source": "wiktionary-kaikki-cc-by-sa"
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "meal of fermented ripe fruit from either ʻulu or bananas"
   },
   {
    "text": "loi",
    "roman": "loi",
-   "source": "wiktionary-kaikki-cc-by-sa"
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "ant"
   },
   {
    "text": "Iesu",
    "roman": "iesu",
-   "source": "wiktionary-kaikki-cc-by-sa"
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "Jesus"
   },
   {
    "text": "ulu",
    "roman": "ulu",
-   "source": "wiktionary-kaikki-cc-by-sa"
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "head"
   },
   {
    "text": "solo",
    "roman": "solo",
-   "source": "wiktionary-kaikki-cc-by-sa"
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "to move forward, to progress"
   },
   {
    "text": "'e",
    "roman": "'e",
-   "source": "wiktionary-kaikki-cc-by-sa"
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "alternative form of ʻe"
   },
   {
    "text": "'o",
    "roman": "'o",
-   "source": "wiktionary-kaikki-cc-by-sa"
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "Placed at the beginning of nominative phrases to signify that they are declarative"
   },
   {
    "text": "aso",
    "roman": "aso",
-   "source": "wiktionary-kaikki-cc-by-sa"
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "day"
   },
   {
    "text": "lupe",
    "roman": "lupe",
-   "source": "wiktionary-kaikki-cc-by-sa"
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "dove, pigeon"
   },
   {
    "text": "mea",
    "roman": "mea",
-   "source": "wiktionary-kaikki-cc-by-sa"
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "thing, object"
   },
   {
    "text": "tofu",
    "roman": "tofu",
-   "source": "wiktionary-kaikki-cc-by-sa"
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "to dive"
   },
   {
    "text": "tuli",
    "roman": "tuli",
-   "source": "wiktionary-kaikki-cc-by-sa"
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "deaf"
   },
   {
    "text": "uso",
    "roman": "uso",
-   "source": "wiktionary-kaikki-cc-by-sa"
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "a relative of the same generation and gender"
   },
   {
    "text": "mata",
    "roman": "mata",
-   "source": "wiktionary-kaikki-cc-by-sa"
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "eye"
   },
   {
    "text": "fata",
    "roman": "fata",
-   "source": "wiktionary-kaikki-cc-by-sa"
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "shelf"
   },
   {
    "text": "fale",
    "roman": "fale",
-   "source": "wiktionary-kaikki-cc-by-sa"
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "house (abode)"
   },
   {
    "text": "sili",
    "roman": "sili",
-   "source": "wiktionary-kaikki-cc-by-sa"
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "best; highest; superior; noble"
   },
   {
    "text": "Amerika",
    "roman": "amerika",
-   "source": "wiktionary-kaikki-cc-by-sa"
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "America, United States of America (a country in North America; in full, United States of America)"
   },
   {
    "text": "lelei",
    "roman": "lelei",
-   "source": "wiktionary-kaikki-cc-by-sa"
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "good"
   },
   {
    "text": "Me",
    "roman": "me",
-   "source": "wiktionary-kaikki-cc-by-sa"
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "May"
   },
   {
    "text": "togo",
    "roman": "togo",
-   "source": "wiktionary-kaikki-cc-by-sa"
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "mangrove"
   },
   {
    "text": "mo",
    "roman": "mo",
-   "source": "wiktionary-kaikki-cc-by-sa"
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "for (to be used or treated in a stated way, or with a stated purpose or meaning)"
   },
   {
    "text": "isi",
    "roman": "isi",
-   "source": "wiktionary-kaikki-cc-by-sa"
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "some, a few"
   },
   {
    "text": "iva",
    "roman": "iva",
-   "source": "wiktionary-kaikki-cc-by-sa"
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "nine"
   },
   {
    "text": "vasa",
    "roman": "vasa",
-   "source": "wiktionary-kaikki-cc-by-sa"
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "ocean, open sea"
   },
   {
    "text": "asu",
    "roman": "asu",
-   "source": "wiktionary-kaikki-cc-by-sa"
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "to smoke (to give off smoke)"
   },
   {
    "text": "tae",
    "roman": "tae",
-   "source": "wiktionary-kaikki-cc-by-sa"
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "excrement"
   },
   {
    "text": "selo",
    "roman": "selo",
-   "source": "wiktionary-kaikki-cc-by-sa"
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "zero"
   },
   {
    "text": "sau",
    "roman": "sau",
-   "source": "wiktionary-kaikki-cc-by-sa"
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "fantail"
   },
   {
    "text": "sina",
    "roman": "sina",
-   "source": "wiktionary-kaikki-cc-by-sa"
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "white"
   },
   {
    "text": "vai",
    "roman": "vai",
-   "source": "wiktionary-kaikki-cc-by-sa"
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "water (clear liquid H₂O)"
   },
   {
    "text": "povi",
    "roman": "povi",
-   "source": "wiktionary-kaikki-cc-by-sa"
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "cattle"
   },
   {
    "text": "lele",
    "roman": "lele",
-   "source": "wiktionary-kaikki-cc-by-sa"
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "to fly"
   },
   {
    "text": "tama",
    "roman": "tama",
-   "source": "wiktionary-kaikki-cc-by-sa"
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "boy"
   },
   {
    "text": "pani",
    "roman": "pani",
-   "source": "wiktionary-kaikki-cc-by-sa"
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "pan; pot (receptacle for cooking)"
   },
   {
    "text": "toto",
    "roman": "toto",
-   "source": "wiktionary-kaikki-cc-by-sa"
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "blood"
   },
   {
    "text": "ivi",
    "roman": "ivi",
-   "source": "wiktionary-kaikki-cc-by-sa"
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "bone"
   },
   {
    "text": "mala",
    "roman": "mala",
-   "source": "wiktionary-kaikki-cc-by-sa"
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "calamity"
   },
   {
    "text": "gogo",
    "roman": "gogo",
-   "source": "wiktionary-kaikki-cc-by-sa"
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "tern; noddy"
   },
   {
    "text": "tapu",
    "roman": "tapu",
-   "source": "wiktionary-kaikki-cc-by-sa"
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "taboo"
   },
   {
    "text": "kusi",
    "roman": "kusi",
-   "source": "wiktionary-kaikki-cc-by-sa"
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "goose"
   },
   {
    "text": "tele",
    "roman": "tele",
-   "source": "wiktionary-kaikki-cc-by-sa"
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "big"
   },
   {
    "text": "pai",
    "roman": "pai",
-   "source": "wiktionary-kaikki-cc-by-sa"
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "pie"
   },
   {
    "text": "teine",
    "roman": "teine",
-   "source": "wiktionary-kaikki-cc-by-sa"
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "girl"
   },
   {
    "text": "so'a",
    "roman": "so'a",
-   "source": "wiktionary-kaikki-cc-by-sa"
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "crossbeam (horizontal pieces of wood in a house)"
   },
   {
    "text": "fala",
    "roman": "fala",
-   "source": "wiktionary-kaikki-cc-by-sa"
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "the screw pine, pandanus (Pandanus tectorius)"
   },
   {
    "text": "toa",
    "roman": "toa",
-   "source": "wiktionary-kaikki-cc-by-sa"
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "warrior"
   },
   {
    "text": "Suva",
    "roman": "suva",
-   "source": "wiktionary-kaikki-cc-by-sa"
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "the capital city of Fiji"
   },
   {
    "text": "moe",
    "roman": "moe",
-   "source": "wiktionary-kaikki-cc-by-sa"
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "to sleep"
   },
   {
    "text": "sega",
    "roman": "sega",
-   "source": "wiktionary-kaikki-cc-by-sa"
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "lorikeet"
   },
   {
    "text": "fai",
    "roman": "fai",
-   "source": "wiktionary-kaikki-cc-by-sa"
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "stingray"
   },
   {
    "text": "malu",
    "roman": "malu",
-   "source": "wiktionary-kaikki-cc-by-sa"
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "female tattoo"
   },
   {
    "text": "niu",
    "roman": "niu",
-   "source": "wiktionary-kaikki-cc-by-sa"
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "coconut (fruit of coco palm)"
   },
   {
    "text": "namu",
    "roman": "namu",
-   "source": "wiktionary-kaikki-cc-by-sa"
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "mosquito"
   },
   {
    "text": "alu",
    "roman": "alu",
-   "source": "wiktionary-kaikki-cc-by-sa"
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "to go"
   },
   {
    "text": "tanu",
    "roman": "tanu",
-   "source": "wiktionary-kaikki-cc-by-sa"
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "to bury"
   },
   {
    "text": "tolu",
    "roman": "tolu",
-   "source": "wiktionary-kaikki-cc-by-sa"
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "three"
   },
   {
    "text": "oti",
    "roman": "oti",
-   "source": "wiktionary-kaikki-cc-by-sa"
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "to die"
   },
   {
    "text": "moana",
    "roman": "moana",
-   "source": "wiktionary-kaikki-cc-by-sa"
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "ocean, deep sea"
   },
   {
    "text": "atua",
    "roman": "atua",
-   "source": "wiktionary-kaikki-cc-by-sa"
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "god (deity)"
   },
   {
    "text": "tunu",
    "roman": "tunu",
-   "source": "wiktionary-kaikki-cc-by-sa"
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "to broil"
   },
   {
    "text": "susu",
    "roman": "susu",
-   "source": "wiktionary-kaikki-cc-by-sa"
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "to suck"
   },
   {
    "text": "pusa",
    "roman": "pusa",
-   "source": "wiktionary-kaikki-cc-by-sa"
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "box"
   },
   {
    "text": "ava",
    "roman": "ava",
-   "source": "wiktionary-kaikki-cc-by-sa"
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "passage through a coral reef for boats"
   },
   {
    "text": "fili",
    "roman": "fili",
-   "source": "wiktionary-kaikki-cc-by-sa"
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "to choose, to pick"
   },
   {
    "text": "fia",
    "roman": "fia",
-   "source": "wiktionary-kaikki-cc-by-sa"
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "to want to do something"
   },
   {
    "text": "tupu",
    "roman": "tupu",
-   "source": "wiktionary-kaikki-cc-by-sa"
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "to grow"
   },
   {
    "text": "tagi",
    "roman": "tagi",
-   "source": "wiktionary-kaikki-cc-by-sa"
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "to cry"
   },
   {
    "text": "alofa",
    "roman": "alofa",
-   "source": "wiktionary-kaikki-cc-by-sa"
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "love"
   },
   {
    "text": "umu",
    "roman": "umu",
-   "source": "wiktionary-kaikki-cc-by-sa"
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "stone oven"
   },
   {
    "text": "lega",
    "roman": "lega",
-   "source": "wiktionary-kaikki-cc-by-sa"
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "turmeric powder"
   },
   {
    "text": "puna",
    "roman": "puna",
-   "source": "wiktionary-kaikki-cc-by-sa"
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "to jump"
   },
   {
    "text": "fana",
    "roman": "fana",
-   "source": "wiktionary-kaikki-cc-by-sa"
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "to shoot"
   },
   {
    "text": "lau",
    "roman": "lau",
-   "source": "wiktionary-kaikki-cc-by-sa"
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "leaf"
   },
   {
    "text": "musu",
    "roman": "musu",
-   "source": "wiktionary-kaikki-cc-by-sa"
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "unwillingness"
   },
   {
    "text": "sulu",
    "roman": "sulu",
-   "source": "wiktionary-kaikki-cc-by-sa"
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "to illuminate"
   },
   {
    "text": "Apia",
    "roman": "apia",
-   "source": "wiktionary-kaikki-cc-by-sa"
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "Apia (the capital city of Samoa)"
   },
   {
    "text": "toso",
    "roman": "toso",
-   "source": "wiktionary-kaikki-cc-by-sa"
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "to pull"
   },
   {
    "text": "pepe",
    "roman": "pepe",
-   "source": "wiktionary-kaikki-cc-by-sa"
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "butterfly"
   },
   {
    "text": "sene",
    "roman": "sene",
-   "source": "wiktionary-kaikki-cc-by-sa"
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "a hundredth of a Samoan tala"
   },
   {
    "text": "vini",
    "roman": "vini",
-   "source": "wiktionary-kaikki-cc-by-sa"
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "Otaheite gooseberry (Phyllanthus acidus)"
   },
   {
    "text": "moni",
    "roman": "moni",
-   "source": "wiktionary-kaikki-cc-by-sa"
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "real, true"
   },
   {
    "text": "tou",
    "roman": "tou",
-   "source": "wiktionary-kaikki-cc-by-sa"
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "second person plural; you (three or more)"
   },
   {
    "text": "maso",
    "roman": "maso",
-   "source": "wiktionary-kaikki-cc-by-sa"
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "muscle"
   },
   {
    "text": "maila",
    "roman": "maila",
-   "source": "wiktionary-kaikki-cc-by-sa"
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "mile"
   },
   {
    "text": "pulu",
    "roman": "pulu",
-   "source": "wiktionary-kaikki-cc-by-sa"
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "latex or milky sap secreted from any plant in general e.g. breadfruit"
   },
   {
    "text": "lafo",
    "roman": "lafo",
-   "source": "wiktionary-kaikki-cc-by-sa"
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "to throw"
   },
   {
    "text": "lano",
    "roman": "lano",
-   "source": "wiktionary-kaikki-cc-by-sa"
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "lake (body of water)"
   },
   {
    "text": "Sini",
    "roman": "sini",
-   "source": "wiktionary-kaikki-cc-by-sa"
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "Sydney (the capital of New South Wales, Australia)"
   },
   {
    "text": "fue",
    "roman": "fue",
-   "source": "wiktionary-kaikki-cc-by-sa"
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "whisk (symbol of talking chiefs/orators)"
   },
   {
    "text": "tasi",
    "roman": "tasi",
-   "source": "wiktionary-kaikki-cc-by-sa"
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "one"
   },
   {
    "text": "afe",
    "roman": "afe",
-   "source": "wiktionary-kaikki-cc-by-sa"
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "thousand"
   },
   {
    "text": "fefe",
    "roman": "fefe",
-   "source": "wiktionary-kaikki-cc-by-sa"
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "to get scared"
   },
   {
    "text": "iloa",
    "roman": "iloa",
-   "source": "wiktionary-kaikki-cc-by-sa"
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "to spot, to notice"
   },
   {
    "text": "veve",
    "roman": "veve",
-   "source": "wiktionary-kaikki-cc-by-sa"
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "leaves placed over an oven as insulation"
   },
   {
    "text": "maina",
    "roman": "maina",
-   "source": "wiktionary-kaikki-cc-by-sa"
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "mine (explosive device)"
   },
   {
    "text": "pola",
    "roman": "pola",
-   "source": "wiktionary-kaikki-cc-by-sa"
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "blind used as a retractable wall"
   },
   {
    "text": "malie",
    "roman": "malie",
-   "source": "wiktionary-kaikki-cc-by-sa"
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "shark"
   },
   {
    "text": "futu",
    "roman": "futu",
-   "source": "wiktionary-kaikki-cc-by-sa"
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "a tree of the genus Barringtonia"
   },
   {
    "text": "'i",
    "roman": "'i",
-   "source": "wiktionary-kaikki-cc-by-sa"
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "into"
   },
   {
    "text": "tino",
    "roman": "tino",
-   "source": "wiktionary-kaikki-cc-by-sa"
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "body; torso"
   },
   {
    "text": "valu",
    "roman": "valu",
-   "source": "wiktionary-kaikki-cc-by-sa"
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "eight"
   },
   {
    "text": "miti",
    "roman": "miti",
-   "source": "wiktionary-kaikki-cc-by-sa"
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "dream"
   },
   {
    "text": "lotu",
    "roman": "lotu",
-   "source": "wiktionary-kaikki-cc-by-sa"
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "a church service"
   },
   {
    "text": "soga'imiti",
    "roman": "soga'imiti",
-   "source": "wiktionary-kaikki-cc-by-sa"
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "A Samoan male who has completed the traditional pe'a tattoo."
   },
   {
    "text": "matai",
    "roman": "matai",
-   "source": "wiktionary-kaikki-cc-by-sa"
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "headman; chief"
   },
   {
    "text": "vanu",
    "roman": "vanu",
-   "source": "wiktionary-kaikki-cc-by-sa"
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "valley"
   },
   {
    "text": "eto",
    "roman": "eto",
-   "source": "wiktionary-kaikki-cc-by-sa"
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "to lick"
   },
   {
    "text": "a'a",
    "roman": "a'a",
-   "source": "wiktionary-kaikki-cc-by-sa"
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "root"
   },
   {
    "text": "fao",
    "roman": "fao",
-   "source": "wiktionary-kaikki-cc-by-sa"
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "nail (metal fastener)"
   },
   {
    "text": "tolo",
    "roman": "tolo",
-   "source": "wiktionary-kaikki-cc-by-sa"
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "sugar cane"
   },
   {
    "text": "sisi",
    "roman": "sisi",
-   "source": "wiktionary-kaikki-cc-by-sa"
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "cheese"
   },
   {
    "text": "matau",
    "roman": "matau",
-   "source": "wiktionary-kaikki-cc-by-sa"
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "ax"
   },
   {
    "text": "kirikiti",
    "roman": "kirikiti",
-   "source": "wiktionary-kaikki-cc-by-sa"
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "cricket (a game played with bats and a ball)"
   },
   {
    "text": "maile",
    "roman": "maile",
-   "source": "wiktionary-kaikki-cc-by-sa"
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "dog"
   },
   {
    "text": "lole",
    "roman": "lole",
-   "source": "wiktionary-kaikki-cc-by-sa"
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "candy, sweets"
   },
   {
    "text": "soa",
    "roman": "soa",
-   "source": "wiktionary-kaikki-cc-by-sa"
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "an ambassador from a boy to the object of his affections"
   },
   {
    "text": "timu",
    "roman": "timu",
-   "source": "wiktionary-kaikki-cc-by-sa"
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "rainy"
   },
   {
    "text": "tusi",
    "roman": "tusi",
-   "source": "wiktionary-kaikki-cc-by-sa"
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "to write"
   },
   {
    "text": "Iulai",
    "roman": "iulai",
-   "source": "wiktionary-kaikki-cc-by-sa"
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "July"
   },
   {
    "text": "pakete",
    "roman": "pakete",
-   "source": "wiktionary-kaikki-cc-by-sa"
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "bucket"
   },
   {
    "text": "penisilini",
    "roman": "penisilini",
-   "source": "wiktionary-kaikki-cc-by-sa"
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "penicillin"
   },
   {
    "text": "kukama",
    "roman": "kukama",
-   "source": "wiktionary-kaikki-cc-by-sa"
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "cucumber"
   },
   {
    "text": "Mati",
    "roman": "mati",
-   "source": "wiktionary-kaikki-cc-by-sa"
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "March"
   },
   {
    "text": "fono",
    "roman": "fono",
-   "source": "wiktionary-kaikki-cc-by-sa"
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "social class of headmen"
   },
   {
    "text": "fola",
    "roman": "fola",
-   "source": "wiktionary-kaikki-cc-by-sa"
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "to spread, to strew"
   },
   {
    "text": "lavalava",
    "roman": "lavalava",
-   "source": "wiktionary-kaikki-cc-by-sa"
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "alternative form of lava-lava"
   },
   {
    "text": "kofe",
    "roman": "kofe",
-   "source": "wiktionary-kaikki-cc-by-sa"
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "coffee"
   },
   {
    "text": "keke",
    "roman": "keke",
-   "source": "wiktionary-kaikki-cc-by-sa"
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "cake"
   },
   {
    "text": "siva",
    "roman": "siva",
-   "source": "wiktionary-kaikki-cc-by-sa"
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "dance, dancing"
   },
   {
    "text": "sosi",
    "roman": "sosi",
-   "source": "wiktionary-kaikki-cc-by-sa"
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "sauce"
   },
   {
    "text": "manava",
    "roman": "manava",
-   "source": "wiktionary-kaikki-cc-by-sa"
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "belly, abdomen"
   },
   {
    "text": "potu",
    "roman": "potu",
-   "source": "wiktionary-kaikki-cc-by-sa"
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "room"
   },
   {
    "text": "fatu",
    "roman": "fatu",
-   "source": "wiktionary-kaikki-cc-by-sa"
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "heart (organ)"
   },
   {
    "text": "fau",
    "roman": "fau",
-   "source": "wiktionary-kaikki-cc-by-sa"
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "cottonwood hibiscus (Talipariti tiliaceum, syn. Hibiscus tiliaceus)"
   },
   {
    "text": "fua",
    "roman": "fua",
-   "source": "wiktionary-kaikki-cc-by-sa"
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "egg"
   },
   {
    "text": "siapo",
    "roman": "siapo",
-   "source": "wiktionary-kaikki-cc-by-sa"
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "tapa"
   },
   {
    "text": "malaga",
    "roman": "malaga",
-   "source": "wiktionary-kaikki-cc-by-sa"
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "travelling party"
   },
   {
    "text": "nifo",
    "roman": "nifo",
-   "source": "wiktionary-kaikki-cc-by-sa"
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "tooth, tusk"
   },
   {
    "text": "talie",
    "roman": "talie",
-   "source": "wiktionary-kaikki-cc-by-sa"
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "Indian almond or tropical almond, Terminalia catappa."
   },
   {
    "text": "laulau",
    "roman": "laulau",
-   "source": "wiktionary-kaikki-cc-by-sa"
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "table or tray"
   },
   {
    "text": "fa'i",
    "roman": "fa'i",
-   "source": "wiktionary-kaikki-cc-by-sa"
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "banana (plant)"
   },
   {
    "text": "ve'a",
    "roman": "ve'a",
-   "source": "wiktionary-kaikki-cc-by-sa"
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "rail (bird)"
   },
   {
    "text": "afo",
    "roman": "afo",
-   "source": "wiktionary-kaikki-cc-by-sa"
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "fishing line"
   },
   {
    "text": "ta'i",
    "roman": "ta'i",
-   "source": "wiktionary-kaikki-cc-by-sa"
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "for each"
   },
   {
    "text": "fa'a",
    "roman": "fa'a",
-   "source": "wiktionary-kaikki-cc-by-sa"
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "in the manner of; in (a specified) fashion"
   },
   {
    "text": "luko",
    "roman": "luko",
-   "source": "wiktionary-kaikki-cc-by-sa"
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "wolf (Canis lupus)"
   },
   {
    "text": "lali",
    "roman": "lali",
-   "source": "wiktionary-kaikki-cc-by-sa"
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "log drum"
   },
   {
    "text": "'oe",
    "roman": "'oe",
-   "source": "wiktionary-kaikki-cc-by-sa"
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "alternative form of ʻoe"
   },
   {
    "text": "'outou",
    "roman": "'outou",
-   "source": "wiktionary-kaikki-cc-by-sa"
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "alternative form of ʻoutou"
   },
   {
    "text": "pa'a",
    "roman": "pa'a",
-   "source": "wiktionary-kaikki-cc-by-sa"
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "crab"
   },
   {
    "text": "fafine",
    "roman": "fafine",
-   "source": "wiktionary-kaikki-cc-by-sa"
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "woman"
   },
   {
    "text": "tagata",
    "roman": "tagata",
-   "source": "wiktionary-kaikki-cc-by-sa"
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "man"
   },
   {
    "text": "tiale",
    "roman": "tiale",
-   "source": "wiktionary-kaikki-cc-by-sa"
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "gardenia"
   },
   {
    "text": "va'a",
    "roman": "va'a",
-   "source": "wiktionary-kaikki-cc-by-sa"
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "canoe, boat"
   },
   {
    "text": "ali'i",
    "roman": "ali'i",
-   "source": "wiktionary-kaikki-cc-by-sa"
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "noble"
   },
   {
    "text": "lava-lava",
    "roman": "lava-lava",
-   "source": "wiktionary-kaikki-cc-by-sa"
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "lavalava"
   },
   {
    "text": "pe'a",
    "roman": "pe'a",
-   "source": "wiktionary-kaikki-cc-by-sa"
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "bat (flying mammal)"
   },
   {
    "text": "tuafafine",
    "roman": "tuafafine",
-   "source": "wiktionary-kaikki-cc-by-sa"
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "female relative of a male who belongs to the same generation"
   },
   {
    "text": "tuagane",
    "roman": "tuagane",
-   "source": "wiktionary-kaikki-cc-by-sa"
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "male relative of a female who belongs to the same generation"
   },
   {
    "text": "atali'i",
    "roman": "atali'i",
-   "source": "wiktionary-kaikki-cc-by-sa"
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "son"
   },
   {
    "text": "tamafafine",
    "roman": "tamafafine",
-   "source": "wiktionary-kaikki-cc-by-sa"
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "daughter"
   },
   {
    "text": "afafine",
    "roman": "afafine",
-   "source": "wiktionary-kaikki-cc-by-sa"
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "daughter"
   },
   {
    "text": "toa'ina",
    "roman": "toa'ina",
-   "source": "wiktionary-kaikki-cc-by-sa"
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "old man"
   },
   {
    "text": "olamatua",
    "roman": "olamatua",
-   "source": "wiktionary-kaikki-cc-by-sa"
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "old woman"
   },
   {
    "text": "la'itiiti",
    "roman": "la'itiiti",
-   "source": "wiktionary-kaikki-cc-by-sa"
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "young"
   },
   {
    "text": "a'u",
    "roman": "a'u",
-   "source": "wiktionary-kaikki-cc-by-sa"
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "alternative form of aʻu"
   },
   {
    "text": "fitafita",
    "roman": "fitafita",
-   "source": "wiktionary-kaikki-cc-by-sa"
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "policeman"
   },
   {
    "text": "palusami",
    "roman": "palusami",
-   "source": "wiktionary-kaikki-cc-by-sa"
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "coconut pudding wrapped in leaves"
   },
   {
    "text": "tafolo",
    "roman": "tafolo",
-   "source": "wiktionary-kaikki-cc-by-sa"
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "breadfruit pudding with coconut sauce"
   },
   {
    "text": "tapui",
    "roman": "tapui",
-   "source": "wiktionary-kaikki-cc-by-sa"
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "hieroglyphic sign put on personal property to render it taboo to others"
   },
   {
    "text": "aualama",
    "roman": "aualama",
-   "source": "wiktionary-kaikki-cc-by-sa"
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "the social class of unmarried girls and wives of untitled men"
   },
   {
    "text": "taule'ale'a",
    "roman": "taule'ale'a",
-   "source": "wiktionary-kaikki-cc-by-sa"
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "young man"
   },
   {
    "text": "fa'alupega",
    "roman": "fa'alupega",
-   "source": "wiktionary-kaikki-cc-by-sa"
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "ceremonial salutation composed of the list of local courtesy titles"
   },
   {
    "text": "falelalaga",
    "roman": "falelalaga",
-   "source": "wiktionary-kaikki-cc-by-sa"
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "weaving bee"
   },
   {
    "text": "tausi",
    "roman": "tausi",
-   "source": "wiktionary-kaikki-cc-by-sa"
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "to care for"
   },
   {
    "text": "soafafine",
    "roman": "soafafine",
-   "source": "wiktionary-kaikki-cc-by-sa"
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "female soa"
   },
   {
    "text": "moetotolo",
    "roman": "moetotolo",
-   "source": "wiktionary-kaikki-cc-by-sa"
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "to rape a sleeping woman"
   },
   {
    "text": "ifoga",
    "roman": "ifoga",
-   "source": "wiktionary-kaikki-cc-by-sa"
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "ceremonial humiliation process used to ask pardon"
   },
   {
    "text": "faletua",
    "roman": "faletua",
-   "source": "wiktionary-kaikki-cc-by-sa"
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "wife of a chief; first lady"
   },
   {
    "text": "fiasili",
    "roman": "fiasili",
-   "source": "wiktionary-kaikki-cc-by-sa"
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "desiring to be paramount"
   },
   {
    "text": "fa'atama",
    "roman": "fa'atama",
-   "source": "wiktionary-kaikki-cc-by-sa"
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "a tomboy; more generally, a biologically female person who behaves as a male socially"
   },
   {
    "text": "muamua",
    "roman": "muamua",
-   "source": "wiktionary-kaikki-cc-by-sa"
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "first"
   },
   {
    "text": "'ava",
    "roman": "'ava",
-   "source": "wiktionary-kaikki-cc-by-sa"
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "kava"
   },
   {
    "text": "ifilele",
    "roman": "ifilele",
-   "source": "wiktionary-kaikki-cc-by-sa"
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "ipil (Intsia bijuga)"
   },
   {
    "text": "a'atasi",
    "roman": "a'atasi",
-   "source": "wiktionary-kaikki-cc-by-sa"
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "Polynesian cress, Rorippa sarmentosa"
   },
   {
    "text": "matu'u",
    "roman": "matu'u",
-   "source": "wiktionary-kaikki-cc-by-sa"
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "heron"
   },
   {
    "text": "ta'i'o",
    "roman": "ta'i'o",
-   "source": "wiktionary-kaikki-cc-by-sa"
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "shearwater"
   },
   {
    "text": "tava'e",
    "roman": "tava'e",
-   "source": "wiktionary-kaikki-cc-by-sa"
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "tropicbird"
   },
   {
    "text": "toloa",
    "roman": "toloa",
-   "source": "wiktionary-kaikki-cc-by-sa"
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "duck"
   },
   {
    "text": "moavao",
    "roman": "moavao",
-   "source": "wiktionary-kaikki-cc-by-sa"
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "chicken"
   },
   {
    "text": "manuali'i",
    "roman": "manuali'i",
-   "source": "wiktionary-kaikki-cc-by-sa"
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "swamphen"
   },
   {
    "text": "alomalala",
    "roman": "alomalala",
-   "source": "wiktionary-kaikki-cc-by-sa"
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "tattler (bird)"
   },
   {
    "text": "pe'ape'a",
    "roman": "pe'ape'a",
-   "source": "wiktionary-kaikki-cc-by-sa"
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "swiftlet"
   },
   {
    "text": "ti'otala",
    "roman": "ti'otala",
-   "source": "wiktionary-kaikki-cc-by-sa"
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "kingfisher"
   },
   {
    "text": "tutumalili",
    "roman": "tutumalili",
-   "source": "wiktionary-kaikki-cc-by-sa"
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "thrush"
   },
   {
    "text": "vasavasa",
    "roman": "vasavasa",
-   "source": "wiktionary-kaikki-cc-by-sa"
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "whistler (bird)"
   },
   {
    "text": "matapapa'e",
    "roman": "matapapa'e",
-   "source": "wiktionary-kaikki-cc-by-sa"
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "Zosterops sp., especially Zosterops samoensis (Samoan white-eye)"
   },
   {
    "text": "ma'oma'o",
    "roman": "ma'oma'o",
-   "source": "wiktionary-kaikki-cc-by-sa"
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "a bird of the genus Gymnomyza"
   },
   {
    "text": "manu'ai",
    "roman": "manu'ai",
-   "source": "wiktionary-kaikki-cc-by-sa"
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "parrotfinch"
   },
   {
    "text": "'afa",
    "roman": "'afa",
-   "source": "wiktionary-kaikki-cc-by-sa"
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "sennit coconut fiber"
   },
   {
    "text": "falema'i",
    "roman": "falema'i",
-   "source": "wiktionary-kaikki-cc-by-sa"
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "hospital"
   },
   {
    "text": "tufuga",
    "roman": "tufuga",
-   "source": "wiktionary-kaikki-cc-by-sa"
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "master builder"
   },
   {
    "text": "faleo'o",
    "roman": "faleo'o",
-   "source": "wiktionary-kaikki-cc-by-sa"
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "hut; beach fale; annex to a house"
   },
   {
    "text": "umukuka",
    "roman": "umukuka",
-   "source": "wiktionary-kaikki-cc-by-sa"
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "hut for the oven"
   },
   {
    "text": "poutu",
    "roman": "poutu",
-   "source": "wiktionary-kaikki-cc-by-sa"
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "column; post"
   },
   {
    "text": "'oti",
    "roman": "'oti",
-   "source": "wiktionary-kaikki-cc-by-sa"
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "to cut"
   },
   {
    "text": "'anava",
    "roman": "'anava",
-   "source": "wiktionary-kaikki-cc-by-sa"
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "sharp club"
   },
   {
    "text": "'ailao",
    "roman": "'ailao",
-   "source": "wiktionary-kaikki-cc-by-sa"
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "traditional demonstration of a warrior's prowess by dancing with knives"
   },
   {
    "text": "puletasi",
    "roman": "puletasi",
-   "source": "wiktionary-kaikki-cc-by-sa"
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "puletasi (two piece dress)"
   },
   {
    "text": "fiafia",
    "roman": "fiafia",
-   "source": "wiktionary-kaikki-cc-by-sa"
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "competition; get-together"
   },
   {
    "text": "fa'afetai",
    "roman": "fa'afetai",
-   "source": "wiktionary-kaikki-cc-by-sa"
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "thank you"
   },
   {
    "text": "gagana",
    "roman": "gagana",
-   "source": "wiktionary-kaikki-cc-by-sa"
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "language"
   },
   {
    "text": "'ou",
    "roman": "'ou",
-   "source": "wiktionary-kaikki-cc-by-sa"
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "alternative form of ʻou"
   },
   {
    "text": "'oulua",
    "roman": "'oulua",
-   "source": "wiktionary-kaikki-cc-by-sa"
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "alternative form of ʻoulua"
   },
   {
    "text": "'ulu",
    "roman": "'ulu",
-   "source": "wiktionary-kaikki-cc-by-sa"
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "breadfruit"
   },
   {
    "text": "pua'a",
    "roman": "pua'a",
-   "source": "wiktionary-kaikki-cc-by-sa"
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "pig"
   },
   {
    "text": "ufi",
    "roman": "ufi",
-   "source": "wiktionary-kaikki-cc-by-sa"
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "yam"
   },
   {
    "text": "nonu",
    "roman": "nonu",
-   "source": "wiktionary-kaikki-cc-by-sa"
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "noni"
   },
   {
    "text": "talofa",
    "roman": "talofa",
-   "source": "wiktionary-kaikki-cc-by-sa"
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "hello"
   },
   {
    "text": "leai",
    "roman": "leai",
-   "source": "wiktionary-kaikki-cc-by-sa"
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "to be absent; there is no"
   },
   {
    "text": "fa'amolemole",
    "roman": "fa'amolemole",
-   "source": "wiktionary-kaikki-cc-by-sa"
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "please"
   },
   {
    "text": "fe'e",
    "roman": "fe'e",
-   "source": "wiktionary-kaikki-cc-by-sa"
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "octopus"
   },
   {
    "text": "mauga",
    "roman": "mauga",
-   "source": "wiktionary-kaikki-cc-by-sa"
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "mountain"
   },
   {
    "text": "fitu",
    "roman": "fitu",
-   "source": "wiktionary-kaikki-cc-by-sa"
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "seven"
   },
   {
    "text": "sefulu",
    "roman": "sefulu",
-   "source": "wiktionary-kaikki-cc-by-sa"
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "ten"
   },
   {
    "text": "'avapuhi",
    "roman": "'avapuhi",
-   "source": "wiktionary-kaikki-cc-by-sa"
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "shampoo ginger, Zingiber zerumbet"
   },
   {
    "text": "moso'oi",
    "roman": "moso'oi",
-   "source": "wiktionary-kaikki-cc-by-sa"
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "ylang ylang (Cananga odorata)"
   },
   {
    "text": "po'a",
    "roman": "po'a",
-   "source": "wiktionary-kaikki-cc-by-sa"
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "male"
   },
   {
    "text": "tauanave",
    "roman": "tauanave",
-   "source": "wiktionary-kaikki-cc-by-sa"
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "A tree, Cordia subcordata"
   },
   {
    "text": "sigano",
    "roman": "sigano",
-   "source": "wiktionary-kaikki-cc-by-sa"
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "The fragrant male flower of the pandanus"
   },
   {
    "text": "'ato",
    "roman": "'ato",
-   "source": "wiktionary-kaikki-cc-by-sa"
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "basket"
   },
   {
    "text": "aitu",
    "roman": "aitu",
-   "source": "wiktionary-kaikki-cc-by-sa"
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "ghost"
   },
   {
    "text": "fanua",
    "roman": "fanua",
-   "source": "wiktionary-kaikki-cc-by-sa"
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "land"
   },
   {
    "text": "'oso",
    "roman": "'oso",
-   "source": "wiktionary-kaikki-cc-by-sa"
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "to dig"
   },
   {
    "text": "lenei",
    "roman": "lenei",
-   "source": "wiktionary-kaikki-cc-by-sa"
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "this"
   },
   {
    "text": "silisili",
    "roman": "silisili",
-   "source": "wiktionary-kaikki-cc-by-sa"
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "great"
   },
   {
    "text": "Oketopa",
    "roman": "oketopa",
-   "source": "wiktionary-kaikki-cc-by-sa"
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "October"
   },
   {
    "text": "lanu",
    "roman": "lanu",
-   "source": "wiktionary-kaikki-cc-by-sa"
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "color"
   },
   {
    "text": "laulaufaiva",
    "roman": "laulaufaiva",
-   "source": "wiktionary-kaikki-cc-by-sa"
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "tongue"
   },
   {
    "text": "nifoa",
    "roman": "nifoa",
-   "source": "wiktionary-kaikki-cc-by-sa"
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "toothed; having teeth"
   },
   {
    "text": "uli",
    "roman": "uli",
-   "source": "wiktionary-kaikki-cc-by-sa"
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "taro sprouts"
   },
   {
    "text": "uila",
    "roman": "uila",
-   "source": "wiktionary-kaikki-cc-by-sa"
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "lightning"
   },
   {
    "text": "poe",
    "roman": "poe",
-   "source": "wiktionary-kaikki-cc-by-sa"
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "buoy"
   },
   {
    "text": "sinapi",
    "roman": "sinapi",
-   "source": "wiktionary-kaikki-cc-by-sa"
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "mustard"
   },
   {
    "text": "ifi",
    "roman": "ifi",
-   "source": "wiktionary-kaikki-cc-by-sa"
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "A tree of species Inocarpus fagifer (sea grape, Tahitian chestnut) with edible nuts."
   },
   {
    "text": "seila",
    "roman": "seila",
-   "source": "wiktionary-kaikki-cc-by-sa"
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "sailor"
   },
   {
    "text": "galu",
    "roman": "galu",
-   "source": "wiktionary-kaikki-cc-by-sa"
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "wave"
   },
   {
    "text": "perofeta",
    "roman": "perofeta",
-   "source": "wiktionary-kaikki-cc-by-sa"
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "prophet"
   },
   {
    "text": "mogamoga",
    "roman": "mogamoga",
-   "source": "wiktionary-kaikki-cc-by-sa"
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "cockroach"
   },
   {
    "text": "oneone",
    "roman": "oneone",
-   "source": "wiktionary-kaikki-cc-by-sa"
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "sand"
   },
   {
    "text": "galue",
    "roman": "galue",
-   "source": "wiktionary-kaikki-cc-by-sa"
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "to work"
   },
   {
    "text": "tusitala",
    "roman": "tusitala",
-   "source": "wiktionary-kaikki-cc-by-sa"
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "author, writer"
   },
   {
    "text": "potumoe",
    "roman": "potumoe",
-   "source": "wiktionary-kaikki-cc-by-sa"
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "bedroom"
   },
   {
    "text": "fale'oloa",
    "roman": "fale'oloa",
-   "source": "wiktionary-kaikki-cc-by-sa"
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "shop, store"
   },
   {
    "text": "luasefulu",
    "roman": "luasefulu",
-   "source": "wiktionary-kaikki-cc-by-sa"
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "twenty"
   },
   {
    "text": "'ie",
    "roman": "'ie",
-   "source": "wiktionary-kaikki-cc-by-sa"
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "pandanus used for weaving fine mats"
   },
   {
    "text": "tupe",
    "roman": "tupe",
-   "source": "wiktionary-kaikki-cc-by-sa"
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "matchbox bean, St. Thomas bean (Entada phaseoloides)"
   },
   {
    "text": "komiti",
    "roman": "komiti",
-   "source": "wiktionary-kaikki-cc-by-sa"
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "committee"
   },
   {
    "text": "igoa",
    "roman": "igoa",
-   "source": "wiktionary-kaikki-cc-by-sa"
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "name"
   },
   {
    "text": "la'a",
    "roman": "la'a",
-   "source": "wiktionary-kaikki-cc-by-sa"
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "to step"
   },
   {
    "text": "mauli",
    "roman": "mauli",
-   "source": "wiktionary-kaikki-cc-by-sa"
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "the seat of emotions believed to be near the heart"
   },
   {
    "text": "fagu",
    "roman": "fagu",
-   "source": "wiktionary-kaikki-cc-by-sa"
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "bottle gourd or calabash, Lagenaria siceraria"
   },
   {
    "text": "tolusefulu",
    "roman": "tolusefulu",
-   "source": "wiktionary-kaikki-cc-by-sa"
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "thirty"
   },
   {
    "text": "fasefulu",
    "roman": "fasefulu",
-   "source": "wiktionary-kaikki-cc-by-sa"
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "forty"
   },
   {
    "text": "limasefulu",
    "roman": "limasefulu",
-   "source": "wiktionary-kaikki-cc-by-sa"
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "fifty"
   },
   {
    "text": "onosefulu",
    "roman": "onosefulu",
-   "source": "wiktionary-kaikki-cc-by-sa"
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "sixty"
   },
   {
    "text": "fitusefulu",
    "roman": "fitusefulu",
-   "source": "wiktionary-kaikki-cc-by-sa"
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "seventy"
   },
   {
    "text": "valusefulu",
    "roman": "valusefulu",
-   "source": "wiktionary-kaikki-cc-by-sa"
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "eighty"
   },
   {
    "text": "ivasefulu",
    "roman": "ivasefulu",
-   "source": "wiktionary-kaikki-cc-by-sa"
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "ninety"
   },
   {
    "text": "tatau",
    "roman": "tatau",
-   "source": "wiktionary-kaikki-cc-by-sa"
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "tattoo"
   },
   {
    "text": "fa'amaulalo",
    "roman": "fa'amaulalo",
-   "source": "wiktionary-kaikki-cc-by-sa"
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "to lower"
   },
   {
    "text": "moega",
    "roman": "moega",
-   "source": "wiktionary-kaikki-cc-by-sa"
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "bed; place to sleep"
   },
   {
    "text": "kalama",
    "roman": "kalama",
-   "source": "wiktionary-kaikki-cc-by-sa"
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "grammar"
   },
   {
    "text": "Novema",
    "roman": "novema",
-   "source": "wiktionary-kaikki-cc-by-sa"
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "November"
   },
   {
    "text": "uili",
    "roman": "uili",
-   "source": "wiktionary-kaikki-cc-by-sa"
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "wheel"
   },
   {
    "text": "'apu",
    "roman": "'apu",
-   "source": "wiktionary-kaikki-cc-by-sa"
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "apple"
   },
   {
    "text": "vulu",
    "roman": "vulu",
-   "source": "wiktionary-kaikki-cc-by-sa"
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "wool"
   },
   {
    "text": "faitino",
    "roman": "faitino",
-   "source": "wiktionary-kaikki-cc-by-sa"
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "physical"
   },
   {
    "text": "fulu",
    "roman": "fulu",
-   "source": "wiktionary-kaikki-cc-by-sa"
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "feather"
   },
   {
    "text": "fa'afatama",
    "roman": "fa'afatama",
-   "source": "wiktionary-kaikki-cc-by-sa"
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "synonym of fa'atama"
   },
   {
    "text": "mafu",
    "roman": "mafu",
-   "source": "wiktionary-kaikki-cc-by-sa"
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "stale"
   },
   {
    "text": "leoleo",
    "roman": "leoleo",
-   "source": "wiktionary-kaikki-cc-by-sa"
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "to be on guard"
   },
   {
    "text": "Ianuari",
    "roman": "ianuari",
-   "source": "wiktionary-kaikki-cc-by-sa"
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "January"
   },
   {
    "text": "Apelila",
    "roman": "apelila",
-   "source": "wiktionary-kaikki-cc-by-sa"
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "April"
   },
   {
    "text": "Iuni",
    "roman": "iuni",
-   "source": "wiktionary-kaikki-cc-by-sa"
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "June"
   },
   {
    "text": "taliga",
    "roman": "taliga",
-   "source": "wiktionary-kaikki-cc-by-sa"
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "ear"
   },
   {
    "text": "lapata'iga",
    "roman": "lapata'iga",
-   "source": "wiktionary-kaikki-cc-by-sa"
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "warning"
   },
   {
    "text": "matalafi",
    "roman": "matalafi",
-   "source": "wiktionary-kaikki-cc-by-sa"
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "matalafi (Psychotria insularum)"
   },
   {
    "text": "'elefane",
    "roman": "'elefane",
-   "source": "wiktionary-kaikki-cc-by-sa"
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "elephant"
   },
   {
    "text": "vovo",
    "roman": "vovo",
-   "source": "wiktionary-kaikki-cc-by-sa"
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "capable of doing something"
   },
   {
    "text": "Mamona",
    "roman": "mamona",
-   "source": "wiktionary-kaikki-cc-by-sa"
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "Mormon (a person who believes in Mormonism)"
   },
   {
    "text": "nuanua",
    "roman": "nuanua",
-   "source": "wiktionary-kaikki-cc-by-sa"
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "rainbow"
   },
   {
    "text": "ma'anunu",
    "roman": "ma'anunu",
-   "source": "wiktionary-kaikki-cc-by-sa"
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "A tree species of the family Rubiaceae, Tarenna sambucina var. sambucina."
   },
   {
    "text": "uati",
    "roman": "uati",
-   "source": "wiktionary-kaikki-cc-by-sa"
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "clock"
   },
   {
    "text": "uaua",
    "roman": "uaua",
-   "source": "wiktionary-kaikki-cc-by-sa"
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "thews and sinews"
   },
   {
    "text": "kapeneta",
    "roman": "kapeneta",
-   "source": "wiktionary-kaikki-cc-by-sa"
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "cabinet"
   },
   {
    "text": "agatonu",
    "roman": "agatonu",
-   "source": "wiktionary-kaikki-cc-by-sa"
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "correct behaviour"
   },
   {
    "text": "vaomatua",
    "roman": "vaomatua",
-   "source": "wiktionary-kaikki-cc-by-sa"
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "virgin forest"
   },
   {
    "text": "a'afia",
    "roman": "a'afia",
-   "source": "wiktionary-kaikki-cc-by-sa"
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "involved"
   },
   {
    "text": "'a'a",
    "roman": "'a'a",
-   "source": "wiktionary-kaikki-cc-by-sa"
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "to be obstinate"
   },
   {
    "text": "agaleaga",
    "roman": "agaleaga",
-   "source": "wiktionary-kaikki-cc-by-sa"
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "unkind"
   },
   {
    "text": "fe'aina'i",
    "roman": "fe'aina'i",
-   "source": "wiktionary-kaikki-cc-by-sa"
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "to eat quickly"
   },
   {
    "text": "'aisago",
    "roman": "'aisago",
-   "source": "wiktionary-kaikki-cc-by-sa"
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "to eat with relish"
   },
   {
    "text": "faitau",
    "roman": "faitau",
-   "source": "wiktionary-kaikki-cc-by-sa"
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "to count"
   },
   {
    "text": "'eka",
    "roman": "'eka",
-   "source": "wiktionary-kaikki-cc-by-sa"
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "acre"
   },
   {
    "text": "'aisakulimi",
    "roman": "'aisakulimi",
-   "source": "wiktionary-kaikki-cc-by-sa"
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "ice cream"
   },
   {
    "text": "matagi",
    "roman": "matagi",
-   "source": "wiktionary-kaikki-cc-by-sa"
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "wind"
   },
   {
    "text": "tioata",
    "roman": "tioata",
-   "source": "wiktionary-kaikki-cc-by-sa"
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "glass"
   },
   {
    "text": "falaoa",
    "roman": "falaoa",
-   "source": "wiktionary-kaikki-cc-by-sa"
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "bread"
   },
   {
    "text": "sikoni",
    "roman": "sikoni",
-   "source": "wiktionary-kaikki-cc-by-sa"
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "muffin"
   },
   {
    "text": "filifili",
    "roman": "filifili",
-   "source": "wiktionary-kaikki-cc-by-sa"
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "to pick; to choose"
   },
   {
    "text": "pereketa",
    "roman": "pereketa",
-   "source": "wiktionary-kaikki-cc-by-sa"
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "emerald"
   },
   {
    "text": "mumua",
    "roman": "mumua",
-   "source": "wiktionary-kaikki-cc-by-sa"
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "dolphin"
   },
   {
    "text": "volipolo",
    "roman": "volipolo",
-   "source": "wiktionary-kaikki-cc-by-sa"
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "volleyball"
   },
   {
    "text": "Fepuari",
    "roman": "fepuari",
-   "source": "wiktionary-kaikki-cc-by-sa"
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "February"
   },
   {
    "text": "Aokuso",
    "roman": "aokuso",
-   "source": "wiktionary-kaikki-cc-by-sa"
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "August"
   },
   {
    "text": "Setema",
    "roman": "setema",
-   "source": "wiktionary-kaikki-cc-by-sa"
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "September"
   },
   {
    "text": "Tesema",
    "roman": "tesema",
-   "source": "wiktionary-kaikki-cc-by-sa"
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "December"
   },
   {
    "text": "'ulo",
    "roman": "'ulo",
-   "source": "wiktionary-kaikki-cc-by-sa"
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "pot, pan"
   },
   {
    "text": "'ua",
    "roman": "'ua",
-   "source": "wiktionary-kaikki-cc-by-sa"
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "indicates the perfective aspect; shows that the verb following it happened in the past"
   },
   {
    "text": "masiofo",
    "roman": "masiofo",
-   "source": "wiktionary-kaikki-cc-by-sa"
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "wife of a Samoan paramount chief (tamaʻaiga)"
   },
   {
    "text": "vaalele",
    "roman": "vaalele",
-   "source": "wiktionary-kaikki-cc-by-sa"
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "alternative form of vaʻalele, airplane"
   },
   {
    "text": "ta'avale",
    "roman": "ta'avale",
-   "source": "wiktionary-kaikki-cc-by-sa"
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "to roll"
   },
   {
    "text": "fa'afanua",
    "roman": "fa'afanua",
-   "source": "wiktionary-kaikki-cc-by-sa"
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "map"
   },
   {
    "text": "nusipepa",
    "roman": "nusipepa",
-   "source": "wiktionary-kaikki-cc-by-sa"
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "newspaper"
   },
   {
    "text": "saienisi",
    "roman": "saienisi",
-   "source": "wiktionary-kaikki-cc-by-sa"
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "science"
   },
   {
    "text": "nofoaafi",
    "roman": "nofoaafi",
-   "source": "wiktionary-kaikki-cc-by-sa"
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "railway"
   },
   {
    "text": "uafu",
    "roman": "uafu",
-   "source": "wiktionary-kaikki-cc-by-sa"
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "wharf, pier, quay"
   },
   {
    "text": "solofanua",
    "roman": "solofanua",
-   "source": "wiktionary-kaikki-cc-by-sa"
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "horse"
   },
   {
    "text": "atiu",
    "roman": "atiu",
-   "source": "wiktionary-kaikki-cc-by-sa"
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "cantaloupe, muskmelon - Cucumis melo"
   },
   {
    "text": "pisupo",
    "roman": "pisupo",
-   "source": "wiktionary-kaikki-cc-by-sa"
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "corned beef"
   },
   {
    "text": "lialia",
    "roman": "lialia",
-   "source": "wiktionary-kaikki-cc-by-sa"
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "any form of noodle esp. vermicelli used to cook sapasui"
   },
   {
    "text": "supoketi",
    "roman": "supoketi",
-   "source": "wiktionary-kaikki-cc-by-sa"
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "spaghetti"
   },
   {
    "text": "nofu",
    "roman": "nofu",
-   "source": "wiktionary-kaikki-cc-by-sa"
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "stonefish"
   },
   {
    "text": "masini",
    "roman": "masini",
-   "source": "wiktionary-kaikki-cc-by-sa"
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "machine"
   },
   {
    "text": "naifi",
    "roman": "naifi",
-   "source": "wiktionary-kaikki-cc-by-sa"
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "knife"
   },
   {
    "text": "sakete",
    "roman": "sakete",
-   "source": "wiktionary-kaikki-cc-by-sa"
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "skirt"
   },
   {
    "text": "tikite",
    "roman": "tikite",
-   "source": "wiktionary-kaikki-cc-by-sa"
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "ticket"
   },
   {
    "text": "sosisi",
    "roman": "sosisi",
-   "source": "wiktionary-kaikki-cc-by-sa"
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "sausage"
   },
   {
    "text": "senituri",
    "roman": "senituri",
-   "source": "wiktionary-kaikki-cc-by-sa"
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "century"
   },
   {
    "text": "setete",
    "roman": "setete",
-   "source": "wiktionary-kaikki-cc-by-sa"
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "state (political division of a federation)"
   },
   {
    "text": "kapisi",
    "roman": "kapisi",
-   "source": "wiktionary-kaikki-cc-by-sa"
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "cabbage"
   },
   {
    "text": "pisinisi",
    "roman": "pisinisi",
-   "source": "wiktionary-kaikki-cc-by-sa"
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "business (commercial enterprise)"
   },
   {
    "text": "paluni",
    "roman": "paluni",
-   "source": "wiktionary-kaikki-cc-by-sa"
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "balloon"
   },
   {
    "text": "'apa",
    "roman": "'apa",
-   "source": "wiktionary-kaikki-cc-by-sa"
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "can, tin"
   },
   {
    "text": "'oloa",
    "roman": "'oloa",
-   "source": "wiktionary-kaikki-cc-by-sa"
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "goods"
   },
   {
    "text": "'iao",
    "roman": "'iao",
-   "source": "wiktionary-kaikki-cc-by-sa"
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "wattled honeyeater, bird of genus Foulehaio"
   },
   {
    "text": "'ina",
    "roman": "'ina",
-   "source": "wiktionary-kaikki-cc-by-sa"
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "Marks the imperative mood, for positive commands"
   },
   {
    "text": "'inisinia",
    "roman": "'inisinia",
-   "source": "wiktionary-kaikki-cc-by-sa"
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "engineer"
   },
   {
    "text": "'ola",
    "roman": "'ola",
-   "source": "wiktionary-kaikki-cc-by-sa"
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "An exclamation of surprise."
   },
   {
    "text": "sikareti",
    "roman": "sikareti",
-   "source": "wiktionary-kaikki-cc-by-sa"
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "cigarette"
   },
   {
    "text": "sokalate",
    "roman": "sokalate",
-   "source": "wiktionary-kaikki-cc-by-sa"
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "chocolate"
   },
   {
    "text": "tagutu",
    "roman": "tagutu",
-   "source": "wiktionary-kaikki-cc-by-sa"
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "stump, tree stump (the remains of a tree that has been cut down)"
   },
   {
    "text": "vevesi",
    "roman": "vevesi",
-   "source": "wiktionary-kaikki-cc-by-sa"
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "to bustle"
   },
   {
    "text": "atule",
    "roman": "atule",
-   "source": "wiktionary-kaikki-cc-by-sa"
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "jack mackerel"
   },
   {
    "text": "taitafola",
    "roman": "taitafola",
-   "source": "wiktionary-kaikki-cc-by-sa"
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "lagoon"
+  },
+  {
+   "text": "A",
+   "roman": "a",
+   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）"
+  },
+  {
+   "text": "F",
+   "roman": "f",
+   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）"
+  },
+  {
+   "text": "I",
+   "roman": "i",
+   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）"
+  },
+  {
+   "text": "M",
+   "roman": "m",
+   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）"
+  },
+  {
+   "text": "N",
+   "roman": "n",
+   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）"
+  },
+  {
+   "text": "S",
+   "roman": "s",
+   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）"
+  },
+  {
+   "text": "T",
+   "roman": "t",
+   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）"
+  },
+  {
+   "text": "g",
+   "roman": "g",
+   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）"
+  },
+  {
+   "text": "h",
+   "roman": "h",
+   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）"
+  },
+  {
+   "text": "k",
+   "roman": "k",
+   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）"
+  },
+  {
+   "text": "l",
+   "roman": "l",
+   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）"
+  },
+  {
+   "text": "p",
+   "roman": "p",
+   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）"
+  },
+  {
+   "text": "r",
+   "roman": "r",
+   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）"
+  },
+  {
+   "text": "u",
+   "roman": "u",
+   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）"
+  },
+  {
+   "text": "v",
+   "roman": "v",
+   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）"
   }
  ]
 }
