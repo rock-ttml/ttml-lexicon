@@ -2,11 +2,11 @@
 
 更新：2026-12-29 · [← 返回 README](README.md) · [最新抓包日志](logs/fetch/latest.md) · [Actions](https://github.com/rock-ttml/ttml-lexicon/actions/workflows/sync.yml)
 
-- 词表：82 种语言 · 126,261 条（去重）
-- 单字表：82 种语言 · 60,078 字（去重）
+- 词表：83 种语言 · 129,261 条（去重）
+- 单字表：83 种语言 · 63,643 字（去重）
 - 吴语：词表 3,077 条（多字词 87 · 单字条目 2,990）、单字表 9,668 字，五张分表合并去重（五表相加为 3,609 / 29,548，重复计数不作展示）
 - 覆盖：46/46 种注音语言，缺口 0 种（无）
-- 词表/单字表冲突：829 处（以词表为准，逐步核对）
+- 词表/单字表冲突：919 处（以词表为准，逐步核对）
 
 ## 词表
 
@@ -22,9 +22,10 @@
 | 赣语 | `gan` | 3,000 | [data/gan.json](data/gan.json) |
 | 客家话 | `hak` | 3,000 | [data/hak.json](data/hak.json) |
 | 湘语 | `hsn` | 3,000 | [data/hsn.json](data/hsn.json) |
+| 蛮讲话（温州泰顺） | `manjiang` | 3,000 | [data/manjiang.json](data/manjiang.json) |
 | 四川话 | `sichuan` | 3,000 | [data/sichuan.json](data/sichuan.json) |
 | 普通话 | `zh` | 3,000 | [data/zh.json](data/zh.json) |
-| 蛮讲话（温州泰顺） | `manjiang` | 3,000 | [data/manjiang.json](data/manjiang.json) |
+| 蛮讲话（温州泰顺） | `zhuji` | 3,000 | [data/zhuji.json](data/zhuji.json) |
 | 白俄罗斯语 | `be` | 2,999 | [data/be.json](data/be.json) |
 | 马其顿语 | `mk` | 2,999 | [data/mk.json](data/mk.json) |
 | 印地语 | `hi` | 2,876 | [data/hi.json](data/hi.json) |
@@ -109,6 +110,7 @@
 | 四川话 | `sichuan` | 4,151 | [data/char/sichuan.json](data/char/sichuan.json) |
 | 赣语 | `gan` | 3,867 | [data/char/gan.json](data/char/gan.json) |
 | 蛮讲话（温州泰顺） | `manjiang` | 3,565 | [data/char/manjiang.json](data/char/manjiang.json) |
+| 蛮讲话（温州泰顺） | `zhuji` | 3,565 | [data/char/zhuji.json](data/char/zhuji.json) |
 | 日语 | `ja` | 1,861 | [data/char/ja.json](data/char/ja.json) |
 | 韩语 | `ko` | 207 | [data/char/ko.json](data/char/ko.json) |
 | 越南语 | `vi` | 160 | [data/char/vi.json](data/char/vi.json) |

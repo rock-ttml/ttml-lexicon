@@ -544,7 +544,8 @@
   {
    "text": "呟く",
    "roman": "tsubuyaku",
-   "source": "tool-ja-word"
+   "source": "tool-ja-word",
+   "gloss_en": "mutter, murmur"
   },
   {
    "text": "呼吸",
@@ -2026,7 +2027,8 @@
   {
    "text": "見て",
    "roman": "mite",
-   "source": "tool-ja-word"
+   "source": "tool-ja-word",
+   "gloss": "conjunctive form of 見る (miru)"
   },
   {
    "text": "見る",
@@ -2664,7 +2666,8 @@
   {
    "text": "駆ける",
    "roman": "kakeru",
-   "source": "tool-ja-word"
+   "source": "tool-ja-word",
+   "gloss": "翔る, 翔ける: to soar; to fly"
   },
   {
    "text": "魔法",
