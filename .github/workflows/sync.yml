@@ -50,10 +50,20 @@ jobs:
         run: python3 scripts/merge_contrib.py
       - name: 自升级词库（日志驱动）
         run: python3 scripts/self_upgrade.py
+      - name: 翻译列简体中文化与样式自优化（增量）
+        continue-on-error: true
+        run: |
+          pip install -q argostranslate zhconv
+          python3 scripts/translate_gloss_zh.py --limit 3000
       - name: 重建统计索引
         run: python3 scripts/optimize_pages.py
       - name: 校验
         run: python3 scripts/validate.py
+      - name: 每日自检巡查
+        continue-on-error: true
+        run: |
+          pip install -q zhconv
+          python3 scripts/self_check.py
       - name: 提交变更
         run: |
           git config user.name "github-actions[bot]"
