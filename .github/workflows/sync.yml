@@ -3,7 +3,7 @@ name: 词库同步
 on:
   push:
     branches: [main]
-    paths: ["data/**", "!data/index.json", "!data/meta/**", "contrib/**", "scripts/**", "logs/**"]
+    paths: ["data/**", "!data/index.json", "!data/meta/**", "contrib/**", "scripts/**", "logs/**", "README.md", "STATS.md", "index.html"]
   schedule:
     - cron: "30 0 * * *"
   workflow_dispatch:
@@ -34,29 +34,22 @@ jobs:
       - name: 从工具仓同步内置词库种子
         if: github.event_name != 'push'
         run: node scripts/sync_from_tool.mjs
-      - name: 每日抓包公开词库源
+      - name: 拉取上游词库
         if: github.event_name != 'push'
-        run: python3 scripts/fetch_sources.py
-      - name: 抓取音乐元数据
-        if: github.event_name != 'push'
-        run: python3 scripts/fetch_music_meta.py --limit 30
-      - name: 贡献词条并入
+        run: python3 scripts/fetch_upstream.py
+      - name: 合并贡献
         run: python3 scripts/merge_contrib.py
-      - name: 词库自我升级
+      - name: 自升级词库（日志驱动）
         run: python3 scripts/self_upgrade.py
       - name: 重建统计索引
-        run: python3 scripts/build_index.py
-      - name: 校验词库结构
+        run: python3 scripts/optimize_pages.py
+      - name: 校验
         run: python3 scripts/validate.py
-      - name: 索引/数据有变化自动提交
+      - name: 提交变更
         run: |
-          if git diff --quiet; then
-            echo "无变化"
-            exit 0
-          fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data/ logs/ README.md STATS.md
-          git commit -m "词库同步：校验/索引/统计自动更新"
-          git pull --rebase origin main
-          git push || { git pull --rebase origin main && git push; }
+          git add data README.md STATS.md index.html
+          if git diff --cached --quiet; then echo "无变更"; exit 0; fi
+          git commit -m "chore(sync): 每日词库同步与统计更新"
+          git push
