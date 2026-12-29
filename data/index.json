@@ -16,7 +16,7 @@
    "char": 9668,
    "char_raw_sum": 29548
   },
-  "gloss_entries": 116921,
+  "gloss_entries": 117975,
   "expression_entries": 1221,
   "contrib_files": 0,
   "expected_langs": 46,
@@ -30,8 +30,8 @@
    "name": "阿拉伯语",
    "count": 1499,
    "file": "data/ar.json",
-   "sha256": "88c49dbe970bceab",
-   "bytes": 189963
+   "sha256": "b03dab8d3bbc67f3",
+   "bytes": 205663
   },
   {
    "lang": "bal",
@@ -118,8 +118,8 @@
    "name": "英语",
    "count": 1870,
    "file": "data/en.json",
-   "sha256": "fd4b00ed2ec02775",
-   "bytes": 283252
+   "sha256": "7a21047e6ee37d01",
+   "bytes": 303890
   },
   {
    "lang": "es",
@@ -262,8 +262,8 @@
    "name": "意大利语",
    "count": 1500,
    "file": "data/it.json",
-   "sha256": "34a76cf13e5dd29c",
-   "bytes": 188431
+   "sha256": "c155d4030772d70f",
+   "bytes": 196174
   },
   {
    "lang": "iu",
@@ -278,8 +278,8 @@
    "name": "日语",
    "count": 2599,
    "file": "data/ja.json",
-   "sha256": "2294936d7a77104c",
-   "bytes": 339975
+   "sha256": "1dd6984beaf9aef1",
+   "bytes": 342877
   },
   {
    "lang": "kl",
@@ -526,8 +526,8 @@
    "name": "瑞典语",
    "count": 1500,
    "file": "data/sv.json",
-   "sha256": "388f18c8eda3b0c5",
-   "bytes": 193205
+   "sha256": "62d46bdb5cb2e201",
+   "bytes": 203540
   },
   {
    "lang": "tg",

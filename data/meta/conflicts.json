@@ -1618,61 +1618,8 @@
    "kind": "方言口语读(词表)vs文读(单字表)"
   }
  ],
- "dedup_removed": 5,
- "dedup_samples": [
-  {
-   "file": "data/ky.json",
-   "text": "сейил",
-   "kept_roman": "seyil",
-   "kept_source": "wiktionary-kaikki-cc-by-sa",
-   "dropped_text": "Сейил",
-   "dropped_roman": "seyil",
-   "dropped_source": "wiktionary-kaikki-cc-by-sa"
-  },
-  {
-   "file": "data/no.json",
-   "text": "h",
-   "kept_roman": "h",
-   "kept_source": "wiktionary-kaikki-cc-by-sa",
-   "dropped_text": "H",
-   "dropped_roman": "h",
-   "dropped_source": "wiktionary-kaikki-cc-by-sa"
-  },
-  {
-   "file": "data/no.json",
-   "text": "j",
-   "kept_roman": "j",
-   "kept_source": "wiktionary-kaikki-cc-by-sa",
-   "dropped_text": "J",
-   "dropped_roman": "j",
-   "dropped_source": "wiktionary-kaikki-cc-by-sa"
-  },
-  {
-   "file": "data/sk.json",
-   "text": "Zuba",
-   "kept_roman": "zuba",
-   "kept_source": "wiktionary-kaikki-cc-by-sa",
-   "dropped_text": "zuba",
-   "dropped_roman": "zuba",
-   "dropped_source": "wiktionary-kaikki-cc-by-sa"
-  },
-  {
-   "file": "data/tg.json",
-   "text": "шумо",
-   "kept_roman": "sumo",
-   "kept_source": "wiktionary-kaikki-cc-by-sa",
-   "dropped_text": "Шумо",
-   "dropped_roman": "sumo",
-   "dropped_source": "wiktionary-kaikki-cc-by-sa"
-  }
- ],
- "junk_removed": 1,
- "junk_samples": [
-  {
-   "file": "data/ja.json",
-   "text": "乃木坂46",
-   "roman": "nogizaka",
-   "reason": "text带数字后缀伪词条"
-  }
- ]
+ "dedup_removed": 0,
+ "dedup_samples": [],
+ "junk_removed": 0,
+ "junk_samples": []
 }

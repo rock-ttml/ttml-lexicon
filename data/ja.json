@@ -86,7 +86,8 @@
   {
    "text": "ただいま",
    "roman": "tadaima",
-   "source": "tool-ja-word"
+   "source": "tool-ja-word",
+   "gloss": "ただ今, 只今: presently, right away, right now, just now"
   },
   {
    "text": "たのは",
@@ -455,7 +456,8 @@
   {
    "text": "向日葵",
    "roman": "himawari",
-   "source": "tool-ja-word"
+   "source": "tool-ja-word",
+   "gloss": "a sunflower, Helianthus annuus"
   },
   {
    "text": "君",
@@ -521,7 +523,8 @@
   {
    "text": "嘆く",
    "roman": "nageku",
-   "source": "tool-ja-word"
+   "source": "tool-ja-word",
+   "gloss": "to mourn, to lament"
   },
   {
    "text": "囁いて",
@@ -581,7 +584,8 @@
   {
    "text": "夕焼け",
    "roman": "yuuyake",
-   "source": "tool-ja-word"
+   "source": "tool-ja-word",
+   "gloss": "afterglow, evening glow, sunset"
   },
   {
    "text": "夜",
@@ -686,7 +690,8 @@
   {
    "text": "孤独",
    "roman": "kodoku",
-   "source": "seed"
+   "source": "seed",
+   "gloss": "lonely"
   },
   {
    "text": "守って",
@@ -956,7 +961,8 @@
   {
    "text": "抱く",
    "roman": "daku",
-   "source": "tool-ja-word"
+   "source": "tool-ja-word",
+   "gloss": "to embrace, hug, hold in one's arms"
   },
   {
    "text": "掠れた",
@@ -1328,7 +1334,8 @@
   {
    "text": "流す",
    "roman": "nagasu",
-   "source": "tool-ja-word"
+   "source": "tool-ja-word",
+   "gloss": "to make or let (a fluid) flow"
   },
   {
    "text": "浮つく",
@@ -1387,7 +1394,8 @@
   {
    "text": "潤う",
    "roman": "uruou",
-   "source": "tool-ja-word"
+   "source": "tool-ja-word",
+   "gloss": "to get wet, to be moistened"
   },
   {
    "text": "澄む",
@@ -1503,7 +1511,8 @@
   {
    "text": "瞬間",
    "roman": "shunkan",
-   "source": "seed"
+   "source": "seed",
+   "gloss": "instant (period of time), the moment that something happens"
   },
   {
    "text": "瞳",
@@ -1759,7 +1768,8 @@
   {
    "text": "行こう",
    "roman": "ikou",
-   "source": "tool-ja-word"
+   "source": "tool-ja-word",
+   "gloss": "volitional form of 行く (iku, yuku)"
   },
   {
    "text": "行った",
@@ -1875,7 +1885,8 @@
   {
    "text": "記録",
    "roman": "kiroku",
-   "source": "tool-ja-word"
+   "source": "tool-ja-word",
+   "gloss": "record (most extreme known value of some achievement), such as in sports"
   },
   {
    "text": "証明",
@@ -1935,7 +1946,8 @@
   {
    "text": "越える",
    "roman": "koeru",
-   "source": "tool-ja-word"
+   "source": "tool-ja-word",
+   "gloss": "to exceed, to go over, to be more than, to cross"
   },
   {
    "text": "足踏み",
@@ -2094,7 +2106,8 @@
   {
    "text": "酔い",
    "roman": "yoi",
-   "source": "tool-ja-word"
+   "source": "tool-ja-word",
+   "gloss": "drunkenness"
   },
   {
    "text": "酔う",
@@ -2376,12 +2389,14 @@
   {
    "text": "飽きる",
    "roman": "akiru",
-   "source": "tool-ja-word"
+   "source": "tool-ja-word",
+   "gloss": "get tired of, get bored of, have enough of"
   },
   {
    "text": "飾る",
    "roman": "kazaru",
-   "source": "tool-ja-word"
+   "source": "tool-ja-word",
+   "gloss": "to decorate, to adorn"
   },
   {
    "text": "駆けて",
@@ -4885,12 +4900,14 @@
   {
    "text": "きゃ",
    "roman": "kya",
-   "source": "char-table:工具内置假名表+汉字读音兜底表"
+   "source": "char-table:工具内置假名表+汉字读音兜底表",
+   "gloss": "The hiragana syllable きゃ (kya). Its equivalent in katakana is キャ (kya)."
   },
   {
    "text": "きゅ",
    "roman": "kyu",
-   "source": "char-table:工具内置假名表+汉字读音兜底表"
+   "source": "char-table:工具内置假名表+汉字读音兜底表",
+   "gloss": "The hiragana syllable きゅ (kyu). Its equivalent in katakana is キュ (kyu)."
   },
   {
    "text": "きょ",
@@ -4907,7 +4924,8 @@
   {
    "text": "ぎゅ",
    "roman": "gyu",
-   "source": "char-table:工具内置假名表+汉字读音兜底表"
+   "source": "char-table:工具内置假名表+汉字读音兜底表",
+   "gloss": "The hiragana syllable ぎゅ (gyu). Its equivalent in katakana is ギュ (gyu)."
   },
   {
    "text": "ぎょ",
@@ -4994,7 +5012,8 @@
   {
    "text": "ちゃ",
    "roman": "cha",
-   "source": "char-table:工具内置假名表+汉字读音兜底表"
+   "source": "char-table:工具内置假名表+汉字读音兜底表",
+   "gloss": "The hiragana syllable ちゃ (cha). Its equivalent in katakana is チャ (cha)."
   },
   {
    "text": "ちゅ",
@@ -5011,17 +5030,20 @@
   {
    "text": "ぢゃ",
    "roman": "ja",
-   "source": "char-table:工具内置假名表+汉字读音兜底表"
+   "source": "char-table:工具内置假名表+汉字读音兜底表",
+   "gloss": "The hiragana syllable ぢゃ (ja). Its equivalent in katakana is ヂャ (ja)."
   },
   {
    "text": "ぢゅ",
    "roman": "ju",
-   "source": "char-table:工具内置假名表+汉字读音兜底表"
+   "source": "char-table:工具内置假名表+汉字读音兜底表",
+   "gloss": "The hiragana syllable ぢゅ (ju). Its equivalent in katakana is ヂュ (ju)."
   },
   {
    "text": "ぢょ",
    "roman": "jo",
-   "source": "char-table:工具内置假名表+汉字读音兜底表"
+   "source": "char-table:工具内置假名表+汉字读音兜底表",
+   "gloss": "The hiragana syllable ぢょ (jo). Its equivalent in katakana is ヂョ (jo)."
   },
   {
    "text": "つぁ",
@@ -5088,52 +5110,62 @@
   {
    "text": "にょ",
    "roman": "nyo",
-   "source": "char-table:工具内置假名表+汉字读音兜底表"
+   "source": "char-table:工具内置假名表+汉字读音兜底表",
+   "gloss": "The hiragana syllable にょ (nyo). Its equivalent in katakana is ニョ (nyo)."
   },
   {
    "text": "ひゃ",
    "roman": "hya",
-   "source": "char-table:工具内置假名表+汉字读音兜底表"
+   "source": "char-table:工具内置假名表+汉字读音兜底表",
+   "gloss": "The hiragana syllable ひゃ (hya). Its equivalent in katakana is ヒャ (hya)."
   },
   {
    "text": "ひゅ",
    "roman": "hyu",
-   "source": "char-table:工具内置假名表+汉字读音兜底表"
+   "source": "char-table:工具内置假名表+汉字读音兜底表",
+   "gloss": "The hiragana syllable ひゅ (hyu). Its equivalent in katakana is ヒュ (hyu)."
   },
   {
    "text": "ひょ",
    "roman": "hyo",
-   "source": "char-table:工具内置假名表+汉字读音兜底表"
+   "source": "char-table:工具内置假名表+汉字读音兜底表",
+   "gloss": "The hiragana syllable ひょ (hyo). Its equivalent in katakana is ヒョ (hyo)."
   },
   {
    "text": "びゃ",
    "roman": "bya",
-   "source": "char-table:工具内置假名表+汉字读音兜底表"
+   "source": "char-table:工具内置假名表+汉字读音兜底表",
+   "gloss": "The hiragana syllable びゃ (bya). Its equivalent in katakana is ビャ (bya)."
   },
   {
    "text": "びゅ",
    "roman": "byu",
-   "source": "char-table:工具内置假名表+汉字读音兜底表"
+   "source": "char-table:工具内置假名表+汉字读音兜底表",
+   "gloss": "The hiragana syllable びゅ (byu). Its equivalent in katakana is ビュ (byu)."
   },
   {
    "text": "びょ",
    "roman": "byo",
-   "source": "char-table:工具内置假名表+汉字读音兜底表"
+   "source": "char-table:工具内置假名表+汉字读音兜底表",
+   "gloss": "The hiragana syllable びょ (byo). Its equivalent in katakana is ビョ (byo)."
   },
   {
    "text": "ぴゃ",
    "roman": "pya",
-   "source": "char-table:工具内置假名表+汉字读音兜底表"
+   "source": "char-table:工具内置假名表+汉字读音兜底表",
+   "gloss": "The hiragana syllable ぴゃ (pya). Its equivalent in katakana is ピャ (pya)."
   },
   {
    "text": "ぴゅ",
    "roman": "pyu",
-   "source": "char-table:工具内置假名表+汉字读音兜底表"
+   "source": "char-table:工具内置假名表+汉字读音兜底表",
+   "gloss": "The hiragana syllable ぴゅ (pyu). Its equivalent in katakana is ピュ (pyu)."
   },
   {
    "text": "ぴょ",
    "roman": "pyo",
-   "source": "char-table:工具内置假名表+汉字读音兜底表"
+   "source": "char-table:工具内置假名表+汉字读音兜底表",
+   "gloss": "The hiragana syllable ぴょ (pyo). Its equivalent in katakana is ピョ (pyo)."
   },
   {
    "text": "ふぁ",
@@ -5163,27 +5195,32 @@
   {
    "text": "みゃ",
    "roman": "mya",
-   "source": "char-table:工具内置假名表+汉字读音兜底表"
+   "source": "char-table:工具内置假名表+汉字读音兜底表",
+   "gloss": "The hiragana syllable みゃ (mya). Its equivalent in katakana is ミャ (mya)."
   },
   {
    "text": "みゅ",
    "roman": "myu",
-   "source": "char-table:工具内置假名表+汉字读音兜底表"
+   "source": "char-table:工具内置假名表+汉字读音兜底表",
+   "gloss": "The hiragana syllable みゅ (myu). Its equivalent in katakana is ミュ (myu)."
   },
   {
    "text": "みょ",
    "roman": "myo",
-   "source": "char-table:工具内置假名表+汉字读音兜底表"
+   "source": "char-table:工具内置假名表+汉字读音兜底表",
+   "gloss": "The hiragana syllable みょ (myo). Its equivalent in katakana is ミョ (myo)."
   },
   {
    "text": "りゃ",
    "roman": "rya",
-   "source": "char-table:工具内置假名表+汉字读音兜底表"
+   "source": "char-table:工具内置假名表+汉字读音兜底表",
+   "gloss": "The hiragana syllable りゃ (rya). Its equivalent in katakana is リャ (rya)."
   },
   {
    "text": "りゅ",
    "roman": "ryu",
-   "source": "char-table:工具内置假名表+汉字读音兜底表"
+   "source": "char-table:工具内置假名表+汉字读音兜底表",
+   "gloss": "The hiragana syllable りゅ (ryu). Its equivalent in katakana is リュ (ryu)."
   },
   {
    "text": "りょ",
@@ -5206,7 +5243,8 @@
   {
    "text": "失望",
    "roman": "shitsubou",
-   "source": "char-table:工具内置假名表+汉字读音兜底表"
+   "source": "char-table:工具内置假名表+汉字读音兜底表",
+   "gloss": "disappointment"
   },
   {
    "text": "妖精",
@@ -5217,7 +5255,8 @@
   {
    "text": "屋根",
    "roman": "yane",
-   "source": "char-table:工具内置假名表+汉字读音兜底表"
+   "source": "char-table:工具内置假名表+汉字读音兜底表",
+   "gloss": "roof"
   },
   {
    "text": "彼女",
