@@ -1,0 +1,757 @@
+{
+ "lang": "haw",
+ "name": "夏威夷语",
+ "count": 150,
+ "entries": [
+  {
+   "text": "akamai",
+   "roman": "akamai",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "paio",
+   "roman": "paio",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "mina",
+   "roman": "mina",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "haka",
+   "roman": "haka",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "loko",
+   "roman": "loko",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "mea",
+   "roman": "mea",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "une",
+   "roman": "une",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "malo",
+   "roman": "malo",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "nika",
+   "roman": "nika",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ka",
+   "roman": "ka",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ama",
+   "roman": "ama",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "koko",
+   "roman": "koko",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "Maria",
+   "roman": "maria",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "kila",
+   "roman": "kila",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "mahina",
+   "roman": "mahina",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "kau",
+   "roman": "kau",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "a",
+   "roman": "a",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "E",
+   "roman": "e",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "H",
+   "roman": "h",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "Hale",
+   "roman": "hale",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "K",
+   "roman": "k",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "Kai",
+   "roman": "kai",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "Kala",
+   "roman": "kala",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "Kale",
+   "roman": "kale",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "Kama",
+   "roman": "kama",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "Kuna",
+   "roman": "kuna",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "L",
+   "roman": "l",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "Lea",
+   "roman": "lea",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "Lei",
+   "roman": "lei",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "Lui",
+   "roman": "lui",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "Luka",
+   "roman": "luka",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "M",
+   "roman": "m",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "Manu",
+   "roman": "manu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "N",
+   "roman": "n",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "Nani",
+   "roman": "nani",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "O",
+   "roman": "o",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "P",
+   "roman": "p",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "U",
+   "roman": "u",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "W",
+   "roman": "w",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "mio",
+   "roman": "mio",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "hilo",
+   "roman": "hilo",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "oki",
+   "roman": "oki",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "nene",
+   "roman": "nene",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "kalima",
+   "roman": "kalima",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ahi",
+   "roman": "ahi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "imu",
+   "roman": "imu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ili",
+   "roman": "ili",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "kia",
+   "roman": "kia",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "iho",
+   "roman": "iho",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "hau",
+   "roman": "hau",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "lohe",
+   "roman": "lohe",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "puku",
+   "roman": "puku",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "hui",
+   "roman": "hui",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "poni",
+   "roman": "poni",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "kio",
+   "roman": "kio",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "kiu",
+   "roman": "kiu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "hiki",
+   "roman": "hiki",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "kona",
+   "roman": "kona",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "hali",
+   "roman": "hali",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "tela",
+   "roman": "tela",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "kolo",
+   "roman": "kolo",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "pano",
+   "roman": "pano",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "koi",
+   "roman": "koi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "lele",
+   "roman": "lele",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "Paulo",
+   "roman": "paulo",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "nona",
+   "roman": "nona",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "naku",
+   "roman": "naku",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "awa",
+   "roman": "awa",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "iwa",
+   "roman": "iwa",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ihu",
+   "roman": "ihu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "inoa",
+   "roman": "inoa",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "kao",
+   "roman": "kao",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "mauna",
+   "roman": "mauna",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "hala",
+   "roman": "hala",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "Gaza",
+   "roman": "gaza",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "oka",
+   "roman": "oka",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ake",
+   "roman": "ake",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "iwi",
+   "roman": "iwi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "neo",
+   "roman": "neo",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "mihi",
+   "roman": "mihi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "hame",
+   "roman": "hame",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "hapa",
+   "roman": "hapa",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "lilikoi",
+   "roman": "lilikoi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "pani",
+   "roman": "pani",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "heu",
+   "roman": "heu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "oli",
+   "roman": "oli",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "mala",
+   "roman": "mala",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "lana",
+   "roman": "lana",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "pana",
+   "roman": "pana",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "aina",
+   "roman": "aina",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "pia",
+   "roman": "pia",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "pili",
+   "roman": "pili",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "maha",
+   "roman": "maha",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "nuha",
+   "roman": "nuha",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "kule",
+   "roman": "kule",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "kapa",
+   "roman": "kapa",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "kino",
+   "roman": "kino",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "uhi",
+   "roman": "uhi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "wahine",
+   "roman": "wahine",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "Daniela",
+   "roman": "daniela",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "aho",
+   "roman": "aho",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "lepo",
+   "roman": "lepo",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "pele",
+   "roman": "pele",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "hina",
+   "roman": "hina",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "puni",
+   "roman": "puni",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "moe",
+   "roman": "moe",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "malu",
+   "roman": "malu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "niu",
+   "roman": "niu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "nui",
+   "roman": "nui",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "kapu",
+   "roman": "kapu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "moko",
+   "roman": "moko",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "kuli",
+   "roman": "kuli",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "kono",
+   "roman": "kono",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "lono",
+   "roman": "lono",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "hulu",
+   "roman": "hulu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "hiku",
+   "roman": "hiku",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "kalo",
+   "roman": "kalo",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "kanu",
+   "roman": "kanu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "honua",
+   "roman": "honua",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "kolu",
+   "roman": "kolu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "walu",
+   "roman": "walu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "moana",
+   "roman": "moana",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "koa",
+   "roman": "koa",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "matua",
+   "roman": "matua",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "makua",
+   "roman": "makua",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "akua",
+   "roman": "akua",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "kunu",
+   "roman": "kunu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ula",
+   "roman": "ula",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "uka",
+   "roman": "uka",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "lani",
+   "roman": "lani",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "hiu",
+   "roman": "hiu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "mimi",
+   "roman": "mimi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "Pilipino",
+   "roman": "pilipino",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "haku",
+   "roman": "haku",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "pau",
+   "roman": "pau",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "kohu",
+   "roman": "kohu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "liha",
+   "roman": "liha",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "pounamu",
+   "roman": "pounamu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "Helena",
+   "roman": "helena",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "hamo",
+   "roman": "hamo",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "tahi",
+   "roman": "tahi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "aia",
+   "roman": "aia",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "honu",
+   "roman": "honu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "puna",
+   "roman": "puna",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "huhu",
+   "roman": "huhu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "wela",
+   "roman": "wela",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "hano",
+   "roman": "hano",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "wala",
+   "roman": "wala",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "mele",
+   "roman": "mele",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "hana",
+   "roman": "hana",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  }
+ ]
+}

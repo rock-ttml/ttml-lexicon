@@ -1,7 +1,7 @@
 {
  "lang": "th",
  "name": "泰语",
- "count": 70,
+ "count": 85,
  "entries": [
   {
    "text": "กล้าหาญ",
@@ -351,6 +351,81 @@
   {
    "text": "ขบวน มุกดา",
    "roman": "khabuan mukda",
+   "source": "musicbrainz-cc0"
+  },
+  {
+   "text": "พลพล",
+   "roman": "palaphol",
+   "source": "musicbrainz-cc0"
+  },
+  {
+   "text": "ธานินทร์ อินทรเทพ",
+   "roman": "thanin intharathep",
+   "source": "musicbrainz-cc0"
+  },
+  {
+   "text": "ชาย เมืองสิงห์",
+   "roman": "chai mueangsing",
+   "source": "musicbrainz-cc0"
+  },
+  {
+   "text": "ฉวีวรรณ ดำเนิน",
+   "roman": "chaweewan dumnern",
+   "source": "musicbrainz-cc0"
+  },
+  {
+   "text": "พรศักดิ์ ส่องแสง",
+   "roman": "bunsao prachantasen",
+   "source": "musicbrainz-cc0"
+  },
+  {
+   "text": "ศรเพชร ศรสุพรรณ",
+   "roman": "sonphet sonsuphan",
+   "source": "musicbrainz-cc0"
+  },
+  {
+   "text": "บานเย็น รากแก่น",
+   "roman": "banyen rakkaen",
+   "source": "musicbrainz-cc0"
+  },
+  {
+   "text": "ชัยชนะ บุญนะโชติ",
+   "roman": "chaichana bunnachot",
+   "source": "musicbrainz-cc0"
+  },
+  {
+   "text": "ทองฮวด ฝ่ายเทศ",
+   "roman": "thonghuat faithet",
+   "source": "musicbrainz-cc0"
+  },
+  {
+   "text": "ดาวใจ ไพจิตร",
+   "roman": "daochai phaichit",
+   "source": "musicbrainz-cc0"
+  },
+  {
+   "text": "บอย โกสิยพงษ์",
+   "roman": "boyd kosiyabong",
+   "source": "musicbrainz-cc0"
+  },
+  {
+   "text": "สุรพล สมบัติเจริญ",
+   "roman": "suraphon sombatcharoen",
+   "source": "musicbrainz-cc0"
+  },
+  {
+   "text": "สะใบทอง เผ่าภูรี",
+   "roman": "sabaithong phaophuri",
+   "source": "musicbrainz-cc0"
+  },
+  {
+   "text": "ใหม่ แว่นทิพย์",
+   "roman": "mai waenthip",
+   "source": "musicbrainz-cc0"
+  },
+  {
+   "text": "มาลีฮวนน่า",
+   "roman": "maleehuana",
    "source": "musicbrainz-cc0"
   }
  ]

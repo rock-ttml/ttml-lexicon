@@ -1,14 +1,12 @@
 {
- "entries_scored": 90544,
- "avg_score": 17.0,
+ "entries_scored": 98536,
+ "avg_score": 18.0,
  "pruned_low_quality": 0,
- "conflicts_resolved_high_freq": 0,
+ "conflicts_resolved_high_freq": 11,
  "word_char_conflicts": 829,
  "word_char_resolution": "词表读音优先(更具体),单字表保留作兜底",
  "missing_langs": [
   "ar",
-  "he",
-  "hi",
   "fa",
   "mr",
   "bg",

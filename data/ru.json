@@ -1,7 +1,7 @@
 {
  "lang": "ru",
  "name": "俄语",
- "count": 39,
+ "count": 69,
  "entries": [
   {
    "text": "боль",
@@ -197,6 +197,156 @@
    "text": "юность",
    "roman": "yunost",
    "source": "seed"
+  },
+  {
+   "text": "Пётр Ильич Чайковский",
+   "roman": "peter i. tschaikowsky",
+   "source": "musicbrainz-cc0"
+  },
+  {
+   "text": "Лев Толстой",
+   "roman": "leo tolstoy",
+   "source": "musicbrainz-cc0"
+  },
+  {
+   "text": "Святослав Рихтер",
+   "roman": "sviatoslav richter",
+   "source": "musicbrainz-cc0"
+  },
+  {
+   "text": "Кино",
+   "roman": "kino",
+   "source": "musicbrainz-cc0"
+  },
+  {
+   "text": "Аквариум",
+   "roman": "aquarium",
+   "source": "musicbrainz-cc0"
+  },
+  {
+   "text": "Гражданская оборона",
+   "roman": "grazhdanskaya oborona",
+   "source": "musicbrainz-cc0"
+  },
+  {
+   "text": "Фёдор Достоевский",
+   "roman": "fyodor dostoyevsky",
+   "source": "musicbrainz-cc0"
+  },
+  {
+   "text": "Алиса",
+   "roman": "alisa",
+   "source": "musicbrainz-cc0"
+  },
+  {
+   "text": "Машина времени",
+   "roman": "mashina vremeni",
+   "source": "musicbrainz-cc0"
+  },
+  {
+   "text": "Алла Пугачёва",
+   "roman": "alla borisovna pugacheva",
+   "source": "musicbrainz-cc0"
+  },
+  {
+   "text": "Сергей Лукьяненко",
+   "roman": "sergei lukyanenko",
+   "source": "musicbrainz-cc0"
+  },
+  {
+   "text": "Ария",
+   "roman": "aria",
+   "source": "musicbrainz-cc0"
+  },
+  {
+   "text": "Эдуард Артемьев",
+   "roman": "eduard artemyev",
+   "source": "musicbrainz-cc0"
+  },
+  {
+   "text": "Филипп Киркоров",
+   "roman": "philip kirkorov",
+   "source": "musicbrainz-cc0"
+  },
+  {
+   "text": "Мумий Тролль",
+   "roman": "mumiy troll",
+   "source": "musicbrainz-cc0"
+  },
+  {
+   "text": "Крематорий",
+   "roman": "crematorium",
+   "source": "musicbrainz-cc0"
+  },
+  {
+   "text": "Король и Шут",
+   "roman": "korol i shut",
+   "source": "musicbrainz-cc0"
+  },
+  {
+   "text": "Ленинград",
+   "roman": "leningrad",
+   "source": "musicbrainz-cc0"
+  },
+  {
+   "text": "ДДТ",
+   "roman": "ddt",
+   "source": "musicbrainz-cc0"
+  },
+  {
+   "text": "Виктор Цой",
+   "roman": "victor tsoi",
+   "source": "musicbrainz-cc0"
+  },
+  {
+   "text": "Вилли Токарев",
+   "roman": "willi tokarev",
+   "source": "musicbrainz-cc0"
+  },
+  {
+   "text": "Александр Розенбаум",
+   "roman": "aleksandr rozenbaum",
+   "source": "musicbrainz-cc0"
+  },
+  {
+   "text": "Валерий Гергиев",
+   "roman": "valery abisalovich gergiev",
+   "source": "musicbrainz-cc0"
+  },
+  {
+   "text": "Пикник",
+   "roman": "picnic",
+   "source": "musicbrainz-cc0"
+  },
+  {
+   "text": "Михаил Иванович Глинка",
+   "roman": "glinka",
+   "source": "musicbrainz-cc0"
+  },
+  {
+   "text": "Чайф",
+   "roman": "chaif",
+   "source": "musicbrainz-cc0"
+  },
+  {
+   "text": "Слот",
+   "roman": "slot",
+   "source": "musicbrainz-cc0"
+  },
+  {
+   "text": "Тараканы!",
+   "roman": "tarakany",
+   "source": "musicbrainz-cc0"
+  },
+  {
+   "text": "Григорий Лепс",
+   "roman": "grigory leps",
+   "source": "musicbrainz-cc0"
+  },
+  {
+   "text": "Ночные Снайперы",
+   "roman": "night snipers",
+   "source": "musicbrainz-cc0"
   }
  ]
 }

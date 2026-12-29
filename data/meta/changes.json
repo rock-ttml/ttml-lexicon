@@ -1,16 +1,14 @@
 {
  "updated": "2026-12-29",
  "summary": {
-  "entries_scored": 90544,
-  "avg_score": 17.0,
+  "entries_scored": 98536,
+  "avg_score": 18.0,
   "pruned_low_quality": 0,
-  "conflicts_resolved_high_freq": 0,
+  "conflicts_resolved_high_freq": 11,
   "word_char_conflicts": 829,
   "word_char_resolution": "词表读音优先(更具体),单字表保留作兜底",
   "missing_langs": [
    "ar",
-   "he",
-   "hi",
    "fa",
    "mr",
    "bg",
@@ -32,6 +30,106 @@
   ]
  },
  "pruned": [],
- "resolved": [],
+ "resolved": [
+  {
+   "lang": "iu",
+   "name": "因纽特语",
+   "text": "inuq",
+   "kept": "inuq",
+   "dropped": "inuq",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "reason": "冲突择优(高分/高频)"
+  },
+  {
+   "lang": "iu",
+   "name": "因纽特语",
+   "text": "inuktitut",
+   "kept": "inuktitut",
+   "dropped": "inuktitut",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "reason": "冲突择优(高分/高频)"
+  },
+  {
+   "lang": "iu",
+   "name": "因纽特语",
+   "text": "nunavut",
+   "kept": "nunavut",
+   "dropped": "nunavut",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "reason": "冲突择优(高分/高频)"
+  },
+  {
+   "lang": "iu",
+   "name": "因纽特语",
+   "text": "inuit",
+   "kept": "inuit",
+   "dropped": "inuit",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "reason": "冲突择优(高分/高频)"
+  },
+  {
+   "lang": "iu",
+   "name": "因纽特语",
+   "text": "inuk",
+   "kept": "inuk",
+   "dropped": "inuk",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "reason": "冲突择优(高分/高频)"
+  },
+  {
+   "lang": "iu",
+   "name": "因纽特语",
+   "text": "nunatsiavut",
+   "kept": "nunatsiavut",
+   "dropped": "nunatsiavut",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "reason": "冲突择优(高分/高频)"
+  },
+  {
+   "lang": "iu",
+   "name": "因纽特语",
+   "text": "nunavik",
+   "kept": "nunavik",
+   "dropped": "nunavik",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "reason": "冲突择优(高分/高频)"
+  },
+  {
+   "lang": "kl",
+   "name": "格陵兰语",
+   "text": "inuk",
+   "kept": "inuk",
+   "dropped": "inuk",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "reason": "冲突择优(高分/高频)"
+  },
+  {
+   "lang": "nv",
+   "name": "纳瓦霍语",
+   "text": "wááshindoon",
+   "kept": "waashindoon",
+   "dropped": "waashindoon",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "reason": "冲突择优(高分/高频)"
+  },
+  {
+   "lang": "pap",
+   "name": "帕皮阿门托语",
+   "text": "papiamento",
+   "kept": "papiamento",
+   "dropped": "papiamento",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "reason": "冲突择优(高分/高频)"
+  },
+  {
+   "lang": "sm",
+   "name": "萨摩亚语",
+   "text": "toga",
+   "kept": "toga",
+   "dropped": "toga",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "reason": "冲突择优(高分/高频)"
+  }
+ ],
  "note": "淘汰/择优明细(各保留最近200条);词表/单字表冲突以词表读音优先,单字表保留兜底。"
 }

@@ -1,7 +1,7 @@
 {
  "lang": "el",
  "name": "希腊语",
- "count": 30,
+ "count": 60,
  "entries": [
   {
    "text": "Μίκης Θεοδωράκης",
@@ -151,6 +151,156 @@
   {
    "text": "Νατάσα Θεοδωρίδου",
    "roman": "natasa theodoridou",
+   "source": "musicbrainz-cc0"
+  },
+  {
+   "text": "Βίκυ Μοσχολιού",
+   "roman": "vicky moscholiou",
+   "source": "musicbrainz-cc0"
+  },
+  {
+   "text": "Διονύσης Σαββόπουλος",
+   "roman": "dionysis savopoulos",
+   "source": "musicbrainz-cc0"
+  },
+  {
+   "text": "Ελένη Τσαλιγοπούλου",
+   "roman": "eleni tsaligopoulou",
+   "source": "musicbrainz-cc0"
+  },
+  {
+   "text": "Σωτηρία Μπέλλου",
+   "roman": "sotiria bellou",
+   "source": "musicbrainz-cc0"
+  },
+  {
+   "text": "Μαρία Φαραντούρη",
+   "roman": "maria farandouri",
+   "source": "musicbrainz-cc0"
+  },
+  {
+   "text": "Κώστας Χατζής",
+   "roman": "kostas chatzis",
+   "source": "musicbrainz-cc0"
+  },
+  {
+   "text": "Γιάννης Πουλόπουλος",
+   "roman": "giannis poulopoulos",
+   "source": "musicbrainz-cc0"
+  },
+  {
+   "text": "Γιάννης Μαρκόπουλος",
+   "roman": "giannis markopoulos",
+   "source": "musicbrainz-cc0"
+  },
+  {
+   "text": "Γιάννης Κότσιρας",
+   "roman": "yiannis kotsiras",
+   "source": "musicbrainz-cc0"
+  },
+  {
+   "text": "Καίτη Γαρμπή",
+   "roman": "kaith garmpi",
+   "source": "musicbrainz-cc0"
+  },
+  {
+   "text": "Νίκος Ξυλούρης",
+   "roman": "nikos xylouris",
+   "source": "musicbrainz-cc0"
+  },
+  {
+   "text": "Σταμάτης Γονίδης",
+   "roman": "gonidis stamatis",
+   "source": "musicbrainz-cc0"
+  },
+  {
+   "text": "Τάνια Τσανακλίδου",
+   "roman": "tania tsanaklidou",
+   "source": "musicbrainz-cc0"
+  },
+  {
+   "text": "Σαβίνα Γιαννάτου",
+   "roman": "savina yannatou",
+   "source": "musicbrainz-cc0"
+  },
+  {
+   "text": "Λαυρέντης Μαχαιρίτσας",
+   "roman": "lavrentis machairitsas",
+   "source": "musicbrainz-cc0"
+  },
+  {
+   "text": "Ελένη Βιτάλη",
+   "roman": "elenh bitalh",
+   "source": "musicbrainz-cc0"
+  },
+  {
+   "text": "Γιάννης Πλούταρχος",
+   "roman": "gianis ploutarchos",
+   "source": "musicbrainz-cc0"
+  },
+  {
+   "text": "Πυξ Λαξ",
+   "roman": "pyx lax",
+   "source": "musicbrainz-cc0"
+  },
+  {
+   "text": "Σάκης Ρουβάς",
+   "roman": "sakis rouvas",
+   "source": "musicbrainz-cc0"
+  },
+  {
+   "text": "Ψαραντώνης",
+   "roman": "psarandonis",
+   "source": "musicbrainz-cc0"
+  },
+  {
+   "text": "Στράτος Διονυσίου",
+   "roman": "stratos dionysiou",
+   "source": "musicbrainz-cc0"
+  },
+  {
+   "text": "Χάρης & Πάνος Κατσιμίχας",
+   "roman": "haris kai panos katsimichas",
+   "source": "musicbrainz-cc0"
+  },
+  {
+   "text": "Δόμνα Σαμίου",
+   "roman": "domna samiou",
+   "source": "musicbrainz-cc0"
+  },
+  {
+   "text": "Παύλος Σιδηρόπουλος",
+   "roman": "paulos sidiropoulos",
+   "source": "musicbrainz-cc0"
+  },
+  {
+   "text": "Τζίμης Πανούσης",
+   "roman": "jimmy panousis",
+   "source": "musicbrainz-cc0"
+  },
+  {
+   "text": "Νίκος Βέρτης",
+   "roman": "nicolaos vertis",
+   "source": "musicbrainz-cc0"
+  },
+  {
+   "text": "ΧατζηΦραγκέτα",
+   "roman": "xatzifrageta",
+   "source": "musicbrainz-cc0"
+  },
+  {
+   "text": "Διονύσης Τσακνής",
+   "roman": "dionisis tsaknis",
+   "source": "musicbrainz-cc0"
+  },
+  {
+   "text": "Στέρεο Νόβα",
+   "roman": "stereo nova",
+   "source": "musicbrainz-cc0"
+  },
+  {
+   "text": "Αντώνης Ρέμος",
+   "roman": "antonis remos",
    "source": "musicbrainz-cc0"
   }
  ]

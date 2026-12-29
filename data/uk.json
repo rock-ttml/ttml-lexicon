@@ -1,7 +1,7 @@
 {
  "lang": "uk",
  "name": "乌克兰语",
- "count": 149,
+ "count": 152,
  "entries": [
   {
    "text": "гедоніст",
@@ -746,6 +746,21 @@
   {
    "text": "Фіолет",
    "roman": "fiolet",
+   "source": "musicbrainz-cc0"
+  },
+  {
+   "text": "Иван Дорн",
+   "roman": "ivan dorn",
+   "source": "musicbrainz-cc0"
+  },
+  {
+   "text": "Енвер Ізмайлов",
+   "roman": "enver ismailov",
+   "source": "musicbrainz-cc0"
+  },
+  {
+   "text": "Веня Д’ркин",
+   "roman": "veniamin d'rkin",
    "source": "musicbrainz-cc0"
   }
  ]

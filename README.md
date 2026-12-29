@@ -10,31 +10,46 @@
 <!-- lexicon-auto:start -->
 ## 词库一览
 
-**20,753** 条词表 · **69,791** 字单字表 · 覆盖 **25/46** 种语言 · 更新 2026-12-29
+**28,734** 条词表 · **69,791** 字单字表 · 覆盖 **27/46** 种语言 · 更新 2026-12-29
 
 ### 🆕 最近新增
 
-2026-12-29 · 来源 cc-canto-cc-by-sa-3.0、cc-cedict-canto-readings-cc-by-sa-3.0
+2026-12-29 · 来源 wiktionary-kaikki-cc-by-sa
 
 | 词 | 读音 | 语言 |
 | --- | --- | --- |
-| 舊怨 | gau6 jyun3 | 粤语 |
-| 倔強 | gwat6 koeng5 | 粤语 |
-| 參與 | caam1 jyu6 | 粤语 |
-| 锈蚀 | sau3 sik6 | 粤语 |
-| 买餸 | maai5 sung3 | 粤语 |
-| 機器 | gei1 hei3 | 粤语 |
-| 大度 | daai6 dou6 | 粤语 |
-| 格外 | gaak3 ngoi6 | 粤语 |
-| 说服 | syut3 fuk6 | 粤语 |
-| 自满 | zi6 mun5 | 粤语 |
+| X | x | 韩语 |
+| OK | ok | 韩语 |
+| 明日 | myeong'il | 韩语 |
+| 安心 | ansim | 韩语 |
+| 安全 | anjeon | 韩语 |
+| 美德 | mideok | 韩语 |
+| 여자 | yeoja | 韩语 |
+| 여성 | yeoseong | 韩语 |
+| 引退 | intoe | 韩语 |
+| 引力 | illyeok | 韩语 |
 
 ### ✨ 优化变化
 
-质量评分 90544 条（均分 17.0）· 淘汰低质 0 条 · 冲突择优 0 处 · 词表/单字表冲突 829 处（以词表为准）
+质量评分 98536 条（均分 18.0）· 淘汰低质 0 条 · 冲突择优 11 处 · 词表/单字表冲突 829 处（以词表为准）
+
+择优：
+
+| 词 | 保留 | 淘汰 | 语言 |
+| --- | --- | --- | --- |
+| inuq | inuq | inuq | 因纽特语 |
+| inuktitut | inuktitut | inuktitut | 因纽特语 |
+| nunavut | nunavut | nunavut | 因纽特语 |
+| inuit | inuit | inuit | 因纽特语 |
+| inuk | inuk | inuk | 因纽特语 |
+| nunatsiavut | nunatsiavut | nunatsiavut | 因纽特语 |
+| nunavik | nunavik | nunavik | 因纽特语 |
+| inuk | inuk | inuk | 格陵兰语 |
+| wááshindoon | waashindoon | waashindoon | 纳瓦霍语 |
+| papiamento | papiamento | papiamento | 帕皮阿门托语 |
 
 <details>
-<summary><b>🌐 各语言条数（24 种，点开看）</b></summary>
+<summary><b>🌐 各语言条数（38 种，点开看）</b></summary>
 
 | 语言 | 词表 | 单字表 |
 | --- | ---: | ---: |
@@ -47,25 +62,39 @@
 | [四川话](data/sichuan.json) | 139 | 4,149 |
 | [赣语](data/gan.json) | 109 | 3,859 |
 | [蛮讲话（温州泰顺）](data/zhuji.json) | 149 | 3,532 |
-| [日语](data/ja.json) | 2,596 | 755 |
+| [日语](data/ja.json) | 2,626 | 755 |
+| [希伯来语](data/he.json) | 3,030 | 0 |
 | [普通话](data/zh.json) | 3,000 | 0 |
+| [印地语](data/hi.json) | 2,876 | 0 |
+| [韩语](data/ko.json) | 239 | 0 |
 | [意大利语](data/it.json) | 200 | 0 |
 | [荷兰语](data/nl.json) | 200 | 0 |
 | [瑞典语](data/sv.json) | 200 | 0 |
 | [闽南语](data/nan.json) | 178 | 0 |
 | [古苗语](data/gumiao.json) | 174 | 0 |
-| [乌克兰语](data/uk.json) | 149 | 0 |
+| [乌克兰语](data/uk.json) | 152 | 0 |
+| [切罗基语](data/chr.json) | 150 | 0 |
+| [斐济语](data/fj.json) | 150 | 0 |
+| [夏威夷语](data/haw.json) | 150 | 0 |
+| [毛利语](data/mi.json) | 150 | 0 |
+| [奥吉布瓦语](data/oj.json) | 150 | 0 |
+| [克丘亚语](data/qu.json) | 150 | 0 |
+| [汤加语](data/to.json) | 150 | 0 |
+| [格陵兰语](data/kl.json) | 149 | 0 |
+| [纳瓦霍语](data/nv.json) | 149 | 0 |
+| [帕皮阿门托语](data/pap.json) | 149 | 0 |
+| [萨摩亚语](data/sm.json) | 149 | 0 |
+| [因纽特语](data/iu.json) | 143 | 0 |
 | [苗语](data/hmn.json) | 142 | 0 |
+| [俄语](data/ru.json) | 69 | 47 |
 | [匈牙利语](data/hu.json) | 100 | 0 |
-| [俄语](data/ru.json) | 39 | 47 |
-| [泰语](data/th.json) | 70 | 0 |
-| [希腊语](data/el.json) | 30 | 36 |
-| [韩语](data/ko.json) | 61 | 0 |
+| [希腊语](data/el.json) | 60 | 36 |
+| [泰语](data/th.json) | 85 | 0 |
 | [越南语](data/vi.json) | 40 | 0 |
 
 已建表待积累：英语、西班牙语（歌词库出现或抓包到即自动填充）
 
-缺口语言：ar、he、hi、fa、mr、bg、sr、mk、be、id、ms、tl、fr、de、pt、tr、pl、cs、da、fi、ro（靠每日抓包、大模型补读与贡献积累）
+缺口语言：ar、fa、mr、bg、sr、mk、be、id、ms、tl、fr、de、pt、tr、pl、cs、da、fi、ro（靠每日抓包、大模型补读与贡献积累）
 
 </details>
 

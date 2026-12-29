@@ -7,18 +7,6 @@
    "prompt": "为阿拉伯语(ar)歌词注音生成50个高频词条,格式 text/roman(全小写拉丁转写,无声调符号)/source=ai-seed,逐条核实后经PR入仓,不得编造读音。"
   },
   {
-   "lang": "he",
-   "name": "希伯来语",
-   "status": "awaiting-llm-seed",
-   "prompt": "为希伯来语(he)歌词注音生成50个高频词条,格式 text/roman(全小写拉丁转写,无声调符号)/source=ai-seed,逐条核实后经PR入仓,不得编造读音。"
-  },
-  {
-   "lang": "hi",
-   "name": "印地语",
-   "status": "awaiting-llm-seed",
-   "prompt": "为印地语(hi)歌词注音生成50个高频词条,格式 text/roman(全小写拉丁转写,无声调符号)/source=ai-seed,逐条核实后经PR入仓,不得编造读音。"
-  },
-  {
    "lang": "fa",
    "name": "波斯语",
    "status": "awaiting-llm-seed",

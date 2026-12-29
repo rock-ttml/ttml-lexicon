@@ -1,0 +1,752 @@
+{
+ "lang": "nv",
+ "name": "纳瓦霍语",
+ "count": 149,
+ "entries": [
+  {
+   "text": "nálkad",
+   "roman": "nalkad",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "bizis",
+   "roman": "bizis",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "azis",
+   "roman": "azis",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "alzhishí",
+   "roman": "alzhishi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "séí",
+   "roman": "sei",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "nahooyéí",
+   "roman": "nahooyei",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "yoostsah",
+   "roman": "yoostsah",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "látsíní",
+   "roman": "latsini",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "éétsoh",
+   "roman": "eetsoh",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "éénééz",
+   "roman": "eeneez",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "jizhgish",
+   "roman": "jizhgish",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ádoodlid",
+   "roman": "adoodlid",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "káábin",
+   "roman": "kaabin",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "soodin",
+   "roman": "soodin",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "Damóo",
+   "roman": "damoo",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "hosh",
+   "roman": "hosh",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "nizhóní",
+   "roman": "nizhoni",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "diyin",
+   "roman": "diyin",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "hasbídí",
+   "roman": "hasbidi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "hooghan",
+   "roman": "hooghan",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ayóo",
+   "roman": "ayoo",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "naaldeehii",
+   "roman": "naaldeehii",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "námboo",
+   "roman": "namboo",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "naalté",
+   "roman": "naalte",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "nááhai",
+   "roman": "naahai",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "tózháán",
+   "roman": "tozhaan",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "tsin",
+   "roman": "tsin",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "agaanstsiin",
+   "roman": "agaanstsiin",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "tsídii",
+   "roman": "tsidii",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "Héítii",
+   "roman": "heitii",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "tónteel",
+   "roman": "tonteel",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ászólí",
+   "roman": "aszoli",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "zéédzísgaii",
+   "roman": "zeedzisgaii",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "bijáád",
+   "roman": "bijaad",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "neeznáá",
+   "roman": "neeznaa",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "nahashoohí",
+   "roman": "nahashoohi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "nahaghá",
+   "roman": "nahagha",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "nabóhonitaah",
+   "roman": "nabohonitaah",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "nabégilí",
+   "roman": "nabegili",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "bitiin",
+   "roman": "bitiin",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "bizaad",
+   "roman": "bizaad",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "bigaan",
+   "roman": "bigaan",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "dághá",
+   "roman": "dagha",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "daa-",
+   "roman": "daa-",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "háálá",
+   "roman": "haala",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "-ígíí",
+   "roman": "-igii",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "deesdoigi",
+   "roman": "deesdoigi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "honeezílígi",
+   "roman": "honeeziligi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "-nod",
+   "roman": "-nod",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ts",
+   "roman": "ts",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "kw",
+   "roman": "kw",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "anisé",
+   "roman": "anise",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "álázhoozh",
+   "roman": "alazhoozh",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "naanish",
+   "roman": "naanish",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "Chíilii",
+   "roman": "chiilii",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "bééhózin",
+   "roman": "beehozin",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "-tah",
+   "roman": "-tah",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "sóól",
+   "roman": "sool",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "íígháán",
+   "roman": "iighaan",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "naalkaah",
+   "roman": "naalkaah",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "noodah",
+   "roman": "noodah",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ndíyíliitsoh",
+   "roman": "ndiyiliitsoh",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "Táiwáán",
+   "roman": "taiwaan",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "wáán",
+   "roman": "waan",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "daadánígíí",
+   "roman": "daadanigii",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "gahtsoh",
+   "roman": "gahtsoh",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "bikin",
+   "roman": "bikin",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ajéí",
+   "roman": "ajei",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "dí-",
+   "roman": "di-",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ajéídíshjool",
+   "roman": "ajeidishjool",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ndilkal",
+   "roman": "ndilkal",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "wááshindoon",
+   "roman": "waashindoon",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "saadtah",
+   "roman": "saadtah",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "bijeeh",
+   "roman": "bijeeh",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "bighan",
+   "roman": "bighan",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "níyol",
+   "roman": "niyol",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "biwááshindoon",
+   "roman": "biwaashindoon",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "náshdóí",
+   "roman": "nashdoi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ályaa",
+   "roman": "alyaa",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "-sh",
+   "roman": "-sh",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "anázis",
+   "roman": "anazis",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "anázhiin",
+   "roman": "anazhiin",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "tóshchíín",
+   "roman": "toshchiin",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "naaldlooshii",
+   "roman": "naaldlooshii",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "dzílí",
+   "roman": "dzili",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "hi-",
+   "roman": "hi-",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ji-",
+   "roman": "ji-",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "-go",
+   "roman": "-go",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "haigo",
+   "roman": "haigo",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "háí",
+   "roman": "hai",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "iikááh",
+   "roman": "iikaah",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "-gi",
+   "roman": "-gi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "-di",
+   "roman": "-di",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "naalyéhé",
+   "roman": "naalyehe",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "béégashii",
+   "roman": "beegashii",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "táláwosh",
+   "roman": "talawosh",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "jeeh",
+   "roman": "jeeh",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "kélchí",
+   "roman": "kelchi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "bilagáana",
+   "roman": "bilagaana",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "jádí",
+   "roman": "jadi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "yikáísdáhí",
+   "roman": "yikaisdahi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "naasas",
+   "roman": "naasas",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "sisas",
+   "roman": "sisas",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "daabí",
+   "roman": "daabi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "naaznilgo",
+   "roman": "naaznilgo",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "yáázh",
+   "roman": "yaazh",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "yázhí",
+   "roman": "yazhi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "taah",
+   "roman": "taah",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ádin",
+   "roman": "adin",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "nihee",
+   "roman": "nihee",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ndi",
+   "roman": "ndi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "shee",
+   "roman": "shee",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "diní",
+   "roman": "dini",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "áko",
+   "roman": "ako",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "-góó",
+   "roman": "-goo",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "biiskání",
+   "roman": "biiskani",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "biláahgo",
+   "roman": "bilaahgo",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "bilááh",
+   "roman": "bilaah",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "biláahdi",
+   "roman": "bilaahdi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "bilááhgóó",
+   "roman": "bilaahgoo",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "náasdi",
+   "roman": "naasdi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "náás",
+   "roman": "naas",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "náásgóó",
+   "roman": "naasgoo",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "náásee",
+   "roman": "naasee",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "áadi",
+   "roman": "aadi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "aadóó",
+   "roman": "aadoo",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "áájí",
+   "roman": "aaji",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "lágo",
+   "roman": "lago",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "adeezhí",
+   "roman": "adeezhi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "lájish",
+   "roman": "lajish",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "beeldléí",
+   "roman": "beeldlei",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "gohwééh",
+   "roman": "gohweeh",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "nizhónígo",
+   "roman": "nizhonigo",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "éidí",
+   "roman": "eidi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "-do",
+   "roman": "-do",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "-kai",
+   "roman": "-kai",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "náhásdzo",
+   "roman": "nahasdzo",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "atiin",
+   "roman": "atiin",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "dloh",
+   "roman": "dloh",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "Ó",
+   "roman": "o",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "-hai",
+   "roman": "-hai",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "dego",
+   "roman": "dego",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ho-",
+   "roman": "ho-",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "jishgish",
+   "roman": "jishgish",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ha-",
+   "roman": "ha-",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "díkwíí",
+   "roman": "dikwii",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "neeznádiin",
+   "roman": "neeznadiin",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "díí",
+   "roman": "dii",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "-nin",
+   "roman": "-nin",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  }
+ ]
+}

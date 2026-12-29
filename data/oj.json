@@ -1,0 +1,757 @@
+{
+ "lang": "oj",
+ "name": "奥吉布瓦语",
+ "count": 150,
+ "entries": [
+  {
+   "text": "ate",
+   "roman": "ate",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "moose",
+   "roman": "moose",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "pin",
+   "roman": "pin",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "go",
+   "roman": "go",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "o-",
+   "roman": "o-",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "eta",
+   "roman": "eta",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "na",
+   "roman": "na",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ge",
+   "roman": "ge",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "es",
+   "roman": "es",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "way",
+   "roman": "way",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "dash",
+   "roman": "dash",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "in-",
+   "roman": "in-",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "im-",
+   "roman": "im-",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "da",
+   "roman": "da",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "bi-",
+   "roman": "bi-",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "sa",
+   "roman": "sa",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "-ish",
+   "roman": "-ish",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "-ing",
+   "roman": "-ing",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "asin",
+   "roman": "asin",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "yay",
+   "roman": "yay",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "-n",
+   "roman": "-n",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "-an",
+   "roman": "-an",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "-id",
+   "roman": "-id",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "-s",
+   "roman": "-s",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "-in",
+   "roman": "-in",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "anim",
+   "roman": "anim",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "oo",
+   "roman": "oo",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "amo",
+   "roman": "amo",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ge-",
+   "roman": "ge-",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "gichi-manidoo-giizis",
+   "roman": "gichi-manidoo-giizis",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "namebini-giizis",
+   "roman": "namebini-giizis",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "onaabani-giizis",
+   "roman": "onaabani-giizis",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "iskigamizige-giizis",
+   "roman": "iskigamizige-giizis",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "zaagibagaa-giizis",
+   "roman": "zaagibagaa-giizis",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "aabita-niibino-giizis",
+   "roman": "aabita-niibino-giizis",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "manoominike-giizis",
+   "roman": "manoominike-giizis",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "waatebagaa-giizis",
+   "roman": "waatebagaa-giizis",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "binaakwe-giizis",
+   "roman": "binaakwe-giizis",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "gashkadino-giizis",
+   "roman": "gashkadino-giizis",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "manidoo-giizisoons",
+   "roman": "manidoo-giizisoons",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "giizis",
+   "roman": "giizis",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "gichi-",
+   "roman": "gichi-",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "biboon",
+   "roman": "biboon",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "niibin",
+   "roman": "niibin",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ziigwan",
+   "roman": "ziigwan",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "dagwaagin",
+   "roman": "dagwaagin",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "oshki-",
+   "roman": "oshki-",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "maajii-",
+   "roman": "maajii-",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "manidoo",
+   "roman": "manidoo",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "namebin",
+   "roman": "namebin",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "migizi",
+   "roman": "migizi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "giniw",
+   "roman": "giniw",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "makoons",
+   "roman": "makoons",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "makwa",
+   "roman": "makwa",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "onaabanad",
+   "roman": "onaabanad",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "mashkawaagwanewadin",
+   "roman": "mashkawaagwanewadin",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "aagim",
+   "roman": "aagim",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "bookoshkaa",
+   "roman": "bookoshkaa",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "aandeg",
+   "roman": "aandeg",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "nika",
+   "roman": "nika",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ziinzibaakwad",
+   "roman": "ziinzibaakwad",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "maang",
+   "roman": "maang",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "omakakii",
+   "roman": "omakakii",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "iskigamizige",
+   "roman": "iskigamizige",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "mii",
+   "roman": "mii",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "goon",
+   "roman": "goon",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "aki",
+   "roman": "aki",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ashi",
+   "roman": "ashi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "-ig",
+   "roman": "-ig",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ikwe",
+   "roman": "ikwe",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "niin",
+   "roman": "niin",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "zhiishii",
+   "roman": "zhiishii",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ᐊᓂᔑᓈᐯᒧᐎᓐ",
+   "roman": "anishinaabemowin",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ᐊᓂᔑᓈᐯ",
+   "roman": "anishinaabe",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "Anishinaabe",
+   "roman": "anishinaabe",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "anishinaabemowin",
+   "roman": "anishinaabemowin",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "zhiishiigwe",
+   "roman": "zhiishiigwe",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "zhaaganaashiimowin",
+   "roman": "zhaaganaashiimowin",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "zhiishiib",
+   "roman": "zhiishiib",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "zhiishiibens",
+   "roman": "zhiishiibens",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "zhiishiibiins",
+   "roman": "zhiishiibiins",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "zhaaganaashiimo",
+   "roman": "zhaaganaashiimo",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "zhaaganaashi",
+   "roman": "zhaaganaashi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "zhaaganaash",
+   "roman": "zhaaganaash",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "boogijizh",
+   "roman": "boogijizh",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "wewe",
+   "roman": "wewe",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ᓃᓐ",
+   "roman": "niin",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "niizhogiizhigad",
+   "roman": "niizhogiizhigad",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "aabitoose",
+   "roman": "aabitoose",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "niiyogiizhigad",
+   "roman": "niiyogiizhigad",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "naanogiizhigad",
+   "roman": "naanogiizhigad",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ishkwaajanokii-giizhigad",
+   "roman": "ishkwaajanokii-giizhigad",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "nitam-anokii-giizhigad",
+   "roman": "nitam-anokii-giizhigad",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "bebezhigooganzhii",
+   "roman": "bebezhigooganzhii",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ᒪᔥᑯᑌᐱᔑᑭ",
+   "roman": "mashkodebizhiki",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ᐋᒨ",
+   "roman": "aamoo",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ᑮᑰᓒ",
+   "roman": "giigoonh",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ᑭᓀᐱᒃ",
+   "roman": "ginebig",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ᒪᐦᑾ",
+   "roman": "makwa",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ᐙᑯᔥ",
+   "roman": "waagosh",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "-am",
+   "roman": "-am",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "igo",
+   "roman": "igo",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "abi",
+   "roman": "abi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "mindimooyenh",
+   "roman": "mindimooyenh",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ᐯᐯᔑᑰᑲᓐᔒ",
+   "roman": "bebezhigooganzhii",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "waabigwanii-giizis",
+   "roman": "waabigwanii-giizis",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "adik",
+   "roman": "adik",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ina",
+   "roman": "ina",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "gwiiwizens",
+   "roman": "gwiiwizens",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "bine",
+   "roman": "bine",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "gaazhagens",
+   "roman": "gaazhagens",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "mide",
+   "roman": "mide",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "naa",
+   "roman": "naa",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ajidamoo",
+   "roman": "ajidamoo",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "animosh",
+   "roman": "animosh",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "zhigaag",
+   "roman": "zhigaag",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "odaawaa",
+   "roman": "odaawaa",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "bezhig",
+   "roman": "bezhig",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "waawan",
+   "roman": "waawan",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "mishiimin",
+   "roman": "mishiimin",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "mishiiminaaboo",
+   "roman": "mishiiminaaboo",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "baapaashkizige-giizhigad",
+   "roman": "baapaashkizige-giizhigad",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "zagime",
+   "roman": "zagime",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "miigis",
+   "roman": "miigis",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "esag",
+   "roman": "esag",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "miigisag",
+   "roman": "miigisag",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "miigisapikan",
+   "roman": "miigisapikan",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "waabaabiinh",
+   "roman": "waabaabiinh",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "doodem",
+   "roman": "doodem",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "apikan",
+   "roman": "apikan",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "-ag",
+   "roman": "-ag",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "giizhig",
+   "roman": "giizhig",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ᐊᓂᔑᓈᐯᒃ",
+   "roman": "anishinaabeg",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "anang",
+   "roman": "anang",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "Anishinaabeg",
+   "roman": "anishinaabeg",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "daa",
+   "roman": "daa",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "mooz",
+   "roman": "mooz",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "wiindigoo",
+   "roman": "wiindigoo",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "wiindigoo-bineshiinh",
+   "roman": "wiindigoo-bineshiinh",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "bineshiinh",
+   "roman": "bineshiinh",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "animose",
+   "roman": "animose",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "opichi",
+   "roman": "opichi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "gichi-mookomaan",
+   "roman": "gichi-mookomaan",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "aamoo",
+   "roman": "aamoo",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "mazinibaganjigan",
+   "roman": "mazinibaganjigan",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "aaniin",
+   "roman": "aaniin",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "boozhoo",
+   "roman": "boozhoo",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "miigwech",
+   "roman": "miigwech",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "indo-",
+   "roman": "indo-",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "gaagiigidoo-bineshiinh",
+   "roman": "gaagiigidoo-bineshiinh",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  }
+ ]
+}

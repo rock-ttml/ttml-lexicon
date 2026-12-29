@@ -2,9 +2,9 @@
 
 更新：2026-12-29 · [← 返回 README](README.md) · [最新抓包日志](logs/fetch/latest.md) · [Actions](https://github.com/rock-ttml/ttml-lexicon/actions/workflows/sync.yml)
 
-- 词表：24 种语言 · 20,753 条
+- 词表：38 种语言 · 28,734 条
 - 单字表：12 种语言 · 69,791 字
-- 覆盖：25/46 种注音语言，缺口 21 种（ar、he、hi、fa、mr、bg、sr、mk、be、id、ms、tl、fr、de、pt、tr、pl、cs、da、fi、ro）
+- 覆盖：27/46 种注音语言，缺口 19 种（ar、fa、mr、bg、sr、mk、be、id、ms、tl、fr、de、pt、tr、pl、cs、da、fi、ro）
 - 词表/单字表冲突：829 处（以词表为准，逐步核对）
 
 ## 词表
@@ -12,16 +12,31 @@
 | 语言 | 代码 | 条数 | 文件 |
 | --- | --- | ---: | --- |
 | 粤语 | `yue` | 12,000 | [data/yue.json](data/yue.json) |
+| 希伯来语 | `he` | 3,030 | [data/he.json](data/he.json) |
 | 普通话 | `zh` | 3,000 | [data/zh.json](data/zh.json) |
-| 日语 | `ja` | 2,596 | [data/ja.json](data/ja.json) |
+| 印地语 | `hi` | 2,876 | [data/hi.json](data/hi.json) |
+| 日语 | `ja` | 2,626 | [data/ja.json](data/ja.json) |
 | 吴语 | `wuu` | 735 | [data/wuu.json](data/wuu.json) |
+| 韩语 | `ko` | 239 | [data/ko.json](data/ko.json) |
 | 意大利语 | `it` | 200 | [data/it.json](data/it.json) |
 | 荷兰语 | `nl` | 200 | [data/nl.json](data/nl.json) |
 | 瑞典语 | `sv` | 200 | [data/sv.json](data/sv.json) |
 | 闽南语 | `nan` | 178 | [data/nan.json](data/nan.json) |
 | 古苗语 | `gumiao` | 174 | [data/gumiao.json](data/gumiao.json) |
-| 乌克兰语 | `uk` | 149 | [data/uk.json](data/uk.json) |
+| 乌克兰语 | `uk` | 152 | [data/uk.json](data/uk.json) |
+| 切罗基语 | `chr` | 150 | [data/chr.json](data/chr.json) |
+| 斐济语 | `fj` | 150 | [data/fj.json](data/fj.json) |
+| 夏威夷语 | `haw` | 150 | [data/haw.json](data/haw.json) |
+| 毛利语 | `mi` | 150 | [data/mi.json](data/mi.json) |
+| 奥吉布瓦语 | `oj` | 150 | [data/oj.json](data/oj.json) |
+| 克丘亚语 | `qu` | 150 | [data/qu.json](data/qu.json) |
+| 汤加语 | `to` | 150 | [data/to.json](data/to.json) |
+| 格陵兰语 | `kl` | 149 | [data/kl.json](data/kl.json) |
+| 纳瓦霍语 | `nv` | 149 | [data/nv.json](data/nv.json) |
+| 帕皮阿门托语 | `pap` | 149 | [data/pap.json](data/pap.json) |
+| 萨摩亚语 | `sm` | 149 | [data/sm.json](data/sm.json) |
 | 蛮讲话（温州泰顺） | `zhuji` | 149 | [data/zhuji.json](data/zhuji.json) |
+| 因纽特语 | `iu` | 143 | [data/iu.json](data/iu.json) |
 | 苗语 | `hmn` | 142 | [data/hmn.json](data/hmn.json) |
 | 四川话 | `sichuan` | 139 | [data/sichuan.json](data/sichuan.json) |
 | 东北话 | `dongbei` | 118 | [data/dongbei.json](data/dongbei.json) |
@@ -30,11 +45,10 @@
 | 赣语 | `gan` | 109 | [data/gan.json](data/gan.json) |
 | 客家话 | `hak` | 104 | [data/hak.json](data/hak.json) |
 | 匈牙利语 | `hu` | 100 | [data/hu.json](data/hu.json) |
-| 泰语 | `th` | 70 | [data/th.json](data/th.json) |
-| 韩语 | `ko` | 61 | [data/ko.json](data/ko.json) |
+| 泰语 | `th` | 85 | [data/th.json](data/th.json) |
+| 俄语 | `ru` | 69 | [data/ru.json](data/ru.json) |
+| 希腊语 | `el` | 60 | [data/el.json](data/el.json) |
 | 越南语 | `vi` | 40 | [data/vi.json](data/vi.json) |
-| 俄语 | `ru` | 39 | [data/ru.json](data/ru.json) |
-| 希腊语 | `el` | 30 | [data/el.json](data/el.json) |
 
 已建表待积累：英语、西班牙语
 
