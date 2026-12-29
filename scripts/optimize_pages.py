@@ -36,15 +36,15 @@ def optimize_readme(check=False):
 def optimize_index_html(index, check=False):
     p = ROOT / "index.html"; s = p.read_text(encoding="utf-8"); orig = s
     st = index["stats"]
-    desc = (f"TTML Lexicon AI 注音词库：中国方言与国际语言，{st['word_entries']:,} 条词表、"
-            f"{st['char_entries']:,} 字单字表，覆盖 {st['covered_langs']}/{st['expected_langs']} 种注音语言，"
+    desc = (f"TTML Lexicon AI 注音词库：中国方言与国际语言，{st.get('word_entries_dedup', st['word_entries']):,} 条词表（去重）、"
+            f"{st.get('char_entries_dedup', st['char_entries']):,} 字单字表（去重），覆盖 {st['covered_langs']}/{st['expected_langs']} 种注音语言，"
             f"每天自动抓包与自我升级。更新 {index['generated']}。")
     meta = f'<meta name="description" content="{desc}">'
     if 'name="description"' in s:
         s = re.sub(r'<meta name="description" content="[^"]*">', meta, s, count=1)
     else:
         s = s.replace("<title>", meta + "<title>", 1)
-    marker = f"<!-- lexicon-page-auto:{index['generated']} word={st['word_entries']} char={st['char_entries']} covered={st['covered_langs']}/{st['expected_langs']} -->"
+    marker = f"<!-- lexicon-page-auto:{index['generated']} word={st.get('word_entries_dedup', st['word_entries'])} char={st.get('char_entries_dedup', st['char_entries'])} covered={st['covered_langs']}/{st['expected_langs']} -->"
     if "<!-- lexicon-page-auto:" in s:
         s = re.sub(r"<!-- lexicon-page-auto:[^>]*-->", marker, s, count=1)
     else:

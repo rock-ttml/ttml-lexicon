@@ -1,5 +1,5 @@
 <!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
-<meta name="description" content="TTML Lexicon AI 注音词库：中国方言与国际语言，123,488 条词表、79,544 字单字表，覆盖 46/46 种注音语言，每天自动抓包与自我升级。更新 2026-12-29。"><title>TTML Lexicon · AI 注音词库</title><link rel="icon" href="assets/logo-rounded.svg">
+<meta name="description" content="TTML Lexicon AI 注音词库：中国方言与国际语言，122,956 条词表（去重）、59,664 字单字表（去重），覆盖 46/46 种注音语言，每天自动抓包与自我升级。更新 2026-12-29。"><title>TTML Lexicon · AI 注音词库</title><link rel="icon" href="assets/logo-rounded.svg">
 <style>
 *{box-sizing:border-box}body{margin:0;font-family:-apple-system,"PingFang SC","Microsoft YaHei",sans-serif;background:#0b0b10;color:#f5f5f7}
 .wrap{max-width:980px;margin:auto;padding:20px 16px 60px}header{text-align:center;padding:18px 0 8px}
@@ -17,7 +17,7 @@ th{color:#a1a1aa;font-weight:500}.roman{color:#7dd3fc}.muted{color:#a1a1aa;font-
 a{color:#fa2d48;text-decoration:none}.links{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
 .links a{border:1px solid rgba(255,255,255,.16);padding:7px 13px;border-radius:999px;color:#fff;background:rgba(255,255,255,.06);font-size:14px}
 .empty{color:#a1a1aa;padding:14px 0}@media(max-width:560px){.row{flex-direction:column}.row select{width:100%}td:nth-child(4),th:nth-child(4){display:none}}
-</style><!-- lexicon-page-auto:2026-12-29 word=123488 char=79544 covered=46/46 --></head><body><div class="wrap">
+</style><!-- lexicon-page-auto:2026-12-29 word=122956 char=59664 covered=46/46 --></head><body><div class="wrap">
 <header><a href="https://rock-ttml.github.io/ttml-lexicon/"><img src="assets/logo-rounded.svg" alt="TTML Lexicon"></a>
 <h1>TTML Lexicon · AI 注音词库</h1><div class="sub">中国方言 + 国际语言 · 每天自动抓包、自我升级 · 点语言浏览，搜索看读音</div>
 <div class="links" style="justify-content:center">
@@ -49,22 +49,25 @@ a{color:#fa2d48;text-decoration:none}.links{display:flex;flex-wrap:wrap;gap:8px;
 </div>
 <script>
 const $=id=>document.getElementById(id),esc=s=>String(s??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
-let tables=[],rawTables=[],cache={};const fmt=n=>Number(n||0).toLocaleString('zh-CN');
-// 旧吴语分表已并入吴语：数据保留后台兼容，页面只列吴语一项（条数合并，搜索仍覆盖后台数据）
+let tables=[],rawTables=[],cache={},displayStats=null;const fmt=n=>Number(n||0).toLocaleString('zh-CN');
+// 旧吴语分表已并入吴语：数据保留后台兼容，页面只列吴语一项；条数用 index 的去重口径
+// （五表相加会重复计数），词表与单字表分开标，搜索仍覆盖后台数据
 const HIDDEN=new Set(['suzhou','shanghai','shaoxing','yuebai']);
 const dispLang=l=>HIDDEN.has(l)?'wuu':l;
 const dispName=(l,n)=>dispLang(l)==='wuu'?'吴语':(n||l);
-function aggregate(list){const m=new Map();for(const t of list){const k=dispLang(t.lang);
+function aggregate(list,kind,st){const m=new Map();for(const t of list){const k=dispLang(t.lang);
  if(!m.has(k))m.set(k,{...t,lang:k,name:dispName(t.lang,t.name),count:0});
- const o=m.get(k);o.count+=t.count;if(t.lang===k){o.name=t.name;o.file=t.file}}return[...m.values()]}
+ const o=m.get(k);o.count+=t.count;if(t.lang===k){o.name=t.name;o.file=t.file}}
+ if(st&&st.wuu_display&&m.has('wuu'))m.get('wuu').count=st.wuu_display[kind];
+ return[...m.values()]}
 async function j(u){const r=await fetch(u,{cache:'no-store'});if(!r.ok)throw new Error(u);return r.json()}
 (async()=>{
  try{
-  const idx=await j('data/index.json');rawTables=idx.word_tables;tables=aggregate(rawTables);const charTables=aggregate(idx.char_tables);const st=idx.stats;
-  $('stats').innerHTML=[[fmt(st.word_entries),'词表条数 · '+tables.filter(t=>t.count>0).length+' 语言'],[fmt(st.char_entries),'单字读音 · '+charTables.length+' 语言'],[st.covered_langs+'/'+st.expected_langs,'注音语言覆盖'],[idx.generated,'数据更新']].map(x=>`<div class="card"><b>${esc(x[0])}</b><span>${esc(x[1])}</span></div>`).join('');
-  $('langs').innerHTML=tables.filter(t=>t.count>0).slice().sort((a,b)=>b.count-a.count).map(t=>`<button class="chip" data-lang="${t.lang}">${esc(t.name)} <small>${fmt(t.count)}</small></button>`).join('');
-  $('chars').innerHTML=charTables.slice().sort((a,b)=>b.count-a.count).map(t=>`<span class="chip">${esc(t.name)} <small>${fmt(t.count)} 字</small></span>`).join('');
-  $('scope').innerHTML='<option value="all">全部词表</option>'+tables.filter(t=>t.count>0).slice().sort((a,b)=>b.count-a.count).map(t=>`<option value="${t.lang}">${esc(t.name)}（${fmt(t.count)}）</option>`).join('');
+  const idx=await j('data/index.json');rawTables=idx.word_tables;const st=idx.stats;displayStats=st;tables=aggregate(rawTables,'word',st);const charTables=aggregate(idx.char_tables,'char',st);
+  $('stats').innerHTML=[[fmt(st.word_entries_dedup??st.word_entries),'词表条数（去重） · '+tables.filter(t=>t.count>0).length+' 语言'],[fmt(st.char_entries_dedup??st.char_entries),'单字读音（去重） · '+charTables.length+' 语言'],[st.covered_langs+'/'+st.expected_langs,'注音语言覆盖'],[idx.generated,'数据更新']].map(x=>`<div class="card"><b>${esc(x[0])}</b><span>${esc(x[1])}</span></div>`).join('');
+  $('langs').innerHTML=tables.filter(t=>t.count>0).slice().sort((a,b)=>b.count-a.count).map(t=>`<button class="chip" data-lang="${t.lang}">${esc(t.name)} <small>词表 ${fmt(t.count)}</small></button>`).join('');
+  $('chars').innerHTML=charTables.slice().sort((a,b)=>b.count-a.count).map(t=>`<span class="chip">${esc(t.name)} <small>单字 ${fmt(t.count)} 字</small></span>`).join('');
+  $('scope').innerHTML='<option value="all">全部词表</option>'+tables.filter(t=>t.count>0).slice().sort((a,b)=>b.count-a.count).map(t=>`<option value="${t.lang}">${esc(t.name)}（词表 ${fmt(t.count)}）</option>`).join('');
   document.querySelectorAll('#langs .chip').forEach(b=>b.onclick=()=>showLang(b.dataset.lang,b));
   const rec=await j('data/meta/recent.json').catch(()=>({entries:[]}));
   $('recentCount').textContent=rec.entries.length+' 条';
@@ -82,16 +85,19 @@ async function j(u){const r=await fetch(u,{cache:'no-store'});if(!r.ok)throw new
 })();
 async function load(lang){if(!cache[lang])cache[lang]=await j('data/'+lang+'.json');return cache[lang]}
 async function showLang(lang,btn){document.querySelectorAll('#langs .chip').forEach(x=>x.classList.toggle('on',x===btn));
- const langs=lang==='wuu'?['wuu',...HIDDEN]:[lang];let entries=[],total=0;
- for(const l of langs){try{const d=await load(l);entries=entries.concat(d.entries);total+=d.count}catch(e){}}
+ const langs=lang==='wuu'?['wuu',...HIDDEN]:[lang];let entries=[];
+ for(const l of langs){try{const d=await load(l);entries=entries.concat(d.entries)}catch(e){}}
+ entries=[...new Map(entries.map(e=>[e.text,e])).values()];const total=entries.length;
  const name=dispName(lang,(tables.find(t=>t.lang===lang)||{}).name);
- $('langTitle').textContent=`${name}（${lang}）· ${total} 条`;
+ const wd=lang==='wuu'&&displayStats?displayStats.wuu_display:null;
+ $('langTitle').textContent=wd?`${name}（${lang}）· 词表 ${fmt(wd.word)} 条（多字词 ${fmt(wd.word_multi)} · 单字条目 ${fmt(wd.word_single)}）· 单字表 ${fmt(wd.char)} 字`:`${name}（${lang}）· 词表 ${fmt(total)} 条`;
  $('samples').innerHTML=entries.slice(0,60).map(e=>`<tr><td>${esc(e.text)}</td><td class="roman">${esc(Array.isArray(e.roman)?e.roman.join(' / '):e.roman)}</td><td class="muted">${esc(e.source||'')}</td></tr>`).join('');
- $('langNote').innerHTML=total>60?`显示前 60 条，全部 ${fmt(total)} 条见 <a href="https://github.com/rock-ttml/ttml-lexicon/blob/main/data/${lang}.json">data/${lang}.json</a>，也可用上方搜索。`:'';}
+ $('langNote').innerHTML=total>60?`显示前 60 条，全部词表 ${fmt(total)} 条（去重）见 <a href="https://github.com/rock-ttml/ttml-lexicon/blob/main/data/${lang}.json">data/${lang}.json</a>，也可用上方搜索。`:'';}
 let timer;$('q').addEventListener('input',()=>{clearTimeout(timer);timer=setTimeout(search,250)});$('scope').onchange=search;
 async function search(){const q=$('q').value.trim().toLowerCase();if(!q){$('result').textContent='输入关键词搜索；或点下方语言浏览样例。';return}
- $('result').textContent='搜索中…';const scope=$('scope').value;const list=scope==='all'?rawTables:rawTables.filter(t=>dispLang(t.lang)===scope);let hits=[];
+ $('result').textContent='搜索中…';const scope=$('scope').value;const list=scope==='all'?rawTables:rawTables.filter(t=>dispLang(t.lang)===scope);let hits=[];const seen=new Set();
  for(const t of list){const d=await load(t.lang);for(const e of d.entries){const r=Array.isArray(e.roman)?e.roman.join(' '):e.roman;
-  if(e.text.toLowerCase().includes(q)||String(r).toLowerCase().includes(q))hits.push({name:dispName(t.lang,t.name),...e,roman:r});if(hits.length>=100)break}if(hits.length>=100)break}
+  const k=dispLang(t.lang)+'|'+e.text+'|'+r;
+  if(!seen.has(k)&&(e.text.toLowerCase().includes(q)||String(r).toLowerCase().includes(q))){seen.add(k);hits.push({name:dispName(t.lang,t.name),...e,roman:r})}if(hits.length>=100)break}if(hits.length>=100)break}
  $('result').innerHTML=hits.length?`<div class="card"><table><tr><th>语言</th><th>词</th><th>读音</th><th>来源</th></tr>${hits.map(e=>`<tr><td>${esc(e.name)}</td><td>${esc(e.text)}</td><td class="roman">${esc(e.roman)}</td><td class="muted">${esc(e.source||'')}</td></tr>`).join('')}</table><div class="muted">命中 ${hits.length} 条${hits.length>=100?'（只显示前 100）':''}</div></div>`:'没找到，换个词试试。';}
 </script></body></html>

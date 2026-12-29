@@ -4,8 +4,18 @@
  "stats": {
   "word_langs": 67,
   "word_entries": 123488,
+  "word_entries_dedup": 122956,
   "char_langs": 67,
   "char_entries": 79544,
+  "char_entries_dedup": 59664,
+  "wuu_display": {
+   "word": 3077,
+   "word_multi": 87,
+   "word_single": 2990,
+   "word_raw_sum": 3609,
+   "char": 9668,
+   "char_raw_sum": 29548
+  },
   "contrib_files": 0,
   "expected_langs": 46,
   "covered_langs": 46,

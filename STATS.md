@@ -2,18 +2,19 @@
 
 更新：2026-12-29 · [← 返回 README](README.md) · [最新抓包日志](logs/fetch/latest.md) · [Actions](https://github.com/rock-ttml/ttml-lexicon/actions/workflows/sync.yml)
 
-- 词表：63 种语言 · 123,488 条
-- 单字表：63 种语言 · 79,544 字
+- 词表：63 种语言 · 122,956 条（去重）
+- 单字表：63 种语言 · 59,664 字（去重）
+- 吴语：词表 3,077 条（多字词 87 · 单字条目 2,990）、单字表 9,668 字，五张分表合并去重（五表相加为 3,609 / 29,548，重复计数不作展示）
 - 覆盖：46/46 种注音语言，缺口 0 种（无）
 - 词表/单字表冲突：829 处（以词表为准，逐步核对）
 
 ## 词表
 
-| 语言 | 代码 | 条数 | 文件 |
+| 语言 | 代码 | 条数（去重） | 文件 |
 | --- | --- | ---: | --- |
 | 粤语 | `yue` | 12,000 | [data/yue.json](data/yue.json) |
-| 吴语 | `wuu` | 3,609 | [data/wuu.json](data/wuu.json) |
 | 泰语 | `th` | 3,085 | [data/th.json](data/th.json) |
+| 吴语 | `wuu` | 3,077 条（多字词 87 · 单字条目 2,990） | [data/wuu.json](data/wuu.json) |
 | 希腊语 | `el` | 3,076 | [data/el.json](data/el.json) |
 | 希伯来语 | `he` | 3,060 | [data/he.json](data/he.json) |
 | 白俄罗斯语 | `be` | 3,000 | [data/be.json](data/be.json) |
@@ -77,9 +78,9 @@
 
 ## 单字表
 
-| 语言 | 代码 | 字数 | 文件 |
+| 语言 | 代码 | 字数（去重） | 文件 |
 | --- | --- | ---: | --- |
-| 吴语 | `wuu` | 29,548 | [data/char/wuu.json](data/char/wuu.json) |
+| 吴语 | `wuu` | 9,668 字 | [data/char/wuu.json](data/char/wuu.json) |
 | 粤语 | `yue` | 8,691 | [data/char/yue.json](data/char/yue.json) |
 | 普通话 | `zh` | 6,000 | [data/char/zh.json](data/char/zh.json) |
 | 晋语 | `cjy` | 5,037 | [data/char/cjy.json](data/char/cjy.json) |
