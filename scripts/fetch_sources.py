@@ -132,7 +132,10 @@ def main():
         missing=[l for l in idx["stats"]["missing_langs"] if l in LANGS]
         thin=[x["lang"] for x in sorted(idx.get("word_tables",[]),key=lambda x:x["count"]) if x["lang"] in LANGS and x["count"]<500]
         extra=[l for l in LANGS if l not in missing and l not in thin]
-        pool=missing+[l for l in thin if l not in missing]+extra or list(LANGS)
+        prio=[]
+        try: prio=[l for l in json.loads((ROOT/"data"/"meta"/"fetch-priority.json").read_text(encoding="utf-8")).get("priority",[]) if l in LANGS]
+        except Exception: pass
+        pool=prio+[l for l in missing+thin+extra if l not in prio] or list(LANGS)
         start=date.today().toordinal()%len(pool)
         langs=[pool[(start+i)%len(pool)] for i in range(min(8,len(pool)))]
     total=0; results=[]
