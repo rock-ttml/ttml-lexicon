@@ -1,22 +1,10 @@
 {
  "suggestions": [
   {
-   "lang": "fa",
-   "name": "波斯语",
-   "status": "awaiting-llm-seed",
-   "prompt": "为波斯语(fa)歌词注音生成50个高频词条,格式 text/roman(全小写拉丁转写,无声调符号)/source=ai-seed,逐条核实后经PR入仓,不得编造读音。"
-  },
-  {
    "lang": "mr",
    "name": "马拉地语",
    "status": "awaiting-llm-seed",
    "prompt": "为马拉地语(mr)歌词注音生成50个高频词条,格式 text/roman(全小写拉丁转写,无声调符号)/source=ai-seed,逐条核实后经PR入仓,不得编造读音。"
-  },
-  {
-   "lang": "bg",
-   "name": "保加利亚语",
-   "status": "awaiting-llm-seed",
-   "prompt": "为保加利亚语(bg)歌词注音生成50个高频词条,格式 text/roman(全小写拉丁转写,无声调符号)/source=ai-seed,逐条核实后经PR入仓,不得编造读音。"
   },
   {
    "lang": "sr",
@@ -37,18 +25,6 @@
    "prompt": "为他加禄语(tl)歌词注音生成50个高频词条,格式 text/roman(全小写拉丁转写,无声调符号)/source=ai-seed,逐条核实后经PR入仓,不得编造读音。"
   },
   {
-   "lang": "fr",
-   "name": "法语",
-   "status": "awaiting-llm-seed",
-   "prompt": "为法语(fr)歌词注音生成50个高频词条,格式 text/roman(全小写拉丁转写,无声调符号)/source=ai-seed,逐条核实后经PR入仓,不得编造读音。"
-  },
-  {
-   "lang": "de",
-   "name": "德语",
-   "status": "awaiting-llm-seed",
-   "prompt": "为德语(de)歌词注音生成50个高频词条,格式 text/roman(全小写拉丁转写,无声调符号)/source=ai-seed,逐条核实后经PR入仓,不得编造读音。"
-  },
-  {
    "lang": "pt",
    "name": "葡萄牙语",
    "status": "awaiting-llm-seed",
@@ -65,24 +41,6 @@
    "name": "波兰语",
    "status": "awaiting-llm-seed",
    "prompt": "为波兰语(pl)歌词注音生成50个高频词条,格式 text/roman(全小写拉丁转写,无声调符号)/source=ai-seed,逐条核实后经PR入仓,不得编造读音。"
-  },
-  {
-   "lang": "cs",
-   "name": "捷克语",
-   "status": "awaiting-llm-seed",
-   "prompt": "为捷克语(cs)歌词注音生成50个高频词条,格式 text/roman(全小写拉丁转写,无声调符号)/source=ai-seed,逐条核实后经PR入仓,不得编造读音。"
-  },
-  {
-   "lang": "da",
-   "name": "丹麦语",
-   "status": "awaiting-llm-seed",
-   "prompt": "为丹麦语(da)歌词注音生成50个高频词条,格式 text/roman(全小写拉丁转写,无声调符号)/source=ai-seed,逐条核实后经PR入仓,不得编造读音。"
-  },
-  {
-   "lang": "fi",
-   "name": "芬兰语",
-   "status": "awaiting-llm-seed",
-   "prompt": "为芬兰语(fi)歌词注音生成50个高频词条,格式 text/roman(全小写拉丁转写,无声调符号)/source=ai-seed,逐条核实后经PR入仓,不得编造读音。"
   },
   {
    "lang": "ro",
