@@ -25,7 +25,7 @@ def main():
             src=str(e.get("source",""))
             if src in ("ai","contrib") and sc<20:
                 pruned+=1; pruned_list.append({"lang":d.get("lang",""),"name":d.get("name",""),"text":e.get("text",""),"roman":norm(e.get("roman","")),"source":src,"score":sc,"reason":"低质淘汰"}); continue
-            k=str(e["text"]).strip()
+            k=str(e["text"]).strip().lower()
             if k in best:
                 resolved+=1
                 keep,drop=(e,best[k][1]) if sc>best[k][0] else (best[k][1],e)
