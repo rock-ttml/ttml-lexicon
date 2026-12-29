@@ -36,10 +36,10 @@ jobs:
         run: python3 scripts/fetch_sources.py
       - name: 词库自我升级
         run: python3 scripts/self_upgrade.py
-      - name: 校验词库结构
-        run: python3 scripts/validate.py
       - name: 重建统计索引
         run: python3 scripts/build_index.py
+      - name: 校验词库结构
+        run: python3 scripts/validate.py
       - name: 索引/数据有变化自动提交
         run: |
           if git diff --quiet; then
