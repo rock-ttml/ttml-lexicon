@@ -26,9 +26,6 @@ def optimize_readme(check=False):
         s = s.replace('<a href="logs/fetch/latest.md">抓包日志</a>',
                       '<a href="https://rock-ttml.github.io/ttml-lexicon/">词库网页</a> · '
                       '<a href="STATS.md">统计</a> · <a href="logs/fetch/latest.md">抓包日志</a>', 1)
-    # 每日流程说明与现行工作流对齐（只改这一句，不动其他手写段）
-    s = s.replace("随后质量评分淘汰低质、冲突择优、校验、重建索引与本页一览，自动提交。",
-                  "随后贡献并入、质量评分淘汰低质、冲突择优、重建索引与统计、自动优化本页与词库网页排版、校验，自动提交。词库新增多少，本页一览、统计与词库网页就自动跟随变化。")
     s = tidy_md(s)
     if s != orig and not check: p.write_text(s, encoding="utf-8")
     return s != orig

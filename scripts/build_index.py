@@ -65,12 +65,16 @@ def readme_section(index,words,chars):
  "### 🆕 最近新增\n\n"]
  if recent:
   dates=sorted({e.get("date","") for e in recent if e.get("date")})
-  srcs=sorted({e.get("source","") for e in recent if e.get("source")})
+  def short_src(x):
+   for k,v in [("char-table","单字转入"),("wiktionary","维基词典"),("cc-canto","CC-Canto"),("cc-cedict","CC-CEDICT"),("musicbrainz","MusicBrainz"),("dialect","方言词表"),("seed","种子"),("tool-","工具内置")]:
+    if x.startswith(k): return v
+   return x
+  srcs=sorted({short_src(e.get("source","")) for e in recent if e.get("source")})
   L+=[f"{'、'.join(dates)} · 来源 {'、'.join(srcs)}\n\n","| 原文 | 翻译 | 音译 | 语言 |\n| --- | --- | --- | --- |\n"]
   L+=[f"| {esc(e.get('text',''))} | {esc(trans_of(e))} | {esc(norm(e.get('roman','')))} | {esc(entry_name(e))} |\n" for e in recent]
  else: L+=["暂无新增记录。\n"]
  L+=["\n### ✨ 优化变化\n\n",
- f"质量评分 {summ.get('entries_scored','-')} 条（均分 {summ.get('avg_score','-')}）· 淘汰低质 {summ.get('pruned_low_quality',len(pruned))} 条 · 冲突择优 {summ.get('conflicts_resolved_high_freq',len(resolved))} 处 · 词表/单字表同字异读 {st['word_char_conflicts']} 处（方言口语读/粤语多音字，以词表为准，明细见 [data/meta/conflicts.json](data/meta/conflicts.json)）· 每日自动清理垃圾条目、规范化与去重（scripts/optimize_lexicon.py）\n"]
+ f"均分 {summ.get('avg_score','-')} · 淘汰 {summ.get('pruned_low_quality',len(pruned))} · 择优 {summ.get('conflicts_resolved_high_freq',len(resolved))} · 同字异读 {st['word_char_conflicts']} 处（[明细](data/meta/conflicts.json)）\n"]
  for title,items in [("淘汰",pruned),("择优",resolved)]:
   if items:
    L+=[f"\n{title}：\n\n| 词 | 保留 | 淘汰 | 语言 |\n| --- | --- | --- | --- |\n"]

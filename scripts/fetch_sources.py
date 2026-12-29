@@ -121,23 +121,17 @@ def write_log(results,total):
     同日多次运行追加小节;latest.md 指向最近一次;README.md 为归档索引。
     点开即可看:抓了哪些语言、新增多少、样例、失败原因、Actions 运行链接。"""
     now=datetime.now(timezone(timedelta(hours=8)))
-    day=now.strftime("%Y-%m-%d"); stamp=now.strftime("%Y-%m-%d %H:%M")
+    day=now.strftime("%Y-%m-%d"); stamp=now.strftime("%m-%d %H:%M")
     run_id=os.environ.get("GITHUB_RUN_ID","")
-    run_line=f"- Actions 运行：[查看本次运行](https://github.com/rock-ttml/ttml-lexicon/actions/runs/{run_id})\n" if run_id else "- Actions 运行：[词库同步工作流](https://github.com/rock-ttml/ttml-lexicon/actions/workflows/sync.yml)\n"
-    lines=[f"## {stamp}（北京时间）抓包\n",run_line,
-           f"- 来源：维基词典 kaikki.org（CC BY-SA 4.0），礼貌抓取（robots/限速/Range 小段）\n",
-           f"- **合计新增 {total} 条**\n\n",
-           "| 语言 | 新增 | 说明 |\n| --- | ---: | --- |\n"]
+    run_link=f" · [Actions](https://github.com/rock-ttml/ttml-lexicon/actions/runs/{run_id})" if run_id else ""
+    lines=[f"## {stamp} · 新增 {total} 条{run_link}\n\n",
+           "| 语言 | 新增 |\n| --- | ---: |\n"]
     for r in results:
-        note=r.get("note") or (f"offset {r.get('offset','-')}" if "offset" in r else "")
-        lines.append(f"| {r['name']}（`{r['lang']}`） | {r['added']} | {note} |\n")
-    lines.append("\n")
+        lines.append(f"| {r['name']} | {r['added']} |\n")
     for r in results:
         if r.get("samples"):
-            lines.append(f"### {r['name']}（`{r['lang']}`）新增样例\n\n")
-            lines += [f"- {x}\n" for x in r["samples"]]
-            if r["added"]>len(r["samples"]): lines.append(f"- …共 {r['added']} 条，全部见 `data/{r['lang']}.json`\n")
-            lines.append("\n")
+            lines.append(f"\n{r['name']}样例：{'、'.join(r['samples'][:8])}\n")
+    lines.append("\n")
     section="".join(lines)
     logdir=ROOT/"logs"/"fetch"; logdir.mkdir(parents=True,exist_ok=True)
     dayfile=logdir/f"{day}.md"
@@ -147,7 +141,7 @@ def write_log(results,total):
         dayfile.write_text(f"# 抓包日志 {day}\n\n[← 全部抓包日志](README.md) · [最新一次](latest.md) · [Actions 运行页](https://github.com/rock-ttml/ttml-lexicon/actions/workflows/sync.yml)\n\n"+section,encoding="utf-8")
     (logdir/"latest.md").write_text(f"# 最新抓包日志（{day}）\n\n[← 全部抓包日志](README.md) · [当日归档]({day}.md) · [Actions 运行页](https://github.com/rock-ttml/ttml-lexicon/actions/workflows/sync.yml)\n\n"+section,encoding="utf-8")
     days=sorted([f.stem for f in logdir.glob("????-??-??.md")],reverse=True)
-    idx=["# 抓包日志\n\n每天北京时间 08:30 自动抓包后生成一份，按日期归档，点日期查看当天抓了哪些语言、新增多少条。\n\n",
+    idx=["# 抓包日志\n\n每天 08:30 自动生成，按日期归档。\n\n",
          "- [最新一次抓包](latest.md)\n",
          "- [Actions 运行页（词库同步工作流）](https://github.com/rock-ttml/ttml-lexicon/actions/workflows/sync.yml)\n\n## 按日期归档\n\n"]
     idx += [f"- [{d}]({d}.md)\n" for d in days]
