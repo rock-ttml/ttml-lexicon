@@ -20,6 +20,7 @@ data/
   char/<lang>.json  单字读音表：{lang, name, count, source, entries:[{text, roman:[...]}]}
 contrib/            用户导出的学习词库放这里提 PR（文件名 <lang>-<用户名>.json）
 scripts/            validate.py 结构校验、build_index.py 统计索引、sync_from_tool.mjs 从工具仓同步种子
+logs/fetch/         抓包日志：每天一份按日期归档（latest.md 为最新一次）
 工作流：push 校验+索引统计自动更新；每天 08:30（北京时间）从工具仓同步内置词库种子（只增不删）
 .github/            校验工作流、PR 模板、词条纠错 Issue 模板
 ```
@@ -84,3 +85,11 @@ scripts/            validate.py 结构校验、build_index.py 统计索引、syn
 ## 每日抓包
 
 同步工作流每天北京时间 08:30 跑 `scripts/fetch_sources.py`：从维基词典 kaikki.org（CC BY-SA 4.0）轮转抓 3 种缺口语言，先查 robots、明确 UA、每语言只 Range 取 4MB 小段、间隔 2 秒、每语言最多新增 100 条，逐条标注来源 `wiktionary-kaikki-cc-by-sa`，冲突不覆盖，随后自我升级、校验、重建索引并自动提交。
+
+**抓包日志（点进去查看）**：
+
+- [最新一次抓包日志](logs/fetch/latest.md)
+- [全部抓包日志（按日期归档，每天一份）](logs/fetch/README.md)
+- [Actions 运行页（词库同步工作流）](https://github.com/rock-ttml/ttml-lexicon/actions/workflows/sync.yml)
+
+每次抓包自动写 `logs/fetch/YYYY-MM-DD.md`（北京时间，同日多次运行追加小节）并随工作流自动提交入仓，日志里有抓取语言、每种新增条数、新增样例、失败原因与本次 Actions 运行链接。

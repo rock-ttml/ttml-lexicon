@@ -4,8 +4,8 @@
 礼貌抓取:先查 robots.txt、明确 UA、每语言只 Range 取一小段(默认4MB)、
 请求间隔>=2秒、每天轮转3种缺口语言、每语言最多新增100条,不整包下载。
 冲突不覆盖已有读音。"""
-import argparse, json, re, time, unicodedata, urllib.request, urllib.robotparser
-from datetime import date
+import argparse, json, os, re, time, unicodedata, urllib.request, urllib.robotparser
+from datetime import date, datetime, timedelta, timezone
 from pathlib import Path
 ROOT=Path(__file__).resolve().parent.parent
 UA="ttml-lexicon-bot/1.0 (+https://github.com/rock-ttml/ttml-lexicon)"
@@ -31,7 +31,8 @@ def fetch_lang(lang,limit,chunk):
     name,zh=LANGS[lang]
     url=f"https://kaikki.org/dictionary/{name}/kaikki.org-dictionary-{name}.jsonl"
     if not robots_ok(url):
-        print(f"{lang} robots 不允许,跳过"); return 0
+        print(f"{lang} robots 不允许,跳过")
+        return {"lang":lang,"name":zh,"added":0,"url":url,"note":"robots 不允许，跳过","samples":[]}
     req=urllib.request.Request(url,method="HEAD",headers={"User-Agent":UA})
     with urllib.request.urlopen(req,timeout=30) as r:
         size=int(r.headers.get("Content-Length") or 0)
@@ -41,7 +42,7 @@ def fetch_lang(lang,limit,chunk):
         raw=r.read().decode("utf-8","ignore")
     path=ROOT/"data"/f"{lang}.json"
     d=json.loads(path.read_text(encoding="utf-8")) if path.exists() else {"lang":lang,"name":zh,"count":0,"entries":[]}
-    seen={e["text"] for e in d["entries"]}; added=0
+    seen={e["text"] for e in d["entries"]}; added=0; samples=[]
     for line in raw.splitlines()[1:]:  # 首行可能被 Range 截断
         if added>=limit: break
         try: e=json.loads(line)
@@ -57,11 +58,53 @@ def fetch_lang(lang,limit,chunk):
         if not roman or not re.fullmatch(r"[a-z'’-]+",roman): continue
         d["entries"].append({"text":word,"roman":roman,"source":"wiktionary-kaikki-cc-by-sa"})
         seen.add(word); added+=1
+        if len(samples)<20: samples.append(f"{word} = {roman}")
     if added:
         d["count"]=len(d["entries"])
         path.write_text(json.dumps(d,ensure_ascii=False,indent=1)+"\n",encoding="utf-8")
     print(f"{lang} {zh}: 新增 {added} 条 (offset {offset})")
-    return added
+    return {"lang":lang,"name":zh,"added":added,"url":url,"offset":offset,"size":size,"note":"","samples":samples}
+def write_log(results,total):
+    """每天一份抓包日志按日期归档: logs/fetch/YYYY-MM-DD.md(北京时间),
+    同日多次运行追加小节;latest.md 指向最近一次;README.md 为归档索引。
+    点开即可看:抓了哪些语言、新增多少、样例、失败原因、Actions 运行链接。"""
+    now=datetime.now(timezone(timedelta(hours=8)))
+    day=now.strftime("%Y-%m-%d"); stamp=now.strftime("%Y-%m-%d %H:%M")
+    run_id=os.environ.get("GITHUB_RUN_ID","")
+    run_line=f"- Actions 运行：[查看本次运行](https://github.com/rock-ttml/ttml-lexicon/actions/runs/{run_id})\n" if run_id else "- Actions 运行：[词库同步工作流](https://github.com/rock-ttml/ttml-lexicon/actions/workflows/sync.yml)\n"
+    lines=[f"## {stamp}（北京时间）抓包\n",run_line,
+           f"- 来源：维基词典 kaikki.org（CC BY-SA 4.0），礼貌抓取（robots/限速/Range 小段）\n",
+           f"- **合计新增 {total} 条**\n\n",
+           "| 语言 | 新增 | 说明 |\n| --- | ---: | --- |\n"]
+    for r in results:
+        note=r.get("note") or (f"offset {r.get('offset','-')}" if "offset" in r else "")
+        lines.append(f"| {r['name']}（`{r['lang']}`） | {r['added']} | {note} |\n")
+    lines.append("\n")
+    for r in results:
+        if r.get("samples"):
+            lines.append(f"### {r['name']}（`{r['lang']}`）新增样例\n\n")
+            lines += [f"- {x}\n" for x in r["samples"]]
+            if r["added"]>len(r["samples"]): lines.append(f"- …共 {r['added']} 条，全部见 `data/{r['lang']}.json`\n")
+            lines.append("\n")
+    section="".join(lines)
+    logdir=ROOT/"logs"/"fetch"; logdir.mkdir(parents=True,exist_ok=True)
+    dayfile=logdir/f"{day}.md"
+    if dayfile.exists():
+        dayfile.write_text(dayfile.read_text(encoding="utf-8").rstrip()+"\n\n"+section,encoding="utf-8")
+    else:
+        dayfile.write_text(f"# 抓包日志 {day}\n\n[← 全部抓包日志](README.md) · [最新一次](latest.md) · [Actions 运行页](https://github.com/rock-ttml/ttml-lexicon/actions/workflows/sync.yml)\n\n"+section,encoding="utf-8")
+    (logdir/"latest.md").write_text(f"# 最新抓包日志（{day}）\n\n[← 全部抓包日志](README.md) · [当日归档]({day}.md) · [Actions 运行页](https://github.com/rock-ttml/ttml-lexicon/actions/workflows/sync.yml)\n\n"+section,encoding="utf-8")
+    days=sorted([f.stem for f in logdir.glob("????-??-??.md")],reverse=True)
+    idx=["# 抓包日志\n\n每天北京时间 08:30 自动抓包后生成一份，按日期归档，点日期查看当天抓了哪些语言、新增多少条。\n\n",
+         "- [最新一次抓包](latest.md)\n",
+         "- [Actions 运行页（词库同步工作流）](https://github.com/rock-ttml/ttml-lexicon/actions/workflows/sync.yml)\n\n## 按日期归档\n\n"]
+    idx += [f"- [{d}]({d}.md)\n" for d in days]
+    (logdir/"README.md").write_text("".join(idx),encoding="utf-8")
+    summary=os.environ.get("GITHUB_STEP_SUMMARY")
+    if summary:
+        with open(summary,"a",encoding="utf-8") as f: f.write("# 抓包日志\n\n"+section)
+    print(f"抓包日志已写 logs/fetch/{day}.md")
+
 def main():
     ap=argparse.ArgumentParser(); ap.add_argument("--lang"); ap.add_argument("--limit",type=int,default=100)
     ap.add_argument("--chunk",type=int,default=4_000_000); a=ap.parse_args()
@@ -71,10 +114,14 @@ def main():
         missing=[l for l in idx["stats"]["missing_langs"] if l in LANGS] or list(LANGS)
         start=date.today().toordinal()%len(missing)
         langs=[missing[(start+i)%len(missing)] for i in range(min(3,len(missing)))]
-    total=0
+    total=0; results=[]
     for i,lang in enumerate(langs):
         if i: time.sleep(2)
-        try: total+=fetch_lang(lang,a.limit,a.chunk)
-        except Exception as ex: print(f"{lang} 抓取失败跳过: {ex}")
+        try:
+            r=fetch_lang(lang,a.limit,a.chunk); total+=r["added"]; results.append(r)
+        except Exception as ex:
+            print(f"{lang} 抓取失败跳过: {ex}")
+            results.append({"lang":lang,"name":LANGS.get(lang,("",lang))[1],"added":0,"note":f"抓取失败跳过：{ex}","samples":[]})
     print(f"合计新增 {total} 条")
+    write_log(results,total)
 if __name__=="__main__": main()
