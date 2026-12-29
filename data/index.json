@@ -3,9 +3,9 @@
  "tool": "https://rock-ttml.github.io/ttml-editor/",
  "stats": {
   "word_langs": 30,
-  "word_entries": 3788,
+  "word_entries": 12788,
   "char_langs": 15,
-  "char_entries": 61672,
+  "char_entries": 69791,
   "contrib_files": 0,
   "expected_langs": 46,
   "covered_langs": 25,
@@ -32,7 +32,7 @@
    "fi",
    "ro"
   ],
-  "word_char_conflicts": 740
+  "word_char_conflicts": 821
  },
  "word_tables": [
   {
@@ -246,10 +246,10 @@
   {
    "lang": "yue",
    "name": "粤语",
-   "count": 165,
+   "count": 9165,
    "file": "data/yue.json",
-   "sha256": "f6405fd0aa9fa3a7",
-   "bytes": 13596
+   "sha256": "6c8dbb5212e576af",
+   "bytes": 851222
   },
   {
    "lang": "yuebai",
@@ -384,10 +384,10 @@
   {
    "lang": "yue",
    "name": "粤语",
-   "count": 572,
+   "count": 8691,
    "file": "data/char/yue.json",
-   "sha256": "c59724bb0a8a30dc",
-   "bytes": 32946
+   "sha256": "cec38e77c01f78ce",
+   "bytes": 498531
   },
   {
    "lang": "zhuji",

@@ -82,18 +82,22 @@ def fetch_lang(lang,limit,chunk):
         except Exception: continue
         word=str(e.get("word") or "").strip()
         if not word or word in seen or len(word)>24 or " " in word: continue
+        if lang=="yue" and len(word)==1 and not ("\u4e00"<=word<="\u9fff"): continue  # 生僻扩展区单字不入词表
         roman=""
+        # 粤语 forms 标 Jyutping/Yale 而非 romanization,且粤拼带声调数字:
+        # 只认 Jyutping(Yale 拼写体系不同,混入会错),其余语言认 romanization
+        want=["Jyutping"] if lang=="yue" else ["romanization","transliteration"]
         for f in e.get("forms") or []:
             tg=f.get("tags") or []
-            if "romanization" in tg or "transliteration" in tg:
+            if any(w in tg for w in want):
                 roman=deaccent(str(f.get("form") or "")); break
-        if not roman:
+        if not roman and lang!="yue":
             for so in e.get("sounds") or []:
                 if so.get("roman"):
                     roman=deaccent(str(so["roman"])); break
         if not roman and re.fullmatch(r"[A-Za-zÀ-ÖØ-öø-ÿ'’-]+",word):
             roman=deaccent(word)  # 拉丁文字语言:去音符即转写
-        if not roman or not re.fullmatch(r"[a-z'’-]+",roman): continue
+        if not roman or not re.fullmatch(r"[a-z'’-]+|[a-z]+[1-6]( [a-z]+[1-6])*",roman): continue
         d["entries"].append({"text":word,"roman":roman,"source":"wiktionary-kaikki-cc-by-sa"})
         seen.add(word); added+=1; added_entries.append({"text":word,"roman":roman,"source":"wiktionary-kaikki-cc-by-sa"})
         if len(samples)<20: samples.append(f"{word} = {roman}")
@@ -158,6 +162,10 @@ def main():
         pool=prio+[l for l in missing+thin+extra if l not in prio] or list(LANGS)
         per_day=12; start=(date.today().toordinal()*per_day)%len(pool)
         langs=[pool[(start+i)%len(pool)] for i in range(min(per_day,len(pool)))]
+        # 粤语抓包优先:词表未满 12000 条前每天必抓(歌词高频语言,此前因粤拼格式一直抓不到)
+        counts={x["lang"]:x["count"] for x in idx.get("word_tables",[])}
+        if counts.get("yue",0)<12000 and "yue" not in langs:
+            langs=["yue"]+langs[:per_day-1]
     total=0; results=[]
     for i,lang in enumerate(langs):
         if i: time.sleep(2)
