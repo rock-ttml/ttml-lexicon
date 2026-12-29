@@ -2,7 +2,7 @@
 """每日抓取公开免费词库源增量合并。
 源:维基词典 kaikki.org 结构化提取(CC BY-SA 4.0,来源逐条标注)。
 礼貌抓取:先查 robots.txt、明确 UA、每语言只 Range 取一小段(默认4MB)、
-请求间隔>=2秒、每天轮转5种语言(缺口优先,薄表补抓)、每语言最多新增100条,不整包下载。
+请求间隔>=2秒、每天轮转8种语言(缺口优先,薄表<500补抓,含工具46种+扩展语言)、每语言最多新增150条,不整包下载。
 冲突不覆盖已有读音。"""
 import argparse, json, os, re, time, unicodedata, urllib.request, urllib.robotparser
 from datetime import date, datetime, timedelta, timezone
@@ -18,7 +18,20 @@ LANGS={"zh":("Chinese","普通话"),"uk":("Ukrainian","乌克兰语"),"ar":("Ara
 "es":("Spanish","西班牙语"),"pt":("Portuguese","葡萄牙语"),"it":("Italian","意大利语"),
 "nl":("Dutch","荷兰语"),"sv":("Swedish","瑞典语"),"tr":("Turkish","土耳其语"),
 "pl":("Polish","波兰语"),"cs":("Czech","捷克语"),"da":("Danish","丹麦语"),
-"fi":("Finnish","芬兰语"),"ro":("Romanian","罗马尼亚语"),"hu":("Hungarian","匈牙利语")}
+"fi":("Finnish","芬兰语"),"ro":("Romanian","罗马尼亚语"),"hu":("Hungarian","匈牙利语"),
+"el":("Greek","希腊语"),"ja":("Japanese","日语"),"ko":("Korean","韩语"),"ru":("Russian","俄语"),
+"th":("Thai","泰语"),"vi":("Vietnamese","越南语"),"yue":("Cantonese","粤语"),"hak":("Hakka","客家话"),
+"bn":("Bengali","孟加拉语"),"ur":("Urdu","乌尔都语"),"mn":("Mongolian","蒙古语"),"ka":("Georgian","格鲁吉亚语"),
+"hy":("Armenian","亚美尼亚语"),"az":("Azerbaijani","阿塞拜疆语"),"kk":("Kazakh","哈萨克语"),"uz":("Uzbek","乌兹别克语"),
+"ta":("Tamil","泰米尔语"),"te":("Telugu","泰卢固语"),"kn":("Kannada","卡纳达语"),"ml":("Malayalam","马拉雅拉姆语"),
+"pa":("Punjabi","旁遮普语"),"gu":("Gujarati","古吉拉特语"),"ne":("Nepali","尼泊尔语"),"si":("Sinhala","僧伽罗语"),
+"km":("Khmer","高棉语"),"lo":("Lao","老挝语"),"my":("Burmese","缅甸语"),"am":("Amharic","阿姆哈拉语"),
+"sw":("Swahili","斯瓦希里语"),"ha":("Hausa","豪萨语"),"yo":("Yoruba","约鲁巴语"),"ig":("Igbo","伊博语"),
+"zu":("Zulu","祖鲁语"),"ga":("Irish","爱尔兰语"),"cy":("Welsh","威尔士语"),"eu":("Basque","巴斯克语"),
+"ca":("Catalan","加泰罗尼亚语"),"gl":("Galician","加利西亚语"),"lt":("Lithuanian","立陶宛语"),"lv":("Latvian","拉脱维亚语"),
+"et":("Estonian","爱沙尼亚语"),"sl":("Slovene","斯洛文尼亚语"),"sk":("Slovak","斯洛伐克语"),"hr":("Croatian","克罗地亚语"),
+"sq":("Albanian","阿尔巴尼亚语"),"mt":("Maltese","马耳他语"),"is":("Icelandic","冰岛语"),"no":("Norwegian","挪威语"),
+"ky":("Kyrgyz","吉尔吉斯语"),"tg":("Tajik","塔吉克语"),"ps":("Pashto","普什图语"),"ku":("Kurdish","库尔德语")}
 def deaccent(s):
     return "".join(c for c in unicodedata.normalize("NFKD",s) if not unicodedata.combining(c)).lower().strip()
 def robots_ok(url):
@@ -51,8 +64,13 @@ def fetch_lang(lang,limit,chunk):
         if not word or word in seen or len(word)>24 or " " in word: continue
         roman=""
         for f in e.get("forms") or []:
-            if "romanization" in (f.get("tags") or []):
+            tg=f.get("tags") or []
+            if "romanization" in tg or "transliteration" in tg:
                 roman=deaccent(str(f.get("form") or "")); break
+        if not roman:
+            for so in e.get("sounds") or []:
+                if so.get("roman"):
+                    roman=deaccent(str(so["roman"])); break
         if not roman and re.fullmatch(r"[A-Za-zÀ-ÖØ-öø-ÿ'’-]+",word):
             roman=deaccent(word)  # 拉丁文字语言:去音符即转写
         if not roman or not re.fullmatch(r"[a-z'’-]+",roman): continue
@@ -106,16 +124,17 @@ def write_log(results,total):
     print(f"抓包日志已写 logs/fetch/{day}.md")
 
 def main():
-    ap=argparse.ArgumentParser(); ap.add_argument("--lang"); ap.add_argument("--limit",type=int,default=100)
+    ap=argparse.ArgumentParser(); ap.add_argument("--lang"); ap.add_argument("--limit",type=int,default=150)
     ap.add_argument("--chunk",type=int,default=4_000_000); a=ap.parse_args()
     if a.lang: langs=[a.lang]
     else:
         idx=json.loads((ROOT/"data"/"index.json").read_text(encoding="utf-8"))
         missing=[l for l in idx["stats"]["missing_langs"] if l in LANGS]
-        thin=[x["lang"] for x in sorted(idx.get("word_tables",[]),key=lambda x:x["count"]) if x["lang"] in LANGS and x["count"]<300]
-        pool=missing+[l for l in thin if l not in missing] or list(LANGS)
+        thin=[x["lang"] for x in sorted(idx.get("word_tables",[]),key=lambda x:x["count"]) if x["lang"] in LANGS and x["count"]<500]
+        extra=[l for l in LANGS if l not in missing and l not in thin]
+        pool=missing+[l for l in thin if l not in missing]+extra or list(LANGS)
         start=date.today().toordinal()%len(pool)
-        langs=[pool[(start+i)%len(pool)] for i in range(min(5,len(pool)))]
+        langs=[pool[(start+i)%len(pool)] for i in range(min(8,len(pool)))]
     total=0; results=[]
     for i,lang in enumerate(langs):
         if i: time.sleep(2)
