@@ -1,7 +1,7 @@
 {
  "lang": "yue",
  "name": "粤语",
- "count": 8665,
+ "count": 8666,
  "source": "工具内置粤拼单字表 + CC-Canto/CC-CEDICT粤语读音(CC BY-SA 3.0)",
  "entries": [
   {
@@ -51992,6 +51992,12 @@
    "text": "龢",
    "roman": [
     "wo4"
+   ]
+  },
+  {
+   "text": "昐",
+   "roman": [
+    "fan"
    ]
   }
  ]

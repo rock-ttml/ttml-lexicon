@@ -1,7 +1,7 @@
 {
  "lang": "yue",
  "name": "粤语",
- "count": 11998,
+ "count": 12071,
  "entries": [
   {
    "text": "㓟",
@@ -83102,6 +83102,456 @@
    "source": "cc-canto-cc-by-sa-3.0",
    "gloss": "鱼",
    "gloss_en": "tortoise; turtle"
+  },
+  {
+   "text": "一",
+   "roman": "ya",
+   "source": "contrib:zjbenjamin",
+   "gloss": "一个",
+   "gloss_en": "one"
+  },
+  {
+   "text": "一世不变",
+   "roman": "ya sai ba bin",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "一息间跟你偶遇彼此有种吸引",
+   "roman": "ya si gan gan nei ou yu bei ci yau zung ka yan",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "一生不管疾病贫苦帮你挡风雨",
+   "roman": "ya sang ba gun za bing pan fu bong nei dong fong yu",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "上课却昐望落堂已是何日",
+   "roman": "soeng fo koe fan mong lo tong yi si ho ya",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "与你四散陌路仍再度重遇",
+   "roman": "yu nei sei san ma lou ying zoi dou cung yu",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "两",
+   "roman": "loeng",
+   "source": "contrib:zjbenjamin",
+   "gloss": "两人",
+   "gloss_en": "two"
+  },
+  {
+   "text": "之",
+   "roman": "zi",
+   "source": "contrib:zjbenjamin",
+   "gloss": "(possessive particle, literary equivalent of 的)"
+  },
+  {
+   "text": "人",
+   "roman": "yan",
+   "source": "contrib:zjbenjamin",
+   "gloss": "人",
+   "gloss_en": "person; people"
+  },
+  {
+   "text": "似",
+   "roman": "ci",
+   "source": "contrib:zjbenjamin",
+   "gloss": "used in 似的"
+  },
+  {
+   "text": "偶",
+   "roman": "ou",
+   "source": "contrib:zjbenjamin",
+   "gloss": "偶然的",
+   "gloss_en": "accidental"
+  },
+  {
+   "text": "像",
+   "roman": "zoeng",
+   "source": "contrib:zjbenjamin",
+   "gloss": "像是；(名词)",
+   "gloss_en": "(verb) 1. Look like; (noun)"
+  },
+  {
+   "text": "光",
+   "roman": "guong",
+   "source": "contrib:zjbenjamin",
+   "gloss": "光/亮"
+  },
+  {
+   "text": "再",
+   "roman": "zoi",
+   "source": "contrib:zjbenjamin",
+   "gloss": "再一次",
+   "gloss_en": "again; once more; re-"
+  },
+  {
+   "text": "厚",
+   "roman": "hou",
+   "source": "contrib:zjbenjamin",
+   "gloss": "厚度",
+   "gloss_en": "thick"
+  },
+  {
+   "text": "变",
+   "roman": "bin",
+   "source": "contrib:zjbenjamin",
+   "gloss": "改变",
+   "gloss_en": "to change"
+  },
+  {
+   "text": "只想一起望着流星似骤雨",
+   "roman": "zi soeng ya hei mong zoe lou sing ci zou yu",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "只知通宵静静传短讯未够",
+   "roman": "zi zi tong siu zing zing cvn dun sun mei gou",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "和",
+   "roman": "wo",
+   "source": "contrib:zjbenjamin",
+   "gloss": "姓名 他",
+   "gloss_en": "surname He"
+  },
+  {
+   "text": "哪会察觉在动情却又回眸",
+   "roman": "na wui ca go zoi dong cing koe you wui mou",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "四",
+   "roman": "sei",
+   "source": "contrib:zjbenjamin",
+   "gloss": "工人",
+   "gloss_en": "(slang) labourer"
+  },
+  {
+   "text": "回",
+   "roman": "wui",
+   "source": "contrib:zjbenjamin",
+   "gloss": "胡族群 (中国穆斯林)",
+   "gloss_en": "Hui ethnic group (Chinese Muslims)"
+  },
+  {
+   "text": "夕",
+   "roman": "zi",
+   "source": "contrib:zjbenjamin",
+   "gloss": "(结合形式) 夕阳；夕阳",
+   "gloss_en": "(bound form) sunset; dusk"
+  },
+  {
+   "text": "宵",
+   "roman": "siu",
+   "source": "contrib:zjbenjamin",
+   "gloss": "晚上",
+   "gloss_en": "night"
+  },
+  {
+   "text": "对",
+   "roman": "dui",
+   "source": "contrib:zjbenjamin",
+   "gloss": "正确",
+   "gloss_en": "right; correct"
+  },
+  {
+   "text": "帮",
+   "roman": "bong",
+   "source": "contrib:zjbenjamin",
+   "gloss": "帮助",
+   "gloss_en": "to help"
+  },
+  {
+   "text": "引",
+   "roman": "yan",
+   "source": "contrib:zjbenjamin",
+   "gloss": "诱惑或诱惑",
+   "gloss_en": "to seduce or tempt"
+  },
+  {
+   "text": "彷似画和谁人记念",
+   "roman": "fong ci wa wo sui yan gei nin",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "彼",
+   "roman": "bei",
+   "source": "contrib:zjbenjamin",
+   "gloss": "这",
+   "gloss_en": "that"
+  },
+  {
+   "text": "心",
+   "roman": "san",
+   "source": "contrib:zjbenjamin",
+   "gloss": "灵魂",
+   "gloss_en": "heart"
+  },
+  {
+   "text": "心中的思念就如窗边雪堆深厚",
+   "roman": "san zong di si nin zou yu coeng bin su dui san hou",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "惯",
+   "roman": "guan",
+   "source": "contrib:zjbenjamin",
+   "gloss": "习惯于",
+   "gloss_en": "accustomed to"
+  },
+  {
+   "text": "我",
+   "roman": "o",
+   "source": "contrib:zjbenjamin",
+   "gloss": "我，我的",
+   "gloss_en": "I; me; my"
+  },
+  {
+   "text": "我已惯这类日常日复渡日",
+   "roman": "o yi guan ze lui ya soeng ya fu dou ya",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "指",
+   "roman": "zi",
+   "source": "contrib:zjbenjamin",
+   "gloss": "指",
+   "gloss_en": "finger"
+  },
+  {
+   "text": "日变月迁浪漫心思却未变",
+   "roman": "ya bin yu cin long man san si koe mei bin",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "昐",
+   "roman": "fan",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "是",
+   "roman": "si",
+   "source": "contrib:zjbenjamin",
+   "gloss": "应 (仅仅由实体字母接下来)",
+   "gloss_en": "to be (followed by substantives only)"
+  },
+  {
+   "text": "望",
+   "roman": "mong",
+   "source": "contrib:zjbenjamin",
+   "gloss": "满月",
+   "gloss_en": "full moon"
+  },
+  {
+   "text": "望见夕影漫漫天海",
+   "roman": "mong gin zi ying man man tin hoi",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "望见夜空有两颗星光照闪",
+   "roman": "mong gin ye hong yau loeng fo sing guong ziu sin",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "未",
+   "roman": "mei",
+   "source": "contrib:zjbenjamin",
+   "gloss": "没/未"
+  },
+  {
+   "text": "未会预知冥冥之中牵着线",
+   "roman": "mei wui yu zi ming ming zi zong hin zoe sin",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "未会预知心底已动摇万千",
+   "roman": "mei wui yu zi san dai yi dong yiu man cin",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "某一瞬间在路口转身擦肩",
+   "roman": "mou ya sun gan zoi lou hou zun san ca gin",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "某一瞬间默默勾起的尾指",
+   "roman": "mou ya sun gan ma ma ngau hei di mei zi",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "此",
+   "roman": "ci",
+   "source": "contrib:zjbenjamin",
+   "gloss": "这一",
+   "gloss_en": "this; these"
+  },
+  {
+   "text": "永",
+   "roman": "wing",
+   "source": "contrib:zjbenjamin",
+   "gloss": "永远",
+   "gloss_en": "forever"
+  },
+  {
+   "text": "求让我永远坐你的左边一世不变",
+   "roman": "kou yoeng o wing yun zo nei di zo bin ya sai ba bin",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "求让我永远陪你的身边",
+   "roman": "kou yoeng o wing yun pui nei di san bin",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "浮",
+   "roman": "fou",
+   "source": "contrib:zjbenjamin",
+   "gloss": "漂浮",
+   "gloss_en": "to float"
+  },
+  {
+   "text": "浮银河两面",
+   "roman": "fou an ho loeng min",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "眸",
+   "roman": "mou",
+   "source": "contrib:zjbenjamin",
+   "gloss": "瞳孔 (眼睛)",
+   "gloss_en": "pupil (of the eye)"
+  },
+  {
+   "text": "瞬",
+   "roman": "sun",
+   "source": "contrib:zjbenjamin",
+   "gloss": "眼",
+   "gloss_en": "to wink"
+  },
+  {
+   "text": "窗",
+   "roman": "coeng",
+   "source": "contrib:zjbenjamin",
+   "gloss": "窗户",
+   "gloss_en": "window"
+  },
+  {
+   "text": "篇",
+   "roman": "pin",
+   "source": "contrib:zjbenjamin",
+   "gloss": "文件",
+   "gloss_en": "sheet"
+  },
+  {
+   "text": "翻",
+   "roman": "fan",
+   "source": "contrib:zjbenjamin",
+   "gloss": "转身",
+   "gloss_en": "to turn over"
+  },
+  {
+   "text": "翻开书本望白云感叹没瘾",
+   "roman": "fan hoi su bun mong ba wan gan tan mu yan",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "肩",
+   "roman": "gin",
+   "source": "contrib:zjbenjamin",
+   "gloss": "肩膀",
+   "gloss_en": "shoulder"
+  },
+  {
+   "text": "自你在此天天也动人像诗",
+   "roman": "zi nei zoi ci tin tin ya dong yan zoeng si",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "苦",
+   "roman": "fu",
+   "source": "contrib:zjbenjamin",
+   "gloss": "苦",
+   "gloss_en": "bitter"
+  },
+  {
+   "text": "讯",
+   "roman": "sun",
+   "source": "contrib:zjbenjamin",
+   "gloss": "要求；询问",
+   "gloss_en": "(bound form) to ask; to inquire"
+  },
+  {
+   "text": "贫",
+   "roman": "pan",
+   "source": "contrib:zjbenjamin",
+   "gloss": "穷人",
+   "gloss_en": "poor"
+  },
+  {
+   "text": "起",
+   "roman": "hei",
+   "source": "contrib:zjbenjamin",
+   "gloss": "升起",
+   "gloss_en": "to rise"
+  },
+  {
+   "text": "跟",
+   "roman": "gan",
+   "source": "contrib:zjbenjamin",
+   "gloss": "脚",
+   "gloss_en": "heel"
+  },
+  {
+   "text": "迁",
+   "roman": "cin",
+   "source": "contrib:zjbenjamin",
+   "gloss": "移动",
+   "gloss_en": "to move"
+  },
+  {
+   "text": "这一瞬间望着当天的相片",
+   "roman": "ze ya sun gan mong zoe dong tin di soeng pin",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "这一瞬间漫阅相簿的那篇",
+   "roman": "ze ya sun gan man yu soeng bou di na pin",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "这刹那隔着路人对望行近牵引",
+   "roman": "ze sa na ga zoe lou yan dui mong hang gan hin yan",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "阅",
+   "roman": "yu",
+   "source": "contrib:zjbenjamin",
+   "gloss_en": "to inspect"
+  },
+  {
+   "text": "陪",
+   "roman": "pui",
+   "source": "contrib:zjbenjamin",
+   "gloss": "随行",
+   "gloss_en": "to accompany"
+  },
+  {
+   "text": "青春的空白待谁给我烙印",
+   "roman": "cing cun di hong ba doi sui ka o lo yan",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "默",
+   "roman": "ma",
+   "source": "contrib:zjbenjamin",
+   "gloss": "沉默",
+   "gloss_en": "silent"
   }
  ]
 }

@@ -2,17 +2,17 @@
 
 更新：2026-12-29 · [← 返回 README](README.md) · [最新抓包日志](logs/fetch/latest.md) · [Actions](https://github.com/rock-ttml/ttml-lexicon/actions/workflows/sync.yml)
 
-- 词表：82 种语言 · 126,413 条（去重）
-- 单字表：82 种语言 · 60,149 字（去重）
+- 词表：82 种语言 · 126,486 条（去重）
+- 单字表：82 种语言 · 60,150 字（去重）
 - 吴语：词表 3,077 条（多字词 87 · 单字条目 2,990）、单字表 9,668 字，五张分表合并去重（五表相加为 3,609 / 29,548，重复计数不作展示）
 - 覆盖：46/46 种注音语言，缺口 0 种（无）
-- 词表/单字表冲突：829 处（以词表为准，逐步核对）
+- 词表/单字表冲突：874 处（以词表为准，逐步核对）
 
 ## 词表
 
 | 语言 | 代码 | 条数（去重） | 文件 |
 | --- | --- | ---: | --- |
-| 粤语 | `yue` | 11,998 | [data/yue.json](data/yue.json) |
+| 粤语 | `yue` | 12,071 | [data/yue.json](data/yue.json) |
 | 泰语 | `th` | 3,085 | [data/th.json](data/th.json) |
 | 吴语 | `wuu` | 3,077 条（多字词 87 · 单字条目 2,990） | [data/wuu.json](data/wuu.json) |
 | 希腊语 | `el` | 3,076 | [data/el.json](data/el.json) |
@@ -100,7 +100,7 @@
 | 语言 | 代码 | 字数（去重） | 文件 |
 | --- | --- | ---: | --- |
 | 吴语 | `wuu` | 9,668 字 | [data/char/wuu.json](data/char/wuu.json) |
-| 粤语 | `yue` | 8,665 | [data/char/yue.json](data/char/yue.json) |
+| 粤语 | `yue` | 8,666 | [data/char/yue.json](data/char/yue.json) |
 | 普通话 | `zh` | 5,998 | [data/char/zh.json](data/char/zh.json) |
 | 晋语 | `cjy` | 5,037 | [data/char/cjy.json](data/char/cjy.json) |
 | 湘语 | `hsn` | 4,982 | [data/char/hsn.json](data/char/hsn.json) |

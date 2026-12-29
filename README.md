@@ -10,7 +10,7 @@
 <!-- lexicon-auto:start -->
 ## 词库一览
 
-**126,413** 条词表（去重） · **60,149** 字单字表（去重） · 覆盖 **46/46** 种语言 · 更新 2026-12-29
+**126,486** 条词表（去重） · **60,150** 字单字表（去重） · 覆盖 **46/46** 种语言 · 更新 2026-12-29
 
 ### 🆕 最近新增
 
@@ -18,27 +18,27 @@
 
 | 原文 | 翻译 | 音译 | 语言 |
 | --- | --- | --- | --- |
-| Attjagfallermerochmer | — | a t t jag fall er mer o c h mer | 瑞⁠典⁠语 |
-| Attvårvärldbehöverha | — | a t t v a r v a r l d be h o v er ha | 瑞⁠典⁠语 |
-| Blodetrusarviltochhett | — | b l o de t r u sa r vi l t o c h het t | 瑞⁠典⁠语 |
-| Detvetbådejagochdu | — | d e t v e t b a de jag o c h du | 瑞⁠典⁠语 |
-| Germunmotmunmetodennu | — | g er mu n - mot - mu n - me t o den nu | 瑞⁠典⁠语 |
-| Hjärtatslårsåhårt | — | h j a r ta t s l a r s a har t | 瑞⁠典⁠语 |
-| Hållommig | — | h a l l om m i g | 瑞⁠典⁠语 |
-| Hörduminaandetag | — | h o r du m in a and e ta g | 瑞⁠典⁠语 |
-| Jagkanbliräddadförstomdu | — | j ag k an b l i r a d da d f o r s t om du | 瑞⁠典⁠语 |
-| Jagärskakadochberörd | — | j ag a r ska k a d o c h ber o r d | 瑞⁠典⁠语 |
+| O | — | o | 瑞⁠典⁠语 |
+| 一 | 一个 | ya | 粤⁠语 |
+| 一世不变 | — | ya sai ba bin | 粤⁠语 |
+| 一息间跟你偶遇彼此有种吸引 | — | ya si gan gan nei ou yu bei ci yau zung ka yan | 粤⁠语 |
+| 一生不管疾病贫苦帮你挡风雨 | — | ya sang ba gun za bing pan fu bong nei dong fong yu | 粤⁠语 |
+| 上课却昐望落堂已是何日 | — | soeng fo koe fan mong lo tong yi si ho ya | 粤⁠语 |
+| 与你四散陌路仍再度重遇 | — | yu nei sei san ma lou ying zoi dou cung yu | 粤⁠语 |
+| 两 | 两人 | loeng | 粤⁠语 |
+| 之 | (possessive particle, literary equivalent of 的) | zi | 粤⁠语 |
+| 人 | — | yan | 粤⁠语 |
 
 ### ✨ 优化变化
 
-均分 75.2 · 淘汰 0 · 择优 1 · 同字异读 829 处（合法异读 634 · 疑似普通话混入待核 195）（[明细](data/meta/conflicts.json)）
+均分 75.2 · 淘汰 0 · 择优 1 · 同字异读 874 处（合法异读 679 · 疑似普通话混入待核 195）（[明细](data/meta/conflicts.json)）
 
 <details>
 <summary><b>🌐 各语言条数（82 种，点开看）</b></summary>
 
 | 语言 | 词表（条） | 单字表（字） |
 | --- | ---: | ---: |
-| [粤语](data/yue.json) | 11,998 | 8,665 |
+| [粤语](data/yue.json) | 12,071 | 8,666 |
 | [吴语](data/wuu.json) | 3,077 条（多字词 87 · 单字条目 2,990） | 9,668 字 |
 | [普通话](data/zh.json) | 3,000 | 5,998 |
 | [晋语](data/cjy.json) | 3,000 | 5,037 |

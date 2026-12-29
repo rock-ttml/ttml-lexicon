@@ -1,0 +1,928 @@
+{
+ "conflicts": [
+  {
+   "lang": "yue",
+   "text": "万",
+   "keep": "maan6",
+   "contrib": "man",
+   "from": "zjbenjamin.json"
+  },
+  {
+   "lang": "yue",
+   "text": "上",
+   "keep": "soeng5",
+   "contrib": "soeng",
+   "from": "zjbenjamin.json"
+  },
+  {
+   "lang": "yue",
+   "text": "不",
+   "keep": "bat1",
+   "contrib": "ba",
+   "from": "zjbenjamin.json"
+  },
+  {
+   "lang": "yue",
+   "text": "与",
+   "keep": "jyu5",
+   "contrib": "yu",
+   "from": "zjbenjamin.json"
+  },
+  {
+   "lang": "yue",
+   "text": "世",
+   "keep": "sai3",
+   "contrib": "sai",
+   "from": "zjbenjamin.json"
+  },
+  {
+   "lang": "yue",
+   "text": "中",
+   "keep": "zung3",
+   "contrib": "zong",
+   "from": "zjbenjamin.json"
+  },
+  {
+   "lang": "yue",
+   "text": "也",
+   "keep": "jaa5",
+   "contrib": "ya",
+   "from": "zjbenjamin.json"
+  },
+  {
+   "lang": "yue",
+   "text": "书",
+   "keep": "syu1",
+   "contrib": "su",
+   "from": "zjbenjamin.json"
+  },
+  {
+   "lang": "yue",
+   "text": "云",
+   "keep": "wan4",
+   "contrib": "wan",
+   "from": "zjbenjamin.json"
+  },
+  {
+   "lang": "yue",
+   "text": "仍",
+   "keep": "jing4",
+   "contrib": "ying",
+   "from": "zjbenjamin.json"
+  },
+  {
+   "lang": "yue",
+   "text": "会",
+   "keep": "wui2",
+   "contrib": "wui",
+   "from": "zjbenjamin.json"
+  },
+  {
+   "lang": "yue",
+   "text": "传",
+   "keep": "cyun4",
+   "contrib": "cvn",
+   "from": "zjbenjamin.json"
+  },
+  {
+   "lang": "yue",
+   "text": "何",
+   "keep": "ho4",
+   "contrib": "ho",
+   "from": "zjbenjamin.json"
+  },
+  {
+   "lang": "yue",
+   "text": "你",
+   "keep": "nei5",
+   "contrib": "nei",
+   "from": "zjbenjamin.json"
+  },
+  {
+   "lang": "yue",
+   "text": "冥",
+   "keep": "ming4",
+   "contrib": "ming",
+   "from": "zjbenjamin.json"
+  },
+  {
+   "lang": "yue",
+   "text": "刹",
+   "keep": "caat3",
+   "contrib": "sa",
+   "from": "zjbenjamin.json"
+  },
+  {
+   "lang": "yue",
+   "text": "动",
+   "keep": "dung6",
+   "contrib": "dong",
+   "from": "zjbenjamin.json"
+  },
+  {
+   "lang": "yue",
+   "text": "勾",
+   "keep": "au1",
+   "contrib": "ngau",
+   "from": "zjbenjamin.json"
+  },
+  {
+   "lang": "yue",
+   "text": "千",
+   "keep": "cin1",
+   "contrib": "cin",
+   "from": "zjbenjamin.json"
+  },
+  {
+   "lang": "yue",
+   "text": "印",
+   "keep": "jan3",
+   "contrib": "yan",
+   "from": "zjbenjamin.json"
+  },
+  {
+   "lang": "yue",
+   "text": "却",
+   "keep": "koek3",
+   "contrib": "koe",
+   "from": "zjbenjamin.json"
+  },
+  {
+   "lang": "yue",
+   "text": "又",
+   "keep": "jau6",
+   "contrib": "you",
+   "from": "zjbenjamin.json"
+  },
+  {
+   "lang": "yue",
+   "text": "口",
+   "keep": "hau2",
+   "contrib": "hou",
+   "from": "zjbenjamin.json"
+  },
+  {
+   "lang": "yue",
+   "text": "只",
+   "keep": "zek3",
+   "contrib": "zi",
+   "from": "zjbenjamin.json"
+  },
+  {
+   "lang": "yue",
+   "text": "叹",
+   "keep": "taan3",
+   "contrib": "tan",
+   "from": "zjbenjamin.json"
+  },
+  {
+   "lang": "yue",
+   "text": "吸",
+   "keep": "kap1",
+   "contrib": "ka",
+   "from": "zjbenjamin.json"
+  },
+  {
+   "lang": "yue",
+   "text": "哪",
+   "keep": "naa1",
+   "contrib": "na",
+   "from": "zjbenjamin.json"
+  },
+  {
+   "lang": "yue",
+   "text": "在",
+   "keep": "zoi6",
+   "contrib": "zoi",
+   "from": "zjbenjamin.json"
+  },
+  {
+   "lang": "yue",
+   "text": "坐",
+   "keep": "co5",
+   "contrib": "zo",
+   "from": "zjbenjamin.json"
+  },
+  {
+   "lang": "yue",
+   "text": "堂",
+   "keep": "tong4",
+   "contrib": "tong",
+   "from": "zjbenjamin.json"
+  },
+  {
+   "lang": "yue",
+   "text": "堆",
+   "keep": "deoi1",
+   "contrib": "dui",
+   "from": "zjbenjamin.json"
+  },
+  {
+   "lang": "yue",
+   "text": "复",
+   "keep": "fau6",
+   "contrib": "fu",
+   "from": "zjbenjamin.json"
+  },
+  {
+   "lang": "yue",
+   "text": "夜",
+   "keep": "je6",
+   "contrib": "ye",
+   "from": "zjbenjamin.json"
+  },
+  {
+   "lang": "yue",
+   "text": "够",
+   "keep": "gau3",
+   "contrib": "gou",
+   "from": "zjbenjamin.json"
+  },
+  {
+   "lang": "yue",
+   "text": "天",
+   "keep": "tin1",
+   "contrib": "tin",
+   "from": "zjbenjamin.json"
+  },
+  {
+   "lang": "yue",
+   "text": "如",
+   "keep": "jyu4",
+   "contrib": "yu",
+   "from": "zjbenjamin.json"
+  },
+  {
+   "lang": "yue",
+   "text": "察",
+   "keep": "caat3",
+   "contrib": "ca",
+   "from": "zjbenjamin.json"
+  },
+  {
+   "lang": "yue",
+   "text": "就",
+   "keep": "zau6",
+   "contrib": "zou",
+   "from": "zjbenjamin.json"
+  },
+  {
+   "lang": "yue",
+   "text": "尾",
+   "keep": "mei5",
+   "contrib": "mei",
+   "from": "zjbenjamin.json"
+  },
+  {
+   "lang": "yue",
+   "text": "左",
+   "keep": "zo2",
+   "contrib": "zo",
+   "from": "zjbenjamin.json"
+  },
+  {
+   "lang": "yue",
+   "text": "已",
+   "keep": "ji5",
+   "contrib": "yi",
+   "from": "zjbenjamin.json"
+  },
+  {
+   "lang": "yue",
+   "text": "常",
+   "keep": "soeng4",
+   "contrib": "soeng",
+   "from": "zjbenjamin.json"
+  },
+  {
+   "lang": "yue",
+   "text": "底",
+   "keep": "dai2",
+   "contrib": "dai",
+   "from": "zjbenjamin.json"
+  },
+  {
+   "lang": "yue",
+   "text": "度",
+   "keep": "dok6",
+   "contrib": "dou",
+   "from": "zjbenjamin.json"
+  },
+  {
+   "lang": "yue",
+   "text": "开",
+   "keep": "hoi1",
+   "contrib": "hoi",
+   "from": "zjbenjamin.json"
+  },
+  {
+   "lang": "yue",
+   "text": "当",
+   "keep": "dong1",
+   "contrib": "dong",
+   "from": "zjbenjamin.json"
+  },
+  {
+   "lang": "yue",
+   "text": "影",
+   "keep": "jing2",
+   "contrib": "ying",
+   "from": "zjbenjamin.json"
+  },
+  {
+   "lang": "yue",
+   "text": "彷",
+   "keep": "fong2",
+   "contrib": "fong",
+   "from": "zjbenjamin.json"
+  },
+  {
+   "lang": "yue",
+   "text": "待",
+   "keep": "doi6",
+   "contrib": "doi",
+   "from": "zjbenjamin.json"
+  },
+  {
+   "lang": "yue",
+   "text": "念",
+   "keep": "nim6",
+   "contrib": "nin",
+   "from": "zjbenjamin.json"
+  },
+  {
+   "lang": "yue",
+   "text": "思",
+   "keep": "si1",
+   "contrib": "si",
+   "from": "zjbenjamin.json"
+  },
+  {
+   "lang": "yue",
+   "text": "息",
+   "keep": "sak1",
+   "contrib": "si",
+   "from": "zjbenjamin.json"
+  },
+  {
+   "lang": "yue",
+   "text": "情",
+   "keep": "cing4",
+   "contrib": "cing",
+   "from": "zjbenjamin.json"
+  },
+  {
+   "lang": "yue",
+   "text": "想",
+   "keep": "soeng2",
+   "contrib": "soeng",
+   "from": "zjbenjamin.json"
+  },
+  {
+   "lang": "yue",
+   "text": "感",
+   "keep": "gam2",
+   "contrib": "gan",
+   "from": "zjbenjamin.json"
+  },
+  {
+   "lang": "yue",
+   "text": "挡",
+   "keep": "dong2",
+   "contrib": "dong",
+   "from": "zjbenjamin.json"
+  },
+  {
+   "lang": "yue",
+   "text": "摇",
+   "keep": "jiu4",
+   "contrib": "yiu",
+   "from": "zjbenjamin.json"
+  },
+  {
+   "lang": "yue",
+   "text": "擦",
+   "keep": "caat3",
+   "contrib": "ca",
+   "from": "zjbenjamin.json"
+  },
+  {
+   "lang": "yue",
+   "text": "散",
+   "keep": "saan2",
+   "contrib": "san",
+   "from": "zjbenjamin.json"
+  },
+  {
+   "lang": "yue",
+   "text": "日",
+   "keep": "jat6",
+   "contrib": "ya",
+   "from": "zjbenjamin.json"
+  },
+  {
+   "lang": "yue",
+   "text": "星",
+   "keep": "sing1",
+   "contrib": "sing",
+   "from": "zjbenjamin.json"
+  },
+  {
+   "lang": "yue",
+   "text": "春",
+   "keep": "ceon1",
+   "contrib": "cun",
+   "from": "zjbenjamin.json"
+  },
+  {
+   "lang": "yue",
+   "text": "月",
+   "keep": "jyut6",
+   "contrib": "yu",
+   "from": "zjbenjamin.json"
+  },
+  {
+   "lang": "yue",
+   "text": "有",
+   "keep": "jau5",
+   "contrib": "yau",
+   "from": "zjbenjamin.json"
+  },
+  {
+   "lang": "yue",
+   "text": "本",
+   "keep": "bun2",
+   "contrib": "bun",
+   "from": "zjbenjamin.json"
+  },
+  {
+   "lang": "yue",
+   "text": "某",
+   "keep": "mau5",
+   "contrib": "mou",
+   "from": "zjbenjamin.json"
+  },
+  {
+   "lang": "yue",
+   "text": "求",
+   "keep": "kau4",
+   "contrib": "kou",
+   "from": "zjbenjamin.json"
+  },
+  {
+   "lang": "yue",
+   "text": "没",
+   "keep": "mut6",
+   "contrib": "mu",
+   "from": "zjbenjamin.json"
+  },
+  {
+   "lang": "yue",
+   "text": "河",
+   "keep": "ho4",
+   "contrib": "ho",
+   "from": "zjbenjamin.json"
+  },
+  {
+   "lang": "yue",
+   "text": "流",
+   "keep": "lau4",
+   "contrib": "lou",
+   "from": "zjbenjamin.json"
+  },
+  {
+   "lang": "yue",
+   "text": "浪",
+   "keep": "long4",
+   "contrib": "long",
+   "from": "zjbenjamin.json"
+  },
+  {
+   "lang": "yue",
+   "text": "海",
+   "keep": "hoi2",
+   "contrib": "hoi",
+   "from": "zjbenjamin.json"
+  },
+  {
+   "lang": "yue",
+   "text": "深",
+   "keep": "sam1",
+   "contrib": "san",
+   "from": "zjbenjamin.json"
+  },
+  {
+   "lang": "yue",
+   "text": "渡",
+   "keep": "dou6",
+   "contrib": "dou",
+   "from": "zjbenjamin.json"
+  },
+  {
+   "lang": "yue",
+   "text": "漫",
+   "keep": "maan6",
+   "contrib": "man",
+   "from": "zjbenjamin.json"
+  },
+  {
+   "lang": "yue",
+   "text": "烙",
+   "keep": "lok3",
+   "contrib": "lo",
+   "from": "zjbenjamin.json"
+  },
+  {
+   "lang": "yue",
+   "text": "照",
+   "keep": "ziu3",
+   "contrib": "ziu",
+   "from": "zjbenjamin.json"
+  },
+  {
+   "lang": "yue",
+   "text": "片",
+   "keep": "pin3",
+   "contrib": "pin",
+   "from": "zjbenjamin.json"
+  },
+  {
+   "lang": "yue",
+   "text": "牵",
+   "keep": "hin1",
+   "contrib": "hin",
+   "from": "zjbenjamin.json"
+  },
+  {
+   "lang": "yue",
+   "text": "生",
+   "keep": "saang1",
+   "contrib": "sang",
+   "from": "zjbenjamin.json"
+  },
+  {
+   "lang": "yue",
+   "text": "画",
+   "keep": "waa2",
+   "contrib": "wa",
+   "from": "zjbenjamin.json"
+  },
+  {
+   "lang": "yue",
+   "text": "疾",
+   "keep": "zat6",
+   "contrib": "za",
+   "from": "zjbenjamin.json"
+  },
+  {
+   "lang": "yue",
+   "text": "病",
+   "keep": "beng6",
+   "contrib": "bing",
+   "from": "zjbenjamin.json"
+  },
+  {
+   "lang": "yue",
+   "text": "瘾",
+   "keep": "jan5",
+   "contrib": "yan",
+   "from": "zjbenjamin.json"
+  },
+  {
+   "lang": "yue",
+   "text": "白",
+   "keep": "baak6",
+   "contrib": "ba",
+   "from": "zjbenjamin.json"
+  },
+  {
+   "lang": "yue",
+   "text": "的",
+   "keep": "dik1",
+   "contrib": "di",
+   "from": "zjbenjamin.json"
+  },
+  {
+   "lang": "yue",
+   "text": "相",
+   "keep": "soeng1",
+   "contrib": "soeng",
+   "from": "zjbenjamin.json"
+  },
+  {
+   "lang": "yue",
+   "text": "着",
+   "keep": "zoek3",
+   "contrib": "zoe",
+   "from": "zjbenjamin.json"
+  },
+  {
+   "lang": "yue",
+   "text": "知",
+   "keep": "zi1",
+   "contrib": "zi",
+   "from": "zjbenjamin.json"
+  },
+  {
+   "lang": "yue",
+   "text": "短",
+   "keep": "dyun2",
+   "contrib": "dun",
+   "from": "zjbenjamin.json"
+  },
+  {
+   "lang": "yue",
+   "text": "种",
+   "keep": "zung2",
+   "contrib": "zung",
+   "from": "zjbenjamin.json"
+  },
+  {
+   "lang": "yue",
+   "text": "空",
+   "keep": "hung1",
+   "contrib": "hong",
+   "from": "zjbenjamin.json"
+  },
+  {
+   "lang": "yue",
+   "text": "管",
+   "keep": "gun2",
+   "contrib": "gun",
+   "from": "zjbenjamin.json"
+  },
+  {
+   "lang": "yue",
+   "text": "簿",
+   "keep": "bou6",
+   "contrib": "bou",
+   "from": "zjbenjamin.json"
+  },
+  {
+   "lang": "yue",
+   "text": "类",
+   "keep": "leoi6",
+   "contrib": "lui",
+   "from": "zjbenjamin.json"
+  },
+  {
+   "lang": "yue",
+   "text": "线",
+   "keep": "sin3",
+   "contrib": "sin",
+   "from": "zjbenjamin.json"
+  },
+  {
+   "lang": "yue",
+   "text": "给",
+   "keep": "kap1",
+   "contrib": "ka",
+   "from": "zjbenjamin.json"
+  },
+  {
+   "lang": "yue",
+   "text": "自",
+   "keep": "zi6",
+   "contrib": "zi",
+   "from": "zjbenjamin.json"
+  },
+  {
+   "lang": "yue",
+   "text": "落",
+   "keep": "lok6",
+   "contrib": "lo",
+   "from": "zjbenjamin.json"
+  },
+  {
+   "lang": "yue",
+   "text": "行",
+   "keep": "hang4",
+   "contrib": "hang",
+   "from": "zjbenjamin.json"
+  },
+  {
+   "lang": "yue",
+   "text": "见",
+   "keep": "gin3",
+   "contrib": "gin",
+   "from": "zjbenjamin.json"
+  },
+  {
+   "lang": "yue",
+   "text": "觉",
+   "keep": "gaau3",
+   "contrib": "go",
+   "from": "zjbenjamin.json"
+  },
+  {
+   "lang": "yue",
+   "text": "让",
+   "keep": "joeng6",
+   "contrib": "yoeng",
+   "from": "zjbenjamin.json"
+  },
+  {
+   "lang": "yue",
+   "text": "记",
+   "keep": "gei3",
+   "contrib": "gei",
+   "from": "zjbenjamin.json"
+  },
+  {
+   "lang": "yue",
+   "text": "诗",
+   "keep": "si1",
+   "contrib": "si",
+   "from": "zjbenjamin.json"
+  },
+  {
+   "lang": "yue",
+   "text": "课",
+   "keep": "fo3",
+   "contrib": "fo",
+   "from": "zjbenjamin.json"
+  },
+  {
+   "lang": "yue",
+   "text": "谁",
+   "keep": "seoi4",
+   "contrib": "sui",
+   "from": "zjbenjamin.json"
+  },
+  {
+   "lang": "yue",
+   "text": "路",
+   "keep": "lou6",
+   "contrib": "lou",
+   "from": "zjbenjamin.json"
+  },
+  {
+   "lang": "yue",
+   "text": "身",
+   "keep": "gyun1",
+   "contrib": "san",
+   "from": "zjbenjamin.json"
+  },
+  {
+   "lang": "yue",
+   "text": "转",
+   "keep": "zyun2",
+   "contrib": "zun",
+   "from": "zjbenjamin.json"
+  },
+  {
+   "lang": "yue",
+   "text": "边",
+   "keep": "bin1",
+   "contrib": "bin",
+   "from": "zjbenjamin.json"
+  },
+  {
+   "lang": "yue",
+   "text": "近",
+   "keep": "gan6",
+   "contrib": "gan",
+   "from": "zjbenjamin.json"
+  },
+  {
+   "lang": "yue",
+   "text": "这",
+   "keep": "ze2",
+   "contrib": "ze",
+   "from": "zjbenjamin.json"
+  },
+  {
+   "lang": "yue",
+   "text": "远",
+   "keep": "jyun5",
+   "contrib": "yun",
+   "from": "zjbenjamin.json"
+  },
+  {
+   "lang": "yue",
+   "text": "通",
+   "keep": "tung1",
+   "contrib": "tong",
+   "from": "zjbenjamin.json"
+  },
+  {
+   "lang": "yue",
+   "text": "遇",
+   "keep": "jyu6",
+   "contrib": "yu",
+   "from": "zjbenjamin.json"
+  },
+  {
+   "lang": "yue",
+   "text": "那",
+   "keep": "naa5",
+   "contrib": "na",
+   "from": "zjbenjamin.json"
+  },
+  {
+   "lang": "yue",
+   "text": "重",
+   "keep": "cung5",
+   "contrib": "cung",
+   "from": "zjbenjamin.json"
+  },
+  {
+   "lang": "yue",
+   "text": "银",
+   "keep": "ngan4",
+   "contrib": "an",
+   "from": "zjbenjamin.json"
+  },
+  {
+   "lang": "yue",
+   "text": "闪",
+   "keep": "sim2",
+   "contrib": "sin",
+   "from": "zjbenjamin.json"
+  },
+  {
+   "lang": "yue",
+   "text": "间",
+   "keep": "gaan1",
+   "contrib": "gan",
+   "from": "zjbenjamin.json"
+  },
+  {
+   "lang": "yue",
+   "text": "陌",
+   "keep": "mak6",
+   "contrib": "ma",
+   "from": "zjbenjamin.json"
+  },
+  {
+   "lang": "yue",
+   "text": "隔",
+   "keep": "gaak3",
+   "contrib": "ga",
+   "from": "zjbenjamin.json"
+  },
+  {
+   "lang": "yue",
+   "text": "雨",
+   "keep": "jyu5",
+   "contrib": "yu",
+   "from": "zjbenjamin.json"
+  },
+  {
+   "lang": "yue",
+   "text": "雪",
+   "keep": "syut3",
+   "contrib": "su",
+   "from": "zjbenjamin.json"
+  },
+  {
+   "lang": "yue",
+   "text": "青",
+   "keep": "cing1",
+   "contrib": "cing",
+   "from": "zjbenjamin.json"
+  },
+  {
+   "lang": "yue",
+   "text": "静",
+   "keep": "zing6",
+   "contrib": "zing",
+   "from": "zjbenjamin.json"
+  },
+  {
+   "lang": "yue",
+   "text": "面",
+   "keep": "min6",
+   "contrib": "min",
+   "from": "zjbenjamin.json"
+  },
+  {
+   "lang": "yue",
+   "text": "预",
+   "keep": "jyu6",
+   "contrib": "yu",
+   "from": "zjbenjamin.json"
+  },
+  {
+   "lang": "yue",
+   "text": "颗",
+   "keep": "fo2",
+   "contrib": "fo",
+   "from": "zjbenjamin.json"
+  },
+  {
+   "lang": "yue",
+   "text": "风",
+   "keep": "fung1",
+   "contrib": "fong",
+   "from": "zjbenjamin.json"
+  },
+  {
+   "lang": "yue",
+   "text": "骤",
+   "keep": "zaau6",
+   "contrib": "zou",
+   "from": "zjbenjamin.json"
+  }
+ ]
+}

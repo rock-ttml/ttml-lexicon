@@ -3,11 +3,11 @@
  "tool": "https://rock-ttml.github.io/ttml-editor/",
  "stats": {
   "word_langs": 86,
-  "word_entries": 126945,
-  "word_entries_dedup": 126413,
+  "word_entries": 127018,
+  "word_entries_dedup": 126486,
   "char_langs": 86,
-  "char_entries": 80029,
-  "char_entries_dedup": 60149,
+  "char_entries": 80030,
+  "char_entries_dedup": 60150,
   "wuu_display": {
    "word": 3077,
    "word_multi": 87,
@@ -16,13 +16,13 @@
    "char": 9668,
    "char_raw_sum": 29548
   },
-  "gloss_entries": 117404,
+  "gloss_entries": 117448,
   "expression_entries": 1544,
   "contrib_files": 1,
   "expected_langs": 46,
   "covered_langs": 46,
   "missing_langs": [],
-  "word_char_conflicts": 829
+  "word_char_conflicts": 874
  },
  "word_tables": [
   {
@@ -684,10 +684,10 @@
   {
    "lang": "yue",
    "name": "粤语",
-   "count": 11998,
+   "count": 12071,
    "file": "data/yue.json",
-   "sha256": "11e50946d3c3a168",
-   "bytes": 2026828
+   "sha256": "41227ee18cd14c82",
+   "bytes": 2036843
   },
   {
    "lang": "yuebai",
@@ -702,8 +702,8 @@
    "name": "普通话",
    "count": 3000,
    "file": "data/zh.json",
-   "sha256": "1d934c2b59c2ad91",
-   "bytes": 495157
+   "sha256": "6c5893309c291a54",
+   "bytes": 495221
   },
   {
    "lang": "zu",
@@ -1374,10 +1374,10 @@
   {
    "lang": "yue",
    "name": "粤语",
-   "count": 8665,
+   "count": 8666,
    "file": "data/char/yue.json",
-   "sha256": "32da1125e05d04ac",
-   "bytes": 497007
+   "sha256": "e85f356c9ffa490a",
+   "bytes": 497063
   },
   {
    "lang": "yuebai",
