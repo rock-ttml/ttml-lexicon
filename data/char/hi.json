@@ -1,0 +1,278 @@
+{
+ "lang": "hi",
+ "name": "印地语",
+ "count": 45,
+ "source": "词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）",
+ "entries": [
+  {
+   "text": "आ",
+   "roman": [
+    "a"
+   ]
+  },
+  {
+   "text": "ए",
+   "roman": [
+    "e"
+   ]
+  },
+  {
+   "text": "ऐ",
+   "roman": [
+    "ai"
+   ]
+  },
+  {
+   "text": "ओ",
+   "roman": [
+    "o"
+   ]
+  },
+  {
+   "text": "न",
+   "roman": [
+    "na"
+   ]
+  },
+  {
+   "text": "ॐ",
+   "roman": [
+    "om"
+   ]
+  },
+  {
+   "text": "व",
+   "roman": [
+    "va"
+   ]
+  },
+  {
+   "text": "अ",
+   "roman": [
+    "a"
+   ]
+  },
+  {
+   "text": "इ",
+   "roman": [
+    "i"
+   ]
+  },
+  {
+   "text": "ई",
+   "roman": [
+    "ee"
+   ]
+  },
+  {
+   "text": "उ",
+   "roman": [
+    "u"
+   ]
+  },
+  {
+   "text": "ऊ",
+   "roman": [
+    "oo"
+   ]
+  },
+  {
+   "text": "ऋ",
+   "roman": [
+    "ri"
+   ]
+  },
+  {
+   "text": "औ",
+   "roman": [
+    "au"
+   ]
+  },
+  {
+   "text": "क",
+   "roman": [
+    "ka"
+   ]
+  },
+  {
+   "text": "ख",
+   "roman": [
+    "kha"
+   ]
+  },
+  {
+   "text": "ग",
+   "roman": [
+    "ga"
+   ]
+  },
+  {
+   "text": "घ",
+   "roman": [
+    "gha"
+   ]
+  },
+  {
+   "text": "ङ",
+   "roman": [
+    "nga"
+   ]
+  },
+  {
+   "text": "च",
+   "roman": [
+    "cha"
+   ]
+  },
+  {
+   "text": "छ",
+   "roman": [
+    "chha"
+   ]
+  },
+  {
+   "text": "ज",
+   "roman": [
+    "ja"
+   ]
+  },
+  {
+   "text": "झ",
+   "roman": [
+    "jha"
+   ]
+  },
+  {
+   "text": "ञ",
+   "roman": [
+    "nya"
+   ]
+  },
+  {
+   "text": "ट",
+   "roman": [
+    "ta"
+   ]
+  },
+  {
+   "text": "ठ",
+   "roman": [
+    "tha"
+   ]
+  },
+  {
+   "text": "ड",
+   "roman": [
+    "da"
+   ]
+  },
+  {
+   "text": "ढ",
+   "roman": [
+    "dha"
+   ]
+  },
+  {
+   "text": "ण",
+   "roman": [
+    "na"
+   ]
+  },
+  {
+   "text": "त",
+   "roman": [
+    "ta"
+   ]
+  },
+  {
+   "text": "थ",
+   "roman": [
+    "tha"
+   ]
+  },
+  {
+   "text": "द",
+   "roman": [
+    "da"
+   ]
+  },
+  {
+   "text": "ध",
+   "roman": [
+    "dha"
+   ]
+  },
+  {
+   "text": "प",
+   "roman": [
+    "pa"
+   ]
+  },
+  {
+   "text": "फ",
+   "roman": [
+    "pha"
+   ]
+  },
+  {
+   "text": "ब",
+   "roman": [
+    "ba"
+   ]
+  },
+  {
+   "text": "भ",
+   "roman": [
+    "bha"
+   ]
+  },
+  {
+   "text": "म",
+   "roman": [
+    "ma"
+   ]
+  },
+  {
+   "text": "य",
+   "roman": [
+    "ya"
+   ]
+  },
+  {
+   "text": "र",
+   "roman": [
+    "ra"
+   ]
+  },
+  {
+   "text": "ल",
+   "roman": [
+    "la"
+   ]
+  },
+  {
+   "text": "श",
+   "roman": [
+    "sha"
+   ]
+  },
+  {
+   "text": "ष",
+   "roman": [
+    "sha"
+   ]
+  },
+  {
+   "text": "स",
+   "roman": [
+    "sa"
+   ]
+  },
+  {
+   "text": "ह",
+   "roman": [
+    "ha"
+   ]
+  }
+ ]
+}

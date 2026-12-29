@@ -1,7 +1,7 @@
 {
  "lang": "dongbei",
  "name": "东北话",
- "count": 4900,
+ "count": 4922,
  "source": "汉字音典 MCPDict（MIT）；吴语另含小学堂吴语资料库 PDM 补字",
  "entries": [
   {
@@ -29402,6 +29402,138 @@
    "text": "龟",
    "roman": [
     "guei"
+   ]
+  },
+  {
+   "text": "來",
+   "roman": [
+    "lai"
+   ]
+  },
+  {
+   "text": "夢",
+   "roman": [
+    "meng"
+   ]
+  },
+  {
+   "text": "愛",
+   "roman": [
+    "ai"
+   ]
+  },
+  {
+   "text": "沒",
+   "roman": [
+    "mei"
+   ]
+  },
+  {
+   "text": "紅",
+   "roman": [
+    "hong"
+   ]
+  },
+  {
+   "text": "聲",
+   "roman": [
+    "sheng"
+   ]
+  },
+  {
+   "text": "聽",
+   "roman": [
+    "ting"
+   ]
+  },
+  {
+   "text": "舊",
+   "roman": [
+    "jiu"
+   ]
+  },
+  {
+   "text": "記",
+   "roman": [
+    "ji"
+   ]
+  },
+  {
+   "text": "話",
+   "roman": [
+    "hua"
+   ]
+  },
+  {
+   "text": "講",
+   "roman": [
+    "jiang"
+   ]
+  },
+  {
+   "text": "買",
+   "roman": [
+    "mai"
+   ]
+  },
+  {
+   "text": "遠",
+   "roman": [
+    "yuan"
+   ]
+  },
+  {
+   "text": "銀",
+   "roman": [
+    "yin"
+   ]
+  },
+  {
+   "text": "錢",
+   "roman": [
+    "qian"
+   ]
+  },
+  {
+   "text": "長",
+   "roman": [
+    "chang"
+   ]
+  },
+  {
+   "text": "開",
+   "roman": [
+    "kai"
+   ]
+  },
+  {
+   "text": "關",
+   "roman": [
+    "guan"
+   ]
+  },
+  {
+   "text": "頭",
+   "roman": [
+    "tou"
+   ]
+  },
+  {
+   "text": "風",
+   "roman": [
+    "feng"
+   ]
+  },
+  {
+   "text": "飛",
+   "roman": [
+    "fei"
+   ]
+  },
+  {
+   "text": "飯",
+   "roman": [
+    "fan"
    ]
   }
  ]

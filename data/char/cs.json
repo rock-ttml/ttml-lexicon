@@ -1,0 +1,200 @@
+{
+ "lang": "cs",
+ "name": "捷克语",
+ "count": 32,
+ "source": "词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）",
+ "entries": [
+  {
+   "text": "o",
+   "roman": [
+    "o"
+   ]
+  },
+  {
+   "text": "k",
+   "roman": [
+    "k"
+   ]
+  },
+  {
+   "text": "s",
+   "roman": [
+    "s"
+   ]
+  },
+  {
+   "text": "u",
+   "roman": [
+    "u"
+   ]
+  },
+  {
+   "text": "v",
+   "roman": [
+    "v"
+   ]
+  },
+  {
+   "text": "z",
+   "roman": [
+    "z"
+   ]
+  },
+  {
+   "text": "a",
+   "roman": [
+    "a"
+   ]
+  },
+  {
+   "text": "B",
+   "roman": [
+    "b"
+   ]
+  },
+  {
+   "text": "C",
+   "roman": [
+    "c"
+   ]
+  },
+  {
+   "text": "D",
+   "roman": [
+    "d"
+   ]
+  },
+  {
+   "text": "E",
+   "roman": [
+    "e"
+   ]
+  },
+  {
+   "text": "F",
+   "roman": [
+    "f"
+   ]
+  },
+  {
+   "text": "G",
+   "roman": [
+    "g"
+   ]
+  },
+  {
+   "text": "H",
+   "roman": [
+    "h"
+   ]
+  },
+  {
+   "text": "I",
+   "roman": [
+    "i"
+   ]
+  },
+  {
+   "text": "L",
+   "roman": [
+    "l"
+   ]
+  },
+  {
+   "text": "M",
+   "roman": [
+    "m"
+   ]
+  },
+  {
+   "text": "N",
+   "roman": [
+    "n"
+   ]
+  },
+  {
+   "text": "P",
+   "roman": [
+    "p"
+   ]
+  },
+  {
+   "text": "R",
+   "roman": [
+    "r"
+   ]
+  },
+  {
+   "text": "T",
+   "roman": [
+    "t"
+   ]
+  },
+  {
+   "text": "W",
+   "roman": [
+    "w"
+   ]
+  },
+  {
+   "text": "Y",
+   "roman": [
+    "y"
+   ]
+  },
+  {
+   "text": "j",
+   "roman": [
+    "j"
+   ]
+  },
+  {
+   "text": "q",
+   "roman": [
+    "q"
+   ]
+  },
+  {
+   "text": "x",
+   "roman": [
+    "x"
+   ]
+  },
+  {
+   "text": "á",
+   "roman": [
+    "a"
+   ]
+  },
+  {
+   "text": "é",
+   "roman": [
+    "e"
+   ]
+  },
+  {
+   "text": "í",
+   "roman": [
+    "i"
+   ]
+  },
+  {
+   "text": "ó",
+   "roman": [
+    "o"
+   ]
+  },
+  {
+   "text": "ú",
+   "roman": [
+    "u"
+   ]
+  },
+  {
+   "text": "ý",
+   "roman": [
+    "y"
+   ]
+  }
+ ]
+}

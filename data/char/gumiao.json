@@ -1,0 +1,716 @@
+{
+ "lang": "gumiao",
+ "name": "古苗语",
+ "count": 118,
+ "source": "词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）",
+ "entries": [
+  {
+   "text": "人",
+   "roman": [
+    "neeg"
+   ]
+  },
+  {
+   "text": "他",
+   "roman": [
+    "nws"
+   ]
+  },
+  {
+   "text": "你",
+   "roman": [
+    "koj"
+   ]
+  },
+  {
+   "text": "來",
+   "roman": [
+    "tuaj"
+   ]
+  },
+  {
+   "text": "光",
+   "roman": [
+    "kaj"
+   ]
+  },
+  {
+   "text": "入",
+   "roman": [
+    "nkag"
+   ]
+  },
+  {
+   "text": "关",
+   "roman": [
+    "kaw"
+   ]
+  },
+  {
+   "text": "出",
+   "roman": [
+    "tawm"
+   ]
+  },
+  {
+   "text": "刀",
+   "roman": [
+    "riam"
+   ]
+  },
+  {
+   "text": "去",
+   "roman": [
+    "mus"
+   ]
+  },
+  {
+   "text": "听",
+   "roman": [
+    "mloog"
+   ]
+  },
+  {
+   "text": "吻",
+   "roman": [
+    "hnia"
+   ]
+  },
+  {
+   "text": "命",
+   "roman": [
+    "txoj sia"
+   ]
+  },
+  {
+   "text": "哭",
+   "roman": [
+    "quaj"
+   ]
+  },
+  {
+   "text": "地",
+   "roman": [
+    "av"
+   ]
+  },
+  {
+   "text": "坐",
+   "roman": [
+    "zaum"
+   ]
+  },
+  {
+   "text": "夜",
+   "roman": [
+    "hmo"
+   ]
+  },
+  {
+   "text": "夢",
+   "roman": [
+    "npau suav"
+   ]
+  },
+  {
+   "text": "大",
+   "roman": [
+    "loj"
+   ]
+  },
+  {
+   "text": "天",
+   "roman": [
+    "ntuj"
+   ]
+  },
+  {
+   "text": "好",
+   "roman": [
+    "zoo"
+   ]
+  },
+  {
+   "text": "家",
+   "roman": [
+    "tsev"
+   ]
+  },
+  {
+   "text": "小",
+   "roman": [
+    "me"
+   ]
+  },
+  {
+   "text": "山",
+   "roman": [
+    "roob"
+   ]
+  },
+  {
+   "text": "布",
+   "roman": [
+    "ntaub"
+   ]
+  },
+  {
+   "text": "帽",
+   "roman": [
+    "mom"
+   ]
+  },
+  {
+   "text": "年",
+   "roman": [
+    "xyoo"
+   ]
+  },
+  {
+   "text": "开",
+   "roman": [
+    "qhib"
+   ]
+  },
+  {
+   "text": "弓",
+   "roman": [
+    "hneev"
+   ]
+  },
+  {
+   "text": "心",
+   "roman": [
+    "siab"
+   ]
+  },
+  {
+   "text": "情",
+   "roman": [
+    "kev hlub"
+   ]
+  },
+  {
+   "text": "想",
+   "roman": [
+    "nco"
+   ]
+  },
+  {
+   "text": "愛",
+   "roman": [
+    "hlub"
+   ]
+  },
+  {
+   "text": "我",
+   "roman": [
+    "kuv"
+   ]
+  },
+  {
+   "text": "手",
+   "roman": [
+    "tes"
+   ]
+  },
+  {
+   "text": "新",
+   "roman": [
+    "tshiab"
+   ]
+  },
+  {
+   "text": "日",
+   "roman": [
+    "hnub"
+   ]
+  },
+  {
+   "text": "早",
+   "roman": [
+    "ncaim"
+   ]
+  },
+  {
+   "text": "星",
+   "roman": [
+    "hnub qub"
+   ]
+  },
+  {
+   "text": "書",
+   "roman": [
+    "ntawv"
+   ]
+  },
+  {
+   "text": "月",
+   "roman": [
+    "hli"
+   ]
+  },
+  {
+   "text": "村",
+   "roman": [
+    "zos"
+   ]
+  },
+  {
+   "text": "梦",
+   "roman": [
+    "npau suav"
+   ]
+  },
+  {
+   "text": "樹",
+   "roman": [
+    "ntoo"
+   ]
+  },
+  {
+   "text": "橋",
+   "roman": [
+    "choj"
+   ]
+  },
+  {
+   "text": "歌",
+   "roman": [
+    "nkauj"
+   ]
+  },
+  {
+   "text": "死",
+   "roman": [
+    "tuag"
+   ]
+  },
+  {
+   "text": "水",
+   "roman": [
+    "dej"
+   ]
+  },
+  {
+   "text": "河",
+   "roman": [
+    "dej"
+   ]
+  },
+  {
+   "text": "泪",
+   "roman": [
+    "kua muag"
+   ]
+  },
+  {
+   "text": "海",
+   "roman": [
+    "dej hiav txwv"
+   ]
+  },
+  {
+   "text": "淚",
+   "roman": [
+    "kua muag"
+   ]
+  },
+  {
+   "text": "火",
+   "roman": [
+    "hluav taws"
+   ]
+  },
+  {
+   "text": "熊",
+   "roman": [
+    "dais"
+   ]
+  },
+  {
+   "text": "燈",
+   "roman": [
+    "teeb"
+   ]
+  },
+  {
+   "text": "爱",
+   "roman": [
+    "hlub"
+   ]
+  },
+  {
+   "text": "狗",
+   "roman": [
+    "dev"
+   ]
+  },
+  {
+   "text": "甜",
+   "roman": [
+    "qab"
+   ]
+  },
+  {
+   "text": "生",
+   "roman": [
+    "muaj sia"
+   ]
+  },
+  {
+   "text": "白",
+   "roman": [
+    "dawb"
+   ]
+  },
+  {
+   "text": "看",
+   "roman": [
+    "saib"
+   ]
+  },
+  {
+   "text": "真",
+   "roman": [
+    "muaj tiag"
+   ]
+  },
+  {
+   "text": "眼",
+   "roman": [
+    "qhov muag"
+   ]
+  },
+  {
+   "text": "睡",
+   "roman": [
+    "pw tsaug zog"
+   ]
+  },
+  {
+   "text": "神",
+   "roman": [
+    "dab"
+   ]
+  },
+  {
+   "text": "稻",
+   "roman": [
+    "nplej"
+   ]
+  },
+  {
+   "text": "笑",
+   "roman": [
+    "luag ntxhi"
+   ]
+  },
+  {
+   "text": "米",
+   "roman": [
+    "mov"
+   ]
+  },
+  {
+   "text": "紅",
+   "roman": [
+    "liab"
+   ]
+  },
+  {
+   "text": "綠",
+   "roman": [
+    "ntsuab"
+   ]
+  },
+  {
+   "text": "红",
+   "roman": [
+    "liab"
+   ]
+  },
+  {
+   "text": "美",
+   "roman": [
+    "zoo nkauj"
+   ]
+  },
+  {
+   "text": "老",
+   "roman": [
+    "laus"
+   ]
+  },
+  {
+   "text": "聽",
+   "roman": [
+    "mloog"
+   ]
+  },
+  {
+   "text": "花",
+   "roman": [
+    "paj"
+   ]
+  },
+  {
+   "text": "苗",
+   "roman": [
+    "hmong"
+   ]
+  },
+  {
+   "text": "苦",
+   "roman": [
+    "iab"
+   ]
+  },
+  {
+   "text": "茶",
+   "roman": [
+    "tshuaj yej"
+   ]
+  },
+  {
+   "text": "葉",
+   "roman": [
+    "nplooj"
+   ]
+  },
+  {
+   "text": "藍",
+   "roman": [
+    "xiav"
+   ]
+  },
+  {
+   "text": "虎",
+   "roman": [
+    "tsov"
+   ]
+  },
+  {
+   "text": "蛇",
+   "roman": [
+    "nab"
+   ]
+  },
+  {
+   "text": "蛙",
+   "roman": [
+    "qav"
+   ]
+  },
+  {
+   "text": "蜂",
+   "roman": [
+    "muv"
+   ]
+  },
+  {
+   "text": "行",
+   "roman": [
+    "taug kev"
+   ]
+  },
+  {
+   "text": "衣",
+   "roman": [
+    "khaub ncaws"
+   ]
+  },
+  {
+   "text": "話",
+   "roman": [
+    "lus"
+   ]
+  },
+  {
+   "text": "话",
+   "roman": [
+    "lus"
+   ]
+  },
+  {
+   "text": "貓",
+   "roman": [
+    "miv"
+   ]
+  },
+  {
+   "text": "走",
+   "roman": [
+    "mus"
+   ]
+  },
+  {
+   "text": "路",
+   "roman": [
+    "kev"
+   ]
+  },
+  {
+   "text": "近",
+   "roman": [
+    "ze"
+   ]
+  },
+  {
+   "text": "远",
+   "roman": [
+    "deb"
+   ]
+  },
+  {
+   "text": "遠",
+   "roman": [
+    "deb"
+   ]
+  },
+  {
+   "text": "酒",
+   "roman": [
+    "cawv"
+   ]
+  },
+  {
+   "text": "醒",
+   "roman": [
+    "tsav"
+   ]
+  },
+  {
+   "text": "金",
+   "roman": [
+    "kub"
+   ]
+  },
+  {
+   "text": "銀",
+   "roman": [
+    "nyiaj"
+   ]
+  },
+  {
+   "text": "银",
+   "roman": [
+    "nyiaj"
+   ]
+  },
+  {
+   "text": "開",
+   "roman": [
+    "qhib"
+   ]
+  },
+  {
+   "text": "關",
+   "roman": [
+    "kaw"
+   ]
+  },
+  {
+   "text": "雨",
+   "roman": [
+    "nag"
+   ]
+  },
+  {
+   "text": "雪",
+   "roman": [
+    "daus"
+   ]
+  },
+  {
+   "text": "雲",
+   "roman": [
+    "huab"
+   ]
+  },
+  {
+   "text": "鞋",
+   "roman": [
+    "khau"
+   ]
+  },
+  {
+   "text": "風",
+   "roman": [
+    "cua"
+   ]
+  },
+  {
+   "text": "风",
+   "roman": [
+    "cua"
+   ]
+  },
+  {
+   "text": "飛",
+   "roman": [
+    "ya"
+   ]
+  },
+  {
+   "text": "飞",
+   "roman": [
+    "ya"
+   ]
+  },
+  {
+   "text": "馬",
+   "roman": [
+    "nees"
+   ]
+  },
+  {
+   "text": "魂",
+   "roman": [
+    "plig"
+   ]
+  },
+  {
+   "text": "魚",
+   "roman": [
+    "ntses"
+   ]
+  },
+  {
+   "text": "鳥",
+   "roman": [
+    "noog"
+   ]
+  },
+  {
+   "text": "鹽",
+   "roman": [
+    "ntsev"
+   ]
+  },
+  {
+   "text": "黃",
+   "roman": [
+    "daj"
+   ]
+  },
+  {
+   "text": "黑",
+   "roman": [
+    "dub"
+   ]
+  },
+  {
+   "text": "鼓",
+   "roman": [
+    "nruas"
+   ]
+  },
+  {
+   "text": "龍",
+   "roman": [
+    "zaj"
+   ]
+  }
+ ]
+}

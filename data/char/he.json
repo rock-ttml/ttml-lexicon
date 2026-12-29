@@ -1,0 +1,170 @@
+{
+ "lang": "he",
+ "name": "希伯来语",
+ "count": 27,
+ "source": "词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）",
+ "entries": [
+  {
+   "text": "ח",
+   "roman": [
+    "kha"
+   ]
+  },
+  {
+   "text": "ל",
+   "roman": [
+    "lamedh"
+   ]
+  },
+  {
+   "text": "ש",
+   "roman": [
+    "sha"
+   ]
+  },
+  {
+   "text": "א",
+   "roman": [
+    "a"
+   ]
+  },
+  {
+   "text": "ב",
+   "roman": [
+    "b"
+   ]
+  },
+  {
+   "text": "ג",
+   "roman": [
+    "g"
+   ]
+  },
+  {
+   "text": "ד",
+   "roman": [
+    "d"
+   ]
+  },
+  {
+   "text": "ה",
+   "roman": [
+    "h"
+   ]
+  },
+  {
+   "text": "ו",
+   "roman": [
+    "v"
+   ]
+  },
+  {
+   "text": "ז",
+   "roman": [
+    "z"
+   ]
+  },
+  {
+   "text": "ט",
+   "roman": [
+    "t"
+   ]
+  },
+  {
+   "text": "י",
+   "roman": [
+    "y"
+   ]
+  },
+  {
+   "text": "ך",
+   "roman": [
+    "kh"
+   ]
+  },
+  {
+   "text": "כ",
+   "roman": [
+    "k"
+   ]
+  },
+  {
+   "text": "ם",
+   "roman": [
+    "m"
+   ]
+  },
+  {
+   "text": "מ",
+   "roman": [
+    "m"
+   ]
+  },
+  {
+   "text": "ן",
+   "roman": [
+    "n"
+   ]
+  },
+  {
+   "text": "נ",
+   "roman": [
+    "n"
+   ]
+  },
+  {
+   "text": "ס",
+   "roman": [
+    "s"
+   ]
+  },
+  {
+   "text": "ע",
+   "roman": [
+    "'"
+   ]
+  },
+  {
+   "text": "ף",
+   "roman": [
+    "f"
+   ]
+  },
+  {
+   "text": "פ",
+   "roman": [
+    "p"
+   ]
+  },
+  {
+   "text": "ץ",
+   "roman": [
+    "ts"
+   ]
+  },
+  {
+   "text": "צ",
+   "roman": [
+    "ts"
+   ]
+  },
+  {
+   "text": "ק",
+   "roman": [
+    "q"
+   ]
+  },
+  {
+   "text": "ר",
+   "roman": [
+    "r"
+   ]
+  },
+  {
+   "text": "ת",
+   "roman": [
+    "t"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,212 @@
+{
+ "lang": "bal",
+ "name": "俾路支语",
+ "count": 34,
+ "source": "词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）",
+ "entries": [
+  {
+   "text": "ء",
+   "roman": [
+    "u"
+   ]
+  },
+  {
+   "text": "ے",
+   "roman": [
+    "ye"
+   ]
+  },
+  {
+   "text": "آ",
+   "roman": [
+    "a"
+   ]
+  },
+  {
+   "text": "ا",
+   "roman": [
+    "a"
+   ]
+  },
+  {
+   "text": "ب",
+   "roman": [
+    "b"
+   ]
+  },
+  {
+   "text": "ت",
+   "roman": [
+    "t"
+   ]
+  },
+  {
+   "text": "ث",
+   "roman": [
+    "th"
+   ]
+  },
+  {
+   "text": "ج",
+   "roman": [
+    "j"
+   ]
+  },
+  {
+   "text": "ح",
+   "roman": [
+    "h"
+   ]
+  },
+  {
+   "text": "خ",
+   "roman": [
+    "kh"
+   ]
+  },
+  {
+   "text": "د",
+   "roman": [
+    "d"
+   ]
+  },
+  {
+   "text": "ر",
+   "roman": [
+    "r"
+   ]
+  },
+  {
+   "text": "ز",
+   "roman": [
+    "z"
+   ]
+  },
+  {
+   "text": "س",
+   "roman": [
+    "s"
+   ]
+  },
+  {
+   "text": "ش",
+   "roman": [
+    "sh"
+   ]
+  },
+  {
+   "text": "ص",
+   "roman": [
+    "s"
+   ]
+  },
+  {
+   "text": "ط",
+   "roman": [
+    "t"
+   ]
+  },
+  {
+   "text": "ع",
+   "roman": [
+    "'"
+   ]
+  },
+  {
+   "text": "ف",
+   "roman": [
+    "f"
+   ]
+  },
+  {
+   "text": "ق",
+   "roman": [
+    "q"
+   ]
+  },
+  {
+   "text": "ل",
+   "roman": [
+    "l"
+   ]
+  },
+  {
+   "text": "م",
+   "roman": [
+    "m"
+   ]
+  },
+  {
+   "text": "ن",
+   "roman": [
+    "n"
+   ]
+  },
+  {
+   "text": "و",
+   "roman": [
+    "w"
+   ]
+  },
+  {
+   "text": "پ",
+   "roman": [
+    "p"
+   ]
+  },
+  {
+   "text": "چ",
+   "roman": [
+    "ch"
+   ]
+  },
+  {
+   "text": "ڈ",
+   "roman": [
+    "d"
+   ]
+  },
+  {
+   "text": "ڑ",
+   "roman": [
+    "r"
+   ]
+  },
+  {
+   "text": "ژ",
+   "roman": [
+    "zh"
+   ]
+  },
+  {
+   "text": "ک",
+   "roman": [
+    "k"
+   ]
+  },
+  {
+   "text": "گ",
+   "roman": [
+    "g"
+   ]
+  },
+  {
+   "text": "ں",
+   "roman": [
+    "n"
+   ]
+  },
+  {
+   "text": "ھ",
+   "roman": [
+    "h"
+   ]
+  },
+  {
+   "text": "ی",
+   "roman": [
+    "y"
+   ]
+  }
+ ]
+}

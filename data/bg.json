@@ -1,0 +1,7507 @@
+{
+ "lang": "bg",
+ "name": "保加利亚语",
+ "count": 1500,
+ "entries": [
+  {
+   "text": "палец",
+   "roman": "palec",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "кот",
+   "roman": "kot",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "о",
+   "roman": "o",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "а",
+   "roman": "a",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "в",
+   "roman": "v",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "е",
+   "roman": "e",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "и",
+   "roman": "i",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "у",
+   "roman": "u",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "брашно",
+   "roman": "brasno",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "скот",
+   "roman": "skot",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "произношение",
+   "roman": "proiznosenie",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "водка",
+   "roman": "vodka",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "адсорбент",
+   "roman": "adsorbent",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "царица",
+   "roman": "carica",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "вата",
+   "roman": "vata",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "лисица",
+   "roman": "lisica",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "по",
+   "roman": "po",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "харч",
+   "roman": "harc",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "где",
+   "roman": "gde",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "я",
+   "roman": "ja",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "чесън",
+   "roman": "cesan",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "лук",
+   "roman": "luk",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "любовник",
+   "roman": "ljubovnik",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "почти",
+   "roman": "pocti",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "как",
+   "roman": "kak",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "птица",
+   "roman": "ptica",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "погром",
+   "roman": "pogrom",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "дом",
+   "roman": "dom",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "работа",
+   "roman": "rabota",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "камера",
+   "roman": "kamera",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "липа",
+   "roman": "lipa",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "да",
+   "roman": "da",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "нет",
+   "roman": "net",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "сера",
+   "roman": "sera",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "вторник",
+   "roman": "vtornik",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "мой",
+   "roman": "moj",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "поглеждам",
+   "roman": "poglezdam",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "око",
+   "roman": "oko",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "чай",
+   "roman": "caj",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "час",
+   "roman": "cas",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "слава",
+   "roman": "slava",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "лето",
+   "roman": "leto",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "комар",
+   "roman": "komar",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "дома",
+   "roman": "doma",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "лис",
+   "roman": "lis",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "лиса",
+   "roman": "lisa",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "цена",
+   "roman": "cena",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "сова",
+   "roman": "sova",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "копейка",
+   "roman": "kopejka",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "господин",
+   "roman": "gospodin",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "лес",
+   "roman": "les",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "алфавит",
+   "roman": "alfavit",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "безформен",
+   "roman": "bezformen",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "стена",
+   "roman": "stena",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "лесник",
+   "roman": "lesnik",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "прилив",
+   "roman": "priliv",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "там",
+   "roman": "tam",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "из",
+   "roman": "iz",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "анархия",
+   "roman": "anarhija",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "чичо",
+   "roman": "cico",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "вуйчо",
+   "roman": "vujco",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "баба",
+   "roman": "baba",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "март",
+   "roman": "mart",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "май",
+   "roman": "maj",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "август",
+   "roman": "avgust",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "калий",
+   "roman": "kalij",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "среда",
+   "roman": "sreda",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "минута",
+   "roman": "minuta",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "крава",
+   "roman": "krava",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "тундра",
+   "roman": "tundra",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "носорог",
+   "roman": "nosorog",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "аорист",
+   "roman": "aorist",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "игра",
+   "roman": "igra",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ропот",
+   "roman": "ropot",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "очи",
+   "roman": "oci",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "книга",
+   "roman": "kniga",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "сравнение",
+   "roman": "sravnenie",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "мир",
+   "roman": "mir",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "твой",
+   "roman": "tvoj",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ваш",
+   "roman": "vas",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "наш",
+   "roman": "nas",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "свой",
+   "roman": "svoj",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "козел",
+   "roman": "kozel",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "лет",
+   "roman": "let",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "два",
+   "roman": "dva",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "три",
+   "roman": "tri",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "две",
+   "roman": "dve",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "пес",
+   "roman": "pes",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "чад",
+   "roman": "cad",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "керамика",
+   "roman": "keramika",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "знак",
+   "roman": "znak",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "тимпан",
+   "roman": "timpan",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "цар",
+   "roman": "car",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "окно",
+   "roman": "okno",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "не",
+   "roman": "ne",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "кола",
+   "roman": "kola",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "лешник",
+   "roman": "lesnik",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "хомосексуален",
+   "roman": "homoseksualen",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "хомосексуалист",
+   "roman": "homoseksualist",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "гей",
+   "roman": "gej",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "вода",
+   "roman": "voda",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "облак",
+   "roman": "oblak",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "речник",
+   "roman": "recnik",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "зрак",
+   "roman": "zrak",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "кит",
+   "roman": "kit",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "април",
+   "roman": "april",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "рода",
+   "roman": "roda",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "руски",
+   "roman": "ruski",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "брат",
+   "roman": "brat",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "но",
+   "roman": "no",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "бутан",
+   "roman": "butan",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "мегацунами",
+   "roman": "megacunami",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "цунами",
+   "roman": "cunami",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "меня",
+   "roman": "menja",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "слово",
+   "roman": "slovo",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "река",
+   "roman": "reka",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "град",
+   "roman": "grad",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "пирамида",
+   "roman": "piramida",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "британка",
+   "roman": "britanka",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "уран",
+   "roman": "uran",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "луна",
+   "roman": "luna",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "планета",
+   "roman": "planeta",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "презиме",
+   "roman": "prezime",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "име",
+   "roman": "ime",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "астероид",
+   "roman": "asteroid",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "пояс",
+   "roman": "pojas",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "марс",
+   "roman": "mars",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "говор",
+   "roman": "govor",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "жирафа",
+   "roman": "zirafa",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "жаба",
+   "roman": "zaba",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "неделя",
+   "roman": "nedelja",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "азбука",
+   "roman": "azbuka",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "библия",
+   "roman": "biblija",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "биология",
+   "roman": "biologija",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "молитва",
+   "roman": "molitva",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "молба",
+   "roman": "molba",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "слон",
+   "roman": "slon",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "зебра",
+   "roman": "zebra",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "пица",
+   "roman": "pica",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "жираф",
+   "roman": "ziraf",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "квадрат",
+   "roman": "kvadrat",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "звезда",
+   "roman": "zvezda",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "длан",
+   "roman": "dlan",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "море",
+   "roman": "more",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "черен",
+   "roman": "ceren",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "черна",
+   "roman": "cerna",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "черно",
+   "roman": "cerno",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "морски",
+   "roman": "morski",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "еж",
+   "roman": "ez",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "храм",
+   "roman": "hram",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "пророк",
+   "roman": "prorok",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "меркурий",
+   "roman": "merkurij",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "степен",
+   "roman": "stepen",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "бог",
+   "roman": "bog",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "нога",
+   "roman": "noga",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "мозг",
+   "roman": "mozg",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "нула",
+   "roman": "nula",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "четири",
+   "roman": "cetiri",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "народ",
+   "roman": "narod",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "пет",
+   "roman": "pet",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "шест",
+   "roman": "sest",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "девет",
+   "roman": "devet",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "десет",
+   "roman": "deset",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "перо",
+   "roman": "pero",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "стол",
+   "roman": "stol",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "сто",
+   "roman": "sto",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "стотина",
+   "roman": "stotina",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "солдат",
+   "roman": "soldat",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "океан",
+   "roman": "okean",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "господа",
+   "roman": "gospoda",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "или",
+   "roman": "ili",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "туш",
+   "roman": "tus",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "стар",
+   "roman": "star",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "се",
+   "roman": "se",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "овца",
+   "roman": "ovca",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "школа",
+   "roman": "skola",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "факултет",
+   "roman": "fakultet",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "генерал",
+   "roman": "general",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "стрела",
+   "roman": "strela",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "академия",
+   "roman": "akademija",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "армия",
+   "roman": "armija",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "вагон",
+   "roman": "vagon",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "отец",
+   "roman": "otec",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "университет",
+   "roman": "universitet",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "кирилица",
+   "roman": "kirilica",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "долина",
+   "roman": "dolina",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "писмо",
+   "roman": "pismo",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "латински",
+   "roman": "latinski",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "абажур",
+   "roman": "abazur",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "абитуриент",
+   "roman": "abiturient",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "абсурд",
+   "roman": "absurd",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "аванс",
+   "roman": "avans",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "авантюра",
+   "roman": "avantjura",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "авиатор",
+   "roman": "aviator",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "авиация",
+   "roman": "aviacija",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "автобиография",
+   "roman": "avtobiografija",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "автобус",
+   "roman": "avtobus",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "автономия",
+   "roman": "avtonomija",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "автор",
+   "roman": "avtor",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "авторитет",
+   "roman": "avtoritet",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "администратор",
+   "roman": "administrator",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "адрес",
+   "roman": "adres",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "активно",
+   "roman": "aktivno",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "анализ",
+   "roman": "analiz",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "аптека",
+   "roman": "apteka",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "пчела",
+   "roman": "pcela",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "базар",
+   "roman": "bazar",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "бал",
+   "roman": "bal",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "балет",
+   "roman": "balet",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "балкон",
+   "roman": "balkon",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "банка",
+   "roman": "banka",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "беда",
+   "roman": "beda",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "бедствие",
+   "roman": "bedstvie",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "безобразие",
+   "roman": "bezobrazie",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "безусловно",
+   "roman": "bezuslovno",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "биография",
+   "roman": "biografija",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "блузка",
+   "roman": "bluzka",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "босяк",
+   "roman": "bosjak",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "брак",
+   "roman": "brak",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "булка",
+   "roman": "bulka",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "буря",
+   "roman": "burja",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "век",
+   "roman": "vek",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "велосипед",
+   "roman": "velosiped",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "вена",
+   "roman": "vena",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "вечер",
+   "roman": "vecer",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "вино",
+   "roman": "vino",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "война",
+   "roman": "vojna",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "враг",
+   "roman": "vrag",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "яд",
+   "roman": "jad",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "щека",
+   "roman": "steka",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "дракон",
+   "roman": "drakon",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "призрак",
+   "roman": "prizrak",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "таван",
+   "roman": "tavan",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "балерина",
+   "roman": "balerina",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "акула",
+   "roman": "akula",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ананас",
+   "roman": "ananas",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ангел",
+   "roman": "angel",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "банан",
+   "roman": "banan",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "мандарина",
+   "roman": "mandarina",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "аеропорт",
+   "roman": "aeroport",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "род",
+   "roman": "rod",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "пол",
+   "roman": "pol",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "женски",
+   "roman": "zenski",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "дурак",
+   "roman": "durak",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "номер",
+   "roman": "nomer",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "вертолет",
+   "roman": "vertolet",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "бар",
+   "roman": "bar",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "изложба",
+   "roman": "izlozba",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "клон",
+   "roman": "klon",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "сам",
+   "roman": "sam",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "автостоп",
+   "roman": "avtostop",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "мост",
+   "roman": "most",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "на",
+   "roman": "na",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "до",
+   "roman": "do",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "от",
+   "roman": "ot",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "хинди",
+   "roman": "hindi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "катедрала",
+   "roman": "katedrala",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "катран",
+   "roman": "katran",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "сок",
+   "roman": "sok",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "малина",
+   "roman": "malina",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "друг",
+   "roman": "drug",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "градски",
+   "roman": "gradski",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "варош",
+   "roman": "varos",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "кокаин",
+   "roman": "kokain",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "мама",
+   "roman": "mama",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "матер",
+   "roman": "mater",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "клуб",
+   "roman": "klub",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "свастика",
+   "roman": "svastika",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "Британия",
+   "roman": "britanija",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "остров",
+   "roman": "ostrov",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "федерация",
+   "roman": "federacija",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "англичанин",
+   "roman": "anglicanin",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "англичанка",
+   "roman": "anglicanka",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "тротоар",
+   "roman": "trotoar",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "месо",
+   "roman": "meso",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "брег",
+   "roman": "breg",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "киви",
+   "roman": "kivi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "елей",
+   "roman": "elej",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "времена",
+   "roman": "vremena",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "врата",
+   "roman": "vrata",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "със",
+   "roman": "sas",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "във",
+   "roman": "vav",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "юг",
+   "roman": "jug",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "нов",
+   "roman": "nov",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "сека",
+   "roman": "seka",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "зъб",
+   "roman": "zab",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "вина",
+   "roman": "vina",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "градът",
+   "roman": "gradat",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "градове",
+   "roman": "gradove",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "говоря",
+   "roman": "govorja",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "говорите",
+   "roman": "govorite",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ухо",
+   "roman": "uho",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "залив",
+   "roman": "zaliv",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "добра",
+   "roman": "dobra",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "добър",
+   "roman": "dobar",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "зелен",
+   "roman": "zelen",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "синьо",
+   "roman": "sinjo",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "син",
+   "roman": "sin",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "бял",
+   "roman": "bjal",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "грех",
+   "roman": "greh",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "календар",
+   "roman": "kalendar",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "само",
+   "roman": "samo",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "зареждам",
+   "roman": "zarezdam",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "инвалид",
+   "roman": "invalid",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "без",
+   "roman": "bez",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "воспитание",
+   "roman": "vospitanie",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "веранда",
+   "roman": "veranda",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "зима",
+   "roman": "zima",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "хлеб",
+   "roman": "hleb",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "кислород",
+   "roman": "kislorod",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "култура",
+   "roman": "kultura",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "македонски",
+   "roman": "makedonski",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "дон",
+   "roman": "don",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "глагол",
+   "roman": "glagol",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "кестен",
+   "roman": "kesten",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "север",
+   "roman": "sever",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ястреб",
+   "roman": "jastreb",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "хром",
+   "roman": "hrom",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "запад",
+   "roman": "zapad",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "пиво",
+   "roman": "pivo",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "глаголица",
+   "roman": "glagolica",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "нос",
+   "roman": "nos",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "него",
+   "roman": "nego",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "нож",
+   "roman": "noz",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "нас",
+   "roman": "nas",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "цифра",
+   "roman": "cifra",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ему",
+   "roman": "emu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "говно",
+   "roman": "govno",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "скоро",
+   "roman": "skoro",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "материк",
+   "roman": "materik",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "страх",
+   "roman": "strah",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "царство",
+   "roman": "carstvo",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "делфин",
+   "roman": "delfin",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ватра",
+   "roman": "vatra",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "кожа",
+   "roman": "koza",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "бадем",
+   "roman": "badem",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ваза",
+   "roman": "vaza",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "заек",
+   "roman": "zaek",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "икона",
+   "roman": "ikona",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "мечка",
+   "roman": "mecka",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "къртица",
+   "roman": "kartica",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "злато",
+   "roman": "zlato",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "кон",
+   "roman": "kon",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "видра",
+   "roman": "vidra",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "магаре",
+   "roman": "magare",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "анекдот",
+   "roman": "anekdot",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "таралеж",
+   "roman": "taralez",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "котка",
+   "roman": "kotka",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "вълк",
+   "roman": "valk",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "камила",
+   "roman": "kamila",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "дете",
+   "roman": "dete",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "мамут",
+   "roman": "mamut",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "зид",
+   "roman": "zid",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "кост",
+   "roman": "kost",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "графология",
+   "roman": "grafologija",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "патка",
+   "roman": "patka",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "цвят",
+   "roman": "cvjat",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "автобиографично",
+   "roman": "avtobiograficno",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "живот",
+   "roman": "zivot",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "чаша",
+   "roman": "casa",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "огледало",
+   "roman": "ogledalo",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "улица",
+   "roman": "ulica",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "храна",
+   "roman": "hrana",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "могила",
+   "roman": "mogila",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "моряк",
+   "roman": "morjak",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "пшеница",
+   "roman": "psenica",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "родина",
+   "roman": "rodina",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "марама",
+   "roman": "marama",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "комета",
+   "roman": "kometa",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "телевизор",
+   "roman": "televizor",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "па",
+   "roman": "pa",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "после",
+   "roman": "posle",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "камен",
+   "roman": "kamen",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "библиотека",
+   "roman": "biblioteka",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "област",
+   "roman": "oblast",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "понеделник",
+   "roman": "ponedelnik",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "са",
+   "roman": "sa",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "сряда",
+   "roman": "srjada",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "четвъртък",
+   "roman": "cetvartak",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "петък",
+   "roman": "petak",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "събота",
+   "roman": "sabota",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "куб",
+   "roman": "kub",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "дух",
+   "roman": "duh",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "душа",
+   "roman": "dusa",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ДНК",
+   "roman": "dnk",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "пекар",
+   "roman": "pekar",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "зидар",
+   "roman": "zidar",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "отчаяние",
+   "roman": "otcajanie",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "общество",
+   "roman": "obstestvo",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "пчелояд",
+   "roman": "pcelojad",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "РНК",
+   "roman": "rnk",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "манастир",
+   "roman": "manastir",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ум",
+   "roman": "um",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "система",
+   "roman": "sistema",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "формула",
+   "roman": "formula",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "хуй",
+   "roman": "huj",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ваше",
+   "roman": "vase",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "брод",
+   "roman": "brod",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "искра",
+   "roman": "iskra",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "оба",
+   "roman": "oba",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "куче",
+   "roman": "kuce",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "мнение",
+   "roman": "mnenie",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "сребро",
+   "roman": "srebro",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "хералдика",
+   "roman": "heraldika",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "гений",
+   "roman": "genij",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "витез",
+   "roman": "vitez",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "тема",
+   "roman": "tema",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "дан",
+   "roman": "dan",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "дар",
+   "roman": "dar",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "вече",
+   "roman": "vece",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "доктор",
+   "roman": "doktor",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "лава",
+   "roman": "lava",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "меч",
+   "roman": "mec",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "пазар",
+   "roman": "pazar",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "кости",
+   "roman": "kosti",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "витрина",
+   "roman": "vitrina",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "пити",
+   "roman": "piti",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "маслина",
+   "roman": "maslina",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "самур",
+   "roman": "samur",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "каса",
+   "roman": "kasa",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "деепричастие",
+   "roman": "deepricastie",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "харем",
+   "roman": "harem",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ад",
+   "roman": "ad",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "насаждение",
+   "roman": "nasazdenie",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "куга",
+   "roman": "kuga",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "хармоника",
+   "roman": "harmonika",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "пингвин",
+   "roman": "pingvin",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "мачка",
+   "roman": "macka",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "мотика",
+   "roman": "motika",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "артист",
+   "roman": "artist",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "архитектура",
+   "roman": "arhitektura",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "аудитория",
+   "roman": "auditorija",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "багаж",
+   "roman": "bagaz",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "халва",
+   "roman": "halva",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "лиска",
+   "roman": "liska",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "лист",
+   "roman": "list",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "газела",
+   "roman": "gazela",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "бре",
+   "roman": "bre",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ядро",
+   "roman": "jadro",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "фарси",
+   "roman": "farsi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "страна",
+   "roman": "strana",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "буква",
+   "roman": "bukva",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "брюква",
+   "roman": "brjukva",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "зря",
+   "roman": "zrja",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "леденица",
+   "roman": "ledenica",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ураган",
+   "roman": "uragan",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "немка",
+   "roman": "nemka",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "пастух",
+   "roman": "pastuh",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "циркон",
+   "roman": "cirkon",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ред",
+   "roman": "red",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "постеля",
+   "roman": "postelja",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "клише",
+   "roman": "klise",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "сръбски",
+   "roman": "srabski",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "цукало",
+   "roman": "cukalo",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "звук",
+   "roman": "zvuk",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "глас",
+   "roman": "glas",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "риба",
+   "roman": "riba",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "образ",
+   "roman": "obraz",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "деветка",
+   "roman": "devetka",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "дева",
+   "roman": "deva",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "мечта",
+   "roman": "mecta",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "алигатор",
+   "roman": "aligator",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "секс",
+   "roman": "seks",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "пролив",
+   "roman": "proliv",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "измет",
+   "roman": "izmet",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "газета",
+   "roman": "gazeta",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "коридор",
+   "roman": "koridor",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "телефон",
+   "roman": "telefon",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "кухня",
+   "roman": "kuhnja",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "фигура",
+   "roman": "figura",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "бор",
+   "roman": "bor",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "вот",
+   "roman": "vot",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ала",
+   "roman": "ala",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "роман",
+   "roman": "roman",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "водород",
+   "roman": "vodorod",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "азот",
+   "roman": "azot",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "олово",
+   "roman": "olovo",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "литий",
+   "roman": "litij",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "платина",
+   "roman": "platina",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "клетва",
+   "roman": "kletva",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "орел",
+   "roman": "orel",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "испански",
+   "roman": "ispanski",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "аргон",
+   "roman": "argon",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "хлор",
+   "roman": "hlor",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "фосфор",
+   "roman": "fosfor",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "неон",
+   "roman": "neon",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "натрий",
+   "roman": "natrij",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "титан",
+   "roman": "titan",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "българин",
+   "roman": "balgarin",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "сладолед",
+   "roman": "sladoled",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "паун",
+   "roman": "paun",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "фазан",
+   "roman": "fazan",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "евро",
+   "roman": "evro",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "баклава",
+   "roman": "baklava",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "султан",
+   "roman": "sultan",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "султанат",
+   "roman": "sultanat",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "целофан",
+   "roman": "celofan",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "варварин",
+   "roman": "varvarin",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "варварски",
+   "roman": "varvarski",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "пара",
+   "roman": "para",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "екран",
+   "roman": "ekran",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "мрамор",
+   "roman": "mramor",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ръка",
+   "roman": "raka",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "хор",
+   "roman": "hor",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "коса",
+   "roman": "kosa",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "планина",
+   "roman": "planina",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "гора",
+   "roman": "gora",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "слап",
+   "roman": "slap",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "водопад",
+   "roman": "vodopad",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "сад",
+   "roman": "sad",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "марка",
+   "roman": "marka",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "долар",
+   "roman": "dolar",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ли",
+   "roman": "li",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "груб",
+   "roman": "grub",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "хула",
+   "roman": "hula",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "глупак",
+   "roman": "glupak",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "будала",
+   "roman": "budala",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "хаос",
+   "roman": "haos",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "алат",
+   "roman": "alat",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "халат",
+   "roman": "halat",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "буре",
+   "roman": "bure",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "креда",
+   "roman": "kreda",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "памук",
+   "roman": "pamuk",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "праг",
+   "roman": "prag",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "лед",
+   "roman": "led",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "фотография",
+   "roman": "fotografija",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "политика",
+   "roman": "politika",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "кур",
+   "roman": "kur",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "курва",
+   "roman": "kurva",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "падеж",
+   "roman": "padez",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "падежи",
+   "roman": "padezi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "турски",
+   "roman": "turski",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "грах",
+   "roman": "grah",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "мъж",
+   "roman": "maz",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "под",
+   "roman": "pod",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "спрат",
+   "roman": "sprat",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "гипс",
+   "roman": "gips",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "млеко",
+   "roman": "mleko",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "нова",
+   "roman": "nova",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "диплома",
+   "roman": "diploma",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "зар",
+   "roman": "zar",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "мрежа",
+   "roman": "mreza",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "младеж",
+   "roman": "mladez",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "хвала",
+   "roman": "hvala",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "човек",
+   "roman": "covek",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "набор",
+   "roman": "nabor",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "привет",
+   "roman": "privet",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "та",
+   "roman": "ta",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "изречение",
+   "roman": "izrecenie",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "бомба",
+   "roman": "bomba",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "сан",
+   "roman": "san",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ада",
+   "roman": "ada",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "бара",
+   "roman": "bara",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "спирт",
+   "roman": "spirt",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "урок",
+   "roman": "urok",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "лак",
+   "roman": "lak",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "рак",
+   "roman": "rak",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "поток",
+   "roman": "potok",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "сено",
+   "roman": "seno",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "мак",
+   "roman": "mak",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "медвед",
+   "roman": "medved",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "мед",
+   "roman": "med",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "метеор",
+   "roman": "meteor",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "миг",
+   "roman": "mig",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "сол",
+   "roman": "sol",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "комитет",
+   "roman": "komitet",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "кого",
+   "roman": "kogo",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "див",
+   "roman": "div",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "теория",
+   "roman": "teorija",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "футбол",
+   "roman": "futbol",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "студент",
+   "roman": "student",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "интерес",
+   "roman": "interes",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "градъ",
+   "roman": "grad",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "млѣко",
+   "roman": "mleko",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "журнал",
+   "roman": "zurnal",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "герой",
+   "roman": "geroj",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "история",
+   "roman": "istorija",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "учение",
+   "roman": "ucenie",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "училище",
+   "roman": "uciliste",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "кака",
+   "roman": "kaka",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "стих",
+   "roman": "stih",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "секунда",
+   "roman": "sekunda",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "право",
+   "roman": "pravo",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "седмица",
+   "roman": "sedmica",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "месец",
+   "roman": "mesec",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "година",
+   "roman": "godina",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "роб",
+   "roman": "rob",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "лайка",
+   "roman": "lajka",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "такса",
+   "roman": "taksa",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ни",
+   "roman": "ni",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ким",
+   "roman": "kim",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "лекар",
+   "roman": "lekar",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "беседа",
+   "roman": "beseda",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "тесто",
+   "roman": "testo",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "масло",
+   "roman": "maslo",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "много",
+   "roman": "mnogo",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "самозванец",
+   "roman": "samozvanec",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "стрелка",
+   "roman": "strelka",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "против",
+   "roman": "protiv",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "авария",
+   "roman": "avarija",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "вид",
+   "roman": "vid",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "кал",
+   "roman": "kal",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ом",
+   "roman": "om",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "княгиня",
+   "roman": "knjaginja",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "кокос",
+   "roman": "kokos",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "слама",
+   "roman": "slama",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "грач",
+   "roman": "grac",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "триста",
+   "roman": "trista",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "му",
+   "roman": "mu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "чик-чирик",
+   "roman": "cik-cirik",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "внук",
+   "roman": "vnuk",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "уста",
+   "roman": "usta",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "лев",
+   "roman": "lev",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "труд",
+   "roman": "trud",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "шутка",
+   "roman": "sutka",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "греда",
+   "roman": "greda",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "внучка",
+   "roman": "vnucka",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "чавка",
+   "roman": "cavka",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "широта",
+   "roman": "sirota",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "за",
+   "roman": "za",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "бухта",
+   "roman": "buhta",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "сапун",
+   "roman": "sapun",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "тетка",
+   "roman": "tetka",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "куда",
+   "roman": "kuda",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "блокада",
+   "roman": "blokada",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "мрав",
+   "roman": "mrav",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "пиле",
+   "roman": "pile",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "оса",
+   "roman": "osa",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "атлас",
+   "roman": "atlas",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "луковица",
+   "roman": "lukovica",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "бритва",
+   "roman": "britva",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "одеколон",
+   "roman": "odekolon",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "пуховка",
+   "roman": "puhovka",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ацетон",
+   "roman": "aceton",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "грим",
+   "roman": "grim",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "пища",
+   "roman": "pista",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "стремя",
+   "roman": "stremja",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "превеждам",
+   "roman": "prevezdam",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ковач",
+   "roman": "kovac",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "страница",
+   "roman": "stranica",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "умиление",
+   "roman": "umilenie",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "те",
+   "roman": "te",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "супер",
+   "roman": "super",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "самолет",
+   "roman": "samolet",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "блюдо",
+   "roman": "bljudo",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "горе",
+   "roman": "gore",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "поле",
+   "roman": "pole",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "австрийка",
+   "roman": "avstrijka",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "австриец",
+   "roman": "avstriec",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "завод",
+   "roman": "zavod",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "наука",
+   "roman": "nauka",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "нада",
+   "roman": "nada",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "брава",
+   "roman": "brava",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ре",
+   "roman": "re",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ми",
+   "roman": "mi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "си",
+   "roman": "si",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "диез",
+   "roman": "diez",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "около",
+   "roman": "okolo",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "република",
+   "roman": "republika",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "баща",
+   "roman": "basta",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "боец",
+   "roman": "boec",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "бъчвар",
+   "roman": "bacvar",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "безделнича",
+   "roman": "bezdelnica",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "бъбрек",
+   "roman": "babrek",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "абсорбция",
+   "roman": "absorbcija",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "визитка",
+   "roman": "vizitka",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "възел",
+   "roman": "vazel",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "вятър",
+   "roman": "vjatar",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "варвар",
+   "roman": "varvar",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "вяра",
+   "roman": "vjara",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "гренландец",
+   "roman": "grenlandec",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "грък",
+   "roman": "grak",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "крем",
+   "roman": "krem",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "лампа",
+   "roman": "lampa",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "самовар",
+   "roman": "samovar",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "бут",
+   "roman": "but",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "боза",
+   "roman": "boza",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "корт",
+   "roman": "kort",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "лифт",
+   "roman": "lift",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "чудо",
+   "roman": "cudo",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "вакъф",
+   "roman": "vakaf",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "леб",
+   "roman": "leb",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "хар",
+   "roman": "har",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "сит",
+   "roman": "sit",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "аз",
+   "roman": "az",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "адаш",
+   "roman": "adas",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ай",
+   "roman": "aj",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "вазелин",
+   "roman": "vazelin",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "дала",
+   "roman": "dala",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "случай",
+   "roman": "slucaj",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "плата",
+   "roman": "plata",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "пеш",
+   "roman": "pes",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "сив",
+   "roman": "siv",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "тур",
+   "roman": "tur",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "туча",
+   "roman": "tuca",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "религия",
+   "roman": "religija",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "шибам",
+   "roman": "sibam",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "клавиатура",
+   "roman": "klaviatura",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "шоколад",
+   "roman": "sokolad",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "другар",
+   "roman": "drugar",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "болница",
+   "roman": "bolnica",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "скула",
+   "roman": "skula",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "печат",
+   "roman": "pecat",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ресторан",
+   "roman": "restoran",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "старейшина",
+   "roman": "starejsina",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "авар",
+   "roman": "avar",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "челик",
+   "roman": "celik",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "предмет",
+   "roman": "predmet",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "файда",
+   "roman": "fajda",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "симпатия",
+   "roman": "simpatija",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "рат",
+   "roman": "rat",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "сом",
+   "roman": "som",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "каша",
+   "roman": "kasa",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "американец",
+   "roman": "amerikanec",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "чизма",
+   "roman": "cizma",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ако",
+   "roman": "ako",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "албатрос",
+   "roman": "albatros",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "тип",
+   "roman": "tip",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "чайка",
+   "roman": "cajka",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "чорт",
+   "roman": "cort",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "загадка",
+   "roman": "zagadka",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "то",
+   "roman": "to",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "нация",
+   "roman": "nacija",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "британец",
+   "roman": "britanec",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "положение",
+   "roman": "polozenie",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "отношение",
+   "roman": "otnosenie",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "даже",
+   "roman": "daze",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "форма",
+   "roman": "forma",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "клин",
+   "roman": "klin",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "дело",
+   "roman": "delo",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ромб",
+   "roman": "romb",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "число",
+   "roman": "cislo",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "изба",
+   "roman": "izba",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "вулкан",
+   "roman": "vulkan",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "албански",
+   "roman": "albanski",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "тис",
+   "roman": "tis",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "чул",
+   "roman": "cul",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "кулак",
+   "roman": "kulak",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "иначе",
+   "roman": "inace",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "рог",
+   "roman": "rog",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "утро",
+   "roman": "utro",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "вчера",
+   "roman": "vcera",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "свила",
+   "roman": "svila",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "производство",
+   "roman": "proizvodstvo",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "полоний",
+   "roman": "polonij",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "чирак",
+   "roman": "cirak",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "чути",
+   "roman": "cuti",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "блог",
+   "roman": "blog",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "сандвич",
+   "roman": "sandvic",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "корпорация",
+   "roman": "korporacija",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "служба",
+   "roman": "sluzba",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "организация",
+   "roman": "organizacija",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "убийство",
+   "roman": "ubijstvo",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "убийца",
+   "roman": "ubijca",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "сметана",
+   "roman": "smetana",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "такси",
+   "roman": "taksi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "причастие",
+   "roman": "pricastie",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "сапог",
+   "roman": "sapog",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "вместо",
+   "roman": "vmesto",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "кроме",
+   "roman": "krome",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "между",
+   "roman": "mezdu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "над",
+   "roman": "nad",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ради",
+   "roman": "radi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "пред",
+   "roman": "pred",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "при",
+   "roman": "pri",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "напротив",
+   "roman": "naprotiv",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ручей",
+   "roman": "rucej",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "блато",
+   "roman": "blato",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "инфекция",
+   "roman": "infekcija",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "африкански",
+   "roman": "afrikanski",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "чалма",
+   "roman": "calma",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "прием",
+   "roman": "priem",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "лов",
+   "roman": "lov",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "плод",
+   "roman": "plod",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "рано",
+   "roman": "rano",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ней",
+   "roman": "nej",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "империя",
+   "roman": "imperija",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "отделение",
+   "roman": "otdelenie",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "марш",
+   "roman": "mars",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "дама",
+   "roman": "dama",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "дам",
+   "roman": "dam",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "москвич",
+   "roman": "moskvic",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "орех",
+   "roman": "oreh",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "обед",
+   "roman": "obed",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "офицер",
+   "roman": "oficer",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "хлорофил",
+   "roman": "hlorofil",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "статуя",
+   "roman": "statuja",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "магазин",
+   "roman": "magazin",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "вал",
+   "roman": "val",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "пора",
+   "roman": "pora",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "компания",
+   "roman": "kompanija",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "пушка",
+   "roman": "puska",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "йогурт",
+   "roman": "jogurt",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "утка",
+   "roman": "utka",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "сродство",
+   "roman": "srodstvo",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "склад",
+   "roman": "sklad",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "тон",
+   "roman": "ton",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "музей",
+   "roman": "muzej",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "кино",
+   "roman": "kino",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "грамота",
+   "roman": "gramota",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "пешка",
+   "roman": "peska",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "шах",
+   "roman": "sah",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "просто",
+   "roman": "prosto",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "слуга",
+   "roman": "sluga",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "шведски",
+   "roman": "svedski",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "шпага",
+   "roman": "spaga",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "муха",
+   "roman": "muha",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "нам",
+   "roman": "nam",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "стая",
+   "roman": "staja",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "идея",
+   "roman": "ideja",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "амбиция",
+   "roman": "ambicija",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "станция",
+   "roman": "stancija",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "конвенция",
+   "roman": "konvencija",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "позиция",
+   "roman": "pozicija",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "конституция",
+   "roman": "konstitucija",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "коронация",
+   "roman": "koronacija",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "революция",
+   "roman": "revoljucija",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "мрак",
+   "roman": "mrak",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "склонение",
+   "roman": "sklonenie",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ал",
+   "roman": "al",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ой",
+   "roman": "oj",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "волан",
+   "roman": "volan",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "снова",
+   "roman": "snova",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "труп",
+   "roman": "trup",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "чудеса",
+   "roman": "cudesa",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "флаг",
+   "roman": "flag",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "отверстие",
+   "roman": "otverstie",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "кора",
+   "roman": "kora",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ден",
+   "roman": "den",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "уж",
+   "roman": "uz",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ход",
+   "roman": "hod",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "бедуин",
+   "roman": "beduin",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "гоблин",
+   "roman": "goblin",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "бозайник",
+   "roman": "bozajnik",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ток",
+   "roman": "tok",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "гущер",
+   "roman": "guster",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "барут",
+   "roman": "barut",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "никого",
+   "roman": "nikogo",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "никому",
+   "roman": "nikomu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "апостроф",
+   "roman": "apostrof",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "кома",
+   "roman": "koma",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "мара",
+   "roman": "mara",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "телескоп",
+   "roman": "teleskop",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "де",
+   "roman": "de",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "бир",
+   "roman": "bir",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "як",
+   "roman": "jak",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "домъ",
+   "roman": "dom",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "животопис",
+   "roman": "zivotopis",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "кактус",
+   "roman": "kaktus",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "байт",
+   "roman": "bajt",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "жумя",
+   "roman": "zumja",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "киш",
+   "roman": "kis",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ерудиция",
+   "roman": "erudicija",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "орден",
+   "roman": "orden",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "шрифт",
+   "roman": "srift",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "литература",
+   "roman": "literatura",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "искрен",
+   "roman": "iskren",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "давно",
+   "roman": "davno",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "черта",
+   "roman": "certa",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ударник",
+   "roman": "udarnik",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "бродяга",
+   "roman": "brodjaga",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "бреза",
+   "roman": "breza",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "вампир",
+   "roman": "vampir",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "гроза",
+   "roman": "groza",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "издавна",
+   "roman": "izdavna",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "лейка",
+   "roman": "lejka",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "седеф",
+   "roman": "sedef",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "септември",
+   "roman": "septemvri",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "октомври",
+   "roman": "oktomvri",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "декември",
+   "roman": "dekemvri",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ноември",
+   "roman": "noemvri",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "нему",
+   "roman": "nemu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "села",
+   "roman": "sela",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "брига",
+   "roman": "briga",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "креативност",
+   "roman": "kreativnost",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "крушка",
+   "roman": "kruska",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "минус",
+   "roman": "minus",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "плюс",
+   "roman": "pljus",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "им",
+   "roman": "im",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "двоеточие",
+   "roman": "dvoetocie",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "зет",
+   "roman": "zet",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "правило",
+   "roman": "pravilo",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "плуг",
+   "roman": "plug",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "мотор",
+   "roman": "motor",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "саксофон",
+   "roman": "saksofon",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "кука",
+   "roman": "kuka",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "рибофлавин",
+   "roman": "riboflavin",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "коняк",
+   "roman": "konjak",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "бик",
+   "roman": "bik",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "химия",
+   "roman": "himija",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "трактор",
+   "roman": "traktor",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "превод",
+   "roman": "prevod",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "почка",
+   "roman": "pocka",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "сила",
+   "roman": "sila",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "реки",
+   "roman": "reki",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "прозорец",
+   "roman": "prozorec",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "бака",
+   "roman": "baka",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "свобода",
+   "roman": "svoboda",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "братство",
+   "roman": "bratstvo",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "зоология",
+   "roman": "zoologija",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "геология",
+   "roman": "geologija",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "например",
+   "roman": "naprimer",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "гражданин",
+   "roman": "grazdanin",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "член",
+   "roman": "clen",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "тепих",
+   "roman": "tepih",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "способност",
+   "roman": "sposobnost",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "технология",
+   "roman": "tehnologija",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "местоимение",
+   "roman": "mestoimenie",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "хусар",
+   "roman": "husar",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "маст",
+   "roman": "mast",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "папагал",
+   "roman": "papagal",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "бити",
+   "roman": "biti",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "лопата",
+   "roman": "lopata",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "машина",
+   "roman": "masina",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "философия",
+   "roman": "filosofija",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "пейзаж",
+   "roman": "pejzaz",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "атом",
+   "roman": "atom",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "фонтан",
+   "roman": "fontan",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "косатка",
+   "roman": "kosatka",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "бак",
+   "roman": "bak",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "стан",
+   "roman": "stan",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "поп",
+   "roman": "pop",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ферибот",
+   "roman": "feribot",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "кошмар",
+   "roman": "kosmar",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "манат",
+   "roman": "manat",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "срок",
+   "roman": "srok",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "фотограф",
+   "roman": "fotograf",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "заем",
+   "roman": "zaem",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "наем",
+   "roman": "naem",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "жрец",
+   "roman": "zrec",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "подлец",
+   "roman": "podlec",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "близнец",
+   "roman": "bliznec",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "творец",
+   "roman": "tvorec",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "дворец",
+   "roman": "dvorec",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "математика",
+   "roman": "matematika",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ключ",
+   "roman": "kljuc",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ябълка",
+   "roman": "jabalka",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "трамвай",
+   "roman": "tramvaj",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "салфетка",
+   "roman": "salfetka",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "карта",
+   "roman": "karta",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "роса",
+   "roman": "rosa",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "невеста",
+   "roman": "nevesta",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "боб",
+   "roman": "bob",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "безбожие",
+   "roman": "bezbozie",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "вход",
+   "roman": "vhod",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "част",
+   "roman": "cast",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "полица",
+   "roman": "polica",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "алт",
+   "roman": "alt",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "пот",
+   "roman": "pot",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "зоб",
+   "roman": "zob",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "влак",
+   "roman": "vlak",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "кула",
+   "roman": "kula",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "чугун",
+   "roman": "cugun",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "железа",
+   "roman": "zeleza",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "щит",
+   "roman": "stit",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "шлем",
+   "roman": "slem",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "внимание",
+   "roman": "vnimanie",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "айсберг",
+   "roman": "ajsberg",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "маса",
+   "roman": "masa",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "струп",
+   "roman": "strup",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "глина",
+   "roman": "glina",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "фея",
+   "roman": "feja",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "мач",
+   "roman": "mac",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "хан",
+   "roman": "han",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "материал",
+   "roman": "material",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "дъга",
+   "roman": "daga",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "гной",
+   "roman": "gnoj",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "осел",
+   "roman": "osel",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "нощ",
+   "roman": "nost",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "келнер",
+   "roman": "kelner",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "келнерка",
+   "roman": "kelnerka",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "нар",
+   "roman": "nar",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "фронтон",
+   "roman": "fronton",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "цистерна",
+   "roman": "cisterna",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "вол",
+   "roman": "vol",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "аниме",
+   "roman": "anime",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "къща",
+   "roman": "kasta",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "танк",
+   "roman": "tank",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "пеперуда",
+   "roman": "peperuda",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "отрова",
+   "roman": "otrova",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "средина",
+   "roman": "sredina",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "сигнал",
+   "roman": "signal",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "гарнитура",
+   "roman": "garnitura",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "бълха",
+   "roman": "balha",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "скандий",
+   "roman": "skandij",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ванадий",
+   "roman": "vanadij",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "цинк",
+   "roman": "cink",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "германий",
+   "roman": "germanij",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "селен",
+   "roman": "selen",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "бром",
+   "roman": "brom",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "криптон",
+   "roman": "kripton",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "рубидий",
+   "roman": "rubidij",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "стронций",
+   "roman": "stroncij",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "цирконий",
+   "roman": "cirkonij",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ниобий",
+   "roman": "niobij",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "молибден",
+   "roman": "molibden",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "технеций",
+   "roman": "tehnecij",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "рутений",
+   "roman": "rutenij",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "родий",
+   "roman": "rodij",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "кадмий",
+   "roman": "kadmij",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "индий",
+   "roman": "indij",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "йод",
+   "roman": "jod",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ксенон",
+   "roman": "ksenon",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "цезий",
+   "roman": "cezij",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "барий",
+   "roman": "barij",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "лантан",
+   "roman": "lantan",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "церий",
+   "roman": "cerij",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "празеодим",
+   "roman": "prazeodim",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "неодим",
+   "roman": "neodim",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "прометий",
+   "roman": "prometij",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "самарий",
+   "roman": "samarij",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "европий",
+   "roman": "evropij",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "гадолиний",
+   "roman": "gadolinij",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "тербий",
+   "roman": "terbij",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "тулий",
+   "roman": "tulij",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "тантал",
+   "roman": "tantal",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "рений",
+   "roman": "renij",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "осмий",
+   "roman": "osmij",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "иридий",
+   "roman": "iridij",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "радон",
+   "roman": "radon",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "франций",
+   "roman": "francij",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "радий",
+   "roman": "radij",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "актиний",
+   "roman": "aktinij",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "торий",
+   "roman": "torij",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "протактиний",
+   "roman": "protaktinij",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "нептуний",
+   "roman": "neptunij",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "плутоний",
+   "roman": "plutonij",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "америций",
+   "roman": "americij",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "кюрий",
+   "roman": "kjurij",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "берклий",
+   "roman": "berklij",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "калифорний",
+   "roman": "kalifornij",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "фермий",
+   "roman": "fermij",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "менделевий",
+   "roman": "mendelevij",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "нобелий",
+   "roman": "nobelij",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "лоуренсий",
+   "roman": "lourensij",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "дубний",
+   "roman": "dubnij",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "сиборгий",
+   "roman": "siborgij",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "борий",
+   "roman": "borij",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "майтнерий",
+   "roman": "majtnerij",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "директор",
+   "roman": "direktor",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "принтер",
+   "roman": "printer",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "мюезин",
+   "roman": "mjuezin",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "джамия",
+   "roman": "dzamija",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "авион",
+   "roman": "avion",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "казан",
+   "roman": "kazan",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "калина",
+   "roman": "kalina",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "разум",
+   "roman": "razum",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "вас",
+   "roman": "vas",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "вам",
+   "roman": "vam",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "тебе",
+   "roman": "tebe",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ответ",
+   "roman": "otvet",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "градус",
+   "roman": "gradus",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "управление",
+   "roman": "upravlenie",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "бизнес",
+   "roman": "biznes",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "кафе",
+   "roman": "kafe",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "текст",
+   "roman": "tekst",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "назад",
+   "roman": "nazad",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "телец",
+   "roman": "telec",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "закон",
+   "roman": "zakon",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "десна",
+   "roman": "desna",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "зев",
+   "roman": "zev",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "приемник",
+   "roman": "priemnik",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "физически",
+   "roman": "fiziceski",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "пешком",
+   "roman": "peskom",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "почитай",
+   "roman": "pocitaj",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "български",
+   "roman": "balgarski",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "невежа",
+   "roman": "neveza",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ясно",
+   "roman": "jasno",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "авангард",
+   "roman": "avangard",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "звено",
+   "roman": "zveno",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "действие",
+   "roman": "dejstvie",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "автомат",
+   "roman": "avtomat",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "база",
+   "roman": "baza",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "атака",
+   "roman": "ataka",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "батарея",
+   "roman": "batareja",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "витамин",
+   "roman": "vitamin",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "брана",
+   "roman": "brana",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "палка",
+   "roman": "palka",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "гонорея",
+   "roman": "gonoreja",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "граница",
+   "roman": "granica",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "окоп",
+   "roman": "okop",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "казарма",
+   "roman": "kazarma",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "вдовец",
+   "roman": "vdovec",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "тяга",
+   "roman": "tjaga",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "горчица",
+   "roman": "gorcica",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "майка",
+   "roman": "majka",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "онзи",
+   "roman": "onzi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "оня",
+   "roman": "onja",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "този",
+   "roman": "tozi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "тоя",
+   "roman": "toja",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "пепел",
+   "roman": "pepel",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "вис",
+   "roman": "vis",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ши",
+   "roman": "si",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "чета",
+   "roman": "ceta",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "прочета",
+   "roman": "proceta",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "мета",
+   "roman": "meta",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "бода",
+   "roman": "boda",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "вплета",
+   "roman": "vpleta",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "въведа",
+   "roman": "vaveda",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "възпроизведа",
+   "roman": "vazproizveda",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "доведа",
+   "roman": "doveda",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "домета",
+   "roman": "dometa",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "доплета",
+   "roman": "dopleta",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "допрочета",
+   "roman": "doproceta",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "забода",
+   "roman": "zaboda",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "заведа",
+   "roman": "zaveda",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "замета",
+   "roman": "zameta",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "заплета",
+   "roman": "zapleta",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "запреда",
+   "roman": "zapreda",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "зачета",
+   "roman": "zaceta",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "избода",
+   "roman": "izboda",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "изведа",
+   "roman": "izveda",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "измета",
+   "roman": "izmeta",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "изплета",
+   "roman": "izpleta",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "изпреда",
+   "roman": "izpreda",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "изчета",
+   "roman": "izceta",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "клада",
+   "roman": "klada",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "крада",
+   "roman": "krada",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "набода",
+   "roman": "naboda",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "наведа",
+   "roman": "naveda",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "наклада",
+   "roman": "naklada",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "наплета",
+   "roman": "napleta",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "насмета",
+   "roman": "nasmeta",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "начета",
+   "roman": "naceta",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "обзаведа",
+   "roman": "obzaveda",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "окрада",
+   "roman": "okrada",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "опреда",
+   "roman": "opreda",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "отбода",
+   "roman": "otboda",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "отведа",
+   "roman": "otveda",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "отчета",
+   "roman": "otceta",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "плета",
+   "roman": "pleta",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "поведа",
+   "roman": "poveda",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "подведа",
+   "roman": "podveda",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "подклада",
+   "roman": "podklada",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "подмета",
+   "roman": "podmeta",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "поизмета",
+   "roman": "poizmeta",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "помета",
+   "roman": "pometa",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "почета",
+   "roman": "poceta",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "преведа",
+   "roman": "preveda",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "преда",
+   "roman": "preda",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "вплитам",
+   "roman": "vplitam",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "въвеждам",
+   "roman": "vavezdam",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "възпроизвеждам",
+   "roman": "vazproizvezdam",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "довеждам",
+   "roman": "dovezdam",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "домитам",
+   "roman": "domitam",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "доплитам",
+   "roman": "doplitam",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "допрочитам",
+   "roman": "doprocitam",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "забождам",
+   "roman": "zabozdam",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "завеждам",
+   "roman": "zavezdam",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "замитам",
+   "roman": "zamitam",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "заплитам",
+   "roman": "zaplitam",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "запридам",
+   "roman": "zapridam",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "зачитам",
+   "roman": "zacitam",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "избождам",
+   "roman": "izbozdam",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "извеждам",
+   "roman": "izvezdam",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "измитам",
+   "roman": "izmitam",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "изплитам",
+   "roman": "izplitam",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "изпридам",
+   "roman": "izpridam",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "изчитам",
+   "roman": "izcitam",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "набождам",
+   "roman": "nabozdam",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "навеждам",
+   "roman": "navezdam",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "наклаждам",
+   "roman": "naklazdam",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "наплитам",
+   "roman": "naplitam",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "насмитам",
+   "roman": "nasmitam",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "начитам",
+   "roman": "nacitam",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "обзавеждам",
+   "roman": "obzavezdam",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "окрадвам",
+   "roman": "okradvam",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "омитам",
+   "roman": "omitam",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "опридам",
+   "roman": "opridam",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "отбождам",
+   "roman": "otbozdam",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "отвеждам",
+   "roman": "otvezdam",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "отчитам",
+   "roman": "otcitam",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "повеждам",
+   "roman": "povezdam",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "подвеждам",
+   "roman": "podvezdam",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "подклаждам",
+   "roman": "podklazdam",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "подмитам",
+   "roman": "podmitam",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "поизмитам",
+   "roman": "poizmitam",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "помитам",
+   "roman": "pomitam",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "почитам",
+   "roman": "pocitam",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "прочитам",
+   "roman": "procitam",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "внеса",
+   "roman": "vnesa",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "стандарт",
+   "roman": "standart",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "внасям",
+   "roman": "vnasjam",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "възнеса",
+   "roman": "vaznesa",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "възнасям",
+   "roman": "vaznasjam",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "донеса",
+   "roman": "donesa",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "донасям",
+   "roman": "donasjam",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "допринеса",
+   "roman": "doprinesa",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "допринасям",
+   "roman": "doprinasjam",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "занеса",
+   "roman": "zanesa",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "занасям",
+   "roman": "zanasjam",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "затреса",
+   "roman": "zatresa",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "затрисам",
+   "roman": "zatrisam",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "изнеса",
+   "roman": "iznesa",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "изнасям",
+   "roman": "iznasjam",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "изпаса",
+   "roman": "izpasa",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "изпасвам",
+   "roman": "izpasvam",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "надвнеса",
+   "roman": "nadvnesa",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "надвнасям",
+   "roman": "nadvnasjam",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "надонеса",
+   "roman": "nadonesa",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "надонасям",
+   "roman": "nadonasjam",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ужас",
+   "roman": "uzas",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "допека",
+   "roman": "dopeka",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "допичам",
+   "roman": "dopicam",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "секира",
+   "roman": "sekira",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "зло",
+   "roman": "zlo",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "дотека",
+   "roman": "doteka",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "дотичам",
+   "roman": "doticam",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "запека",
+   "roman": "zapeka",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "запичам",
+   "roman": "zapicam",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "зарека",
+   "roman": "zareka",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "заричам",
+   "roman": "zaricam",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "затека",
+   "roman": "zateka",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "затичам",
+   "roman": "zaticam",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "точка",
+   "roman": "tocka",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "тире",
+   "roman": "tire",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "овчарка",
+   "roman": "ovcarka",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "кварк",
+   "roman": "kvark",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "проблем",
+   "roman": "problem",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "опера",
+   "roman": "opera",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "музика",
+   "roman": "muzika",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "бетон",
+   "roman": "beton",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "бензин",
+   "roman": "benzin",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "изпека",
+   "roman": "izpeka",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "изпичам",
+   "roman": "izpicam",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "изрека",
+   "roman": "izreka",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "изричам",
+   "roman": "izricam",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "изтека",
+   "roman": "izteka",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "изтичам",
+   "roman": "izticam",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "напека",
+   "roman": "napeka",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "напичам",
+   "roman": "napicam",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "нарека",
+   "roman": "nareka",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "наричам",
+   "roman": "naricam",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "обрека",
+   "roman": "obreka",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "обричам",
+   "roman": "obricam",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "опека",
+   "roman": "opeka",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "опичам",
+   "roman": "opicam",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "отека",
+   "roman": "oteka",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "отичам",
+   "roman": "oticam",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "отрека",
+   "roman": "otreka",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "отричам",
+   "roman": "otricam",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "понапека",
+   "roman": "ponapeka",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "понапичам",
+   "roman": "ponapicam",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "поопека",
+   "roman": "poopeka",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "поопичам",
+   "roman": "poopicam",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "тормоз",
+   "roman": "tormoz",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "взвод",
+   "roman": "vzvod",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "батальон",
+   "roman": "bataljon",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "отряд",
+   "roman": "otrjad",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "фронт",
+   "roman": "front",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "поотека",
+   "roman": "pooteka",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "поотичам",
+   "roman": "pooticam",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "попека",
+   "roman": "popeka",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "попичам",
+   "roman": "popicam",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "потека",
+   "roman": "poteka",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "потичам",
+   "roman": "poticam",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "предрека",
+   "roman": "predreka",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "предричам",
+   "roman": "predricam",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "препека",
+   "roman": "prepeka",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "препичам",
+   "roman": "prepicam",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "месечина",
+   "roman": "mesecina",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "богат",
+   "roman": "bogat",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "движение",
+   "roman": "dvizenie",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "пистолет",
+   "roman": "pistolet",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "припека",
+   "roman": "pripeka",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "припичам",
+   "roman": "pripicam",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "произтека",
+   "roman": "proizteka",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "произтичам",
+   "roman": "proizticam",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "протека",
+   "roman": "proteka",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "протичам",
+   "roman": "proticam",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "спека",
+   "roman": "speka",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "спичам",
+   "roman": "spicam",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "пека",
+   "roman": "peka",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "тека",
+   "roman": "teka",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "нанеса",
+   "roman": "nanesa",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "нанасям",
+   "roman": "nanasjam",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "опаса",
+   "roman": "opasa",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "опасвам",
+   "roman": "opasvam",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "мизинец",
+   "roman": "mizinec",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "хомосексуалност",
+   "roman": "homoseksualnost",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "глушец",
+   "roman": "glusec",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "миш",
+   "roman": "mis",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "радио",
+   "roman": "radio",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "студио",
+   "roman": "studio",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "задача",
+   "roman": "zadaca",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "фабрика",
+   "roman": "fabrika",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "бой",
+   "roman": "boj",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "лозунг",
+   "roman": "lozung",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "шкаф",
+   "roman": "skaf",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ствол",
+   "roman": "stvol",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "повод",
+   "roman": "povod",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "резюме",
+   "roman": "rezjume",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "тоже",
+   "roman": "toze",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "свое",
+   "roman": "svoe",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "певец",
+   "roman": "pevec",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "певица",
+   "roman": "pevica",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "конец",
+   "roman": "konec",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "соба",
+   "roman": "soba",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "начало",
+   "roman": "nacalo",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "правда",
+   "roman": "pravda",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "художник",
+   "roman": "hudoznik",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "маймуна",
+   "roman": "majmuna",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "тишина",
+   "roman": "tisina",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "чешки",
+   "roman": "ceski",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "лѣто",
+   "roman": "leto",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "вѣра",
+   "roman": "vera",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "глава",
+   "roman": "glava",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "мѣсто",
+   "roman": "mesto",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "жена",
+   "roman": "zena",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "жито",
+   "roman": "zito",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "рѣка",
+   "roman": "reka",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "нива",
+   "roman": "niva",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "крило",
+   "roman": "krilo",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "народъ",
+   "roman": "narod",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "сестра",
+   "roman": "sestra",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "рѫка",
+   "roman": "roka",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "гробъ",
+   "roman": "grob",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "тѣло",
+   "roman": "telo",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "истина",
+   "roman": "istina",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "звѣзда",
+   "roman": "zvezda",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "отрокъ",
+   "roman": "otrok",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "стадо",
+   "roman": "stado",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "стража",
+   "roman": "straza",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "хлѣбъ",
+   "roman": "hleb",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "село",
+   "roman": "selo",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "себе",
+   "roman": "sebe",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "подъ",
+   "roman": "pod",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "старъ",
+   "roman": "star",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "бѣлъ",
+   "roman": "bel",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "пенис",
+   "roman": "penis",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "тухла",
+   "roman": "tuhla",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "кирпич",
+   "roman": "kirpic",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "лоза",
+   "roman": "loza",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "доба",
+   "roman": "doba",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "коза",
+   "roman": "koza",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "цвѣтъ",
+   "roman": "cvet",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "островъ",
+   "roman": "ostrov",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "лице",
+   "roman": "lice",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "цѣлъ",
+   "roman": "cel",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "бразда",
+   "roman": "brazda",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "жила",
+   "roman": "zila",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "влага",
+   "roman": "vlaga",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "рана",
+   "roman": "rana",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "вести",
+   "roman": "vesti",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "желѣзо",
+   "roman": "zelezo",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "колѣно",
+   "roman": "koleno",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "плач",
+   "roman": "plac",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "снѣгъ",
+   "roman": "sneg",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "доброта",
+   "roman": "dobrota",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "медъ",
+   "roman": "med",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "бегъл",
+   "roman": "begal",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "бавничък",
+   "roman": "bavnicak",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "бедничък",
+   "roman": "bednicak",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "бистър",
+   "roman": "bistar",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "бледничък",
+   "roman": "blednicak",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "близичък",
+   "roman": "blizicak",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "близък",
+   "roman": "blizak",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "бодър",
+   "roman": "bodar",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "болничък",
+   "roman": "bolnicak",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "босичък",
+   "roman": "bosicak",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "бързичък",
+   "roman": "barzicak",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "абдоминален",
+   "roman": "abdominalen",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "абонаментен",
+   "roman": "abonamenten",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "абразивен",
+   "roman": "abraziven",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "абсолютен",
+   "roman": "absoljuten",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "абстрактен",
+   "roman": "abstrakten",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "абсурден",
+   "roman": "absurden",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "авангарден",
+   "roman": "avangarden",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "авантюристичен",
+   "roman": "avantjuristicen",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "авиационен",
+   "roman": "aviacionen",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "автентичен",
+   "roman": "avtenticen",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "абатски",
+   "roman": "abatski",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "абисински",
+   "roman": "abisinski",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "абитуриентски",
+   "roman": "abiturientski",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "абхазки",
+   "roman": "abhazki",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "аборигенски",
+   "roman": "aborigenski",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "абсолвентски",
+   "roman": "absolventski",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "аварски",
+   "roman": "avarski",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "августейши",
+   "roman": "avgustejsi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "августовски",
+   "roman": "avgustovski",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "авиаторски",
+   "roman": "aviatorski",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ѫгълъ",
+   "roman": "ogal",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "зѫбъ",
+   "roman": "zob",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "смѣхъ",
+   "roman": "smeh",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "абатска",
+   "roman": "abatska",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "абатско",
+   "roman": "abatsko",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "абатският",
+   "roman": "abatskijat",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "абатския",
+   "roman": "abatskija",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "абатската",
+   "roman": "abatskata",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "абатското",
+   "roman": "abatskoto",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "абатските",
+   "roman": "abatskite",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "абдоминална",
+   "roman": "abdominalna",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "абдоминално",
+   "roman": "abdominalno",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "абдоминални",
+   "roman": "abdominalni",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "абдоминалният",
+   "roman": "abdominalnijat",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "абдоминалния",
+   "roman": "abdominalnija",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "абдоминалната",
+   "roman": "abdominalnata",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "абдоминалното",
+   "roman": "abdominalnoto",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "абдоминалните",
+   "roman": "abdominalnite",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "животъ",
+   "roman": "zivot",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ведро",
+   "roman": "vedro",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "иго",
+   "roman": "igo",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "рамо",
+   "roman": "ramo",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "лоно",
+   "roman": "lono",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ребро",
+   "roman": "rebro",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ложе",
+   "roman": "loze",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "весло",
+   "roman": "veslo",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "яма",
+   "roman": "jama",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "пристанище",
+   "roman": "pristaniste",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "брада",
+   "roman": "brada",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "межда",
+   "roman": "mezda",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "краста",
+   "roman": "krasta",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "слана",
+   "roman": "slana",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "пелена",
+   "roman": "pelena",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "клевета",
+   "roman": "kleveta",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ланита",
+   "roman": "lanita",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "срамота",
+   "roman": "sramota",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ближика",
+   "roman": "blizika",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "абисинска",
+   "roman": "abisinska",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "абисинско",
+   "roman": "abisinsko",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "абисинският",
+   "roman": "abisinskijat",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "абисинския",
+   "roman": "abisinskija",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "абисинската",
+   "roman": "abisinskata",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "абисинското",
+   "roman": "abisinskoto",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "абисинските",
+   "roman": "abisinskite",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "абитуриентска",
+   "roman": "abiturientska",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "абитуриентско",
+   "roman": "abiturientsko",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "абитуриентският",
+   "roman": "abiturientskijat",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "абитуриентския",
+   "roman": "abiturientskija",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "абитуриентската",
+   "roman": "abiturientskata",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "абитуриентското",
+   "roman": "abiturientskoto",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "абитуриентските",
+   "roman": "abiturientskite",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "аборигенска",
+   "roman": "aborigenska",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "аборигенско",
+   "roman": "aborigensko",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "аборигенският",
+   "roman": "aborigenskijat",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "аборигенския",
+   "roman": "aborigenskija",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "аборигенската",
+   "roman": "aborigenskata",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "аборигенското",
+   "roman": "aborigenskoto",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "аборигенските",
+   "roman": "aborigenskite",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "дъно",
+   "roman": "dano",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "двор",
+   "roman": "dvor",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "дневник",
+   "roman": "dnevnik",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "минералогия",
+   "roman": "mineralogija",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "здание",
+   "roman": "zdanie",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "зоопарк",
+   "roman": "zoopark",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "лѣсъ",
+   "roman": "les",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "течение",
+   "roman": "tecenie",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "абак",
+   "roman": "abak",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "абака",
+   "roman": "abaka",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "пружина",
+   "roman": "pruzina",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "бидон",
+   "roman": "bidon",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "единица",
+   "roman": "edinica",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "лекарство",
+   "roman": "lekarstvo",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "медицина",
+   "roman": "medicina",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "момент",
+   "roman": "moment",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "столетие",
+   "roman": "stoletie",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "абаносов",
+   "roman": "abanosov",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "треска",
+   "roman": "treska",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "авансов",
+   "roman": "avansov",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "авгиев",
+   "roman": "avgiev",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "адамов",
+   "roman": "adamov",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "азбестов",
+   "roman": "azbestov",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "азотист",
+   "roman": "azotist",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "алармен",
+   "roman": "alarmen",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ален",
+   "roman": "alen",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "алтов",
+   "roman": "altov",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "алуминиев",
+   "roman": "aluminiev",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "възбял",
+   "roman": "vazbjal",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "възголям",
+   "roman": "vazgoljam",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "глухоням",
+   "roman": "gluhonjam",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "голям",
+   "roman": "goljam",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ляв",
+   "roman": "ljav",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "млечнобял",
+   "roman": "mlecnobjal",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "непряк",
+   "roman": "neprjak",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "неврял",
+   "roman": "nevrjal",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "неголям",
+   "roman": "negoljam",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "недоврял",
+   "roman": "nedovrjal",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "налог",
+   "roman": "nalog",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "пѣсъкъ",
+   "roman": "pesak",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "провал",
+   "roman": "proval",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "глупец",
+   "roman": "glupec",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "бездна",
+   "roman": "bezdna",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "албанец",
+   "roman": "albanec",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "албанка",
+   "roman": "albanka",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "змия",
+   "roman": "zmija",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "къде",
+   "roman": "kade",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "растение",
+   "roman": "rastenie",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "трон",
+   "roman": "tron",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "престол",
+   "roman": "prestol",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "умора",
+   "roman": "umora",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "природа",
+   "roman": "priroda",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "лама",
+   "roman": "lama",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "решение",
+   "roman": "resenie",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "простуда",
+   "roman": "prostuda",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "температура",
+   "roman": "temperatura",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "самец",
+   "roman": "samec",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "роза",
+   "roman": "roza",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "аметист",
+   "roman": "ametist",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "канал",
+   "roman": "kanal",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "баск",
+   "roman": "bask",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  }
+ ]
+}

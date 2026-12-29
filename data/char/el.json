@@ -1,7 +1,7 @@
 {
  "lang": "el",
  "name": "希腊语",
- "count": 36,
+ "count": 41,
  "source": "工具内置希腊字母转写表",
  "entries": [
   {
@@ -218,6 +218,36 @@
    "text": "ώ",
    "roman": [
     "o"
+   ]
+  },
+  {
+   "text": "b",
+   "roman": [
+    "b"
+   ]
+  },
+  {
+   "text": "d",
+   "roman": [
+    "d"
+   ]
+  },
+  {
+   "text": "g",
+   "roman": [
+    "g"
+   ]
+  },
+  {
+   "text": "h",
+   "roman": [
+    "h"
+   ]
+  },
+  {
+   "text": "q",
+   "roman": [
+    "q"
    ]
   }
  ]

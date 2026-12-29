@@ -1,0 +1,206 @@
+{
+ "lang": "hu",
+ "name": "匈牙利语",
+ "count": 33,
+ "source": "词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）",
+ "entries": [
+  {
+   "text": "C",
+   "roman": [
+    "c"
+   ]
+  },
+  {
+   "text": "D",
+   "roman": [
+    "d"
+   ]
+  },
+  {
+   "text": "E",
+   "roman": [
+    "e"
+   ]
+  },
+  {
+   "text": "F",
+   "roman": [
+    "f"
+   ]
+  },
+  {
+   "text": "G",
+   "roman": [
+    "g"
+   ]
+  },
+  {
+   "text": "H",
+   "roman": [
+    "h"
+   ]
+  },
+  {
+   "text": "I",
+   "roman": [
+    "i"
+   ]
+  },
+  {
+   "text": "J",
+   "roman": [
+    "j"
+   ]
+  },
+  {
+   "text": "K",
+   "roman": [
+    "k"
+   ]
+  },
+  {
+   "text": "L",
+   "roman": [
+    "l"
+   ]
+  },
+  {
+   "text": "M",
+   "roman": [
+    "m"
+   ]
+  },
+  {
+   "text": "N",
+   "roman": [
+    "n"
+   ]
+  },
+  {
+   "text": "O",
+   "roman": [
+    "o"
+   ]
+  },
+  {
+   "text": "P",
+   "roman": [
+    "p"
+   ]
+  },
+  {
+   "text": "Q",
+   "roman": [
+    "q"
+   ]
+  },
+  {
+   "text": "R",
+   "roman": [
+    "r"
+   ]
+  },
+  {
+   "text": "S",
+   "roman": [
+    "s"
+   ]
+  },
+  {
+   "text": "T",
+   "roman": [
+    "t"
+   ]
+  },
+  {
+   "text": "U",
+   "roman": [
+    "u"
+   ]
+  },
+  {
+   "text": "V",
+   "roman": [
+    "v"
+   ]
+  },
+  {
+   "text": "W",
+   "roman": [
+    "w"
+   ]
+  },
+  {
+   "text": "Y",
+   "roman": [
+    "y"
+   ]
+  },
+  {
+   "text": "Z",
+   "roman": [
+    "z"
+   ]
+  },
+  {
+   "text": "b",
+   "roman": [
+    "b"
+   ]
+  },
+  {
+   "text": "a",
+   "roman": [
+    "a"
+   ]
+  },
+  {
+   "text": "á",
+   "roman": [
+    "a"
+   ]
+  },
+  {
+   "text": "ó",
+   "roman": [
+    "o"
+   ]
+  },
+  {
+   "text": "X",
+   "roman": [
+    "x"
+   ]
+  },
+  {
+   "text": "é",
+   "roman": [
+    "e"
+   ]
+  },
+  {
+   "text": "í",
+   "roman": [
+    "i"
+   ]
+  },
+  {
+   "text": "ö",
+   "roman": [
+    "o"
+   ]
+  },
+  {
+   "text": "ú",
+   "roman": [
+    "u"
+   ]
+  },
+  {
+   "text": "ü",
+   "roman": [
+    "u"
+   ]
+  }
+ ]
+}

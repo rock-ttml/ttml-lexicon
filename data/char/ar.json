@@ -1,0 +1,356 @@
+{
+ "lang": "ar",
+ "name": "阿拉伯语",
+ "count": 58,
+ "source": "词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）",
+ "entries": [
+  {
+   "text": "و",
+   "roman": [
+    "waw"
+   ]
+  },
+  {
+   "text": "ر",
+   "roman": [
+    "ra"
+   ]
+  },
+  {
+   "text": "ب",
+   "roman": [
+    "b"
+   ]
+  },
+  {
+   "text": "ت",
+   "roman": [
+    "ta"
+   ]
+  },
+  {
+   "text": "ج",
+   "roman": [
+    "jim"
+   ]
+  },
+  {
+   "text": "ح",
+   "roman": [
+    "hi"
+   ]
+  },
+  {
+   "text": "د",
+   "roman": [
+    "dal"
+   ]
+  },
+  {
+   "text": "ذ",
+   "roman": [
+    "dal"
+   ]
+  },
+  {
+   "text": "ز",
+   "roman": [
+    "zay"
+   ]
+  },
+  {
+   "text": "س",
+   "roman": [
+    "sin"
+   ]
+  },
+  {
+   "text": "ش",
+   "roman": [
+    "sin"
+   ]
+  },
+  {
+   "text": "ص",
+   "roman": [
+    "sad"
+   ]
+  },
+  {
+   "text": "ض",
+   "roman": [
+    "dad"
+   ]
+  },
+  {
+   "text": "ط",
+   "roman": [
+    "t"
+   ]
+  },
+  {
+   "text": "غ",
+   "roman": [
+    "gayn"
+   ]
+  },
+  {
+   "text": "ڧ",
+   "roman": [
+    "qaf"
+   ]
+  },
+  {
+   "text": "ف",
+   "roman": [
+    "fa-"
+   ]
+  },
+  {
+   "text": "ق",
+   "roman": [
+    "qaf"
+   ]
+  },
+  {
+   "text": "ك",
+   "roman": [
+    "kaf"
+   ]
+  },
+  {
+   "text": "ل",
+   "roman": [
+    "lam"
+   ]
+  },
+  {
+   "text": "م",
+   "roman": [
+    "mim"
+   ]
+  },
+  {
+   "text": "ن",
+   "roman": [
+    "nun"
+   ]
+  },
+  {
+   "text": "ه",
+   "roman": [
+    "-hu"
+   ]
+  },
+  {
+   "text": "ي",
+   "roman": [
+    "ya-"
+   ]
+  },
+  {
+   "text": "۝",
+   "roman": [
+    "s"
+   ]
+  },
+  {
+   "text": "d",
+   "roman": [
+    "d"
+   ]
+  },
+  {
+   "text": "e",
+   "roman": [
+    "e"
+   ]
+  },
+  {
+   "text": "g",
+   "roman": [
+    "g"
+   ]
+  },
+  {
+   "text": "h",
+   "roman": [
+    "h"
+   ]
+  },
+  {
+   "text": "i",
+   "roman": [
+    "i"
+   ]
+  },
+  {
+   "text": "n",
+   "roman": [
+    "n"
+   ]
+  },
+  {
+   "text": "r",
+   "roman": [
+    "r"
+   ]
+  },
+  {
+   "text": "t",
+   "roman": [
+    "t"
+   ]
+  },
+  {
+   "text": "u",
+   "roman": [
+    "u"
+   ]
+  },
+  {
+   "text": "w",
+   "roman": [
+    "w"
+   ]
+  },
+  {
+   "text": "א",
+   "roman": [
+    "a"
+   ]
+  },
+  {
+   "text": "ב",
+   "roman": [
+    "b"
+   ]
+  },
+  {
+   "text": "ה",
+   "roman": [
+    "h"
+   ]
+  },
+  {
+   "text": "ו",
+   "roman": [
+    "v"
+   ]
+  },
+  {
+   "text": "ח",
+   "roman": [
+    "kh"
+   ]
+  },
+  {
+   "text": "י",
+   "roman": [
+    "y"
+   ]
+  },
+  {
+   "text": "ך",
+   "roman": [
+    "kh"
+   ]
+  },
+  {
+   "text": "כ",
+   "roman": [
+    "k"
+   ]
+  },
+  {
+   "text": "ל",
+   "roman": [
+    "l"
+   ]
+  },
+  {
+   "text": "ם",
+   "roman": [
+    "m"
+   ]
+  },
+  {
+   "text": "מ",
+   "roman": [
+    "m"
+   ]
+  },
+  {
+   "text": "ן",
+   "roman": [
+    "n"
+   ]
+  },
+  {
+   "text": "נ",
+   "roman": [
+    "n"
+   ]
+  },
+  {
+   "text": "ס",
+   "roman": [
+    "s"
+   ]
+  },
+  {
+   "text": "ק",
+   "roman": [
+    "q"
+   ]
+  },
+  {
+   "text": "ר",
+   "roman": [
+    "r"
+   ]
+  },
+  {
+   "text": "ת",
+   "roman": [
+    "t"
+   ]
+  },
+  {
+   "text": "ا",
+   "roman": [
+    "a"
+   ]
+  },
+  {
+   "text": "ة",
+   "roman": [
+    "a"
+   ]
+  },
+  {
+   "text": "ث",
+   "roman": [
+    "th"
+   ]
+  },
+  {
+   "text": "خ",
+   "roman": [
+    "kh"
+   ]
+  },
+  {
+   "text": "ظ",
+   "roman": [
+    "z"
+   ]
+  },
+  {
+   "text": "ى",
+   "roman": [
+    "a"
+   ]
+  }
+ ]
+}

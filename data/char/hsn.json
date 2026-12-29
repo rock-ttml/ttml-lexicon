@@ -1,7 +1,7 @@
 {
  "lang": "hsn",
  "name": "湘语",
- "count": 4979,
+ "count": 4982,
  "source": "汉字音典 MCPDict（MIT）；吴语另含小学堂吴语资料库 PDM 补字",
  "entries": [
   {
@@ -29876,6 +29876,24 @@
    "text": "𪷽",
    "roman": [
     "zan"
+   ]
+  },
+  {
+   "text": "咧",
+   "roman": [
+    "lie"
+   ]
+  },
+  {
+   "text": "哒",
+   "roman": [
+    "da"
+   ]
+  },
+  {
+   "text": "啵",
+   "roman": [
+    "bo"
    ]
   }
  ]

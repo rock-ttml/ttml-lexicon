@@ -1,0 +1,188 @@
+{
+ "lang": "bg",
+ "name": "保加利亚语",
+ "count": 30,
+ "source": "词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）",
+ "entries": [
+  {
+   "text": "о",
+   "roman": [
+    "o"
+   ]
+  },
+  {
+   "text": "а",
+   "roman": [
+    "a"
+   ]
+  },
+  {
+   "text": "в",
+   "roman": [
+    "v"
+   ]
+  },
+  {
+   "text": "е",
+   "roman": [
+    "e"
+   ]
+  },
+  {
+   "text": "и",
+   "roman": [
+    "i"
+   ]
+  },
+  {
+   "text": "у",
+   "roman": [
+    "u"
+   ]
+  },
+  {
+   "text": "я",
+   "roman": [
+    "ja"
+   ]
+  },
+  {
+   "text": "Б",
+   "roman": [
+    "b"
+   ]
+  },
+  {
+   "text": "Д",
+   "roman": [
+    "d"
+   ]
+  },
+  {
+   "text": "К",
+   "roman": [
+    "k"
+   ]
+  },
+  {
+   "text": "Н",
+   "roman": [
+    "n"
+   ]
+  },
+  {
+   "text": "Р",
+   "roman": [
+    "r"
+   ]
+  },
+  {
+   "text": "г",
+   "roman": [
+    "g"
+   ]
+  },
+  {
+   "text": "ж",
+   "roman": [
+    "zh"
+   ]
+  },
+  {
+   "text": "з",
+   "roman": [
+    "z"
+   ]
+  },
+  {
+   "text": "й",
+   "roman": [
+    "y"
+   ]
+  },
+  {
+   "text": "л",
+   "roman": [
+    "l"
+   ]
+  },
+  {
+   "text": "м",
+   "roman": [
+    "m"
+   ]
+  },
+  {
+   "text": "п",
+   "roman": [
+    "p"
+   ]
+  },
+  {
+   "text": "с",
+   "roman": [
+    "s"
+   ]
+  },
+  {
+   "text": "т",
+   "roman": [
+    "t"
+   ]
+  },
+  {
+   "text": "ф",
+   "roman": [
+    "f"
+   ]
+  },
+  {
+   "text": "х",
+   "roman": [
+    "kh"
+   ]
+  },
+  {
+   "text": "ц",
+   "roman": [
+    "ts"
+   ]
+  },
+  {
+   "text": "ч",
+   "roman": [
+    "ch"
+   ]
+  },
+  {
+   "text": "ш",
+   "roman": [
+    "sh"
+   ]
+  },
+  {
+   "text": "щ",
+   "roman": [
+    "shch"
+   ]
+  },
+  {
+   "text": "ъ",
+   "roman": [
+    "'"
+   ]
+  },
+  {
+   "text": "ь",
+   "roman": [
+    "'"
+   ]
+  },
+  {
+   "text": "ю",
+   "roman": [
+    "yu"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,518 @@
+{
+ "lang": "chr",
+ "name": "切罗基语",
+ "count": 85,
+ "source": "词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）",
+ "entries": [
+  {
+   "text": "Ꮎ",
+   "roman": [
+    "na"
+   ]
+  },
+  {
+   "text": "Ꮒ",
+   "roman": [
+    "ni"
+   ]
+  },
+  {
+   "text": "Ꮭ",
+   "roman": [
+    "tla"
+   ]
+  },
+  {
+   "text": "Ꮪ",
+   "roman": [
+    "du"
+   ]
+  },
+  {
+   "text": "Ꮠ",
+   "roman": [
+    "so"
+   ]
+  },
+  {
+   "text": "Ꭰ",
+   "roman": [
+    "a"
+   ]
+  },
+  {
+   "text": "Ꭷ",
+   "roman": [
+    "ka"
+   ]
+  },
+  {
+   "text": "Ꭱ",
+   "roman": [
+    "e"
+   ]
+  },
+  {
+   "text": "Ꭲ",
+   "roman": [
+    "i"
+   ]
+  },
+  {
+   "text": "Ꭳ",
+   "roman": [
+    "o"
+   ]
+  },
+  {
+   "text": "Ꭴ",
+   "roman": [
+    "u"
+   ]
+  },
+  {
+   "text": "Ꭵ",
+   "roman": [
+    "v"
+   ]
+  },
+  {
+   "text": "Ꭶ",
+   "roman": [
+    "ga"
+   ]
+  },
+  {
+   "text": "Ꭸ",
+   "roman": [
+    "ge"
+   ]
+  },
+  {
+   "text": "Ꭹ",
+   "roman": [
+    "gi"
+   ]
+  },
+  {
+   "text": "Ꭺ",
+   "roman": [
+    "go"
+   ]
+  },
+  {
+   "text": "Ꭻ",
+   "roman": [
+    "gu"
+   ]
+  },
+  {
+   "text": "Ꭼ",
+   "roman": [
+    "gv"
+   ]
+  },
+  {
+   "text": "Ꭽ",
+   "roman": [
+    "ha"
+   ]
+  },
+  {
+   "text": "Ꭾ",
+   "roman": [
+    "he"
+   ]
+  },
+  {
+   "text": "Ꭿ",
+   "roman": [
+    "hi"
+   ]
+  },
+  {
+   "text": "Ꮀ",
+   "roman": [
+    "ho"
+   ]
+  },
+  {
+   "text": "Ꮁ",
+   "roman": [
+    "hu"
+   ]
+  },
+  {
+   "text": "Ꮂ",
+   "roman": [
+    "hv"
+   ]
+  },
+  {
+   "text": "Ꮃ",
+   "roman": [
+    "la"
+   ]
+  },
+  {
+   "text": "Ꮄ",
+   "roman": [
+    "le"
+   ]
+  },
+  {
+   "text": "Ꮅ",
+   "roman": [
+    "li"
+   ]
+  },
+  {
+   "text": "Ꮆ",
+   "roman": [
+    "lo"
+   ]
+  },
+  {
+   "text": "Ꮇ",
+   "roman": [
+    "lu"
+   ]
+  },
+  {
+   "text": "Ꮈ",
+   "roman": [
+    "lv"
+   ]
+  },
+  {
+   "text": "Ꮉ",
+   "roman": [
+    "ma"
+   ]
+  },
+  {
+   "text": "Ꮊ",
+   "roman": [
+    "me"
+   ]
+  },
+  {
+   "text": "Ꮋ",
+   "roman": [
+    "mi"
+   ]
+  },
+  {
+   "text": "Ꮌ",
+   "roman": [
+    "mo"
+   ]
+  },
+  {
+   "text": "Ꮍ",
+   "roman": [
+    "mu"
+   ]
+  },
+  {
+   "text": "Ꮏ",
+   "roman": [
+    "hna"
+   ]
+  },
+  {
+   "text": "Ꮐ",
+   "roman": [
+    "nah"
+   ]
+  },
+  {
+   "text": "Ꮑ",
+   "roman": [
+    "ne"
+   ]
+  },
+  {
+   "text": "Ꮓ",
+   "roman": [
+    "no"
+   ]
+  },
+  {
+   "text": "Ꮔ",
+   "roman": [
+    "nu"
+   ]
+  },
+  {
+   "text": "Ꮕ",
+   "roman": [
+    "nv"
+   ]
+  },
+  {
+   "text": "Ꮖ",
+   "roman": [
+    "qua"
+   ]
+  },
+  {
+   "text": "Ꮗ",
+   "roman": [
+    "que"
+   ]
+  },
+  {
+   "text": "Ꮘ",
+   "roman": [
+    "qui"
+   ]
+  },
+  {
+   "text": "Ꮙ",
+   "roman": [
+    "quo"
+   ]
+  },
+  {
+   "text": "Ꮚ",
+   "roman": [
+    "quu"
+   ]
+  },
+  {
+   "text": "Ꮛ",
+   "roman": [
+    "quv"
+   ]
+  },
+  {
+   "text": "Ꮜ",
+   "roman": [
+    "sa"
+   ]
+  },
+  {
+   "text": "Ꮞ",
+   "roman": [
+    "se"
+   ]
+  },
+  {
+   "text": "Ꮟ",
+   "roman": [
+    "si"
+   ]
+  },
+  {
+   "text": "Ꮡ",
+   "roman": [
+    "su"
+   ]
+  },
+  {
+   "text": "Ꮢ",
+   "roman": [
+    "sv"
+   ]
+  },
+  {
+   "text": "Ꮤ",
+   "roman": [
+    "ta"
+   ]
+  },
+  {
+   "text": "Ꮣ",
+   "roman": [
+    "da"
+   ]
+  },
+  {
+   "text": "Ꮦ",
+   "roman": [
+    "te"
+   ]
+  },
+  {
+   "text": "Ꮥ",
+   "roman": [
+    "de"
+   ]
+  },
+  {
+   "text": "Ꮧ",
+   "roman": [
+    "di"
+   ]
+  },
+  {
+   "text": "Ꮩ",
+   "roman": [
+    "do"
+   ]
+  },
+  {
+   "text": "Ꮨ",
+   "roman": [
+    "ti"
+   ]
+  },
+  {
+   "text": "Ꮫ",
+   "roman": [
+    "dv"
+   ]
+  },
+  {
+   "text": "Ꮬ",
+   "roman": [
+    "dla"
+   ]
+  },
+  {
+   "text": "Ꮮ",
+   "roman": [
+    "tle"
+   ]
+  },
+  {
+   "text": "Ꮱ",
+   "roman": [
+    "tlu"
+   ]
+  },
+  {
+   "text": "Ꮰ",
+   "roman": [
+    "tlo"
+   ]
+  },
+  {
+   "text": "Ꮯ",
+   "roman": [
+    "tli"
+   ]
+  },
+  {
+   "text": "Ꮲ",
+   "roman": [
+    "tlv"
+   ]
+  },
+  {
+   "text": "Ꮳ",
+   "roman": [
+    "tsa"
+   ]
+  },
+  {
+   "text": "Ꮴ",
+   "roman": [
+    "tse"
+   ]
+  },
+  {
+   "text": "Ꮵ",
+   "roman": [
+    "tsi"
+   ]
+  },
+  {
+   "text": "Ꮶ",
+   "roman": [
+    "tso"
+   ]
+  },
+  {
+   "text": "Ꮷ",
+   "roman": [
+    "tsu"
+   ]
+  },
+  {
+   "text": "Ꮸ",
+   "roman": [
+    "tsv"
+   ]
+  },
+  {
+   "text": "Ꮹ",
+   "roman": [
+    "wa"
+   ]
+  },
+  {
+   "text": "Ꮺ",
+   "roman": [
+    "we"
+   ]
+  },
+  {
+   "text": "Ꮻ",
+   "roman": [
+    "wi"
+   ]
+  },
+  {
+   "text": "Ꮼ",
+   "roman": [
+    "wo"
+   ]
+  },
+  {
+   "text": "Ꮽ",
+   "roman": [
+    "wu"
+   ]
+  },
+  {
+   "text": "Ꮾ",
+   "roman": [
+    "wv"
+   ]
+  },
+  {
+   "text": "Ᏸ",
+   "roman": [
+    "ye"
+   ]
+  },
+  {
+   "text": "Ꮿ",
+   "roman": [
+    "ya"
+   ]
+  },
+  {
+   "text": "Ᏹ",
+   "roman": [
+    "yi"
+   ]
+  },
+  {
+   "text": "Ᏺ",
+   "roman": [
+    "yo"
+   ]
+  },
+  {
+   "text": "Ᏻ",
+   "roman": [
+    "yu"
+   ]
+  },
+  {
+   "text": "Ᏼ",
+   "roman": [
+    "yv"
+   ]
+  },
+  {
+   "text": "Ᏽ",
+   "roman": [
+    "mv"
+   ]
+  }
+ ]
+}

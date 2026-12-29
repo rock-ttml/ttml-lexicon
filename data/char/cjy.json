@@ -1,7 +1,7 @@
 {
  "lang": "cjy",
  "name": "晋语",
- "count": 5036,
+ "count": 5037,
  "source": "汉字音典 MCPDict（MIT）；吴语另含小学堂吴语资料库 PDM 补字",
  "entries": [
   {
@@ -30218,6 +30218,12 @@
    "text": "𬉼",
    "roman": [
     "gheu"
+   ]
+  },
+  {
+   "text": "哩",
+   "roman": [
+    "li"
    ]
   }
  ]

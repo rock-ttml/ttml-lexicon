@@ -1,7 +1,7 @@
 {
  "lang": "gan",
  "name": "赣语",
- "count": 3859,
+ "count": 3867,
  "source": "汉字音典 MCPDict（MIT）；吴语另含小学堂吴语资料库 PDM 补字",
  "entries": [
   {
@@ -23156,6 +23156,54 @@
    "text": "𬉼",
    "roman": [
     "ngieu"
+   ]
+  },
+  {
+   "text": "你",
+   "roman": [
+    "ni"
+   ]
+  },
+  {
+   "text": "冇",
+   "roman": [
+    "mao"
+   ]
+  },
+  {
+   "text": "夜",
+   "roman": [
+    "ya"
+   ]
+  },
+  {
+   "text": "有",
+   "roman": [
+    "yu"
+   ]
+  },
+  {
+   "text": "茶",
+   "roman": [
+    "ca"
+   ]
+  },
+  {
+   "text": "远",
+   "roman": [
+    "yen"
+   ]
+  },
+  {
+   "text": "遠",
+   "roman": [
+    "yen"
+   ]
+  },
+  {
+   "text": "雨",
+   "roman": [
+    "yi"
    ]
   }
  ]

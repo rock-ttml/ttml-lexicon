@@ -1,0 +1,206 @@
+{
+ "lang": "be",
+ "name": "白俄罗斯语",
+ "count": 33,
+ "source": "词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）",
+ "entries": [
+  {
+   "text": "б",
+   "roman": [
+    "b"
+   ]
+  },
+  {
+   "text": "з",
+   "roman": [
+    "z"
+   ]
+  },
+  {
+   "text": "а",
+   "roman": [
+    "a"
+   ]
+  },
+  {
+   "text": "ж",
+   "roman": [
+    "z"
+   ]
+  },
+  {
+   "text": "й",
+   "roman": [
+    "j"
+   ]
+  },
+  {
+   "text": "у",
+   "roman": [
+    "u"
+   ]
+  },
+  {
+   "text": "я",
+   "roman": [
+    "ja"
+   ]
+  },
+  {
+   "text": "ё",
+   "roman": [
+    "jo"
+   ]
+  },
+  {
+   "text": "’",
+   "roman": [
+    "’"
+   ]
+  },
+  {
+   "text": "і",
+   "roman": [
+    "i"
+   ]
+  },
+  {
+   "text": "ў",
+   "roman": [
+    "w"
+   ]
+  },
+  {
+   "text": "Г",
+   "roman": [
+    "g"
+   ]
+  },
+  {
+   "text": "П",
+   "roman": [
+    "p"
+   ]
+  },
+  {
+   "text": "в",
+   "roman": [
+    "v"
+   ]
+  },
+  {
+   "text": "д",
+   "roman": [
+    "d"
+   ]
+  },
+  {
+   "text": "е",
+   "roman": [
+    "e"
+   ]
+  },
+  {
+   "text": "к",
+   "roman": [
+    "k"
+   ]
+  },
+  {
+   "text": "л",
+   "roman": [
+    "l"
+   ]
+  },
+  {
+   "text": "м",
+   "roman": [
+    "m"
+   ]
+  },
+  {
+   "text": "н",
+   "roman": [
+    "n"
+   ]
+  },
+  {
+   "text": "о",
+   "roman": [
+    "o"
+   ]
+  },
+  {
+   "text": "р",
+   "roman": [
+    "r"
+   ]
+  },
+  {
+   "text": "с",
+   "roman": [
+    "s"
+   ]
+  },
+  {
+   "text": "т",
+   "roman": [
+    "t"
+   ]
+  },
+  {
+   "text": "ф",
+   "roman": [
+    "f"
+   ]
+  },
+  {
+   "text": "х",
+   "roman": [
+    "kh"
+   ]
+  },
+  {
+   "text": "ц",
+   "roman": [
+    "ts"
+   ]
+  },
+  {
+   "text": "ч",
+   "roman": [
+    "ch"
+   ]
+  },
+  {
+   "text": "ш",
+   "roman": [
+    "sh"
+   ]
+  },
+  {
+   "text": "ы",
+   "roman": [
+    "y"
+   ]
+  },
+  {
+   "text": "э",
+   "roman": [
+    "e"
+   ]
+  },
+  {
+   "text": "ю",
+   "roman": [
+    "yu"
+   ]
+  },
+  {
+   "text": "ґ",
+   "roman": [
+    "g"
+   ]
+  }
+ ]
+}
