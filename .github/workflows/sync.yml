@@ -3,7 +3,7 @@ name: 词库同步
 on:
   push:
     branches: [main]
-    paths: ["data/**", "contrib/**", "scripts/**", "logs/**"]
+    paths: ["data/**", "!data/index.json", "!data/meta/**", "contrib/**", "scripts/**", "logs/**"]
   schedule:
     - cron: "30 0 * * *"
   workflow_dispatch:
@@ -50,4 +50,5 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add data/ logs/ README.md STATS.md
           git commit -m "词库同步：校验/索引/统计自动更新"
-          git push
+          git pull --rebase origin main
+          git push || { git pull --rebase origin main && git push; }
