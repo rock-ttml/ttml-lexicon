@@ -454,11 +454,6 @@
    "source": "char-table:工具内置希腊字母转写表"
   },
   {
-   "text": "ς",
-   "roman": "s",
-   "source": "char-table:工具内置希腊字母转写表"
-  },
-  {
    "text": "ϊ",
    "roman": "i",
    "source": "char-table:工具内置希腊字母转写表"
@@ -15382,6 +15377,11 @@
    "text": "Μιχάλης Ρακιντζής",
    "roman": "michalis rakintzis",
    "source": "musicbrainz-cc0"
+  },
+  {
+   "text": "ς",
+   "roman": "s",
+   "source": "char-table:工具内置希腊字母转写表"
   }
  ]
 }
