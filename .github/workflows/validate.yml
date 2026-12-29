@@ -1,0 +1,30 @@
+name: 词库结构校验
+
+on:
+  push:
+    paths: ["data/**", "contrib/**", "scripts/**"]
+  pull_request:
+    paths: ["data/**", "contrib/**", "scripts/**"]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: 校验词库结构
+        run: python3 scripts/validate.py
+      - name: 索引统计与数据一致
+        run: |
+          python3 scripts/build_index.py
+          git diff --exit-code data/index.json || {
+            echo "data/index.json 与数据不一致，请本地跑 python3 scripts/build_index.py 后提交"
+            exit 1
+          }
