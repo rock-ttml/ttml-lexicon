@@ -1,0 +1,2662 @@
+{
+ "lang": "ar",
+ "name": "阿拉伯语",
+ "count": 531,
+ "entries": [
+  {
+   "text": "هل",
+   "roman": "hal",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "حلال",
+   "roman": "halal",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "جهاد",
+   "roman": "jihad",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "حماس",
+   "roman": "hamas",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "فتوى",
+   "roman": "fatwa",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "خليفة",
+   "roman": "kalifa",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "فاس",
+   "roman": "fas",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ملا",
+   "roman": "mulla",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "شيخ",
+   "roman": "sayk",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "شوكولاتة",
+   "roman": "sukulata",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "بريطاني",
+   "roman": "baritaniyy",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "مزاج",
+   "roman": "mizaj",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "كلم",
+   "roman": "kallama",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "صرب",
+   "roman": "saraba",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "رشد",
+   "roman": "rasada",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "سلم",
+   "roman": "silm",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "شرف",
+   "roman": "sarufa",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "حسن",
+   "roman": "hasuna",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "كلب",
+   "roman": "kalb",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "شجرة",
+   "roman": "sajara",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "دولار",
+   "roman": "dolar",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "قط",
+   "roman": "qattu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "و",
+   "roman": "waw",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "سمك",
+   "roman": "samak",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "شمس",
+   "roman": "sams",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "مصر",
+   "roman": "massara",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "اثنان",
+   "roman": "itnan",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ذهب",
+   "roman": "dahaba",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "مسجد",
+   "roman": "masjid",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "حمار",
+   "roman": "himar",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "مسلم",
+   "roman": "muslim",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "سلام",
+   "roman": "salam",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "سنت",
+   "roman": "sant",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "سمى",
+   "roman": "samma",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "نام",
+   "roman": "nama",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "اسم",
+   "roman": "ism",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "زوج",
+   "roman": "zawj",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "حريم",
+   "roman": "harim",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "نسخ",
+   "roman": "nasaka",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "موسيقى",
+   "roman": "musiqa",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "מלך",
+   "roman": "malik",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "لغة",
+   "roman": "luga",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "بنت",
+   "roman": "bint",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "صين",
+   "roman": "sin",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "فارسي",
+   "roman": "farisiyy",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "مترجم",
+   "roman": "mutarjim",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ر",
+   "roman": "ra",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "واحد",
+   "roman": "wahid",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "مرحبا",
+   "roman": "marhaban",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "مخازن",
+   "roman": "makazin",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "نجار",
+   "roman": "najjar",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "حاسوب",
+   "roman": "hasub",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "حجر",
+   "roman": "hajara",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "تايلاندي",
+   "roman": "taylandiyy",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "فيلسوف",
+   "roman": "faylasuf",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "فيلم",
+   "roman": "film",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "فيل",
+   "roman": "fil",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "لورد",
+   "roman": "lurd",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ملكة",
+   "roman": "malika",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "منظار",
+   "roman": "minzar",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "مندثر",
+   "roman": "mundatir",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "مخاط",
+   "roman": "mukat",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "قنفذ",
+   "roman": "qunfud",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "جمال",
+   "roman": "jamal",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "شارب",
+   "roman": "sarib",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "لحية",
+   "roman": "lihya",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "شجر",
+   "roman": "sajara",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "رمضان",
+   "roman": "ramadan",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "من",
+   "roman": "min",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "قاموس",
+   "roman": "qamus",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ب",
+   "roman": "b",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "روسية",
+   "roman": "rusiyya",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "بوتاسيوم",
+   "roman": "butasiyum",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ت",
+   "roman": "ta",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "حقيقة",
+   "roman": "haqiqa",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "جدا",
+   "roman": "jiddan",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "سيارة",
+   "roman": "sayyara",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "كتاب",
+   "roman": "kitab",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "حرف",
+   "roman": "harafa",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "صينية",
+   "roman": "siniyya",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "شاذ",
+   "roman": "sadd",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ثقافة",
+   "roman": "taqafa",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "فرنسية",
+   "roman": "faransiyya",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "مخزن",
+   "roman": "makzan",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "خزن",
+   "roman": "kazana",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "شغف",
+   "roman": "sagafa",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "هيام",
+   "roman": "huyam",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "نرجسية",
+   "roman": "narjisiyya",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ويكي",
+   "roman": "wiki",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "تركية",
+   "roman": "turkiyya",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "مسك",
+   "roman": "masaka",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "غبي",
+   "roman": "gabiya",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "قمر",
+   "roman": "qamara",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "صدر",
+   "roman": "sadara",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "باب",
+   "roman": "bab",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "بات",
+   "roman": "batt",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "بان",
+   "roman": "bana",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ولد",
+   "roman": "walada",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "رجل",
+   "roman": "rajila",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "حصان",
+   "roman": "hisan",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ستة",
+   "roman": "sitta",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "لول",
+   "roman": "lul",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ال",
+   "roman": "al-",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "كوبري",
+   "roman": "kubri",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ترجمة",
+   "roman": "tarjama",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "يوم",
+   "roman": "yawm",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "سنة",
+   "roman": "sana",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ليل",
+   "roman": "layl",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "لسان",
+   "roman": "lisan",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "دم",
+   "roman": "damma",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ام",
+   "roman": "am-",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "بالغ",
+   "roman": "balaga",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "قدم",
+   "roman": "qadama",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "نار",
+   "roman": "nar",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "مشى",
+   "roman": "masa",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "يد",
+   "roman": "yad",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "بحر",
+   "roman": "bahr",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "موز",
+   "roman": "mawz",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "جميل",
+   "roman": "jamil",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ممثلة",
+   "roman": "mumattila",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "صدا",
+   "roman": "sadda",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "قطر",
+   "roman": "qatara",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "نه",
+   "roman": "nahi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "جهاز",
+   "roman": "jihaz",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "سموات",
+   "roman": "samawat",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "صيني",
+   "roman": "siniyy",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "לילה",
+   "roman": "layla",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "לחם",
+   "roman": "lahm",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "قضيب",
+   "roman": "qadib",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ذكر",
+   "roman": "dakara",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "بيت",
+   "roman": "bayt",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "بقلاوة",
+   "roman": "baqlawa",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "فندق",
+   "roman": "funduq",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "سلطان",
+   "roman": "sultan",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ذرا",
+   "roman": "dara",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "يكون",
+   "roman": "yakunu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "كتب",
+   "roman": "kataba",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "حبيب",
+   "roman": "habib",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "شاش",
+   "roman": "sas",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "نماز",
+   "roman": "numazu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "بند",
+   "roman": "band",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "شاهين",
+   "roman": "sahin",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ذنب",
+   "roman": "danab",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "جبهة",
+   "roman": "jabha",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ظهر",
+   "roman": "zahara",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "دب",
+   "roman": "dabba",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "فم",
+   "roman": "fam",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "حوت",
+   "roman": "hut",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "منخر",
+   "roman": "minkar",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "منطقة",
+   "roman": "mintaqa",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "فخذ",
+   "roman": "fakid",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "زن",
+   "roman": "zin",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "شكرا",
+   "roman": "sukran",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "مرد",
+   "roman": "marada",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "صحح",
+   "roman": "sahhaha",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "موت",
+   "roman": "mawt",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "قفص",
+   "roman": "qafas",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "סבב",
+   "roman": "sabab",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "אבן",
+   "roman": "ibn",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "شهادة",
+   "roman": "sahada",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "فراشة",
+   "roman": "farasa",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "فراش",
+   "roman": "faras",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "اشتقاق",
+   "roman": "istiqaq",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ترجمان",
+   "roman": "turjuman",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "شوهر",
+   "roman": "suhira",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "تركي",
+   "roman": "turkiyy",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "تهران",
+   "roman": "tuhirrani",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ارتداد",
+   "roman": "irtidad",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "منة",
+   "roman": "munna",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "منت",
+   "roman": "mannat",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "موج",
+   "roman": "mawj",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "نظر",
+   "roman": "nazara",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "نهار",
+   "roman": "nahar",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "مجاهد",
+   "roman": "mujahid",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "مجاهدين",
+   "roman": "mujahidina",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "مجاهدون",
+   "roman": "mujahidun",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "مني",
+   "roman": "maniyy",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "قزيمي",
+   "roman": "quzimiyy",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "هذا",
+   "roman": "hada",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "طالب",
+   "roman": "talib",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "طلب",
+   "roman": "talaba",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "محرم",
+   "roman": "mahram",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "صفر",
+   "roman": "safira",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "شوال",
+   "roman": "suwal",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "السبت",
+   "roman": "as-sabt",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "مارس",
+   "roman": "marasa",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ديسمبر",
+   "roman": "disimbir",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "بازار",
+   "roman": "bazar",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "قطران",
+   "roman": "qatran",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "استمنا",
+   "roman": "istamna",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ثانية",
+   "roman": "taniya",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "دقيقة",
+   "roman": "daqiqa",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "شهر",
+   "roman": "sahr",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "اسمي",
+   "roman": "ismi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "نظام",
+   "roman": "nizam",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ملك",
+   "roman": "malak",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "الو",
+   "roman": "ilwi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "حكيم",
+   "roman": "hakim",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ولادة",
+   "roman": "wilada",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "قبة",
+   "roman": "qubba",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "تابوت",
+   "roman": "tabut",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "زيت",
+   "roman": "zayt",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "سبب",
+   "roman": "sabbaba",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "سيف",
+   "roman": "sayf",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "مثلي",
+   "roman": "mitliyy",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "قواميس",
+   "roman": "qawamis",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ميزان",
+   "roman": "mizan",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "تلا",
+   "roman": "tala",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "تمساح",
+   "roman": "timsah",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ملحون",
+   "roman": "malhun",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "جلابية",
+   "roman": "jallabiyya",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ناف",
+   "roman": "nafa",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "دور",
+   "roman": "dawwara",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "صلاة",
+   "roman": "salah",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "يهودي",
+   "roman": "yahudiyy",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "جرس",
+   "roman": "jarasa",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ناقوس",
+   "roman": "naqus",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "مختلف",
+   "roman": "muktalif",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "طريقة",
+   "roman": "tariqa",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "صوت",
+   "roman": "sawt",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "جدة",
+   "roman": "jadda",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "حركة",
+   "roman": "haraka",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "حركات",
+   "roman": "harakat",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "شمال",
+   "roman": "simal",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "حسب",
+   "roman": "hasaba",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "واجب",
+   "roman": "wajib",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "كامل",
+   "roman": "kamil",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "وقت",
+   "roman": "waqt",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "دين",
+   "roman": "din",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "سهل",
+   "roman": "sahl",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "شاهد",
+   "roman": "sahada",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "حكمة",
+   "roman": "hikma",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ناس",
+   "roman": "nas",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "كلمة",
+   "roman": "kalima",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "رصيد",
+   "roman": "rasid",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "سياسة",
+   "roman": "siyasa",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "خياط",
+   "roman": "kayyat",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "غرفة",
+   "roman": "gurfa",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "رف",
+   "roman": "raff",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "مدرسة",
+   "roman": "madrasa",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "حرب",
+   "roman": "hariba",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "كرسي",
+   "roman": "kursiyy",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "سوق",
+   "roman": "suq",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "طاولة",
+   "roman": "tawila",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "مدينة",
+   "roman": "madina",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "جيد",
+   "roman": "jayyid",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "مجنون",
+   "roman": "majnun",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "مفتوح",
+   "roman": "maftuh",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "حار",
+   "roman": "harr",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "مقفول",
+   "roman": "maqful",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "وسخ",
+   "roman": "wasika",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "في",
+   "roman": "fi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "فوق",
+   "roman": "fawqu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "مدير",
+   "roman": "mudir",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "هناك",
+   "roman": "hunaka",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "قلم",
+   "roman": "qalama",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "جريدة",
+   "roman": "jarida",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "سينما",
+   "roman": "sinama",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "منزل",
+   "roman": "manzil",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "مجلة",
+   "roman": "majalla",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "حكومة",
+   "roman": "hukuma",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "كسلان",
+   "roman": "kaslan",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "خاص",
+   "roman": "kass",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "قميص",
+   "roman": "qamis",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "رواية",
+   "roman": "riwaya",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "وزير",
+   "roman": "wazir",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "دقيق",
+   "roman": "daqiq",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "بذلة",
+   "roman": "badla",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "خبز",
+   "roman": "kabaza",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "دخل",
+   "roman": "dakala",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "زوجة",
+   "roman": "zawja",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "صباح",
+   "roman": "sabah",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "فجر",
+   "roman": "fajr",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "مهندس",
+   "roman": "muhandis",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "وجه",
+   "roman": "wajuha",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "محمد",
+   "roman": "muhammad",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ج",
+   "roman": "jim",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ح",
+   "roman": "hi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "د",
+   "roman": "dal",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ذ",
+   "roman": "dal",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ز",
+   "roman": "zay",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "س",
+   "roman": "sin",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ش",
+   "roman": "sin",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ص",
+   "roman": "sad",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ض",
+   "roman": "dad",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ط",
+   "roman": "t",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "غ",
+   "roman": "gayn",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ڧ",
+   "roman": "qaf",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ف",
+   "roman": "fa-",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ق",
+   "roman": "qaf",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ك",
+   "roman": "kaf",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ل",
+   "roman": "lam",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "م",
+   "roman": "mim",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ن",
+   "roman": "nun",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ه",
+   "roman": "-hu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ي",
+   "roman": "ya-",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "قهوة",
+   "roman": "qahwa",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "تراجمة",
+   "roman": "tarajima",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ريال",
+   "roman": "riyal",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ضد",
+   "roman": "didd",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "قولون",
+   "roman": "qulun",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "مزدوج",
+   "roman": "muzdawij",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "شهيد",
+   "roman": "sahid",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "جنس",
+   "roman": "jins",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "وقف",
+   "roman": "waqafa",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "النار",
+   "roman": "an-nar",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "سيب",
+   "roman": "sayyaba",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "دنيا",
+   "roman": "dunya",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "قطب",
+   "roman": "qataba",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "بت",
+   "roman": "batta",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "زنجي",
+   "roman": "zanjiyy",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "جمجمة",
+   "roman": "jumjuma",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "بالكاد",
+   "roman": "bi-l-kad",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "جانس",
+   "roman": "janasa",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "سو",
+   "roman": "saww",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "محيط",
+   "roman": "muhit",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "السرطان",
+   "roman": "as-saratan",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "سرطان",
+   "roman": "saratan",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "فروسية",
+   "roman": "furusiyya",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "بوق",
+   "roman": "buq",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "مال",
+   "roman": "mali",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ثلاثة",
+   "roman": "talata",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "خمسة",
+   "roman": "kamsa",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "انتر",
+   "roman": "intar",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ادر",
+   "roman": "idri",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "انتظار",
+   "roman": "intizar",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "تاريخ",
+   "roman": "tarik",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "امتحان",
+   "roman": "imtihan",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "دل",
+   "roman": "dalla",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "دن",
+   "roman": "dann",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "قسمة",
+   "roman": "qisma",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "قسمت",
+   "roman": "qasamtu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "غلط",
+   "roman": "galita",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "منظر",
+   "roman": "manzar",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "كوالا",
+   "roman": "kuwala",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "لن",
+   "roman": "lan",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "صمت",
+   "roman": "samata",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "بينما",
+   "roman": "baynama",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "متر",
+   "roman": "mitr",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "خط",
+   "roman": "katta",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "تنور",
+   "roman": "tanawwara",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "زهر",
+   "roman": "zahr",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "شرفة",
+   "roman": "surfa",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "زور",
+   "roman": "zawira",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "نفرت",
+   "roman": "nafartu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "خوش",
+   "roman": "kawwasa",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "خون",
+   "roman": "kawwana",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "زقاق",
+   "roman": "zuqaq",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "منخفض",
+   "roman": "munkafid",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "قضب",
+   "roman": "qadaba",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "فردوس",
+   "roman": "firdaws",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "سال",
+   "roman": "sala",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "جمل",
+   "roman": "jamala",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "تراجيم",
+   "roman": "tarajim",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "موسم",
+   "roman": "mawsim",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "منجرة",
+   "roman": "minjara",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "سننا",
+   "roman": "sananna",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "يوحنا",
+   "roman": "yawhana",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "بله",
+   "roman": "bulh",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "مار",
+   "roman": "mar",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "طاس",
+   "roman": "tas",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "كثافة",
+   "roman": "katafa",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "مملوك",
+   "roman": "mamluk",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "متقون",
+   "roman": "muttaqun",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "تلفن",
+   "roman": "talfana",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "رسول",
+   "roman": "rasul",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "لا",
+   "roman": "la",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "صدام",
+   "roman": "sidam",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "بوذا",
+   "roman": "buda",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "زبر",
+   "roman": "zabara",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "زبرة",
+   "roman": "zubra",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "زبور",
+   "roman": "zabur",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "مهبل",
+   "roman": "mahbil",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "لوطي",
+   "roman": "lutiyy",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "كس",
+   "roman": "kuss",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "تلفون",
+   "roman": "tilifun",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "هاتف",
+   "roman": "hatif",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "شطرنج",
+   "roman": "sitranj",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "نظرية",
+   "roman": "nazariyya",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "هنا",
+   "roman": "huna",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "نسر",
+   "roman": "nasr",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "نجمة",
+   "roman": "najma",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "بندورة",
+   "roman": "banadura",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "برج",
+   "roman": "burj",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "بيضة",
+   "roman": "bayda",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "مقبرة",
+   "roman": "maqbara",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "نحن",
+   "roman": "nahnu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "اكبر",
+   "roman": "ukbur",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "تمام",
+   "roman": "tamam",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "رطب",
+   "roman": "ratb",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "بارود",
+   "roman": "barud",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "اختر",
+   "roman": "iktar",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "طلسم",
+   "roman": "tilasm",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "مطلسم",
+   "roman": "mutalsam",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "قرمز",
+   "roman": "qirmiz",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "صبح",
+   "roman": "subh",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "مناقيش",
+   "roman": "manaqis",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "فلسفة",
+   "roman": "falsafa",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "מן",
+   "roman": "min",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "شخص",
+   "roman": "sakasa",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "غول",
+   "roman": "gul",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ازدحام",
+   "roman": "izdiham",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "حفظ",
+   "roman": "hafiza",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "مشمش",
+   "roman": "mismis",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "مشمس",
+   "roman": "musmis",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "سونا",
+   "roman": "sawna",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "مذهب",
+   "roman": "madhab",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "شاه",
+   "roman": "saha",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "توت",
+   "roman": "tut",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "شما",
+   "roman": "samma",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "تو",
+   "roman": "taww",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "لب",
+   "roman": "lubb",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ما",
+   "roman": "ma",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "هند",
+   "roman": "hannada",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ماه",
+   "roman": "maha",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "هم",
+   "roman": "hum",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "رم",
+   "roman": "ramma",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "برنج",
+   "roman": "biranj",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "بابا",
+   "roman": "baba",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "دهان",
+   "roman": "dihan",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "سر",
+   "roman": "sarra",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "مو",
+   "roman": "mu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "قلب",
+   "roman": "qalb",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "شاد",
+   "roman": "sada",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "بلبل",
+   "roman": "bulbul",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "زرد",
+   "roman": "zarada",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "دو",
+   "roman": "dawwi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "سه",
+   "roman": "sahhi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "سحر",
+   "roman": "sahar",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "قرمزي",
+   "roman": "qirmiziyy",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "مغرور",
+   "roman": "magrur",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "بد",
+   "roman": "budd",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "باد",
+   "roman": "bada",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "بهار",
+   "roman": "bahar",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "اسب",
+   "roman": "isbi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "صبر",
+   "roman": "sabara",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "صاحب",
+   "roman": "sahib",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "دوغ",
+   "roman": "dug",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "تبت",
+   "roman": "tabit",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "تومان",
+   "roman": "tuman",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "لباس",
+   "roman": "libas",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "مجلس",
+   "roman": "majlis",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "حق",
+   "roman": "haqqa",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "خلخال",
+   "roman": "kalkal",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "طلا",
+   "roman": "talan",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "رود",
+   "roman": "rudda",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "اتم",
+   "roman": "ittam",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "فرش",
+   "roman": "fars",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "دماغ",
+   "roman": "dimag",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "انقلاب",
+   "roman": "inqilab",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "دانا",
+   "roman": "dana",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "فقيه",
+   "roman": "faqih",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "اردن",
+   "roman": "irdin",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "زر",
+   "roman": "zarra",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "تخم",
+   "roman": "takima",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "سفر",
+   "roman": "safar",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "شب",
+   "roman": "sabba",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "بوس",
+   "roman": "baws",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "مه",
+   "roman": "mah",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "زدن",
+   "roman": "zidna",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "شدن",
+   "roman": "sidna",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "صبور",
+   "roman": "sabur",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ابد",
+   "roman": "ubdu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "حج",
+   "roman": "hajja",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "در",
+   "roman": "darra",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "بهمن",
+   "roman": "bahman",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "بخت",
+   "roman": "bukt",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "حمام",
+   "roman": "hammam",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "فردا",
+   "roman": "farada",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ول",
+   "roman": "walli",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ببر",
+   "roman": "babr",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "فلفل",
+   "roman": "filfil",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "انبه",
+   "roman": "inbah",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "خشخاش",
+   "roman": "kaskas",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "حال",
+   "roman": "hala",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "خرس",
+   "roman": "karisa",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "به",
+   "roman": "buh",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "دست",
+   "roman": "dast",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "جان",
+   "roman": "janin",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "مصرف",
+   "roman": "masrif",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "شنا",
+   "roman": "sanna",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ساحل",
+   "roman": "sahil",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "حجاب",
+   "roman": "hijab",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "شال",
+   "roman": "sala",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ناظر",
+   "roman": "nazir",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ثبت",
+   "roman": "tabat",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "هوا",
+   "roman": "hu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "فقط",
+   "roman": "faqat",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "اقتصاد",
+   "roman": "iqtisad",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "صابون",
+   "roman": "sabun",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "قول",
+   "roman": "qawl",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "خرما",
+   "roman": "karama",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "سماق",
+   "roman": "summaq",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "حافظ",
+   "roman": "hafaza",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "غاز",
+   "roman": "gazin",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "مخنوث",
+   "roman": "maknut",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "دوش",
+   "roman": "dus",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "طاووس",
+   "roman": "tawus",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "تخت",
+   "roman": "takt",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "قو",
+   "roman": "qawwi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "باز",
+   "roman": "baz",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "دولت",
+   "roman": "dawwaltu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "صورت",
+   "roman": "sawwartu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "الاحد",
+   "roman": "al-ahad",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "طلاق",
+   "roman": "talaq",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "انتخاب",
+   "roman": "intikab",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "لواط",
+   "roman": "liwat",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "مردن",
+   "roman": "maradna",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "شراب",
+   "roman": "sarab",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "هفت",
+   "roman": "hafat",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "مربوط",
+   "roman": "marbut",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "تن",
+   "roman": "tunn",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "والله",
+   "roman": "wal-lahi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "فرض",
+   "roman": "farada",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "خباز",
+   "roman": "kabbaz",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "داخل",
+   "roman": "dakala",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "خر",
+   "roman": "karra",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "سنجاب",
+   "roman": "sinjab",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "حلزون",
+   "roman": "halazun",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "نرم",
+   "roman": "narmi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "درة",
+   "roman": "durra",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "جاسوس",
+   "roman": "jasus",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ترس",
+   "roman": "turs",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "طب",
+   "roman": "tibb",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "مشت",
+   "roman": "masat",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "رخ",
+   "roman": "rakka",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "هدهد",
+   "roman": "hadhada",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "طوفان",
+   "roman": "tufan",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "سن",
+   "roman": "sanna",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "سنا",
+   "roman": "sana",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "حرم",
+   "roman": "haruma",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  }
+ ]
+}

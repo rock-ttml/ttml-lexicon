@@ -1,7 +1,7 @@
 {
  "lang": "chr",
  "name": "切罗基语",
- "count": 1500,
+ "count": 1650,
  "entries": [
   {
    "text": "ᏓᏓᏲᏍᎦ",
@@ -7501,6 +7501,756 @@
   {
    "text": "ᎦᏂᏍᏓ",
    "roman": "ganisda",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "Ꮪ",
+   "roman": "du",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "Ꮠ",
+   "roman": "so",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "Ꭰ",
+   "roman": "a",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "Ꭷ",
+   "roman": "ka",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ᎠᏂᏴᏫᏯ",
+   "roman": "aniyvwiya",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "Ꭱ",
+   "roman": "e",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "Ꭲ",
+   "roman": "i",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "Ꭳ",
+   "roman": "o",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "Ꭴ",
+   "roman": "u",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "Ꭵ",
+   "roman": "v",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "Ꭶ",
+   "roman": "ga",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "Ꭸ",
+   "roman": "ge",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "Ꭹ",
+   "roman": "gi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "Ꭺ",
+   "roman": "go",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "Ꭻ",
+   "roman": "gu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "Ꭼ",
+   "roman": "gv",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "Ꭽ",
+   "roman": "ha",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "Ꭾ",
+   "roman": "he",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "Ꭿ",
+   "roman": "hi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "Ꮀ",
+   "roman": "ho",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "Ꮁ",
+   "roman": "hu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "Ꮂ",
+   "roman": "hv",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "Ꮃ",
+   "roman": "la",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "Ꮄ",
+   "roman": "le",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "Ꮅ",
+   "roman": "li",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "Ꮆ",
+   "roman": "lo",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "Ꮇ",
+   "roman": "lu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "Ꮈ",
+   "roman": "lv",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "Ꮉ",
+   "roman": "ma",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "Ꮊ",
+   "roman": "me",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "Ꮋ",
+   "roman": "mi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "Ꮌ",
+   "roman": "mo",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "Ꮍ",
+   "roman": "mu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "Ꮏ",
+   "roman": "hna",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "Ꮐ",
+   "roman": "nah",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "Ꮑ",
+   "roman": "ne",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "Ꮓ",
+   "roman": "no",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "Ꮔ",
+   "roman": "nu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "Ꮕ",
+   "roman": "nv",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "Ꮖ",
+   "roman": "qua",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "Ꮗ",
+   "roman": "que",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "Ꮘ",
+   "roman": "qui",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "Ꮙ",
+   "roman": "quo",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "Ꮚ",
+   "roman": "quu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "Ꮛ",
+   "roman": "quv",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "Ꮜ",
+   "roman": "sa",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "Ꮞ",
+   "roman": "se",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "Ꮟ",
+   "roman": "si",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "Ꮡ",
+   "roman": "su",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "Ꮢ",
+   "roman": "sv",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "Ꮤ",
+   "roman": "ta",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "Ꮣ",
+   "roman": "da",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "Ꮦ",
+   "roman": "te",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "Ꮥ",
+   "roman": "de",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "Ꮧ",
+   "roman": "di",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "Ꮩ",
+   "roman": "do",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "Ꮨ",
+   "roman": "ti",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "Ꮫ",
+   "roman": "dv",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "Ꮬ",
+   "roman": "dla",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "Ꮮ",
+   "roman": "tle",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "Ꮱ",
+   "roman": "tlu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "Ꮰ",
+   "roman": "tlo",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "Ꮯ",
+   "roman": "tli",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "Ꮲ",
+   "roman": "tlv",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "Ꮳ",
+   "roman": "tsa",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "Ꮴ",
+   "roman": "tse",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "Ꮵ",
+   "roman": "tsi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "Ꮶ",
+   "roman": "tso",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "Ꮷ",
+   "roman": "tsu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "Ꮸ",
+   "roman": "tsv",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "Ꮹ",
+   "roman": "wa",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "Ꮺ",
+   "roman": "we",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "Ꮻ",
+   "roman": "wi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "Ꮼ",
+   "roman": "wo",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "Ꮽ",
+   "roman": "wu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "Ꮾ",
+   "roman": "wv",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "Ᏸ",
+   "roman": "ye",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "Ꮿ",
+   "roman": "ya",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "Ᏹ",
+   "roman": "yi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "Ᏺ",
+   "roman": "yo",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "Ᏻ",
+   "roman": "yu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "Ᏼ",
+   "roman": "yv",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ᏥᏌ",
+   "roman": "tsisa",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ᏔᏥᎩᏍᏔᏂ",
+   "roman": "tatsigistani",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "Ᏽ",
+   "roman": "mv",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ᏐᎢᎾ",
+   "roman": "soina",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ᏙᎾᏓᎪᎲᎢ",
+   "roman": "donadagohvi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ᎤᎿᎢ",
+   "roman": "uhnai",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ᏁᎳᎩ",
+   "roman": "nelagi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ᎧᎶᎡᏏᎠ",
+   "roman": "kaloesia",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ᎠᏂᏍᏆᏂ",
+   "roman": "anisquani",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ᏣᏆᏂᏱ",
+   "roman": "tsaquaniyi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ᏔᎾᏏ",
+   "roman": "tanasi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ᏚᏂᏂᏗ",
+   "roman": "duninidi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ᎠᎹᏰᏟ",
+   "roman": "amayetli",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ᏅᏓᎩ",
+   "roman": "nvdagi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ᎠᏂᏍᏆᏂᎢ",
+   "roman": "anisquanii",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ᎬᎿᎨᏍᏛ",
+   "roman": "gvhnagesdv",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ᏓᎵᏆ",
+   "roman": "daliqua",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "Ꭿ-",
+   "roman": "hi-",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ᎠᏂ-",
+   "roman": "ani-",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "Ꮧ-",
+   "roman": "di-",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ᎠᎦᏘᏏ",
+   "roman": "agatisi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ᏗᎪᏪᎵᏍᎩ",
+   "roman": "digowelisgi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ᎤᏪᎾᎢ",
+   "roman": "uwenai",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ᏥᏆᎴᏆᎳ",
+   "roman": "tsiqualequala",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ᏓᎵᏔᏕᎦ",
+   "roman": "dalitadega",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ᎦᏅᏅᎢ",
+   "roman": "ganvnvi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ᎦᎦᎶᎢ",
+   "roman": "gagaloi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ᎦᏃᎨᏂ",
+   "roman": "ganogeni",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ᎦᏰᏌᏛᎢ",
+   "roman": "gayesadvi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ᎪᏣᏁᎠ",
+   "roman": "gotsanea",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ᎠᏆᏲᎯᎭ",
+   "roman": "aquayohiha",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ᎪᏪᎵᎠ",
+   "roman": "gowelia",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ᎤᏰᏑᎧᎸᎢ",
+   "roman": "uyesukalvi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ᎤᎵᏍᏆᎸᏗ",
+   "roman": "ulisqualvdi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ᎧᎾᏌᏛᎢ",
+   "roman": "kanasadvi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ᏔᎹᏟ",
+   "roman": "tamatli",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ᎤᏓᏅᏅᎢ",
+   "roman": "udanvnvi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ᎤᎿᏍᏆᎶᎠ",
+   "roman": "uhnasqualoa",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ᎤᎿᏑᎦᏢᎢ",
+   "roman": "uhnasugatlvi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ᎠᏍᏉᎭᎸᏂᎭ",
+   "roman": "asquohalvniha",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ᎤᏍᏉᏟᎢ",
+   "roman": "usquotlii",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ᎤᏓᏅᏙ",
+   "roman": "udanvdo",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ᎤᏍᎧ",
+   "roman": "uska",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ᏩᏚᎾ",
+   "roman": "waduna",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ᎠᎦᏐᏍᎬᎢ",
+   "roman": "agasosgvi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ᎦᏌᏙᏍᎦ",
+   "roman": "gasadosga",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ᏉᎦ",
+   "roman": "quoga",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ᎠᏓᎨᎭ",
+   "roman": "adageha",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ᎠᏂᏟᎾ",
+   "roman": "anitlina",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ᎠᏍᏘ",
+   "roman": "asti",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ᎠᏯᏙᏢᎢ",
+   "roman": "ayadotlvi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ᏗᎦᏘᏗᎢ",
+   "roman": "digatidii",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ᏓᎴᎲᏍᎦ",
+   "roman": "dalehvsga",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ᏕᎦᏚᎲᏍᎦ",
+   "roman": "degaduhvsga",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ᎤᏅᏉᎳᏛᎢ",
+   "roman": "unvquoladvi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ᏧᏴᏢᎢ",
+   "roman": "tsuyvtlvi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ᏧᎦᎾᏮᎢ",
+   "roman": "tsuganawvi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ᏐᎦᎴᏂ",
+   "roman": "sogaleni",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ᎣᎦᎳᎰᎹ",
+   "roman": "ogalahoma",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ᏎᎷᏱ",
+   "roman": "seluyi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ᎤᎾᎵᎪᎭ",
+   "roman": "unaligoha",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ᎧᎶᏩᏓ",
+   "roman": "kalowada",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ᏩᏲᎻ",
+   "roman": "wayomi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ᎡᎳᏆᎹ",
+   "roman": "elaquama",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ᎢᎳᏆᎹ",
+   "roman": "ilaquama",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ᏓᏂᎳᏫᎦ",
+   "roman": "danilawiga",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ᏕᎦᎾᏗᏫᏍᎦ",
+   "roman": "deganadiwisga",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ᏑᏒᎯᏓ",
+   "roman": "susvhida",
    "source": "wiktionary-kaikki-cc-by-sa"
   }
  ]

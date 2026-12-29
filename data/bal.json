@@ -1,0 +1,757 @@
+{
+ "lang": "bal",
+ "name": "俾路支语",
+ "count": 150,
+ "entries": [
+  {
+   "text": "نام",
+   "roman": "nam",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "پاد",
+   "roman": "pad",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "نان",
+   "roman": "nan",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "من",
+   "roman": "man",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "زمستان",
+   "roman": "zamistan",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "قدم",
+   "roman": "qadam",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "کس",
+   "roman": "kas",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "گردن",
+   "roman": "gardin",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "شیر",
+   "roman": "sir",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "مرد",
+   "roman": "mard",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "انسانی",
+   "roman": "insani",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "گاڑی",
+   "roman": "gari",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "گوشت",
+   "roman": "gost",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "مردم",
+   "roman": "mardum",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "بت",
+   "roman": "but",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "آپ",
+   "roman": "ap",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ہزار",
+   "roman": "hazar",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "پل",
+   "roman": "pull",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "الگ",
+   "roman": "illag",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "بیر",
+   "roman": "bir",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "چار",
+   "roman": "car",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "دل",
+   "roman": "dil",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "گند",
+   "roman": "gund",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "پنیر",
+   "roman": "paner",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "جنگ",
+   "roman": "jang",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "دوست",
+   "roman": "dost",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "سال",
+   "roman": "sal",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "مار",
+   "roman": "mar",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "خدا",
+   "roman": "xuda",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ادا",
+   "roman": "ida",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "پاکستان",
+   "roman": "pakestan",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "زمین",
+   "roman": "zamin",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "سر",
+   "roman": "sar",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "سنگ",
+   "roman": "sang",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "بلبل",
+   "roman": "bulbul",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "زرد",
+   "roman": "zird",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "دو",
+   "roman": "do",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "سحر",
+   "roman": "sihr",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "کوہ",
+   "roman": "koh",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "مرگ",
+   "roman": "murg",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ماہی",
+   "roman": "mahi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "گوش",
+   "roman": "gos",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "طلا",
+   "roman": "tala",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "آسان",
+   "roman": "asan",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "زر",
+   "roman": "zarr",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "سنگین",
+   "roman": "sangin",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "شکر",
+   "roman": "sakar",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "دست",
+   "roman": "dast",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "نو",
+   "roman": "no",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "دامن",
+   "roman": "daman",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "انگور",
+   "roman": "angur",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "انب",
+   "roman": "anb",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "راست",
+   "roman": "rast",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "پنج",
+   "roman": "panj",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "شش",
+   "roman": "sas",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "جگر",
+   "roman": "jagar",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ارزان",
+   "roman": "arzan",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "جوان",
+   "roman": "jawan",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "آسمان",
+   "roman": "asman",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "میش",
+   "roman": "mes",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "بیست",
+   "roman": "bist",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "صد",
+   "roman": "sad",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "برگ",
+   "roman": "barag",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "دیگ",
+   "roman": "dayag",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "گرگ",
+   "roman": "girag",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "سوپ",
+   "roman": "sop",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "گور",
+   "roman": "gwar",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "دف",
+   "roman": "daf",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "پیر",
+   "roman": "pir",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "مس",
+   "roman": "miss",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "گام",
+   "roman": "gam",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "چاپ",
+   "roman": "cap",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "چمچہ",
+   "roman": "camca",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "شہد",
+   "roman": "sahad",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "فقیر",
+   "roman": "faqir",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "گران",
+   "roman": "gran",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "دشمن",
+   "roman": "dusman",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "چک",
+   "roman": "cukk",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "دار",
+   "roman": "dar",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "قہوہ",
+   "roman": "qahwa",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "لعب",
+   "roman": "la'b",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "جادو",
+   "roman": "jadu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "گانڈو",
+   "roman": "gando",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "پت",
+   "roman": "pit",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "چپ",
+   "roman": "capp",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "کور",
+   "roman": "kor",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "مہمان",
+   "roman": "mihman",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "درس",
+   "roman": "darsun",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ء",
+   "roman": "u",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "اسپ",
+   "roman": "asp",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "جواب",
+   "roman": "jawab",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "مات",
+   "roman": "mat",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "بلوچی",
+   "roman": "baloci",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "سلا",
+   "roman": "sala",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "تاج",
+   "roman": "taj",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ہر",
+   "roman": "har",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "جن",
+   "roman": "jan",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "دود",
+   "roman": "dod",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "جو",
+   "roman": "joho",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "جہاز",
+   "roman": "jahaz",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "سوال",
+   "roman": "sawal",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "روگ",
+   "roman": "rawag",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ناچ",
+   "roman": "nac",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "نی",
+   "roman": "ni",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "نوک",
+   "roman": "nok",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "آس",
+   "roman": "as",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "برز",
+   "roman": "burz",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "چاشت",
+   "roman": "cast",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "گرک",
+   "roman": "gurk",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "پس",
+   "roman": "pis",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "فرق",
+   "roman": "farq",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "نون",
+   "roman": "nun",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ے",
+   "roman": "ye",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "مثال",
+   "roman": "misal",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "مشک",
+   "roman": "musk",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "گلو",
+   "roman": "galo",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ورگ",
+   "roman": "warag",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "مور",
+   "roman": "mor",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "چم",
+   "roman": "camm",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "پونز",
+   "roman": "ponz",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "کپوت",
+   "roman": "kapot",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "سبک",
+   "roman": "sabak",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "سپاہی",
+   "roman": "sapahi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "جڑ",
+   "roman": "jur",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ارمان",
+   "roman": "arman",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "کنگ",
+   "roman": "kanag",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "دستگ",
+   "roman": "dastag",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "واد",
+   "roman": "wad",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "دنتان",
+   "roman": "dantan",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "دتھاں",
+   "roman": "dathan",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "دپ",
+   "roman": "dap",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "چھم",
+   "roman": "cham",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "آسن",
+   "roman": "asan",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "مرچ",
+   "roman": "mirc",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "کوپگ",
+   "roman": "kawpag",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "پژم",
+   "roman": "pazm",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "نگن",
+   "roman": "nagan",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "زوان",
+   "roman": "zawan",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ماس",
+   "roman": "mas",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "برپ",
+   "roman": "barp",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "زانگ",
+   "roman": "zanag",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "باگ",
+   "roman": "bag",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "امب",
+   "roman": "amb",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "چات",
+   "roman": "cat",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "شدیگ",
+   "roman": "sudig",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "گژنگ",
+   "roman": "guznag",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ترسگ",
+   "roman": "tursag",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "کاسگ",
+   "roman": "kasag",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "مم",
+   "roman": "mamm",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "جنت",
+   "roman": "jannat",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  }
+ ]
+}

@@ -1,7 +1,7 @@
 {
  "lang": "kl",
  "name": "格陵兰语",
- "count": 1500,
+ "count": 1643,
  "entries": [
   {
    "text": "tuugaalik",
@@ -7501,6 +7501,721 @@
   {
    "text": "pulaarpoq",
    "roman": "pulaarpoq",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "juulli",
+   "roman": "juulli",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ataasinngorneq",
+   "roman": "ataasinngorneq",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "marlunngorneq",
+   "roman": "marlunngorneq",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "pingasunngorneq",
+   "roman": "pingasunngorneq",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "sisamanngorneq",
+   "roman": "sisamanngorneq",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "tallimanngorneq",
+   "roman": "tallimanngorneq",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "arfininngorneq",
+   "roman": "arfininngorneq",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "Pukkitsormiut",
+   "roman": "pukkitsormiut",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "Naalagaaffeqatigiit",
+   "roman": "naalagaaffeqatigiit",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "Islandi",
+   "roman": "islandi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "Savalimmiut",
+   "roman": "savalimmiut",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "Finlandi",
+   "roman": "finlandi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "Estlandi",
+   "roman": "estlandi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "Letlandi",
+   "roman": "letlandi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "Litaueni",
+   "roman": "litaueni",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "Poleni",
+   "roman": "poleni",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "Frankrigi",
+   "roman": "frankrigi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "Schweizi",
+   "roman": "schweizi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "Hvideruslandi",
+   "roman": "hvideruslandi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "Ruslandi",
+   "roman": "ruslandi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "januaari",
+   "roman": "januaari",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "februaari",
+   "roman": "februaari",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "apriili",
+   "roman": "apriili",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "aggusti",
+   "roman": "aggusti",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "septembari",
+   "roman": "septembari",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "oktobari",
+   "roman": "oktobari",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "novembari",
+   "roman": "novembari",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "decembari",
+   "roman": "decembari",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "svenskisut",
+   "roman": "svenskisut",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "islandimiusut",
+   "roman": "islandimiusut",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "norskisut",
+   "roman": "norskisut",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "qallunaatut",
+   "roman": "qallunaatut",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "tyskisut",
+   "roman": "tyskisut",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "hollandimiutut",
+   "roman": "hollandimiutut",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "tulorutsitut",
+   "roman": "tulorutsitut",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "polenimiutut",
+   "roman": "polenimiutut",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "Tjekkia",
+   "roman": "tjekkia",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "Hollandi",
+   "roman": "hollandi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "Irlandi",
+   "roman": "irlandi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "amharisut",
+   "roman": "amharisut",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "aleutisut",
+   "roman": "aleutisut",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "-li",
+   "roman": "-li",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "Malaki",
+   "roman": "malaki",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "Mati",
+   "roman": "mati",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "Saqqaq",
+   "roman": "saqqaq",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "Najaaraq",
+   "roman": "najaaraq",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "Najannguaq",
+   "roman": "najannguaq",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "Nukannguaq",
+   "roman": "nukannguaq",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "Aqqalu",
+   "roman": "aqqalu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "Erneeraq",
+   "roman": "erneeraq",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "Inunnguaq",
+   "roman": "inunnguaq",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "Paneeraq",
+   "roman": "paneeraq",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "Paninnguaq",
+   "roman": "paninnguaq",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "Paarnannguaq",
+   "roman": "paarnannguaq",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "Pilunnguaq",
+   "roman": "pilunnguaq",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "Arnannguaq",
+   "roman": "arnannguaq",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "Uiloq",
+   "roman": "uiloq",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "Minik",
+   "roman": "minik",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "Nivi",
+   "roman": "nivi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "Pilutannguaq",
+   "roman": "pilutannguaq",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "Aviaaja",
+   "roman": "aviaaja",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "Ivalu",
+   "roman": "ivalu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "Pipaluk",
+   "roman": "pipaluk",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "Naasunnguaq",
+   "roman": "naasunnguaq",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "Aputsiaq",
+   "roman": "aputsiaq",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "Salik",
+   "roman": "salik",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "Akisooq",
+   "roman": "akisooq",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "Paarma",
+   "roman": "paarma",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "Aaju",
+   "roman": "aaju",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "Aajunnguaq",
+   "roman": "aajunnguaq",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "Angerla",
+   "roman": "angerla",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "Angerlannguaq",
+   "roman": "angerlannguaq",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "Angerlartoq",
+   "roman": "angerlartoq",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "Angerlartunnguaq",
+   "roman": "angerlartunnguaq",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "Aminnguaq",
+   "roman": "aminnguaq",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "Avataq",
+   "roman": "avataq",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "Avatannguaq",
+   "roman": "avatannguaq",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "Aviaq",
+   "roman": "aviaq",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "Ilasiaq",
+   "roman": "ilasiaq",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "Inaluk",
+   "roman": "inaluk",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "Inuuteq",
+   "roman": "inuuteq",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "Inutsiaq",
+   "roman": "inutsiaq",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "Ivinnguaq",
+   "roman": "ivinnguaq",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "Kikivik",
+   "roman": "kikivik",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "Kikkik",
+   "roman": "kikkik",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "Kuluk",
+   "roman": "kuluk",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "Kulunnguaq",
+   "roman": "kulunnguaq",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "Kunuk",
+   "roman": "kunuk",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "Oquna",
+   "roman": "oquna",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "Kimmernaq",
+   "roman": "kimmernaq",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "Nivikka",
+   "roman": "nivikka",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "Qunaaq",
+   "roman": "qunaaq",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "Qulutak",
+   "roman": "qulutak",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "Qulutana",
+   "roman": "qulutana",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "Qulutaq",
+   "roman": "qulutaq",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "Qulutannguaq",
+   "roman": "qulutannguaq",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "Qupanuk",
+   "roman": "qupanuk",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "Qaaqqutsiaq",
+   "roman": "qaaqqutsiaq",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "Utertoq",
+   "roman": "utertoq",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "Utertunnguaq",
+   "roman": "utertunnguaq",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "Masauna",
+   "roman": "masauna",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "Masaana",
+   "roman": "masaana",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "Serminnguaq",
+   "roman": "serminnguaq",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "Masaatsiaq",
+   "roman": "masaatsiaq",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "Masaitsiaq",
+   "roman": "masaitsiaq",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "Maannguaq",
+   "roman": "maannguaq",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "Meqqusaaq",
+   "roman": "meqqusaaq",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "Qivioq",
+   "roman": "qivioq",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "Parnuuna",
+   "roman": "parnuuna",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "Palleq",
+   "roman": "palleq",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "Sikkerneq",
+   "roman": "sikkerneq",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "Sikkerninnguaq",
+   "roman": "sikkerninnguaq",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "Sikkersoq",
+   "roman": "sikkersoq",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "Tupaarnaq",
+   "roman": "tupaarnaq",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "Tukummeq",
+   "roman": "tukummeq",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "Natuk",
+   "roman": "natuk",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "Taatsiaq",
+   "roman": "taatsiaq",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "Taatsiannguaq",
+   "roman": "taatsiannguaq",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "-qaqï",
+   "roman": "-qaqi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "-qqammer",
+   "roman": "-qqammer",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "-nnguaq",
+   "roman": "-nnguaq",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "Atangana",
+   "roman": "atangana",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "Kuuna",
+   "roman": "kuuna",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "Norsaq",
+   "roman": "norsaq",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "Qunerseeq",
+   "roman": "qunerseeq",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "Suersaq",
+   "roman": "suersaq",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "-giit",
+   "roman": "-giit",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "-kkaaq",
+   "roman": "-kkaaq",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "-lisaq",
+   "roman": "-lisaq",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "-nisaq",
+   "roman": "-nisaq",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "-mineq",
+   "roman": "-mineq",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "-minaatsiaq",
+   "roman": "-minaatsiaq",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "-mioq",
+   "roman": "-mioq",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "-usaaq",
+   "roman": "-usaaq",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "-usaq",
+   "roman": "-usaq",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "-kkut",
+   "roman": "-kkut",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "-lleq",
+   "roman": "-lleq",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "-paaluit",
+   "roman": "-paaluit",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "-gigaluaq",
+   "roman": "-gigaluaq",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "-galuaq",
+   "roman": "-galuaq",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "-innaq",
+   "roman": "-innaq",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "-kassak",
+   "roman": "-kassak",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "-kasik",
+   "roman": "-kasik",
    "source": "wiktionary-kaikki-cc-by-sa"
   }
  ]

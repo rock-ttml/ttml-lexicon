@@ -10,7 +10,7 @@
 <!-- lexicon-auto:start -->
 ## 词库一览
 
-**81,345** 条词表 · **69,791** 字单字表 · 覆盖 **27/46** 种语言 · 更新 2026-12-29
+**91,700** 条词表 · **69,791** 字单字表 · 覆盖 **31/46** 种语言 · 更新 2026-12-29
 
 ### 🆕 最近新增
 
@@ -18,23 +18,38 @@
 
 | 词 | 读音 | 语言 |
 | --- | --- | --- |
-| in | in | 闽南语 |
-| sun | sun | 闽南语 |
-| it | it | 闽南语 |
-| pit | pit | 闽南语 |
-| at | at | 闽南语 |
-| ban | ban | 闽南语 |
-| bat | bat | 闽南语 |
-| chat | chat | 闽南语 |
-| ke | ke | 闽南语 |
-| hit | hit | 闽南语 |
+| هل | hal | 阿拉伯语 |
+| حلال | halal | 阿拉伯语 |
+| جهاد | jihad | 阿拉伯语 |
+| حماس | hamas | 阿拉伯语 |
+| فتوى | fatwa | 阿拉伯语 |
+| خليفة | kalifa | 阿拉伯语 |
+| فاس | fas | 阿拉伯语 |
+| ملا | mulla | 阿拉伯语 |
+| شيخ | sayk | 阿拉伯语 |
+| شوكولاتة | sukulata | 阿拉伯语 |
 
 ### ✨ 优化变化
 
-质量评分 151136 条（均分 22.2）· 淘汰低质 0 条 · 冲突择优 0 处 · 词表/单字表冲突 829 处（以词表为准）
+质量评分 162033 条（均分 22.6）· 淘汰低质 0 条 · 冲突择优 63 处 · 词表/单字表冲突 829 处（以词表为准）
+
+择优：
+
+| 词 | 保留 | 淘汰 | 语言 |
+| --- | --- | --- | --- |
+| kainui | kainui | kainui | 夏威夷语 |
+| noa | noa | noa | 夏威夷语 |
+| mika | mika | mika | 夏威夷语 |
+| hana | hana | hana | 夏威夷语 |
+| lani | lani | lani | 夏威夷语 |
+| maile | maile | maile | 夏威夷语 |
+| pua | pua | pua | 夏威夷语 |
+| aloha | aloha | aloha | 夏威夷语 |
+| momi | momi | momi | 夏威夷语 |
+| koa | koa | koa | 夏威夷语 |
 
 <details>
-<summary><b>🌐 各语言条数（38 种，点开看）</b></summary>
+<summary><b>🌐 各语言条数（46 种，点开看）</b></summary>
 
 | 语言 | 词表 | 单字表 |
 | --- | ---: | ---: |
@@ -48,38 +63,46 @@
 | [赣语](data/gan.json) | 3,000 | 3,859 |
 | [蛮讲话（温州泰顺）](data/zhuji.json) | 3,000 | 3,532 |
 | [日语](data/ja.json) | 2,626 | 755 |
-| [希腊语](data/el.json) | 3,060 | 36 |
+| [希腊语](data/el.json) | 3,076 | 36 |
 | [泰语](data/th.json) | 3,085 | 0 |
-| [希伯来语](data/he.json) | 3,030 | 0 |
+| [希伯来语](data/he.json) | 3,060 | 0 |
+| [白俄罗斯语](data/be.json) | 3,000 | 0 |
+| [马其顿语](data/mk.json) | 3,000 | 0 |
 | [普通话](data/zh.json) | 3,000 | 0 |
 | [印地语](data/hi.json) | 2,876 | 0 |
 | [乌克兰语](data/uk.json) | 2,687 | 0 |
-| [俄语](data/ru.json) | 2,032 | 47 |
+| [印尼语](data/id.json) | 2,469 | 0 |
+| [俄语](data/ru.json) | 2,062 | 47 |
+| [切罗基语](data/chr.json) | 1,650 | 0 |
+| [格陵兰语](data/kl.json) | 1,643 | 0 |
 | [闽南语](data/nan.json) | 1,627 | 0 |
 | [韩语](data/ko.json) | 1,574 | 0 |
 | [越南语](data/vi.json) | 1,534 | 0 |
-| [切罗基语](data/chr.json) | 1,500 | 0 |
+| [纳瓦霍语](data/nv.json) | 1,531 | 0 |
 | [意大利语](data/it.json) | 1,500 | 0 |
-| [格陵兰语](data/kl.json) | 1,500 | 0 |
 | [荷兰语](data/nl.json) | 1,500 | 0 |
-| [纳瓦霍语](data/nv.json) | 1,500 | 0 |
 | [瑞典语](data/sv.json) | 1,500 | 0 |
-| [奥吉布瓦语](data/oj.json) | 1,325 | 0 |
-| [毛利语](data/mi.json) | 1,303 | 0 |
-| [克丘亚语](data/qu.json) | 1,270 | 0 |
+| [毛利语](data/mi.json) | 1,438 | 0 |
+| [奥吉布瓦语](data/oj.json) | 1,406 | 0 |
+| [克丘亚语](data/qu.json) | 1,296 | 0 |
 | [匈牙利语](data/hu.json) | 1,075 | 0 |
-| [帕皮阿门托语](data/pap.json) | 957 | 0 |
-| [夏威夷语](data/haw.json) | 922 | 0 |
+| [夏威夷语](data/haw.json) | 1,049 | 0 |
+| [帕皮阿门托语](data/pap.json) | 980 | 0 |
+| [阿拉伯语](data/ar.json) | 531 | 0 |
 | [斐济语](data/fj.json) | 412 | 0 |
 | [萨摩亚语](data/sm.json) | 410 | 0 |
 | [因纽特语](data/iu.json) | 364 | 0 |
 | [汤加语](data/to.json) | 251 | 0 |
 | [古苗语](data/gumiao.json) | 174 | 0 |
+| [俾路支语](data/bal.json) | 150 | 0 |
+| [信德语](data/sd.json) | 150 | 0 |
+| [土库曼语](data/tk.json) | 150 | 0 |
 | [苗语](data/hmn.json) | 142 | 0 |
+| [维吾尔语](data/ug.json) | 113 | 0 |
 
 已建表待积累：英语、西班牙语（歌词库出现或抓包到即自动填充）
 
-缺口语言：ar、fa、mr、bg、sr、mk、be、id、ms、tl、fr、de、pt、tr、pl、cs、da、fi、ro（靠每日抓包、大模型补读与贡献积累）
+缺口语言：fa、mr、bg、sr、ms、tl、fr、de、pt、tr、pl、cs、da、fi、ro（靠每日抓包、大模型补读与贡献积累）
 
 </details>
 

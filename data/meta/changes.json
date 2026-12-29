@@ -1,21 +1,17 @@
 {
  "updated": "2026-12-29",
  "summary": {
-  "entries_scored": 151136,
-  "avg_score": 22.2,
+  "entries_scored": 162033,
+  "avg_score": 22.6,
   "pruned_low_quality": 0,
-  "conflicts_resolved_high_freq": 0,
+  "conflicts_resolved_high_freq": 63,
   "word_char_conflicts": 829,
   "word_char_resolution": "词表读音优先(更具体),单字表保留作兜底",
   "missing_langs": [
-   "ar",
    "fa",
    "mr",
    "bg",
    "sr",
-   "mk",
-   "be",
-   "id",
    "ms",
    "tl",
    "fr",
@@ -30,6 +26,574 @@
   ]
  },
  "pruned": [],
- "resolved": [],
+ "resolved": [
+  {
+   "lang": "haw",
+   "name": "夏威夷语",
+   "text": "kainui",
+   "kept": "kainui",
+   "dropped": "kainui",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "reason": "冲突择优(高分/高频)"
+  },
+  {
+   "lang": "haw",
+   "name": "夏威夷语",
+   "text": "noa",
+   "kept": "noa",
+   "dropped": "noa",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "reason": "冲突择优(高分/高频)"
+  },
+  {
+   "lang": "haw",
+   "name": "夏威夷语",
+   "text": "mika",
+   "kept": "mika",
+   "dropped": "mika",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "reason": "冲突择优(高分/高频)"
+  },
+  {
+   "lang": "haw",
+   "name": "夏威夷语",
+   "text": "hana",
+   "kept": "hana",
+   "dropped": "hana",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "reason": "冲突择优(高分/高频)"
+  },
+  {
+   "lang": "haw",
+   "name": "夏威夷语",
+   "text": "lani",
+   "kept": "lani",
+   "dropped": "lani",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "reason": "冲突择优(高分/高频)"
+  },
+  {
+   "lang": "haw",
+   "name": "夏威夷语",
+   "text": "maile",
+   "kept": "maile",
+   "dropped": "maile",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "reason": "冲突择优(高分/高频)"
+  },
+  {
+   "lang": "haw",
+   "name": "夏威夷语",
+   "text": "pua",
+   "kept": "pua",
+   "dropped": "pua",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "reason": "冲突择优(高分/高频)"
+  },
+  {
+   "lang": "haw",
+   "name": "夏威夷语",
+   "text": "aloha",
+   "kept": "aloha",
+   "dropped": "aloha",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "reason": "冲突择优(高分/高频)"
+  },
+  {
+   "lang": "haw",
+   "name": "夏威夷语",
+   "text": "momi",
+   "kept": "momi",
+   "dropped": "momi",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "reason": "冲突择优(高分/高频)"
+  },
+  {
+   "lang": "haw",
+   "name": "夏威夷语",
+   "text": "koa",
+   "kept": "koa",
+   "dropped": "koa",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "reason": "冲突择优(高分/高频)"
+  },
+  {
+   "lang": "haw",
+   "name": "夏威夷语",
+   "text": "ikaika",
+   "kept": "ikaika",
+   "dropped": "ikaika",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "reason": "冲突择优(高分/高频)"
+  },
+  {
+   "lang": "haw",
+   "name": "夏威夷语",
+   "text": "lono",
+   "kept": "lono",
+   "dropped": "lono",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "reason": "冲突择优(高分/高频)"
+  },
+  {
+   "lang": "haw",
+   "name": "夏威夷语",
+   "text": "pele",
+   "kept": "pele",
+   "dropped": "pele",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "reason": "冲突择优(高分/高频)"
+  },
+  {
+   "lang": "haw",
+   "name": "夏威夷语",
+   "text": "hina",
+   "kept": "hina",
+   "dropped": "hina",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "reason": "冲突择优(高分/高频)"
+  },
+  {
+   "lang": "haw",
+   "name": "夏威夷语",
+   "text": "laka",
+   "kept": "laka",
+   "dropped": "laka",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "reason": "冲突择优(高分/高频)"
+  },
+  {
+   "lang": "haw",
+   "name": "夏威夷语",
+   "text": "nohea",
+   "kept": "nohea",
+   "dropped": "nohea",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "reason": "冲突择优(高分/高频)"
+  },
+  {
+   "lang": "haw",
+   "name": "夏威夷语",
+   "text": "kaimana",
+   "kept": "kaimana",
+   "dropped": "kaimana",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "reason": "冲突择优(高分/高频)"
+  },
+  {
+   "lang": "haw",
+   "name": "夏威夷语",
+   "text": "melia",
+   "kept": "melia",
+   "dropped": "melia",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "reason": "冲突择优(高分/高频)"
+  },
+  {
+   "lang": "haw",
+   "name": "夏威夷语",
+   "text": "mahina",
+   "kept": "mahina",
+   "dropped": "mahina",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "reason": "冲突择优(高分/高频)"
+  },
+  {
+   "lang": "haw",
+   "name": "夏威夷语",
+   "text": "makana",
+   "kept": "makana",
+   "dropped": "makana",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "reason": "冲突择优(高分/高频)"
+  },
+  {
+   "lang": "haw",
+   "name": "夏威夷语",
+   "text": "moana",
+   "kept": "moana",
+   "dropped": "moana",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "reason": "冲突择优(高分/高频)"
+  },
+  {
+   "lang": "haw",
+   "name": "夏威夷语",
+   "text": "mele",
+   "kept": "mele",
+   "dropped": "mele",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "reason": "冲突择优(高分/高频)"
+  },
+  {
+   "lang": "haw",
+   "name": "夏威夷语",
+   "text": "loke",
+   "kept": "loke",
+   "dropped": "loke",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "reason": "冲突择优(高分/高频)"
+  },
+  {
+   "lang": "kl",
+   "name": "格陵兰语",
+   "text": "inuk",
+   "kept": "inuk",
+   "dropped": "inuk",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "reason": "冲突择优(高分/高频)"
+  },
+  {
+   "lang": "kl",
+   "name": "格陵兰语",
+   "text": "naja",
+   "kept": "naja",
+   "dropped": "naja",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "reason": "冲突择优(高分/高频)"
+  },
+  {
+   "lang": "kl",
+   "name": "格陵兰语",
+   "text": "nuka",
+   "kept": "nuka",
+   "dropped": "nuka",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "reason": "冲突择优(高分/高频)"
+  },
+  {
+   "lang": "kl",
+   "name": "格陵兰语",
+   "text": "pilutaq",
+   "kept": "pilutaq",
+   "dropped": "pilutaq",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "reason": "冲突择优(高分/高频)"
+  },
+  {
+   "lang": "kl",
+   "name": "格陵兰语",
+   "text": "paarnaq",
+   "kept": "paarnaq",
+   "dropped": "paarnaq",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "reason": "冲突择优(高分/高频)"
+  },
+  {
+   "lang": "kl",
+   "name": "格陵兰语",
+   "text": "ivik",
+   "kept": "ivik",
+   "dropped": "ivik",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "reason": "冲突择优(高分/高频)"
+  },
+  {
+   "lang": "kl",
+   "name": "格陵兰语",
+   "text": "napaartoq",
+   "kept": "napaartoq",
+   "dropped": "napaartoq",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "reason": "冲突择优(高分/高频)"
+  },
+  {
+   "lang": "mi",
+   "name": "毛利语",
+   "text": "taina",
+   "kept": "taina",
+   "dropped": "taina",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "reason": "冲突择优(高分/高频)"
+  },
+  {
+   "lang": "mi",
+   "name": "毛利语",
+   "text": "tuna",
+   "kept": "tuna",
+   "dropped": "tuna",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "reason": "冲突择优(高分/高频)"
+  },
+  {
+   "lang": "mi",
+   "name": "毛利语",
+   "text": "hina",
+   "kept": "hina",
+   "dropped": "hina",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "reason": "冲突择优(高分/高频)"
+  },
+  {
+   "lang": "mi",
+   "name": "毛利语",
+   "text": "kini",
+   "kept": "kini",
+   "dropped": "kini",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "reason": "冲突择优(高分/高频)"
+  },
+  {
+   "lang": "mi",
+   "name": "毛利语",
+   "text": "haina",
+   "kept": "haina",
+   "dropped": "haina",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "reason": "冲突择优(高分/高频)"
+  },
+  {
+   "lang": "mi",
+   "name": "毛利语",
+   "text": "aka",
+   "kept": "aka",
+   "dropped": "aka",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "reason": "冲突择优(高分/高频)"
+  },
+  {
+   "lang": "mi",
+   "name": "毛利语",
+   "text": "hune",
+   "kept": "hune",
+   "dropped": "hune",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "reason": "冲突择优(高分/高频)"
+  },
+  {
+   "lang": "mi",
+   "name": "毛利语",
+   "text": "mihi",
+   "kept": "mihi",
+   "dropped": "mihi",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "reason": "冲突择优(高分/高频)"
+  },
+  {
+   "lang": "mi",
+   "name": "毛利语",
+   "text": "ani",
+   "kept": "ani",
+   "dropped": "ani",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "reason": "冲突择优(高分/高频)"
+  },
+  {
+   "lang": "mi",
+   "name": "毛利语",
+   "text": "pare",
+   "kept": "pare",
+   "dropped": "pare",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "reason": "冲突择优(高分/高频)"
+  },
+  {
+   "lang": "mi",
+   "name": "毛利语",
+   "text": "haki",
+   "kept": "haki",
+   "dropped": "haki",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "reason": "冲突择优(高分/高频)"
+  },
+  {
+   "lang": "mi",
+   "name": "毛利语",
+   "text": "tauranga",
+   "kept": "tauranga",
+   "dropped": "tauranga",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "reason": "冲突择优(高分/高频)"
+  },
+  {
+   "lang": "mi",
+   "name": "毛利语",
+   "text": "aranga",
+   "kept": "aranga",
+   "dropped": "aranga",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "reason": "冲突择优(高分/高频)"
+  },
+  {
+   "lang": "mi",
+   "name": "毛利语",
+   "text": "toi",
+   "kept": "toi",
+   "dropped": "toi",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "reason": "冲突择优(高分/高频)"
+  },
+  {
+   "lang": "mi",
+   "name": "毛利语",
+   "text": "mahuru",
+   "kept": "mahuru",
+   "dropped": "mahuru",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "reason": "冲突择优(高分/高频)"
+  },
+  {
+   "lang": "nv",
+   "name": "纳瓦霍语",
+   "text": "wááshindoon",
+   "kept": "waashindoon",
+   "dropped": "waashindoon",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "reason": "冲突择优(高分/高频)"
+  },
+  {
+   "lang": "nv",
+   "name": "纳瓦霍语",
+   "text": "damóo",
+   "kept": "damoo",
+   "dropped": "damoo",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "reason": "冲突择优(高分/高频)"
+  },
+  {
+   "lang": "nv",
+   "name": "纳瓦霍语",
+   "text": "hoozdo",
+   "kept": "hoozdo",
+   "dropped": "hoozdo",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "reason": "冲突择优(高分/高频)"
+  },
+  {
+   "lang": "nv",
+   "name": "纳瓦霍语",
+   "text": "diné",
+   "kept": "dine",
+   "dropped": "dine",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "reason": "冲突择优(高分/高频)"
+  },
+  {
+   "lang": "oj",
+   "name": "奥吉布瓦语",
+   "text": "gichigami",
+   "kept": "gichigami",
+   "dropped": "gichigami",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "reason": "冲突择优(高分/高频)"
+  },
+  {
+   "lang": "oj",
+   "name": "奥吉布瓦语",
+   "text": "anishinaabemowin",
+   "kept": "anishinaabemowin",
+   "dropped": "anishinaabemowin",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "reason": "冲突择优(高分/高频)"
+  },
+  {
+   "lang": "oj",
+   "name": "奥吉布瓦语",
+   "text": "anishinaabe",
+   "kept": "anishinaabe",
+   "dropped": "anishinaabe",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "reason": "冲突择优(高分/高频)"
+  },
+  {
+   "lang": "oj",
+   "name": "奥吉布瓦语",
+   "text": "makwa",
+   "kept": "makwa",
+   "dropped": "makwa",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "reason": "冲突择优(高分/高频)"
+  },
+  {
+   "lang": "oj",
+   "name": "奥吉布瓦语",
+   "text": "odaawaa",
+   "kept": "odaawaa",
+   "dropped": "odaawaa",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "reason": "冲突择优(高分/高频)"
+  },
+  {
+   "lang": "oj",
+   "name": "奥吉布瓦语",
+   "text": "bangii",
+   "kept": "bangii",
+   "dropped": "bangii",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "reason": "冲突择优(高分/高频)"
+  },
+  {
+   "lang": "oj",
+   "name": "奥吉布瓦语",
+   "text": "waagosh",
+   "kept": "waagosh",
+   "dropped": "waagosh",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "reason": "冲突择优(高分/高频)"
+  },
+  {
+   "lang": "oj",
+   "name": "奥吉布瓦语",
+   "text": "ojibwemowin",
+   "kept": "ojibwemowin",
+   "dropped": "ojibwemowin",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "reason": "冲突择优(高分/高频)"
+  },
+  {
+   "lang": "oj",
+   "name": "奥吉布瓦语",
+   "text": "mooz",
+   "kept": "mooz",
+   "dropped": "mooz",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "reason": "冲突择优(高分/高频)"
+  },
+  {
+   "lang": "oj",
+   "name": "奥吉布瓦语",
+   "text": "miskwaanakwad",
+   "kept": "miskwaanakwad",
+   "dropped": "miskwaanakwad",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "reason": "冲突择优(高分/高频)"
+  },
+  {
+   "lang": "pap",
+   "name": "帕皮阿门托语",
+   "text": "papiamento",
+   "kept": "papiamento",
+   "dropped": "papiamento",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "reason": "冲突择优(高分/高频)"
+  },
+  {
+   "lang": "pap",
+   "name": "帕皮阿门托语",
+   "text": "hulandes",
+   "kept": "hulandes",
+   "dropped": "hulandes",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "reason": "冲突择优(高分/高频)"
+  },
+  {
+   "lang": "pap",
+   "name": "帕皮阿门托语",
+   "text": "papiamentu",
+   "kept": "papiamentu",
+   "dropped": "papiamentu",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "reason": "冲突择优(高分/高频)"
+  },
+  {
+   "lang": "pap",
+   "name": "帕皮阿门托语",
+   "text": "playa",
+   "kept": "playa",
+   "dropped": "playa",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "reason": "冲突择优(高分/高频)"
+  }
+ ],
  "note": "淘汰/择优明细(各保留最近200条);词表/单字表冲突以词表读音优先,单字表保留兜底。"
 }

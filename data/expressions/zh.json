@@ -3,9 +3,33 @@
  "kind": "zh-expressions",
  "name": "普通话翻译表达式（现代诗·鸡汤金句·小说经典词·影视剧台词）",
  "purpose": "本地翻译唯美表达检索：按 themes 意象取句式，AI 只做适配不生造",
- "count": 308,
+ "count": 479,
  "generated": "2026-12-29",
  "entries": [
+  {
+   "text": "一點點的努力往往就有十倍百倍的獎勵",
+   "text_traditional": "一點點的努力往往就有十倍百倍的獎勵",
+   "themes": [
+    "励志"
+   ],
+   "kind": "chicken-soup",
+   "author": "胡適",
+   "work": "贈與今年的大學畢業生",
+   "source": "wikisource-public-domain",
+   "license": "public-domain"
+  },
+  {
+   "text": "也只有格外努力工作可以靠成績來抬高他的地位",
+   "text_traditional": "也只有格外努力工作可以靠成績來抬高他的地位",
+   "themes": [
+    "励志"
+   ],
+   "kind": "chicken-soup",
+   "author": "胡適",
+   "work": "贈與今年的大學畢業生",
+   "source": "wikisource-public-domain",
+   "license": "public-domain"
+  },
   {
    "text": "人生於寅",
    "text_traditional": "人生於寅",
@@ -15,6 +39,18 @@
    "kind": "novel",
    "author": "吳承恩",
    "work": "西遊記/第001回",
+   "source": "wikisource-public-domain",
+   "license": "public-domain"
+  },
+  {
+   "text": "只有格外努力",
+   "text_traditional": "只有格外努力",
+   "themes": [
+    "励志"
+   ],
+   "kind": "chicken-soup",
+   "author": "胡適",
+   "work": "贈與今年的大學畢業生",
    "source": "wikisource-public-domain",
    "license": "public-domain"
   },
@@ -31,6 +67,18 @@
    "license": "public-domain"
   },
   {
+   "text": "因為只有自己的努力最靠得住",
+   "text_traditional": "因為只有自己的努力最靠得住",
+   "themes": [
+    "励志"
+   ],
+   "kind": "chicken-soup",
+   "author": "胡適",
+   "work": "贈與今年的大學畢業生",
+   "source": "wikisource-public-domain",
+   "license": "public-domain"
+  },
+  {
    "text": "我們今日的努力必定有將來的大收成",
    "text_traditional": "我們今日的努力必定有將來的大收成",
    "themes": [
@@ -39,6 +87,42 @@
    "kind": "chicken-soup",
    "author": "胡適",
    "work": "贈與今年的大學畢業生",
+   "source": "wikisource-public-domain",
+   "license": "public-domain"
+  },
+  {
+   "text": "決沒有真正的努力而不能得著社會的承認的",
+   "text_traditional": "決沒有真正的努力而不能得著社會的承認的",
+   "themes": [
+    "励志"
+   ],
+   "kind": "chicken-soup",
+   "author": "胡適",
+   "work": "贈與今年的大學畢業生",
+   "source": "wikisource-public-domain",
+   "license": "public-domain"
+  },
+  {
+   "text": "當招募鄉勇",
+   "text_traditional": "當招募鄉勇",
+   "themes": [
+    "励志"
+   ],
+   "kind": "novel",
+   "author": "羅貫中",
+   "work": "三國演義/第001回",
+   "source": "wikisource-public-domain",
+   "license": "public-domain"
+  },
+  {
+   "text": "聚鄉中勇士",
+   "text_traditional": "聚鄉中勇士",
+   "themes": [
+    "励志"
+   ],
+   "kind": "novel",
+   "author": "羅貫中",
+   "work": "三國演義/第001回",
    "source": "wikisource-public-domain",
    "license": "public-domain"
   },
@@ -91,6 +175,18 @@
    "license": "public-domain"
   },
   {
+   "text": "玄德孤幼",
+   "text_traditional": "玄德孤幼",
+   "themes": [
+    "孤独"
+   ],
+   "kind": "novel",
+   "author": "羅貫中",
+   "work": "三國演義/第001回",
+   "source": "wikisource-public-domain",
+   "license": "public-domain"
+  },
+  {
    "text": "而默許以独享之權利",
    "text_traditional": "而默許以獨享之權利",
    "themes": [
@@ -139,6 +235,18 @@
    "license": "public-domain"
   },
   {
+   "text": "「我為天子",
+   "text_traditional": "「我為天子",
+   "themes": [
+    "希望"
+   ],
+   "kind": "novel",
+   "author": "羅貫中",
+   "work": "三國演義/第001回",
+   "source": "wikisource-public-domain",
+   "license": "public-domain"
+  },
+  {
    "text": "「臣奉旨觀听金光之處",
    "text_traditional": "「臣奉旨觀聽金光之處",
    "themes": [
@@ -175,6 +283,18 @@
    "license": "public-domain"
   },
   {
+   "text": "一天比一天红了",
+   "text_traditional": "一天比一天红了",
+   "themes": [
+    "希望"
+   ],
+   "kind": "poetry",
+   "author": "邵洵美",
+   "work": "天堂與五月",
+   "source": "wikisource-public-domain",
+   "license": "public-domain"
+  },
+  {
    "text": "一幻而為百卉昭蘇之天矣",
    "text_traditional": "一幻而為百卉昭蘇之天矣",
    "themes": [
@@ -183,6 +303,18 @@
    "kind": "chicken-soup",
    "author": "李大釗",
    "work": "青春 (李大釗)",
+   "source": "wikisource-public-domain",
+   "license": "public-domain"
+  },
+  {
+   "text": "一朝天氣炎熱",
+   "text_traditional": "一朝天氣炎熱",
+   "themes": [
+    "希望"
+   ],
+   "kind": "novel",
+   "author": "吳承恩",
+   "work": "西遊記/第001回",
    "source": "wikisource-public-domain",
    "license": "public-domain"
   },
@@ -211,6 +343,18 @@
    "license": "public-domain"
   },
   {
+   "text": "乃天地精華所生",
+   "text_traditional": "乃天地精華所生",
+   "themes": [
+    "希望"
+   ],
+   "kind": "novel",
+   "author": "吳承恩",
+   "work": "西遊記/第001回",
+   "source": "wikisource-public-domain",
+   "license": "public-domain"
+  },
+  {
    "text": "乃順承天",
    "text_traditional": "乃順承天",
    "themes": [
@@ -235,6 +379,30 @@
    "license": "public-domain"
   },
   {
+   "text": "也省得受老天之氣",
+   "text_traditional": "也省得受老天之氣",
+   "themes": [
+    "希望"
+   ],
+   "kind": "novel",
+   "author": "吳承恩",
+   "work": "西遊記/第001回",
+   "source": "wikisource-public-domain",
+   "license": "public-domain"
+  },
+  {
+   "text": "云荷只生在天池中",
+   "text_traditional": "云荷只生在天池中",
+   "themes": [
+    "希望"
+   ],
+   "kind": "poetry",
+   "author": "邵洵美",
+   "work": "天堂與五月",
+   "source": "wikisource-public-domain",
+   "license": "public-domain"
+  },
+  {
    "text": "以天书三卷授之",
    "text_traditional": "以天書三卷授之",
    "themes": [
@@ -247,8 +415,32 @@
    "license": "public-domain"
   },
   {
+   "text": "但是你的是圣者的明示",
+   "text_traditional": "但是你的是圣者的明示",
+   "themes": [
+    "希望"
+   ],
+   "kind": "poetry",
+   "author": "邵洵美",
+   "work": "天堂與五月",
+   "source": "wikisource-public-domain",
+   "license": "public-domain"
+  },
+  {
    "text": "但这须臾的醒",
    "text_traditional": "但这须臾的醒",
+   "themes": [
+    "希望"
+   ],
+   "kind": "poetry",
+   "author": "邵洵美",
+   "work": "天堂與五月",
+   "source": "wikisource-public-domain",
+   "license": "public-domain"
+  },
+  {
+   "text": "你的使命是将信你的迎上天堂",
+   "text_traditional": "你的使命是将信你的迎上天堂",
    "themes": [
     "希望"
    ],
@@ -267,6 +459,30 @@
    "kind": "novel",
    "author": "羅貫中",
    "work": "三國演義/第001回",
+   "source": "wikisource-public-domain",
+   "license": "public-domain"
+  },
+  {
+   "text": "光搖片片烟霞",
+   "text_traditional": "光搖片片煙霞",
+   "themes": [
+    "希望"
+   ],
+   "kind": "novel",
+   "author": "吳承恩",
+   "work": "西遊記/第001回",
+   "source": "wikisource-public-domain",
+   "license": "public-domain"
+  },
+  {
+   "text": "光明的胸怀便时常幽黑",
+   "text_traditional": "光明的胸怀便时常幽黑",
+   "themes": [
+    "希望"
+   ],
+   "kind": "poetry",
+   "author": "邵洵美",
+   "work": "天堂與五月",
    "source": "wikisource-public-domain",
    "license": "public-domain"
   },
@@ -295,6 +511,18 @@
    "license": "public-domain"
   },
   {
+   "text": "則天地曾不能以一瞬﹔自其不變者而觀之",
+   "text_traditional": "則天地曾不能以一瞬﹔自其不變者而觀之",
+   "themes": [
+    "希望"
+   ],
+   "kind": "chicken-soup",
+   "author": "李大釗",
+   "work": "青春 (李大釗)",
+   "source": "wikisource-public-domain",
+   "license": "public-domain"
+  },
+  {
    "text": "前兩天我在北平參加了兩個大學的畢業典禮",
    "text_traditional": "前兩天我在北平參加了兩個大學的畢業典禮",
    "themes": [
@@ -319,6 +547,30 @@
    "license": "public-domain"
   },
   {
+   "text": "啊处女的亲儿天主的爱子耶稣吓",
+   "text_traditional": "啊处女的亲儿天主的爱子耶稣吓",
+   "themes": [
+    "希望"
+   ],
+   "kind": "poetry",
+   "author": "邵洵美",
+   "work": "天堂與五月",
+   "source": "wikisource-public-domain",
+   "license": "public-domain"
+  },
+  {
+   "text": "啊天堂地狱的门",
+   "text_traditional": "啊天堂地狱的门",
+   "themes": [
+    "希望"
+   ],
+   "kind": "poetry",
+   "author": "邵洵美",
+   "work": "天堂與五月",
+   "source": "wikisource-public-domain",
+   "license": "public-domain"
+  },
+  {
    "text": "啊这枯燥的天堂",
    "text_traditional": "啊这枯燥的天堂",
    "themes": [
@@ -327,6 +579,18 @@
    "kind": "poetry",
    "author": "邵洵美",
    "work": "天堂與五月",
+   "source": "wikisource-public-domain",
+   "license": "public-domain"
+  },
+  {
+   "text": "回天再造之精神也",
+   "text_traditional": "回天再造之精神也",
+   "themes": [
+    "希望"
+   ],
+   "kind": "chicken-soup",
+   "author": "李大釗",
+   "work": "青春 (李大釗)",
    "source": "wikisource-public-domain",
    "license": "public-domain"
   },
@@ -351,6 +615,54 @@
    "kind": "novel",
    "author": "羅貫中",
    "work": "三國演義/第001回",
+   "source": "wikisource-public-domain",
+   "license": "public-domain"
+  },
+  {
+   "text": "天之道也",
+   "text_traditional": "天之道也",
+   "themes": [
+    "希望"
+   ],
+   "kind": "chicken-soup",
+   "author": "李大釗",
+   "work": "青春 (李大釗)",
+   "source": "wikisource-public-domain",
+   "license": "public-domain"
+  },
+  {
+   "text": "天人共戮",
+   "text_traditional": "天人共戮",
+   "themes": [
+    "希望"
+   ],
+   "kind": "novel",
+   "author": "羅貫中",
+   "work": "三國演義/第001回",
+   "source": "wikisource-public-domain",
+   "license": "public-domain"
+  },
+  {
+   "text": "天地且有時而毀",
+   "text_traditional": "天地且有時而毀",
+   "themes": [
+    "希望"
+   ],
+   "kind": "chicken-soup",
+   "author": "李大釗",
+   "work": "青春 (李大釗)",
+   "source": "wikisource-public-domain",
+   "license": "public-domain"
+  },
+  {
+   "text": "天地乃毀",
+   "text_traditional": "天地乃毀",
+   "themes": [
+    "希望"
+   ],
+   "kind": "chicken-soup",
+   "author": "李大釗",
+   "work": "青春 (李大釗)",
    "source": "wikisource-public-domain",
    "license": "public-domain"
   },
@@ -412,6 +724,30 @@
    "kind": "novel",
    "author": "吳承恩",
    "work": "西遊記/第001回",
+   "source": "wikisource-public-domain",
+   "license": "public-domain"
+  },
+  {
+   "text": "天池中只生着云荷",
+   "text_traditional": "天池中只生着云荷",
+   "themes": [
+    "希望"
+   ],
+   "kind": "poetry",
+   "author": "邵洵美",
+   "work": "天堂與五月",
+   "source": "wikisource-public-domain",
+   "license": "public-domain"
+  },
+  {
+   "text": "天池便是你",
+   "text_traditional": "天池便是你",
+   "themes": [
+    "希望"
+   ],
+   "kind": "poetry",
+   "author": "邵洵美",
+   "work": "天堂與五月",
    "source": "wikisource-public-domain",
    "license": "public-domain"
   },
@@ -488,6 +824,18 @@
    "license": "public-domain"
   },
   {
+   "text": "專好結交天下豪傑",
+   "text_traditional": "專好結交天下豪傑",
+   "themes": [
+    "希望"
+   ],
+   "kind": "novel",
+   "author": "羅貫中",
+   "work": "三國演義/第001回",
+   "source": "wikisource-public-domain",
+   "license": "public-domain"
+  },
+  {
    "text": "後來光武中興",
    "text_traditional": "後來光武中興",
    "themes": [
@@ -548,6 +896,67 @@
    "license": "public-domain"
   },
   {
+   "text": "日期不明",
+   "text_traditional": "日期不明",
+   "themes": [
+    "希望"
+   ],
+   "kind": "poetry",
+   "author": "邵洵美",
+   "work": "天堂與五月",
+   "source": "wikisource-public-domain",
+   "license": "public-domain"
+  },
+  {
+   "text": "明公宜作速招軍應敵",
+   "text_traditional": "明公宜作速招軍應敵",
+   "themes": [
+    "希望"
+   ],
+   "kind": "novel",
+   "author": "羅貫中",
+   "work": "三國演義/第001回",
+   "source": "wikisource-public-domain",
+   "license": "public-domain"
+  },
+  {
+   "text": "明日當於園中祭告天地",
+   "text_traditional": "明日當於園中祭告天地",
+   "themes": [
+    "希望"
+   ],
+   "kind": "novel",
+   "author": "羅貫中",
+   "work": "三國演義/第001回",
+   "source": "wikisource-public-domain",
+   "license": "public-domain"
+  },
+  {
+   "text": "明明朗朗的一架桥梁",
+   "text_traditional": "明明朗朗的一架橋梁",
+   "themes": [
+    "希望"
+   ],
+   "kind": "novel",
+   "author": "吳承恩",
+   "work": "西遊記/第001回",
+   "source": "wikisource-public-domain",
+   "license": "public-domain"
+  },
+  {
+   "text": "桥那邊是一座天造地設的家當",
+   "text_traditional": "橋那邊是一座天造地設的家當",
+   "themes": [
+    "希望",
+    "温暖"
+   ],
+   "kind": "novel",
+   "author": "吳承恩",
+   "work": "西遊記/第001回",
+   "source": "wikisource-public-domain",
+   "license": "public-domain"
+  },
+  {
    "text": "正是百川會處擎天柱",
    "text_traditional": "正是百川會處擎天柱",
    "themes": [
@@ -596,6 +1005,42 @@
    "license": "public-domain"
   },
   {
+   "text": "水帘洞洞天」",
+   "text_traditional": "水簾洞洞天」",
+   "themes": [
+    "希望"
+   ],
+   "kind": "novel",
+   "author": "吳承恩",
+   "work": "西遊記/第001回",
+   "source": "wikisource-public-domain",
+   "license": "public-domain"
+  },
+  {
+   "text": "水帘洞洞天』",
+   "text_traditional": "水簾洞洞天』",
+   "themes": [
+    "希望"
+   ],
+   "kind": "novel",
+   "author": "吳承恩",
+   "work": "西遊記/第001回",
+   "source": "wikisource-public-domain",
+   "license": "public-domain"
+  },
+  {
+   "text": "漫云天地",
+   "text_traditional": "漫雲天地",
+   "themes": [
+    "希望"
+   ],
+   "kind": "chicken-soup",
+   "author": "李大釗",
+   "work": "青春 (李大釗)",
+   "source": "wikisource-public-domain",
+   "license": "public-domain"
+  },
+  {
    "text": "當代天宣化",
    "text_traditional": "當代天宣化",
    "themes": [
@@ -621,6 +1066,18 @@
    "license": "public-domain"
   },
   {
+   "text": "皇天后土",
+   "text_traditional": "皇天后土",
+   "themes": [
+    "希望"
+   ],
+   "kind": "novel",
+   "author": "羅貫中",
+   "work": "三國演義/第001回",
+   "source": "wikisource-public-domain",
+   "license": "public-domain"
+  },
+  {
    "text": "目運兩道金光",
    "text_traditional": "目運兩道金光",
    "themes": [
@@ -641,6 +1098,42 @@
    "kind": "novel",
    "author": "吳承恩",
    "work": "西遊記/第001回",
+   "source": "wikisource-public-domain",
+   "license": "public-domain"
+  },
+  {
+   "text": "知天地必有終極",
+   "text_traditional": "知天地必有終極",
+   "themes": [
+    "希望"
+   ],
+   "kind": "chicken-soup",
+   "author": "李大釗",
+   "work": "青春 (李大釗)",
+   "source": "wikisource-public-domain",
+   "license": "public-domain"
+  },
+  {
+   "text": "碧玉的天池",
+   "text_traditional": "碧玉的天池",
+   "themes": [
+    "希望"
+   ],
+   "kind": "poetry",
+   "author": "邵洵美",
+   "work": "天堂與五月",
+   "source": "wikisource-public-domain",
+   "license": "public-domain"
+  },
+  {
+   "text": "祭罷天地",
+   "text_traditional": "祭罷天地",
+   "themes": [
+    "希望"
+   ],
+   "kind": "novel",
+   "author": "羅貫中",
+   "work": "三國演義/第001回",
    "source": "wikisource-public-domain",
    "license": "public-domain"
   },
@@ -681,6 +1174,18 @@
    "license": "public-domain"
   },
   {
+   "text": "蓋天之行也以其動",
+   "text_traditional": "蓋天之行也以其動",
+   "themes": [
+    "希望"
+   ],
+   "kind": "chicken-soup",
+   "author": "李大釗",
+   "work": "青春 (李大釗)",
+   "source": "wikisource-public-domain",
+   "license": "public-domain"
+  },
+  {
    "text": "蓋聞天地之數",
    "text_traditional": "蓋聞天地之數",
    "themes": [
@@ -717,6 +1222,19 @@
    "license": "public-domain"
   },
   {
+   "text": "诗人的使命是叫人家自己造个天堂",
+   "text_traditional": "诗人的使命是叫人家自己造个天堂",
+   "themes": [
+    "希望",
+    "温暖"
+   ],
+   "kind": "poetry",
+   "author": "邵洵美",
+   "work": "天堂與五月",
+   "source": "wikisource-public-domain",
+   "license": "public-domain"
+  },
+  {
    "text": "话说天下大勢",
    "text_traditional": "話說天下大勢",
    "themes": [
@@ -737,6 +1255,18 @@
    "kind": "poetry",
    "author": "林徽因",
    "work": "笑",
+   "source": "wikisource-public-domain",
+   "license": "public-domain"
+  },
+  {
+   "text": "还没试用他天赐的羽翼",
+   "text_traditional": "还没试用他天赐的羽翼",
+   "themes": [
+    "希望"
+   ],
+   "kind": "poetry",
+   "author": "邵洵美",
+   "work": "天堂與五月",
    "source": "wikisource-public-domain",
    "license": "public-domain"
   },
@@ -773,6 +1303,30 @@
    "kind": "chicken-soup",
    "author": "許地山",
    "work": "落花生 (許地山)",
+   "source": "wikisource-public-domain",
+   "license": "public-domain"
+  },
+  {
+   "text": "那最忍耐而贪婪的时光",
+   "text_traditional": "那最忍耐而贪婪的时光",
+   "themes": [
+    "希望"
+   ],
+   "kind": "poetry",
+   "author": "邵洵美",
+   "work": "天堂與五月",
+   "source": "wikisource-public-domain",
+   "license": "public-domain"
+  },
+  {
+   "text": "金光將潛息矣",
+   "text_traditional": "金光將潛息矣",
+   "themes": [
+    "希望"
+   ],
+   "kind": "novel",
+   "author": "吳承恩",
+   "work": "西遊記/第001回",
    "source": "wikisource-public-domain",
    "license": "public-domain"
   },
@@ -821,6 +1375,18 @@
    "kind": "poetry",
    "author": "聞一多",
    "work": "死水",
+   "source": "wikisource-public-domain",
+   "license": "public-domain"
+  },
+  {
+   "text": "「念劉備",
+   "text_traditional": "「念劉備",
+   "themes": [
+    "思念"
+   ],
+   "kind": "novel",
+   "author": "羅貫中",
+   "work": "三國演義/第001回",
    "source": "wikisource-public-domain",
    "license": "public-domain"
   },
@@ -875,10 +1441,61 @@
    "license": "public-domain"
   },
   {
+   "text": "以其平等律其差别",
+   "text_traditional": "以其平等律其差別",
+   "themes": [
+    "思念"
+   ],
+   "kind": "chicken-soup",
+   "author": "李大釗",
+   "work": "青春 (李大釗)",
+   "source": "wikisource-public-domain",
+   "license": "public-domain"
+  },
+  {
    "text": "你應該想想",
    "text_traditional": "你應該想想",
    "themes": [
     "思念"
+   ],
+   "kind": "chicken-soup",
+   "author": "胡適",
+   "work": "贈與今年的大學畢業生",
+   "source": "wikisource-public-domain",
+   "license": "public-domain"
+  },
+  {
+   "text": "備下烏牛白马祭禮等項",
+   "text_traditional": "備下烏牛白馬祭禮等項",
+   "themes": [
+    "思念"
+   ],
+   "kind": "novel",
+   "author": "羅貫中",
+   "work": "三國演義/第001回",
+   "source": "wikisource-public-domain",
+   "license": "public-domain"
+  },
+  {
+   "text": "其空者平等者無盡之青春也",
+   "text_traditional": "其空者平等者無盡之青春也",
+   "themes": [
+    "思念",
+    "春光",
+    "励志"
+   ],
+   "kind": "chicken-soup",
+   "author": "李大釗",
+   "work": "青春 (李大釗)",
+   "source": "wikisource-public-domain",
+   "license": "public-domain"
+  },
+  {
+   "text": "只有格外努力訓練自己可以希望得著工作",
+   "text_traditional": "只有格外努力訓練自己可以希望得著工作",
+   "themes": [
+    "思念",
+    "励志"
    ],
    "kind": "chicken-soup",
    "author": "胡適",
@@ -920,6 +1537,18 @@
    "kind": "chicken-soup",
    "author": "胡適",
    "work": "贈與今年的大學畢業生",
+   "source": "wikisource-public-domain",
+   "license": "public-domain"
+  },
+  {
+   "text": "平等與差别也",
+   "text_traditional": "平等與差別也",
+   "themes": [
+    "思念"
+   ],
+   "kind": "chicken-soup",
+   "author": "李大釗",
+   "work": "青春 (李大釗)",
    "source": "wikisource-public-domain",
    "license": "public-domain"
   },
@@ -974,6 +1603,18 @@
    "license": "public-domain"
   },
   {
+   "text": "我等即拜他為王",
+   "text_traditional": "我等即拜他為王",
+   "themes": [
+    "思念"
+   ],
+   "kind": "novel",
+   "author": "吳承恩",
+   "work": "西遊記/第001回",
+   "source": "wikisource-public-domain",
+   "license": "public-domain"
+  },
+  {
    "text": "攜來無限之希望",
    "text_traditional": "攜來無限之希望",
    "themes": [
@@ -991,6 +1632,19 @@
    "text_traditional": "政治思想上都有很重要的貢獻",
    "themes": [
     "思念"
+   ],
+   "kind": "chicken-soup",
+   "author": "胡適",
+   "work": "贈與今年的大學畢業生",
+   "source": "wikisource-public-domain",
+   "license": "public-domain"
+  },
+  {
+   "text": "方才有救援自己的希望",
+   "text_traditional": "方才有救援自己的希望",
+   "themes": [
+    "思念",
+    "励志"
    ],
    "kind": "chicken-soup",
    "author": "胡適",
@@ -1109,6 +1763,30 @@
    "license": "public-domain"
   },
   {
+   "text": "能夠如此想",
+   "text_traditional": "能夠如此想",
+   "themes": [
+    "思念"
+   ],
+   "kind": "chicken-soup",
+   "author": "胡適",
+   "work": "贈與今年的大學畢業生",
+   "source": "wikisource-public-domain",
+   "license": "public-domain"
+  },
+  {
+   "text": "與公孫瓚等為友",
+   "text_traditional": "與公孫瓚等為友",
+   "themes": [
+    "思念"
+   ],
+   "kind": "novel",
+   "author": "羅貫中",
+   "work": "三國演義/第001回",
+   "source": "wikisource-public-domain",
+   "license": "public-domain"
+  },
+  {
    "text": "要想须想你",
    "text_traditional": "要想须想你",
    "themes": [
@@ -1165,6 +1843,18 @@
    "kind": "chicken-soup",
    "author": "胡適",
    "work": "贈與今年的大學畢業生",
+   "source": "wikisource-public-domain",
+   "license": "public-domain"
+  },
+  {
+   "text": "「如此甚好",
+   "text_traditional": "「如此甚好",
+   "themes": [
+    "抒情"
+   ],
+   "kind": "novel",
+   "author": "羅貫中",
+   "work": "三國演義/第001回",
    "source": "wikisource-public-domain",
    "license": "public-domain"
   },
@@ -1277,6 +1967,18 @@
    "license": "public-domain"
   },
   {
+   "text": "像梦一般带着文气来了",
+   "text_traditional": "像梦一般带着文气来了",
+   "themes": [
+    "抒情"
+   ],
+   "kind": "poetry",
+   "author": "邵洵美",
+   "work": "天堂與五月",
+   "source": "wikisource-public-domain",
+   "license": "public-domain"
+  },
+  {
    "text": "像梦中飄過",
    "text_traditional": "像夢中飄過",
    "themes": [
@@ -1301,6 +2003,18 @@
    "license": "public-domain"
   },
   {
+   "text": "勢如奔马",
+   "text_traditional": "勢如奔馬",
+   "themes": [
+    "抒情"
+   ],
+   "kind": "novel",
+   "author": "羅貫中",
+   "work": "三國演義/第001回",
+   "source": "wikisource-public-domain",
+   "license": "public-domain"
+  },
+  {
    "text": "哀怨又彷徨",
    "text_traditional": "哀怨又彷徨",
    "themes": [
@@ -1313,6 +2027,18 @@
    "license": "public-domain"
   },
   {
+   "text": "唇如塗脂",
+   "text_traditional": "唇如塗脂",
+   "themes": [
+    "抒情"
+   ],
+   "kind": "novel",
+   "author": "羅貫中",
+   "work": "三國演義/第001回",
+   "source": "wikisource-public-domain",
+   "license": "public-domain"
+  },
+  {
    "text": "因爲祇有那裏我們不像牲口一樣活",
    "text_traditional": "因爲祇有那裏我們不像牲口一樣活",
    "themes": [
@@ -1321,6 +2047,30 @@
    "kind": "poetry",
    "author": "戴望舒",
    "work": "我用殘損的手掌",
+   "source": "wikisource-public-domain",
+   "license": "public-domain"
+  },
+  {
+   "text": "声若巨雷",
+   "text_traditional": "聲若巨雷",
+   "themes": [
+    "抒情"
+   ],
+   "kind": "novel",
+   "author": "羅貫中",
+   "work": "三國演義/第001回",
+   "source": "wikisource-public-domain",
+   "license": "public-domain"
+  },
+  {
+   "text": "如今服餌水食",
+   "text_traditional": "如今服餌水食",
+   "themes": [
+    "抒情"
+   ],
+   "kind": "novel",
+   "author": "吳承恩",
+   "work": "西遊記/第001回",
    "source": "wikisource-public-domain",
    "license": "public-domain"
   },
@@ -1421,6 +2171,18 @@
    "license": "public-domain"
   },
   {
+   "text": "由佛理言之",
+   "text_traditional": "由佛理言之",
+   "themes": [
+    "抒情"
+   ],
+   "kind": "chicken-soup",
+   "author": "李大釗",
+   "work": "青春 (李大釗)",
+   "source": "wikisource-public-domain",
+   "license": "public-domain"
+  },
+  {
    "text": "相看如聚沙",
    "text_traditional": "相看如聚沙",
    "themes": [
@@ -1453,6 +2215,30 @@
    "kind": "poetry",
    "author": "邵洵美",
    "work": "天堂與五月",
+   "source": "wikisource-public-domain",
+   "license": "public-domain"
+  },
+  {
+   "text": "童童如車蓋",
+   "text_traditional": "童童如車蓋",
+   "themes": [
+    "抒情"
+   ],
+   "kind": "novel",
+   "author": "羅貫中",
+   "work": "三國演義/第001回",
+   "source": "wikisource-public-domain",
+   "license": "public-domain"
+  },
+  {
+   "text": "能夠如此反省",
+   "text_traditional": "能夠如此反省",
+   "themes": [
+    "抒情"
+   ],
+   "kind": "chicken-soup",
+   "author": "胡適",
+   "work": "贈與今年的大學畢業生",
    "source": "wikisource-public-domain",
    "license": "public-domain"
   },
@@ -1529,6 +2315,30 @@
    "license": "public-domain"
   },
   {
+   "text": "若能自己勉力",
+   "text_traditional": "若能自己勉力",
+   "themes": [
+    "抒情"
+   ],
+   "kind": "chicken-soup",
+   "author": "胡適",
+   "work": "贈與今年的大學畢業生",
+   "source": "wikisource-public-domain",
+   "license": "public-domain"
+  },
+  {
+   "text": "诗人可惜不像你吓",
+   "text_traditional": "诗人可惜不像你吓",
+   "themes": [
+    "抒情"
+   ],
+   "kind": "poetry",
+   "author": "邵洵美",
+   "work": "天堂與五月",
+   "source": "wikisource-public-domain",
+   "license": "public-domain"
+  },
+  {
    "text": "這小小的豆不像那好看的蘋果",
    "text_traditional": "這小小的豆不像那好看的蘋果",
    "themes": [
@@ -1537,6 +2347,30 @@
    "kind": "chicken-soup",
    "author": "許地山",
    "work": "落花生 (許地山)",
+   "source": "wikisource-public-domain",
+   "license": "public-domain"
+  },
+  {
+   "text": "面如冠玉",
+   "text_traditional": "面如冠玉",
+   "themes": [
+    "抒情"
+   ],
+   "kind": "novel",
+   "author": "羅貫中",
+   "work": "三國演義/第001回",
+   "source": "wikisource-public-domain",
+   "license": "public-domain"
+  },
+  {
+   "text": "面如重棗",
+   "text_traditional": "面如重棗",
+   "themes": [
+    "抒情"
+   ],
+   "kind": "novel",
+   "author": "羅貫中",
+   "work": "三國演義/第001回",
    "source": "wikisource-public-domain",
    "license": "public-domain"
   },
@@ -1638,6 +2472,44 @@
    "license": "public-domain"
   },
   {
+   "text": "三點五點梅花",
+   "text_traditional": "三點五點梅花",
+   "themes": [
+    "春光"
+   ],
+   "kind": "novel",
+   "author": "吳承恩",
+   "work": "西遊記/第001回",
+   "source": "wikisource-public-domain",
+   "license": "public-domain"
+  },
+  {
+   "text": "乃能永享宇宙無盡之青春",
+   "text_traditional": "乃能永享宇宙無盡之青春",
+   "themes": [
+    "春光",
+    "励志"
+   ],
+   "kind": "chicken-soup",
+   "author": "李大釗",
+   "work": "青春 (李大釗)",
+   "source": "wikisource-public-domain",
+   "license": "public-domain"
+  },
+  {
+   "text": "乃能識宇宙有無盡之青春",
+   "text_traditional": "乃能識宇宙有無盡之青春",
+   "themes": [
+    "春光",
+    "励志"
+   ],
+   "kind": "chicken-soup",
+   "author": "李大釗",
+   "work": "青春 (李大釗)",
+   "source": "wikisource-public-domain",
+   "license": "public-domain"
+  },
+  {
    "text": "也請你們爹爹來嘗嘗我們底新花生",
    "text_traditional": "也請你們爹爹來嘗嘗我們底新花生",
    "themes": [
@@ -1646,6 +2518,32 @@
    "kind": "chicken-soup",
    "author": "許地山",
    "work": "落花生 (許地山)",
+   "source": "wikisource-public-domain",
+   "license": "public-domain"
+  },
+  {
+   "text": "亦即無盡之青春也",
+   "text_traditional": "亦即無盡之青春也",
+   "themes": [
+    "春光",
+    "励志"
+   ],
+   "kind": "chicken-soup",
+   "author": "李大釗",
+   "work": "青春 (李大釗)",
+   "source": "wikisource-public-domain",
+   "license": "public-domain"
+  },
+  {
+   "text": "以宇宙之青春為自我之青春",
+   "text_traditional": "以宇宙之青春為自我之青春",
+   "themes": [
+    "春光",
+    "励志"
+   ],
+   "kind": "chicken-soup",
+   "author": "李大釗",
+   "work": "青春 (李大釗)",
    "source": "wikisource-public-domain",
    "license": "public-domain"
   },
@@ -1662,6 +2560,19 @@
    "license": "public-domain"
   },
   {
+   "text": "你复将春雨般的泪珠",
+   "text_traditional": "你复将春雨般的泪珠",
+   "themes": [
+    "春光",
+    "雨雪"
+   ],
+   "kind": "poetry",
+   "author": "邵洵美",
+   "work": "天堂與五月",
+   "source": "wikisource-public-domain",
+   "license": "public-domain"
+  },
+  {
    "text": "你是一樹一樹的花開",
    "text_traditional": "你是一樹一樹的花開",
    "themes": [
@@ -1670,6 +2581,18 @@
    "kind": "poetry",
    "author": "林徽因",
    "work": "你是人間的四月天——一句愛的讚頌",
+   "source": "wikisource-public-domain",
+   "license": "public-domain"
+  },
+  {
+   "text": "你要是也像桃花般淫荡",
+   "text_traditional": "你要是也像桃花般淫荡",
+   "themes": [
+    "春光"
+   ],
+   "kind": "poetry",
+   "author": "邵洵美",
+   "work": "天堂與五月",
    "source": "wikisource-public-domain",
    "license": "public-domain"
   },
@@ -1687,8 +2610,151 @@
    "license": "public-domain"
   },
   {
+   "text": "其不變者無盡之青春也",
+   "text_traditional": "其不變者無盡之青春也",
+   "themes": [
+    "春光",
+    "励志"
+   ],
+   "kind": "chicken-soup",
+   "author": "李大釗",
+   "work": "青春 (李大釗)",
+   "source": "wikisource-public-domain",
+   "license": "public-domain"
+  },
+  {
+   "text": "其同者無盡之青春也",
+   "text_traditional": "其同者無盡之青春也",
+   "themes": [
+    "春光",
+    "励志"
+   ],
+   "kind": "chicken-soup",
+   "author": "李大釗",
+   "work": "青春 (李大釗)",
+   "source": "wikisource-public-domain",
+   "license": "public-domain"
+  },
+  {
+   "text": "其周者無盡之青春也",
+   "text_traditional": "其周者無盡之青春也",
+   "themes": [
+    "春光",
+    "励志"
+   ],
+   "kind": "chicken-soup",
+   "author": "李大釗",
+   "work": "青春 (李大釗)",
+   "source": "wikisource-public-domain",
+   "license": "public-domain"
+  },
+  {
    "text": "其得永享青春之幸福與否",
    "text_traditional": "其得永享青春之幸福與否",
+   "themes": [
+    "春光",
+    "励志"
+   ],
+   "kind": "chicken-soup",
+   "author": "李大釗",
+   "work": "青春 (李大釗)",
+   "source": "wikisource-public-domain",
+   "license": "public-domain"
+  },
+  {
+   "text": "其易者青春之進程",
+   "text_traditional": "其易者青春之進程",
+   "themes": [
+    "春光",
+    "励志"
+   ],
+   "kind": "chicken-soup",
+   "author": "李大釗",
+   "work": "青春 (李大釗)",
+   "source": "wikisource-public-domain",
+   "license": "public-domain"
+  },
+  {
+   "text": "其有者青春之進程",
+   "text_traditional": "其有者青春之進程",
+   "themes": [
+    "春光",
+    "励志"
+   ],
+   "kind": "chicken-soup",
+   "author": "李大釗",
+   "work": "青春 (李大釗)",
+   "source": "wikisource-public-domain",
+   "license": "public-domain"
+  },
+  {
+   "text": "其無者無盡之青春也",
+   "text_traditional": "其無者無盡之青春也",
+   "themes": [
+    "春光",
+    "励志"
+   ],
+   "kind": "chicken-soup",
+   "author": "李大釗",
+   "work": "青春 (李大釗)",
+   "source": "wikisource-public-domain",
+   "license": "public-domain"
+  },
+  {
+   "text": "其異者青春之進程",
+   "text_traditional": "其異者青春之進程",
+   "themes": [
+    "春光",
+    "励志"
+   ],
+   "kind": "chicken-soup",
+   "author": "李大釗",
+   "work": "青春 (李大釗)",
+   "source": "wikisource-public-domain",
+   "license": "public-domain"
+  },
+  {
+   "text": "其相對者青春之進程",
+   "text_traditional": "其相對者青春之進程",
+   "themes": [
+    "春光",
+    "励志"
+   ],
+   "kind": "chicken-soup",
+   "author": "李大釗",
+   "work": "青春 (李大釗)",
+   "source": "wikisource-public-domain",
+   "license": "public-domain"
+  },
+  {
+   "text": "其絕對者無盡之青春也",
+   "text_traditional": "其絕對者無盡之青春也",
+   "themes": [
+    "春光",
+    "励志"
+   ],
+   "kind": "chicken-soup",
+   "author": "李大釗",
+   "work": "青春 (李大釗)",
+   "source": "wikisource-public-domain",
+   "license": "public-domain"
+  },
+  {
+   "text": "其色者差别者青春之進程",
+   "text_traditional": "其色者差別者青春之進程",
+   "themes": [
+    "春光",
+    "励志"
+   ],
+   "kind": "chicken-soup",
+   "author": "李大釗",
+   "work": "青春 (李大釗)",
+   "source": "wikisource-public-domain",
+   "license": "public-domain"
+  },
+  {
+   "text": "其變者青春之進程",
+   "text_traditional": "其變者青春之進程",
    "themes": [
     "春光",
     "励志"
@@ -1704,6 +2770,19 @@
    "text_traditional": "則見千條垂柳",
    "themes": [
     "春光"
+   ],
+   "kind": "chicken-soup",
+   "author": "李大釗",
+   "work": "青春 (李大釗)",
+   "source": "wikisource-public-domain",
+   "license": "public-domain"
+  },
+  {
+   "text": "即青春無盡",
+   "text_traditional": "即青春無盡",
+   "themes": [
+    "春光",
+    "励志"
    ],
    "kind": "chicken-soup",
    "author": "李大釗",
@@ -1773,6 +2852,18 @@
    "license": "public-domain"
   },
   {
+   "text": "奇花日日新",
+   "text_traditional": "奇花日日新",
+   "themes": [
+    "春光"
+   ],
+   "kind": "novel",
+   "author": "吳承恩",
+   "work": "西遊記/第001回",
+   "source": "wikisource-public-domain",
+   "license": "public-domain"
+  },
+  {
    "text": "嫩柳枝折斷有奇異的芬芳）",
    "text_traditional": "嫩柳枝折斷有奇異的芬芳）",
    "themes": [
@@ -1806,6 +2897,32 @@
    "kind": "poetry",
    "author": "戴望舒",
    "work": "我用殘損的手掌",
+   "source": "wikisource-public-domain",
+   "license": "public-domain"
+  },
+  {
+   "text": "幾經晦朔幾歷春秋者",
+   "text_traditional": "幾經晦朔幾歷春秋者",
+   "themes": [
+    "春光",
+    "秋意"
+   ],
+   "kind": "chicken-soup",
+   "author": "李大釗",
+   "work": "青春 (李大釗)",
+   "source": "wikisource-public-domain",
+   "license": "public-domain"
+  },
+  {
+   "text": "幾經晦朔幾歷春秋者皆知之",
+   "text_traditional": "幾經晦朔幾歷春秋者皆知之",
+   "themes": [
+    "春光",
+    "秋意"
+   ],
+   "kind": "chicken-soup",
+   "author": "李大釗",
+   "work": "青春 (李大釗)",
    "source": "wikisource-public-domain",
    "license": "public-domain"
   },
@@ -1845,6 +2962,32 @@
    "kind": "chicken-soup",
    "author": "胡適",
    "work": "贈與今年的大學畢業生",
+   "source": "wikisource-public-domain",
+   "license": "public-domain"
+  },
+  {
+   "text": "惟真知爱青春者",
+   "text_traditional": "惟真知愛青春者",
+   "themes": [
+    "春光",
+    "励志"
+   ],
+   "kind": "chicken-soup",
+   "author": "李大釗",
+   "work": "青春 (李大釗)",
+   "source": "wikisource-public-domain",
+   "license": "public-domain"
+  },
+  {
+   "text": "惟真能識宇宙有無盡之青春者",
+   "text_traditional": "惟真能識宇宙有無盡之青春者",
+   "themes": [
+    "春光",
+    "励志"
+   ],
+   "kind": "chicken-soup",
+   "author": "李大釗",
+   "work": "青春 (李大釗)",
    "source": "wikisource-public-domain",
    "license": "public-domain"
   },
@@ -1898,6 +3041,18 @@
    "kind": "chicken-soup",
    "author": "許地山",
    "work": "落花生 (許地山)",
+   "source": "wikisource-public-domain",
+   "license": "public-domain"
+  },
+  {
+   "text": "採花覓果",
+   "text_traditional": "採花覓果",
+   "themes": [
+    "春光"
+   ],
+   "kind": "novel",
+   "author": "吳承恩",
+   "work": "西遊記/第001回",
    "source": "wikisource-public-domain",
    "license": "public-domain"
   },
@@ -1960,6 +3115,18 @@
    "kind": "chicken-soup",
    "author": "李大釗",
    "work": "青春 (李大釗)",
+   "source": "wikisource-public-domain",
+   "license": "public-domain"
+  },
+  {
+   "text": "桥邊有花有樹",
+   "text_traditional": "橋邊有花有樹",
+   "themes": [
+    "春光"
+   ],
+   "kind": "novel",
+   "author": "吳承恩",
+   "work": "西遊記/第001回",
    "source": "wikisource-public-domain",
    "license": "public-domain"
   },
@@ -2036,6 +3203,43 @@
    "kind": "chicken-soup",
    "author": "李大釗",
    "work": "青春 (李大釗)",
+   "source": "wikisource-public-domain",
+   "license": "public-domain"
+  },
+  {
+   "text": "滑凳板生花",
+   "text_traditional": "滑凳板生花",
+   "themes": [
+    "春光"
+   ],
+   "kind": "novel",
+   "author": "吳承恩",
+   "work": "西遊記/第001回",
+   "source": "wikisource-public-domain",
+   "license": "public-domain"
+  },
+  {
+   "text": "無非青春之進程",
+   "text_traditional": "無非青春之進程",
+   "themes": [
+    "春光",
+    "励志"
+   ],
+   "kind": "chicken-soup",
+   "author": "李大釗",
+   "work": "青春 (李大釗)",
+   "source": "wikisource-public-domain",
+   "license": "public-domain"
+  },
+  {
+   "text": "燕頷虎鬚",
+   "text_traditional": "燕頷虎鬚",
+   "themes": [
+    "春光"
+   ],
+   "kind": "novel",
+   "author": "羅貫中",
+   "work": "三國演義/第001回",
    "source": "wikisource-public-domain",
    "license": "public-domain"
   },
@@ -2142,8 +3346,33 @@
    "license": "public-domain"
   },
   {
+   "text": "花開正盛",
+   "text_traditional": "花開正盛",
+   "themes": [
+    "春光"
+   ],
+   "kind": "novel",
+   "author": "羅貫中",
+   "work": "三國演義/第001回",
+   "source": "wikisource-public-domain",
+   "license": "public-domain"
+  },
+  {
    "text": "蟪蛄不知春秋",
    "text_traditional": "蟪蛄不知春秋",
+   "themes": [
+    "春光",
+    "秋意"
+   ],
+   "kind": "chicken-soup",
+   "author": "李大釗",
+   "work": "青春 (李大釗)",
+   "source": "wikisource-public-domain",
+   "license": "public-domain"
+  },
+  {
+   "text": "蟪蛄之春秋耳",
+   "text_traditional": "蟪蛄之春秋耳",
    "themes": [
     "春光",
     "秋意"
@@ -2167,6 +3396,30 @@
    "license": "public-domain"
   },
   {
+   "text": "鐫著「花果山福地",
+   "text_traditional": "鐫著「花果山福地",
+   "themes": [
+    "春光"
+   ],
+   "kind": "novel",
+   "author": "吳承恩",
+   "work": "西遊記/第001回",
+   "source": "wikisource-public-domain",
+   "license": "public-domain"
+  },
+  {
+   "text": "鐫著『花果山福地",
+   "text_traditional": "鐫著『花果山福地",
+   "themes": [
+    "春光"
+   ],
+   "kind": "novel",
+   "author": "吳承恩",
+   "work": "西遊記/第001回",
+   "source": "wikisource-public-domain",
+   "license": "public-domain"
+  },
+  {
    "text": "铁罐上銹出幾瓣桃花",
    "text_traditional": "鐵罐上銹出幾瓣桃花",
    "themes": [
@@ -2175,6 +3428,19 @@
    "kind": "poetry",
    "author": "聞一多",
    "work": "死水",
+   "source": "wikisource-public-domain",
+   "license": "public-domain"
+  },
+  {
+   "text": "青春白首",
+   "text_traditional": "青春白首",
+   "themes": [
+    "春光",
+    "励志"
+   ],
+   "kind": "chicken-soup",
+   "author": "李大釗",
+   "work": "青春 (李大釗)",
    "source": "wikisource-public-domain",
    "license": "public-domain"
   },
@@ -2229,6 +3495,18 @@
    "license": "public-domain"
   },
   {
+   "text": "不求同年同月同日生",
+   "text_traditional": "不求同年同月同日生",
+   "themes": [
+    "月夜"
+   ],
+   "kind": "novel",
+   "author": "羅貫中",
+   "work": "三國演義/第001回",
+   "source": "wikisource-public-domain",
+   "license": "public-domain"
+  },
+  {
    "text": "中夜常感嘆",
    "text_traditional": "中夜常感嘆",
    "themes": [
@@ -2261,6 +3539,18 @@
    "kind": "poetry",
    "author": "邵洵美",
    "work": "天堂與五月",
+   "source": "wikisource-public-domain",
+   "license": "public-domain"
+  },
+  {
+   "text": "以慧星來往度之遞差",
+   "text_traditional": "以慧星來往度之遞差",
+   "themes": [
+    "月夜"
+   ],
+   "kind": "chicken-soup",
+   "author": "李大釗",
+   "work": "青春 (李大釗)",
    "source": "wikisource-public-domain",
    "license": "public-domain"
   },
@@ -2340,6 +3630,18 @@
    "license": "public-domain"
   },
   {
+   "text": "只願同年同月同日死",
+   "text_traditional": "只願同年同月同日死",
+   "themes": [
+    "月夜"
+   ],
+   "kind": "novel",
+   "author": "羅貫中",
+   "work": "三國演義/第001回",
+   "source": "wikisource-public-domain",
+   "license": "public-domain"
+  },
+  {
    "text": "四月望日",
    "text_traditional": "四月望日",
    "themes": [
@@ -2349,6 +3651,18 @@
    "kind": "novel",
    "author": "羅貫中",
    "work": "三國演義/第001回",
+   "source": "wikisource-public-domain",
+   "license": "public-domain"
+  },
+  {
+   "text": "夜宿石崖之下",
+   "text_traditional": "夜宿石崖之下",
+   "themes": [
+    "月夜"
+   ],
+   "kind": "novel",
+   "author": "吳承恩",
+   "work": "西遊記/第001回",
    "source": "wikisource-public-domain",
    "license": "public-domain"
   },
@@ -2453,6 +3767,19 @@
    "license": "public-domain"
   },
   {
+   "text": "明月对我说",
+   "text_traditional": "明月对我说",
+   "themes": [
+    "月夜",
+    "希望"
+   ],
+   "kind": "poetry",
+   "author": "邵洵美",
+   "work": "天堂與五月",
+   "source": "wikisource-public-domain",
+   "license": "public-domain"
+  },
+  {
    "text": "星夜舉兵",
    "text_traditional": "星夜舉兵",
    "themes": [
@@ -2477,12 +3804,63 @@
    "license": "public-domain"
   },
   {
+   "text": "月亮醒了",
+   "text_traditional": "月亮醒了",
+   "themes": [
+    "月夜",
+    "希望"
+   ],
+   "kind": "poetry",
+   "author": "邵洵美",
+   "work": "天堂與五月",
+   "source": "wikisource-public-domain",
+   "license": "public-domain"
+  },
+  {
    "text": "月光海色中间的我独自思索",
    "text_traditional": "月光海色中间的我独自思索",
    "themes": [
     "月夜",
     "江海",
     "希望"
+   ],
+   "kind": "poetry",
+   "author": "邵洵美",
+   "work": "天堂與五月",
+   "source": "wikisource-public-domain",
+   "license": "public-domain"
+  },
+  {
+   "text": "江月照還依",
+   "text_traditional": "江月照還依",
+   "themes": [
+    "月夜",
+    "江海"
+   ],
+   "kind": "novel",
+   "author": "吳承恩",
+   "work": "西遊記/第001回",
+   "source": "wikisource-public-domain",
+   "license": "public-domain"
+  },
+  {
+   "text": "海水叫月月不语",
+   "text_traditional": "海水叫月月不语",
+   "themes": [
+    "月夜",
+    "江海"
+   ],
+   "kind": "poetry",
+   "author": "邵洵美",
+   "work": "天堂與五月",
+   "source": "wikisource-public-domain",
+   "license": "public-domain"
+  },
+  {
+   "text": "白云在黑夜中是灰的",
+   "text_traditional": "白云在黑夜中是灰的",
+   "themes": [
+    "月夜"
    ],
    "kind": "poetry",
    "author": "邵洵美",
@@ -2587,6 +3965,18 @@
    "license": "public-domain"
   },
   {
+   "text": ":海风吹不斷",
+   "text_traditional": ":海風吹不斷",
+   "themes": [
+    "江海"
+   ],
+   "kind": "novel",
+   "author": "吳承恩",
+   "work": "西遊記/第001回",
+   "source": "wikisource-public-domain",
+   "license": "public-domain"
+  },
+  {
    "text": "乃東勝神洲海東傲來小國之界",
    "text_traditional": "乃東勝神洲海東傲來小國之界",
    "themes": [
@@ -2599,6 +3989,18 @@
    "license": "public-domain"
   },
   {
+   "text": "乃江夏竟陵人氏",
+   "text_traditional": "乃江夏竟陵人氏",
+   "themes": [
+    "江海"
+   ],
+   "kind": "novel",
+   "author": "羅貫中",
+   "work": "三國演義/第001回",
+   "source": "wikisource-public-domain",
+   "license": "public-domain"
+  },
+  {
    "text": "又海水泛濫",
    "text_traditional": "又海水泛濫",
    "themes": [
@@ -2607,6 +4009,18 @@
    "kind": "novel",
    "author": "羅貫中",
    "work": "三國演義/第001回",
+   "source": "wikisource-public-domain",
+   "license": "public-domain"
+  },
+  {
+   "text": "和浪儿拼在一起",
+   "text_traditional": "和浪儿拼在一起",
+   "themes": [
+    "江海"
+   ],
+   "kind": "poetry",
+   "author": "邵洵美",
+   "work": "天堂與五月",
    "source": "wikisource-public-domain",
    "license": "public-domain"
   },
@@ -2631,6 +4045,18 @@
    "kind": "novel",
    "author": "吳承恩",
    "work": "西遊記/第001回",
+   "source": "wikisource-public-domain",
+   "license": "public-domain"
+  },
+  {
+   "text": "宜有江流不轉之精神",
+   "text_traditional": "宜有江流不轉之精神",
+   "themes": [
+    "江海"
+   ],
+   "kind": "chicken-soup",
+   "author": "李大釗",
+   "work": "青春 (李大釗)",
    "source": "wikisource-public-domain",
    "license": "public-domain"
   },
@@ -2719,6 +4145,42 @@
    "license": "public-domain"
   },
   {
+   "text": "沖蕩其潮流",
+   "text_traditional": "沖蕩其潮流",
+   "themes": [
+    "江海"
+   ],
+   "kind": "chicken-soup",
+   "author": "李大釗",
+   "work": "青春 (李大釗)",
+   "source": "wikisource-public-domain",
+   "license": "public-domain"
+  },
+  {
+   "text": "河東解良人也",
+   "text_traditional": "河東解良人也",
+   "themes": [
+    "江海"
+   ],
+   "kind": "novel",
+   "author": "羅貫中",
+   "work": "三國演義/第001回",
+   "source": "wikisource-public-domain",
+   "license": "public-domain"
+  },
+  {
+   "text": "河水在弹琴",
+   "text_traditional": "河水在弹琴",
+   "themes": [
+    "江海"
+   ],
+   "kind": "poetry",
+   "author": "邵洵美",
+   "work": "天堂與五月",
+   "source": "wikisource-public-domain",
+   "license": "public-domain"
+  },
+  {
    "text": "沿海居民",
    "text_traditional": "沿海居民",
    "themes": [
@@ -2727,6 +4189,18 @@
    "kind": "novel",
    "author": "羅貫中",
    "work": "三國演義/第001回",
+   "source": "wikisource-public-domain",
+   "license": "public-domain"
+  },
+  {
+   "text": "浪儿化作点点泪",
+   "text_traditional": "浪儿化作点点泪",
+   "themes": [
+    "江海"
+   ],
+   "kind": "poetry",
+   "author": "邵洵美",
+   "work": "天堂與五月",
    "source": "wikisource-public-domain",
    "license": "public-domain"
   },
@@ -2792,6 +4266,19 @@
    "license": "public-domain"
   },
   {
+   "text": "海面千万条光鱼",
+   "text_traditional": "海面千万条光鱼",
+   "themes": [
+    "江海",
+    "希望"
+   ],
+   "kind": "poetry",
+   "author": "邵洵美",
+   "work": "天堂與五月",
+   "source": "wikisource-public-domain",
+   "license": "public-domain"
+  },
+  {
    "text": "漂浮在海上的第三天",
    "text_traditional": "漂浮在海上的第三天",
    "themes": [
@@ -2841,6 +4328,18 @@
    "license": "public-domain"
   },
   {
+   "text": "直接大海之波",
+   "text_traditional": "直接大海之波",
+   "themes": [
+    "江海"
+   ],
+   "kind": "novel",
+   "author": "吳承恩",
+   "work": "西遊記/第001回",
+   "source": "wikisource-public-domain",
+   "license": "public-domain"
+  },
+  {
    "text": "翡翠似的浮漚在扶桑的海上",
    "text_traditional": "翡翠似的浮漚在扶桑的海上",
    "themes": [
@@ -2849,6 +4348,18 @@
    "kind": "poetry",
    "author": "徐志摩",
    "work": "沙揚娜拉",
+   "source": "wikisource-public-domain",
+   "license": "public-domain"
+  },
+  {
+   "text": "逃難江湖",
+   "text_traditional": "逃難江湖",
+   "themes": [
+    "江海"
+   ],
+   "kind": "novel",
+   "author": "羅貫中",
+   "work": "三國演義/第001回",
    "source": "wikisource-public-domain",
    "license": "public-domain"
   },
@@ -2877,6 +4388,66 @@
    "license": "public-domain"
   },
   {
+   "text": "「大丈夫不與國家出力",
+   "text_traditional": "「大丈夫不與國家出力",
+   "themes": [
+    "温暖"
+   ],
+   "kind": "novel",
+   "author": "羅貫中",
+   "work": "三國演義/第001回",
+   "source": "wikisource-public-domain",
+   "license": "public-domain"
+  },
+  {
+   "text": "「怎見得是個家當",
+   "text_traditional": "「怎見得是個家當",
+   "themes": [
+    "温暖"
+   ],
+   "kind": "novel",
+   "author": "吳承恩",
+   "work": "西遊記/第001回",
+   "source": "wikisource-public-domain",
+   "license": "public-domain"
+  },
+  {
+   "text": "「此家必出貴人",
+   "text_traditional": "「此家必出貴人",
+   "themes": [
+    "温暖"
+   ],
+   "kind": "novel",
+   "author": "羅貫中",
+   "work": "三國演義/第001回",
+   "source": "wikisource-public-domain",
+   "license": "public-domain"
+  },
+  {
+   "text": "」叔父劉元起奇其言",
+   "text_traditional": "」叔父劉元起奇其言",
+   "themes": [
+    "温暖"
+   ],
+   "kind": "novel",
+   "author": "羅貫中",
+   "work": "三國演義/第001回",
+   "source": "wikisource-public-domain",
+   "license": "public-domain"
+  },
+  {
+   "text": "」因見玄德家貧",
+   "text_traditional": "」因見玄德家貧",
+   "themes": [
+    "温暖"
+   ],
+   "kind": "novel",
+   "author": "羅貫中",
+   "work": "三國演義/第001回",
+   "source": "wikisource-public-domain",
+   "license": "public-domain"
+  },
+  {
    "text": "」母親也點點頭",
    "text_traditional": "」母親也點點頭",
    "themes": [
@@ -2885,6 +4456,30 @@
    "kind": "chicken-soup",
    "author": "許地山",
    "work": "落花生 (許地山)",
+   "source": "wikisource-public-domain",
+   "license": "public-domain"
+  },
+  {
+   "text": "」石猴笑道",
+   "text_traditional": "」石猴笑道",
+   "themes": [
+    "温暖"
+   ],
+   "kind": "novel",
+   "author": "吳承恩",
+   "work": "西遊記/第001回",
+   "source": "wikisource-public-domain",
+   "license": "public-domain"
+  },
+  {
+   "text": "上報國家",
+   "text_traditional": "上報國家",
+   "themes": [
+    "温暖"
+   ],
+   "kind": "novel",
+   "author": "羅貫中",
+   "work": "三國演義/第001回",
    "source": "wikisource-public-domain",
    "license": "public-domain"
   },
@@ -2901,8 +4496,92 @@
    "license": "public-domain"
   },
   {
+   "text": "事母至孝",
+   "text_traditional": "事母至孝",
+   "themes": [
+    "温暖"
+   ],
+   "kind": "novel",
+   "author": "羅貫中",
+   "work": "三國演義/第001回",
+   "source": "wikisource-public-domain",
+   "license": "public-domain"
+  },
+  {
+   "text": "其家之東南",
+   "text_traditional": "其家之東南",
+   "themes": [
+    "温暖"
+   ],
+   "kind": "novel",
+   "author": "羅貫中",
+   "work": "三國演義/第001回",
+   "source": "wikisource-public-domain",
+   "license": "public-domain"
+  },
+  {
+   "text": "卻似有人家住處一般",
+   "text_traditional": "卻似有人家住處一般",
+   "themes": [
+    "温暖"
+   ],
+   "kind": "novel",
+   "author": "吳承恩",
+   "work": "西遊記/第001回",
+   "source": "wikisource-public-domain",
+   "license": "public-domain"
+  },
+  {
    "text": "呼為「阿父」",
    "text_traditional": "呼為「阿父」",
+   "themes": [
+    "温暖"
+   ],
+   "kind": "novel",
+   "author": "羅貫中",
+   "work": "三國演義/第001回",
+   "source": "wikisource-public-domain",
+   "license": "public-domain"
+  },
+  {
+   "text": "哈哈诗人在笑你的不死",
+   "text_traditional": "哈哈诗人在笑你的不死",
+   "themes": [
+    "温暖"
+   ],
+   "kind": "poetry",
+   "author": "邵洵美",
+   "work": "天堂與五月",
+   "source": "wikisource-public-domain",
+   "license": "public-domain"
+  },
+  {
+   "text": "唐生維廉與铁特二家",
+   "text_traditional": "唐生維廉與鐵特二家",
+   "themes": [
+    "温暖"
+   ],
+   "kind": "chicken-soup",
+   "author": "李大釗",
+   "work": "青春 (李大釗)",
+   "source": "wikisource-public-domain",
+   "license": "public-domain"
+  },
+  {
+   "text": "啊你恐怖底父母",
+   "text_traditional": "啊你恐怖底父母",
+   "themes": [
+    "温暖"
+   ],
+   "kind": "poetry",
+   "author": "邵洵美",
+   "work": "天堂與五月",
+   "source": "wikisource-public-domain",
+   "license": "public-domain"
+  },
+  {
+   "text": "家住本縣楼桑村",
+   "text_traditional": "家住本縣樓桑村",
    "themes": [
     "温暖"
    ],
@@ -2961,6 +4640,18 @@
    "license": "public-domain"
   },
   {
+   "text": "打不破「铁飯碗」不是父兄的勢力",
+   "text_traditional": "打不破「鐵飯碗」不是父兄的勢力",
+   "themes": [
+    "温暖"
+   ],
+   "kind": "chicken-soup",
+   "author": "胡適",
+   "work": "贈與今年的大學畢業生",
+   "source": "wikisource-public-domain",
+   "license": "public-domain"
+  },
+  {
    "text": "朵朵的笑向",
    "text_traditional": "朵朵的笑向",
    "themes": [
@@ -2981,6 +4672,42 @@
    "kind": "novel",
    "author": "羅貫中",
    "work": "三國演義/第001回",
+   "source": "wikisource-public-domain",
+   "license": "public-domain"
+  },
+  {
+   "text": "母使游學",
+   "text_traditional": "母使游學",
+   "themes": [
+    "温暖"
+   ],
+   "kind": "novel",
+   "author": "羅貫中",
+   "work": "三國演義/第001回",
+   "source": "wikisource-public-domain",
+   "license": "public-domain"
+  },
+  {
+   "text": "没饭吃的家里多了个吃饭的",
+   "text_traditional": "没饭吃的家里多了个吃饭的",
+   "themes": [
+    "温暖"
+   ],
+   "kind": "poetry",
+   "author": "邵洵美",
+   "work": "天堂與五月",
+   "source": "wikisource-public-domain",
+   "license": "public-domain"
+  },
+  {
+   "text": "渾然像個人家",
+   "text_traditional": "渾然像個人家",
+   "themes": [
+    "温暖"
+   ],
+   "kind": "novel",
+   "author": "吳承恩",
+   "work": "西遊記/第001回",
    "source": "wikisource-public-domain",
    "license": "public-domain"
   },
@@ -3142,6 +4869,42 @@
    "license": "public-domain"
   },
   {
+   "text": "初恋者底心丛中",
+   "text_traditional": "初恋者底心丛中",
+   "themes": [
+    "爱意"
+   ],
+   "kind": "poetry",
+   "author": "邵洵美",
+   "work": "天堂與五月",
+   "source": "wikisource-public-domain",
+   "license": "public-domain"
+  },
+  {
+   "text": "則同心協力",
+   "text_traditional": "則同心協力",
+   "themes": [
+    "爱意"
+   ],
+   "kind": "novel",
+   "author": "羅貫中",
+   "work": "三國演義/第001回",
+   "source": "wikisource-public-domain",
+   "license": "public-domain"
+  },
+  {
+   "text": "協力同心",
+   "text_traditional": "協力同心",
+   "themes": [
+    "爱意"
+   ],
+   "kind": "novel",
+   "author": "羅貫中",
+   "work": "三國演義/第001回",
+   "source": "wikisource-public-domain",
+   "license": "public-domain"
+  },
+  {
    "text": "啊归家的游子底惭愧的心弦",
    "text_traditional": "啊归家的游子底惭愧的心弦",
    "themes": [
@@ -3180,6 +4943,18 @@
    "license": "public-domain"
   },
   {
+   "text": "實鑒此心",
+   "text_traditional": "實鑒此心",
+   "themes": [
+    "爱意"
+   ],
+   "kind": "novel",
+   "author": "羅貫中",
+   "work": "三國演義/第001回",
+   "source": "wikisource-public-domain",
+   "license": "public-domain"
+  },
+  {
    "text": "就很難保持學生時代的追求知識的熱心",
    "text_traditional": "就很難保持學生時代的追求知識的熱心",
    "themes": [
@@ -3200,6 +4975,18 @@
    "kind": "chicken-soup",
    "author": "胡適",
    "work": "贈與今年的大學畢業生",
+   "source": "wikisource-public-domain",
+   "license": "public-domain"
+  },
+  {
+   "text": "我只生在你的心中",
+   "text_traditional": "我只生在你的心中",
+   "themes": [
+    "爱意"
+   ],
+   "kind": "poetry",
+   "author": "邵洵美",
+   "work": "天堂與五月",
    "source": "wikisource-public-domain",
    "license": "public-domain"
   },
@@ -3302,6 +5089,18 @@
    "license": "public-domain"
   },
   {
+   "text": "聖人独能以憂患之心周之",
+   "text_traditional": "聖人獨能以憂患之心周之",
+   "themes": [
+    "爱意"
+   ],
+   "kind": "chicken-soup",
+   "author": "李大釗",
+   "work": "青春 (李大釗)",
+   "source": "wikisource-public-domain",
+   "license": "public-domain"
+  },
+  {
    "text": "若萌異心",
    "text_traditional": "若萌異心",
    "themes": [
@@ -3346,6 +5145,18 @@
    "kind": "poetry",
    "author": "徐志摩",
    "work": "雪花的快樂",
+   "source": "wikisource-public-domain",
+   "license": "public-domain"
+  },
+  {
+   "text": "「我進去",
+   "text_traditional": "「我進去",
+   "themes": [
+    "离别"
+   ],
+   "kind": "novel",
+   "author": "吳承恩",
+   "work": "西遊記/第001回",
    "source": "wikisource-public-domain",
    "license": "public-domain"
   },
@@ -3411,6 +5222,18 @@
    "license": "public-domain"
   },
   {
+   "text": "也都進去了",
+   "text_traditional": "也都進去了",
+   "themes": [
+    "离别"
+   ],
+   "kind": "novel",
+   "author": "吳承恩",
+   "work": "西遊記/第001回",
+   "source": "wikisource-public-domain",
+   "license": "public-domain"
+  },
+  {
    "text": "今日國家民族的失敗都由於過去的不努力",
    "text_traditional": "今日國家民族的失敗都由於過去的不努力",
    "themes": [
@@ -3439,6 +5262,18 @@
   {
    "text": "你便进去吧",
    "text_traditional": "你便进去吧",
+   "themes": [
+    "离别"
+   ],
+   "kind": "poetry",
+   "author": "邵洵美",
+   "work": "天堂與五月",
+   "source": "wikisource-public-domain",
+   "license": "public-domain"
+  },
+  {
+   "text": "你去点枝小烛",
+   "text_traditional": "你去点枝小烛",
    "themes": [
     "离别"
    ],
@@ -3486,6 +5321,30 @@
    "license": "public-domain"
   },
   {
+   "text": "倒掛流出去",
+   "text_traditional": "倒掛流出去",
+   "themes": [
+    "离别"
+   ],
+   "kind": "novel",
+   "author": "吳承恩",
+   "work": "西遊記/第001回",
+   "source": "wikisource-public-domain",
+   "license": "public-domain"
+  },
+  {
+   "text": "像死一般留着诗意去了",
+   "text_traditional": "像死一般留着诗意去了",
+   "themes": [
+    "离别"
+   ],
+   "kind": "poetry",
+   "author": "邵洵美",
+   "work": "天堂與五月",
+   "source": "wikisource-public-domain",
+   "license": "public-domain"
+  },
+  {
    "text": "再去五千四百歲",
    "text_traditional": "再去五千四百歲",
    "themes": [
@@ -3506,6 +5365,30 @@
    "kind": "novel",
    "author": "羅貫中",
    "work": "三國演義/第001回",
+   "source": "wikisource-public-domain",
+   "license": "public-domain"
+  },
+  {
+   "text": "卻去那山澗中洗澡",
+   "text_traditional": "卻去那山澗中洗澡",
+   "themes": [
+    "离别"
+   ],
+   "kind": "novel",
+   "author": "吳承恩",
+   "work": "西遊記/第001回",
+   "source": "wikisource-public-domain",
+   "license": "public-domain"
+  },
+  {
+   "text": "去造个窝窟",
+   "text_traditional": "去造个窝窟",
+   "themes": [
+    "离别"
+   ],
+   "kind": "poetry",
+   "author": "邵洵美",
+   "work": "天堂與五月",
    "source": "wikisource-public-domain",
    "license": "public-domain"
   },
@@ -3574,6 +5457,18 @@
    "license": "public-domain"
   },
   {
+   "text": "帶我們進去",
+   "text_traditional": "帶我們進去",
+   "themes": [
+    "离别"
+   ],
+   "kind": "novel",
+   "author": "吳承恩",
+   "work": "西遊記/第001回",
+   "source": "wikisource-public-domain",
+   "license": "public-domain"
+  },
+  {
    "text": "弹七弦琴的莎茀那里去了",
    "text_traditional": "弹七弦琴的莎茀那里去了",
    "themes": [
@@ -3599,6 +5494,56 @@
    "license": "public-domain"
   },
   {
+   "text": "想去云间慰安天底悲哀",
+   "text_traditional": "想去云间慰安天底悲哀",
+   "themes": [
+    "离别",
+    "思念",
+    "希望"
+   ],
+   "kind": "poetry",
+   "author": "邵洵美",
+   "work": "天堂與五月",
+   "source": "wikisource-public-domain",
+   "license": "public-domain"
+  },
+  {
+   "text": "我們都進去住",
+   "text_traditional": "我們都進去住",
+   "themes": [
+    "离别"
+   ],
+   "kind": "novel",
+   "author": "吳承恩",
+   "work": "西遊記/第001回",
+   "source": "wikisource-public-domain",
+   "license": "public-domain"
+  },
+  {
+   "text": "我如今進來又出去",
+   "text_traditional": "我如今進來又出去",
+   "themes": [
+    "离别"
+   ],
+   "kind": "novel",
+   "author": "吳承恩",
+   "work": "西遊記/第001回",
+   "source": "wikisource-public-domain",
+   "license": "public-domain"
+  },
+  {
+   "text": "我待趕入城去投軍",
+   "text_traditional": "我待趕入城去投軍",
+   "themes": [
+    "离别"
+   ],
+   "kind": "novel",
+   "author": "羅貫中",
+   "work": "三國演義/第001回",
+   "source": "wikisource-public-domain",
+   "license": "public-domain"
+  },
+  {
    "text": "爹爹接下去说",
    "text_traditional": "爹爹接下去說",
    "themes": [
@@ -3607,6 +5552,80 @@
    "kind": "chicken-soup",
    "author": "許地山",
    "work": "落花生 (許地山)",
+   "source": "wikisource-public-domain",
+   "license": "public-domain"
+  },
+  {
+   "text": "白头鸟低下头去了",
+   "text_traditional": "白头鸟低下头去了",
+   "themes": [
+    "离别"
+   ],
+   "kind": "poetry",
+   "author": "邵洵美",
+   "work": "天堂與五月",
+   "source": "wikisource-public-domain",
+   "license": "public-domain"
+  },
+  {
+   "text": "耍子去耶",
+   "text_traditional": "耍子去耶",
+   "themes": [
+    "离别"
+   ],
+   "kind": "novel",
+   "author": "吳承恩",
+   "work": "西遊記/第001回",
+   "source": "wikisource-public-domain",
+   "license": "public-domain"
+  },
+  {
+   "text": "被时光摘去二十一片了",
+   "text_traditional": "被时光摘去二十一片了",
+   "themes": [
+    "离别",
+    "希望"
+   ],
+   "kind": "poetry",
+   "author": "邵洵美",
+   "work": "天堂與五月",
+   "source": "wikisource-public-domain",
+   "license": "public-domain"
+  },
+  {
+   "text": "都跳進去了",
+   "text_traditional": "都跳進去了",
+   "themes": [
+    "离别"
+   ],
+   "kind": "novel",
+   "author": "吳承恩",
+   "work": "西遊記/第001回",
+   "source": "wikisource-public-domain",
+   "license": "public-domain"
+  },
+  {
+   "text": "鑽進去尋個源頭出來",
+   "text_traditional": "鑽進去尋個源頭出來",
+   "themes": [
+    "离别"
+   ],
+   "kind": "novel",
+   "author": "吳承恩",
+   "work": "西遊記/第001回",
+   "source": "wikisource-public-domain",
+   "license": "public-domain"
+  },
+  {
+   "text": ":霜雪全無懼",
+   "text_traditional": ":霜雪全無懼",
+   "themes": [
+    "秋意",
+    "雨雪"
+   ],
+   "kind": "novel",
+   "author": "吳承恩",
+   "work": "西遊記/第001回",
    "source": "wikisource-public-domain",
    "license": "public-domain"
   },
@@ -3645,6 +5664,31 @@
    "kind": "poetry",
    "author": "邵洵美",
    "work": "天堂與五月",
+   "source": "wikisource-public-domain",
+   "license": "public-domain"
+  },
+  {
+   "text": "下雨好存身",
+   "text_traditional": "下雨好存身",
+   "themes": [
+    "雨雪"
+   ],
+   "kind": "novel",
+   "author": "吳承恩",
+   "work": "西遊記/第001回",
+   "source": "wikisource-public-domain",
+   "license": "public-domain"
+  },
+  {
+   "text": "千尋雪浪飞",
+   "text_traditional": "千尋雪浪飛",
+   "themes": [
+    "雨雪",
+    "江海"
+   ],
+   "kind": "novel",
+   "author": "吳承恩",
+   "work": "西遊記/第001回",
    "source": "wikisource-public-domain",
    "license": "public-domain"
   },
@@ -3699,6 +5743,18 @@
    "license": "public-domain"
   },
   {
+   "text": "幾樹青松常帶雨",
+   "text_traditional": "幾樹青松常帶雨",
+   "themes": [
+    "雨雪"
+   ],
+   "kind": "novel",
+   "author": "吳承恩",
+   "work": "西遊記/第001回",
+   "source": "wikisource-public-domain",
+   "license": "public-domain"
+  },
+  {
    "text": "忽然大雷大雨",
    "text_traditional": "忽然大雷大雨",
    "themes": [
@@ -3720,6 +5776,20 @@
    "kind": "novel",
    "author": "吳承恩",
    "work": "西遊記/第001回",
+   "source": "wikisource-public-domain",
+   "license": "public-domain"
+  },
+  {
+   "text": "海将雨吞在心里",
+   "text_traditional": "海将雨吞在心里",
+   "themes": [
+    "雨雪",
+    "江海",
+    "爱意"
+   ],
+   "kind": "poetry",
+   "author": "邵洵美",
+   "work": "天堂與五月",
    "source": "wikisource-public-domain",
    "license": "public-domain"
   },
@@ -3756,6 +5826,33 @@
    "kind": "poetry",
    "author": "戴望舒",
    "work": "我用殘損的手掌",
+   "source": "wikisource-public-domain",
+   "license": "public-domain"
+  },
+  {
+   "text": "雨泪打动了小鸟底心灵",
+   "text_traditional": "雨泪打动了小鸟底心灵",
+   "themes": [
+    "雨雪",
+    "爱意"
+   ],
+   "kind": "poetry",
+   "author": "邵洵美",
+   "work": "天堂與五月",
+   "source": "wikisource-public-domain",
+   "license": "public-domain"
+  },
+  {
+   "text": "雨珠儿尽吻着海",
+   "text_traditional": "雨珠儿尽吻着海",
+   "themes": [
+    "雨雪",
+    "江海",
+    "爱意"
+   ],
+   "kind": "poetry",
+   "author": "邵洵美",
+   "work": "天堂與五月",
    "source": "wikisource-public-domain",
    "license": "public-domain"
   },
