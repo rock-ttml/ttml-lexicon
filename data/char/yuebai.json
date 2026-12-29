@@ -1,0 +1,752 @@
+{
+ "lang": "yuebai",
+ "name": "越白（旧表，已并入吴语）",
+ "count": 124,
+ "source": "词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）",
+ "entries": [
+  {
+   "text": "一",
+   "roman": [
+    "iq"
+   ]
+  },
+  {
+   "text": "买",
+   "roman": [
+    "ma"
+   ]
+  },
+  {
+   "text": "人",
+   "roman": [
+    "nin"
+   ]
+  },
+  {
+   "text": "介",
+   "roman": [
+    "ka"
+   ]
+  },
+  {
+   "text": "伊",
+   "roman": [
+    "yi"
+   ]
+  },
+  {
+   "text": "你",
+   "roman": [
+    "nong"
+   ]
+  },
+  {
+   "text": "來",
+   "roman": [
+    "le"
+   ]
+  },
+  {
+   "text": "侬",
+   "roman": [
+    "na"
+   ]
+  },
+  {
+   "text": "倷",
+   "roman": [
+    "na"
+   ]
+  },
+  {
+   "text": "入",
+   "roman": [
+    "zeq"
+   ]
+  },
+  {
+   "text": "关",
+   "roman": [
+    "kue"
+   ]
+  },
+  {
+   "text": "出",
+   "roman": [
+    "tseq"
+   ]
+  },
+  {
+   "text": "勿",
+   "roman": [
+    "veq"
+   ]
+  },
+  {
+   "text": "去",
+   "roman": [
+    "qi"
+   ]
+  },
+  {
+   "text": "吃",
+   "roman": [
+    "qieq"
+   ]
+  },
+  {
+   "text": "听",
+   "roman": [
+    "thin"
+   ]
+  },
+  {
+   "text": "命",
+   "roman": [
+    "min"
+   ]
+  },
+  {
+   "text": "咯",
+   "roman": [
+    "loq"
+   ]
+  },
+  {
+   "text": "哉",
+   "roman": [
+    "tse"
+   ]
+  },
+  {
+   "text": "哭",
+   "roman": [
+    "khoq"
+   ]
+  },
+  {
+   "text": "嗟",
+   "roman": [
+    "tsia"
+   ]
+  },
+  {
+   "text": "坐",
+   "roman": [
+    "zu"
+   ]
+  },
+  {
+   "text": "声",
+   "roman": [
+    "san"
+   ]
+  },
+  {
+   "text": "夜",
+   "roman": [
+    "ya"
+   ]
+  },
+  {
+   "text": "夢",
+   "roman": [
+    "mon"
+   ]
+  },
+  {
+   "text": "大",
+   "roman": [
+    "du"
+   ]
+  },
+  {
+   "text": "天",
+   "roman": [
+    "ti"
+   ]
+  },
+  {
+   "text": "头",
+   "roman": [
+    "deu"
+   ]
+  },
+  {
+   "text": "好",
+   "roman": [
+    "hau"
+   ]
+  },
+  {
+   "text": "家",
+   "roman": [
+    "ka"
+   ]
+  },
+  {
+   "text": "小",
+   "roman": [
+    "shiau"
+   ]
+  },
+  {
+   "text": "山",
+   "roman": [
+    "se"
+   ]
+  },
+  {
+   "text": "年",
+   "roman": [
+    "ni"
+   ]
+  },
+  {
+   "text": "开",
+   "roman": [
+    "khe"
+   ]
+  },
+  {
+   "text": "弗",
+   "roman": [
+    "feh"
+   ]
+  },
+  {
+   "text": "心",
+   "roman": [
+    "shin"
+   ]
+  },
+  {
+   "text": "情",
+   "roman": [
+    "zin"
+   ]
+  },
+  {
+   "text": "想",
+   "roman": [
+    "shian"
+   ]
+  },
+  {
+   "text": "愛",
+   "roman": [
+    "e"
+   ]
+  },
+  {
+   "text": "我",
+   "roman": [
+    "ngo"
+   ]
+  },
+  {
+   "text": "手",
+   "roman": [
+    "seu"
+   ]
+  },
+  {
+   "text": "拨",
+   "roman": [
+    "pah"
+   ]
+  },
+  {
+   "text": "搿",
+   "roman": [
+    "geq"
+   ]
+  },
+  {
+   "text": "新",
+   "roman": [
+    "shin"
+   ]
+  },
+  {
+   "text": "无",
+   "roman": [
+    "vu"
+   ]
+  },
+  {
+   "text": "日",
+   "roman": [
+    "nieq"
+   ]
+  },
+  {
+   "text": "旧",
+   "roman": [
+    "jieu"
+   ]
+  },
+  {
+   "text": "早",
+   "roman": [
+    "zau"
+   ]
+  },
+  {
+   "text": "时",
+   "roman": [
+    "zy"
+   ]
+  },
+  {
+   "text": "星",
+   "roman": [
+    "shin"
+   ]
+  },
+  {
+   "text": "是",
+   "roman": [
+    "zy"
+   ]
+  },
+  {
+   "text": "時",
+   "roman": [
+    "zy"
+   ]
+  },
+  {
+   "text": "月",
+   "roman": [
+    "yueq"
+   ]
+  },
+  {
+   "text": "有",
+   "roman": [
+    "yeu"
+   ]
+  },
+  {
+   "text": "来",
+   "roman": [
+    "le"
+   ]
+  },
+  {
+   "text": "梦",
+   "roman": [
+    "mon"
+   ]
+  },
+  {
+   "text": "歌",
+   "roman": [
+    "ku"
+   ]
+  },
+  {
+   "text": "死",
+   "roman": [
+    "shi"
+   ]
+  },
+  {
+   "text": "水",
+   "roman": [
+    "sy"
+   ]
+  },
+  {
+   "text": "没",
+   "roman": [
+    "mi"
+   ]
+  },
+  {
+   "text": "海",
+   "roman": [
+    "he"
+   ]
+  },
+  {
+   "text": "渠",
+   "roman": [
+    "ji"
+   ]
+  },
+  {
+   "text": "火",
+   "roman": [
+    "hu"
+   ]
+  },
+  {
+   "text": "無",
+   "roman": [
+    "vu"
+   ]
+  },
+  {
+   "text": "煞",
+   "roman": [
+    "sah"
+   ]
+  },
+  {
+   "text": "爱",
+   "roman": [
+    "e"
+   ]
+  },
+  {
+   "text": "生",
+   "roman": [
+    "san"
+   ]
+  },
+  {
+   "text": "白",
+   "roman": [
+    "baq"
+   ]
+  },
+  {
+   "text": "看",
+   "roman": [
+    "kho"
+   ]
+  },
+  {
+   "text": "真",
+   "roman": [
+    "zen"
+   ]
+  },
+  {
+   "text": "眼",
+   "roman": [
+    "nge"
+   ]
+  },
+  {
+   "text": "睏",
+   "roman": [
+    "khuen"
+   ]
+  },
+  {
+   "text": "知",
+   "roman": [
+    "zy"
+   ]
+  },
+  {
+   "text": "笑",
+   "roman": [
+    "shiau"
+   ]
+  },
+  {
+   "text": "紅",
+   "roman": [
+    "ghon"
+   ]
+  },
+  {
+   "text": "緣",
+   "roman": [
+    "yoe"
+   ]
+  },
+  {
+   "text": "红",
+   "roman": [
+    "ghon"
+   ]
+  },
+  {
+   "text": "缘",
+   "roman": [
+    "yoe"
+   ]
+  },
+  {
+   "text": "聲",
+   "roman": [
+    "san"
+   ]
+  },
+  {
+   "text": "聽",
+   "roman": [
+    "thin"
+   ]
+  },
+  {
+   "text": "舊",
+   "roman": [
+    "jieu"
+   ]
+  },
+  {
+   "text": "花",
+   "roman": [
+    "ho"
+   ]
+  },
+  {
+   "text": "茶",
+   "roman": [
+    "zo"
+   ]
+  },
+  {
+   "text": "落",
+   "roman": [
+    "loq"
+   ]
+  },
+  {
+   "text": "行",
+   "roman": [
+    "ghan"
+   ]
+  },
+  {
+   "text": "覅",
+   "roman": [
+    "fiao"
+   ]
+  },
+  {
+   "text": "記",
+   "roman": [
+    "ji"
+   ]
+  },
+  {
+   "text": "話",
+   "roman": [
+    "gho"
+   ]
+  },
+  {
+   "text": "講",
+   "roman": [
+    "kaon"
+   ]
+  },
+  {
+   "text": "记",
+   "roman": [
+    "ji"
+   ]
+  },
+  {
+   "text": "讲",
+   "roman": [
+    "kaon"
+   ]
+  },
+  {
+   "text": "话",
+   "roman": [
+    "gho"
+   ]
+  },
+  {
+   "text": "買",
+   "roman": [
+    "ma"
+   ]
+  },
+  {
+   "text": "賣",
+   "roman": [
+    "ma"
+   ]
+  },
+  {
+   "text": "走",
+   "roman": [
+    "zeu"
+   ]
+  },
+  {
+   "text": "起",
+   "roman": [
+    "qi"
+   ]
+  },
+  {
+   "text": "路",
+   "roman": [
+    "lu"
+   ]
+  },
+  {
+   "text": "近",
+   "roman": [
+    "jin"
+   ]
+  },
+  {
+   "text": "远",
+   "roman": [
+    "yoe"
+   ]
+  },
+  {
+   "text": "道",
+   "roman": [
+    "dau"
+   ]
+  },
+  {
+   "text": "遠",
+   "roman": [
+    "yoe"
+   ]
+  },
+  {
+   "text": "酒",
+   "roman": [
+    "jieu"
+   ]
+  },
+  {
+   "text": "醉",
+   "roman": [
+    "zoe"
+   ]
+  },
+  {
+   "text": "醒",
+   "roman": [
+    "shin"
+   ]
+  },
+  {
+   "text": "金",
+   "roman": [
+    "jin"
+   ]
+  },
+  {
+   "text": "銀",
+   "roman": [
+    "nin"
+   ]
+  },
+  {
+   "text": "錢",
+   "roman": [
+    "zi"
+   ]
+  },
+  {
+   "text": "钱",
+   "roman": [
+    "zi"
+   ]
+  },
+  {
+   "text": "银",
+   "roman": [
+    "nin"
+   ]
+  },
+  {
+   "text": "長",
+   "roman": [
+    "zan"
+   ]
+  },
+  {
+   "text": "长",
+   "roman": [
+    "zan"
+   ]
+  },
+  {
+   "text": "門",
+   "roman": [
+    "men"
+   ]
+  },
+  {
+   "text": "開",
+   "roman": [
+    "khe"
+   ]
+  },
+  {
+   "text": "關",
+   "roman": [
+    "kue"
+   ]
+  },
+  {
+   "text": "门",
+   "roman": [
+    "men"
+   ]
+  },
+  {
+   "text": "雨",
+   "roman": [
+    "yu"
+   ]
+  },
+  {
+   "text": "頭",
+   "roman": [
+    "deu"
+   ]
+  },
+  {
+   "text": "風",
+   "roman": [
+    "fon"
+   ]
+  },
+  {
+   "text": "风",
+   "roman": [
+    "fon"
+   ]
+  },
+  {
+   "text": "飛",
+   "roman": [
+    "fi"
+   ]
+  },
+  {
+   "text": "飞",
+   "roman": [
+    "fi"
+   ]
+  },
+  {
+   "text": "飯",
+   "roman": [
+    "ve"
+   ]
+  },
+  {
+   "text": "饭",
+   "roman": [
+    "ve"
+   ]
+  },
+  {
+   "text": "𠊎",
+   "roman": [
+    "nga"
+   ]
+  }
+ ]
+}
