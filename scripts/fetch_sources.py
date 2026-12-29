@@ -2,9 +2,9 @@
 """每日抓取公开免费词库源增量合并。
 源:维基词典 kaikki.org 结构化提取(CC BY-SA 4.0,来源逐条标注)。
 礼貌抓取:先查 robots.txt、明确 UA、每语言只 Range 取一小段(默认4MB)、
-请求间隔>=2秒、每天轮转8种语言(缺口优先,薄表<500补抓,含工具46种+扩展语言)、每语言最多新增150条,不整包下载。
+请求间隔>=2秒、每天轮转12种语言(缺口优先,薄表<500补抓,含工具46种+扩展语言共150余种,均已核 kaikki 有表)、每语言最多新增150条,不整包下载。
 冲突不覆盖已有读音。"""
-import argparse, json, os, re, time, unicodedata, urllib.request, urllib.robotparser
+import argparse, json, os, re, time, unicodedata, urllib.parse, urllib.request, urllib.robotparser
 from datetime import date, datetime, timedelta, timezone
 from pathlib import Path
 ROOT=Path(__file__).resolve().parent.parent
@@ -31,7 +31,27 @@ LANGS={"zh":("Chinese","普通话"),"uk":("Ukrainian","乌克兰语"),"ar":("Ara
 "ca":("Catalan","加泰罗尼亚语"),"gl":("Galician","加利西亚语"),"lt":("Lithuanian","立陶宛语"),"lv":("Latvian","拉脱维亚语"),
 "et":("Estonian","爱沙尼亚语"),"sl":("Slovene","斯洛文尼亚语"),"sk":("Slovak","斯洛伐克语"),"hr":("Croatian","克罗地亚语"),
 "sq":("Albanian","阿尔巴尼亚语"),"mt":("Maltese","马耳他语"),"is":("Icelandic","冰岛语"),"no":("Norwegian","挪威语"),
-"ky":("Kyrgyz","吉尔吉斯语"),"tg":("Tajik","塔吉克语"),"ps":("Pashto","普什图语"),"ku":("Kurdish","库尔德语")}
+"ky":("Kyrgyz","吉尔吉斯语"),"tg":("Tajik","塔吉克语"),"ps":("Pashto","普什图语"),
+"so":("Somali","索马里语"),"ti":("Tigrinya","提格里尼亚语"),"om":("Oromo","奥罗莫语"),"ln":("Lingala","林加拉语"),
+"sn":("Shona","绍纳语"),"xh":("Xhosa","科萨语"),"mg":("Malagasy","马达加斯加语"),"wo":("Wolof","沃洛夫语"),
+"bm":("Bambara","班巴拉语"),"ee":("Ewe","埃维语"),"ff":("Fula","富拉语"),"ak":("Akan","阿坎语"),
+"ny":("Chichewa","齐切瓦语"),"tum":("Tumbuka","通布卡语"),"ss":("Swazi","斯威士语"),"ki":("Kikuyu","基库尤语"),
+"aa":("Afar","阿法尔语"),"st":("Sotho","塞索托语"),"bo":("Tibetan","藏语"),"as":("Assamese","阿萨姆语"),
+"or":("Odia","奥里亚语"),"sa":("Sanskrit","梵语"),"pi":("Pali","巴利语"),"jv":("Javanese","爪哇语"),
+"su":("Sundanese","巽他语"),"ceb":("Cebuano","宿务语"),"ilo":("Ilocano","伊洛卡诺语"),"hil":("Hiligaynon","希利盖农语"),
+"pam":("Kapampangan","邦板牙语"),"nan":("Hokkien","闽南语"),"br":("Breton","布列塔尼语"),"kw":("Cornish","康沃尔语"),
+"gv":("Manx","马恩语"),"fo":("Faroese","法罗语"),"lb":("Luxembourgish","卢森堡语"),"oc":("Occitan","奥克语"),
+"an":("Aragonese","阿拉贡语"),"ast":("Asturian","阿斯图里亚斯语"),"li":("Limburgish","林堡语"),"af":("Afrikaans","南非荷兰语"),
+"yi":("Yiddish","意第绪语"),"lad":("Ladino","拉迪诺语"),"rom":("Romani","罗姆语"),"krl":("Karelian","卡累利阿语"),
+"udm":("Udmurt","乌德穆尔特语"),"cv":("Chuvash","楚瓦什语"),"tt":("Tatar","鞑靼语"),"ba":("Bashkir","巴什基尔语"),
+"sah":("Yakut","雅库特语"),"ce":("Chechen","车臣语"),"av":("Avar","阿瓦尔语"),"os":("Ossetian","奥塞梯语"),
+"ab":("Abkhaz","阿布哈兹语"),"inh":("Ingush","印古什语"),"csb":("Kashubian","卡舒比语"),"szl":("Silesian","西里西亚语"),
+"arc":("Aramaic","阿拉姆语"),"cop":("Coptic","科普特语"),"la":("Latin","拉丁语"),"tk":("Turkmen","土库曼语"),
+"ug":("Uyghur","维吾尔语"),"bal":("Baluchi","俾路支语"),"sd":("Sindhi","信德语"),"haw":("Hawaiian","夏威夷语"),
+"sm":("Samoan","萨摩亚语"),"to":("Tongan","汤加语"),"fj":("Fijian","斐济语"),"mi":("Māori","毛利语"),
+"qu":("Quechua","克丘亚语"),"iu":("Inuktitut","因纽特语"),"chr":("Cherokee","切罗基语"),"nv":("Navajo","纳瓦霍语"),
+"oj":("Ojibwe","奥吉布瓦语"),"kl":("Greenlandic","格陵兰语"),"pap":("Papiamentu","帕皮阿门托语"),
+"eo":("Esperanto","世界语"),"ia":("Interlingua","国际语"),"io":("Ido","伊多语")}
 def deaccent(s):
     return "".join(c for c in unicodedata.normalize("NFKD",s) if not unicodedata.combining(c)).lower().strip()
 def robots_ok(url):
@@ -42,7 +62,7 @@ def robots_ok(url):
     return rp.can_fetch(UA,url)
 def fetch_lang(lang,limit,chunk):
     name,zh=LANGS[lang]
-    url=f"https://kaikki.org/dictionary/{name}/kaikki.org-dictionary-{name}.jsonl"
+    q=urllib.parse.quote(name); url=f"https://kaikki.org/dictionary/{q}/kaikki.org-dictionary-{q}.jsonl"
     if not robots_ok(url):
         print(f"{lang} robots 不允许,跳过")
         return {"lang":lang,"name":zh,"added":0,"url":url,"note":"robots 不允许，跳过","samples":[]}
@@ -136,8 +156,8 @@ def main():
         try: prio=[l for l in json.loads((ROOT/"data"/"meta"/"fetch-priority.json").read_text(encoding="utf-8")).get("priority",[]) if l in LANGS]
         except Exception: pass
         pool=prio+[l for l in missing+thin+extra if l not in prio] or list(LANGS)
-        start=date.today().toordinal()%len(pool)
-        langs=[pool[(start+i)%len(pool)] for i in range(min(8,len(pool)))]
+        per_day=12; start=(date.today().toordinal()*per_day)%len(pool)
+        langs=[pool[(start+i)%len(pool)] for i in range(min(per_day,len(pool)))]
     total=0; results=[]
     for i,lang in enumerate(langs):
         if i: time.sleep(2)
