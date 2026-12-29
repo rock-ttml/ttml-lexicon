@@ -3,7 +3,7 @@
  "tool": "https://rock-ttml.github.io/ttml-editor/",
  "stats": {
   "word_langs": 30,
-  "word_entries": 12788,
+  "word_entries": 20753,
   "char_langs": 15,
   "char_entries": 69791,
   "contrib_files": 0,
@@ -32,7 +32,7 @@
    "fi",
    "ro"
   ],
-  "word_char_conflicts": 821
+  "word_char_conflicts": 829
  },
  "word_tables": [
   {
@@ -134,10 +134,10 @@
   {
    "lang": "ja",
    "name": "日语",
-   "count": 466,
+   "count": 2596,
    "file": "data/ja.json",
-   "sha256": "1ab403469dc9018b",
-   "bytes": 38126
+   "sha256": "acac4f717e39c708",
+   "bytes": 247146
   },
   {
    "lang": "ko",
@@ -246,10 +246,10 @@
   {
    "lang": "yue",
    "name": "粤语",
-   "count": 9165,
+   "count": 12000,
    "file": "data/yue.json",
-   "sha256": "6c8dbb5212e576af",
-   "bytes": 851222
+   "sha256": "34c807f78268d509",
+   "bytes": 1117986
   },
   {
    "lang": "yuebai",
@@ -262,10 +262,10 @@
   {
    "lang": "zh",
    "name": "普通话",
-   "count": 0,
+   "count": 3000,
    "file": "data/zh.json",
-   "sha256": "6da35482c365dfef",
-   "bytes": 69
+   "sha256": "10f6ec1f82d6d958",
+   "bytes": 280256
   },
   {
    "lang": "zhuji",

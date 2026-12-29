@@ -3,43 +3,43 @@
 <h1 align="center">TTML Lexicon</h1>
 
 <p align="center">AI 注音词库 · 中国方言与国际语言<br>
-<a href="https://rock-ttml.github.io/ttml-editor/">工具站</a> · <a href="https://github.com/rock-ttml/ttml-lyrics">歌词库</a> · <a href="logs/fetch/latest.md">抓包日志</a> · <a href="https://github.com/rock-ttml/ttml-lexicon/actions/workflows/sync.yml">Actions</a></p>
+<a href="https://rock-ttml.github.io/ttml-editor/">工具站</a> · <a href="https://github.com/rock-ttml/ttml-lyrics">歌词库</a> · <a href="https://rock-ttml.github.io/ttml-lexicon/">词库网页</a> · <a href="STATS.md">统计</a> · <a href="logs/fetch/latest.md">抓包日志</a> · <a href="https://github.com/rock-ttml/ttml-lexicon/actions/workflows/sync.yml">Actions</a></p>
 
 [TTML Editor](https://rock-ttml.github.io/ttml-editor/) 的注音词库：方言与国际语言的词表、单字读音表。工具生成注音/翻译时自动拉取合并，本地命中不调大模型、省额度；大模型补读与手动修正存本机学习词库，一键贡献歌词时注音词条自动同步到本仓库。
 
 <!-- lexicon-auto:start -->
 ## 词库一览
 
-**12,788** 条词表 · **69,791** 字单字表 · 覆盖 **25/46** 种语言 · 更新 2026-12-29
+**20,753** 条词表 · **69,791** 字单字表 · 覆盖 **25/46** 种语言 · 更新 2026-12-29
 
 ### 🆕 最近新增
 
-2026-12-29 · 来源 cc-canto-cc-by-sa-3.0
+2026-12-29 · 来源 cc-canto-cc-by-sa-3.0、cc-cedict-canto-readings-cc-by-sa-3.0
 
 | 词 | 读音 | 语言 |
 | --- | --- | --- |
-| 㗎啦 | gaa3 laa1 | 粤语 |
-| 淡水 | taam5 seoi2 | 粤语 |
-| 唔准 | m4 zeon2 | 粤语 |
-| 瞓觉 | fan3 gaau3 | 粤语 |
-| 湿度 | sap1 dou6 | 粤语 |
-| 边度 | bin1 dou6 | 粤语 |
-| 電話 | din6 waa2 | 粤语 |
-| 飲茶 | jam2 caa4 | 粤语 |
-| 限度 | haan6 dou6 | 粤语 |
-| 视野 | si6 je5 | 粤语 |
+| 舊怨 | gau6 jyun3 | 粤语 |
+| 倔強 | gwat6 koeng5 | 粤语 |
+| 參與 | caam1 jyu6 | 粤语 |
+| 锈蚀 | sau3 sik6 | 粤语 |
+| 买餸 | maai5 sung3 | 粤语 |
+| 機器 | gei1 hei3 | 粤语 |
+| 大度 | daai6 dou6 | 粤语 |
+| 格外 | gaak3 ngoi6 | 粤语 |
+| 说服 | syut3 fuk6 | 粤语 |
+| 自满 | zi6 mun5 | 粤语 |
 
 ### ✨ 优化变化
 
-质量评分 82579 条（均分 17.5）· 淘汰低质 0 条 · 冲突择优 0 处 · 词表/单字表冲突 821 处（以词表为准）
+质量评分 65325 条（均分 20.6）· 淘汰低质 0 条 · 冲突择优 0 处 · 词表/单字表冲突 829 处（以词表为准）
 
 <details>
-<summary><b>🌐 各语言条数（23 种，点开看）</b></summary>
+<summary><b>🌐 各语言条数（24 种，点开看）</b></summary>
 
 | 语言 | 词表 | 单字表 |
 | --- | ---: | ---: |
 | [吴语](data/wuu.json) | 735 | 29,420 |
-| [粤语](data/yue.json) | 9,165 | 8,691 |
+| [粤语](data/yue.json) | 12,000 | 8,691 |
 | [晋语](data/cjy.json) | 109 | 5,036 |
 | [湘语](data/hsn.json) | 111 | 4,979 |
 | [东北话](data/dongbei.json) | 118 | 4,900 |
@@ -47,7 +47,8 @@
 | [四川话](data/sichuan.json) | 139 | 4,149 |
 | [赣语](data/gan.json) | 109 | 3,859 |
 | [蛮讲话（温州泰顺）](data/zhuji.json) | 149 | 3,532 |
-| [日语](data/ja.json) | 466 | 755 |
+| [日语](data/ja.json) | 2,596 | 755 |
+| [普通话](data/zh.json) | 3,000 | 0 |
 | [意大利语](data/it.json) | 200 | 0 |
 | [荷兰语](data/nl.json) | 200 | 0 |
 | [瑞典语](data/sv.json) | 200 | 0 |
@@ -62,7 +63,7 @@
 | [韩语](data/ko.json) | 61 | 0 |
 | [越南语](data/vi.json) | 40 | 0 |
 
-已建表待积累：英语、西班牙语、普通话（歌词库出现或抓包到即自动填充）
+已建表待积累：英语、西班牙语（歌词库出现或抓包到即自动填充）
 
 缺口语言：ar、he、hi、fa、mr、bg、sr、mk、be、id、ms、tl、fr、de、pt、tr、pl、cs、da、fi、ro（靠每日抓包、大模型补读与贡献积累）
 
@@ -106,7 +107,7 @@ scripts/               校验、索引、抓包、自我升级
 <details>
 <summary><b>每日抓包与自我升级</b></summary>
 
-每天北京时间 08:30 工作流自动跑：从维基词典 kaikki.org（CC BY-SA 4.0）轮转抓 12 种语言增量入仓（抓包清单 157 种语言，查 robots、限速、每语言最多新增 150 条、冲突不覆盖），随后质量评分淘汰低质、冲突择优、校验、重建索引与本页一览，自动提交。
+每天北京时间 08:30 工作流自动跑：先广度抓包（维基词典 kaikki.org，CC BY-SA 4.0，轮转 12 种语言、每语言最多新增 150 条），再深度大扩（像粤语一次扩 9000 条那样每天进行：1 个重点语言攻坚 + 2 个语言轮转，每语言最多新增 3000 条、单表封顶 12000 条；粤语续扩 CC-Canto、普通话 CC-CEDICT、方言单字表转词条、其余语言 kaikki 大段顺序推进），随后贡献并入、质量评分淘汰低质、冲突择优、重建索引与统计、自动优化本页与词库网页排版、校验，自动提交。词库新增多少，本页一览、统计与词库网页就自动跟随变化。
 
 - [最新抓包日志](logs/fetch/latest.md) · [全部日志（每天一份）](logs/fetch/README.md)
 - [词库统计](STATS.md) · [Actions 运行页](https://github.com/rock-ttml/ttml-lexicon/actions/workflows/sync.yml)
@@ -117,7 +118,9 @@ scripts/               校验、索引、抓包、自我升级
 <summary><b>授权与来源</b></summary>
 
 - 苗语/古苗语 RPA 词表：维基词典白苗语数据（kaikki.org），CC BY-SA 4.0。
-- 粤语词表/单字表扩充：CC-Canto 与 CC-CEDICT 粤语读音（© Pleco Software，cccanto.org），CC BY-SA 3.0；每日抓包粤语优先（维基词典 kaikki.org 粤拼）。
+- 粤语词表/单字表扩充：CC-Canto 与 CC-CEDICT 粤语读音（© Pleco Software，cccanto.org），CC BY-SA 3.0；每日大扩粤语优先续扩至封顶。
+- 普通话词表扩充：CC-CEDICT（CC BY-SA 4.0，mdbg.net 分发），每日大扩批量入仓。
+- 每日大扩其余语言：维基词典 kaikki.org（CC BY-SA 4.0）大段顺序推进，方言单字表转词条（汉字音典 MIT 等）。
 - 方言单字表：汉字音典 MCPDict（MIT）；吴语含小学堂吴语资料库（PDM）上海三林塘补字。
 - 其余种子随工具以 AGPL-3.0 发布；贡献词条默认 CC BY-SA 4.0，提 PR 即视为同意。
 - 每条 `source` 标注来源，冲突以文件内标注为准。

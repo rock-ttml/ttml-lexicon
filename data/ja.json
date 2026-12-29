@@ -1,7 +1,7 @@
 {
  "lang": "ja",
  "name": "日语",
- "count": 466,
+ "count": 2596,
  "entries": [
   {
    "text": "ありがとう",
@@ -2332,6 +2332,10656 @@
    "text": "伊藤賢治",
    "roman": "kenji ito",
    "source": "musicbrainz-cc0"
+  },
+  {
+   "text": "ぁ",
+   "roman": "a",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "あ",
+   "roman": "a",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "ぃ",
+   "roman": "i",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "い",
+   "roman": "i",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "ぅ",
+   "roman": "u",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "う",
+   "roman": "u",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "ぇ",
+   "roman": "e",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "え",
+   "roman": "e",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "ぉ",
+   "roman": "o",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "お",
+   "roman": "o",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "か",
+   "roman": "ka",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "が",
+   "roman": "ga",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "き",
+   "roman": "ki",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "ぎ",
+   "roman": "gi",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "く",
+   "roman": "ku",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "ぐ",
+   "roman": "gu",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "け",
+   "roman": "ke",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "げ",
+   "roman": "ge",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "こ",
+   "roman": "ko",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "ご",
+   "roman": "go",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "さ",
+   "roman": "sa",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "ざ",
+   "roman": "za",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "し",
+   "roman": "shi",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "じ",
+   "roman": "ji",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "す",
+   "roman": "su",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "ず",
+   "roman": "zu",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "せ",
+   "roman": "se",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "ぜ",
+   "roman": "ze",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "そ",
+   "roman": "so",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "ぞ",
+   "roman": "zo",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "た",
+   "roman": "ta",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "だ",
+   "roman": "da",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "ち",
+   "roman": "chi",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "ぢ",
+   "roman": "ji",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "つ",
+   "roman": "tsu",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "づ",
+   "roman": "zu",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "て",
+   "roman": "te",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "で",
+   "roman": "de",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "と",
+   "roman": "to",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "ど",
+   "roman": "do",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "な",
+   "roman": "na",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "に",
+   "roman": "ni",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "ぬ",
+   "roman": "nu",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "ね",
+   "roman": "ne",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "の",
+   "roman": "no",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "は",
+   "roman": "ha",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "ば",
+   "roman": "ba",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "ぱ",
+   "roman": "pa",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "ひ",
+   "roman": "hi",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "び",
+   "roman": "bi",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "ぴ",
+   "roman": "pi",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "ふ",
+   "roman": "fu",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "ぶ",
+   "roman": "bu",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "ぷ",
+   "roman": "pu",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "へ",
+   "roman": "he",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "べ",
+   "roman": "be",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "ぺ",
+   "roman": "pe",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "ほ",
+   "roman": "ho",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "ぼ",
+   "roman": "bo",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "ぽ",
+   "roman": "po",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "ま",
+   "roman": "ma",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "み",
+   "roman": "mi",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "む",
+   "roman": "mu",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "め",
+   "roman": "me",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "も",
+   "roman": "mo",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "ゃ",
+   "roman": "ya",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "や",
+   "roman": "ya",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "ゅ",
+   "roman": "yu",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "ゆ",
+   "roman": "yu",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "ょ",
+   "roman": "yo",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "よ",
+   "roman": "yo",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "ら",
+   "roman": "ra",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "り",
+   "roman": "ri",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "る",
+   "roman": "ru",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "れ",
+   "roman": "re",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "ろ",
+   "roman": "ro",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "ゎ",
+   "roman": "wa",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "わ",
+   "roman": "wa",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "ゐ",
+   "roman": "wi",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "ゑ",
+   "roman": "we",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "を",
+   "roman": "o",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "ん",
+   "roman": "n",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "一",
+   "roman": "hito",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "七",
+   "roman": "nana",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "万",
+   "roman": "man",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "丈",
+   "roman": "jou",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "三",
+   "roman": "mi",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "上",
+   "roman": "ue",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "下",
+   "roman": "shita",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "世",
+   "roman": "yo",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "中",
+   "roman": "naka",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "丸",
+   "roman": "maru",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "九",
+   "roman": "kokono",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "乱",
+   "roman": "mida",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "乾",
+   "roman": "kawa",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "事",
+   "roman": "koto",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "二",
+   "roman": "fu",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "五",
+   "roman": "itsu",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "人",
+   "roman": "hito",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "他",
+   "roman": "hoka",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "会",
+   "roman": "a",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "伸",
+   "roman": "no",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "低",
+   "roman": "hiku",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "何",
+   "roman": "nani",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "余",
+   "roman": "yo",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "使",
+   "roman": "shi",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "供",
+   "roman": "domo",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "俺",
+   "roman": "ore",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "倍",
+   "roman": "bai",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "兆",
+   "roman": "chou",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "入",
+   "roman": "iri",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "全",
+   "roman": "zen",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "八",
+   "roman": "ya",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "六",
+   "roman": "mu",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "冷",
+   "roman": "tsume",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "出",
+   "roman": "da",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "分",
+   "roman": "fun",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "初",
+   "roman": "sho",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "刻",
+   "roman": "kiza",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "前",
+   "roman": "mae",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "割",
+   "roman": "wari",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "助",
+   "roman": "tasu",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "勇",
+   "roman": "yuu",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "包",
+   "roman": "tsutsu",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "北",
+   "roman": "kita",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "十",
+   "roman": "too",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "千",
+   "roman": "sen",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "半",
+   "roman": "han",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "南",
+   "roman": "minami",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "去",
+   "roman": "ko",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "口",
+   "roman": "kuchi",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "古",
+   "roman": "furu",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "叫",
+   "roman": "sake",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "右",
+   "roman": "migi",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "号",
+   "roman": "gou",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "各",
+   "roman": "kaku",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "名",
+   "roman": "na",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "向",
+   "roman": "mu",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "吹",
+   "roman": "fu",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "周",
+   "roman": "shuu",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "味",
+   "roman": "aji",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "哀",
+   "roman": "ai",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "善",
+   "roman": "zen",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "喉",
+   "roman": "nodo",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "喜",
+   "roman": "yoroko",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "嘘",
+   "roman": "uso",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "四",
+   "roman": "yo",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "回",
+   "roman": "kai",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "城",
+   "roman": "shiro",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "塔",
+   "roman": "tou",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "壁",
+   "roman": "kabe",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "夕",
+   "roman": "yuu",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "外",
+   "roman": "soto",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "大",
+   "roman": "oo",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "天",
+   "roman": "ten",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "太",
+   "roman": "tai",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "夫",
+   "roman": "bu",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "奇",
+   "roman": "ki",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "奏",
+   "roman": "kana",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "奥",
+   "roman": "oku",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "奴",
+   "roman": "yatsu",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "始",
+   "roman": "haji",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "姿",
+   "roman": "sugata",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "嬉",
+   "roman": "ure",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "子",
+   "roman": "ko",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "字",
+   "roman": "ji",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "孤",
+   "roman": "ko",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "守",
+   "roman": "mamo",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "家",
+   "roman": "ie",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "寂",
+   "roman": "sabi",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "寄",
+   "roman": "yo",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "密",
+   "roman": "mitsu",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "寒",
+   "roman": "samu",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "寝",
+   "roman": "ne",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "小",
+   "roman": "chii",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "届",
+   "roman": "todo",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "屋",
+   "roman": "ya",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "履",
+   "roman": "ha",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "山",
+   "roman": "yama",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "岸",
+   "roman": "kishi",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "崩",
+   "roman": "kuzu",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "川",
+   "roman": "kawa",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "左",
+   "roman": "hidari",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "己",
+   "roman": "onore",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "希",
+   "roman": "ki",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "幻",
+   "roman": "maboroshi",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "幼",
+   "roman": "osana",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "床",
+   "roman": "yuka",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "底",
+   "roman": "soko",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "店",
+   "roman": "mise",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "度",
+   "roman": "do",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "庭",
+   "roman": "niwa",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "引",
+   "roman": "hi",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "弱",
+   "roman": "yowa",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "当",
+   "roman": "tou",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "形",
+   "roman": "katachi",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "彼",
+   "roman": "kare",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "後",
+   "roman": "go",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "志",
+   "roman": "kokorozashi",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "忘",
+   "roman": "wasu",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "念",
+   "roman": "nen",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "思",
+   "roman": "omo",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "恋",
+   "roman": "koi",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "悲",
+   "roman": "kana",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "情",
+   "roman": "jou",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "想",
+   "roman": "omoi",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "意",
+   "roman": "i",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "感",
+   "roman": "kan",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "所",
+   "roman": "tokoro",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "手",
+   "roman": "te",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "折",
+   "roman": "o",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "持",
+   "roman": "mo",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "指",
+   "roman": "yubi",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "掠",
+   "roman": "kasu",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "掴",
+   "roman": "tsuka",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "描",
+   "roman": "ega",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "握",
+   "roman": "nigi",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "擦",
+   "roman": "su",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "攻",
+   "roman": "se",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "故",
+   "roman": "yue",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "救",
+   "roman": "suku",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "散",
+   "roman": "chi",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "数",
+   "roman": "kazu",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "文",
+   "roman": "bun",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "新",
+   "roman": "atara",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "方",
+   "roman": "kata",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "日",
+   "roman": "hi",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "早",
+   "roman": "haya",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "明",
+   "roman": "a",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "昔",
+   "roman": "mukashi",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "昨",
+   "roman": "kinou",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "昼",
+   "roman": "hiru",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "暑",
+   "roman": "atsu",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "暖",
+   "roman": "atata",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "曲",
+   "roman": "ma",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "最",
+   "roman": "sai",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "望",
+   "roman": "bou",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "期",
+   "roman": "ki",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "木",
+   "roman": "ki",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "未",
+   "roman": "mi",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "本",
+   "roman": "hon",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "束",
+   "roman": "soku",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "来",
+   "roman": "ku",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "林",
+   "roman": "hayashi",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "枝",
+   "roman": "eda",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "枯",
+   "roman": "ka",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "染",
+   "roman": "so",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "根",
+   "roman": "ne",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "森",
+   "roman": "mori",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "横",
+   "roman": "yoko",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "止",
+   "roman": "to",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "正",
+   "roman": "tada",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "死",
+   "roman": "shi",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "永",
+   "roman": "ei",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "汗",
+   "roman": "ase",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "池",
+   "roman": "ike",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "沈",
+   "roman": "shizu",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "河",
+   "roman": "kawa",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "泉",
+   "roman": "izumi",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "法",
+   "roman": "hou",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "波",
+   "roman": "nami",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "泳",
+   "roman": "oyo",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "流",
+   "roman": "naga",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "浅",
+   "roman": "asa",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "浜",
+   "roman": "hama",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "浮",
+   "roman": "u",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "浸",
+   "roman": "hita",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "深",
+   "roman": "fuka",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "混",
+   "roman": "ma",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "清",
+   "roman": "kiyo",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "渡",
+   "roman": "wata",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "温",
+   "roman": "atata",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "湖",
+   "roman": "mizuumi",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "溢",
+   "roman": "afu",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "溺",
+   "roman": "obo",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "潜",
+   "roman": "mogu",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "潮",
+   "roman": "shio",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "澄",
+   "roman": "su",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "濡",
+   "roman": "nu",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "点",
+   "roman": "ten",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "熟",
+   "roman": "u",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "爪",
+   "roman": "tsume",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "片",
+   "roman": "kata",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "物",
+   "roman": "mono",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "犬",
+   "roman": "inu",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "独",
+   "roman": "doku",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "狭",
+   "roman": "sema",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "猫",
+   "roman": "neko",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "甘",
+   "roman": "ama",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "生",
+   "roman": "i",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "由",
+   "roman": "yuu",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "界",
+   "roman": "kai",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "番",
+   "roman": "ban",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "痛",
+   "roman": "ita",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "白",
+   "roman": "shiro",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "百",
+   "roman": "hyaku",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "皆",
+   "roman": "mina",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "目",
+   "roman": "me",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "眉",
+   "roman": "mayu",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "真",
+   "roman": "shin",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "眠",
+   "roman": "nemu",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "着",
+   "roman": "ki",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "瞑",
+   "roman": "tsumu",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "瞬",
+   "roman": "matata",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "知",
+   "roman": "shi",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "磨",
+   "roman": "miga",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "神",
+   "roman": "kami",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "秒",
+   "roman": "byou",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "秘",
+   "roman": "hi",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "端",
+   "roman": "hashi",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "笑",
+   "roman": "wara",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "第",
+   "roman": "dai",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "等",
+   "roman": "nado",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "罪",
+   "roman": "tsumi",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "美",
+   "roman": "utsuku",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "羽",
+   "roman": "hane",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "翔",
+   "roman": "to",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "翼",
+   "roman": "tsubasa",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "老",
+   "roman": "o",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "者",
+   "roman": "mono",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "耳",
+   "roman": "mimi",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "肩",
+   "roman": "kata",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "背",
+   "roman": "se",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "胸",
+   "roman": "mune",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "脱",
+   "roman": "nu",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "腐",
+   "roman": "kusa",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "腕",
+   "roman": "ude",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "腰",
+   "roman": "koshi",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "膝",
+   "roman": "hiza",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "自",
+   "roman": "ji",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "舞",
+   "roman": "ma",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "芽",
+   "roman": "me",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "若",
+   "roman": "waka",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "苦",
+   "roman": "kuru",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "草",
+   "roman": "kusa",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "萎",
+   "roman": "shio",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "落",
+   "roman": "o",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "蕾",
+   "roman": "tsubomi",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "虫",
+   "roman": "mushi",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "蜂",
+   "roman": "hachi",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "蝶",
+   "roman": "chou",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "血",
+   "roman": "chi",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "行",
+   "roman": "i",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "被",
+   "roman": "kabu",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "裂",
+   "roman": "sa",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "西",
+   "roman": "nishi",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "覆",
+   "roman": "oo",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "角",
+   "roman": "kado",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "触",
+   "roman": "fure",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "言",
+   "roman": "koto",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "赤",
+   "roman": "aka",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "起",
+   "roman": "o",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "超",
+   "roman": "ko",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "越",
+   "roman": "ko",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "足",
+   "roman": "ashi",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "踏",
+   "roman": "fumi",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "辛",
+   "roman": "tsura",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "迎",
+   "roman": "muka",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "近",
+   "roman": "chika",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "送",
+   "roman": "oku",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "逃",
+   "roman": "ni",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "透",
+   "roman": "su",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "通",
+   "roman": "too",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "速",
+   "roman": "haya",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "逢",
+   "roman": "a",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "遍",
+   "roman": "hen",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "避",
+   "roman": "sa",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "部",
+   "roman": "he",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "酸",
+   "roman": "su",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "醒",
+   "roman": "sa",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "重",
+   "roman": "kasa",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "量",
+   "roman": "ryou",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "隅",
+   "roman": "sumi",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "集",
+   "roman": "atsu",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "雷",
+   "roman": "kaminari",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "震",
+   "roman": "furu",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "青",
+   "roman": "ao",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "静",
+   "roman": "shizu",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "面",
+   "roman": "men",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "高",
+   "roman": "taka",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "魂",
+   "roman": "tamashii",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "魔",
+   "roman": "ma",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "いぇ",
+   "roman": "ye",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "うぃ",
+   "roman": "wi",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "うぇ",
+   "roman": "we",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "うぉ",
+   "roman": "wo",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "きゃ",
+   "roman": "kya",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "きゅ",
+   "roman": "kyu",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "きょ",
+   "roman": "kyo",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "ぎゃ",
+   "roman": "gya",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "ぎゅ",
+   "roman": "gyu",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "ぎょ",
+   "roman": "gyo",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "くぁ",
+   "roman": "kwa",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "くぃ",
+   "roman": "kwi",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "くぇ",
+   "roman": "kwe",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "くぉ",
+   "roman": "kwo",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "ぐぁ",
+   "roman": "gwa",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "しぇ",
+   "roman": "she",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "しゃ",
+   "roman": "sha",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "しゅ",
+   "roman": "shu",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "しょ",
+   "roman": "sho",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "じぇ",
+   "roman": "je",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "じゃ",
+   "roman": "ja",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "じゅ",
+   "roman": "ju",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "じょ",
+   "roman": "jo",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "ちぇ",
+   "roman": "che",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "ちゃ",
+   "roman": "cha",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "ちゅ",
+   "roman": "chu",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "ちょ",
+   "roman": "cho",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "ぢゃ",
+   "roman": "ja",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "ぢゅ",
+   "roman": "ju",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "ぢょ",
+   "roman": "jo",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "つぁ",
+   "roman": "tsa",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "つぃ",
+   "roman": "tsi",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "つぇ",
+   "roman": "tse",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "つぉ",
+   "roman": "tso",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "てぃ",
+   "roman": "ti",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "てゅ",
+   "roman": "tyu",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "でぃ",
+   "roman": "di",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "でゅ",
+   "roman": "dyu",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "とぅ",
+   "roman": "tu",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "どぅ",
+   "roman": "du",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "にゃ",
+   "roman": "nya",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "にゅ",
+   "roman": "nyu",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "にょ",
+   "roman": "nyo",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "ひゃ",
+   "roman": "hya",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "ひゅ",
+   "roman": "hyu",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "ひょ",
+   "roman": "hyo",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "びゃ",
+   "roman": "bya",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "びゅ",
+   "roman": "byu",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "びょ",
+   "roman": "byo",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "ぴゃ",
+   "roman": "pya",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "ぴゅ",
+   "roman": "pyu",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "ぴょ",
+   "roman": "pyo",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "ふぁ",
+   "roman": "fa",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "ふぃ",
+   "roman": "fi",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "ふぇ",
+   "roman": "fe",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "ふぉ",
+   "roman": "fo",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "ふゅ",
+   "roman": "fyu",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "みゃ",
+   "roman": "mya",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "みゅ",
+   "roman": "myu",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "みょ",
+   "roman": "myo",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "りゃ",
+   "roman": "rya",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "りゅ",
+   "roman": "ryu",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "りょ",
+   "roman": "ryo",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "不安",
+   "roman": "fuan",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "今2",
+   "roman": "ima",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "写真",
+   "roman": "shashin",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "刻2",
+   "roman": "koku",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "嘘2",
+   "roman": "uso",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "太2",
+   "roman": "futo",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "失望",
+   "roman": "shitsubou",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "妖精",
+   "roman": "yousei",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "始2",
+   "roman": "hajime",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "屋根",
+   "roman": "yane",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "度2",
+   "roman": "tabi",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "彼女",
+   "roman": "kanojo",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "心配",
+   "roman": "shinpai",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "怒2",
+   "roman": "ikari",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "恐怖",
+   "roman": "kyoufu",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "折2",
+   "roman": "ori",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "明2",
+   "roman": "ashita",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "曲2",
+   "roman": "kyoku",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "月2",
+   "roman": "tsuki",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "期待",
+   "roman": "kitai",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "本2",
+   "roman": "hon",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "止2",
+   "roman": "yame",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "深夜",
+   "roman": "shin'ya",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "理想",
+   "roman": "risou",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "自2",
+   "roman": "mizuka",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "静2",
+   "roman": "shizuka",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "黄昏",
+   "roman": "tasogare",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "天使2",
+   "roman": "tenshi",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "希望2",
+   "roman": "kibou",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "真夜中",
+   "roman": "mayonaka",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "部屋2",
+   "roman": "heya",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "魔法2",
+   "roman": "mahou",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "ゔ",
+   "roman": "vu",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "ゕ",
+   "roman": "ka",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "ゖ",
+   "roman": "ke",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "両",
+   "roman": "ryou",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "並",
+   "roman": "nara",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "仏",
+   "roman": "hotoke",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "伝",
+   "roman": "tsuta",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "來",
+   "roman": "ku",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "側",
+   "roman": "soba",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "偽",
+   "roman": "itsuwa",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "傷",
+   "roman": "kizu",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "億",
+   "roman": "oku",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "償",
+   "roman": "shou",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "優",
+   "roman": "yasa",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "円",
+   "roman": "en",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "別",
+   "roman": "waka",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "動",
+   "roman": "ugo",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "勝",
+   "roman": "ka",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "匂",
+   "roman": "nio",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "呟",
+   "roman": "tsubuya",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "咲",
+   "roman": "sa",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "嘆",
+   "roman": "nage",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "囁",
+   "roman": "sasaya",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "國",
+   "roman": "kuni",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "園",
+   "roman": "en",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "圓",
+   "roman": "en",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "圖",
+   "roman": "zu",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "團",
+   "roman": "dan",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "場",
+   "roman": "ba",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "塗",
+   "roman": "nu",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "塩",
+   "roman": "shio",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "壊",
+   "roman": "kowa",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "変",
+   "roman": "ka",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "実",
+   "roman": "mi",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "實",
+   "roman": "jitsu",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "寫",
+   "roman": "sha",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "島",
+   "roman": "shima",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "嵐",
+   "roman": "arashi",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "幹",
+   "roman": "miki",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "幾",
+   "roman": "iku",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "広",
+   "roman": "hiro",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "強",
+   "roman": "tsuyo",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "彫",
+   "roman": "ho",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "悪",
+   "roman": "waru",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "憶",
+   "roman": "oku",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "戦",
+   "roman": "tataka",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "抜",
+   "roman": "nu",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "揃",
+   "roman": "soro",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "揺",
+   "roman": "yu",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "撫",
+   "roman": "na",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "時",
+   "roman": "toki",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "晩",
+   "roman": "ban",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "暁",
+   "roman": "akatsuki",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "書",
+   "roman": "sho",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "會",
+   "roman": "a",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "東",
+   "roman": "higashi",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "楽",
+   "roman": "tano",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "様",
+   "roman": "sama",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "樂",
+   "roman": "gaku",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "橋",
+   "roman": "hashi",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "歡",
+   "roman": "kan",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "殺",
+   "roman": "koro",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "毎",
+   "roman": "mai",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "気",
+   "roman": "ki",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "氣",
+   "roman": "ki",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "決",
+   "roman": "ki",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "涼",
+   "roman": "suzu",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "滅",
+   "roman": "horo",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "滝",
+   "roman": "taki",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "潤",
+   "roman": "uruo",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "濁",
+   "roman": "nigo",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "灣",
+   "roman": "wan",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "為",
+   "roman": "tame",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "無",
+   "roman": "mu",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "熱",
+   "roman": "netsu",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "現",
+   "roman": "arawa",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "畫",
+   "roman": "ga",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "砕",
+   "roman": "kuda",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "種",
+   "roman": "tane",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "約",
+   "roman": "yaku",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "純",
+   "roman": "jun",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "紙",
+   "roman": "kami",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "細",
+   "roman": "hoso",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "終",
+   "roman": "owa",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "結",
+   "roman": "musu",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "絡",
+   "roman": "kara",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "絵",
+   "roman": "e",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "続",
+   "roman": "tsuzu",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "総",
+   "roman": "sou",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "線",
+   "roman": "sen",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "編",
+   "roman": "a",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "縫",
+   "roman": "nu",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "縮",
+   "roman": "chiji",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "織",
+   "roman": "o",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "罰",
+   "roman": "batsu",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "聞",
+   "roman": "ki",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "聲",
+   "roman": "koe",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "聽",
+   "roman": "ki",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "葉",
+   "roman": "ha",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "見",
+   "roman": "mi",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "覚",
+   "roman": "obo",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "記",
+   "roman": "ki",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "訳",
+   "roman": "wake",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "詞",
+   "roman": "kotoba",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "詠",
+   "roman": "uta",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "詩",
+   "roman": "shi",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "語",
+   "roman": "kata",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "說",
+   "roman": "to",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "誰",
+   "roman": "dare",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "讀",
+   "roman": "yo",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "負",
+   "roman": "ma",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "贈",
+   "roman": "oku",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "跡",
+   "roman": "seki",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "車",
+   "roman": "kuruma",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "輝",
+   "roman": "kagaya",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "辺",
+   "roman": "atari",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "込",
+   "roman": "ko",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "週",
+   "roman": "shuu",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "進",
+   "roman": "susu",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "遅",
+   "roman": "oso",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "運",
+   "roman": "un",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "過",
+   "roman": "su",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "達",
+   "roman": "tachi",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "遠",
+   "roman": "too",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "邊",
+   "roman": "hen",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "酔",
+   "roman": "yo",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "銀",
+   "roman": "gin",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "銅",
+   "roman": "dou",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "錆",
+   "roman": "sa",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "鍛",
+   "roman": "kita",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "鍵",
+   "roman": "kagi",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "鏡",
+   "roman": "kagami",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "鐵",
+   "roman": "tetsu",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "長",
+   "roman": "naga",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "門",
+   "roman": "mon",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "閉",
+   "roman": "to",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "開",
+   "roman": "hira",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "間",
+   "roman": "aida",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "關",
+   "roman": "kan",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "陽",
+   "roman": "you",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "際",
+   "roman": "kiwa",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "隣",
+   "roman": "tonari",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "離",
+   "roman": "hana",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "電",
+   "roman": "den",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "霊",
+   "roman": "rei",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "霧",
+   "roman": "kiri",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "靜",
+   "roman": "shizu",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "頃",
+   "roman": "koro",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "頑",
+   "roman": "gan",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "頷",
+   "roman": "unazu",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "額",
+   "roman": "hitai",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "顎",
+   "roman": "ago",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "顏",
+   "roman": "kao",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "願",
+   "roman": "nega",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "飛",
+   "roman": "to",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "飽",
+   "roman": "a",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "飾",
+   "roman": "kaza",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "馬",
+   "roman": "uma",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "駄",
+   "roman": "da",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "駅",
+   "roman": "eki",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "駆",
+   "roman": "ka",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "騒",
+   "roman": "sawa",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "驚",
+   "roman": "odoro",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "體",
+   "roman": "karada",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "髪",
+   "roman": "kami",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "髮",
+   "roman": "kami",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "魚",
+   "roman": "sakana",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "鳥",
+   "roman": "tori",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "鳴",
+   "roman": "na",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "麗",
+   "roman": "rei",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "黒",
+   "roman": "kuro",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "黙",
+   "roman": "dama",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "點",
+   "roman": "ten",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "齒",
+   "roman": "ha",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "龍",
+   "roman": "ryuu",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "龜",
+   "roman": "kame",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "ゔぁ",
+   "roman": "va",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "ゔぃ",
+   "roman": "vi",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "ゔぇ",
+   "roman": "ve",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "ゔぉ",
+   "roman": "vo",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "ゔゅ",
+   "roman": "vyu",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "事実",
+   "roman": "jijitsu",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "側2",
+   "roman": "gawa",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "傷2",
+   "roman": "kizu",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "僕2",
+   "roman": "boku",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "動2",
+   "roman": "ugo",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "夢2",
+   "roman": "yume",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "夢3",
+   "roman": "yume",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "悪魔",
+   "roman": "akuma",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "愛2",
+   "roman": "ai",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "手紙",
+   "roman": "tegami",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "熱2",
+   "roman": "netsu",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "真実",
+   "roman": "shinjitsu",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "終2",
+   "roman": "owari",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "絶望",
+   "roman": "zetsubou",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "葉2",
+   "roman": "ha",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "覚2",
+   "roman": "same",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "記2",
+   "roman": "ki",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "話2",
+   "roman": "hanashi",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "話3",
+   "roman": "wa",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "運2",
+   "roman": "un",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "遠2",
+   "roman": "too",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "長2",
+   "roman": "naga",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "間2",
+   "roman": "aida",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "際2",
+   "roman": "sai",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "頭2",
+   "roman": "atama",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "願2",
+   "roman": "nega",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "風2",
+   "roman": "kaze",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "馬2",
+   "roman": "uma",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "魚2",
+   "roman": "sakana",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "鳥2",
+   "roman": "tori",
+   "source": "char-table:工具内置假名表+汉字读音兜底表"
+  },
+  {
+   "text": "chien",
+   "roman": "chien",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "A",
+   "roman": "a",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "name",
+   "roman": "name",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "fa",
+   "roman": "fa",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "a-",
+   "roman": "a-",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "痛い",
+   "roman": "itai",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "重い",
+   "roman": "omoi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "易しい",
+   "roman": "yasashii",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "大きい",
+   "roman": "okii",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "高い",
+   "roman": "takai",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "汚い",
+   "roman": "kitanai",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "明るい",
+   "roman": "akarui",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "国",
+   "roman": "kuni",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "on",
+   "roman": "on",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "kun",
+   "roman": "kun",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "nu",
+   "roman": "nu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "de",
+   "roman": "de",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "en",
+   "roman": "en",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "te",
+   "roman": "te",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "in",
+   "roman": "in",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "een",
+   "roman": "een",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "o",
+   "roman": "o",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "zero",
+   "roman": "zero",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "one",
+   "roman": "one",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "GUI",
+   "roman": "jiyuai",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "OS",
+   "roman": "oesu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "AD",
+   "roman": "e-di",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "seme",
+   "roman": "seme",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "Japan",
+   "roman": "japan",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "sun",
+   "roman": "sun",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "man",
+   "roman": "man",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "be",
+   "roman": "be",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "are",
+   "roman": "are",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ISBN",
+   "roman": "aiesubienu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ten",
+   "roman": "ten",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "tao",
+   "roman": "tao",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "RAM",
+   "roman": "ramu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "DOS",
+   "roman": "dosu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "LED",
+   "roman": "eruidi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "DVD",
+   "roman": "dibuidi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "AA",
+   "roman": "aa",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "take",
+   "roman": "take",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "SMS",
+   "roman": "esu-emu-esu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "AIDS",
+   "roman": "eizu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "Gabon",
+   "roman": "gabon",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "Iran",
+   "roman": "iran",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "new",
+   "roman": "new",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "mi",
+   "roman": "mi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ami",
+   "roman": "ami",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "vi",
+   "roman": "vi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "Nauru",
+   "roman": "nauru",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "Panama",
+   "roman": "panama",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "Tonga",
+   "roman": "tonga",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "Uganda",
+   "roman": "uganda",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "UFO",
+   "roman": "yufo",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "Benin",
+   "roman": "benin",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "banko",
+   "roman": "banko",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "Niue",
+   "roman": "niue",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "Samoa",
+   "roman": "samoa",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ID",
+   "roman": "aidi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "HIV",
+   "roman": "eichiaibui",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "Taiwan",
+   "roman": "taiwan",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "fuck",
+   "roman": "fakku suru",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "DNA",
+   "roman": "di-enu-e",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ao",
+   "roman": "ao",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "dare",
+   "roman": "dare",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "banana",
+   "roman": "banana",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "tomato",
+   "roman": "tomato",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "you",
+   "roman": "you",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "age",
+   "roman": "age",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "of",
+   "roman": "obu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "or",
+   "roman": "or",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "pi",
+   "roman": "pi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "some",
+   "roman": "some",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "an",
+   "roman": "an",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "anoa",
+   "roman": "anoa",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "wiki",
+   "roman": "wiki",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "to",
+   "roman": "to",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ate",
+   "roman": "ate",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "bongo",
+   "roman": "bongo",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "amai",
+   "roman": "amai",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "kiwi",
+   "roman": "kiwi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "mikado",
+   "roman": "mikado",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "son",
+   "roman": "son",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "yakitori",
+   "roman": "yakitori",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "men",
+   "roman": "men",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "mine",
+   "roman": "mine",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "tan",
+   "roman": "tan",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "pen",
+   "roman": "pen",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "hi",
+   "roman": "hi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "gun",
+   "roman": "gun",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "guava",
+   "roman": "guava",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "safari",
+   "roman": "safari",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "bei",
+   "roman": "bei",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ai",
+   "roman": "ai",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "AC",
+   "roman": "akedo",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ba",
+   "roman": "ba",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "bai",
+   "roman": "bai",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "SA",
+   "roman": "sabisueria",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "WA",
+   "roman": "uiningu ansa",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ES",
+   "roman": "i-esu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "MT",
+   "roman": "emuti",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "PA",
+   "roman": "pakingueria",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "PR",
+   "roman": "piaru",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "SE",
+   "roman": "esui",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "SP",
+   "roman": "esu-pi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ban",
+   "roman": "ban",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "BS",
+   "roman": "bi-esu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "CI",
+   "roman": "shiai",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "CM",
+   "roman": "shiemu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "MC",
+   "roman": "emu-shi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "NL",
+   "roman": "enueru",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "OA",
+   "roman": "oa",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "PU",
+   "roman": "pikkuappu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "SI",
+   "roman": "esuai",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "SL",
+   "roman": "esueru",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "so",
+   "roman": "so",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "CA",
+   "roman": "shie",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "KS",
+   "roman": "keesu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "KY",
+   "roman": "kewai",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ben",
+   "roman": "ben",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "OK",
+   "roman": "oke",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "SD",
+   "roman": "supa deforume",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "we",
+   "roman": "we",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "he",
+   "roman": "he",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "she",
+   "roman": "she",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "me",
+   "roman": "me",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "nose",
+   "roman": "nose",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "kawa",
+   "roman": "kawa",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "kara",
+   "roman": "kara",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "Ontario",
+   "roman": "ontario",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "re",
+   "roman": "re",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "あい",
+   "roman": "ai",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "あいだ",
+   "roman": "aida",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "あう",
+   "roman": "au",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "あか",
+   "roman": "aka",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "あなた",
+   "roman": "anata",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ある",
+   "roman": "aru",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "いく",
+   "roman": "iku",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "そう",
+   "roman": "so",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "そうかん",
+   "roman": "sokan",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "そうしん",
+   "roman": "soshin",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "おおい",
+   "roman": "oi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "そこ",
+   "roman": "soko",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "おそい",
+   "roman": "osoi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "オゾン",
+   "roman": "ozon",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "その",
+   "roman": "sono",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "それ",
+   "roman": "sore",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "moro",
+   "roman": "moro",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "合う",
+   "roman": "au",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "明らか",
+   "roman": "akiraka",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "あの",
+   "roman": "ano",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "あれ",
+   "roman": "are",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "Toronto",
+   "roman": "toronto",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "貴方",
+   "roman": "kiho",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "彼方",
+   "roman": "kanata",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "蟻",
+   "roman": "ari",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "有り",
+   "roman": "ari",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "安心",
+   "roman": "anshin",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "安全",
+   "roman": "anzen",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "furigana",
+   "roman": "furigana",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "狗",
+   "roman": "enu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "水",
+   "roman": "mizu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "蛇",
+   "roman": "hebi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "花園",
+   "roman": "hanazono",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "米",
+   "roman": "kome",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "大豆",
+   "roman": "daizu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "do",
+   "roman": "do",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "零",
+   "roman": "rei",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "rain",
+   "roman": "rain",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "saya",
+   "roman": "saya",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "buku",
+   "roman": "buku",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "suka",
+   "roman": "suka",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "aku",
+   "roman": "aku",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ke",
+   "roman": "ke",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "kita",
+   "roman": "kita",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "kami",
+   "roman": "kami",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "sama",
+   "roman": "sama",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "nada",
+   "roman": "nada",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "boke",
+   "roman": "boke",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "mama",
+   "roman": "mama",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "pin",
+   "roman": "pin",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "漢",
+   "roman": "kan",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "氷",
+   "roman": "kori",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "go",
+   "roman": "go",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "エイト",
+   "roman": "eito",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "あく",
+   "roman": "aku",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "説",
+   "roman": "setsu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "伝説",
+   "roman": "densetsu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "make",
+   "roman": "make",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "made",
+   "roman": "made",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "くん",
+   "roman": "kun",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "餡蜜",
+   "roman": "anmitsu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "姫",
+   "roman": "hime",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "引退",
+   "roman": "intai",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "引力",
+   "roman": "inryoku",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "いたい",
+   "roman": "itai",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "位置",
+   "roman": "ichi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "多い",
+   "roman": "oi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "送る",
+   "roman": "okuru",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "贈る",
+   "roman": "okuru",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "遅れる",
+   "roman": "okureru",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "襲う",
+   "roman": "osou",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "損",
+   "roman": "son",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "送信",
+   "roman": "soshin",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "倉庫",
+   "roman": "soko",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "象牙",
+   "roman": "zoge",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "相関",
+   "roman": "sokan",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "爽快",
+   "roman": "sokai",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "象",
+   "roman": "zo",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "添う",
+   "roman": "sou",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "層",
+   "roman": "so",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "せん",
+   "roman": "sen",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "士",
+   "roman": "shi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "戦士",
+   "roman": "senshi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ye",
+   "roman": "ye",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "置く",
+   "roman": "oku",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "chin",
+   "roman": "chin",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ran",
+   "roman": "ran",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "shake",
+   "roman": "shake",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "shine",
+   "roman": "shine",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "wake",
+   "roman": "wake",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "won",
+   "roman": "won",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "bi",
+   "roman": "bi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "by",
+   "roman": "bai",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "iron",
+   "roman": "iron",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "GNP",
+   "roman": "ji-enu-pi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "kanji",
+   "roman": "kanji",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "piano",
+   "roman": "piano",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "乙",
+   "roman": "otsu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "hare",
+   "roman": "hare",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "URL",
+   "roman": "yuarueru",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "XML",
+   "roman": "ekkusuemueru",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "JS",
+   "roman": "jeesu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ROM",
+   "roman": "romu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "bien",
+   "roman": "bien",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "激闘",
+   "roman": "gekito",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "プロレス",
+   "roman": "puroresu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "つて",
+   "roman": "tsute",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "丁",
+   "roman": "cho",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "nin",
+   "roman": "nin",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "魔界",
+   "roman": "makai",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "むら",
+   "roman": "mura",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "村",
+   "roman": "mura",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "紋章",
+   "roman": "monsho",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "もん",
+   "roman": "mon",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "紋",
+   "roman": "mon",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "du",
+   "roman": "du",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "death",
+   "roman": "desu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "if",
+   "roman": "if",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "wow",
+   "roman": "wo",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "メイン",
+   "roman": "mein",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "メインページ",
+   "roman": "mein peji",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ページ",
+   "roman": "peji",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "e",
+   "roman": "e",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "mana",
+   "roman": "mana",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ドラゴン",
+   "roman": "doragon",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ボール",
+   "roman": "boru",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "samurai",
+   "roman": "samurai",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "katana",
+   "roman": "katana",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "wakizashi",
+   "roman": "wakizashi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "daisho",
+   "roman": "daisho",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "tsuba",
+   "roman": "tsuba",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "かい",
+   "roman": "kai",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "章",
+   "roman": "sho",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "東京",
+   "roman": "tokyo",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "san",
+   "roman": "san",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "chan",
+   "roman": "chan",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "rin",
+   "roman": "rin",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "bo",
+   "roman": "bo",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "-kun",
+   "roman": "-kun",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "-sama",
+   "roman": "-sama",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "-san",
+   "roman": "-san",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "-rin",
+   "roman": "-rin",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "-chan",
+   "roman": "-chan",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "o-",
+   "roman": "o-",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "最近",
+   "roman": "saikin",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "さい",
+   "roman": "sai",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "この",
+   "roman": "kono",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "こん",
+   "roman": "-kon",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "きゃあ",
+   "roman": "kya",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "g",
+   "roman": "g",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "n",
+   "roman": "n",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "u",
+   "roman": "u",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "v",
+   "roman": "v",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "w",
+   "roman": "w",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "やす",
+   "roman": "yasu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "そよぐ",
+   "roman": "soyogu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "たたかう",
+   "roman": "tatakau",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "わななく",
+   "roman": "wananaku",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "人造人間",
+   "roman": "jinzo ningen",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "人造",
+   "roman": "jinzo",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "人間",
+   "roman": "ningen",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "けん",
+   "roman": "ken",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ano",
+   "roman": "ano",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "食べる",
+   "roman": "taberu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "見せる",
+   "roman": "miseru",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "言う",
+   "roman": "iu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "教える",
+   "roman": "oshieru",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "辞める",
+   "roman": "yameru",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "話す",
+   "roman": "hanasu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "閉める",
+   "roman": "shimeru",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "閉まる",
+   "roman": "shimaru",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "刀",
+   "roman": "katana",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "mare",
+   "roman": "mare",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "萬",
+   "roman": "man",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "中国",
+   "roman": "chugoku",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "rate",
+   "roman": "rate",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "調べる",
+   "roman": "shiraberu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "上がる",
+   "roman": "agaru",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "開く",
+   "roman": "aku",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "死ぬ",
+   "roman": "shinu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "やっつける",
+   "roman": "yattsukeru",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "した",
+   "roman": "shita",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "しない",
+   "roman": "shinai",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "nanori",
+   "roman": "nanori",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "〇",
+   "roman": "zero",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "○",
+   "roman": "maru",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "anime",
+   "roman": "anime",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "manga",
+   "roman": "manga",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "sensei",
+   "roman": "sensei",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "中国人",
+   "roman": "chugokujin",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "CEO",
+   "roman": "shi-i-o",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "中文",
+   "roman": "chubun",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ore",
+   "roman": "ore",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "kin",
+   "roman": "kin",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "yon",
+   "roman": "yon",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "パッド",
+   "roman": "paddo",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "yasha",
+   "roman": "yasha",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "です",
+   "roman": "desu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "日本語",
+   "roman": "nihongo",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "酒",
+   "roman": "sake",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "sake",
+   "roman": "sake",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "火",
+   "roman": "hi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "柄",
+   "roman": "e",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "sofa",
+   "roman": "sofa",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "神様",
+   "roman": "kami-sama",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "女神",
+   "roman": "megami",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "丙",
+   "roman": "hei",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "串",
+   "roman": "kushi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "丹",
+   "roman": "ni",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "主",
+   "roman": "shu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "丼",
+   "roman": "donburi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "乳",
+   "roman": "chichi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "亀",
+   "roman": "kame",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "了",
+   "roman": "ryo",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "予",
+   "roman": "yo",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "云",
+   "roman": "un",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "井",
+   "roman": "i",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "亜",
+   "roman": "a",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "京",
+   "roman": "kyo",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "亭",
+   "roman": "chin",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "仇",
+   "roman": "ada",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "介",
+   "roman": "kai",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "仕",
+   "roman": "shi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "仗",
+   "roman": "jo",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "仙",
+   "roman": "sen",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "仞",
+   "roman": "jin",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "仟",
+   "roman": "sen",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "代",
+   "roman": "shiro",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "令",
+   "roman": "rei",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "仮",
+   "roman": "kari",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "件",
+   "roman": "ken",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "任",
+   "roman": "nin",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "伊",
+   "roman": "i",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "伍",
+   "roman": "go",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "休",
+   "roman": "kyu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "mase",
+   "roman": "mase",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "伯",
+   "roman": "haku",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "似",
+   "roman": "ni",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "伽",
+   "roman": "togi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "佃",
+   "roman": "tsukuda",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "位",
+   "roman": "i",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "住",
+   "roman": "ju",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "体",
+   "roman": "-tai",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "佚",
+   "roman": "itsu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "作",
+   "roman": "saku",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "佩",
+   "roman": "-hai",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "佰",
+   "roman": "hyaku",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "佳",
+   "roman": "ka",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "例",
+   "roman": "rei",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "侍",
+   "roman": "samurai",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "依",
+   "roman": "i",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "侠",
+   "roman": "kyo",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "価",
+   "roman": "ka",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "便",
+   "roman": "ben",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "係",
+   "roman": "kakari",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "促",
+   "roman": "soku",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "俄",
+   "roman": "ga",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "俎",
+   "roman": "so",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "俑",
+   "roman": "yo",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "俗",
+   "roman": "zoku",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "俠",
+   "roman": "kyo",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "信",
+   "roman": "shin",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "俥",
+   "roman": "kuruma",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "俵",
+   "roman": "hyo",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "俸",
+   "roman": "ho",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "倅",
+   "roman": "segare",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "候",
+   "roman": "ko",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "借",
+   "roman": "kari",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "値",
+   "roman": "atai",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "偉",
+   "roman": "i",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "偏",
+   "roman": "hen",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "偵",
+   "roman": "tei",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "偶",
+   "roman": "tama",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "傘",
+   "roman": "kasa",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "傭",
+   "roman": "yo",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "債",
+   "roman": "sai",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "像",
+   "roman": "zo",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "僚",
+   "roman": "ryo",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "僧",
+   "roman": "so",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "儀",
+   "roman": "gi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "儂",
+   "roman": "washi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "儞",
+   "roman": "ore",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "儺",
+   "roman": "na",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "兀",
+   "roman": "gotsu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "元",
+   "roman": "moto",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "兄",
+   "roman": "ani",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "兌",
+   "roman": "da",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "免",
+   "roman": "men",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "兎",
+   "roman": "usagi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "党",
+   "roman": "to",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "兜",
+   "roman": "kabuto",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "公",
+   "roman": "ko",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "共",
+   "roman": "tomo",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "兵",
+   "roman": "hei",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "其",
+   "roman": "shi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "具",
+   "roman": "-gu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "典",
+   "roman": "ten",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "冀",
+   "roman": "ki",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "内",
+   "roman": "uchi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "冊",
+   "roman": "-satsu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "冑",
+   "roman": "kabuto",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "冕",
+   "roman": "ben",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "冠",
+   "roman": "kagafuri",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "冤",
+   "roman": "en",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "冪",
+   "roman": "beki",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "凛",
+   "roman": "rin",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "凡",
+   "roman": "bon",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "凧",
+   "roman": "tako",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "凪",
+   "roman": "nagi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "凶",
+   "roman": "kyo",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "凸",
+   "roman": "totsu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "凹",
+   "roman": "o",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "凾",
+   "roman": "hako",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "刃",
+   "roman": "ha",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "刊",
+   "roman": "kan",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "刑",
+   "roman": "kei",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "列",
+   "roman": "retsu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "判",
+   "roman": "han",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "利",
+   "roman": "ri",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "制",
+   "roman": "sei",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "券",
+   "roman": "ken",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "刹",
+   "roman": "satsu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "刺",
+   "roman": "toge",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "則",
+   "roman": "-soku",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "剔",
+   "roman": "teki",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "剣",
+   "roman": "ken",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "剥",
+   "roman": "haku",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "副",
+   "roman": "fuku",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "剽",
+   "roman": "hyo",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "劇",
+   "roman": "geki",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "功",
+   "roman": "ko",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "加",
+   "roman": "ka",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "努",
+   "roman": "do",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "劫",
+   "roman": "ko",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "効",
+   "roman": "ko",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "勃",
+   "roman": "botsu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "勅",
+   "roman": "choku",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "勒",
+   "roman": "roku",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "勘",
+   "roman": "kan",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "勢",
+   "roman": "sei",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "勧",
+   "roman": "kan",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "勲",
+   "roman": "kun",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "勺",
+   "roman": "shaku",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "勿",
+   "roman": "butsu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "匁",
+   "roman": "monme",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "匈",
+   "roman": "kyo",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "化",
+   "roman": "ka",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "匙",
+   "roman": "hi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "匜",
+   "roman": "i",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "匠",
+   "roman": "takumi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "匹",
+   "roman": "-hiki",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "区",
+   "roman": "ku",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "医",
+   "roman": "i",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "匿",
+   "roman": "toku",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "升",
+   "roman": "masu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "午",
+   "roman": "go",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "卍",
+   "roman": "manji",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "卒",
+   "roman": "sotsu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "卓",
+   "roman": "taku",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "卜",
+   "roman": "boku",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "占",
+   "roman": "ura",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "卦",
+   "roman": "ke",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "印",
+   "roman": "in",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "即",
+   "roman": "soku",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "却",
+   "roman": "kyaku",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "卵",
+   "roman": "tamago",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "卿",
+   "roman": "kyo",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "厄",
+   "roman": "yaku",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "厘",
+   "roman": "rin",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "原",
+   "roman": "hara",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "厠",
+   "roman": "kawaya",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "厨",
+   "roman": "kuriya",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "厭",
+   "roman": "aki",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "厳",
+   "roman": "gen",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "参",
+   "roman": "shin",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "双",
+   "roman": "futa",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "叡",
+   "roman": "ei",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "句",
+   "roman": "ku",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "可",
+   "roman": "ka",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "台",
+   "roman": "-dai",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "叱",
+   "roman": "shi'",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "叺",
+   "roman": "kamasu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "吃",
+   "roman": "kitsu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "合",
+   "roman": "-go",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "吉",
+   "roman": "kichi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "后",
+   "roman": "ko",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "否",
+   "roman": "hi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "吻",
+   "roman": "fun",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "吽",
+   "roman": "un",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "呂",
+   "roman": "ryo",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "呼",
+   "roman": "ko",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "和",
+   "roman": "wa",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "咫",
+   "roman": "ata",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "咳",
+   "roman": "seki",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "咽",
+   "roman": "in",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "品",
+   "roman": "shina",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "哉",
+   "roman": "sai",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "員",
+   "roman": "in",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "哩",
+   "roman": "mairu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "唐",
+   "roman": "to",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "唖",
+   "roman": "a",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "唯",
+   "roman": "yui",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "唵",
+   "roman": "on",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "唾",
+   "roman": "tsubaki",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "啄",
+   "roman": "taku",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "商",
+   "roman": "sho",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "問",
+   "roman": "-mon",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "啓",
+   "roman": "kei",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "喚",
+   "roman": "kan",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "喝",
+   "roman": "katsu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "喪",
+   "roman": "mo",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "営",
+   "roman": "ei",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "嗟",
+   "roman": "a",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "嗽",
+   "roman": "ugai",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "嘯",
+   "roman": "uso",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "嘲",
+   "roman": "cho",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "嘴",
+   "roman": "kuchibashi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "嘸",
+   "roman": "sazo",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "噂",
+   "roman": "uwasa",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "han",
+   "roman": "han",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "器",
+   "roman": "ki",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "噸",
+   "roman": "ton",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "噺",
+   "roman": "hanashi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "嚔",
+   "roman": "kushami",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "囃",
+   "roman": "hayashi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "因",
+   "roman": "in",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "囮",
+   "roman": "otori",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "囲",
+   "roman": "-wi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "図",
+   "roman": "zu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "圏",
+   "roman": "ken",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "圕",
+   "roman": "toshokan",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "土",
+   "roman": "tsuchi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "圣",
+   "roman": "kei",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "圧",
+   "roman": "atsu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "在",
+   "roman": "zai",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "地",
+   "roman": "ji",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "圷",
+   "roman": "akutsu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "圸",
+   "roman": "mama",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "圦",
+   "roman": "iri",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "址",
+   "roman": "shi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "坊",
+   "roman": "bo",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "坎",
+   "roman": "kan",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "坏",
+   "roman": "tsuki",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "坑",
+   "roman": "ko",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "坤",
+   "roman": "kon",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "坪",
+   "roman": "tsubo",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "垂",
+   "roman": "shide",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "型",
+   "roman": "kata",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "垓",
+   "roman": "gai",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "垢",
+   "roman": "aka",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "垣",
+   "roman": "kaki",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "垰",
+   "roman": "tao",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "垳",
+   "roman": "gake",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "埃",
+   "roman": "hokori",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "埒",
+   "roman": "rachi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "埜",
+   "roman": "no",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "域",
+   "roman": "iki",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "埴",
+   "roman": "hani",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "基",
+   "roman": "motoi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "堀",
+   "roman": "hori",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "堂",
+   "roman": "do",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "堆",
+   "roman": "tai",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "堪",
+   "roman": "kan",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "堰",
+   "roman": "seki",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "報",
+   "roman": "ho",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "塀",
+   "roman": "hei",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "塁",
+   "roman": "rui",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "塊",
+   "roman": "kai",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "塒",
+   "roman": "negura",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "塚",
+   "roman": "tsuka",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "塵",
+   "roman": "chiri",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "塾",
+   "roman": "juku",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "境",
+   "roman": "kyo",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "墓",
+   "roman": "haka",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "増",
+   "roman": "zo",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "墨",
+   "roman": "sumi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "墳",
+   "roman": "fun",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "墹",
+   "roman": "mama",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "墺",
+   "roman": "o",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "壕",
+   "roman": "go",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "壘",
+   "roman": "rui",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "壜",
+   "roman": "bin",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "壮",
+   "roman": "so",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "壱",
+   "roman": "ichi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "壺",
+   "roman": "tsubo",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "壻",
+   "roman": "muko",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "夙",
+   "roman": "tsuto",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "央",
+   "roman": "o",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "夷",
+   "roman": "ebisu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "女",
+   "roman": "onna",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "奸",
+   "roman": "kan",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "如",
+   "roman": "nyo",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "妃",
+   "roman": "mime",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "妓",
+   "roman": "gi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "妖",
+   "roman": "oyozure",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "妙",
+   "roman": "myo",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "妹",
+   "roman": "imo",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "妻",
+   "roman": "tsuma",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "妾",
+   "roman": "sho",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "姉",
+   "roman": "ane",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "姐",
+   "roman": "ane",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "姑",
+   "roman": "shihitome",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "姓",
+   "roman": "kabane",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "委",
+   "roman": "i",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "姥",
+   "roman": "uba",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "姦",
+   "roman": "kan",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "姧",
+   "roman": "kan",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "姨",
+   "roman": "i",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "姪",
+   "roman": "mei",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "姻",
+   "roman": "in",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "威",
+   "roman": "i",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "娃",
+   "roman": "ai",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "娘",
+   "roman": "musume",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "娚",
+   "roman": "meoto",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "娵",
+   "roman": "yome",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "婆",
+   "roman": "baba",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "婿",
+   "roman": "muko",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "媚",
+   "roman": "kobi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "媛",
+   "roman": "en",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "嫁",
+   "roman": "yome",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "嫗",
+   "roman": "omina",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "嬢",
+   "roman": "jo",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "嬰",
+   "roman": "ei",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "孝",
+   "roman": "ko",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "季",
+   "roman": "ki",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "学",
+   "roman": "gaku",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "孫",
+   "roman": "mumago",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "宅",
+   "roman": "taku",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "宇",
+   "roman": "-u",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "安",
+   "roman": "an",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "完",
+   "roman": "kan",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "官",
+   "roman": "kan",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "宙",
+   "roman": "chu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "宛",
+   "roman": "en",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "宜",
+   "roman": "mube",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "宝",
+   "roman": "takara",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "客",
+   "roman": "kyaku",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "宣",
+   "roman": "sen",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "室",
+   "roman": "muro",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "宮",
+   "roman": "miya",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "害",
+   "roman": "gai",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "宴",
+   "roman": "utage",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "宵",
+   "roman": "yoi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "容",
+   "roman": "yo",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "宿",
+   "roman": "yado",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "富",
+   "roman": "tomi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "寛",
+   "roman": "kan",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "察",
+   "roman": "satsu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "寡",
+   "roman": "ka",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "寧",
+   "roman": "nei",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "寮",
+   "roman": "ryo",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "寸",
+   "roman": "sun",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "寺",
+   "roman": "tera",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "対",
+   "roman": "tai",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "寿",
+   "roman": "ju",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "封",
+   "roman": "fu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "将",
+   "roman": "sho",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "尉",
+   "roman": "i",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "尊",
+   "roman": "mikoto",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "尋",
+   "roman": "hiro",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "尚",
+   "roman": "sho",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "尨",
+   "roman": "muku",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "尰",
+   "roman": "omeashi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "尺",
+   "roman": "shaku",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "尻",
+   "roman": "shiri",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "尼",
+   "roman": "ama",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "尾",
+   "roman": "o",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "尿",
+   "roman": "nyo",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "局",
+   "roman": "tsubone",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "屁",
+   "roman": "he",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "居",
+   "roman": "kyo",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "屍",
+   "roman": "kabane",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "屑",
+   "roman": "kuzu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "属",
+   "roman": "zoku",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "屣",
+   "roman": "zori",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "屯",
+   "roman": "tamuro",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "岩",
+   "roman": "iwa",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "岫",
+   "roman": "kuki",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "岬",
+   "roman": "misaki",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "岾",
+   "roman": "hake",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "峠",
+   "roman": "toge",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "峰",
+   "roman": "o",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "崎",
+   "roman": "saki",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "崖",
+   "roman": "gai",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "嵩",
+   "roman": "kasa",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "巉",
+   "roman": "zan",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "巌",
+   "roman": "iwao",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "州",
+   "roman": "shu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "巡",
+   "roman": "-jun",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "巣",
+   "roman": "su",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "巫",
+   "roman": "kannagi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "差",
+   "roman": "sa",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "已",
+   "roman": "i",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "巳",
+   "roman": "shi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "巴",
+   "roman": "tomoe",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "巻",
+   "roman": "kan",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "巽",
+   "roman": "tatsumi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "市",
+   "roman": "ichi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "布",
+   "roman": "nuno",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "帆",
+   "roman": "ho",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "帙",
+   "roman": "chitsu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "師",
+   "roman": "shi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "席",
+   "roman": "seki",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "帯",
+   "roman": "obi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "帰",
+   "roman": "ki",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "帳",
+   "roman": "tobari",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "帷",
+   "roman": "i",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "常",
+   "roman": "jo",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "帽",
+   "roman": "bo",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "幅",
+   "roman": "haba",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "幌",
+   "roman": "horo",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "幕",
+   "roman": "maku",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "幟",
+   "roman": "nobori",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "幣",
+   "roman": "nusa",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "干",
+   "roman": "kan",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "平",
+   "roman": "hira",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "幸",
+   "roman": "ko",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "府",
+   "roman": "fu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "座",
+   "roman": "za",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "庵",
+   "roman": "iori",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "庸",
+   "roman": "yo",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "廉",
+   "roman": "kado",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "廊",
+   "roman": "ro",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "廐",
+   "roman": "umaya",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "廟",
+   "roman": "byo",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "廠",
+   "roman": "sho",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "廬",
+   "roman": "ro",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "延",
+   "roman": "en",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "廻",
+   "roman": "mi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "弁",
+   "roman": "ben",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "弊",
+   "roman": "hei",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "式",
+   "roman": "shiki",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "弐",
+   "roman": "ni",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "弓",
+   "roman": "yumi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "弗",
+   "roman": "futsu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "弟",
+   "roman": "ototo",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "弥",
+   "roman": "bi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "弦",
+   "roman": "gen",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "弧",
+   "roman": "ko",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "弾",
+   "roman": "dan",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "彎",
+   "roman": "wan",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "彙",
+   "roman": "i",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "彝",
+   "roman": "i",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "彦",
+   "roman": "hiko",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "役",
+   "roman": "yaku",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "律",
+   "roman": "ritsu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "徒",
+   "roman": "itazura",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "得",
+   "roman": "toku",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "御",
+   "roman": "go",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "微",
+   "roman": "bi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "徳",
+   "roman": "toku",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "忌",
+   "roman": "ki",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "忍",
+   "roman": "shinobu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "応",
+   "roman": "o",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "忠",
+   "roman": "chu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "快",
+   "roman": "kai",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "忽",
+   "roman": "kotsu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "怡",
+   "roman": "i",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "急",
+   "roman": "kyu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "性",
+   "roman": "sho",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "怨",
+   "roman": "en",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "怪",
+   "roman": "kai",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "恒",
+   "roman": "ko",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "恙",
+   "roman": "tsutsuga",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "恥",
+   "roman": "haji",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "恨",
+   "roman": "han",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "恩",
+   "roman": "on",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "恵",
+   "roman": "e",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "悍",
+   "roman": "kan",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "悔",
+   "roman": "kai",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "患",
+   "roman": "kan",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "悦",
+   "roman": "etsu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "悶",
+   "roman": "mon",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "愚",
+   "roman": "gu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "慇",
+   "roman": "in",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "態",
+   "roman": "tai",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "慣",
+   "roman": "kan",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "慰",
+   "roman": "i",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "憂",
+   "roman": "u",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "憾",
+   "roman": "kan",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "懐",
+   "roman": "futokoro",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "戌",
+   "roman": "inu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "我",
+   "roman": "ware",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "戒",
+   "roman": "kai",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "戟",
+   "roman": "geki",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "截",
+   "roman": "setsu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "戸",
+   "roman": "to",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "戻",
+   "roman": "rei",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "扆",
+   "roman": "i",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "扇",
+   "roman": "ogi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "才",
+   "roman": "sai",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "承",
+   "roman": "sho",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "技",
+   "roman": "gi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "投",
+   "roman": "-to",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "抛",
+   "roman": "ho",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "択",
+   "roman": "-taku",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "押",
+   "roman": "o",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "拍",
+   "roman": "haku",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "拐",
+   "roman": "kai",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "招",
+   "roman": "sho",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "拳",
+   "roman": "kobushi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "拾",
+   "roman": "ju",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "按",
+   "roman": "an",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "挺",
+   "roman": "-cho",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "捌",
+   "roman": "hachi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "掌",
+   "roman": "tenohira",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "掟",
+   "roman": "okite",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "掵",
+   "roman": "haba",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "揚",
+   "roman": "yo",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "換",
+   "roman": "kan",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "援",
+   "roman": "en",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "撥",
+   "roman": "bachi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "撮",
+   "roman": "satsu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "擁",
+   "roman": "yo",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "操",
+   "roman": "misao",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "攩",
+   "roman": "tamo",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "支",
+   "roman": "shi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "改",
+   "roman": "kai",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "政",
+   "roman": "matsurigoto",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "敏",
+   "roman": "bin",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "敗",
+   "roman": "-hai",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "教",
+   "roman": "kyo",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "敢",
+   "roman": "kan",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "敦",
+   "roman": "tai",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "敬",
+   "roman": "kei",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "敵",
+   "roman": "teki",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "斎",
+   "roman": "sai",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "斑",
+   "roman": "fu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "斗",
+   "roman": "to",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "斜",
+   "roman": "hasu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "斤",
+   "roman": "kin",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "斧",
+   "roman": "ono",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "断",
+   "roman": "dan",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "旁",
+   "roman": "tsukuri",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "旅",
+   "roman": "tabi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "族",
+   "roman": "zoku",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "旗",
+   "roman": "hata",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "旧",
+   "roman": "kyu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "旨",
+   "roman": "mune",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "旬",
+   "roman": "shun",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "旭",
+   "roman": "asahi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "旱",
+   "roman": "hideri",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "易",
+   "roman": "eki",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "映",
+   "roman": "ei",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "昭",
+   "roman": "sho",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "是",
+   "roman": "ze",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "晏",
+   "roman": "an",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "kuzu",
+   "roman": "kuzu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "暴",
+   "roman": "bo",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "晦",
+   "roman": "kai",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "景",
+   "roman": "kei",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "暇",
+   "roman": "hima",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "暈",
+   "roman": "kasa",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "暗",
+   "roman": "an",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "暦",
+   "roman": "koyomi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "曙",
+   "roman": "akebono",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "曳",
+   "roman": "ei",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "更",
+   "roman": "ko",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "有",
+   "roman": "yu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "服",
+   "roman": "-fuku",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "朕",
+   "roman": "chin",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "朧",
+   "roman": "oboro",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "末",
+   "roman": "sue",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "札",
+   "roman": "satsu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "朮",
+   "roman": "okera",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "朱",
+   "roman": "ake",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "朴",
+   "roman": "ho",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "机",
+   "roman": "tsukue",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "杉",
+   "roman": "sugi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "李",
+   "roman": "sumomo",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "杏",
+   "roman": "kyo",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "材",
+   "roman": "zai",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "杓",
+   "roman": "shaku",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "杖",
+   "roman": "tsue",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "杜",
+   "roman": "mori",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "条",
+   "roman": "kudari",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "杣",
+   "roman": "soma",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "杮",
+   "roman": "kokera",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "杯",
+   "roman": "-hai",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "杳",
+   "roman": "yo",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "杵",
+   "roman": "kine",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "板",
+   "roman": "ita",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "枌",
+   "roman": "sogi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "枕",
+   "roman": "makura",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "枚",
+   "roman": "hira",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "果",
+   "roman": "-kwa",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "枠",
+   "roman": "waku",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "枡",
+   "roman": "masu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "架",
+   "roman": "ka",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "柂",
+   "roman": "kaji",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "柃",
+   "roman": "hisakaki",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "柊",
+   "roman": "hiragi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "柏",
+   "roman": "kashiwa",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "某",
+   "roman": "bo",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "柑",
+   "roman": "kan",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "柔",
+   "roman": "ju",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "柘",
+   "roman": "tsumi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "柚",
+   "roman": "yu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "柝",
+   "roman": "taku",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "柱",
+   "roman": "hashira",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "柴",
+   "roman": "shiba",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "柵",
+   "roman": "saku",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "柾",
+   "roman": "masaki",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "柿",
+   "roman": "kaki",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "栂",
+   "roman": "tsuga",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "栃",
+   "roman": "rei",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "栄",
+   "roman": "ei",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "栓",
+   "roman": "sen",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "栗",
+   "roman": "kuri",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "栞",
+   "roman": "shiori",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "校",
+   "roman": "-ko",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "株",
+   "roman": "kabu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "栲",
+   "roman": "tae",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "核",
+   "roman": "kaku",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "格",
+   "roman": "kaku",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "桁",
+   "roman": "keta",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "桂",
+   "roman": "katsura",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "框",
+   "roman": "kamachi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "案",
+   "roman": "an",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "桐",
+   "roman": "kiri",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "桑",
+   "roman": "kuwa",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "桒",
+   "roman": "kuwa",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "桛",
+   "roman": "kase",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "桴",
+   "roman": "bachi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "桶",
+   "roman": "oke",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "桷",
+   "roman": "zumi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "梁",
+   "roman": "utsubari",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "梓",
+   "roman": "azusa",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "梛",
+   "roman": "nagi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "梟",
+   "roman": "fukuro",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "梢",
+   "roman": "kozue",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "梣",
+   "roman": "toneriko",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "梨",
+   "roman": "nashi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "梭",
+   "roman": "sa",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "械",
+   "roman": "kai",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "梵",
+   "roman": "bon",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "梶",
+   "roman": "kaji",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "棈",
+   "roman": "abemaki",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "棒",
+   "roman": "bo",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "棗",
+   "roman": "natsume",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "棘",
+   "roman": "toge",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "棚",
+   "roman": "tana",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "棟",
+   "roman": "-mune",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "棹",
+   "roman": "sao",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "棺",
+   "roman": "hitsugi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "椅",
+   "roman": "i",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "椎",
+   "roman": "shi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "椒",
+   "roman": "hajikami",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "椣",
+   "roman": "shide",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "椹",
+   "roman": "sawara",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "楊",
+   "roman": "yo",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "楔",
+   "roman": "kusabi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "楝",
+   "roman": "ochi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "楡",
+   "roman": "nire",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "楢",
+   "roman": "nara",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "楣",
+   "roman": "magusa",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "楤",
+   "roman": "tara",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "業",
+   "roman": "gyo",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "楮",
+   "roman": "kozo",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "極",
+   "roman": "goku",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "楷",
+   "roman": "kai",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "楸",
+   "roman": "hisagi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "楼",
+   "roman": "ro",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "榀",
+   "roman": "shina",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "榁",
+   "roman": "muro",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "榊",
+   "roman": "sakaki",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "榎",
+   "roman": "e",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "榛",
+   "roman": "hashibami",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "榧",
+   "roman": "kaya",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "榾",
+   "roman": "hota",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "槌",
+   "roman": "tsuchi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "槍",
+   "roman": "yari",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "槐",
+   "roman": "enju",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "槓",
+   "roman": "kan",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "槻",
+   "roman": "tsuki",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "槽",
+   "roman": "uke",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "樅",
+   "roman": "momi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "樋",
+   "roman": "toi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "樒",
+   "roman": "shikimi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "樟",
+   "roman": "kusu no ki",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "模",
+   "roman": "mo",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "樫",
+   "roman": "kashi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "樵",
+   "roman": "kikori",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "樺",
+   "roman": "kaba",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "樽",
+   "roman": "taru",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "橅",
+   "roman": "buna",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "橇",
+   "roman": "sori",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "橘",
+   "roman": "tachibana",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "橙",
+   "roman": "daidai",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "機",
+   "roman": "ki",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "橡",
+   "roman": "tsurubami",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "檀",
+   "roman": "dan",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "檄",
+   "roman": "geki",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "檜",
+   "roman": "hinoki",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "櫂",
+   "roman": "kai",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "櫃",
+   "roman": "hitsu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "櫓",
+   "roman": "yagura",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "櫛",
+   "roman": "kushi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "櫟",
+   "roman": "kunugi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "欄",
+   "roman": "ran",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "欅",
+   "roman": "keyaki",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "次",
+   "roman": "shi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "欧",
+   "roman": "o",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "欲",
+   "roman": "yoku",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "款",
+   "roman": "kan",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "歓",
+   "roman": "kan",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "武",
+   "roman": "mu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "歩",
+   "roman": "ho",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "歯",
+   "roman": "ha",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "残",
+   "roman": "zan",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "段",
+   "roman": "dan",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "殷",
+   "roman": "in",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "殻",
+   "roman": "kara",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "殿",
+   "roman": "tono",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "母",
+   "roman": "haha",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "毒",
+   "roman": "doku",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "比",
+   "roman": "hi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "毛",
+   "roman": "ke",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "毬",
+   "roman": "mari",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "氈",
+   "roman": "kamo",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "氏",
+   "roman": "shi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "民",
+   "roman": "min",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "氓",
+   "roman": "bo",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "汁",
+   "roman": "shiru",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "汚",
+   "roman": "o",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "汝",
+   "roman": "nanji",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "汞",
+   "roman": "ko",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "江",
+   "roman": "e",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "汽",
+   "roman": "ki",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "沙",
+   "roman": "sha",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "没",
+   "roman": "botsu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "沢",
+   "roman": "sawa",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "沼",
+   "roman": "nu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "沿",
+   "roman": "en",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "泊",
+   "roman": "-haku",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "泡",
+   "roman": "awa",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "泥",
+   "roman": "doro",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "注",
+   "roman": "chu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "洋",
+   "roman": "yo",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "洛",
+   "roman": "raku",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "洞",
+   "roman": "hora",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "洟",
+   "roman": "hana",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "津",
+   "roman": "tsu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "洩",
+   "roman": "ei",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "活",
+   "roman": "katsu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "浦",
+   "roman": "ura",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "浪",
+   "roman": "-ro",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "浬",
+   "roman": "ri",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "涅",
+   "roman": "kuri",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "涎",
+   "roman": "yodari",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "涯",
+   "roman": "hate",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "液",
+   "roman": "eki",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "淫",
+   "roman": "in",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "渇",
+   "roman": "katsu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "渚",
+   "roman": "nagisa",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "渦",
+   "roman": "ka",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "港",
+   "roman": "minato",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "渺",
+   "roman": "byo",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "湯",
+   "roman": "yu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "湾",
+   "roman": "wan",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "満",
+   "roman": "man",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "源",
+   "roman": "minamoto",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "準",
+   "roman": "mizumori",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "溝",
+   "roman": "ko",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "溶",
+   "roman": "yo",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "滓",
+   "roman": "kasu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "滴",
+   "roman": "shizuku",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "漁",
+   "roman": "ryo",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "漆",
+   "roman": "urushi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "漏",
+   "roman": "ro",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "演",
+   "roman": "en",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "潟",
+   "roman": "kata",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "潰",
+   "roman": "kai",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "澗",
+   "roman": "kan",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "澪",
+   "roman": "mio",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "澱",
+   "roman": "den",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "濃",
+   "roman": "no",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "濠",
+   "roman": "go",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "濫",
+   "roman": "ran",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "灘",
+   "roman": "nada",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "灯",
+   "roman": "to",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "灰",
+   "roman": "hai",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "灸",
+   "roman": "kyu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "災",
+   "roman": "sai",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "炉",
+   "roman": "ro",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "炎",
+   "roman": "honoo",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "炭",
+   "roman": "tan",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "炳",
+   "roman": "hei",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "烏",
+   "roman": "karasu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "烛",
+   "roman": "shoku",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "煙",
+   "roman": "kemuri",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "煤",
+   "roman": "susu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "照",
+   "roman": "sho",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "煮",
+   "roman": "ni",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "熊",
+   "roman": "kuma",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "燐",
+   "roman": "rin",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "燕",
+   "roman": "tsubakurame",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "燗",
+   "roman": "kan",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "燭",
+   "roman": "shoku",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "燵",
+   "roman": "tatsu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "燹",
+   "roman": "nobi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "父",
+   "roman": "chichi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "爺",
+   "roman": "ji",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "爻",
+   "roman": "ko",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "爾",
+   "roman": "ji",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "牙",
+   "roman": "ki",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "牛",
+   "roman": "ushi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "牢",
+   "roman": "ro",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "牧",
+   "roman": "maki",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "犀",
+   "roman": "sai",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "狆",
+   "roman": "chin",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "狐",
+   "roman": "kitsune",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "狛",
+   "roman": "koma",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "狡",
+   "roman": "zuru",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "狢",
+   "roman": "mujina",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "狩",
+   "roman": "kari",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "狸",
+   "roman": "tanuki",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "狼",
+   "roman": "okami",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "猛",
+   "roman": "mo",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "猟",
+   "roman": "ryo",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "猪",
+   "roman": "inoshishi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "猿",
+   "roman": "saru",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "獄",
+   "roman": "goku",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "獅",
+   "roman": "shi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "獏",
+   "roman": "baku",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "獣",
+   "roman": "kedamono",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "獺",
+   "roman": "uso",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "玉",
+   "roman": "tama",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "王",
+   "roman": "o",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "玖",
+   "roman": "kyu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "珍",
+   "roman": "chin",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "珪",
+   "roman": "kei",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "球",
+   "roman": "kyu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "理",
+   "roman": "ri",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "琴",
+   "roman": "koto",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "瑕",
+   "roman": "ka",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "瑞",
+   "roman": "zui",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "瑟",
+   "roman": "shitsu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "璧",
+   "roman": "heki",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "環",
+   "roman": "kan",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "璽",
+   "roman": "ji",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "瓜",
+   "roman": "uri",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "瓣",
+   "roman": "ben",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "瓦",
+   "roman": "kawara",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "瓮",
+   "roman": "he",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "瓶",
+   "roman": "bin",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "瓼",
+   "roman": "sarake",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "甄",
+   "roman": "ken",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "甑",
+   "roman": "koshiki",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "甕",
+   "roman": "mika",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "産",
+   "roman": "san",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "甥",
+   "roman": "oi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "用",
+   "roman": "yo",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "田",
+   "roman": "ta",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "甲",
+   "roman": "ko",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "男",
+   "roman": "otoko",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "町",
+   "roman": "machi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "画",
+   "roman": "ga",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "畏",
+   "roman": "i",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "畑",
+   "roman": "hatake",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "畝",
+   "roman": "ho",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "略",
+   "roman": "ryaku",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "異",
+   "roman": "i",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "畳",
+   "roman": "tatami",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "疋",
+   "roman": "-hiki",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "疣",
+   "roman": "ibo",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "疳",
+   "roman": "kan",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "病",
+   "roman": "yamai",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "痔",
+   "roman": "ji",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "痕",
+   "roman": "kon",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "痣",
+   "roman": "aza",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "痰",
+   "roman": "tan",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "痴",
+   "roman": "chi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "痾",
+   "roman": "a",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "瘡",
+   "roman": "kasa",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "瘤",
+   "roman": "kobu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "癈",
+   "roman": "shi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "癌",
+   "roman": "gan",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "癖",
+   "roman": "kuse",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "癤",
+   "roman": "setsu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "癩",
+   "roman": "rai",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "癪",
+   "roman": "shaku",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "癰",
+   "roman": "yo",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "発",
+   "roman": "hatsu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "登",
+   "roman": "nobori",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "的",
+   "roman": "teki",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "皇",
+   "roman": "ko",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "皨",
+   "roman": "hoshi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "皮",
+   "roman": "kawa",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "皺",
+   "roman": "sabi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "皿",
+   "roman": "sara",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "盆",
+   "roman": "bon",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "盈",
+   "roman": "ei",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "益",
+   "roman": "eki",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "盌",
+   "roman": "moi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "監",
+   "roman": "kan",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "盤",
+   "roman": "-ban",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "盥",
+   "roman": "tarai",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "盲",
+   "roman": "mo",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "直",
+   "roman": "jiki",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "相",
+   "roman": "saga",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "盾",
+   "roman": "tate",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "省",
+   "roman": "sho",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "眇",
+   "roman": "byo",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "看",
+   "roman": "kan",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "県",
+   "roman": "ken",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "睦",
+   "roman": "mutsu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "瞼",
+   "roman": "mabuta",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "矛",
+   "roman": "hoko",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "矢",
+   "roman": "ya",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "矩",
+   "roman": "ku",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "短",
+   "roman": "tan",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "石",
+   "roman": "ishi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "砂",
+   "roman": "suna",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "砥",
+   "roman": "to",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "砦",
+   "roman": "toride",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "砧",
+   "roman": "kinuta",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "砲",
+   "roman": "ho",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "破",
+   "roman": "ha",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "碁",
+   "roman": "go",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "碌",
+   "roman": "roku",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "碍",
+   "roman": "gai",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "碑",
+   "roman": "hi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "碗",
+   "roman": "wan",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "碰",
+   "roman": "pon",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "確",
+   "roman": "kaku",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "磅",
+   "roman": "pondo",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "磔",
+   "roman": "haritsuke",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "磧",
+   "roman": "seki",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "PS",
+   "roman": "piesu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "磯",
+   "roman": "iso",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "礁",
+   "roman": "sho",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "礫",
+   "roman": "reki",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "礼",
+   "roman": "rei",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "祈",
+   "roman": "ki",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "祖",
+   "roman": "so",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "祠",
+   "roman": "hokora",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "祥",
+   "roman": "sho",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "票",
+   "roman": "hyo",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "禁",
+   "roman": "kin",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "禅",
+   "roman": "zen",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "禊",
+   "roman": "misogi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "福",
+   "roman": "fuku",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "禿",
+   "roman": "hage",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "秀",
+   "roman": "shu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "科",
+   "roman": "ka",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "秕",
+   "roman": "shina",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "秣",
+   "roman": "magusa",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "秤",
+   "roman": "hakari",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "秭",
+   "roman": "shi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "称",
+   "roman": "sho",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "移",
+   "roman": "i",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "稀",
+   "roman": "mare",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "稈",
+   "roman": "kan",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "税",
+   "roman": "zei",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "稗",
+   "roman": "hie",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "稲",
+   "roman": "ine",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "稷",
+   "roman": "kibi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "稿",
+   "roman": "ko",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "穂",
+   "roman": "ho",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "積",
+   "roman": "seki",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "穴",
+   "roman": "ana",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "竈",
+   "roman": "kamado",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "立",
+   "roman": "ritsu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "竜",
+   "roman": "ryu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "童",
+   "roman": "warashi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "竽",
+   "roman": "u",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "竿",
+   "roman": "-kan",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "笄",
+   "roman": "kogai",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "笈",
+   "roman": "oi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "笏",
+   "roman": "kotsu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "笙",
+   "roman": "sho",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "笛",
+   "roman": "fue",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "笠",
+   "roman": "kasa",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "笥",
+   "roman": "ke",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "笧",
+   "roman": "shigarami",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "笹",
+   "roman": "sasa",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "筆",
+   "roman": "fude",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "筋",
+   "roman": "suji",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "筌",
+   "roman": "ue",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "筏",
+   "roman": "ikada",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "筑",
+   "roman": "chiku",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "筒",
+   "roman": "tsutsu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "策",
+   "roman": "saku",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "筬",
+   "roman": "osa",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "筮",
+   "roman": "medoki",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "筵",
+   "roman": "mushiro",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "箋",
+   "roman": "sen",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "箍",
+   "roman": "taga",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "箏",
+   "roman": "koto",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "箒",
+   "roman": "hoki",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "箔",
+   "roman": "haku",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "箕",
+   "roman": "mi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "箙",
+   "roman": "ebira",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "管",
+   "roman": "kan",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "箱",
+   "roman": "hako",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "箸",
+   "roman": "hashi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "節",
+   "roman": "fushi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "篆",
+   "roman": "ten",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "篝",
+   "roman": "kagari",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "篠",
+   "roman": "shino",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "篦",
+   "roman": "hera",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "簀",
+   "roman": "su",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "簇",
+   "roman": "zoku",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "簎",
+   "roman": "yasu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "簓",
+   "roman": "sasara",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "簡",
+   "roman": "kan",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "簪",
+   "roman": "kanzashi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "簫",
+   "roman": "sho",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "簾",
+   "roman": "sudare",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "籌",
+   "roman": "kazutori",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "籍",
+   "roman": "seki",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "籐",
+   "roman": "to",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "籠",
+   "roman": "kago",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "籬",
+   "roman": "magaki",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "粃",
+   "roman": "shina",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "粉",
+   "roman": "ko",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "粒",
+   "roman": "tsubu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "粗",
+   "roman": "so",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "粟",
+   "roman": "awa",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "粢",
+   "roman": "shitogi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "粥",
+   "roman": "kayu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "粽",
+   "roman": "chimaki",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "精",
+   "roman": "sei",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "糊",
+   "roman": "nori",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "糖",
+   "roman": "to",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "糞",
+   "roman": "kuso",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "糯",
+   "roman": "mochi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "糸",
+   "roman": "ito",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "紀",
+   "roman": "ki",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "紅",
+   "roman": "kurenai",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "紆",
+   "roman": "u",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "紊",
+   "roman": "bun",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "紐",
+   "roman": "himo",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "紗",
+   "roman": "sha",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "級",
+   "roman": "kyu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "素",
+   "roman": "su",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "紫",
+   "roman": "murasaki",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "紬",
+   "roman": "tsumugi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "紺",
+   "roman": "kon",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "絁",
+   "roman": "ashiginu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "組",
+   "roman": "kumi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "絆",
+   "roman": "kizuna",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "絇",
+   "roman": "-suga",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "経",
+   "roman": "kyo",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "絣",
+   "roman": "kasuri",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "絹",
+   "roman": "kinu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "絽",
+   "roman": "ro",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "継",
+   "roman": "tsugi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "綛",
+   "roman": "kase",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "綜",
+   "roman": "aze",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "綬",
+   "roman": "ju",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "維",
+   "roman": "i",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "綱",
+   "roman": "tsuna",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "網",
+   "roman": "ami",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "綿",
+   "roman": "men",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "緋",
+   "roman": "hi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "緑",
+   "roman": "midori",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "緒",
+   "roman": "o",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "緘",
+   "roman": "kan",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "緩",
+   "roman": "kan",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "緯",
+   "roman": "i",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "縁",
+   "roman": "en",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "縄",
+   "roman": "nawa",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "縊",
+   "roman": "i",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "縞",
+   "roman": "shima",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "縢",
+   "roman": "kana",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "縦",
+   "roman": "tate",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "繁",
+   "roman": "han",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "kata",
+   "roman": "kata",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "繞",
+   "roman": "nyo",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "繭",
+   "roman": "mayu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "纓",
+   "roman": "ei",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "纛",
+   "roman": "to",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "纜",
+   "roman": "tomozuna",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ABC",
+   "roman": "ebishi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "缶",
+   "roman": "kan",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "罠",
+   "roman": "wana",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "罫",
+   "roman": "kei",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "罵",
+   "roman": "ba",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "羅",
+   "roman": "ra",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "羆",
+   "roman": "higuma",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "羊",
+   "roman": "hitsuji",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ha",
+   "roman": "ha",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "群",
+   "roman": "gun",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "義",
+   "roman": "gi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "羹",
+   "roman": "kan",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "翁",
+   "roman": "o",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "翳",
+   "roman": "ei",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "而",
+   "roman": "ji",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "聖",
+   "roman": "hijiri",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "聡",
+   "roman": "so",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "職",
+   "roman": "shoku",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "聾",
+   "roman": "ro",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "肆",
+   "roman": "shi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "肉",
+   "roman": "shishi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "肋",
+   "roman": "abara",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "肖",
+   "roman": "sho",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "肘",
+   "roman": "hiji",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "肚",
+   "roman": "to",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "肝",
+   "roman": "kimo",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "股",
+   "roman": "mata",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "縹",
+   "roman": "hanada",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "肥",
+   "roman": "koe",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "育",
+   "roman": "iku",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "肴",
+   "roman": "sakana",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "肺",
+   "roman": "hai",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "胃",
+   "roman": "i",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "胆",
+   "roman": "i",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "胎",
+   "roman": "tai",
+   "source": "wiktionary-kaikki-cc-by-sa"
   }
  ]
 }

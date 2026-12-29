@@ -5,6 +5,546 @@
    "date": "2026-12-29",
    "lang": "yue",
    "name": "粤语",
+   "text": "舊怨",
+   "roman": "gau6 jyun3",
+   "source": "cc-cedict-canto-readings-cc-by-sa-3.0",
+   "type": "新增"
+  },
+  {
+   "date": "2026-12-29",
+   "lang": "yue",
+   "name": "粤语",
+   "text": "倔強",
+   "roman": "gwat6 koeng5",
+   "source": "cc-canto-cc-by-sa-3.0",
+   "type": "新增"
+  },
+  {
+   "date": "2026-12-29",
+   "lang": "yue",
+   "name": "粤语",
+   "text": "參與",
+   "roman": "caam1 jyu6",
+   "source": "cc-canto-cc-by-sa-3.0",
+   "type": "新增"
+  },
+  {
+   "date": "2026-12-29",
+   "lang": "yue",
+   "name": "粤语",
+   "text": "锈蚀",
+   "roman": "sau3 sik6",
+   "source": "cc-canto-cc-by-sa-3.0",
+   "type": "新增"
+  },
+  {
+   "date": "2026-12-29",
+   "lang": "yue",
+   "name": "粤语",
+   "text": "买餸",
+   "roman": "maai5 sung3",
+   "source": "cc-canto-cc-by-sa-3.0",
+   "type": "新增"
+  },
+  {
+   "date": "2026-12-29",
+   "lang": "yue",
+   "name": "粤语",
+   "text": "機器",
+   "roman": "gei1 hei3",
+   "source": "cc-canto-cc-by-sa-3.0",
+   "type": "新增"
+  },
+  {
+   "date": "2026-12-29",
+   "lang": "yue",
+   "name": "粤语",
+   "text": "大度",
+   "roman": "daai6 dou6",
+   "source": "cc-cedict-canto-readings-cc-by-sa-3.0",
+   "type": "新增"
+  },
+  {
+   "date": "2026-12-29",
+   "lang": "yue",
+   "name": "粤语",
+   "text": "格外",
+   "roman": "gaak3 ngoi6",
+   "source": "cc-canto-cc-by-sa-3.0",
+   "type": "新增"
+  },
+  {
+   "date": "2026-12-29",
+   "lang": "yue",
+   "name": "粤语",
+   "text": "说服",
+   "roman": "syut3 fuk6",
+   "source": "cc-canto-cc-by-sa-3.0",
+   "type": "新增"
+  },
+  {
+   "date": "2026-12-29",
+   "lang": "yue",
+   "name": "粤语",
+   "text": "自满",
+   "roman": "zi6 mun5",
+   "source": "cc-canto-cc-by-sa-3.0",
+   "type": "新增"
+  },
+  {
+   "date": "2026-12-29",
+   "lang": "yue",
+   "name": "粤语",
+   "text": "旧址",
+   "roman": "gau6 zi2",
+   "source": "cc-cedict-canto-readings-cc-by-sa-3.0",
+   "type": "新增"
+  },
+  {
+   "date": "2026-12-29",
+   "lang": "yue",
+   "name": "粤语",
+   "text": "算話",
+   "roman": "syun3 waa6",
+   "source": "cc-cedict-canto-readings-cc-by-sa-3.0",
+   "type": "新增"
+  },
+  {
+   "date": "2026-12-29",
+   "lang": "yue",
+   "name": "粤语",
+   "text": "錦標",
+   "roman": "gam2 biu1",
+   "source": "cc-canto-cc-by-sa-3.0",
+   "type": "新增"
+  },
+  {
+   "date": "2026-12-29",
+   "lang": "yue",
+   "name": "粤语",
+   "text": "二度",
+   "roman": "ji6 dou6",
+   "source": "cc-cedict-canto-readings-cc-by-sa-3.0",
+   "type": "新增"
+  },
+  {
+   "date": "2026-12-29",
+   "lang": "yue",
+   "name": "粤语",
+   "text": "结合",
+   "roman": "git3 hap6",
+   "source": "cc-canto-cc-by-sa-3.0",
+   "type": "新增"
+  },
+  {
+   "date": "2026-12-29",
+   "lang": "yue",
+   "name": "粤语",
+   "text": "空话",
+   "roman": "hung1 waa6",
+   "source": "cc-cedict-canto-readings-cc-by-sa-3.0",
+   "type": "新增"
+  },
+  {
+   "date": "2026-12-29",
+   "lang": "yue",
+   "name": "粤语",
+   "text": "受訓",
+   "roman": "sau6 fan3",
+   "source": "cc-cedict-canto-readings-cc-by-sa-3.0",
+   "type": "新增"
+  },
+  {
+   "date": "2026-12-29",
+   "lang": "yue",
+   "name": "粤语",
+   "text": "壮观",
+   "roman": "zong3 gun1",
+   "source": "cc-canto-cc-by-sa-3.0",
+   "type": "新增"
+  },
+  {
+   "date": "2026-12-29",
+   "lang": "yue",
+   "name": "粤语",
+   "text": "龍船",
+   "roman": "lung4 syun4",
+   "source": "cc-canto-cc-by-sa-3.0",
+   "type": "新增"
+  },
+  {
+   "date": "2026-12-29",
+   "lang": "yue",
+   "name": "粤语",
+   "text": "一向",
+   "roman": "jat1 hoeng3",
+   "source": "cc-canto-cc-by-sa-3.0",
+   "type": "新增"
+  },
+  {
+   "date": "2026-12-29",
+   "lang": "zh",
+   "name": "普通话",
+   "text": "一一",
+   "roman": "yī yī",
+   "source": "cc-cedict-cc-by-sa-4.0",
+   "type": "新增"
+  },
+  {
+   "date": "2026-12-29",
+   "lang": "zh",
+   "name": "普通话",
+   "text": "一下",
+   "roman": "yī xià",
+   "source": "cc-cedict-cc-by-sa-4.0",
+   "type": "新增"
+  },
+  {
+   "date": "2026-12-29",
+   "lang": "zh",
+   "name": "普通话",
+   "text": "一世",
+   "roman": "yī shì",
+   "source": "cc-cedict-cc-by-sa-4.0",
+   "type": "新增"
+  },
+  {
+   "date": "2026-12-29",
+   "lang": "zh",
+   "name": "普通话",
+   "text": "一个",
+   "roman": "yī ge",
+   "source": "cc-cedict-cc-by-sa-4.0",
+   "type": "新增"
+  },
+  {
+   "date": "2026-12-29",
+   "lang": "zh",
+   "name": "普通话",
+   "text": "一举",
+   "roman": "yī jǔ",
+   "source": "cc-cedict-cc-by-sa-4.0",
+   "type": "新增"
+  },
+  {
+   "date": "2026-12-29",
+   "lang": "zh",
+   "name": "普通话",
+   "text": "一二",
+   "roman": "yī èr",
+   "source": "cc-cedict-cc-by-sa-4.0",
+   "type": "新增"
+  },
+  {
+   "date": "2026-12-29",
+   "lang": "zh",
+   "name": "普通话",
+   "text": "一些",
+   "roman": "yī xiē",
+   "source": "cc-cedict-cc-by-sa-4.0",
+   "type": "新增"
+  },
+  {
+   "date": "2026-12-29",
+   "lang": "zh",
+   "name": "普通话",
+   "text": "一人",
+   "roman": "yī rén",
+   "source": "cc-cedict-cc-by-sa-4.0",
+   "type": "新增"
+  },
+  {
+   "date": "2026-12-29",
+   "lang": "zh",
+   "name": "普通话",
+   "text": "一代",
+   "roman": "yī dài",
+   "source": "cc-cedict-cc-by-sa-4.0",
+   "type": "新增"
+  },
+  {
+   "date": "2026-12-29",
+   "lang": "zh",
+   "name": "普通话",
+   "text": "一价",
+   "roman": "yī jià",
+   "source": "cc-cedict-cc-by-sa-4.0",
+   "type": "新增"
+  },
+  {
+   "date": "2026-12-29",
+   "lang": "zh",
+   "name": "普通话",
+   "text": "一众",
+   "roman": "yī zhòng",
+   "source": "cc-cedict-cc-by-sa-4.0",
+   "type": "新增"
+  },
+  {
+   "date": "2026-12-29",
+   "lang": "zh",
+   "name": "普通话",
+   "text": "一会",
+   "roman": "yī huì",
+   "source": "cc-cedict-cc-by-sa-4.0",
+   "type": "新增"
+  },
+  {
+   "date": "2026-12-29",
+   "lang": "zh",
+   "name": "普通话",
+   "text": "一体",
+   "roman": "yī tǐ",
+   "source": "cc-cedict-cc-by-sa-4.0",
+   "type": "新增"
+  },
+  {
+   "date": "2026-12-29",
+   "lang": "zh",
+   "name": "普通话",
+   "text": "一作",
+   "roman": "yī zuò",
+   "source": "cc-cedict-cc-by-sa-4.0",
+   "type": "新增"
+  },
+  {
+   "date": "2026-12-29",
+   "lang": "zh",
+   "name": "普通话",
+   "text": "一元",
+   "roman": "yī yuán",
+   "source": "cc-cedict-cc-by-sa-4.0",
+   "type": "新增"
+  },
+  {
+   "date": "2026-12-29",
+   "lang": "zh",
+   "name": "普通话",
+   "text": "一党",
+   "roman": "yī dǎng",
+   "source": "cc-cedict-cc-by-sa-4.0",
+   "type": "新增"
+  },
+  {
+   "date": "2026-12-29",
+   "lang": "zh",
+   "name": "普通话",
+   "text": "一共",
+   "roman": "yī gòng",
+   "source": "cc-cedict-cc-by-sa-4.0",
+   "type": "新增"
+  },
+  {
+   "date": "2026-12-29",
+   "lang": "zh",
+   "name": "普通话",
+   "text": "一再",
+   "roman": "yī zài",
+   "source": "cc-cedict-cc-by-sa-4.0",
+   "type": "新增"
+  },
+  {
+   "date": "2026-12-29",
+   "lang": "zh",
+   "name": "普通话",
+   "text": "一准",
+   "roman": "yī zhǔn",
+   "source": "cc-cedict-cc-by-sa-4.0",
+   "type": "新增"
+  },
+  {
+   "date": "2026-12-29",
+   "lang": "zh",
+   "name": "普通话",
+   "text": "一切",
+   "roman": "yī qiè",
+   "source": "cc-cedict-cc-by-sa-4.0",
+   "type": "新增"
+  },
+  {
+   "date": "2026-12-29",
+   "lang": "ja",
+   "name": "日语",
+   "text": "ぁ",
+   "roman": "a",
+   "source": "char-table:工具内置假名表+汉字读音兜底表",
+   "type": "新增"
+  },
+  {
+   "date": "2026-12-29",
+   "lang": "ja",
+   "name": "日语",
+   "text": "あ",
+   "roman": "a",
+   "source": "char-table:工具内置假名表+汉字读音兜底表",
+   "type": "新增"
+  },
+  {
+   "date": "2026-12-29",
+   "lang": "ja",
+   "name": "日语",
+   "text": "ぃ",
+   "roman": "i",
+   "source": "char-table:工具内置假名表+汉字读音兜底表",
+   "type": "新增"
+  },
+  {
+   "date": "2026-12-29",
+   "lang": "ja",
+   "name": "日语",
+   "text": "い",
+   "roman": "i",
+   "source": "char-table:工具内置假名表+汉字读音兜底表",
+   "type": "新增"
+  },
+  {
+   "date": "2026-12-29",
+   "lang": "ja",
+   "name": "日语",
+   "text": "ぅ",
+   "roman": "u",
+   "source": "char-table:工具内置假名表+汉字读音兜底表",
+   "type": "新增"
+  },
+  {
+   "date": "2026-12-29",
+   "lang": "ja",
+   "name": "日语",
+   "text": "う",
+   "roman": "u",
+   "source": "char-table:工具内置假名表+汉字读音兜底表",
+   "type": "新增"
+  },
+  {
+   "date": "2026-12-29",
+   "lang": "ja",
+   "name": "日语",
+   "text": "ぇ",
+   "roman": "e",
+   "source": "char-table:工具内置假名表+汉字读音兜底表",
+   "type": "新增"
+  },
+  {
+   "date": "2026-12-29",
+   "lang": "ja",
+   "name": "日语",
+   "text": "え",
+   "roman": "e",
+   "source": "char-table:工具内置假名表+汉字读音兜底表",
+   "type": "新增"
+  },
+  {
+   "date": "2026-12-29",
+   "lang": "ja",
+   "name": "日语",
+   "text": "ぉ",
+   "roman": "o",
+   "source": "char-table:工具内置假名表+汉字读音兜底表",
+   "type": "新增"
+  },
+  {
+   "date": "2026-12-29",
+   "lang": "ja",
+   "name": "日语",
+   "text": "お",
+   "roman": "o",
+   "source": "char-table:工具内置假名表+汉字读音兜底表",
+   "type": "新增"
+  },
+  {
+   "date": "2026-12-29",
+   "lang": "ja",
+   "name": "日语",
+   "text": "か",
+   "roman": "ka",
+   "source": "char-table:工具内置假名表+汉字读音兜底表",
+   "type": "新增"
+  },
+  {
+   "date": "2026-12-29",
+   "lang": "ja",
+   "name": "日语",
+   "text": "が",
+   "roman": "ga",
+   "source": "char-table:工具内置假名表+汉字读音兜底表",
+   "type": "新增"
+  },
+  {
+   "date": "2026-12-29",
+   "lang": "ja",
+   "name": "日语",
+   "text": "き",
+   "roman": "ki",
+   "source": "char-table:工具内置假名表+汉字读音兜底表",
+   "type": "新增"
+  },
+  {
+   "date": "2026-12-29",
+   "lang": "ja",
+   "name": "日语",
+   "text": "ぎ",
+   "roman": "gi",
+   "source": "char-table:工具内置假名表+汉字读音兜底表",
+   "type": "新增"
+  },
+  {
+   "date": "2026-12-29",
+   "lang": "ja",
+   "name": "日语",
+   "text": "く",
+   "roman": "ku",
+   "source": "char-table:工具内置假名表+汉字读音兜底表",
+   "type": "新增"
+  },
+  {
+   "date": "2026-12-29",
+   "lang": "ja",
+   "name": "日语",
+   "text": "ぐ",
+   "roman": "gu",
+   "source": "char-table:工具内置假名表+汉字读音兜底表",
+   "type": "新增"
+  },
+  {
+   "date": "2026-12-29",
+   "lang": "ja",
+   "name": "日语",
+   "text": "け",
+   "roman": "ke",
+   "source": "char-table:工具内置假名表+汉字读音兜底表",
+   "type": "新增"
+  },
+  {
+   "date": "2026-12-29",
+   "lang": "ja",
+   "name": "日语",
+   "text": "げ",
+   "roman": "ge",
+   "source": "char-table:工具内置假名表+汉字读音兜底表",
+   "type": "新增"
+  },
+  {
+   "date": "2026-12-29",
+   "lang": "ja",
+   "name": "日语",
+   "text": "こ",
+   "roman": "ko",
+   "source": "char-table:工具内置假名表+汉字读音兜底表",
+   "type": "新增"
+  },
+  {
+   "date": "2026-12-29",
+   "lang": "ja",
+   "name": "日语",
+   "text": "ご",
+   "roman": "go",
+   "source": "char-table:工具内置假名表+汉字读音兜底表",
+   "type": "新增"
+  },
+  {
+   "date": "2026-12-29",
+   "lang": "yue",
+   "name": "粤语",
    "text": "㗎啦",
    "roman": "gaa3 laa1",
    "source": "cc-canto-cc-by-sa-3.0",
@@ -3958,546 +4498,6 @@
    "name": "瑞典语",
    "text": "fisks",
    "roman": "fisks",
-   "source": "wiktionary-kaikki-cc-by-sa",
-   "type": "新增"
-  },
-  {
-   "date": "2026-12-29",
-   "lang": "sv",
-   "name": "瑞典语",
-   "text": "fiskens",
-   "roman": "fiskens",
-   "source": "wiktionary-kaikki-cc-by-sa",
-   "type": "新增"
-  },
-  {
-   "date": "2026-12-29",
-   "lang": "sv",
-   "name": "瑞典语",
-   "text": "kohäger",
-   "roman": "kohager",
-   "source": "wiktionary-kaikki-cc-by-sa",
-   "type": "新增"
-  },
-  {
-   "date": "2026-12-29",
-   "lang": "sv",
-   "name": "瑞典语",
-   "text": "skos",
-   "roman": "skos",
-   "source": "wiktionary-kaikki-cc-by-sa",
-   "type": "新增"
-  },
-  {
-   "date": "2026-12-29",
-   "lang": "sv",
-   "name": "瑞典语",
-   "text": "plattysk",
-   "roman": "plattysk",
-   "source": "wiktionary-kaikki-cc-by-sa",
-   "type": "新增"
-  },
-  {
-   "date": "2026-12-29",
-   "lang": "sv",
-   "name": "瑞典语",
-   "text": "syzygie",
-   "roman": "syzygie",
-   "source": "wiktionary-kaikki-cc-by-sa",
-   "type": "新增"
-  },
-  {
-   "date": "2026-12-29",
-   "lang": "sv",
-   "name": "瑞典语",
-   "text": "ilar",
-   "roman": "ilar",
-   "source": "wiktionary-kaikki-cc-by-sa",
-   "type": "新增"
-  },
-  {
-   "date": "2026-12-29",
-   "lang": "sv",
-   "name": "瑞典语",
-   "text": "kricka",
-   "roman": "kricka",
-   "source": "wiktionary-kaikki-cc-by-sa",
-   "type": "新增"
-  },
-  {
-   "date": "2026-12-29",
-   "lang": "sv",
-   "name": "瑞典语",
-   "text": "akustiker",
-   "roman": "akustiker",
-   "source": "wiktionary-kaikki-cc-by-sa",
-   "type": "新增"
-  },
-  {
-   "date": "2026-12-29",
-   "lang": "sv",
-   "name": "瑞典语",
-   "text": "skäggbiff",
-   "roman": "skaggbiff",
-   "source": "wiktionary-kaikki-cc-by-sa",
-   "type": "新增"
-  },
-  {
-   "date": "2026-12-29",
-   "lang": "sv",
-   "name": "瑞典语",
-   "text": "inslagen",
-   "roman": "inslagen",
-   "source": "wiktionary-kaikki-cc-by-sa",
-   "type": "新增"
-  },
-  {
-   "date": "2026-12-29",
-   "lang": "sv",
-   "name": "瑞典语",
-   "text": "tvetydig",
-   "roman": "tvetydig",
-   "source": "wiktionary-kaikki-cc-by-sa",
-   "type": "新增"
-  },
-  {
-   "date": "2026-12-29",
-   "lang": "sv",
-   "name": "瑞典语",
-   "text": "ajour",
-   "roman": "ajour",
-   "source": "wiktionary-kaikki-cc-by-sa",
-   "type": "新增"
-  },
-  {
-   "date": "2026-12-29",
-   "lang": "sv",
-   "name": "瑞典语",
-   "text": "smala",
-   "roman": "smala",
-   "source": "wiktionary-kaikki-cc-by-sa",
-   "type": "新增"
-  },
-  {
-   "date": "2026-12-29",
-   "lang": "sv",
-   "name": "瑞典语",
-   "text": "marken",
-   "roman": "marken",
-   "source": "wiktionary-kaikki-cc-by-sa",
-   "type": "新增"
-  },
-  {
-   "date": "2026-12-29",
-   "lang": "sv",
-   "name": "瑞典语",
-   "text": "markens",
-   "roman": "markens",
-   "source": "wiktionary-kaikki-cc-by-sa",
-   "type": "新增"
-  },
-  {
-   "date": "2026-12-29",
-   "lang": "sv",
-   "name": "瑞典语",
-   "text": "kvarken",
-   "roman": "kvarken",
-   "source": "wiktionary-kaikki-cc-by-sa",
-   "type": "新增"
-  },
-  {
-   "date": "2026-12-29",
-   "lang": "sv",
-   "name": "瑞典语",
-   "text": "kvarks",
-   "roman": "kvarks",
-   "source": "wiktionary-kaikki-cc-by-sa",
-   "type": "新增"
-  },
-  {
-   "date": "2026-12-29",
-   "lang": "sv",
-   "name": "瑞典语",
-   "text": "kvarkens",
-   "roman": "kvarkens",
-   "source": "wiktionary-kaikki-cc-by-sa",
-   "type": "新增"
-  },
-  {
-   "date": "2026-12-29",
-   "lang": "sv",
-   "name": "瑞典语",
-   "text": "geometrier",
-   "roman": "geometrier",
-   "source": "wiktionary-kaikki-cc-by-sa",
-   "type": "新增"
-  },
-  {
-   "date": "2026-12-29",
-   "lang": "sv",
-   "name": "瑞典语",
-   "text": "geometris",
-   "roman": "geometris",
-   "source": "wiktionary-kaikki-cc-by-sa",
-   "type": "新增"
-  },
-  {
-   "date": "2026-12-29",
-   "lang": "sv",
-   "name": "瑞典语",
-   "text": "geometriers",
-   "roman": "geometriers",
-   "source": "wiktionary-kaikki-cc-by-sa",
-   "type": "新增"
-  },
-  {
-   "date": "2026-12-29",
-   "lang": "sv",
-   "name": "瑞典语",
-   "text": "svedan",
-   "roman": "svedan",
-   "source": "wiktionary-kaikki-cc-by-sa",
-   "type": "新增"
-  },
-  {
-   "date": "2026-12-29",
-   "lang": "sv",
-   "name": "瑞典语",
-   "text": "knivs",
-   "roman": "knivs",
-   "source": "wiktionary-kaikki-cc-by-sa",
-   "type": "新增"
-  },
-  {
-   "date": "2026-12-29",
-   "lang": "sv",
-   "name": "瑞典语",
-   "text": "knivens",
-   "roman": "knivens",
-   "source": "wiktionary-kaikki-cc-by-sa",
-   "type": "新增"
-  },
-  {
-   "date": "2026-12-29",
-   "lang": "sv",
-   "name": "瑞典语",
-   "text": "dolks",
-   "roman": "dolks",
-   "source": "wiktionary-kaikki-cc-by-sa",
-   "type": "新增"
-  },
-  {
-   "date": "2026-12-29",
-   "lang": "sv",
-   "name": "瑞典语",
-   "text": "dolkens",
-   "roman": "dolkens",
-   "source": "wiktionary-kaikki-cc-by-sa",
-   "type": "新增"
-  },
-  {
-   "date": "2026-12-29",
-   "lang": "sv",
-   "name": "瑞典语",
-   "text": "caramboles",
-   "roman": "caramboles",
-   "source": "wiktionary-kaikki-cc-by-sa",
-   "type": "新增"
-  },
-  {
-   "date": "2026-12-29",
-   "lang": "sv",
-   "name": "瑞典语",
-   "text": "hunsa",
-   "roman": "hunsa",
-   "source": "wiktionary-kaikki-cc-by-sa",
-   "type": "新增"
-  },
-  {
-   "date": "2026-12-29",
-   "lang": "sv",
-   "name": "瑞典语",
-   "text": "sidensvans",
-   "roman": "sidensvans",
-   "source": "wiktionary-kaikki-cc-by-sa",
-   "type": "新增"
-  },
-  {
-   "date": "2026-12-29",
-   "lang": "sv",
-   "name": "瑞典语",
-   "text": "fingerborg",
-   "roman": "fingerborg",
-   "source": "wiktionary-kaikki-cc-by-sa",
-   "type": "新增"
-  },
-  {
-   "date": "2026-12-29",
-   "lang": "sv",
-   "name": "瑞典语",
-   "text": "flik",
-   "roman": "flik",
-   "source": "wiktionary-kaikki-cc-by-sa",
-   "type": "新增"
-  },
-  {
-   "date": "2026-12-29",
-   "lang": "sv",
-   "name": "瑞典语",
-   "text": "stigmatiseras",
-   "roman": "stigmatiseras",
-   "source": "wiktionary-kaikki-cc-by-sa",
-   "type": "新增"
-  },
-  {
-   "date": "2026-12-29",
-   "lang": "sv",
-   "name": "瑞典语",
-   "text": "stigmatisera",
-   "roman": "stigmatisera",
-   "source": "wiktionary-kaikki-cc-by-sa",
-   "type": "新增"
-  },
-  {
-   "date": "2026-12-29",
-   "lang": "sv",
-   "name": "瑞典语",
-   "text": "socialisera",
-   "roman": "socialisera",
-   "source": "wiktionary-kaikki-cc-by-sa",
-   "type": "新增"
-  },
-  {
-   "date": "2026-12-29",
-   "lang": "sv",
-   "name": "瑞典语",
-   "text": "pinas",
-   "roman": "pinas",
-   "source": "wiktionary-kaikki-cc-by-sa",
-   "type": "新增"
-  },
-  {
-   "date": "2026-12-29",
-   "lang": "sv",
-   "name": "瑞典语",
-   "text": "smurfer",
-   "roman": "smurfer",
-   "source": "wiktionary-kaikki-cc-by-sa",
-   "type": "新增"
-  },
-  {
-   "date": "2026-12-29",
-   "lang": "sv",
-   "name": "瑞典语",
-   "text": "sånglärka",
-   "roman": "sanglarka",
-   "source": "wiktionary-kaikki-cc-by-sa",
-   "type": "新增"
-  },
-  {
-   "date": "2026-12-29",
-   "lang": "sv",
-   "name": "瑞典语",
-   "text": "-logi",
-   "roman": "-logi",
-   "source": "wiktionary-kaikki-cc-by-sa",
-   "type": "新增"
-  },
-  {
-   "date": "2026-12-29",
-   "lang": "sv",
-   "name": "瑞典语",
-   "text": "-nomi",
-   "roman": "-nomi",
-   "source": "wiktionary-kaikki-cc-by-sa",
-   "type": "新增"
-  },
-  {
-   "date": "2026-12-29",
-   "lang": "sv",
-   "name": "瑞典语",
-   "text": "slickepinne",
-   "roman": "slickepinne",
-   "source": "wiktionary-kaikki-cc-by-sa",
-   "type": "新增"
-  },
-  {
-   "date": "2026-12-29",
-   "lang": "sv",
-   "name": "瑞典语",
-   "text": "turas",
-   "roman": "turas",
-   "source": "wiktionary-kaikki-cc-by-sa",
-   "type": "新增"
-  },
-  {
-   "date": "2026-12-29",
-   "lang": "sv",
-   "name": "瑞典语",
-   "text": "besk",
-   "roman": "besk",
-   "source": "wiktionary-kaikki-cc-by-sa",
-   "type": "新增"
-  },
-  {
-   "date": "2026-12-29",
-   "lang": "sv",
-   "name": "瑞典语",
-   "text": "-ur",
-   "roman": "-ur",
-   "source": "wiktionary-kaikki-cc-by-sa",
-   "type": "新增"
-  },
-  {
-   "date": "2026-12-29",
-   "lang": "sv",
-   "name": "瑞典语",
-   "text": "vinken",
-   "roman": "vinken",
-   "source": "wiktionary-kaikki-cc-by-sa",
-   "type": "新增"
-  },
-  {
-   "date": "2026-12-29",
-   "lang": "sv",
-   "name": "瑞典语",
-   "text": "formens",
-   "roman": "formens",
-   "source": "wiktionary-kaikki-cc-by-sa",
-   "type": "新增"
-  },
-  {
-   "date": "2026-12-29",
-   "lang": "sv",
-   "name": "瑞典语",
-   "text": "panelen",
-   "roman": "panelen",
-   "source": "wiktionary-kaikki-cc-by-sa",
-   "type": "新增"
-  },
-  {
-   "date": "2026-12-29",
-   "lang": "sv",
-   "name": "瑞典语",
-   "text": "ackumulator",
-   "roman": "ackumulator",
-   "source": "wiktionary-kaikki-cc-by-sa",
-   "type": "新增"
-  },
-  {
-   "date": "2026-12-29",
-   "lang": "sv",
-   "name": "瑞典语",
-   "text": "geléer",
-   "roman": "geleer",
-   "source": "wiktionary-kaikki-cc-by-sa",
-   "type": "新增"
-  },
-  {
-   "date": "2026-12-29",
-   "lang": "sv",
-   "name": "瑞典语",
-   "text": "geléers",
-   "roman": "geleers",
-   "source": "wiktionary-kaikki-cc-by-sa",
-   "type": "新增"
-  },
-  {
-   "date": "2026-12-29",
-   "lang": "sv",
-   "name": "瑞典语",
-   "text": "alldeles",
-   "roman": "alldeles",
-   "source": "wiktionary-kaikki-cc-by-sa",
-   "type": "新增"
-  },
-  {
-   "date": "2026-12-29",
-   "lang": "sv",
-   "name": "瑞典语",
-   "text": "pseudonymer",
-   "roman": "pseudonymer",
-   "source": "wiktionary-kaikki-cc-by-sa",
-   "type": "新增"
-  },
-  {
-   "date": "2026-12-29",
-   "lang": "sv",
-   "name": "瑞典语",
-   "text": "pseudonymers",
-   "roman": "pseudonymers",
-   "source": "wiktionary-kaikki-cc-by-sa",
-   "type": "新增"
-  },
-  {
-   "date": "2026-12-29",
-   "lang": "sv",
-   "name": "瑞典语",
-   "text": "bipolär",
-   "roman": "bipolar",
-   "source": "wiktionary-kaikki-cc-by-sa",
-   "type": "新增"
-  },
-  {
-   "date": "2026-12-29",
-   "lang": "sv",
-   "name": "瑞典语",
-   "text": "Z-bosons",
-   "roman": "z-bosons",
-   "source": "wiktionary-kaikki-cc-by-sa",
-   "type": "新增"
-  },
-  {
-   "date": "2026-12-29",
-   "lang": "sv",
-   "name": "瑞典语",
-   "text": "praliner",
-   "roman": "praliner",
-   "source": "wiktionary-kaikki-cc-by-sa",
-   "type": "新增"
-  },
-  {
-   "date": "2026-12-29",
-   "lang": "sv",
-   "name": "瑞典语",
-   "text": "pralin",
-   "roman": "pralin",
-   "source": "wiktionary-kaikki-cc-by-sa",
-   "type": "新增"
-  },
-  {
-   "date": "2026-12-29",
-   "lang": "sv",
-   "name": "瑞典语",
-   "text": "pralins",
-   "roman": "pralins",
-   "source": "wiktionary-kaikki-cc-by-sa",
-   "type": "新增"
-  },
-  {
-   "date": "2026-12-29",
-   "lang": "sv",
-   "name": "瑞典语",
-   "text": "prao",
-   "roman": "prao",
-   "source": "wiktionary-kaikki-cc-by-sa",
-   "type": "新增"
-  },
-  {
-   "date": "2026-12-29",
-   "lang": "sv",
-   "name": "瑞典语",
-   "text": "praos",
-   "roman": "praos",
-   "source": "wiktionary-kaikki-cc-by-sa",
-   "type": "新增"
-  },
-  {
-   "date": "2026-12-29",
-   "lang": "sv",
-   "name": "瑞典语",
-   "text": "sublim",
-   "roman": "sublim",
    "source": "wiktionary-kaikki-cc-by-sa",
    "type": "新增"
   }

@@ -2,18 +2,19 @@
 
 更新：2026-12-29 · [← 返回 README](README.md) · [最新抓包日志](logs/fetch/latest.md) · [Actions](https://github.com/rock-ttml/ttml-lexicon/actions/workflows/sync.yml)
 
-- 词表：23 种语言 · 12,788 条
+- 词表：24 种语言 · 20,753 条
 - 单字表：12 种语言 · 69,791 字
 - 覆盖：25/46 种注音语言，缺口 21 种（ar、he、hi、fa、mr、bg、sr、mk、be、id、ms、tl、fr、de、pt、tr、pl、cs、da、fi、ro）
-- 词表/单字表冲突：821 处（以词表为准，逐步核对）
+- 词表/单字表冲突：829 处（以词表为准，逐步核对）
 
 ## 词表
 
 | 语言 | 代码 | 条数 | 文件 |
 | --- | --- | ---: | --- |
-| 粤语 | `yue` | 9,165 | [data/yue.json](data/yue.json) |
+| 粤语 | `yue` | 12,000 | [data/yue.json](data/yue.json) |
+| 普通话 | `zh` | 3,000 | [data/zh.json](data/zh.json) |
+| 日语 | `ja` | 2,596 | [data/ja.json](data/ja.json) |
 | 吴语 | `wuu` | 735 | [data/wuu.json](data/wuu.json) |
-| 日语 | `ja` | 466 | [data/ja.json](data/ja.json) |
 | 意大利语 | `it` | 200 | [data/it.json](data/it.json) |
 | 荷兰语 | `nl` | 200 | [data/nl.json](data/nl.json) |
 | 瑞典语 | `sv` | 200 | [data/sv.json](data/sv.json) |
@@ -35,7 +36,7 @@
 | 俄语 | `ru` | 39 | [data/ru.json](data/ru.json) |
 | 希腊语 | `el` | 30 | [data/el.json](data/el.json) |
 
-已建表待积累：英语、西班牙语、普通话
+已建表待积累：英语、西班牙语
 
 ## 单字表
 
