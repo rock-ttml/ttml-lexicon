@@ -78,3 +78,7 @@ scripts/            validate.py 结构校验、build_index.py 统计索引、syn
 ## 自我升级
 
 同步工作流每天自动跑 `scripts/self_upgrade.py`：质量评分淘汰 ai/contrib 低质无效条目（种子/人工永不删）、同词冲突自动选高频/高分、词表与单字表冲突以词表为准，缺口语言生成大模型补种建议 `data/meta/seed-suggestions.json`（不编造词条，核实后 PR 入仓），质量报告 `data/meta/quality.json`。工具端定期增量拉取、本机学习条目同样评分淘汰与冲突择优。
+
+## 每日抓包
+
+同步工作流每天北京时间 08:30 跑 `scripts/fetch_sources.py`：从维基词典 kaikki.org（CC BY-SA 4.0）轮转抓 3 种缺口语言，先查 robots、明确 UA、每语言只 Range 取 4MB 小段、间隔 2 秒、每语言最多新增 100 条，逐条标注来源 `wiktionary-kaikki-cc-by-sa`，冲突不覆盖，随后自我升级、校验、重建索引并自动提交。

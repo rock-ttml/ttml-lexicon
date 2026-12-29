@@ -44,8 +44,9 @@ def main():
         for e in d["entries"]:
             w=wmap.get((d["lang"],e["text"]))
             if w and w!=norm(e["roman"]): wc+=1
-    idx=json.loads((ROOT/"data"/"index.json").read_text(encoding="utf-8")) if (ROOT/"data"/"index.json").exists() else {}
-    missing=(idx.get("stats") or {}).get("missing_langs",[])
+    expected=["yue","nan","hak","wuu","zhuji","sichuan","hsn","gan","cjy","dongbei","hmn","gumiao","zh","ja","ko","ru","uk","el","ar","he","th","hi","fa","mr","bg","sr","mk","be","vi","id","ms","tl","fr","de","es","pt","it","nl","sv","tr","pl","cs","da","fi","ro","hu"]
+    have={p.stem for p in (ROOT/"data").glob("*.json") if p.name!="index.json"}|{p.stem for p in (ROOT/"data"/"char").glob("*.json")}
+    missing=[l for l in expected if l not in have]
     meta=ROOT/"data"/"meta"; meta.mkdir(exist_ok=True)
     quality={"entries_scored":len(scores),"avg_score":round(sum(scores)/len(scores),1) if scores else 0,
       "pruned_low_quality":pruned,"conflicts_resolved_high_freq":resolved,

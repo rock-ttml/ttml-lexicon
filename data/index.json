@@ -2,16 +2,15 @@
  "generated": "2026-12-29",
  "tool": "https://rock-ttml.github.io/ttml-editor/",
  "stats": {
-  "word_langs": 21,
-  "word_entries": 2833,
+  "word_langs": 22,
+  "word_entries": 2853,
   "char_langs": 15,
   "char_entries": 61672,
   "contrib_files": 0,
   "expected_langs": 46,
-  "covered_langs": 18,
+  "covered_langs": 19,
   "missing_langs": [
    "zh",
-   "uk",
    "ar",
    "he",
    "hi",
@@ -169,6 +168,14 @@
    "file": "data/th.json",
    "sha256": "dce08b1413739b66",
    "bytes": 3295
+  },
+  {
+   "lang": "uk",
+   "name": "乌克兰语",
+   "count": 20,
+   "file": "data/uk.json",
+   "sha256": "3f8db39b512e232d",
+   "bytes": 2132
   },
   {
    "lang": "vi",

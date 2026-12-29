@@ -7,12 +7,6 @@
    "prompt": "为普通话(zh)歌词注音生成50个高频词条,格式 text/roman(全小写拉丁转写,无声调符号)/source=ai-seed,逐条核实后经PR入仓,不得编造读音。"
   },
   {
-   "lang": "uk",
-   "name": "乌克兰语",
-   "status": "awaiting-llm-seed",
-   "prompt": "为乌克兰语(uk)歌词注音生成50个高频词条,格式 text/roman(全小写拉丁转写,无声调符号)/source=ai-seed,逐条核实后经PR入仓,不得编造读音。"
-  },
-  {
    "lang": "ar",
    "name": "阿拉伯语",
    "status": "awaiting-llm-seed",
