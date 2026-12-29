@@ -117,7 +117,8 @@
   {
    "text": "ときめき",
    "roman": "tokimeki",
-   "source": "tool-ja-word"
+   "source": "tool-ja-word",
+   "gloss_en": "stem or continuative form of ときめく (tokimeku)"
   },
   {
    "text": "どこか",
@@ -423,7 +424,8 @@
   {
    "text": "出会い",
    "roman": "deai",
-   "source": "tool-ja-word"
+   "source": "tool-ja-word",
+   "gloss_en": "encounter; meeting by chance"
   },
   {
    "text": "出会う",
@@ -1168,7 +1170,8 @@
   {
    "text": "明け",
    "roman": "ake",
-   "source": "tool-ja-word"
+   "source": "tool-ja-word",
+   "gloss_en": "daybreak"
   },
   {
    "text": "明日",
@@ -1303,7 +1306,8 @@
   {
    "text": "果て",
    "roman": "hate",
-   "source": "tool-ja-word"
+   "source": "tool-ja-word",
+   "gloss_en": "the end, the limit"
   },
   {
    "text": "枯れる",
@@ -1491,7 +1495,8 @@
   {
    "text": "浮つく",
    "roman": "uwatsuku",
-   "source": "tool-ja-word"
+   "source": "tool-ja-word",
+   "gloss_en": "to not take something seriously; to not be serious"
   },
   {
    "text": "海",
@@ -5744,7 +5749,8 @@
   {
    "text": "とぅ",
    "roman": "tu",
-   "source": "char-table:工具内置假名表+汉字读音兜底表"
+   "source": "char-table:工具内置假名表+汉字读音兜底表",
+   "gloss_en": "The hiragana syllable とぅ (tu). Its equivalent in katakana is トゥ (tu)."
   },
   {
    "text": "どぅ",
