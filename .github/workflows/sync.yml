@@ -43,6 +43,9 @@ jobs:
       - name: 抓取音乐元数据
         if: github.event_name != 'push'
         run: python3 scripts/fetch_music_meta.py --limit 30
+      - name: 抓公版现代诗
+        if: github.event_name != 'push'
+        run: python3 scripts/fetch_poetry.py
       - name: 合并贡献
         run: python3 scripts/merge_contrib.py
       - name: 自升级词库（日志驱动）
