@@ -1,7 +1,7 @@
 {
  "lang": "nan",
  "name": "闽南语",
- "count": 1707,
+ "count": 1737,
  "entries": [
   {
    "text": "一生",
@@ -9120,6 +9120,186 @@
    "source": "contrib:zjbenjamin",
    "gloss": "姓名 梅",
    "gloss_en": "surname Mai"
+  },
+  {
+   "text": "需要",
+   "roman": "su-iàu",
+   "source": "seed",
+   "gloss": "需要"
+  },
+  {
+   "text": "重要",
+   "roman": "tiōng-iàu",
+   "source": "seed",
+   "gloss": "重要"
+  },
+  {
+   "text": "必要",
+   "roman": "pit-iàu",
+   "source": "seed",
+   "gloss": "必要"
+  },
+  {
+   "text": "只要",
+   "roman": "tsí-iàu",
+   "source": "seed",
+   "gloss": "只要"
+  },
+  {
+   "text": "了解",
+   "roman": "liáu-kái",
+   "source": "seed",
+   "gloss": "了解"
+  },
+  {
+   "text": "人生",
+   "roman": "lâng-senn",
+   "source": "seed",
+   "gloss": "人生"
+  },
+  {
+   "text": "爱",
+   "roman": "ài",
+   "source": "seed",
+   "gloss": "爱"
+  },
+  {
+   "text": "欢喜",
+   "roman": "huann-hí",
+   "source": "seed",
+   "gloss": "欢喜"
+  },
+  {
+   "text": "快乐",
+   "roman": "khuài-lo̍k",
+   "source": "seed",
+   "gloss": "快乐"
+  },
+  {
+   "text": "梦想",
+   "roman": "bāng-sióng",
+   "source": "seed",
+   "gloss": "梦想"
+  },
+  {
+   "text": "未来",
+   "roman": "bī-lâi",
+   "source": "seed",
+   "gloss": "未来"
+  },
+  {
+   "text": "喜欢",
+   "roman": "kah-ì",
+   "source": "seed",
+   "gloss": "喜欢"
+  },
+  {
+   "text": "记得",
+   "roman": "kì-tit",
+   "source": "seed",
+   "gloss": "记得"
+  },
+  {
+   "text": "离开",
+   "roman": "lī-khui",
+   "source": "seed",
+   "gloss": "离开"
+  },
+  {
+   "text": "永远",
+   "roman": "íng-uán",
+   "source": "seed",
+   "gloss": "永远"
+  },
+  {
+   "text": "眼泪",
+   "roman": "ba̍k-sái",
+   "source": "seed",
+   "gloss": "眼泪"
+  },
+  {
+   "text": "伤心",
+   "roman": "siong-sim",
+   "source": "seed",
+   "gloss": "伤心"
+  },
+  {
+   "text": "我们",
+   "roman": "guán",
+   "source": "seed",
+   "gloss": "我们"
+  },
+  {
+   "text": "你们",
+   "roman": "lín",
+   "source": "seed",
+   "gloss": "你们"
+  },
+  {
+   "text": "什么",
+   "roman": "siánn-mih",
+   "source": "seed",
+   "gloss": "什么"
+  },
+  {
+   "text": "怎么",
+   "roman": "án-tsuánn",
+   "source": "seed",
+   "gloss": "怎么"
+  },
+  {
+   "text": "这样",
+   "roman": "án-ne",
+   "source": "seed",
+   "gloss": "这样"
+  },
+  {
+   "text": "没有",
+   "roman": "bô",
+   "source": "seed",
+   "gloss": "没有"
+  },
+  {
+   "text": "知道",
+   "roman": "tsai-iánn",
+   "source": "seed",
+   "gloss": "知道"
+  },
+  {
+   "text": "的",
+   "roman": "ê",
+   "source": "seed",
+   "gloss": "的"
+  },
+  {
+   "text": "因为",
+   "roman": "in-uī",
+   "source": "seed",
+   "gloss": "因为"
+  },
+  {
+   "text": "所以",
+   "roman": "sóo-í",
+   "source": "seed",
+   "gloss": "所以"
+  },
+  {
+   "text": "但是",
+   "roman": "tān-sī",
+   "source": "seed",
+   "gloss": "但是"
+  },
+  {
+   "text": "可以",
+   "roman": "khó-í",
+   "source": "seed",
+   "gloss": "可以"
+  },
+  {
+   "text": "应该",
+   "roman": "ing-kai",
+   "source": "seed",
+   "gloss": "应该"
   }
  ]
 }
