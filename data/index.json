@@ -16,7 +16,7 @@
    "char": 9668,
    "char_raw_sum": 29548
   },
-  "gloss_entries": 117975,
+  "gloss_entries": 118252,
   "expression_entries": 1221,
   "contrib_files": 0,
   "expected_langs": 46,
@@ -118,8 +118,8 @@
    "name": "英语",
    "count": 1870,
    "file": "data/en.json",
-   "sha256": "7a21047e6ee37d01",
-   "bytes": 303890
+   "sha256": "9bfb8be6114b787a",
+   "bytes": 326034
   },
   {
    "lang": "es",
@@ -278,8 +278,8 @@
    "name": "日语",
    "count": 2599,
    "file": "data/ja.json",
-   "sha256": "1dd6984beaf9aef1",
-   "bytes": 342877
+   "sha256": "2f94ccf73b0545c8",
+   "bytes": 343901
   },
   {
    "lang": "kl",

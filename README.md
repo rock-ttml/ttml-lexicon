@@ -18,16 +18,16 @@
 
 | 原文 | 翻译 | 音译 | 语言 |
 | --- | --- | --- | --- |
-| üksi | alone | uksi | 爱沙尼亚语 |
-| rahvaarvu | genitive singular of rahvaarv | rahvaarvu | 爱沙尼亚语 |
-| Krõõt | a female given name | kroot | 爱沙尼亚语 |
-| üles | up, upwards, aloft, above | ules | 爱沙尼亚语 |
-| jaatada | Da-infinitive of jaatama. | jaatada | 爱沙尼亚语 |
-| eitada | Da-infinitive of eitama. | eitada | 爱沙尼亚语 |
-| sarjad | nominative plural of sari | sarjad | 爱沙尼亚语 |
-| kududa | Da-infinitive of kuduma. | kududa | 爱沙尼亚语 |
-| püsida | Da-infinitive of püsima. | pusida | 爱沙尼亚语 |
-| kõike | partitive singular of kõik | koike | 爱沙尼亚语 |
+| üksi | — | uksi | 爱沙尼亚语 |
+| rahvaarvu | — | rahvaarvu | 爱沙尼亚语 |
+| Krõõt | — | kroot | 爱沙尼亚语 |
+| üles | — | ules | 爱沙尼亚语 |
+| jaatada | — | jaatada | 爱沙尼亚语 |
+| eitada | — | eitada | 爱沙尼亚语 |
+| sarjad | — | sarjad | 爱沙尼亚语 |
+| kududa | — | kududa | 爱沙尼亚语 |
+| püsida | — | pusida | 爱沙尼亚语 |
+| kõike | — | koike | 爱沙尼亚语 |
 
 ### ✨ 优化变化
 

@@ -102,7 +102,8 @@
   {
    "text": "ちゃんと",
    "roman": "chanto",
-   "source": "tool-ja-word"
+   "source": "tool-ja-word",
+   "gloss": "as one should"
   },
   {
    "text": "ときめき",
@@ -410,7 +411,8 @@
   {
    "text": "刹那",
    "roman": "setsuna",
-   "source": "tool-ja-word"
+   "source": "tool-ja-word",
+   "gloss": "an instant, a moment"
   },
   {
    "text": "刻む",
@@ -534,7 +536,8 @@
   {
    "text": "囁く",
    "roman": "sasayaku",
-   "source": "tool-ja-word"
+   "source": "tool-ja-word",
+   "gloss": "to whisper; to murmur"
   },
   {
    "text": "回憶",
@@ -637,7 +640,8 @@
   {
    "text": "失くす",
    "roman": "nakusu",
-   "source": "tool-ja-word"
+   "source": "tool-ja-word",
+   "gloss": "lose something"
   },
   {
    "text": "奇跡",
@@ -999,7 +1003,8 @@
   {
    "text": "揃う",
    "roman": "sorou",
-   "source": "tool-ja-word"
+   "source": "tool-ja-word",
+   "gloss": "be all together in one place"
   },
   {
    "text": "描く",
@@ -1908,7 +1913,8 @@
   {
    "text": "誓い",
    "roman": "chikai",
-   "source": "tool-ja-word"
+   "source": "tool-ja-word",
+   "gloss": "an oath, pledge"
   },
   {
    "text": "語る",
@@ -2143,7 +2149,8 @@
   {
    "text": "重ねる",
    "roman": "kasaneru",
-   "source": "tool-ja-word"
+   "source": "tool-ja-word",
+   "gloss": "to pile; to layer; to stack; to heap; to overlay (to place the same sort of thing on top of one another)"
   },
   {
    "text": "針",
@@ -2183,7 +2190,8 @@
   {
    "text": "離す",
    "roman": "hanasu",
-   "source": "tool-ja-word"
+   "source": "tool-ja-word",
+   "gloss": "to separate, to isolate, to disconnect, to keep apart"
   },
   {
    "text": "離れる",
@@ -2286,7 +2294,8 @@
   {
    "text": "頑張って",
    "roman": "ganbatte",
-   "source": "tool-ja-word"
+   "source": "tool-ja-word",
+   "gloss": "conjunctive form of 頑張る (ganbaru)"
   },
   {
    "text": "頑張っている",
@@ -2331,7 +2340,8 @@
   {
    "text": "願う",
    "roman": "negau",
-   "source": "tool-ja-word"
+   "source": "tool-ja-word",
+   "gloss": "to wish, to hope, to desire"
   },
   {
    "text": "願って",
@@ -2353,7 +2363,8 @@
   {
    "text": "飛び",
    "roman": "tobi",
-   "source": "tool-ja-word"
+   "source": "tool-ja-word",
+   "gloss": "stem or continuative form of 飛ぶ (tobu)"
   },
   {
    "text": "飛び出し",
@@ -2368,7 +2379,8 @@
   {
    "text": "飛び出す",
    "roman": "tobidasu",
-   "source": "tool-ja-word"
+   "source": "tool-ja-word",
+   "gloss": "to spring out, jump out"
   },
   {
    "text": "飛び込む",
@@ -2417,7 +2429,8 @@
   {
    "text": "鳴る",
    "roman": "naru",
-   "source": "tool-ja-word"
+   "source": "tool-ja-word",
+   "gloss": "to ring, to sound, to roar, to chime, to honk"
   },
   {
    "text": "黒い",
@@ -5170,22 +5183,26 @@
   {
    "text": "ふぁ",
    "roman": "fa",
-   "source": "char-table:工具内置假名表+汉字读音兜底表"
+   "source": "char-table:工具内置假名表+汉字读音兜底表",
+   "gloss": "The hiragana syllable ふぁ (fa). Its equivalent in katakana is ファ (fa)."
   },
   {
    "text": "ふぃ",
    "roman": "fi",
-   "source": "char-table:工具内置假名表+汉字读音兜底表"
+   "source": "char-table:工具内置假名表+汉字读音兜底表",
+   "gloss": "The hiragana syllable ふぃ (fi). Its equivalent in katakana is フィ (fi)."
   },
   {
    "text": "ふぇ",
    "roman": "fe",
-   "source": "char-table:工具内置假名表+汉字读音兜底表"
+   "source": "char-table:工具内置假名表+汉字读音兜底表",
+   "gloss": "The hiragana syllable ふぇ (fe). Its equivalent in katakana is フェ (fe)."
   },
   {
    "text": "ふぉ",
    "roman": "fo",
-   "source": "char-table:工具内置假名表+汉字读音兜底表"
+   "source": "char-table:工具内置假名表+汉字读音兜底表",
+   "gloss": "The hiragana syllable ふぉ (fo). Its equivalent in katakana is フォ (fo)."
   },
   {
    "text": "ふゅ",
