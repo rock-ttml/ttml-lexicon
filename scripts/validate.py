@@ -61,6 +61,12 @@ def check_contrib(path):
         errors.append(f"{path.relative_to(ROOT)}: JSON 解析失败 {e}")
         return
     langs = d.get("langs", d)
+    if isinstance(d.get("translations"), dict):
+        for lang, table in d["translations"].items():
+            if isinstance(table, dict):
+                for k, val in table.items():
+                    if not str(k).strip() or not isinstance(val, str) or not val.strip():
+                        errors.append(f"{path.relative_to(ROOT)}: translations {lang} 空词条 {k!r}")
     if not isinstance(langs, dict):
         errors.append(f"{path.relative_to(ROOT)}: 不是 ttml-lexicon 导出格式")
         return
