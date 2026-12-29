@@ -3,6 +3,726 @@
  "entries": [
   {
    "date": "2026-12-29",
+   "lang": "tk",
+   "name": "土库曼语",
+   "text": "A",
+   "roman": "a",
+   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）",
+   "type": "新增"
+  },
+  {
+   "date": "2026-12-29",
+   "lang": "tk",
+   "name": "土库曼语",
+   "text": "B",
+   "roman": "b",
+   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）",
+   "type": "新增"
+  },
+  {
+   "date": "2026-12-29",
+   "lang": "tk",
+   "name": "土库曼语",
+   "text": "E",
+   "roman": "e",
+   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）",
+   "type": "新增"
+  },
+  {
+   "date": "2026-12-29",
+   "lang": "tk",
+   "name": "土库曼语",
+   "text": "G",
+   "roman": "g",
+   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）",
+   "type": "新增"
+  },
+  {
+   "date": "2026-12-29",
+   "lang": "tk",
+   "name": "土库曼语",
+   "text": "H",
+   "roman": "h",
+   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）",
+   "type": "新增"
+  },
+  {
+   "date": "2026-12-29",
+   "lang": "tk",
+   "name": "土库曼语",
+   "text": "M",
+   "roman": "m",
+   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）",
+   "type": "新增"
+  },
+  {
+   "date": "2026-12-29",
+   "lang": "tk",
+   "name": "土库曼语",
+   "text": "O",
+   "roman": "o",
+   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）",
+   "type": "新增"
+  },
+  {
+   "date": "2026-12-29",
+   "lang": "tk",
+   "name": "土库曼语",
+   "text": "R",
+   "roman": "r",
+   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）",
+   "type": "新增"
+  },
+  {
+   "date": "2026-12-29",
+   "lang": "tk",
+   "name": "土库曼语",
+   "text": "S",
+   "roman": "s",
+   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）",
+   "type": "新增"
+  },
+  {
+   "date": "2026-12-29",
+   "lang": "tk",
+   "name": "土库曼语",
+   "text": "T",
+   "roman": "t",
+   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）",
+   "type": "新增"
+  },
+  {
+   "date": "2026-12-29",
+   "lang": "tk",
+   "name": "土库曼语",
+   "text": "Y",
+   "roman": "y",
+   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）",
+   "type": "新增"
+  },
+  {
+   "date": "2026-12-29",
+   "lang": "tk",
+   "name": "土库曼语",
+   "text": "d",
+   "roman": "d",
+   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）",
+   "type": "新增"
+  },
+  {
+   "date": "2026-12-29",
+   "lang": "tk",
+   "name": "土库曼语",
+   "text": "i",
+   "roman": "i",
+   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）",
+   "type": "新增"
+  },
+  {
+   "date": "2026-12-29",
+   "lang": "tk",
+   "name": "土库曼语",
+   "text": "j",
+   "roman": "j",
+   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）",
+   "type": "新增"
+  },
+  {
+   "date": "2026-12-29",
+   "lang": "tk",
+   "name": "土库曼语",
+   "text": "k",
+   "roman": "k",
+   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）",
+   "type": "新增"
+  },
+  {
+   "date": "2026-12-29",
+   "lang": "tk",
+   "name": "土库曼语",
+   "text": "l",
+   "roman": "l",
+   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）",
+   "type": "新增"
+  },
+  {
+   "date": "2026-12-29",
+   "lang": "tk",
+   "name": "土库曼语",
+   "text": "n",
+   "roman": "n",
+   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）",
+   "type": "新增"
+  },
+  {
+   "date": "2026-12-29",
+   "lang": "tk",
+   "name": "土库曼语",
+   "text": "p",
+   "roman": "p",
+   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）",
+   "type": "新增"
+  },
+  {
+   "date": "2026-12-29",
+   "lang": "tk",
+   "name": "土库曼语",
+   "text": "u",
+   "roman": "u",
+   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）",
+   "type": "新增"
+  },
+  {
+   "date": "2026-12-29",
+   "lang": "tk",
+   "name": "土库曼语",
+   "text": "w",
+   "roman": "w",
+   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）",
+   "type": "新增"
+  },
+  {
+   "date": "2026-12-29",
+   "lang": "sd",
+   "name": "信德语",
+   "text": "آ",
+   "roman": "a",
+   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）",
+   "type": "新增"
+  },
+  {
+   "date": "2026-12-29",
+   "lang": "sd",
+   "name": "信德语",
+   "text": "ئ",
+   "roman": "y",
+   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）",
+   "type": "新增"
+  },
+  {
+   "date": "2026-12-29",
+   "lang": "sd",
+   "name": "信德语",
+   "text": "ا",
+   "roman": "a",
+   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）",
+   "type": "新增"
+  },
+  {
+   "date": "2026-12-29",
+   "lang": "sd",
+   "name": "信德语",
+   "text": "ب",
+   "roman": "b",
+   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）",
+   "type": "新增"
+  },
+  {
+   "date": "2026-12-29",
+   "lang": "sd",
+   "name": "信德语",
+   "text": "ت",
+   "roman": "t",
+   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）",
+   "type": "新增"
+  },
+  {
+   "date": "2026-12-29",
+   "lang": "sd",
+   "name": "信德语",
+   "text": "ث",
+   "roman": "th",
+   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）",
+   "type": "新增"
+  },
+  {
+   "date": "2026-12-29",
+   "lang": "sd",
+   "name": "信德语",
+   "text": "ج",
+   "roman": "j",
+   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）",
+   "type": "新增"
+  },
+  {
+   "date": "2026-12-29",
+   "lang": "sd",
+   "name": "信德语",
+   "text": "ح",
+   "roman": "h",
+   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）",
+   "type": "新增"
+  },
+  {
+   "date": "2026-12-29",
+   "lang": "sd",
+   "name": "信德语",
+   "text": "خ",
+   "roman": "kh",
+   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）",
+   "type": "新增"
+  },
+  {
+   "date": "2026-12-29",
+   "lang": "sd",
+   "name": "信德语",
+   "text": "د",
+   "roman": "d",
+   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）",
+   "type": "新增"
+  },
+  {
+   "date": "2026-12-29",
+   "lang": "sd",
+   "name": "信德语",
+   "text": "ذ",
+   "roman": "dh",
+   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）",
+   "type": "新增"
+  },
+  {
+   "date": "2026-12-29",
+   "lang": "sd",
+   "name": "信德语",
+   "text": "ر",
+   "roman": "r",
+   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）",
+   "type": "新增"
+  },
+  {
+   "date": "2026-12-29",
+   "lang": "sd",
+   "name": "信德语",
+   "text": "ز",
+   "roman": "z",
+   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）",
+   "type": "新增"
+  },
+  {
+   "date": "2026-12-29",
+   "lang": "sd",
+   "name": "信德语",
+   "text": "س",
+   "roman": "s",
+   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）",
+   "type": "新增"
+  },
+  {
+   "date": "2026-12-29",
+   "lang": "sd",
+   "name": "信德语",
+   "text": "ش",
+   "roman": "sh",
+   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）",
+   "type": "新增"
+  },
+  {
+   "date": "2026-12-29",
+   "lang": "sd",
+   "name": "信德语",
+   "text": "ص",
+   "roman": "s",
+   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）",
+   "type": "新增"
+  },
+  {
+   "date": "2026-12-29",
+   "lang": "sd",
+   "name": "信德语",
+   "text": "ض",
+   "roman": "d",
+   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）",
+   "type": "新增"
+  },
+  {
+   "date": "2026-12-29",
+   "lang": "sd",
+   "name": "信德语",
+   "text": "ط",
+   "roman": "t",
+   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）",
+   "type": "新增"
+  },
+  {
+   "date": "2026-12-29",
+   "lang": "sd",
+   "name": "信德语",
+   "text": "ع",
+   "roman": "'",
+   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）",
+   "type": "新增"
+  },
+  {
+   "date": "2026-12-29",
+   "lang": "sd",
+   "name": "信德语",
+   "text": "غ",
+   "roman": "gh",
+   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）",
+   "type": "新增"
+  },
+  {
+   "date": "2026-12-29",
+   "lang": "bal",
+   "name": "俾路支语",
+   "text": "آ",
+   "roman": "a",
+   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）",
+   "type": "新增"
+  },
+  {
+   "date": "2026-12-29",
+   "lang": "bal",
+   "name": "俾路支语",
+   "text": "ا",
+   "roman": "a",
+   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）",
+   "type": "新增"
+  },
+  {
+   "date": "2026-12-29",
+   "lang": "bal",
+   "name": "俾路支语",
+   "text": "ب",
+   "roman": "b",
+   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）",
+   "type": "新增"
+  },
+  {
+   "date": "2026-12-29",
+   "lang": "bal",
+   "name": "俾路支语",
+   "text": "ت",
+   "roman": "t",
+   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）",
+   "type": "新增"
+  },
+  {
+   "date": "2026-12-29",
+   "lang": "bal",
+   "name": "俾路支语",
+   "text": "ث",
+   "roman": "th",
+   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）",
+   "type": "新增"
+  },
+  {
+   "date": "2026-12-29",
+   "lang": "bal",
+   "name": "俾路支语",
+   "text": "ج",
+   "roman": "j",
+   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）",
+   "type": "新增"
+  },
+  {
+   "date": "2026-12-29",
+   "lang": "bal",
+   "name": "俾路支语",
+   "text": "ح",
+   "roman": "h",
+   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）",
+   "type": "新增"
+  },
+  {
+   "date": "2026-12-29",
+   "lang": "bal",
+   "name": "俾路支语",
+   "text": "خ",
+   "roman": "kh",
+   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）",
+   "type": "新增"
+  },
+  {
+   "date": "2026-12-29",
+   "lang": "bal",
+   "name": "俾路支语",
+   "text": "د",
+   "roman": "d",
+   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）",
+   "type": "新增"
+  },
+  {
+   "date": "2026-12-29",
+   "lang": "bal",
+   "name": "俾路支语",
+   "text": "ر",
+   "roman": "r",
+   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）",
+   "type": "新增"
+  },
+  {
+   "date": "2026-12-29",
+   "lang": "bal",
+   "name": "俾路支语",
+   "text": "ز",
+   "roman": "z",
+   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）",
+   "type": "新增"
+  },
+  {
+   "date": "2026-12-29",
+   "lang": "bal",
+   "name": "俾路支语",
+   "text": "س",
+   "roman": "s",
+   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）",
+   "type": "新增"
+  },
+  {
+   "date": "2026-12-29",
+   "lang": "bal",
+   "name": "俾路支语",
+   "text": "ش",
+   "roman": "sh",
+   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）",
+   "type": "新增"
+  },
+  {
+   "date": "2026-12-29",
+   "lang": "bal",
+   "name": "俾路支语",
+   "text": "ص",
+   "roman": "s",
+   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）",
+   "type": "新增"
+  },
+  {
+   "date": "2026-12-29",
+   "lang": "bal",
+   "name": "俾路支语",
+   "text": "ط",
+   "roman": "t",
+   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）",
+   "type": "新增"
+  },
+  {
+   "date": "2026-12-29",
+   "lang": "bal",
+   "name": "俾路支语",
+   "text": "ع",
+   "roman": "'",
+   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）",
+   "type": "新增"
+  },
+  {
+   "date": "2026-12-29",
+   "lang": "bal",
+   "name": "俾路支语",
+   "text": "ف",
+   "roman": "f",
+   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）",
+   "type": "新增"
+  },
+  {
+   "date": "2026-12-29",
+   "lang": "bal",
+   "name": "俾路支语",
+   "text": "ق",
+   "roman": "q",
+   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）",
+   "type": "新增"
+  },
+  {
+   "date": "2026-12-29",
+   "lang": "bal",
+   "name": "俾路支语",
+   "text": "ل",
+   "roman": "l",
+   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）",
+   "type": "新增"
+  },
+  {
+   "date": "2026-12-29",
+   "lang": "bal",
+   "name": "俾路支语",
+   "text": "م",
+   "roman": "m",
+   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）",
+   "type": "新增"
+  },
+  {
+   "date": "2026-12-29",
+   "lang": "ug",
+   "name": "维吾尔语",
+   "text": "ئ",
+   "roman": "y",
+   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）",
+   "type": "新增"
+  },
+  {
+   "date": "2026-12-29",
+   "lang": "ug",
+   "name": "维吾尔语",
+   "text": "ا",
+   "roman": "a",
+   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）",
+   "type": "新增"
+  },
+  {
+   "date": "2026-12-29",
+   "lang": "ug",
+   "name": "维吾尔语",
+   "text": "ب",
+   "roman": "b",
+   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）",
+   "type": "新增"
+  },
+  {
+   "date": "2026-12-29",
+   "lang": "ug",
+   "name": "维吾尔语",
+   "text": "ت",
+   "roman": "t",
+   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）",
+   "type": "新增"
+  },
+  {
+   "date": "2026-12-29",
+   "lang": "ug",
+   "name": "维吾尔语",
+   "text": "ج",
+   "roman": "j",
+   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）",
+   "type": "新增"
+  },
+  {
+   "date": "2026-12-29",
+   "lang": "ug",
+   "name": "维吾尔语",
+   "text": "خ",
+   "roman": "kh",
+   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）",
+   "type": "新增"
+  },
+  {
+   "date": "2026-12-29",
+   "lang": "ug",
+   "name": "维吾尔语",
+   "text": "د",
+   "roman": "d",
+   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）",
+   "type": "新增"
+  },
+  {
+   "date": "2026-12-29",
+   "lang": "ug",
+   "name": "维吾尔语",
+   "text": "ر",
+   "roman": "r",
+   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）",
+   "type": "新增"
+  },
+  {
+   "date": "2026-12-29",
+   "lang": "ug",
+   "name": "维吾尔语",
+   "text": "ز",
+   "roman": "z",
+   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）",
+   "type": "新增"
+  },
+  {
+   "date": "2026-12-29",
+   "lang": "ug",
+   "name": "维吾尔语",
+   "text": "س",
+   "roman": "s",
+   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）",
+   "type": "新增"
+  },
+  {
+   "date": "2026-12-29",
+   "lang": "ug",
+   "name": "维吾尔语",
+   "text": "ش",
+   "roman": "sh",
+   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）",
+   "type": "新增"
+  },
+  {
+   "date": "2026-12-29",
+   "lang": "ug",
+   "name": "维吾尔语",
+   "text": "غ",
+   "roman": "gh",
+   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）",
+   "type": "新增"
+  },
+  {
+   "date": "2026-12-29",
+   "lang": "ug",
+   "name": "维吾尔语",
+   "text": "ف",
+   "roman": "f",
+   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）",
+   "type": "新增"
+  },
+  {
+   "date": "2026-12-29",
+   "lang": "ug",
+   "name": "维吾尔语",
+   "text": "ق",
+   "roman": "q",
+   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）",
+   "type": "新增"
+  },
+  {
+   "date": "2026-12-29",
+   "lang": "ug",
+   "name": "维吾尔语",
+   "text": "ك",
+   "roman": "k",
+   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）",
+   "type": "新增"
+  },
+  {
+   "date": "2026-12-29",
+   "lang": "ug",
+   "name": "维吾尔语",
+   "text": "ل",
+   "roman": "l",
+   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）",
+   "type": "新增"
+  },
+  {
+   "date": "2026-12-29",
+   "lang": "ug",
+   "name": "维吾尔语",
+   "text": "م",
+   "roman": "m",
+   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）",
+   "type": "新增"
+  },
+  {
+   "date": "2026-12-29",
+   "lang": "ug",
+   "name": "维吾尔语",
+   "text": "ن",
+   "roman": "n",
+   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）",
+   "type": "新增"
+  },
+  {
+   "date": "2026-12-29",
+   "lang": "ug",
+   "name": "维吾尔语",
+   "text": "و",
+   "roman": "w",
+   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）",
+   "type": "新增"
+  },
+  {
+   "date": "2026-12-29",
+   "lang": "ug",
+   "name": "维吾尔语",
+   "text": "ى",
+   "roman": "a",
+   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）",
+   "type": "新增"
+  },
+  {
+   "date": "2026-12-29",
    "lang": "hmn",
    "name": "苗语",
    "text": "os",
@@ -3778,726 +4498,6 @@
    "name": "萨摩亚语",
    "text": "lagi",
    "roman": "lagi",
-   "source": "wiktionary-kaikki-cc-by-sa",
-   "type": "新增"
-  },
-  {
-   "date": "2026-12-29",
-   "lang": "sm",
-   "name": "萨摩亚语",
-   "text": "ane",
-   "roman": "ane",
-   "source": "wiktionary-kaikki-cc-by-sa",
-   "type": "新增"
-  },
-  {
-   "date": "2026-12-29",
-   "lang": "sm",
-   "name": "萨摩亚语",
-   "text": "ono",
-   "roman": "ono",
-   "source": "wiktionary-kaikki-cc-by-sa",
-   "type": "新增"
-  },
-  {
-   "date": "2026-12-29",
-   "lang": "sm",
-   "name": "萨摩亚语",
-   "text": "ua",
-   "roman": "ua",
-   "source": "wiktionary-kaikki-cc-by-sa",
-   "type": "新增"
-  },
-  {
-   "date": "2026-12-29",
-   "lang": "sm",
-   "name": "萨摩亚语",
-   "text": "toga",
-   "roman": "toga",
-   "source": "wiktionary-kaikki-cc-by-sa",
-   "type": "新增"
-  },
-  {
-   "date": "2026-12-29",
-   "lang": "sm",
-   "name": "萨摩亚语",
-   "text": "lua",
-   "roman": "lua",
-   "source": "wiktionary-kaikki-cc-by-sa",
-   "type": "新增"
-  },
-  {
-   "date": "2026-12-29",
-   "lang": "sm",
-   "name": "萨摩亚语",
-   "text": "inu",
-   "roman": "inu",
-   "source": "wiktionary-kaikki-cc-by-sa",
-   "type": "新增"
-  },
-  {
-   "date": "2026-12-29",
-   "lang": "sm",
-   "name": "萨摩亚语",
-   "text": "Italia",
-   "roman": "italia",
-   "source": "wiktionary-kaikki-cc-by-sa",
-   "type": "新增"
-  },
-  {
-   "date": "2026-12-29",
-   "lang": "sm",
-   "name": "萨摩亚语",
-   "text": "meli",
-   "roman": "meli",
-   "source": "wiktionary-kaikki-cc-by-sa",
-   "type": "新增"
-  },
-  {
-   "date": "2026-12-29",
-   "lang": "sm",
-   "name": "萨摩亚语",
-   "text": "tei",
-   "roman": "tei",
-   "source": "wiktionary-kaikki-cc-by-sa",
-   "type": "新增"
-  },
-  {
-   "date": "2026-12-29",
-   "lang": "sm",
-   "name": "萨摩亚语",
-   "text": "kitara",
-   "roman": "kitara",
-   "source": "wiktionary-kaikki-cc-by-sa",
-   "type": "新增"
-  },
-  {
-   "date": "2026-12-29",
-   "lang": "sm",
-   "name": "萨摩亚语",
-   "text": "le",
-   "roman": "le",
-   "source": "wiktionary-kaikki-cc-by-sa",
-   "type": "新增"
-  },
-  {
-   "date": "2026-12-29",
-   "lang": "sm",
-   "name": "萨摩亚语",
-   "text": "fou",
-   "roman": "fou",
-   "source": "wiktionary-kaikki-cc-by-sa",
-   "type": "新增"
-  },
-  {
-   "date": "2026-12-29",
-   "lang": "sm",
-   "name": "萨摩亚语",
-   "text": "ma",
-   "roman": "ma",
-   "source": "wiktionary-kaikki-cc-by-sa",
-   "type": "新增"
-  },
-  {
-   "date": "2026-12-29",
-   "lang": "sm",
-   "name": "萨摩亚语",
-   "text": "tio",
-   "roman": "tio",
-   "source": "wiktionary-kaikki-cc-by-sa",
-   "type": "新增"
-  },
-  {
-   "date": "2026-12-29",
-   "lang": "sm",
-   "name": "萨摩亚语",
-   "text": "lima",
-   "roman": "lima",
-   "source": "wiktionary-kaikki-cc-by-sa",
-   "type": "新增"
-  },
-  {
-   "date": "2026-12-29",
-   "lang": "sm",
-   "name": "萨摩亚语",
-   "text": "pule",
-   "roman": "pule",
-   "source": "wiktionary-kaikki-cc-by-sa",
-   "type": "新增"
-  },
-  {
-   "date": "2026-12-29",
-   "lang": "sm",
-   "name": "萨摩亚语",
-   "text": "moa",
-   "roman": "moa",
-   "source": "wiktionary-kaikki-cc-by-sa",
-   "type": "新增"
-  },
-  {
-   "date": "2026-12-29",
-   "lang": "sm",
-   "name": "萨摩亚语",
-   "text": "tala",
-   "roman": "tala",
-   "source": "wiktionary-kaikki-cc-by-sa",
-   "type": "新增"
-  },
-  {
-   "date": "2026-12-29",
-   "lang": "sm",
-   "name": "萨摩亚语",
-   "text": "aloe",
-   "roman": "aloe",
-   "source": "wiktionary-kaikki-cc-by-sa",
-   "type": "新增"
-  },
-  {
-   "date": "2026-12-29",
-   "lang": "sm",
-   "name": "萨摩亚语",
-   "text": "lulu",
-   "roman": "lulu",
-   "source": "wiktionary-kaikki-cc-by-sa",
-   "type": "新增"
-  },
-  {
-   "date": "2026-12-29",
-   "lang": "sm",
-   "name": "萨摩亚语",
-   "text": "poi",
-   "roman": "poi",
-   "source": "wiktionary-kaikki-cc-by-sa",
-   "type": "新增"
-  },
-  {
-   "date": "2026-12-29",
-   "lang": "sm",
-   "name": "萨摩亚语",
-   "text": "logo",
-   "roman": "logo",
-   "source": "wiktionary-kaikki-cc-by-sa",
-   "type": "新增"
-  },
-  {
-   "date": "2026-12-29",
-   "lang": "sm",
-   "name": "萨摩亚语",
-   "text": "tai",
-   "roman": "tai",
-   "source": "wiktionary-kaikki-cc-by-sa",
-   "type": "新增"
-  },
-  {
-   "date": "2026-12-29",
-   "lang": "sm",
-   "name": "萨摩亚语",
-   "text": "masi",
-   "roman": "masi",
-   "source": "wiktionary-kaikki-cc-by-sa",
-   "type": "新增"
-  },
-  {
-   "date": "2026-12-29",
-   "lang": "sm",
-   "name": "萨摩亚语",
-   "text": "loi",
-   "roman": "loi",
-   "source": "wiktionary-kaikki-cc-by-sa",
-   "type": "新增"
-  },
-  {
-   "date": "2026-12-29",
-   "lang": "sm",
-   "name": "萨摩亚语",
-   "text": "Iesu",
-   "roman": "iesu",
-   "source": "wiktionary-kaikki-cc-by-sa",
-   "type": "新增"
-  },
-  {
-   "date": "2026-12-29",
-   "lang": "sm",
-   "name": "萨摩亚语",
-   "text": "ulu",
-   "roman": "ulu",
-   "source": "wiktionary-kaikki-cc-by-sa",
-   "type": "新增"
-  },
-  {
-   "date": "2026-12-29",
-   "lang": "sm",
-   "name": "萨摩亚语",
-   "text": "solo",
-   "roman": "solo",
-   "source": "wiktionary-kaikki-cc-by-sa",
-   "type": "新增"
-  },
-  {
-   "date": "2026-12-29",
-   "lang": "sm",
-   "name": "萨摩亚语",
-   "text": "'e",
-   "roman": "'e",
-   "source": "wiktionary-kaikki-cc-by-sa",
-   "type": "新增"
-  },
-  {
-   "date": "2026-12-29",
-   "lang": "sm",
-   "name": "萨摩亚语",
-   "text": "'o",
-   "roman": "'o",
-   "source": "wiktionary-kaikki-cc-by-sa",
-   "type": "新增"
-  },
-  {
-   "date": "2026-12-29",
-   "lang": "sm",
-   "name": "萨摩亚语",
-   "text": "aso",
-   "roman": "aso",
-   "source": "wiktionary-kaikki-cc-by-sa",
-   "type": "新增"
-  },
-  {
-   "date": "2026-12-29",
-   "lang": "sm",
-   "name": "萨摩亚语",
-   "text": "lupe",
-   "roman": "lupe",
-   "source": "wiktionary-kaikki-cc-by-sa",
-   "type": "新增"
-  },
-  {
-   "date": "2026-12-29",
-   "lang": "sm",
-   "name": "萨摩亚语",
-   "text": "mea",
-   "roman": "mea",
-   "source": "wiktionary-kaikki-cc-by-sa",
-   "type": "新增"
-  },
-  {
-   "date": "2026-12-29",
-   "lang": "sm",
-   "name": "萨摩亚语",
-   "text": "tofu",
-   "roman": "tofu",
-   "source": "wiktionary-kaikki-cc-by-sa",
-   "type": "新增"
-  },
-  {
-   "date": "2026-12-29",
-   "lang": "sm",
-   "name": "萨摩亚语",
-   "text": "tuli",
-   "roman": "tuli",
-   "source": "wiktionary-kaikki-cc-by-sa",
-   "type": "新增"
-  },
-  {
-   "date": "2026-12-29",
-   "lang": "sm",
-   "name": "萨摩亚语",
-   "text": "uso",
-   "roman": "uso",
-   "source": "wiktionary-kaikki-cc-by-sa",
-   "type": "新增"
-  },
-  {
-   "date": "2026-12-29",
-   "lang": "sm",
-   "name": "萨摩亚语",
-   "text": "mata",
-   "roman": "mata",
-   "source": "wiktionary-kaikki-cc-by-sa",
-   "type": "新增"
-  },
-  {
-   "date": "2026-12-29",
-   "lang": "sm",
-   "name": "萨摩亚语",
-   "text": "fata",
-   "roman": "fata",
-   "source": "wiktionary-kaikki-cc-by-sa",
-   "type": "新增"
-  },
-  {
-   "date": "2026-12-29",
-   "lang": "sm",
-   "name": "萨摩亚语",
-   "text": "fale",
-   "roman": "fale",
-   "source": "wiktionary-kaikki-cc-by-sa",
-   "type": "新增"
-  },
-  {
-   "date": "2026-12-29",
-   "lang": "sm",
-   "name": "萨摩亚语",
-   "text": "sili",
-   "roman": "sili",
-   "source": "wiktionary-kaikki-cc-by-sa",
-   "type": "新增"
-  },
-  {
-   "date": "2026-12-29",
-   "lang": "sm",
-   "name": "萨摩亚语",
-   "text": "Amerika",
-   "roman": "amerika",
-   "source": "wiktionary-kaikki-cc-by-sa",
-   "type": "新增"
-  },
-  {
-   "date": "2026-12-29",
-   "lang": "sm",
-   "name": "萨摩亚语",
-   "text": "lelei",
-   "roman": "lelei",
-   "source": "wiktionary-kaikki-cc-by-sa",
-   "type": "新增"
-  },
-  {
-   "date": "2026-12-29",
-   "lang": "sm",
-   "name": "萨摩亚语",
-   "text": "Me",
-   "roman": "me",
-   "source": "wiktionary-kaikki-cc-by-sa",
-   "type": "新增"
-  },
-  {
-   "date": "2026-12-29",
-   "lang": "sm",
-   "name": "萨摩亚语",
-   "text": "Toga",
-   "roman": "toga",
-   "source": "wiktionary-kaikki-cc-by-sa",
-   "type": "新增"
-  },
-  {
-   "date": "2026-12-29",
-   "lang": "sm",
-   "name": "萨摩亚语",
-   "text": "togo",
-   "roman": "togo",
-   "source": "wiktionary-kaikki-cc-by-sa",
-   "type": "新增"
-  },
-  {
-   "date": "2026-12-29",
-   "lang": "sm",
-   "name": "萨摩亚语",
-   "text": "mo",
-   "roman": "mo",
-   "source": "wiktionary-kaikki-cc-by-sa",
-   "type": "新增"
-  },
-  {
-   "date": "2026-12-29",
-   "lang": "sm",
-   "name": "萨摩亚语",
-   "text": "isi",
-   "roman": "isi",
-   "source": "wiktionary-kaikki-cc-by-sa",
-   "type": "新增"
-  },
-  {
-   "date": "2026-12-29",
-   "lang": "sm",
-   "name": "萨摩亚语",
-   "text": "iva",
-   "roman": "iva",
-   "source": "wiktionary-kaikki-cc-by-sa",
-   "type": "新增"
-  },
-  {
-   "date": "2026-12-29",
-   "lang": "sm",
-   "name": "萨摩亚语",
-   "text": "vasa",
-   "roman": "vasa",
-   "source": "wiktionary-kaikki-cc-by-sa",
-   "type": "新增"
-  },
-  {
-   "date": "2026-12-29",
-   "lang": "sm",
-   "name": "萨摩亚语",
-   "text": "asu",
-   "roman": "asu",
-   "source": "wiktionary-kaikki-cc-by-sa",
-   "type": "新增"
-  },
-  {
-   "date": "2026-12-29",
-   "lang": "sm",
-   "name": "萨摩亚语",
-   "text": "tae",
-   "roman": "tae",
-   "source": "wiktionary-kaikki-cc-by-sa",
-   "type": "新增"
-  },
-  {
-   "date": "2026-12-29",
-   "lang": "sm",
-   "name": "萨摩亚语",
-   "text": "selo",
-   "roman": "selo",
-   "source": "wiktionary-kaikki-cc-by-sa",
-   "type": "新增"
-  },
-  {
-   "date": "2026-12-29",
-   "lang": "sm",
-   "name": "萨摩亚语",
-   "text": "sau",
-   "roman": "sau",
-   "source": "wiktionary-kaikki-cc-by-sa",
-   "type": "新增"
-  },
-  {
-   "date": "2026-12-29",
-   "lang": "sm",
-   "name": "萨摩亚语",
-   "text": "sina",
-   "roman": "sina",
-   "source": "wiktionary-kaikki-cc-by-sa",
-   "type": "新增"
-  },
-  {
-   "date": "2026-12-29",
-   "lang": "sm",
-   "name": "萨摩亚语",
-   "text": "vai",
-   "roman": "vai",
-   "source": "wiktionary-kaikki-cc-by-sa",
-   "type": "新增"
-  },
-  {
-   "date": "2026-12-29",
-   "lang": "sm",
-   "name": "萨摩亚语",
-   "text": "povi",
-   "roman": "povi",
-   "source": "wiktionary-kaikki-cc-by-sa",
-   "type": "新增"
-  },
-  {
-   "date": "2026-12-29",
-   "lang": "sm",
-   "name": "萨摩亚语",
-   "text": "lele",
-   "roman": "lele",
-   "source": "wiktionary-kaikki-cc-by-sa",
-   "type": "新增"
-  },
-  {
-   "date": "2026-12-29",
-   "lang": "sm",
-   "name": "萨摩亚语",
-   "text": "tama",
-   "roman": "tama",
-   "source": "wiktionary-kaikki-cc-by-sa",
-   "type": "新增"
-  },
-  {
-   "date": "2026-12-29",
-   "lang": "sm",
-   "name": "萨摩亚语",
-   "text": "pani",
-   "roman": "pani",
-   "source": "wiktionary-kaikki-cc-by-sa",
-   "type": "新增"
-  },
-  {
-   "date": "2026-12-29",
-   "lang": "sm",
-   "name": "萨摩亚语",
-   "text": "toto",
-   "roman": "toto",
-   "source": "wiktionary-kaikki-cc-by-sa",
-   "type": "新增"
-  },
-  {
-   "date": "2026-12-29",
-   "lang": "sm",
-   "name": "萨摩亚语",
-   "text": "ivi",
-   "roman": "ivi",
-   "source": "wiktionary-kaikki-cc-by-sa",
-   "type": "新增"
-  },
-  {
-   "date": "2026-12-29",
-   "lang": "sm",
-   "name": "萨摩亚语",
-   "text": "mala",
-   "roman": "mala",
-   "source": "wiktionary-kaikki-cc-by-sa",
-   "type": "新增"
-  },
-  {
-   "date": "2026-12-29",
-   "lang": "sm",
-   "name": "萨摩亚语",
-   "text": "gogo",
-   "roman": "gogo",
-   "source": "wiktionary-kaikki-cc-by-sa",
-   "type": "新增"
-  },
-  {
-   "date": "2026-12-29",
-   "lang": "sm",
-   "name": "萨摩亚语",
-   "text": "tapu",
-   "roman": "tapu",
-   "source": "wiktionary-kaikki-cc-by-sa",
-   "type": "新增"
-  },
-  {
-   "date": "2026-12-29",
-   "lang": "sm",
-   "name": "萨摩亚语",
-   "text": "kusi",
-   "roman": "kusi",
-   "source": "wiktionary-kaikki-cc-by-sa",
-   "type": "新增"
-  },
-  {
-   "date": "2026-12-29",
-   "lang": "sm",
-   "name": "萨摩亚语",
-   "text": "tele",
-   "roman": "tele",
-   "source": "wiktionary-kaikki-cc-by-sa",
-   "type": "新增"
-  },
-  {
-   "date": "2026-12-29",
-   "lang": "sm",
-   "name": "萨摩亚语",
-   "text": "pai",
-   "roman": "pai",
-   "source": "wiktionary-kaikki-cc-by-sa",
-   "type": "新增"
-  },
-  {
-   "date": "2026-12-29",
-   "lang": "sm",
-   "name": "萨摩亚语",
-   "text": "teine",
-   "roman": "teine",
-   "source": "wiktionary-kaikki-cc-by-sa",
-   "type": "新增"
-  },
-  {
-   "date": "2026-12-29",
-   "lang": "sm",
-   "name": "萨摩亚语",
-   "text": "so'a",
-   "roman": "so'a",
-   "source": "wiktionary-kaikki-cc-by-sa",
-   "type": "新增"
-  },
-  {
-   "date": "2026-12-29",
-   "lang": "sm",
-   "name": "萨摩亚语",
-   "text": "fala",
-   "roman": "fala",
-   "source": "wiktionary-kaikki-cc-by-sa",
-   "type": "新增"
-  },
-  {
-   "date": "2026-12-29",
-   "lang": "sm",
-   "name": "萨摩亚语",
-   "text": "toa",
-   "roman": "toa",
-   "source": "wiktionary-kaikki-cc-by-sa",
-   "type": "新增"
-  },
-  {
-   "date": "2026-12-29",
-   "lang": "sm",
-   "name": "萨摩亚语",
-   "text": "Suva",
-   "roman": "suva",
-   "source": "wiktionary-kaikki-cc-by-sa",
-   "type": "新增"
-  },
-  {
-   "date": "2026-12-29",
-   "lang": "sm",
-   "name": "萨摩亚语",
-   "text": "moe",
-   "roman": "moe",
-   "source": "wiktionary-kaikki-cc-by-sa",
-   "type": "新增"
-  },
-  {
-   "date": "2026-12-29",
-   "lang": "sm",
-   "name": "萨摩亚语",
-   "text": "sega",
-   "roman": "sega",
-   "source": "wiktionary-kaikki-cc-by-sa",
-   "type": "新增"
-  },
-  {
-   "date": "2026-12-29",
-   "lang": "sm",
-   "name": "萨摩亚语",
-   "text": "fai",
-   "roman": "fai",
-   "source": "wiktionary-kaikki-cc-by-sa",
-   "type": "新增"
-  },
-  {
-   "date": "2026-12-29",
-   "lang": "sm",
-   "name": "萨摩亚语",
-   "text": "malu",
-   "roman": "malu",
-   "source": "wiktionary-kaikki-cc-by-sa",
-   "type": "新增"
-  },
-  {
-   "date": "2026-12-29",
-   "lang": "sm",
-   "name": "萨摩亚语",
-   "text": "niu",
-   "roman": "niu",
-   "source": "wiktionary-kaikki-cc-by-sa",
-   "type": "新增"
-  },
-  {
-   "date": "2026-12-29",
-   "lang": "sm",
-   "name": "萨摩亚语",
-   "text": "namu",
-   "roman": "namu",
-   "source": "wiktionary-kaikki-cc-by-sa",
-   "type": "新增"
-  },
-  {
-   "date": "2026-12-29",
-   "lang": "sm",
-   "name": "萨摩亚语",
-   "text": "alu",
-   "roman": "alu",
-   "source": "wiktionary-kaikki-cc-by-sa",
-   "type": "新增"
-  },
-  {
-   "date": "2026-12-29",
-   "lang": "sm",
-   "name": "萨摩亚语",
-   "text": "tanu",
-   "roman": "tanu",
    "source": "wiktionary-kaikki-cc-by-sa",
    "type": "新增"
   }

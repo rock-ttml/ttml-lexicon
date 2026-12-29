@@ -1,7 +1,7 @@
 {
  "lang": "tk",
  "name": "土库曼语",
- "count": 26,
+ "count": 73,
  "source": "词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）",
  "entries": [
   {
@@ -158,6 +158,288 @@
    "text": "ç",
    "roman": [
     "c"
+   ]
+  },
+  {
+   "text": "c",
+   "roman": [
+    "c"
+   ]
+  },
+  {
+   "text": "f",
+   "roman": [
+    "f"
+   ]
+  },
+  {
+   "text": "v",
+   "roman": [
+    "v"
+   ]
+  },
+  {
+   "text": "ñ",
+   "roman": [
+    "n"
+   ]
+  },
+  {
+   "text": "ÿ",
+   "roman": [
+    "y"
+   ]
+  },
+  {
+   "text": "а",
+   "roman": [
+    "a"
+   ]
+  },
+  {
+   "text": "б",
+   "roman": [
+    "b"
+   ]
+  },
+  {
+   "text": "г",
+   "roman": [
+    "g"
+   ]
+  },
+  {
+   "text": "д",
+   "roman": [
+    "d"
+   ]
+  },
+  {
+   "text": "е",
+   "roman": [
+    "e"
+   ]
+  },
+  {
+   "text": "з",
+   "roman": [
+    "z"
+   ]
+  },
+  {
+   "text": "и",
+   "roman": [
+    "i"
+   ]
+  },
+  {
+   "text": "к",
+   "roman": [
+    "k"
+   ]
+  },
+  {
+   "text": "л",
+   "roman": [
+    "l"
+   ]
+  },
+  {
+   "text": "м",
+   "roman": [
+    "m"
+   ]
+  },
+  {
+   "text": "н",
+   "roman": [
+    "n"
+   ]
+  },
+  {
+   "text": "о",
+   "roman": [
+    "o"
+   ]
+  },
+  {
+   "text": "п",
+   "roman": [
+    "p"
+   ]
+  },
+  {
+   "text": "р",
+   "roman": [
+    "r"
+   ]
+  },
+  {
+   "text": "с",
+   "roman": [
+    "s"
+   ]
+  },
+  {
+   "text": "т",
+   "roman": [
+    "t"
+   ]
+  },
+  {
+   "text": "у",
+   "roman": [
+    "u"
+   ]
+  },
+  {
+   "text": "х",
+   "roman": [
+    "kh"
+   ]
+  },
+  {
+   "text": "ч",
+   "roman": [
+    "ch"
+   ]
+  },
+  {
+   "text": "ш",
+   "roman": [
+    "sh"
+   ]
+  },
+  {
+   "text": "ы",
+   "roman": [
+    "y"
+   ]
+  },
+  {
+   "text": "ь",
+   "roman": [
+    "'"
+   ]
+  },
+  {
+   "text": "ю",
+   "roman": [
+    "yu"
+   ]
+  },
+  {
+   "text": "ң",
+   "roman": [
+    "ng"
+   ]
+  },
+  {
+   "text": "ү",
+   "roman": [
+    "u"
+   ]
+  },
+  {
+   "text": "ا",
+   "roman": [
+    "a"
+   ]
+  },
+  {
+   "text": "ب",
+   "roman": [
+    "b"
+   ]
+  },
+  {
+   "text": "ت",
+   "roman": [
+    "t"
+   ]
+  },
+  {
+   "text": "ح",
+   "roman": [
+    "h"
+   ]
+  },
+  {
+   "text": "خ",
+   "roman": [
+    "kh"
+   ]
+  },
+  {
+   "text": "ر",
+   "roman": [
+    "r"
+   ]
+  },
+  {
+   "text": "ز",
+   "roman": [
+    "z"
+   ]
+  },
+  {
+   "text": "ش",
+   "roman": [
+    "sh"
+   ]
+  },
+  {
+   "text": "ط",
+   "roman": [
+    "t"
+   ]
+  },
+  {
+   "text": "ق",
+   "roman": [
+    "q"
+   ]
+  },
+  {
+   "text": "ل",
+   "roman": [
+    "l"
+   ]
+  },
+  {
+   "text": "م",
+   "roman": [
+    "m"
+   ]
+  },
+  {
+   "text": "ن",
+   "roman": [
+    "n"
+   ]
+  },
+  {
+   "text": "و",
+   "roman": [
+    "w"
+   ]
+  },
+  {
+   "text": "ک",
+   "roman": [
+    "k"
+   ]
+  },
+  {
+   "text": "گ",
+   "roman": [
+    "g"
+   ]
+  },
+  {
+   "text": "ی",
+   "roman": [
+    "y"
    ]
   }
  ]

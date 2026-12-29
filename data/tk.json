@@ -1,7 +1,7 @@
 {
  "lang": "tk",
  "name": "土库曼语",
- "count": 150,
+ "count": 1481,
  "entries": [
   {
    "text": "ynanç",
@@ -751,6 +751,6661 @@
   {
    "text": "Bagdat",
    "roman": "bagdat",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "A",
+   "roman": "a",
+   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）"
+  },
+  {
+   "text": "B",
+   "roman": "b",
+   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）"
+  },
+  {
+   "text": "E",
+   "roman": "e",
+   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）"
+  },
+  {
+   "text": "G",
+   "roman": "g",
+   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）"
+  },
+  {
+   "text": "H",
+   "roman": "h",
+   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）"
+  },
+  {
+   "text": "M",
+   "roman": "m",
+   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）"
+  },
+  {
+   "text": "O",
+   "roman": "o",
+   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）"
+  },
+  {
+   "text": "R",
+   "roman": "r",
+   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）"
+  },
+  {
+   "text": "S",
+   "roman": "s",
+   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）"
+  },
+  {
+   "text": "T",
+   "roman": "t",
+   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）"
+  },
+  {
+   "text": "Y",
+   "roman": "y",
+   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）"
+  },
+  {
+   "text": "d",
+   "roman": "d",
+   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）"
+  },
+  {
+   "text": "i",
+   "roman": "i",
+   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）"
+  },
+  {
+   "text": "j",
+   "roman": "j",
+   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）"
+  },
+  {
+   "text": "k",
+   "roman": "k",
+   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）"
+  },
+  {
+   "text": "l",
+   "roman": "l",
+   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）"
+  },
+  {
+   "text": "n",
+   "roman": "n",
+   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）"
+  },
+  {
+   "text": "p",
+   "roman": "p",
+   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）"
+  },
+  {
+   "text": "u",
+   "roman": "u",
+   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）"
+  },
+  {
+   "text": "w",
+   "roman": "w",
+   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）"
+  },
+  {
+   "text": "z",
+   "roman": "z",
+   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）"
+  },
+  {
+   "text": "Ö",
+   "roman": "o",
+   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）"
+  },
+  {
+   "text": "Ü",
+   "roman": "u",
+   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）"
+  },
+  {
+   "text": "Ý",
+   "roman": "y",
+   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）"
+  },
+  {
+   "text": "ä",
+   "roman": "a",
+   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）"
+  },
+  {
+   "text": "ç",
+   "roman": "c",
+   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）"
+  },
+  {
+   "text": "on",
+   "roman": "on",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "abuna",
+   "roman": "abuna",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "het",
+   "roman": "het",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "te",
+   "roman": "te",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "bit",
+   "roman": "bit",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "bank",
+   "roman": "bank",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "radio",
+   "roman": "radio",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "it",
+   "roman": "it",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "at",
+   "roman": "at",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ant",
+   "roman": "ant",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "men",
+   "roman": "men",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "al",
+   "roman": "al",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ag",
+   "roman": "ag",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "bal",
+   "roman": "bal",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "bap",
+   "roman": "bap",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "beg",
+   "roman": "beg",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "bel",
+   "roman": "bel",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "we",
+   "roman": "we",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "klawiatura",
+   "roman": "klawiatura",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "lampa",
+   "roman": "lampa",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "pata",
+   "roman": "pata",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "mama",
+   "roman": "mama",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "bag",
+   "roman": "bag",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "put",
+   "roman": "put",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "bir",
+   "roman": "bir",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "metal",
+   "roman": "metal",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "many",
+   "roman": "many",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "han",
+   "roman": "han",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "size",
+   "roman": "size",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ham",
+   "roman": "ham",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "un",
+   "roman": "un",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "dag",
+   "roman": "dag",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "fe",
+   "roman": "fe",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ol",
+   "roman": "ol",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ge",
+   "roman": "ge",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "pe",
+   "roman": "pe",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "baba",
+   "roman": "baba",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "harp",
+   "roman": "harp",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "bar",
+   "roman": "bar",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "kim",
+   "roman": "kim",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "propaganda",
+   "roman": "propaganda",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ini",
+   "roman": "ini",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "je",
+   "roman": "je",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "gar",
+   "roman": "gar",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "alma",
+   "roman": "alma",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ada",
+   "roman": "ada",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "rysk",
+   "roman": "rysk",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "gum",
+   "roman": "gum",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "hat",
+   "roman": "hat",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "milli",
+   "roman": "milli",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "mart",
+   "roman": "mart",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "kit",
+   "roman": "kit",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "anna",
+   "roman": "anna",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "telefon",
+   "roman": "telefon",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "millet",
+   "roman": "millet",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "aeroplan",
+   "roman": "aeroplan",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "aeroport",
+   "roman": "aeroport",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "araba",
+   "roman": "araba",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "surat",
+   "roman": "surat",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "dor",
+   "roman": "dor",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "harpy",
+   "roman": "harpy",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "jilt",
+   "roman": "jilt",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ret",
+   "roman": "ret",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "sen",
+   "roman": "sen",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "tat",
+   "roman": "tat",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "zag",
+   "roman": "zag",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "pil",
+   "roman": "pil",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "aw",
+   "roman": "aw",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "mis",
+   "roman": "mis",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "hal",
+   "roman": "hal",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "gul",
+   "roman": "gul",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "gula",
+   "roman": "gula",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ze",
+   "roman": "ze",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "wagon",
+   "roman": "wagon",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "zer",
+   "roman": "zer",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "bela",
+   "roman": "bela",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "adat",
+   "roman": "adat",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "gol",
+   "roman": "gol",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ses",
+   "roman": "ses",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "zar",
+   "roman": "zar",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "mata",
+   "roman": "mata",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ner",
+   "roman": "ner",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "республика",
+   "roman": "respublika",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "badam",
+   "roman": "badam",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "бутерброд",
+   "roman": "buterbrod",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "iki",
+   "roman": "iki",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "dört",
+   "roman": "dort",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "dokuz",
+   "roman": "dokuz",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "üç",
+   "roman": "uc",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "sekiz",
+   "roman": "sekiz",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ot",
+   "roman": "ot",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "köpek",
+   "roman": "kopek",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "arpa",
+   "roman": "arpa",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "buz",
+   "roman": "buz",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "har",
+   "roman": "har",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "gan",
+   "roman": "gan",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "hoja",
+   "roman": "hoja",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "kyssa",
+   "roman": "kyssa",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "dost",
+   "roman": "dost",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "gulp",
+   "roman": "gulp",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ruh",
+   "roman": "ruh",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "taksi",
+   "roman": "taksi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "isim",
+   "roman": "isim",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "balda",
+   "roman": "balda",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "seda",
+   "roman": "seda",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "eje",
+   "roman": "eje",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "göz",
+   "roman": "goz",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ata",
+   "roman": "ata",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "esas",
+   "roman": "esas",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "olja",
+   "roman": "olja",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "kömür",
+   "roman": "komur",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "gep",
+   "roman": "gep",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "heder",
+   "roman": "heder",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "hor",
+   "roman": "hor",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "zerre",
+   "roman": "zerre",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "hoz",
+   "roman": "hoz",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "peri",
+   "roman": "peri",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "biz",
+   "roman": "biz",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "halat",
+   "roman": "halat",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "adrenalin",
+   "roman": "adrenalin",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "gök",
+   "roman": "gok",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "köp",
+   "roman": "kop",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "sözlük",
+   "roman": "sozluk",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "halk",
+   "roman": "halk",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ak",
+   "roman": "ak",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "atmak",
+   "roman": "atmak",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "harap",
+   "roman": "harap",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "компьютер",
+   "roman": "kompyuter",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "seni",
+   "roman": "seni",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "bilen",
+   "roman": "bilen",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "bakmak",
+   "roman": "bakmak",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "bilmek",
+   "roman": "bilmek",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "hak",
+   "roman": "hak",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "elli",
+   "roman": "elli",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "hamu",
+   "roman": "hamu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "manat",
+   "roman": "manat",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "oba",
+   "roman": "oba",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "asal",
+   "roman": "asal",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "zat",
+   "roman": "zat",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "öküz",
+   "roman": "okuz",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "aty",
+   "roman": "aty",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "aga",
+   "roman": "aga",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ajal",
+   "roman": "ajal",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "beden",
+   "roman": "beden",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "dil",
+   "roman": "dil",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "duman",
+   "roman": "duman",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "demir",
+   "roman": "demir",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "gelmek",
+   "roman": "gelmek",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "gitmek",
+   "roman": "gitmek",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "rus",
+   "roman": "rus",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "aram",
+   "roman": "aram",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "kaka",
+   "roman": "kaka",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "tamy",
+   "roman": "tamy",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ölüm",
+   "roman": "olum",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ateizm",
+   "roman": "ateizm",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "zaman",
+   "roman": "zaman",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "miras",
+   "roman": "miras",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "talaban",
+   "roman": "talaban",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "köl",
+   "roman": "kol",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "nokat",
+   "roman": "nokat",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "almak",
+   "roman": "almak",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "açmak",
+   "roman": "acmak",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "gün",
+   "roman": "gun",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "temperatura",
+   "roman": "temperatura",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "gara",
+   "roman": "gara",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "kitap",
+   "roman": "kitap",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "banan",
+   "roman": "banan",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "öç",
+   "roman": "oc",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "nol",
+   "roman": "nol",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "бир",
+   "roman": "bir",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "bereket",
+   "roman": "bereket",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "agentlik",
+   "roman": "agentlik",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "tanap",
+   "roman": "tanap",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "otuz",
+   "roman": "otuz",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "birlik",
+   "roman": "birlik",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ikki",
+   "roman": "ikki",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "hek",
+   "roman": "hek",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "pissa",
+   "roman": "pissa",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "tilki",
+   "roman": "tilki",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "tikin",
+   "roman": "tikin",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "siz",
+   "roman": "siz",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "gimn",
+   "roman": "gimn",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "çempion",
+   "roman": "cempion",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "aprel",
+   "roman": "aprel",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "bermek",
+   "roman": "bermek",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "klinika",
+   "roman": "klinika",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "konsul",
+   "roman": "konsul",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "boran",
+   "roman": "boran",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "sende",
+   "roman": "sende",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "arslan",
+   "roman": "arslan",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "limon",
+   "roman": "limon",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "tirsek",
+   "roman": "tirsek",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "mebel",
+   "roman": "mebel",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "etmek",
+   "roman": "etmek",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "körük",
+   "roman": "koruk",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "telefona",
+   "roman": "telefona",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ریحان",
+   "roman": "reyhan",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ene",
+   "roman": "ene",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "fizika",
+   "roman": "fizika",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "öz",
+   "roman": "oz",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "манат",
+   "roman": "manat",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "rahat",
+   "roman": "rahat",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "trubka",
+   "roman": "trubka",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "burun",
+   "roman": "burun",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "hukuk",
+   "roman": "hukuk",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "karar",
+   "roman": "karar",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ördek",
+   "roman": "ordek",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "köpük",
+   "roman": "kopuk",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "piwo",
+   "roman": "piwo",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "gül",
+   "roman": "gul",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "çöl",
+   "roman": "col",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "dekabr",
+   "roman": "dekabr",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "prezident",
+   "roman": "prezident",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "telegramma",
+   "roman": "telegramma",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "maksat",
+   "roman": "maksat",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "polat",
+   "roman": "polat",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "pomidor",
+   "roman": "pomidor",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "bulut",
+   "roman": "bulut",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "görmek",
+   "roman": "gormek",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "jeza",
+   "roman": "jeza",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "öldürmek",
+   "roman": "oldurmek",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "medrese",
+   "roman": "medrese",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "tohum",
+   "roman": "tohum",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ilginç",
+   "roman": "ilginc",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "toprak",
+   "roman": "toprak",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "tabak",
+   "roman": "tabak",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "içmek",
+   "roman": "icmek",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "wulkan",
+   "roman": "wulkan",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "habar",
+   "roman": "habar",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "potrat",
+   "roman": "potrat",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "sypat",
+   "roman": "sypat",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "kebap",
+   "roman": "kebap",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "erkek",
+   "roman": "erkek",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "palta",
+   "roman": "palta",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "çot",
+   "roman": "cot",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "tiken",
+   "roman": "tiken",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "arassa",
+   "roman": "arassa",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "kantata",
+   "roman": "kantata",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "kükürt",
+   "roman": "kukurt",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "bogaz",
+   "roman": "bogaz",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "hiç",
+   "roman": "hic",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "paradoks",
+   "roman": "paradoks",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "fabrik",
+   "roman": "fabrik",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "نر",
+   "roman": "ner",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "dogan",
+   "roman": "dogan",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "getirmek",
+   "roman": "getirmek",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "çekmek",
+   "roman": "cekmek",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "sigara",
+   "roman": "sigara",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "gerb",
+   "roman": "gerb",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ammara",
+   "roman": "ammara",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "teatr",
+   "roman": "teatr",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "emma",
+   "roman": "emma",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "inspektor",
+   "roman": "inspektor",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "keramat",
+   "roman": "keramat",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "dini",
+   "roman": "dini",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "gaba",
+   "roman": "gaba",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "murt",
+   "roman": "murt",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "toba",
+   "roman": "toba",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ders",
+   "roman": "ders",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "baldan",
+   "roman": "baldan",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "hebes",
+   "roman": "hebes",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "akmak",
+   "roman": "akmak",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "kazak",
+   "roman": "kazak",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "hasa",
+   "roman": "hasa",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "selin",
+   "roman": "selin",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "açar",
+   "roman": "acar",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "dalak",
+   "roman": "dalak",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "dili",
+   "roman": "dili",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "jigi",
+   "roman": "jigi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "köpekler",
+   "roman": "kopekler",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "bagt",
+   "roman": "bagt",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "prosent",
+   "roman": "prosent",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "söz",
+   "roman": "soz",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "respublika",
+   "roman": "respublika",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "bedene",
+   "roman": "bedene",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "bilim",
+   "roman": "bilim",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "juda",
+   "roman": "juda",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "fewral",
+   "roman": "fewral",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "tapmak",
+   "roman": "tapmak",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "kitaplar",
+   "roman": "kitaplar",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "wiza",
+   "roman": "wiza",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "köpekleri",
+   "roman": "kopekleri",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "köpeklere",
+   "roman": "kopeklere",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "köpeklerde",
+   "roman": "kopeklerde",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "köpeklerden",
+   "roman": "kopeklerden",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "kitaba",
+   "roman": "kitaba",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "kitaplara",
+   "roman": "kitaplara",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "kitaplarda",
+   "roman": "kitaplarda",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "kitaplardan",
+   "roman": "kitaplardan",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "atlar",
+   "roman": "atlar",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "atlara",
+   "roman": "atlara",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "atlarda",
+   "roman": "atlarda",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "atlardan",
+   "roman": "atlardan",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "günorta",
+   "roman": "gunorta",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "zefir",
+   "roman": "zefir",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "gelin",
+   "roman": "gelin",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "bilimi",
+   "roman": "bilimi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "bilimler",
+   "roman": "bilimler",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "mesele",
+   "roman": "mesele",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ördekler",
+   "roman": "ordekler",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ördeklerden",
+   "roman": "ordeklerden",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ördekleri",
+   "roman": "ordekleri",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ördeklere",
+   "roman": "ordeklere",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ördeklerde",
+   "roman": "ordeklerde",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "zibil",
+   "roman": "zibil",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "saz",
+   "roman": "saz",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "makala",
+   "roman": "makala",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "asyl",
+   "roman": "asyl",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "astrofizika",
+   "roman": "astrofizika",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ýyldyz",
+   "roman": "yyldyz",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "dalaklar",
+   "roman": "dalaklar",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "furgon",
+   "roman": "furgon",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "küme",
+   "roman": "kume",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "gatyk",
+   "roman": "gatyk",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "almalar",
+   "roman": "almalar",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "almada",
+   "roman": "almada",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "almadan",
+   "roman": "almadan",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "almalara",
+   "roman": "almalara",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "almalardan",
+   "roman": "almalardan",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "almalarda",
+   "roman": "almalarda",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "bedre",
+   "roman": "bedre",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "zulum",
+   "roman": "zulum",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "гарпыз",
+   "roman": "garpyz",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "пил",
+   "roman": "pil",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "petir",
+   "roman": "petir",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "resmi",
+   "roman": "resmi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "haýwan",
+   "roman": "haywan",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "gylyç",
+   "roman": "gylyc",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "hyýar",
+   "roman": "hyyar",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ýassyk",
+   "roman": "yassyk",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "derýa",
+   "roman": "derya",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ýumurtga",
+   "roman": "yumurtga",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "çemçe",
+   "roman": "cemce",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "üçburçluk",
+   "roman": "ucburcluk",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "hepde",
+   "roman": "hepde",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "hasap",
+   "roman": "hasap",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "saglyk",
+   "roman": "saglyk",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "sarymsak",
+   "roman": "sarymsak",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "sahypa",
+   "roman": "sahypa",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ýürek",
+   "roman": "yurek",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "kitaphana",
+   "roman": "kitaphana",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ýylan",
+   "roman": "yylan",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "zäher",
+   "roman": "zaher",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "dyrnak",
+   "roman": "dyrnak",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "döwlet",
+   "roman": "dowlet",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "dünýä",
+   "roman": "dunya",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "gulak",
+   "roman": "gulak",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "guty",
+   "roman": "guty",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "güýz",
+   "roman": "guyz",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "goýun",
+   "roman": "goyun",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "gorky",
+   "roman": "gorky",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "guýruk",
+   "roman": "guyruk",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "guzy",
+   "roman": "guzy",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "gapy",
+   "roman": "gapy",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "gije",
+   "roman": "gije",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "bagyr",
+   "roman": "bagyr",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "baýdak",
+   "roman": "baydak",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "baýlyk",
+   "roman": "baylyk",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "balyk",
+   "roman": "balyk",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "azatlyk",
+   "roman": "azatlyk",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "aýdym",
+   "roman": "aydym",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "awtobus",
+   "roman": "awtobus",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "agyz",
+   "roman": "agyz",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "arzuw",
+   "roman": "arzuw",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "aýy",
+   "roman": "ayy",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "akyl",
+   "roman": "akyl",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ýyl",
+   "roman": "yyl",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "bäri",
+   "roman": "bari",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "bolmak",
+   "roman": "bolmak",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "aý",
+   "roman": "ay",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "otly",
+   "roman": "otly",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "narynç",
+   "roman": "narync",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "vc",
+   "roman": "vc",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "zähmet",
+   "roman": "zahmet",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "türme",
+   "roman": "turme",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "hemme",
+   "roman": "hemme",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "asuda",
+   "roman": "asuda",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "merkez",
+   "roman": "merkez",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ballar",
+   "roman": "ballar",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "kimin",
+   "roman": "kimin",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "elti",
+   "roman": "elti",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "tagt",
+   "roman": "tagt",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "nebis",
+   "roman": "nebis",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "hatar",
+   "roman": "hatar",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "zol",
+   "roman": "zol",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "agawa",
+   "roman": "agawa",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "hajat",
+   "roman": "hajat",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "wada",
+   "roman": "wada",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "rul",
+   "roman": "rul",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ammar",
+   "roman": "ammar",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "erbet",
+   "roman": "erbet",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "demokratik",
+   "roman": "demokratik",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "gözlemek",
+   "roman": "gozlemek",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "hil",
+   "roman": "hil",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "razy",
+   "roman": "razy",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ýagdaý",
+   "roman": "yagday",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "çe",
+   "roman": "ce",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "görünmek",
+   "roman": "gorunmek",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "getirilmek",
+   "roman": "getirilmek",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "arslanlar",
+   "roman": "arslanlar",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "wagt",
+   "roman": "wagt",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "magun",
+   "roman": "magun",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ussat",
+   "roman": "ussat",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "kasam",
+   "roman": "kasam",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "bölünmek",
+   "roman": "bolunmek",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "sakgally",
+   "roman": "sakgally",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "guly",
+   "roman": "guly",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "gurt",
+   "roman": "gurt",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "seza",
+   "roman": "seza",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ary",
+   "roman": "ary",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "peýnir",
+   "roman": "peynir",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "damja",
+   "roman": "damja",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "tüsse",
+   "roman": "tusse",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "barmak",
+   "roman": "barmak",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "makul",
+   "roman": "makul",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "mif",
+   "roman": "mif",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "tomus",
+   "roman": "tomus",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "bulutlar",
+   "roman": "bulutlar",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ölümler",
+   "roman": "olumler",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "zok",
+   "roman": "zok",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "zyna",
+   "roman": "zyna",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "weli",
+   "roman": "weli",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "lezzet",
+   "roman": "lezzet",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ýa",
+   "roman": "ya",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "sapar",
+   "roman": "sapar",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "pelte",
+   "roman": "pelte",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "islemek",
+   "roman": "islemek",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "itler",
+   "roman": "itler",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "disket",
+   "roman": "disket",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ýüzük",
+   "roman": "yuzuk",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "gende",
+   "roman": "gende",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "arap",
+   "roman": "arap",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "uçar",
+   "roman": "ucar",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "hormat",
+   "roman": "hormat",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "pany",
+   "roman": "pany",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "otlar",
+   "roman": "otlar",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "merkezi",
+   "roman": "merkezi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ölüme",
+   "roman": "olume",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ölümde",
+   "roman": "olumde",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ölümden",
+   "roman": "olumden",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "garynja",
+   "roman": "garynja",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ekin",
+   "roman": "ekin",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "akula",
+   "roman": "akula",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "arfa",
+   "roman": "arfa",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "welin",
+   "roman": "welin",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "korol",
+   "roman": "korol",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "kelle",
+   "roman": "kelle",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "töre",
+   "roman": "tore",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "azat",
+   "roman": "azat",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "mifologiýa",
+   "roman": "mifologiya",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "aglamak",
+   "roman": "aglamak",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "agyr",
+   "roman": "agyr",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "salawmaleýkim",
+   "roman": "salawmaleykim",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "mejlis",
+   "roman": "mejlis",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ruçka",
+   "roman": "rucka",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ajy",
+   "roman": "ajy",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "böwürslen",
+   "roman": "bowurslen",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "polisiýa",
+   "roman": "polisiya",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ýara",
+   "roman": "yara",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "gyz",
+   "roman": "gyz",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "aýakgap",
+   "roman": "ayakgap",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "otag",
+   "roman": "otag",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "günä",
+   "roman": "guna",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "galam",
+   "roman": "galam",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "bilimleri",
+   "roman": "bilimleri",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "amal",
+   "roman": "amal",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "redif",
+   "roman": "redif",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "terjimeçi",
+   "roman": "terjimeci",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "muzeýi",
+   "roman": "muzeyi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "galp",
+   "roman": "galp",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ÿüz",
+   "roman": "yuz",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ÿüzüñ",
+   "roman": "yuzun",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "küre",
+   "roman": "kure",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "kitir",
+   "roman": "kitir",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "akulalar",
+   "roman": "akulalar",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ýanwar",
+   "roman": "yanwar",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "datly",
+   "roman": "datly",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "aly",
+   "roman": "aly",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ispança",
+   "roman": "ispanca",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "wertolýot",
+   "roman": "wertolyot",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "pikir",
+   "roman": "pikir",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "iýun",
+   "roman": "iyun",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "sentýabr",
+   "roman": "sentyabr",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "iýul",
+   "roman": "iyul",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "maý",
+   "roman": "may",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "awgust",
+   "roman": "awgust",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "oktýabr",
+   "roman": "oktyabr",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "noýabr",
+   "roman": "noyabr",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "matal",
+   "roman": "matal",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "beash",
+   "roman": "beash",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "jhonglyor",
+   "roman": "jhonglyor",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "yvz",
+   "roman": "yvz",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ýyly",
+   "roman": "yyly",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ýylylyk",
+   "roman": "yylylyk",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ýylylygy",
+   "roman": "yylylygy",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "kän",
+   "roman": "kan",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "gamburger",
+   "roman": "gamburger",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "talak",
+   "roman": "talak",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ikinji",
+   "roman": "ikinji",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "adalat",
+   "roman": "adalat",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "köpegi",
+   "roman": "kopegi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "betha",
+   "roman": "betha",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "çörekler",
+   "roman": "corekler",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "sadaka",
+   "roman": "sadaka",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "pyýada",
+   "roman": "pyyada",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ýok",
+   "roman": "yok",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "azap",
+   "roman": "azap",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "parik",
+   "roman": "parik",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "jora",
+   "roman": "jora",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "bürgüt",
+   "roman": "burgut",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ulag",
+   "roman": "ulag",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "sagat",
+   "roman": "sagat",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "bärde",
+   "roman": "barde",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "içaly",
+   "roman": "icaly",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "çeýe",
+   "roman": "ceye",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "üpjünçilik",
+   "roman": "upjuncilik",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "mahsus",
+   "roman": "mahsus",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "zyýanly",
+   "roman": "zyyanly",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "zyýansyz",
+   "roman": "zyyansyz",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "sakgalsyz",
+   "roman": "sakgalsyz",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "zelelsiz",
+   "roman": "zelelsiz",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "zelelli",
+   "roman": "zelelli",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "zelel",
+   "roman": "zelel",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "zyýan",
+   "roman": "zyyan",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "birinji",
+   "roman": "birinji",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "jyn",
+   "roman": "jyn",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "tagan",
+   "roman": "tagan",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "itleri",
+   "roman": "itleri",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "itlere",
+   "roman": "itlere",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "itlerde",
+   "roman": "itlerde",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "itlerden",
+   "roman": "itlerden",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "zekat",
+   "roman": "zekat",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "welosiped",
+   "roman": "welosiped",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "darak",
+   "roman": "darak",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "talap",
+   "roman": "talap",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "alamat",
+   "roman": "alamat",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "çal",
+   "roman": "cal",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "watana",
+   "roman": "watana",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ahlak",
+   "roman": "ahlak",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "telefony",
+   "roman": "telefony",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "iner",
+   "roman": "iner",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ýy",
+   "roman": "yy",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "dükan",
+   "roman": "dukan",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "dilçi",
+   "roman": "dilci",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "madda",
+   "roman": "madda",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "uniwersitet",
+   "roman": "uniwersitet",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "wideo",
+   "roman": "wideo",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "قاون",
+   "roman": "gawun",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "hesel",
+   "roman": "hesel",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "hassa",
+   "roman": "hassa",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "asman",
+   "roman": "asman",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "inçe",
+   "roman": "ince",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "sagana",
+   "roman": "sagana",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ýaz",
+   "roman": "yaz",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "sarp",
+   "roman": "sarp",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "polkovnik",
+   "roman": "polkovnik",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "parz",
+   "roman": "parz",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "goja",
+   "roman": "goja",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "jady",
+   "roman": "jady",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "keselhana",
+   "roman": "keselhana",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "doly",
+   "roman": "doly",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "tarap",
+   "roman": "tarap",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "familiýa",
+   "roman": "familiya",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "wepa",
+   "roman": "wepa",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "pitne",
+   "roman": "pitne",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "baly",
+   "roman": "baly",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "dünýäler",
+   "roman": "dunyaler",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "dünýäni",
+   "roman": "dunyani",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "арча",
+   "roman": "arca",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "imes",
+   "roman": "imes",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "delil",
+   "roman": "delil",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "türkmen",
+   "roman": "turkmen",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "zemin",
+   "roman": "zemin",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "dolama",
+   "roman": "dolama",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ýe",
+   "roman": "ye",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "harplar",
+   "roman": "harplar",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "haty",
+   "roman": "haty",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "bütin",
+   "roman": "butin",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "یاشیل",
+   "roman": "yasyl",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "reýhan",
+   "roman": "reyhan",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "tigir",
+   "roman": "tigir",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "degil",
+   "roman": "degil",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "sapak",
+   "roman": "sapak",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "nesil",
+   "roman": "nesil",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "jisim",
+   "roman": "jisim",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "äbermek",
+   "roman": "abermek",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ýer",
+   "roman": "yer",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "öýler",
+   "roman": "oyler",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "tertip",
+   "roman": "tertip",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "abzal",
+   "roman": "abzal",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ormon",
+   "roman": "ormon",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "halkymyz",
+   "roman": "halkymyz",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "halklarmyz",
+   "roman": "halklarmyz",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "халклармызың",
+   "roman": "halklarmyzyn",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "خلقلارمؽزؽنگ",
+   "roman": "halklarmyzyn",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "propagandasy",
+   "roman": "propagandasy",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "пропагандасы",
+   "roman": "propagandasy",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "suwy",
+   "roman": "suwy",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "suwlar",
+   "roman": "suwlar",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "halkara",
+   "roman": "halkara",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "atuw",
+   "roman": "atuw",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "гүндогар",
+   "roman": "gundogar",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ynkylap",
+   "roman": "ynkylap",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "üflemek",
+   "roman": "uflemek",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "етмыш",
+   "roman": "yetmis",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "daramak",
+   "roman": "daramak",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "jandar",
+   "roman": "jandar",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ýerde",
+   "roman": "yerde",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "radiodan",
+   "roman": "radiodan",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "bildir",
+   "roman": "bildir",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "duýgy",
+   "roman": "duygy",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "jyk",
+   "roman": "jyk",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "طوی",
+   "roman": "toy",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "dellek",
+   "roman": "dellek",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "hasrat",
+   "roman": "hasrat",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "amanat",
+   "roman": "amanat",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "merhum",
+   "roman": "merhum",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "radiolar",
+   "roman": "radiolar",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "töhmet",
+   "roman": "tohmet",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "sümürmek",
+   "roman": "sumurmek",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "konstitusiýa",
+   "roman": "konstitusiya",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "medeni",
+   "roman": "medeni",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "baldyz",
+   "roman": "baldyz",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "nahar",
+   "roman": "nahar",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ýama",
+   "roman": "yama",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "içýan",
+   "roman": "icyan",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "watançy",
+   "roman": "watancy",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "allergiýa",
+   "roman": "allergiya",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "alýuminiý",
+   "roman": "alyuminiy",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "badamjan",
+   "roman": "badamjan",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "dinozawr",
+   "roman": "dinozawr",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "elipbiý",
+   "roman": "elipbiy",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "gahryman",
+   "roman": "gahryman",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "kesel",
+   "roman": "kesel",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ýaly",
+   "roman": "yaly",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "torsuk",
+   "roman": "torsuk",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "garry",
+   "roman": "garry",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ülemek",
+   "roman": "ulemek",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "göwrelilik",
+   "roman": "gowrelilik",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "naçar",
+   "roman": "nacar",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "elek",
+   "roman": "elek",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ýanjamak",
+   "roman": "yanjamak",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "zamana",
+   "roman": "zamana",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "salyh",
+   "roman": "salyh",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "tagam",
+   "roman": "tagam",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "nahal",
+   "roman": "nahal",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "mekdep",
+   "roman": "mekdep",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "syýahat",
+   "roman": "syyahat",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "syýahatçy",
+   "roman": "syyahatcy",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "syýahatçylyk",
+   "roman": "syyahatcylyk",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "lukman",
+   "roman": "lukman",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "lukmançylyk",
+   "roman": "lukmancylyk",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "hyzmat",
+   "roman": "hyzmat",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "magtym",
+   "roman": "magtym",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "gurban",
+   "roman": "gurban",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "soltan",
+   "roman": "soltan",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "Gulyýew",
+   "roman": "gulyyew",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ýat",
+   "roman": "yat",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "sähra",
+   "roman": "sahra",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "çalgy",
+   "roman": "calgy",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "çadyr",
+   "roman": "cadyr",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "çag",
+   "roman": "cag",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "çagalyk",
+   "roman": "cagalyk",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "çagyl",
+   "roman": "cagyl",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "abadançylyk",
+   "roman": "abadancylyk",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "duýmak",
+   "roman": "duymak",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "eýranly",
+   "roman": "eyranly",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "mukaddes",
+   "roman": "mukaddes",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "mukaddeslik",
+   "roman": "mukaddeslik",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ýagmyr",
+   "roman": "yagmyr",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ýagyn",
+   "roman": "yagyn",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "gürrüldi",
+   "roman": "gurruldi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "bejermek",
+   "roman": "bejermek",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "süpürgi",
+   "roman": "supurgi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "taryhy",
+   "roman": "taryhy",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "edebi",
+   "roman": "edebi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "mähriban",
+   "roman": "mahriban",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "gadymy",
+   "roman": "gadymy",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "döwür",
+   "roman": "dowur",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "maslahat",
+   "roman": "maslahat",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "terjimehal",
+   "roman": "terjimehal",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "nerkes",
+   "roman": "nerkes",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "jadygöý",
+   "roman": "jadygoy",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "meselem",
+   "roman": "meselem",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ynanmak",
+   "roman": "ynanmak",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "tebigy",
+   "roman": "tebigy",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "mümkin",
+   "roman": "mumkin",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "gaýry",
+   "roman": "gayry",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "gaýr",
+   "roman": "gayr",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "menzil",
+   "roman": "menzil",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "kybla",
+   "roman": "kybla",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "firuza",
+   "roman": "firuza",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "nagma",
+   "roman": "nagma",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "halifat",
+   "roman": "halifat",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "uýgur",
+   "roman": "uygur",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "magnit",
+   "roman": "magnit",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "tarapyndan",
+   "roman": "tarapyndan",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "hakynda",
+   "roman": "hakynda",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "arasynda",
+   "roman": "arasynda",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "razylyk",
+   "roman": "razylyk",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "agza",
+   "roman": "agza",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "kibit",
+   "roman": "kibit",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ýyldyrym",
+   "roman": "yyldyrym",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "hökümdar",
+   "roman": "hokumdar",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "hökümdarlyk",
+   "roman": "hokumdarlyk",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "tarapdar",
+   "roman": "tarapdar",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "baýrak",
+   "roman": "bayrak",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "netijesinde",
+   "roman": "netijesinde",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "netije",
+   "roman": "netije",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "netijede",
+   "roman": "netijede",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "gurçuk",
+   "roman": "gurcuk",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "edep",
+   "roman": "edep",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "melike",
+   "roman": "melike",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "дуз",
+   "roman": "duz",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "syýasy",
+   "roman": "syyasy",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "kompýuter",
+   "roman": "kompyuter",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "çäýnek",
+   "roman": "caynek",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "motosikl",
+   "roman": "motosikl",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "söhbet",
+   "roman": "sohbet",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "kostýum",
+   "roman": "kostyum",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "hanlyk",
+   "roman": "hanlyk",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "mertebe",
+   "roman": "mertebe",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "mahluk",
+   "roman": "mahluk",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "tamamlamak",
+   "roman": "tamamlamak",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ähli",
+   "roman": "ahli",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ýol",
+   "roman": "yol",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "sakyrtga",
+   "roman": "sakyrtga",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "üçünji",
+   "roman": "ucunji",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "dördünji",
+   "roman": "dordunji",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ýalan",
+   "roman": "yalan",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "kürsi",
+   "roman": "kursi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "söwda",
+   "roman": "sowda",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ykdysad",
+   "roman": "ykdysad",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ykdysady",
+   "roman": "ykdysady",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ykdysat",
+   "roman": "ykdysat",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ykdysatçy",
+   "roman": "ykdysatcy",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "milletçi",
+   "roman": "milletci",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "milletçilik",
+   "roman": "milletcilik",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "kuwwatly",
+   "roman": "kuwwatly",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "kuwwat",
+   "roman": "kuwwat",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "kuwwatsyz",
+   "roman": "kuwwatsyz",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "tarelka",
+   "roman": "tarelka",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ýaýmak",
+   "roman": "yaymak",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "datmak",
+   "roman": "datmak",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "münmek",
+   "roman": "munmek",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "monjuk",
+   "roman": "monjuk",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "boýun",
+   "roman": "boyun",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "küýsemek",
+   "roman": "kuysemek",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "gürrüldemek",
+   "roman": "gurruldemek",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "gullar",
+   "roman": "gullar",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "welaýat",
+   "roman": "welayat",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "gaýyp",
+   "roman": "gayyp",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "gaýb",
+   "roman": "gayb",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "däl",
+   "roman": "dal",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ensiklopediýasy",
+   "roman": "ensiklopediyasy",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "telpek",
+   "roman": "telpek",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "tamamlanmak",
+   "roman": "tamamlanmak",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "guduz",
+   "roman": "guduz",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "hususan",
+   "roman": "hususan",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "mahrum",
+   "roman": "mahrum",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "noýba",
+   "roman": "noyba",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "dükançy",
+   "roman": "dukancy",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "dükandar",
+   "roman": "dukandar",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "informasiýa",
+   "roman": "informasiya",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "maglumat",
+   "roman": "maglumat",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "gämi",
+   "roman": "gami",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "abzas",
+   "roman": "abzas",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "jigit",
+   "roman": "jigit",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "batareýa",
+   "roman": "batareya",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "kelpeze",
+   "roman": "kelpeze",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "suwulgan",
+   "roman": "suwulgan",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "armyt",
+   "roman": "armyt",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "himiýa",
+   "roman": "himiya",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "uwertýura",
+   "roman": "uwertyura",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "himiki",
+   "roman": "himiki",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "möjek",
+   "roman": "mojek",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "günebakar",
+   "roman": "gunebakar",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "feýeriýa",
+   "roman": "feyeriya",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "mesge",
+   "roman": "mesge",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "kebelek",
+   "roman": "kebelek",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "keramatly",
+   "roman": "keramatly",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "awtonom",
+   "roman": "awtonom",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "hüjüm",
+   "roman": "hujum",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "emjek",
+   "roman": "emjek",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "aýa",
+   "roman": "aya",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "maýak",
+   "roman": "mayak",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "umuman",
+   "roman": "umuman",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "tikmek",
+   "roman": "tikmek",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "bitarap",
+   "roman": "bitarap",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "barelýef",
+   "roman": "barelyef",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "gazap",
+   "roman": "gazap",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "mergen",
+   "roman": "mergen",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "telbe",
+   "roman": "telbe",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "iteklemek",
+   "roman": "iteklemek",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "sözlügi",
+   "roman": "sozlugi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "hristian",
+   "roman": "hristian",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "hökümet",
+   "roman": "hokumet",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "dereje",
+   "roman": "dereje",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "häkimiýet",
+   "roman": "hakimiyet",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "mugallym",
+   "roman": "mugallym",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "kätip",
+   "roman": "katip",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "hakyky",
+   "roman": "hakyky",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "hakykat",
+   "roman": "hakykat",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "diýar",
+   "roman": "diyar",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "etrap",
+   "roman": "etrap",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "takmynan",
+   "roman": "takmynan",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "tejribe",
+   "roman": "tejribe",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "häkim",
+   "roman": "hakim",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "köke",
+   "roman": "koke",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "hereket",
+   "roman": "hereket",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "dowam",
+   "roman": "dowam",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "wepaly",
+   "roman": "wepaly",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "wepasyz",
+   "roman": "wepasyz",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "wepadar",
+   "roman": "wepadar",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "mejbur",
+   "roman": "mejbur",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "terbiýe",
+   "roman": "terbiye",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "zalym",
+   "roman": "zalym",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ynsan",
+   "roman": "ynsan",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "aýyp",
+   "roman": "ayyp",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "umumy",
+   "roman": "umumy",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "nyzam",
+   "roman": "nyzam",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "hadysa",
+   "roman": "hadysa",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "höküm",
+   "roman": "hokum",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "magdan",
+   "roman": "magdan",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "teklip",
+   "roman": "teklip",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "külpet",
+   "roman": "kulpet",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "heläk",
+   "roman": "helak",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "häsiýet",
+   "roman": "hasiyet",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "peýda",
+   "roman": "peyda",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "haýyr",
+   "roman": "hayyr",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "sadyk",
+   "roman": "sadyk",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ygtybarly",
+   "roman": "ygtybarly",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "taryp",
+   "roman": "taryp",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "hatyra",
+   "roman": "hatyra",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "nesihat",
+   "roman": "nesihat",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "wagyz",
+   "roman": "wagyz",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "howp",
+   "roman": "howp",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "wekil",
+   "roman": "wekil",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ylmy",
+   "roman": "ylmy",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "nobat",
+   "roman": "nobat",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "göwreli",
+   "roman": "gowreli",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "göwre",
+   "roman": "gowre",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "yhlas",
+   "roman": "yhlas",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "gülgün",
+   "roman": "gulgun",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "hädis",
+   "roman": "hadis",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "çyzgyç",
+   "roman": "cyzgyc",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "takdyr",
+   "roman": "takdyr",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "nesibe",
+   "roman": "nesibe",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "kysmat",
+   "roman": "kysmat",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "täleý",
+   "roman": "taley",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ynsanyýet",
+   "roman": "ynsanyyet",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "peläket",
+   "roman": "pelaket",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "wezipe",
+   "roman": "wezipe",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "kyýamat",
+   "roman": "kyyamat",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "tälim",
+   "roman": "talim",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "täjir",
+   "roman": "tajir",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "täsir",
+   "roman": "tasir",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "aýal",
+   "roman": "ayal",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "esasan",
+   "roman": "esasan",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "edara",
+   "roman": "edara",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "meýdan",
+   "roman": "meydan",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "bedenterbiýe",
+   "roman": "bedenterbiye",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "hilegär",
+   "roman": "hilegar",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ygtykat",
+   "roman": "ygtykat",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ygtyýar",
+   "roman": "ygtyyar",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ynsap",
+   "roman": "ynsap",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ykrar",
+   "roman": "ykrar",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ylham",
+   "roman": "ylham",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ymam",
+   "roman": "ymam",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "gudrat",
+   "roman": "gudrat",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "gudratly",
+   "roman": "gudratly",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "yklym",
+   "roman": "yklym",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "gadym",
+   "roman": "gadym",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "öwlüýä",
+   "roman": "owluya",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "eýýam",
+   "roman": "eyyam",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "kezzap",
+   "roman": "kezzap",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "bakgal",
+   "roman": "bakgal",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "sabyr",
+   "roman": "sabyr",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "hyýanat",
+   "roman": "hyyanat",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "göwher",
+   "roman": "gowher",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "hedaýat",
+   "roman": "hedayat",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ahyr",
+   "roman": "ahyr",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ajaýyp",
+   "roman": "ajayyp",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "adyl",
+   "roman": "adyl",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "aglaba",
+   "roman": "aglaba",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "tabyt",
+   "roman": "tabyt",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "hemaýat",
+   "roman": "hemayat",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "atyr",
+   "roman": "atyr",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "aýan",
+   "roman": "ayan",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "metbugat",
+   "roman": "metbugat",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "jeset",
+   "roman": "jeset",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "meýit",
+   "roman": "meyit",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "meýil",
+   "roman": "meyil",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "möhlet",
+   "roman": "mohlet",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "möhüm",
+   "roman": "mohum",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "möwsüm",
+   "roman": "mowsum",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "maliýe",
+   "roman": "maliye",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "magaryf",
+   "roman": "magaryf",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "yzzat",
+   "roman": "yzzat",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "seýis",
+   "roman": "seyis",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "sifr",
+   "roman": "sifr",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "pasyl",
+   "roman": "pasyl",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "pähim",
+   "roman": "pahim",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "niýet",
+   "roman": "niyet",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "kysym",
+   "roman": "kysym",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "laýyk",
+   "roman": "layyk",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "kämil",
+   "roman": "kamil",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "kesp",
+   "roman": "kesp",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "keýp",
+   "roman": "keyp",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "kapyýa",
+   "roman": "kapyya",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "jenaýat",
+   "roman": "jenayat",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "hyýal",
+   "roman": "hyyal",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "elbetde",
+   "roman": "elbetde",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "harby",
+   "roman": "harby",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "gybat",
+   "roman": "gybat",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "gubur",
+   "roman": "gubur",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ebedi",
+   "roman": "ebedi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ekabyr",
+   "roman": "ekabyr",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "emläk",
+   "roman": "emlak",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "dünýewi",
+   "roman": "dunyewi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ähmiýet",
+   "roman": "ahmiyet",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ybadat",
+   "roman": "ybadat",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ymarat",
+   "roman": "ymarat",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "kazyýet",
+   "roman": "kazyyet",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "depder",
+   "roman": "depder",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ýetim",
+   "roman": "yetim",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "galyp",
+   "roman": "galyp",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "wesýet",
+   "roman": "wesyet",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "zyýarat",
+   "roman": "zyyarat",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "Medinä",
+   "roman": "medina",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "gapyl",
+   "roman": "gapyl",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "mylaýym",
+   "roman": "mylayym",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "jahyl",
+   "roman": "jahyl",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "sýuita",
+   "roman": "syuita",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "söýmek",
+   "roman": "soymek",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ynaýat",
+   "roman": "ynayat",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "merhemet",
+   "roman": "merhemet",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "yhsan",
+   "roman": "yhsan",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "geda",
+   "roman": "geda",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "kireý",
+   "roman": "kirey",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ojak",
+   "roman": "ojak",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "derweze",
+   "roman": "derweze",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "jähennem",
+   "roman": "jahennem",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ejeke",
+   "roman": "ejeke",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "daýy",
+   "roman": "dayy",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "daýza",
+   "roman": "dayza",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "bajy",
+   "roman": "bajy",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "çykan",
+   "roman": "cykan",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ýegen",
+   "roman": "yegen",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "howlukmak",
+   "roman": "howlukmak",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "howlukma",
+   "roman": "howlukma",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "Gazak",
+   "roman": "gazak",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "kertop",
+   "roman": "kertop",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "کرتوب",
+   "roman": "kertop",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "däde",
+   "roman": "dade",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "näne",
+   "roman": "nane",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "gelneje",
+   "roman": "gelneje",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "köreken",
+   "roman": "koreken",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "güni",
+   "roman": "guni",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ýüwürji",
+   "roman": "yuwurji",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "kyýamatlyk",
+   "roman": "kyyamatlyk",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "gulda",
+   "roman": "gulda",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "tezek",
+   "roman": "tezek",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "mowzuk",
+   "roman": "mowzuk",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "hazyna",
+   "roman": "hazyna",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "kanagat",
+   "roman": "kanagat",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "mugjyza",
+   "roman": "mugjyza",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "nirä",
+   "roman": "nira",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "çaga",
+   "roman": "caga",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "örän",
+   "roman": "oran",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ökje",
+   "roman": "okje",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "döretmek",
+   "roman": "doretmek",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ýygnak",
+   "roman": "yygnak",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "agyrmak",
+   "roman": "agyrmak",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ýadamak",
+   "roman": "yadamak",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "okamak",
+   "roman": "okamak",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "goramak",
+   "roman": "goramak",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "urmak",
+   "roman": "urmak",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "owuç",
+   "roman": "owuc",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "çelpek",
+   "roman": "celpek",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "yz",
+   "roman": "yz",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "howatyr",
+   "roman": "howatyr",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "takyk",
+   "roman": "takyk",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "gaýrat",
+   "roman": "gayrat",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "mesihi",
+   "roman": "mesihi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "heýkel",
+   "roman": "heykel",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "baky",
+   "roman": "baky",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "mukdar",
+   "roman": "mukdar",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "senagat",
+   "roman": "senagat",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "hususy",
+   "roman": "hususy",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "gahar",
+   "roman": "gahar",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "sungat",
+   "roman": "sungat",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ahyret",
+   "roman": "ahyret",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ahyrzaman",
+   "roman": "ahyrzaman",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "haýyn",
+   "roman": "hayyn",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "nakyl",
+   "roman": "nakyl",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "mynasyp",
+   "roman": "mynasyp",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "pursat",
+   "roman": "pursat",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ütük",
+   "roman": "utuk",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ogly",
+   "roman": "ogly",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ogullar",
+   "roman": "ogullar",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ütügi",
+   "roman": "utugi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ütükler",
+   "roman": "utukler",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "böwrek",
+   "roman": "bowrek",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "awçy",
+   "roman": "awcy",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "kitaphanaçy",
+   "roman": "kitaphanacy",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "astronomiýa",
+   "roman": "astronomiya",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "demirçi",
+   "roman": "demirci",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "dodak",
+   "roman": "dodak",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "çyra",
+   "roman": "cyra",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "güjük",
+   "roman": "gujuk",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "sugun",
+   "roman": "sugun",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "samyr",
+   "roman": "samyr",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ýyrtyjy",
+   "roman": "yyrtyjy",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "gymmat",
+   "roman": "gymmat",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "kömelek",
+   "roman": "komelek",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "iýmit",
+   "roman": "iymit",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "tirýek",
+   "roman": "tiryek",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "geplemek",
+   "roman": "geplemek",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "wekilhana",
+   "roman": "wekilhana",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "taýýarlamak",
+   "roman": "tayyarlamak",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "tagamly",
+   "roman": "tagamly",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "tanalmak",
+   "roman": "tanalmak",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "tankytlamak",
+   "roman": "tankytlamak",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "tapawutly",
+   "roman": "tapawutly",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ertirlik",
+   "roman": "ertirlik",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "taryhçy",
+   "roman": "taryhcy",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "taryplamak",
+   "roman": "taryplamak",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "taýyn",
+   "roman": "tayyn",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "tebip",
+   "roman": "tebip",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "tegelek",
+   "roman": "tegelek",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "gadyr",
+   "roman": "gadyr",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "tekje",
+   "roman": "tekje",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "temençe",
+   "roman": "temence",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "teneçir",
+   "roman": "tenecir",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "lakam",
+   "roman": "lakam",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "terezi",
+   "roman": "terezi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "tesbi",
+   "roman": "tesbi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "tämizlenmek",
+   "roman": "tamizlenmek",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "täsin",
+   "roman": "tasin",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "tizlik",
+   "roman": "tizlik",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ýaglamak",
+   "roman": "yaglamak",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "terrorçy",
+   "roman": "terrorcy",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "täsirsiz",
+   "roman": "tasirsiz",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "kärhana",
+   "roman": "karhana",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "gurama",
+   "roman": "gurama",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "gutlamak",
+   "roman": "gutlamak",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "beýannama",
+   "roman": "beyannama",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "bagban",
+   "roman": "bagban",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "bagjyk",
+   "roman": "bagjyk",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "baglanmak",
+   "roman": "baglanmak",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "baglyk",
+   "roman": "baglyk",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "dykgat",
+   "roman": "dykgat",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "dabalamak",
+   "roman": "dabalamak",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "daglyk",
+   "roman": "daglyk",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ütükleri",
+   "roman": "utukleri",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "jansyz",
+   "roman": "jansyz",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "jansyzlyk",
+   "roman": "jansyzlyk",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "dogry",
+   "roman": "dogry",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "gowy",
+   "roman": "gowy",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "kepemek",
+   "roman": "kepemek",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "owadan",
+   "roman": "owadan",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ýaman",
+   "roman": "yaman",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ýöne",
+   "roman": "yone",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "eýýäm",
+   "roman": "eyyam",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "beýle",
+   "roman": "beyle",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "eýle",
+   "roman": "eyle",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "uýa",
+   "roman": "uya",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "aýtmak",
+   "roman": "aytmak",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "aýlanmak",
+   "roman": "aylanmak",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "agtarmak",
+   "roman": "agtarmak",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "aslynda",
+   "roman": "aslynda",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "baglamak",
+   "roman": "baglamak",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "açylmak",
+   "roman": "acylmak",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "açyk",
+   "roman": "acyk",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "awtonomiýa",
+   "roman": "awtonomiya",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "demirçiler",
+   "roman": "demirciler",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "demirçini",
+   "roman": "demircini",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "watany",
+   "roman": "watany",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "watanlar",
+   "roman": "watanlar",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ýaratmak",
+   "roman": "yaratmak",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ýagtylyk",
+   "roman": "yagtylyk",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "aýyrmak",
+   "roman": "ayyrmak",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "gündiz",
+   "roman": "gundiz",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "atlandyrmak",
+   "roman": "atlandyrmak",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "aralyk",
+   "roman": "aralyk",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "gümmez",
+   "roman": "gummez",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "jemlenmek",
+   "roman": "jemlenmek",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "gury",
+   "roman": "gury",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ösümlik",
+   "roman": "osumlik",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "miweli",
+   "roman": "miweli",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "gögermek",
+   "roman": "gogermek",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "öndürmek",
+   "roman": "ondurmek",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "dolandyrmak",
+   "roman": "dolandyrmak",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "tapawutlandyrmak",
+   "roman": "tapawutlandyrmak",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ýüzmek",
+   "roman": "yuzmek",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "äpet",
+   "roman": "apet",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "köpelmek",
+   "roman": "kopelmek",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ýalkamak",
+   "roman": "yalkamak",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "heniz",
+   "roman": "heniz",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "suwarmak",
+   "roman": "suwarmak",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "dirilik",
+   "roman": "dirilik",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "janly",
+   "roman": "janly",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "barlyk",
+   "roman": "barlyk",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "howpsuzlyk",
+   "roman": "howpsuzlyk",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "awiasiýa",
+   "roman": "awiasiya",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "gatnaw",
+   "roman": "gatnaw",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ýangyn",
+   "roman": "yangyn",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "mugallymçylyk",
+   "roman": "mugallymcylyk",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "synag",
+   "roman": "synag",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "baýram",
+   "roman": "bayram",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "bägül",
+   "roman": "bagul",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "çüýrük",
+   "roman": "cuyruk",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "çüýremek",
+   "roman": "cuyremek",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "däli",
+   "roman": "dali",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "üýtgemek",
+   "roman": "uytgemek",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ýalamak",
+   "roman": "yalamak",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "telefonlar",
+   "roman": "telefonlar",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ýar",
+   "roman": "yar",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "gözel",
+   "roman": "gozel",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "welaýaty",
+   "roman": "welayaty",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "welaýatlar",
+   "roman": "welayatlar",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "welaýatlara",
+   "roman": "welayatlara",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "welaýata",
+   "roman": "welayata",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "welaýatda",
+   "roman": "welayatda",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "welaýatlarda",
+   "roman": "welayatlarda",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "welaýatlary",
+   "roman": "welayatlary",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "welaýatdan",
+   "roman": "welayatdan",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "welaýatlardan",
+   "roman": "welayatlardan",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "buterbrod",
+   "roman": "buterbrod",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "jüýje",
+   "roman": "juyje",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "wepalylyk",
+   "roman": "wepalylyk",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "gaýratlylyk",
+   "roman": "gayratlylyk",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "batyrlyk",
+   "roman": "batyrlyk",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "gymmatlyk",
+   "roman": "gymmatlyk",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "beýan",
+   "roman": "beyan",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "maldarçylyk",
+   "roman": "maldarcylyk",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "goragçy",
+   "roman": "goragcy",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "güýçli",
+   "roman": "guycli",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "jemgyýetçilik",
+   "roman": "jemgyyetcilik",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "subutnama",
+   "roman": "subutnama",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "hajathana",
+   "roman": "hajathana",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "döredijilik",
+   "roman": "doredijilik",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "agzybirlik",
+   "roman": "agzybirlik",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "zenan",
+   "roman": "zenan",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "bilimli",
+   "roman": "bilimli",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ýeke",
+   "roman": "yeke",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "päki",
+   "roman": "paki",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "zenehdan",
+   "roman": "zenehdan",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "kilwan",
+   "roman": "kilwan",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "zäk",
+   "roman": "zak",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "mäkiýan",
+   "roman": "makiyan",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "gedaý",
+   "roman": "geday",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "gutap",
+   "roman": "gutap",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "nöker",
+   "roman": "noker",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "owkat",
+   "roman": "owkat",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "berekella",
+   "roman": "berekella",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "kädi",
+   "roman": "kadi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "porhan",
+   "roman": "porhan",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "rysgal",
+   "roman": "rysgal",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "jübüt",
+   "roman": "jubut",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "jüp",
+   "roman": "jup",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "lebiz",
+   "roman": "lebiz",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "tejribeli",
+   "roman": "tejribeli",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "raýat",
+   "roman": "rayat",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "mümkinçilik",
+   "roman": "mumkincilik",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "mülkdar",
+   "roman": "mulkdar",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "labyr",
+   "roman": "labyr",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "heýgenek",
+   "roman": "heygenek",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "tikinçilik",
+   "roman": "tikincilik",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "knopka",
+   "roman": "knopka",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "naharhana",
+   "roman": "naharhana",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "resminama",
+   "roman": "resminama",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ýörite",
+   "roman": "yorite",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "pyrtykal",
+   "roman": "pyrtykal",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "derrew",
+   "roman": "derrew",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "hojaýyn",
+   "roman": "hojayyn",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "päsgelçilik",
+   "roman": "pasgelcilik",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "pagtaçylyk",
+   "roman": "pagtacylyk",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "pajygaly",
+   "roman": "pajygaly",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "parahor",
+   "roman": "parahor",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "paýçy",
+   "roman": "paycy",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "paýtun",
+   "roman": "paytun",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "sebäp",
+   "roman": "sebap",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "günortanlyk",
+   "roman": "gunortanlyk",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "labyz",
+   "roman": "labyz",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "çalt",
+   "roman": "calt",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ençeme",
+   "roman": "enceme",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "esaslandyrmak",
+   "roman": "esaslandyrmak",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ybarat",
+   "roman": "ybarat",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ygal",
+   "roman": "ygal",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ygrar",
+   "roman": "ygrar",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "habarsyz",
+   "roman": "habarsyz",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "bihabar",
+   "roman": "bihabar",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ykdysadyýetçi",
+   "roman": "ykdysadyyetci",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "hamyt",
+   "roman": "hamyt",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "halamak",
+   "roman": "halamak",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "parahatçylyk",
+   "roman": "parahatcylyk",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "rahatlyk",
+   "roman": "rahatlyk",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "asudalyk",
+   "roman": "asudalyk",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "arassaçylyk",
+   "roman": "arassacylyk",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "kararsyz",
+   "roman": "kararsyz",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ümsümlik",
+   "roman": "umsumlik",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "parahat",
+   "roman": "parahat",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "häli",
+   "roman": "hali",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "gaçak",
+   "roman": "gacak",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "haýýar",
+   "roman": "hayyar",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "haýyt",
+   "roman": "hayyt",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "parh",
+   "roman": "parh",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "hözir",
+   "roman": "hozir",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "keýwany",
+   "roman": "keywany",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "mugthor",
+   "roman": "mugthor",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "jezit",
+   "roman": "jezit",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "düýt",
+   "roman": "duyt",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "tüfdan",
+   "roman": "tufdan",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "täret",
+   "roman": "taret",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "täreti",
+   "roman": "tareti",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "täretler",
+   "roman": "taretler",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "herbap",
+   "roman": "herbap",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "hezil",
+   "roman": "hezil",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "tüçjar",
+   "roman": "tucjar",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "daýhan",
+   "roman": "dayhan",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ganaw",
+   "roman": "ganaw",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "meswäk",
+   "roman": "meswak",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "leýmun",
+   "roman": "leymun",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "kümmet",
+   "roman": "kummet",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "damylla",
+   "roman": "damylla",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "mäz",
+   "roman": "maz",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "boýra",
+   "roman": "boyra",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "borýa",
+   "roman": "borya",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "mawut",
+   "roman": "mawut",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "mytgal",
+   "roman": "mytgal",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "mütgel",
+   "roman": "mutgel",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "dürbi",
+   "roman": "durbi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "berhiz",
+   "roman": "berhiz",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "galbir",
+   "roman": "galbir",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "nasizm",
+   "roman": "nasizm",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "nasist",
+   "roman": "nasist",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "harasat",
+   "roman": "harasat",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "harazman",
+   "roman": "harazman",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "hazar",
+   "roman": "hazar",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "hötde",
+   "roman": "hotde",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "aýyt",
+   "roman": "ayyt",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ýapyk",
+   "roman": "yapyk",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "abraý",
+   "roman": "abray",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "adatça",
+   "roman": "adatca",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "batyr",
+   "roman": "batyr",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "paýhas",
+   "roman": "payhas",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "güýç",
+   "roman": "guyc",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "toý",
+   "roman": "toy",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "tahýa",
+   "roman": "tahya",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "guwwas",
+   "roman": "guwwas",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "haçparaz",
+   "roman": "hacparaz",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "kemput",
+   "roman": "kemput",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "nälet",
+   "roman": "nalet",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "tamug",
+   "roman": "tamug",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "merdiwan",
+   "roman": "merdiwan",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "narban",
+   "roman": "narban",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "çeçek",
+   "roman": "cecek",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "küfgar",
+   "roman": "kufgar",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "kapyr",
+   "roman": "kapyr",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "öwürmek",
+   "roman": "owurmek",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "sowmak",
+   "roman": "sowmak",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "çoh",
+   "roman": "coh",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "açarçy",
+   "roman": "acarcy",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "kärizgen",
+   "roman": "karizgen",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "buýan",
+   "roman": "buyan",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "çoýun",
+   "roman": "coyun",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ýaýla",
+   "roman": "yayla",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "padyman",
+   "roman": "padyman",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "erkana",
+   "roman": "erkana",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "kindiwan",
+   "roman": "kindiwan",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "türkana",
+   "roman": "turkana",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "bakyr",
+   "roman": "bakyr",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "horjun",
+   "roman": "horjun",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "öýken",
+   "roman": "oyken",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "taksiçi",
+   "roman": "taksici",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "semawar",
+   "roman": "semawar",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "sagdak",
+   "roman": "sagdak",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "teletin",
+   "roman": "teletin",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ýyldyzlarara",
+   "roman": "yyldyzlarara",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "awusiýdik",
+   "roman": "awusiydik",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "senjap",
+   "roman": "senjap",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "inflýasiýa",
+   "roman": "inflyasiya",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "sertip",
+   "roman": "sertip",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "nädogry",
+   "roman": "nadogry",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "gaçy",
+   "roman": "gacy",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "bidene",
+   "roman": "bidene",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "narpyz",
+   "roman": "narpyz",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "birýyllyk",
+   "roman": "biryyllyk",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "jelep",
+   "roman": "jelep",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "sahna",
+   "roman": "sahna",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "илчихана",
+   "roman": "ilcihana",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "puhary",
+   "roman": "puhary",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "çotga",
+   "roman": "cotga",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "pahyr",
+   "roman": "pahyr",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "guldan",
+   "roman": "guldan",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "gullary",
+   "roman": "gullary",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "gullara",
+   "roman": "gullara",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "gullarda",
+   "roman": "gullarda",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "gullardan",
+   "roman": "gullardan",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "propagandany",
+   "roman": "propagandany",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "zerçibe",
+   "roman": "zercibe",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "zenzele",
+   "roman": "zenzele",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "çäk",
+   "roman": "cak",
    "source": "wiktionary-kaikki-cc-by-sa"
   }
  ]

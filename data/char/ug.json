@@ -1,7 +1,7 @@
 {
  "lang": "ug",
  "name": "维吾尔语",
- "count": 25,
+ "count": 79,
  "source": "词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）",
  "entries": [
   {
@@ -152,6 +152,330 @@
    "text": "ھ",
    "roman": [
     "h"
+   ]
+  },
+  {
+   "text": "u",
+   "roman": [
+    "u"
+   ]
+  },
+  {
+   "text": "ۇ",
+   "roman": [
+    "u"
+   ]
+  },
+  {
+   "text": "a",
+   "roman": [
+    "a"
+   ]
+  },
+  {
+   "text": "b",
+   "roman": [
+    "b"
+   ]
+  },
+  {
+   "text": "e",
+   "roman": [
+    "e"
+   ]
+  },
+  {
+   "text": "g",
+   "roman": [
+    "g"
+   ]
+  },
+  {
+   "text": "h",
+   "roman": [
+    "h"
+   ]
+  },
+  {
+   "text": "i",
+   "roman": [
+    "i"
+   ]
+  },
+  {
+   "text": "j",
+   "roman": [
+    "j"
+   ]
+  },
+  {
+   "text": "k",
+   "roman": [
+    "k"
+   ]
+  },
+  {
+   "text": "l",
+   "roman": [
+    "l"
+   ]
+  },
+  {
+   "text": "m",
+   "roman": [
+    "m"
+   ]
+  },
+  {
+   "text": "n",
+   "roman": [
+    "n"
+   ]
+  },
+  {
+   "text": "o",
+   "roman": [
+    "o"
+   ]
+  },
+  {
+   "text": "p",
+   "roman": [
+    "p"
+   ]
+  },
+  {
+   "text": "r",
+   "roman": [
+    "r"
+   ]
+  },
+  {
+   "text": "s",
+   "roman": [
+    "s"
+   ]
+  },
+  {
+   "text": "w",
+   "roman": [
+    "w"
+   ]
+  },
+  {
+   "text": "x",
+   "roman": [
+    "x"
+   ]
+  },
+  {
+   "text": "y",
+   "roman": [
+    "y"
+   ]
+  },
+  {
+   "text": "z",
+   "roman": [
+    "z"
+   ]
+  },
+  {
+   "text": "ë",
+   "roman": [
+    "e"
+   ]
+  },
+  {
+   "text": "ö",
+   "roman": [
+    "o"
+   ]
+  },
+  {
+   "text": "ü",
+   "roman": [
+    "u"
+   ]
+  },
+  {
+   "text": "а",
+   "roman": [
+    "a"
+   ]
+  },
+  {
+   "text": "б",
+   "roman": [
+    "b"
+   ]
+  },
+  {
+   "text": "в",
+   "roman": [
+    "v"
+   ]
+  },
+  {
+   "text": "г",
+   "roman": [
+    "g"
+   ]
+  },
+  {
+   "text": "д",
+   "roman": [
+    "d"
+   ]
+  },
+  {
+   "text": "е",
+   "roman": [
+    "e"
+   ]
+  },
+  {
+   "text": "ж",
+   "roman": [
+    "zh"
+   ]
+  },
+  {
+   "text": "з",
+   "roman": [
+    "z"
+   ]
+  },
+  {
+   "text": "и",
+   "roman": [
+    "i"
+   ]
+  },
+  {
+   "text": "й",
+   "roman": [
+    "y"
+   ]
+  },
+  {
+   "text": "к",
+   "roman": [
+    "k"
+   ]
+  },
+  {
+   "text": "л",
+   "roman": [
+    "l"
+   ]
+  },
+  {
+   "text": "м",
+   "roman": [
+    "m"
+   ]
+  },
+  {
+   "text": "н",
+   "roman": [
+    "n"
+   ]
+  },
+  {
+   "text": "о",
+   "roman": [
+    "o"
+   ]
+  },
+  {
+   "text": "п",
+   "roman": [
+    "p"
+   ]
+  },
+  {
+   "text": "р",
+   "roman": [
+    "r"
+   ]
+  },
+  {
+   "text": "с",
+   "roman": [
+    "s"
+   ]
+  },
+  {
+   "text": "т",
+   "roman": [
+    "t"
+   ]
+  },
+  {
+   "text": "у",
+   "roman": [
+    "u"
+   ]
+  },
+  {
+   "text": "ш",
+   "roman": [
+    "sh"
+   ]
+  },
+  {
+   "text": "ғ",
+   "roman": [
+    "gh"
+   ]
+  },
+  {
+   "text": "җ",
+   "roman": [
+    "zh"
+   ]
+  },
+  {
+   "text": "қ",
+   "roman": [
+    "q"
+   ]
+  },
+  {
+   "text": "ң",
+   "roman": [
+    "ng"
+   ]
+  },
+  {
+   "text": "ү",
+   "roman": [
+    "u"
+   ]
+  },
+  {
+   "text": "һ",
+   "roman": [
+    "h"
+   ]
+  },
+  {
+   "text": "Ә",
+   "roman": [
+    "a"
+   ]
+  },
+  {
+   "text": "ө",
+   "roman": [
+    "o"
+   ]
+  },
+  {
+   "text": "ژ",
+   "roman": [
+    "zh"
    ]
   }
  ]

@@ -1,7 +1,7 @@
 {
  "lang": "sd",
  "name": "信德语",
- "count": 150,
+ "count": 1550,
  "entries": [
   {
    "text": "صبح",
@@ -751,6 +751,7006 @@
   {
    "text": "ملاقات",
    "roman": "mulaqata",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "آ",
+   "roman": "a",
+   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）"
+  },
+  {
+   "text": "ئ",
+   "roman": "y",
+   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）"
+  },
+  {
+   "text": "ا",
+   "roman": "a",
+   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）"
+  },
+  {
+   "text": "ب",
+   "roman": "b",
+   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）"
+  },
+  {
+   "text": "ت",
+   "roman": "t",
+   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）"
+  },
+  {
+   "text": "ث",
+   "roman": "th",
+   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）"
+  },
+  {
+   "text": "ج",
+   "roman": "j",
+   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）"
+  },
+  {
+   "text": "ح",
+   "roman": "h",
+   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）"
+  },
+  {
+   "text": "خ",
+   "roman": "kh",
+   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）"
+  },
+  {
+   "text": "د",
+   "roman": "d",
+   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）"
+  },
+  {
+   "text": "ذ",
+   "roman": "dh",
+   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）"
+  },
+  {
+   "text": "ر",
+   "roman": "r",
+   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）"
+  },
+  {
+   "text": "ز",
+   "roman": "z",
+   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）"
+  },
+  {
+   "text": "س",
+   "roman": "s",
+   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）"
+  },
+  {
+   "text": "ش",
+   "roman": "sh",
+   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）"
+  },
+  {
+   "text": "ص",
+   "roman": "s",
+   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）"
+  },
+  {
+   "text": "ض",
+   "roman": "d",
+   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）"
+  },
+  {
+   "text": "ط",
+   "roman": "t",
+   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）"
+  },
+  {
+   "text": "ع",
+   "roman": "'",
+   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）"
+  },
+  {
+   "text": "غ",
+   "roman": "gh",
+   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）"
+  },
+  {
+   "text": "ف",
+   "roman": "f",
+   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）"
+  },
+  {
+   "text": "ق",
+   "roman": "q",
+   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）"
+  },
+  {
+   "text": "ل",
+   "roman": "l",
+   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）"
+  },
+  {
+   "text": "م",
+   "roman": "m",
+   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）"
+  },
+  {
+   "text": "ن",
+   "roman": "n",
+   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）"
+  },
+  {
+   "text": "ه",
+   "roman": "h",
+   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）"
+  },
+  {
+   "text": "و",
+   "roman": "w",
+   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）"
+  },
+  {
+   "text": "ي",
+   "roman": "y",
+   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）"
+  },
+  {
+   "text": "پ",
+   "roman": "p",
+   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）"
+  },
+  {
+   "text": "ک",
+   "roman": "k",
+   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）"
+  },
+  {
+   "text": "گ",
+   "roman": "g",
+   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）"
+  },
+  {
+   "text": "ی",
+   "roman": "y",
+   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）"
+  },
+  {
+   "text": "आ",
+   "roman": "aa",
+   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）"
+  },
+  {
+   "text": "क",
+   "roman": "ka",
+   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）"
+  },
+  {
+   "text": "ग",
+   "roman": "ga",
+   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）"
+  },
+  {
+   "text": "ज",
+   "roman": "ja",
+   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）"
+  },
+  {
+   "text": "ण",
+   "roman": "na",
+   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）"
+  },
+  {
+   "text": "द",
+   "roman": "da",
+   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）"
+  },
+  {
+   "text": "न",
+   "roman": "na",
+   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）"
+  },
+  {
+   "text": "प",
+   "roman": "pa",
+   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）"
+  },
+  {
+   "text": "ब",
+   "roman": "ba",
+   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）"
+  },
+  {
+   "text": "म",
+   "roman": "ma",
+   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）"
+  },
+  {
+   "text": "र",
+   "roman": "ra",
+   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）"
+  },
+  {
+   "text": "व",
+   "roman": "va",
+   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）"
+  },
+  {
+   "text": "श",
+   "roman": "sha",
+   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）"
+  },
+  {
+   "text": "स",
+   "roman": "sa",
+   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）"
+  },
+  {
+   "text": "ह",
+   "roman": "ha",
+   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）"
+  },
+  {
+   "text": "امام",
+   "roman": "imamu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "زبان",
+   "roman": "zubana",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "مسجد",
+   "roman": "masjidi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "سلام",
+   "roman": "salamu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "مرحبا",
+   "roman": "marahiba",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "نان",
+   "roman": "nanu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "पर",
+   "roman": "para",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "نار",
+   "roman": "nar",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "رنگ",
+   "roman": "rangu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "آواز",
+   "roman": "avazu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "نه",
+   "roman": "na",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "جهاز",
+   "roman": "jahazu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "سلطان",
+   "roman": "sultanu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "سنڌي",
+   "roman": "sindhi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "چادر",
+   "roman": "cadara",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "کون",
+   "roman": "khon",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "آب",
+   "roman": "abu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "نماز",
+   "roman": "nimaza",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "اسد",
+   "roman": "asadu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "مگر",
+   "roman": "magar",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "برف",
+   "roman": "barfa",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "مڪڙ",
+   "roman": "makaru",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "موج",
+   "roman": "mauja",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "को",
+   "roman": "ko",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "नमस्ते",
+   "roman": "namaste",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "مني",
+   "roman": "mani",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "طالب",
+   "roman": "talibu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "اڄڪلهه",
+   "roman": "ajjukalha",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "شهر",
+   "roman": "saharu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "آزاد",
+   "roman": "azad",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "پر",
+   "roman": "paru",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "گھر",
+   "roman": "gharu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "گوشت",
+   "roman": "gostu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "يهودي",
+   "roman": "yahudi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "وقت",
+   "roman": "vaqtu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "قلم",
+   "roman": "qalamu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "قميص",
+   "roman": "qamisi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "گل",
+   "roman": "gulu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "خوبصورت",
+   "roman": "xubsurat",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "قطب",
+   "roman": "qutibu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "بت",
+   "roman": "butu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "छह",
+   "roman": "chaha",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "سو",
+   "roman": "sau",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "चांदी",
+   "roman": "candi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "हाथी",
+   "roman": "hathi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "اندر",
+   "roman": "andaru",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "انار",
+   "roman": "anaru",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "افسوس",
+   "roman": "afsosu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "اسپتال",
+   "roman": "ispatali",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "آگ",
+   "roman": "agi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "اسان",
+   "roman": "asa",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "انتظار",
+   "roman": "intizaru",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "انسان",
+   "roman": "insanu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "تاريخ",
+   "roman": "tarixa",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "امتحان",
+   "roman": "imtihanu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "کان",
+   "roman": "kha",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "چار",
+   "roman": "cari",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "دل",
+   "roman": "dili",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "چوت",
+   "roman": "cot",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "گرم",
+   "roman": "garamu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "غائب",
+   "roman": "ga'ib",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "گلاس",
+   "roman": "gilasu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "لغت",
+   "roman": "lugati",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "घड़ी",
+   "roman": "ghari",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "دوست",
+   "roman": "dostu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "خط",
+   "roman": "xatu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "اجازت",
+   "roman": "ijazata",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "इजाज़त",
+   "roman": "ijazata",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "تنور",
+   "roman": "tanuru",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "تندور",
+   "roman": "tanduru",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "خواب",
+   "roman": "xuabu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "اداس",
+   "roman": "udasu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "محبت",
+   "roman": "mahabta",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "خاندان",
+   "roman": "xandanu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "سال",
+   "roman": "salu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ریشم",
+   "roman": "resamu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ٽي",
+   "roman": "te",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "عرب",
+   "roman": "'arbu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "تمام",
+   "roman": "tamamu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "آبجو",
+   "roman": "ab-e jav",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "سزا",
+   "roman": "saza",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "جادوگر",
+   "roman": "jadugaru",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "نگر",
+   "roman": "nagaru",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ही",
+   "roman": "hi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "तो",
+   "roman": "to",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "टोपी",
+   "roman": "topi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "گگن",
+   "roman": "gaganu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ساگر",
+   "roman": "sagaru",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "साथी",
+   "roman": "sathi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "سپ",
+   "roman": "sapu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ديوي",
+   "roman": "devi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "دوا",
+   "roman": "dava",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "खे",
+   "roman": "khe",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "وشواس",
+   "roman": "visvasu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "بسنت",
+   "roman": "basantu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "پار",
+   "roman": "pari",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "صنم",
+   "roman": "sanamu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "اکر",
+   "roman": "akharu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "هاري",
+   "roman": "hari",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "اسين",
+   "roman": "asi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "خميس",
+   "roman": "xamisa",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "माला",
+   "roman": "mala",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "قسم",
+   "roman": "qasamu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "विडूर",
+   "roman": "vidur",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "लघ्वातु",
+   "roman": "laghvatu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "यानाति",
+   "roman": "yanati",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "उदजन",
+   "roman": "udjan",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "موسيقي",
+   "roman": "mausiqi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "اسلامي",
+   "roman": "islami",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "مسيحي",
+   "roman": "masihi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "زال",
+   "roman": "zala",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ظاهر",
+   "roman": "zahiru",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "لاجورد",
+   "roman": "lajavardu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ڊگھو",
+   "roman": "digho",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ست",
+   "roman": "sata",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "مستقبل",
+   "roman": "mustaqbilu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "صرف",
+   "roman": "sirfu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "قوت",
+   "roman": "quata",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "بصر",
+   "roman": "basaru",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "فون",
+   "roman": "fonu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "صحيح",
+   "roman": "sahihu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "سس",
+   "roman": "sasu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "صوف",
+   "roman": "sufu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "قاضي",
+   "roman": "qazi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "والد",
+   "roman": "validu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "غني",
+   "roman": "gani",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "بوتل",
+   "roman": "botala",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "दवा",
+   "roman": "dawa",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "قربان",
+   "roman": "qurbanu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "اقتصادي",
+   "roman": "iqtisadi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ندي",
+   "roman": "nadi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "صحن",
+   "roman": "sahanu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "آدمي",
+   "roman": "admi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "قاري",
+   "roman": "qare",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "صراف",
+   "roman": "sarrafu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "سومر",
+   "roman": "sumaru",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "آر",
+   "roman": "ar",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "تون",
+   "roman": "tu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "تصوير",
+   "roman": "tasvira",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "دري",
+   "roman": "dari",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "شري",
+   "roman": "sri",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "کرب",
+   "roman": "kharubu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "توري",
+   "roman": "turi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "حضرت",
+   "roman": "hazratu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "مدت",
+   "roman": "madata",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ادو",
+   "roman": "ado",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ارب",
+   "roman": "arbu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "سؤ",
+   "roman": "sau",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "مهت",
+   "roman": "mihiti",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "بتي",
+   "roman": "bati",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "سحري",
+   "roman": "sahri",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ماسي",
+   "roman": "masi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "نثر",
+   "roman": "nasauru",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "نجيب",
+   "roman": "najibu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "بتن",
+   "roman": "butani",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "شهرن",
+   "roman": "saharani",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "عيب",
+   "roman": "aibu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "سليمان",
+   "roman": "sulaimanu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "پوليس",
+   "roman": "pulisa",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "جي",
+   "roman": "je",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "سوار",
+   "roman": "savaru",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "नानी",
+   "roman": "nani",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "خلافت",
+   "roman": "xilafata",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "पेन",
+   "roman": "pena",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "या",
+   "roman": "ya",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "पेन्सिल",
+   "roman": "pensil",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ॿ",
+   "roman": "ba",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ॼाण",
+   "roman": "jana",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "آء",
+   "roman": "aun",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "آئون",
+   "roman": "au",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ॿोली",
+   "roman": "boli",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "कापी",
+   "roman": "kapi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "राति",
+   "roman": "rati",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ڪتاب",
+   "roman": "kitabu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "چنڊ",
+   "roman": "candu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "तार",
+   "roman": "tara",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "माली",
+   "roman": "mali",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "مالا",
+   "roman": "mala",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "जो",
+   "roman": "jo",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "باغبان",
+   "roman": "bagbanu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "अंबु",
+   "roman": "ambu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "थाली",
+   "roman": "thali",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "پيشو",
+   "roman": "peso",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "لفظ",
+   "roman": "lafzu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "حوض",
+   "roman": "hauzu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "۾",
+   "roman": "me",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "۽",
+   "roman": "ai",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "جراح",
+   "roman": "jrah",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "सत",
+   "roman": "sata",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "बला",
+   "roman": "bala",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "कमाइणु",
+   "roman": "kamainu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ثواب",
+   "roman": "savabu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "तूं",
+   "roman": "tu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "پروگرام",
+   "roman": "programu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "नानो",
+   "roman": "nano",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "पारो",
+   "roman": "paro",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "चारि",
+   "roman": "cari",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "अठ",
+   "roman": "atha",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "खट",
+   "roman": "khata",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "تفسير",
+   "roman": "tafsiru",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "करणु",
+   "roman": "karanu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "आहे",
+   "roman": "ahe",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ڏسڻي",
+   "roman": "dasini",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "हू",
+   "roman": "hu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "مالي",
+   "roman": "mali",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "तारो",
+   "roman": "taro",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ڇا",
+   "roman": "cha",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ख़ता",
+   "roman": "xata",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "انگ",
+   "roman": "angu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "بغل",
+   "roman": "bagalu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "नवे",
+   "roman": "nave",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ٻيڙي",
+   "roman": "biri",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ॿीड़ी",
+   "roman": "biri",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ॿेड़ी",
+   "roman": "beri",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "بابو",
+   "roman": "babo",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "सलामु",
+   "roman": "salamu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "نالو",
+   "roman": "nalo",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "नालो",
+   "roman": "nalo",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "اپواس",
+   "roman": "upavasu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "لهر",
+   "roman": "lahara",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "राणी",
+   "roman": "rani",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "𑋖𑋠𑊿𑋧",
+   "roman": "bhano",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "𑋗𑋠𑋚𑋣",
+   "roman": "malu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "پڙھڻ",
+   "roman": "parhanu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "तंबू",
+   "roman": "tabu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "छा",
+   "roman": "cha",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "بدڪ",
+   "roman": "badaka",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "बदक",
+   "roman": "badaka",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "रीति",
+   "roman": "riti",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "𑋁𑋥𑋚𑋧",
+   "roman": "chelo",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "𑈉𑈲𑈐𑈈𑈮",
+   "roman": "khojaki",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "𑈊𑈭𑈞𑈬𑈞",
+   "roman": "ginana",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "بک",
+   "roman": "bukh",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "رياضي",
+   "roman": "riyazi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "दग़ा",
+   "roman": "daga",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "حور",
+   "roman": "hura",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "نانگ",
+   "roman": "nangu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "𑊷𑋟",
+   "roman": "ai",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "دلال",
+   "roman": "dalalu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "وار",
+   "roman": "varu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "مشعل",
+   "roman": "mas'alu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "هلڻ",
+   "roman": "halanu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "کائڻ",
+   "roman": "khainu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "منگل",
+   "roman": "mangalu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "اڄ",
+   "roman": "aju",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ميز",
+   "roman": "maiza",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "تان",
+   "roman": "ta",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "خطا",
+   "roman": "xata",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "मिसो",
+   "roman": "miso",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "حجام",
+   "roman": "hajamu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "دغا",
+   "roman": "daga",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "اهو",
+   "roman": "iho",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ريل",
+   "roman": "rela",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "تيل",
+   "roman": "telu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "الا",
+   "roman": "ala",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "کڙڪي",
+   "roman": "khirki",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "گئس",
+   "roman": "gs",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "باه",
+   "roman": "bahi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ترقي",
+   "roman": "taraqi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ٻہ",
+   "roman": "ba",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "هڪ",
+   "roman": "hiku",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ساحلي",
+   "roman": "sahle",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ٻڙي",
+   "roman": "buri",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "اک",
+   "roman": "akhi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ڌرتي",
+   "roman": "dharti",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "وڏو",
+   "roman": "vado",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "لک",
+   "roman": "lakhu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ڊگهو",
+   "roman": "digo",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ٿلهو",
+   "roman": "thulho",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ڳرو",
+   "roman": "garo",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ڪير",
+   "roman": "keru",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ننڍو",
+   "roman": "nandho",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "رت",
+   "roman": "ratu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "असी",
+   "roman": "asi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ٻال",
+   "roman": "balu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ماڻهو",
+   "roman": "manhu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "مڙس",
+   "roman": "mursu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ٻار",
+   "roman": "baru",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "گھڻا",
+   "roman": "ghana",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ٿورا",
+   "roman": "thora",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "سنهو",
+   "roman": "sanho",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "مڇي",
+   "roman": "machhi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "چوپڻ",
+   "roman": "cupanu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "چوسڻ",
+   "roman": "cusanu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ٿڪڻ",
+   "roman": "thukanu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "धर्ती",
+   "roman": "dharti",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ٻرو",
+   "roman": "bro",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "شير",
+   "roman": "seru",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "سخي",
+   "roman": "saxi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ڪتو",
+   "roman": "kuto",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ڪن",
+   "roman": "kanu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ٻولي",
+   "roman": "boli",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ڇه",
+   "roman": "chaha",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "اٺ",
+   "roman": "atha",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ڀاءُ",
+   "roman": "bhau",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "انڌو",
+   "roman": "andho",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ڪارو",
+   "roman": "karo",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "مهنو",
+   "roman": "mahino",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ڀاشا",
+   "roman": "bhasha",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "مکڻ",
+   "roman": "makhanu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ڪرڻ",
+   "roman": "karanu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ڳائڻ",
+   "roman": "gainu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ڪمائڻ",
+   "roman": "kamainu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ڏئڻ",
+   "roman": "dianu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ترڻ",
+   "roman": "taranu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "لکڻ",
+   "roman": "likhanu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ڊڪڻ",
+   "roman": "dukanu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "پيئڻ",
+   "roman": "pianu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ٻڌڻ",
+   "roman": "budhanu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ڄاڻڻ",
+   "roman": "jananu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "چڙھڻ",
+   "roman": "charhanu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "رکيا",
+   "roman": "rakhya",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "هيء",
+   "roman": "hia",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ھو",
+   "roman": "hu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ھٿ",
+   "roman": "hathu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "बाग़ु",
+   "roman": "bagu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "آنڊو",
+   "roman": "ando",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ويمو",
+   "roman": "vimo",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "چٺي",
+   "roman": "cithi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "نئون",
+   "roman": "nao",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ريکا",
+   "roman": "rekha",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "تالو",
+   "roman": "talo",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "بادامي",
+   "roman": "badami",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ٻاهر",
+   "roman": "baharu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "اڇو",
+   "roman": "acho",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "بدلو",
+   "roman": "badlo",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ٻج",
+   "roman": "biju",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ڀيڻ",
+   "roman": "bhena",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "اچرج",
+   "roman": "acraju",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "وڌوا",
+   "roman": "vidhiva",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "سائو",
+   "roman": "sao",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ڪھاڙي",
+   "roman": "kuhari",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ٻه",
+   "roman": "ba",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "تخلص",
+   "roman": "taxalusu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "هنن",
+   "roman": "hinani",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "اولاد",
+   "roman": "oladu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "والدين",
+   "roman": "validaini",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "جائداد",
+   "roman": "jaidada",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "گنبذ",
+   "roman": "gumbazu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "نمونو",
+   "roman": "namuno",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "نقشو",
+   "roman": "naqso",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "जेरो",
+   "roman": "jero",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "रतु",
+   "roman": "ratu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "फिफड़",
+   "roman": "phiphara",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "मछी",
+   "roman": "machi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "केकड़ो",
+   "roman": "kekro",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "हरणु",
+   "roman": "haranu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "टामो",
+   "roman": "tamo",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "सोनु",
+   "roman": "sonu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "लोहु",
+   "roman": "lohu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "खीरु",
+   "roman": "khiru",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "माखी",
+   "roman": "makhi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "तेलु",
+   "roman": "telu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "छंछरु",
+   "roman": "chancharu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "मंगलु",
+   "roman": "mangalu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "शुक्रु",
+   "roman": "sukru",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ॿुधु",
+   "roman": "budhu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ग्रहु",
+   "roman": "grahu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "راڪس",
+   "roman": "rakasu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "राकसु",
+   "roman": "rakasu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "لاسي",
+   "roman": "lasi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "فالودو",
+   "roman": "faludo",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "سمبوسو",
+   "roman": "samboso",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ڀت",
+   "roman": "bhiti",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ڊاڪٽر",
+   "roman": "daktaru",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "تارو",
+   "roman": "taro",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "تربيت",
+   "roman": "tarbiyata",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "غلطي",
+   "roman": "galti",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "شڪ",
+   "roman": "shaku",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ڍڳو",
+   "roman": "dhago",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "دڪان",
+   "roman": "dukanu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ڪاغذ",
+   "roman": "kagazu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "पनु",
+   "roman": "panu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ڳاڙهو",
+   "roman": "garho",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "پٻڻ",
+   "roman": "pabuni",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ٿيڻ",
+   "roman": "thiyanu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "हुअणु",
+   "roman": "huanu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "𑋑𑋟𑋋𑋧",
+   "roman": "nandho",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "پاند",
+   "roman": "pandu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "हफ़्तो",
+   "roman": "hafto",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "قهوو",
+   "roman": "qahivo",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "اتر",
+   "roman": "utaru",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "امانت",
+   "roman": "amanata",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "پستول",
+   "roman": "pistolu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "پسند",
+   "roman": "pasandi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "چماٽ",
+   "roman": "camat",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "جنازو",
+   "roman": "janazo",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "دادو",
+   "roman": "dado",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "دروازو",
+   "roman": "darvazo",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "خچر",
+   "roman": "xacaru",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "جھنگ",
+   "roman": "jhangu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "عضوو",
+   "roman": "'uzvo",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "साढ़ी",
+   "roman": "sarhi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ठीकु",
+   "roman": "thiku",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ماني",
+   "roman": "mani",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "پن",
+   "roman": "panu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "पीठो",
+   "roman": "pitho",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "معجزو",
+   "roman": "mu'jizo",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "نتيجو",
+   "roman": "natijo",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "اوطاق",
+   "roman": "otaqa",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "مون",
+   "roman": "mu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "يگانو",
+   "roman": "yagano",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "यगानो",
+   "roman": "yagano",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "طبو",
+   "roman": "tibo",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ڪڱگو",
+   "roman": "kungu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "پنجابي",
+   "roman": "panjabi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "پورب",
+   "roman": "purabu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "زمين",
+   "roman": "zamina",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "زندگي",
+   "roman": "zindagi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ڪريم",
+   "roman": "krimu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "مرڪزي",
+   "roman": "markazi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "سياست",
+   "roman": "syast",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "شڪر",
+   "roman": "sakari",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "گروهه",
+   "roman": "giroha",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "علائقو",
+   "roman": "ilaiqo",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "مشڪل",
+   "roman": "muskilu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "जोड़ो",
+   "roman": "joro",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "तालो",
+   "roman": "talo",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "मानी",
+   "roman": "mani",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "घोड़ो",
+   "roman": "ghoro",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "तोतो",
+   "roman": "toto",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "तोड़े",
+   "roman": "tore",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "हारी",
+   "roman": "hari",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ٽوڪري",
+   "roman": "tokiri",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "گجراتي",
+   "roman": "gjrate",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "وڻ",
+   "roman": "vanu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "लीक",
+   "roman": "lika",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "चंडु",
+   "roman": "candu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "नीरो",
+   "roman": "niro",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ياد",
+   "roman": "yadi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "पैसो",
+   "roman": "paiso",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "نخلستان",
+   "roman": "naxlistanu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "شينهن",
+   "roman": "sihu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ڪوٽ",
+   "roman": "kotu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "اڱارو",
+   "roman": "anaro",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ٻڌ",
+   "roman": "budhu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ورسپت",
+   "roman": "viraspati",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ڇنڇر",
+   "roman": "chancharu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "वलि",
+   "roman": "vali",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "واپس",
+   "roman": "vapasa",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "کَدِڙو",
+   "roman": "khadiro",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ڇهڻ",
+   "roman": "chuhanu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ڪم",
+   "roman": "kamu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ٿوڪ",
+   "roman": "thoku",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ڪپاه",
+   "roman": "kapaha",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ڇيلو",
+   "roman": "chelo",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ڪلول",
+   "roman": "kaloli",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "بڪٽ",
+   "roman": "bakat",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "لان",
+   "roman": "lan",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ويئي",
+   "roman": "vey",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "سهو",
+   "roman": "sao",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ڪچهري",
+   "roman": "kachahari",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "براهمڻ",
+   "roman": "brahamanu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ڪڍڻ",
+   "roman": "kadhanu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "مڙهڻ",
+   "roman": "marhanu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ڏهي",
+   "roman": "dahi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ڳنڍ",
+   "roman": "gandhi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "محفوظ",
+   "roman": "mahfuzu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "چتوڻ",
+   "roman": "citavanu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "بيکہ",
+   "roman": "bikhih",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "اڏوهي",
+   "roman": "udohi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ڪنڀر",
+   "roman": "kumbharu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ڏکڻ",
+   "roman": "dakhanu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "پڇم",
+   "roman": "pachamu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "پره",
+   "roman": "purihu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "باندر",
+   "roman": "badaru",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ڄيٺ",
+   "roman": "jethu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "سوارو",
+   "roman": "sauaro",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "آچر",
+   "roman": "acaru",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "آکاڙو",
+   "roman": "akharo",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ٺڪر",
+   "roman": "thakuru",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "سراڻو",
+   "roman": "sirano",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ڌاڻو",
+   "roman": "dhano",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ڳنهڻ",
+   "roman": "ginhanu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ڪان",
+   "roman": "kanu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "وره",
+   "roman": "virihu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "سڄڻ",
+   "roman": "sajanu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "چرڻي",
+   "roman": "carni",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "پرساد",
+   "roman": "parsadu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ڪپاسيو",
+   "roman": "kapasyo",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "بيگ",
+   "roman": "begu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "بيگم",
+   "roman": "begama",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "تڪيو",
+   "roman": "takyo",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ڪمر",
+   "roman": "kamari",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ڪپور",
+   "roman": "kapuru",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "اونهارو",
+   "roman": "uonharo",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "سيارو",
+   "roman": "siaro",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ڇنڻ",
+   "roman": "chinanu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "گهوٽڻ",
+   "roman": "ghotanu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "گسڻ",
+   "roman": "gasanu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "گهڻ",
+   "roman": "gahanu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ڪپڻ",
+   "roman": "kapanu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ڳنڍڻ",
+   "roman": "gandhanu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ڇٽڻ",
+   "roman": "chatanu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ڇنڊڻ",
+   "roman": "chandanu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ڏهاڙو",
+   "roman": "diharo",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ڪترڻ",
+   "roman": "katiranu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ڪچرو",
+   "roman": "kaciro",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ڪچري",
+   "roman": "kaciri",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "کاند",
+   "roman": "khadi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "اڱڻ",
+   "roman": "ananu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "هٿ",
+   "roman": "hathu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "سٽ",
+   "roman": "sutu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ٻاجهان",
+   "roman": "bajha",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ڪاڻو",
+   "roman": "kano",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ڪوڙو",
+   "roman": "kauro",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "مڃ",
+   "roman": "mina",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "مڃٺ",
+   "roman": "manitha",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "مٺ",
+   "roman": "mathu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ماڳ",
+   "roman": "magu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "مڱرو",
+   "roman": "muniro",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ڏند",
+   "roman": "dadu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "چتائڻ",
+   "roman": "citainu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ڏاڙهي",
+   "roman": "dari",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "تٿ",
+   "roman": "tithu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "گهٽ",
+   "roman": "ghatu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "گنڀير",
+   "roman": "gambhiru",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ڇوڪرو",
+   "roman": "chokiro",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ساٿ",
+   "roman": "sathu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "سيٺ",
+   "roman": "sethi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ڳئون",
+   "roman": "gau",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "پيءُ",
+   "roman": "piu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ڌيءُ",
+   "roman": "dhiu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "جوءِ",
+   "roman": "joi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ڪو",
+   "roman": "ko",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "کي",
+   "roman": "khe",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "سوڌو",
+   "roman": "sudho",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "منجهه",
+   "roman": "manjhi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "تي",
+   "roman": "te",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "وٽ",
+   "roman": "vati",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ڏانهين",
+   "roman": "dahi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "تائين",
+   "roman": "tai",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "لاءِ",
+   "roman": "lai",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "وانگر",
+   "roman": "vanguru",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ڪني",
+   "roman": "kane",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "اڳي",
+   "roman": "agi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "بدران",
+   "roman": "badira",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "هيٺان",
+   "roman": "hetha",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ڪري",
+   "roman": "kare",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "مٿان",
+   "roman": "matha",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "پاسي",
+   "roman": "pase",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "پوءِ",
+   "roman": "poi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "پٺيان",
+   "roman": "puthya",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "سامهون",
+   "roman": "samuhu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ويجهو",
+   "roman": "vejo",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "هتي",
+   "roman": "hite",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ڪٿي",
+   "roman": "kithe",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ڪيئن",
+   "roman": "kia",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "سڀ",
+   "roman": "sabhu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ڪجھه",
+   "roman": "kujhhu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ٻيو",
+   "roman": "bio",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ٿورو",
+   "roman": "thoro",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ڪشادو",
+   "roman": "kusado",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "پکي",
+   "roman": "pakhi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "جونءَ",
+   "roman": "jua",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ڪيڙو",
+   "roman": "kiro",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "لٺ",
+   "roman": "lathi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ميوو",
+   "roman": "mevo",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "پاڙ",
+   "roman": "para",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ڇوڏو",
+   "roman": "chodo",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "رسو",
+   "roman": "raso",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "هڏو",
+   "roman": "hado",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "آنو",
+   "roman": "ano",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "سڱ",
+   "roman": "sinu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "پڇ",
+   "roman": "puchu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "کنڀ",
+   "roman": "khambhu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "مٿ",
+   "roman": "mathu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "نڪ",
+   "roman": "naku",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "وات",
+   "roman": "vatu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "پير",
+   "roman": "peru",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ٽنگ",
+   "roman": "taga",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "گوڏو",
+   "roman": "godo",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "پيٽ",
+   "roman": "petu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ڳچي",
+   "roman": "gici",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "پٺ",
+   "roman": "puthi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ڇاتي",
+   "roman": "chati",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "پئڻ",
+   "roman": "pianu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "اوڪڻ",
+   "roman": "okanu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ڦوڪڻ",
+   "roman": "phukanu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "کلڻ",
+   "roman": "khilanu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ڏسڻ",
+   "roman": "disanu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "سوچڻ",
+   "roman": "socanu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "سنگھڻ",
+   "roman": "sunghanu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ڊڄڻ",
+   "roman": "dijanu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "سمهڻ",
+   "roman": "sumahanu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "جيئڻ",
+   "roman": "jianu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "مرڻ",
+   "roman": "maranu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "وڙهڻ",
+   "roman": "virahanu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "مارڻ",
+   "roman": "marnu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "وڍڻ",
+   "roman": "vadhanu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "چيرڻ",
+   "roman": "ciranu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ڏارڻ",
+   "roman": "daranu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "هڻڻ",
+   "roman": "hananu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "کنهڻ",
+   "roman": "khanahanu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "کوٽڻ",
+   "roman": "khotanu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "اڏرڻ",
+   "roman": "udiranu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "اچڻ",
+   "roman": "acanu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ليٽڻ",
+   "roman": "letanu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ويهڻ",
+   "roman": "vehanu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "اٿڻ",
+   "roman": "uthanu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ورڻ",
+   "roman": "varanu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "جھلڻ",
+   "roman": "jhalanu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "نپوڙڻ",
+   "roman": "nipurinu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "مهٽڻ",
+   "roman": "mahtanu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ڌوئڻ",
+   "roman": "dhoinu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "اگھڻ",
+   "roman": "ughanu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ڇڪڻ",
+   "roman": "chikanu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ڌڪڻ",
+   "roman": "dhikanu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "اڇلائڻ",
+   "roman": "uchilainu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "سبڻ",
+   "roman": "sibanu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "چوڻ",
+   "roman": "cauanu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "کيڏڻ",
+   "roman": "khedanu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "وهڻ",
+   "roman": "vahanu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ڄمڻ",
+   "roman": "jamanu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "مينهن",
+   "roman": "mihu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ڍنڍ",
+   "roman": "dhandha",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "سمنڊ",
+   "roman": "samundu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "لوڻ",
+   "roman": "lunu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "پٿر",
+   "roman": "patharu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "واري",
+   "roman": "vari",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "مٽي",
+   "roman": "miti",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ڪڪر",
+   "roman": "kakaru",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ڪوهيرو",
+   "roman": "kohiro",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "دونھون",
+   "roman": "duhu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "باھه",
+   "roman": "bahi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ڇائي",
+   "roman": "chai",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ٻرڻ",
+   "roman": "baranu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "رستو",
+   "roman": "rasto",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ڪسڻ",
+   "roman": "kasanu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ڏينهن",
+   "roman": "dihu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ڪوسو",
+   "roman": "koso",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ٿڌو",
+   "roman": "thadho",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ڀريل",
+   "roman": "bharyalu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "پراڻو",
+   "roman": "purano",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "پوڙهو",
+   "roman": "poro",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "سٺو",
+   "roman": "sutho",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ڀلو",
+   "roman": "bhalo",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ڪنو",
+   "roman": "kino",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "مٺو",
+   "roman": "matho",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ميرو",
+   "roman": "mero",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "سڌو",
+   "roman": "sidho",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "تکو",
+   "roman": "tikho",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "مڏو",
+   "roman": "mudo",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "لسو",
+   "roman": "laso",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "سڪل",
+   "roman": "sukalu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "پري",
+   "roman": "pare",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "سڄو",
+   "roman": "sajo",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "کٻو",
+   "roman": "khabo",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "گڏ",
+   "roman": "gadu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "جيڪڏهن",
+   "roman": "jekadahi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ارادو",
+   "roman": "irado",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "هٿيار",
+   "roman": "hathiara",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "تهاڙو",
+   "roman": "tiharo",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "لٽڻ",
+   "roman": "lutanu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ڏوڌي",
+   "roman": "dodhi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "مهانگہ",
+   "roman": "mahangu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "لڌو",
+   "roman": "ladho",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "وانجهه",
+   "roman": "vajha",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "هاٿي",
+   "roman": "hathi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "گاهه",
+   "roman": "gahu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "نچڻ",
+   "roman": "nacanu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "کڙڳ",
+   "roman": "kharga",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "متان",
+   "roman": "mata",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ڪارڻ",
+   "roman": "karanu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "جنڊ",
+   "roman": "jandu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "اڀو",
+   "roman": "ubho",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "اڀڻ",
+   "roman": "ubhanu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "چمڙو",
+   "roman": "camiro",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ڀڃڻ",
+   "roman": "bhananu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "راجپوت",
+   "roman": "rajputu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "مڻيار",
+   "roman": "maniyaru",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "واکاڻڻ",
+   "roman": "vakhananu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "واکاڻ",
+   "roman": "vakhana",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "رپو",
+   "roman": "rupo",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "روپو",
+   "roman": "ropo",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "هوءَ",
+   "roman": "hua",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "هنڊي",
+   "roman": "hundi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "اکري",
+   "roman": "ukhiri",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "سنگھي",
+   "roman": "sanghi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "مرلي",
+   "roman": "murliyu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "جيرو",
+   "roman": "jiro",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ڄنگهه",
+   "roman": "jangha",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "اڌ",
+   "roman": "adhu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ڏياري",
+   "roman": "diyari",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "سئي",
+   "roman": "sui",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ڪيوڙو",
+   "roman": "keviro",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "سڌ",
+   "roman": "sadha",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ڄم",
+   "roman": "jamu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "سانچو",
+   "roman": "saco",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ڍاڪ",
+   "roman": "dhaka",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "سنهن",
+   "roman": "sahu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ڪهاڙو",
+   "roman": "kuharo",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ڏيهي",
+   "roman": "dehi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "پڃر",
+   "roman": "panaru",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "پاپڙ",
+   "roman": "paparu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "نوترو",
+   "roman": "notiro",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "جوکو",
+   "roman": "jokho",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "جوکم",
+   "roman": "jokhimu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ڇوڙڻ",
+   "roman": "choranu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ڪتب",
+   "roman": "katabu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ڪانئر",
+   "roman": "kairu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ڪٽڻ",
+   "roman": "kutanu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "گنوائڻ",
+   "roman": "gavainu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ڪڏڻ",
+   "roman": "kudanu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ڳرهڻ",
+   "roman": "gurahanu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "گجڻ",
+   "roman": "gajanu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ڀاڄائي",
+   "roman": "bhajai",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "نڻن",
+   "roman": "nunina",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ويڄ",
+   "roman": "veju",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "سالو",
+   "roman": "salo",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ڪنگڻ",
+   "roman": "kanganu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ڪنگڻي",
+   "roman": "kangini",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ڄڃ",
+   "roman": "jana",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "پوشاڪ",
+   "roman": "posaka",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "انچلو",
+   "roman": "acilo",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "واڍو",
+   "roman": "vadho",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ڪويٽ",
+   "roman": "kauitu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "گانگٽ",
+   "roman": "gagatu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "جھنڊو",
+   "roman": "jhando",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "چٻڻ",
+   "roman": "cabanu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "چٻائڻ",
+   "roman": "cabainu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "چاٻو",
+   "roman": "cabo",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ماڻڪ",
+   "roman": "maniku",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ماڻڪي",
+   "roman": "maniki",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ڪنول",
+   "roman": "kavalu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ڏوهٽو",
+   "roman": "dohito",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "چاپڻ",
+   "roman": "capanu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "چڪڻ",
+   "roman": "cikanu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ڀنڊار",
+   "roman": "bhandaru",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ڄاهو",
+   "roman": "jao",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "سڻي",
+   "roman": "sini",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ڦار",
+   "roman": "pharu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "لهڻ",
+   "roman": "lahanu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ڪهڙو",
+   "roman": "kiharo",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "پائڻ",
+   "roman": "painu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "وڙڻ",
+   "roman": "varanu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ڇتر",
+   "roman": "chitaru",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "پڇڻ",
+   "roman": "puchanu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "سنيهو",
+   "roman": "saneho",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "سنيهڙو",
+   "roman": "saneharo",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ٻٻر",
+   "roman": "baburu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ٽنڊس",
+   "roman": "tindasu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ڍال",
+   "roman": "dhala",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ڳونٽ",
+   "roman": "gautu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "چوڙ",
+   "roman": "cura",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "چوٽ",
+   "roman": "cotu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ٻنڌڻ",
+   "roman": "bandhanu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ڇانئڻ",
+   "roman": "chainu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "جافر",
+   "roman": "jafaru",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ڏيڏر",
+   "roman": "dedaru",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ڏيڏري",
+   "roman": "dediri",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "گاڏو",
+   "roman": "gado",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "کاڄ",
+   "roman": "khaju",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ڳوٺ",
+   "roman": "gothu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "پسڻ",
+   "roman": "pasanu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "رديف",
+   "roman": "rdef",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "زلزلو",
+   "roman": "zalzalo",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "چالاڪ",
+   "roman": "calaku",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "کٽولو",
+   "roman": "khatolo",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "کٽ",
+   "roman": "khata",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "هٽ",
+   "roman": "hatu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "هٽي",
+   "roman": "hati",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "چيٺ",
+   "roman": "cetha",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ڌڪار",
+   "roman": "dhikara",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ڏوهه",
+   "roman": "dohu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ڏاڍ",
+   "roman": "dadhu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ڏاڍو",
+   "roman": "dadho",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "جاچڻ",
+   "roman": "jacanu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "اميد",
+   "roman": "umeda",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "قاعدو",
+   "roman": "qa'ido",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "تاڪيد",
+   "roman": "takidu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "صلاحڪار",
+   "roman": "salahakaru",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ايمان",
+   "roman": "imanu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "جھاز",
+   "roman": "jahazu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "جاڳه",
+   "roman": "jagaha",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "نهاري",
+   "roman": "nihari",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "پردو",
+   "roman": "pardo",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "پستو",
+   "roman": "pisto",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "پيالو",
+   "roman": "pialo",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "فڪر",
+   "roman": "fikiru",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ملڪ",
+   "roman": "mulku",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ميدو",
+   "roman": "maido",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "روزو",
+   "roman": "rozo",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "واعدو",
+   "roman": "va'ido",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ولائت",
+   "roman": "wilaitu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "حرڪت",
+   "roman": "harkata",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "وڇوڙڻ",
+   "roman": "vichoranu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "پٺاڻ",
+   "roman": "pathanu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "آکڻ",
+   "roman": "akhanu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ٻاجھان",
+   "roman": "bajha",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ڄاڃي",
+   "roman": "jani",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "لانگھو",
+   "roman": "langho",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ويڳاڻو",
+   "roman": "vegano",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ٽامو",
+   "roman": "tamo",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ڍڍ",
+   "roman": "dhiddu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ڏنگڻ",
+   "roman": "danganu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "وهائڻ",
+   "roman": "vihainu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ڊکڻ",
+   "roman": "dakhanu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "کجڻ",
+   "roman": "khijanu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "منڍ",
+   "roman": "mundhu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "چمڻ",
+   "roman": "cumanu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ڪنجي",
+   "roman": "kunji",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ڪوٽار",
+   "roman": "kotaru",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ڏيڍي",
+   "roman": "dedhi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ڪوس",
+   "roman": "kosu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "گوکرو",
+   "roman": "gokhiru",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "سيڌو",
+   "roman": "sidho",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ڦاسي",
+   "roman": "phasi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ٻل",
+   "roman": "bali",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "چاٻي",
+   "roman": "cabi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ديول",
+   "roman": "devali",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "جئڻ",
+   "roman": "jianu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "وڙ",
+   "roman": "varu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "دوستو",
+   "roman": "dosto",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ڏاڏو",
+   "roman": "dado",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ٻوٿ",
+   "roman": "buthu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ٻولڻ",
+   "roman": "bolanu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "جويو",
+   "roman": "joyo",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "سنجهو",
+   "roman": "sanjho",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "𑋉𑋝𑋡𑋌𑋢",
+   "roman": "dasini",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "𑊺𑋟𑋛𑋚𑋣",
+   "roman": "kavalu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "مهندي",
+   "roman": "mahandi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "कंवलु",
+   "roman": "kavalu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ڌڻي",
+   "roman": "dhani",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "جنم",
+   "roman": "janamu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "जनमु",
+   "roman": "janamu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ٻوچ",
+   "roman": "bucu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "گديل",
+   "roman": "gadela",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "کاڄو",
+   "roman": "khaju",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "استري",
+   "roman": "istari",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "پگھار",
+   "roman": "pagharu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "نيلام",
+   "roman": "nilamu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "صابڻ",
+   "roman": "sabunu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "विहांउ",
+   "roman": "vihau",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "टपाल",
+   "roman": "tapala",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "सउ",
+   "roman": "sau",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "صفحو",
+   "roman": "safho",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "لفافو",
+   "roman": "lifafo",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "مسئلو",
+   "roman": "mas'alo",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "هنڌ",
+   "roman": "handhu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "سڳورو",
+   "roman": "sagoro",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "اناناس",
+   "roman": "ananasu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "امڪان",
+   "roman": "imkanu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ڳڀڻ",
+   "roman": "gabhini",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "हूअ",
+   "roman": "hua",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ليک",
+   "roman": "lekhu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "घोड़ी",
+   "roman": "ghori",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "नथ",
+   "roman": "natha",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "𑋀𑋟𑋈𑋣",
+   "roman": "candu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "وانڌو",
+   "roman": "vandho",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "कल्ह",
+   "roman": "kalha",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "آرتي",
+   "roman": "arati",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "خرمو",
+   "roman": "xurmo",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ٻلهڻ",
+   "roman": "bulhani",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ٽپال",
+   "roman": "tapala",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "بجلي",
+   "roman": "bijili",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "چانهه",
+   "roman": "canhi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ڪروڙ",
+   "roman": "kiroru",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "لوندڙي",
+   "roman": "laundiri",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ميڄالو",
+   "roman": "mejalo",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ڪپار",
+   "roman": "kaparu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "کاڏي",
+   "roman": "khadi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ڄاڙي",
+   "roman": "jari",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "𑊺𑋡𑋍𑋠𑋔𑋣",
+   "roman": "kitabu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "𑊺𑋣𑋙𑋪𑋝𑋢",
+   "roman": "kursi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ڪرسي",
+   "roman": "kursi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ڪيلو",
+   "roman": "kelo",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "𑊺𑋥𑋚𑋧",
+   "roman": "kelo",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "𑋖𑋡𑋍𑋡",
+   "roman": "bhiti",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "𑋄𑋠𑋟𑋄𑋣",
+   "roman": "jhanjhu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "𑋂𑋣𑋗𑋧",
+   "roman": "jumo",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "کير",
+   "roman": "khiru",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "𑊻𑋢𑋙𑋣",
+   "roman": "khiru",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "𑊻𑋥𑋑𑋧",
+   "roman": "kheno",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "𑋏𑋛𑋠",
+   "roman": "dava",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "𑋏𑋛𑋠𑊻𑋩𑋠𑋑𑋧",
+   "roman": "davaxano",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "سڪو",
+   "roman": "siko",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "راڻي",
+   "roman": "rani",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "سهس",
+   "roman": "sahasu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "सहसु",
+   "roman": "sahasu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "असीं",
+   "roman": "asi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "हीअ",
+   "roman": "hia",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "आउं",
+   "roman": "au",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "توهين",
+   "roman": "tavhi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "तव्हीं",
+   "roman": "tavhi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "इहो",
+   "roman": "iho",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "उहो",
+   "roman": "uho",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "هئڻ",
+   "roman": "huanu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ارتوار",
+   "roman": "artavaru",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "مصلو",
+   "roman": "musallo",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "واڱڻ",
+   "roman": "vananu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "छोकिरो",
+   "roman": "chokiro",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ڇوڪري",
+   "roman": "chokiri",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "छोकिरी",
+   "roman": "chokiri",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "आहियां",
+   "roman": "ahiya",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "آهيان",
+   "roman": "ahia",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "نمستي",
+   "roman": "namaste",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "مهرباني",
+   "roman": "mihirbani",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "وري",
+   "roman": "vari",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "سرنامو",
+   "roman": "sarnamo",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ڪلاڪ",
+   "roman": "kalaku",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "نيرن",
+   "roman": "nerani",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ڪڇ",
+   "roman": "kachu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "آنهين",
+   "roman": "ae",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "آهيون",
+   "roman": "ahiu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "آهيو",
+   "roman": "ahio",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "آنهن",
+   "roman": "ahini",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "هيس",
+   "roman": "huyasi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "هئين",
+   "roman": "hune",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ٻڌو",
+   "roman": "budho",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "حڪومت",
+   "roman": "hukumata",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "گھڻو",
+   "roman": "ghano",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "گهڙيال",
+   "roman": "gariyalu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "دواخانو",
+   "roman": "davaxano",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "کينو",
+   "roman": "kheno",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ڀاڱو",
+   "roman": "bhano",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "جھانجه",
+   "roman": "jhaju",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "شادي",
+   "roman": "sadi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "گھوٽ",
+   "roman": "ghotu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "مڱڻو",
+   "roman": "manino",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "وليمو",
+   "roman": "valimo",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ٻيٽ",
+   "roman": "betu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "رپيو",
+   "roman": "rupaio",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "پيسو",
+   "roman": "paiso",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ٻوڏ",
+   "roman": "bodi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "وڄ",
+   "roman": "viju",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "هرڻ",
+   "roman": "haranu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ॿेटु",
+   "roman": "betu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ماڪوڙو",
+   "roman": "makoro",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "پوپٽ",
+   "roman": "popatu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ڍڳي",
+   "roman": "dhagi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "لغڙ",
+   "roman": "lagaru",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "پونگڙو",
+   "roman": "pungiro",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "آکيرو",
+   "roman": "akhero",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "وهاڻو",
+   "roman": "vihano",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "هنداڻو",
+   "roman": "hindano",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "हथु",
+   "roman": "hathu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ٿو",
+   "roman": "tho",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "वञणु",
+   "roman": "vananu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "گيت",
+   "roman": "gitu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "नाहे",
+   "roman": "nahe",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ماستر",
+   "roman": "mastaru",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ڪاپي",
+   "roman": "kapi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "بمبئي",
+   "roman": "bambai",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "مڇر",
+   "roman": "macharu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "نارنگي",
+   "roman": "narangi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ٽماٽو",
+   "roman": "tamato",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ٿوم",
+   "roman": "thuma",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ادرڪ",
+   "roman": "adraka",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ڀاڄي",
+   "roman": "bhaji",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "پٽاٽو",
+   "roman": "patato",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "موڪل",
+   "roman": "mokala",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "سڀاڻي",
+   "roman": "subhani",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ساڙھي",
+   "roman": "sarhi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ڏيکارڻ",
+   "roman": "dekharanu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ماءُ",
+   "roman": "mau",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "نانو",
+   "roman": "nano",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "مامي",
+   "roman": "mami",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "مامو",
+   "roman": "mamo",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ماسڙ",
+   "roman": "masaru",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ماسات",
+   "roman": "masatu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ماروٽ",
+   "roman": "marotu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "پڦي",
+   "roman": "puphi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "سهڻو",
+   "roman": "suhino",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ناني",
+   "roman": "nani",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "چاچو",
+   "roman": "caco",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "چاچي",
+   "roman": "caci",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "سوٽ",
+   "roman": "sautu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "پڦڙ",
+   "roman": "pupharu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "پٽ",
+   "roman": "putu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "بورچيخانو",
+   "roman": "borcixano",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ڀڳوان",
+   "roman": "bhagvanu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "پلاءُ",
+   "roman": "pulau",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "سيرو",
+   "roman": "siro",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ڀاڙو",
+   "roman": "bharo",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "جاڳڻ",
+   "roman": "jagnu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "اڪيلو",
+   "roman": "akelo",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "اڳلو",
+   "roman": "agilo",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ٻڪري",
+   "roman": "bakiri",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "اپريل",
+   "roman": "aprelu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "چقندر",
+   "roman": "cuqandaru",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ڪريلو",
+   "roman": "karelo",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "گرمي",
+   "roman": "garmi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ٻيلو",
+   "roman": "belo",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "زراف",
+   "roman": "zarafu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "کنڀي",
+   "roman": "khubhi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "گوگڙو",
+   "roman": "gogiru",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "مڇ",
+   "roman": "mucha",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ڏينڀو",
+   "roman": "dimbhu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "برفي",
+   "roman": "barfi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "پرڀو",
+   "roman": "prabhu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "وهنجڻ",
+   "roman": "vihinjanu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "وٺڻ",
+   "roman": "vathanu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "سرءُ",
+   "roman": "sarau",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ماڪ",
+   "roman": "maka",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "سستو",
+   "roman": "sasuto",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "مهانگو",
+   "roman": "mahango",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "چانھ",
+   "roman": "cahi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "مهينو",
+   "roman": "mahino",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ٿيلو",
+   "roman": "thelo",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "پنو",
+   "roman": "pano",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "چشمو",
+   "roman": "casmo",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "पनीरु",
+   "roman": "paniru",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "पनो",
+   "roman": "pano",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ڇانهين",
+   "roman": "chahi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "साईं",
+   "roman": "sai",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "پنکو",
+   "roman": "pankho",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ڪٻٽ",
+   "roman": "kabatu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "پٽي",
+   "roman": "pati",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "گوري",
+   "roman": "gori",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "چارو",
+   "roman": "caro",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "رهڻ",
+   "roman": "rahanu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "रहणु",
+   "roman": "rahanu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "رهائڻ",
+   "roman": "rahainu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "रहाइणु",
+   "roman": "rahainu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "گهوڙو",
+   "roman": "goro",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ڄڀ",
+   "roman": "jibha",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ॼिभ",
+   "roman": "jibha",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "फ़र्शु",
+   "roman": "farsu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "نٿ",
+   "roman": "natha",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "نٿڻ",
+   "roman": "nathanu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "नथणु",
+   "roman": "nathanu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ڇت",
+   "roman": "chiti",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ريت",
+   "roman": "riti",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "لمحو",
+   "roman": "lamho",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ڇلو",
+   "roman": "chalo",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ڪمرو",
+   "roman": "kamiro",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "خوراڪ",
+   "roman": "xoraka",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "नकु",
+   "roman": "naku",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "अखि",
+   "roman": "akhi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "فائدو",
+   "roman": "faido",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "सुवालु",
+   "roman": "sualu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "شڪل",
+   "roman": "sikili",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "शिकिलि",
+   "roman": "sikili",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ھندو",
+   "roman": "hindu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "جڻيو",
+   "roman": "janyo",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "दर्वाज़ो",
+   "roman": "darvazo",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ॼेठु",
+   "roman": "jethu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "گھڙي",
+   "roman": "ghari",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ڇٽي",
+   "roman": "chati",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "छटी",
+   "roman": "chati",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "وڪيل",
+   "roman": "vakilu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "वकीलु",
+   "roman": "vakilu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ساٿي",
+   "roman": "sathi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "مالهي",
+   "roman": "malhi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "पखी",
+   "roman": "pakhi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "مٽ",
+   "roman": "matu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "मटु",
+   "roman": "matu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "उठु",
+   "roman": "uthu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "गुलु",
+   "roman": "gulu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "किताबु",
+   "roman": "kitabu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ڦل",
+   "roman": "phalu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "फलु",
+   "roman": "phalu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "फुलु",
+   "roman": "phulu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "कनु",
+   "roman": "kanu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "सूफ़ु",
+   "roman": "sufu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "सख़ी",
+   "roman": "saxi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "माण्हूं",
+   "roman": "manhu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ڄمون",
+   "roman": "jamu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ॼमूं",
+   "roman": "jamu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ڏاڙهون",
+   "roman": "darhu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "چيلهه",
+   "roman": "celhi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "चेल्हि",
+   "roman": "celhi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "कमरि",
+   "roman": "kamari",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "मखि",
+   "roman": "makhi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "भिति",
+   "roman": "bhiti",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "खाइणु",
+   "roman": "khainu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "पिअणु",
+   "roman": "pianu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "پيلو",
+   "roman": "pilo",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "पीलो",
+   "roman": "pilo",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "نيرو",
+   "roman": "niro",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "अछो",
+   "roman": "acho",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "कारो",
+   "roman": "karo",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "क़लमु",
+   "roman": "qalamu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ڳالهه",
+   "roman": "galhi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ॻाल्हि",
+   "roman": "galhi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "گڏهه",
+   "roman": "gadahu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "गॾहु",
+   "roman": "gadahu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "टंग",
+   "roman": "taga",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ज़ाल",
+   "roman": "zala",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "پڳ",
+   "roman": "paga",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "पॻ",
+   "roman": "paga",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ٻانهن",
+   "roman": "baha",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "مالها",
+   "roman": "malha",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ख़िआलु",
+   "roman": "xialu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "साहिबु",
+   "roman": "sahibu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ليڪ",
+   "roman": "lika",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "नांगु",
+   "roman": "nangu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "نانگڻ",
+   "roman": "nangini",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "नांगिणि",
+   "roman": "nangini",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "सपु",
+   "roman": "sapu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "गाॾो",
+   "roman": "gado",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ٿالهي",
+   "roman": "thalhi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ٿالي",
+   "roman": "thali",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ڄار",
+   "roman": "jaru",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ॼारु",
+   "roman": "jaru",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ॿकिरी",
+   "roman": "bakiri",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ٻڪر",
+   "roman": "bakaru",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ॿकरु",
+   "roman": "bakaru",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ٻڪرو",
+   "roman": "bakiro",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ॿकिरो",
+   "roman": "bakiro",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "جتي",
+   "roman": "juti",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "जुती",
+   "roman": "juti",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "शहरु",
+   "roman": "saharu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "नगरु",
+   "roman": "nagaru",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "परु",
+   "roman": "paru",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "هفتو",
+   "roman": "hafto",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "पर्दो",
+   "roman": "pardo",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ॾाॾो",
+   "roman": "dado",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ڏاڏي",
+   "roman": "dadi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ॾाॾी",
+   "roman": "dadi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "جوڙو",
+   "roman": "joro",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ٽوڪرو",
+   "roman": "tokiro",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "टोकिरो",
+   "roman": "tokiro",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ڊائري",
+   "roman": "dairi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "روشني",
+   "roman": "rosani",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "रोशनु",
+   "roman": "rosanu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "हिन",
+   "roman": "hina",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "हुन",
+   "roman": "huna",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "منهنجو",
+   "roman": "muhijo",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "تنهنجو",
+   "roman": "tuhijo",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "سائين",
+   "roman": "sai",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ڏهه",
+   "roman": "daha",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ॾह",
+   "roman": "daha",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ڇهه",
+   "roman": "chaha",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "يارهن",
+   "roman": "yaraha",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "यारहं",
+   "roman": "yaraha",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ڪارهن",
+   "roman": "karaha",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "कारहं",
+   "roman": "karaha",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ॿुड़ी",
+   "roman": "buri",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "हिकु",
+   "roman": "hiku",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "हिक",
+   "roman": "hika",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "टे",
+   "roman": "te",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "पंज",
+   "roman": "panja",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ٻارهن",
+   "roman": "baraha",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ॿारहं",
+   "roman": "baraha",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "تيرهن",
+   "roman": "teraha",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "तेरहं",
+   "roman": "teraha",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "چوڏهن",
+   "roman": "codaha",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "चोॾहं",
+   "roman": "codaha",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "پندرهن",
+   "roman": "pandraha",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "पंद्रहं",
+   "roman": "pandraha",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "سورهن",
+   "roman": "soraha",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "सोरहं",
+   "roman": "soraha",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "سترهن",
+   "roman": "satraha",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "सत्रहं",
+   "roman": "satraha",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ارڙهن",
+   "roman": "arraha",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "اوڻيهه",
+   "roman": "uniha",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ऊणीह",
+   "roman": "uniha",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ويهه",
+   "roman": "viha",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "वीह",
+   "roman": "viha",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ٽيهه",
+   "roman": "tiha",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "टीह",
+   "roman": "tiha",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "چاليهه",
+   "roman": "caliha",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "चालीह",
+   "roman": "caliha",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "पंजाह",
+   "roman": "panjah",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "سٺ",
+   "roman": "sathi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "सठि",
+   "roman": "sathi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "सतरि",
+   "roman": "satari",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "اسي",
+   "roman": "asi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ڪلاس",
+   "roman": "kilasu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "بورڊ",
+   "roman": "bordu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "شاباس",
+   "roman": "sabasi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "शाबासि",
+   "roman": "sabasi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ڊسٽر",
+   "roman": "dastaru",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "پين",
+   "roman": "pena",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "मास्तरु",
+   "roman": "mastaru",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "آئينو",
+   "roman": "aino",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "آرسي",
+   "roman": "arisi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "بالٽي",
+   "roman": "balti",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "پيٽي",
+   "roman": "peti",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "اسڪول",
+   "roman": "iskulu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "स्कूलु",
+   "roman": "skulu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "शागिर्दु",
+   "roman": "sagirdu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "सुहिणो",
+   "roman": "suhino",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "नंढो",
+   "roman": "nandho",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ڪيترو",
+   "roman": "ketiro",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "केतिरो",
+   "roman": "ketiro",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "कमिरो",
+   "roman": "kamiro",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "شاگردن",
+   "roman": "sagirdani",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ڪمرا",
+   "roman": "kamira",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ڪمري",
+   "roman": "kamire",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ڪمرن",
+   "roman": "kamirani",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "جوڙا",
+   "roman": "jora",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "جوڙي",
+   "roman": "jore",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "جوڙن",
+   "roman": "jorani",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "बहिसु",
+   "roman": "bahisu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "آفيس",
+   "roman": "afisa",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "आफ़ीस",
+   "roman": "afisa",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "दफ़्तरु",
+   "roman": "daftaru",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "तख़्तु",
+   "roman": "taxtu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "बि",
+   "roman": "bi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "پڻ",
+   "roman": "puni",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ऐं",
+   "roman": "ai",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "सभु",
+   "roman": "sabhu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "سمورو",
+   "roman": "samuro",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "समूरो",
+   "roman": "samuro",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "वॾो",
+   "roman": "vado",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "केरु",
+   "roman": "keru",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "باسڻ",
+   "roman": "basanu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "امتحانن",
+   "roman": "imtihanani",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "نوڪري",
+   "roman": "nokiri",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "सवारु",
+   "roman": "savaru",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "چڱو",
+   "roman": "cano",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "चङो",
+   "roman": "cano",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "घटि",
+   "roman": "ghati",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "وڌيڪ",
+   "roman": "vadhika",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "वधीक",
+   "roman": "vadhika",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "واقفيت",
+   "roman": "vaqifyata",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "सिर्फ़ु",
+   "roman": "sirfu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "शींहुं",
+   "roman": "sihu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ڦڪو",
+   "roman": "phiko",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "फिको",
+   "roman": "phiko",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "حملو",
+   "roman": "hamlo",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ڌيان",
+   "roman": "dhyanu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "گوبي",
+   "roman": "gobi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "گڏي",
+   "roman": "gudi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "اٻاسي",
+   "roman": "ubasi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "گھنڊ",
+   "roman": "ghindu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "اڏام",
+   "roman": "udama",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "لفظن",
+   "roman": "lafzani",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "موڪلڻ",
+   "roman": "mokilanu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "वटि",
+   "roman": "vati",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "जेकॾहिं",
+   "roman": "jekadahi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "فلمون",
+   "roman": "filmu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ڪوريئڙو",
+   "roman": "koriyaro",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "تلاءُ",
+   "roman": "talau",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ڪاڪو",
+   "roman": "kako",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ٽوال",
+   "roman": "tuvalu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "सुंघणु",
+   "roman": "sunghanu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "سيٽي",
+   "roman": "siti",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "پپيتو",
+   "roman": "papito",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "𑋝𑋡𑋂𑋣",
+   "roman": "siju",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "𑊰𑋟𑋔𑋣",
+   "roman": "ambu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "𑋛𑋌𑋣",
+   "roman": "vanu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "𑋝𑋡𑊿𑋢",
+   "roman": "sini",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "𑊱𑋝",
+   "roman": "asa",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "𑊾𑋙𑋣",
+   "roman": "gharu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "نياڻي",
+   "roman": "niyani",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ڪاڪوس",
+   "roman": "kakusa",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ڏاڪڻ",
+   "roman": "dakani",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "چريو",
+   "roman": "caryo",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "حورن",
+   "roman": "huruni",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "پونم",
+   "roman": "punama",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "𑋕𑋤𑋆𑋧",
+   "roman": "buto",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "𑊼𑋠𑋉𑋢",
+   "roman": "gadi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "راڳ",
+   "roman": "ragu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ورهاڱو",
+   "roman": "virhano",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ايڪتا",
+   "roman": "ekita",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "فلسفو",
+   "roman": "falsafo",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "بلڪل",
+   "roman": "bilkulu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "سالگره",
+   "roman": "saligir",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "هوشيار",
+   "roman": "hosiyaru",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "तमामु",
+   "roman": "tamamu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "پاڻ",
+   "roman": "pana",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "पाण",
+   "roman": "pana",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "रंगु",
+   "roman": "rangu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "आबशार",
+   "roman": "absara",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "पसंदि",
+   "roman": "pasandi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "राजपूतु",
+   "roman": "rajputu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ॾंदु",
+   "roman": "dadu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ठकुरु",
+   "roman": "thakuru",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "جائدادون",
+   "roman": "jaidadu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "جائدادن",
+   "roman": "jaidaduni",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "دوستن",
+   "roman": "dostani",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ناٽڪ",
+   "roman": "nataku",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ساهت",
+   "roman": "sahitu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "اجرڪ",
+   "roman": "ajiraka",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "سگهڻ",
+   "roman": "saghanu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "सघणु",
+   "roman": "saghanu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "توڙي",
+   "roman": "tore",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "هجڻ",
+   "roman": "hujanu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "हुजणु",
+   "roman": "hujanu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "پنجاهه",
+   "roman": "panjaha",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "उस्तादु",
+   "roman": "ustadu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ॿिली",
+   "roman": "bili",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "𑊺𑋑𑋣",
+   "roman": "kanu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "تنبو",
+   "roman": "tabu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "आचरु",
+   "roman": "acaru",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "अर्तवारु",
+   "roman": "artavaru",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "सूमरु",
+   "roman": "sumaru",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "अङारो",
+   "roman": "anaro",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "𑋏𑋛𑋠𑋝𑋠𑋂𑋩𑋢",
+   "roman": "davasazi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "अर्बा",
+   "roman": "arba",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ٻڌر",
+   "roman": "budharu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ॿुधरु",
+   "roman": "budharu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ख़मीस",
+   "roman": "xamisa",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "وسپت",
+   "roman": "vispati",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "विस्पति",
+   "roman": "vispati",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "जुमो",
+   "roman": "jumo",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "گهوڙي",
+   "roman": "gori",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ٻلو",
+   "roman": "bilo",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ॿिलो",
+   "roman": "bilo",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "𑋏𑋛𑋠𑋝𑋠𑋂𑋩𑋣",
+   "roman": "davasazu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "𑊰𑊵𑋟",
+   "roman": "au",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "𑋗𑋠𑋗𑋧",
+   "roman": "mamo",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "شيشو",
+   "roman": "siso",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "शीशो",
+   "roman": "siso",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "कॿटु",
+   "roman": "kabatu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "الماڙي",
+   "roman": "almari",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "अल्माड़ी",
+   "roman": "almari",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ڪپڙو",
+   "roman": "kapiro",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "कपिड़ो",
+   "roman": "kapiro",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "𑋝𑋡𑊺𑋧",
+   "roman": "siko",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "پينسل",
+   "roman": "pensil",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "सुबुहु",
+   "roman": "subuhu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "𑊰𑊺𑋠𑋙𑋪𑋎𑋧",
+   "roman": "akartho",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "𑋗𑋠𑋟",
+   "roman": "ma",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "𑊰𑊺𑋣𑋚𑋣",
+   "roman": "akulu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "𑋔𑋝𑋙𑋣",
+   "roman": "basaru",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ख़राबु",
+   "roman": "xarabu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ڪڪڙ",
+   "roman": "kukuru",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "कुकुड़ु",
+   "roman": "kukuru",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "कुकिड़ि",
+   "roman": "kukiri",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "رٻڙ",
+   "roman": "rabaru",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "र​ॿड़ु",
+   "roman": "rabaru",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "𑋍𑋤𑋟",
+   "roman": "tu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "जानिवरु",
+   "roman": "janivaru",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "فراسي",
+   "roman": "farasi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "फ़रासी",
+   "roman": "farasi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ॾियारी",
+   "roman": "diyari",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "चाॿी",
+   "roman": "cabi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "गोगिड़ू",
+   "roman": "gogiru",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ڪرايو",
+   "roman": "kirayo",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ڪرائو",
+   "roman": "kirao",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ڪلف",
+   "roman": "kulfu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "कुल्फ़ु",
+   "roman": "kulfu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "मसु",
+   "roman": "masu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "بورچي",
+   "roman": "borci",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "बोर्ची",
+   "roman": "borci",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "𑋛𑋓𑋩𑋠",
+   "roman": "vafa",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "रोज़ो",
+   "roman": "rozo",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "उपवासु",
+   "roman": "upavasu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "اوڀر",
+   "roman": "obharu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "आवाज़ु",
+   "roman": "avazu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "𑊸𑋖𑋙𑋣",
+   "roman": "obharu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "𑊴𑋍𑋙𑋣",
+   "roman": "utaru",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "𑋉𑊻𑋌𑋣",
+   "roman": "dakhanu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "𑊱𑋝𑋪𑋗𑋠𑋑𑋣",
+   "roman": "asmanu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "𑊸𑋚𑋞𑋣",
+   "roman": "olahu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "कुतो",
+   "roman": "kuto",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "मेवो",
+   "roman": "mevo",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "𑋝𑋠𑋋𑋩𑋢",
+   "roman": "sarhi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ٽپالي",
+   "roman": "tapali",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "टपाली",
+   "roman": "tapali",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ٽوپي",
+   "roman": "topi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "پادري",
+   "roman": "padiri",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "पादिरी",
+   "roman": "padiri",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "𑋝𑋤𑋗𑋙𑋣",
+   "roman": "sumaru",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "𑋒𑊻𑋢",
+   "roman": "pakhi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ڪپ",
+   "roman": "kapu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "𑊺𑋒𑋣",
+   "roman": "kapu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "𑋗𑋧𑋍𑋢",
+   "roman": "moti",
    "source": "wiktionary-kaikki-cc-by-sa"
   }
  ]

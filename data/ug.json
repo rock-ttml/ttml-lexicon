@@ -1,7 +1,7 @@
 {
  "lang": "ug",
  "name": "维吾尔语",
- "count": 113,
+ "count": 1513,
  "entries": [
   {
    "text": "ئاپىرىلماق",
@@ -566,6 +566,7006 @@
   {
    "text": "ناباتات",
    "roman": "nabatat",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ئ",
+   "roman": "y",
+   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）"
+  },
+  {
+   "text": "ا",
+   "roman": "a",
+   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）"
+  },
+  {
+   "text": "ب",
+   "roman": "b",
+   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）"
+  },
+  {
+   "text": "ت",
+   "roman": "t",
+   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）"
+  },
+  {
+   "text": "ج",
+   "roman": "j",
+   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）"
+  },
+  {
+   "text": "خ",
+   "roman": "kh",
+   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）"
+  },
+  {
+   "text": "د",
+   "roman": "d",
+   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）"
+  },
+  {
+   "text": "ر",
+   "roman": "r",
+   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）"
+  },
+  {
+   "text": "ز",
+   "roman": "z",
+   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）"
+  },
+  {
+   "text": "س",
+   "roman": "s",
+   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）"
+  },
+  {
+   "text": "ش",
+   "roman": "sh",
+   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）"
+  },
+  {
+   "text": "غ",
+   "roman": "gh",
+   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）"
+  },
+  {
+   "text": "ف",
+   "roman": "f",
+   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）"
+  },
+  {
+   "text": "ق",
+   "roman": "q",
+   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）"
+  },
+  {
+   "text": "ك",
+   "roman": "k",
+   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）"
+  },
+  {
+   "text": "ل",
+   "roman": "l",
+   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）"
+  },
+  {
+   "text": "م",
+   "roman": "m",
+   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）"
+  },
+  {
+   "text": "ن",
+   "roman": "n",
+   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）"
+  },
+  {
+   "text": "و",
+   "roman": "w",
+   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）"
+  },
+  {
+   "text": "ى",
+   "roman": "a",
+   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）"
+  },
+  {
+   "text": "ي",
+   "roman": "y",
+   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）"
+  },
+  {
+   "text": "پ",
+   "roman": "p",
+   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）"
+  },
+  {
+   "text": "چ",
+   "roman": "ch",
+   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）"
+  },
+  {
+   "text": "گ",
+   "roman": "g",
+   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）"
+  },
+  {
+   "text": "ھ",
+   "roman": "h",
+   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）"
+  },
+  {
+   "text": "we",
+   "roman": "we",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "u",
+   "roman": "u",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "نام",
+   "roman": "nam",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "su",
+   "roman": "su",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "sen",
+   "roman": "sen",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "نان",
+   "roman": "nan",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "Uyghur",
+   "roman": "uyghur",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "bala",
+   "roman": "bala",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "erk",
+   "roman": "erk",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "بازار",
+   "roman": "bazar",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "تالا",
+   "roman": "tala",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "لال",
+   "roman": "lal",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "су",
+   "roman": "su",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "چوت",
+   "roman": "chot",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "دوست",
+   "roman": "dost",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "خوش",
+   "roman": "xosh",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "һава",
+   "roman": "hawa",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "سال",
+   "roman": "sal",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "бир",
+   "roman": "bir",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "لەيتەكس",
+   "roman": "leyteks",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "نېفىت",
+   "roman": "nefit",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "باغ",
+   "roman": "bagh",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "گاز",
+   "roman": "gaz",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "جان",
+   "roman": "jan",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "بادام",
+   "roman": "badam",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "قول",
+   "roman": "qol",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "تار",
+   "roman": "tar",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "غاز",
+   "roman": "ghaz",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "orman",
+   "roman": "orman",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "جا",
+   "roman": "ja",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ناز",
+   "roman": "naz",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "بانداژ",
+   "roman": "bandazh",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "رادون",
+   "roman": "radon",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "توپ",
+   "roman": "top",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "burun",
+   "roman": "burun",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "موم",
+   "roman": "mom",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "жил",
+   "roman": "zhil",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "üzüm",
+   "roman": "uzum",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "داستان",
+   "roman": "dastan",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "лимон",
+   "roman": "limon",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "پارچە",
+   "roman": "parche",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "erke",
+   "roman": "erke",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ئۇيغۇرچە",
+   "roman": "uyghurche",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "كارۋات",
+   "roman": "karwat",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "مايمۇن",
+   "roman": "maymun",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ئېيىق",
+   "roman": "eyiq",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ۋەلسىپىت",
+   "roman": "welsipit",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ئىت",
+   "roman": "it",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ئۈزۈم",
+   "roman": "uzum",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "قۇدۇق",
+   "roman": "quduq",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ۋىتامىن",
+   "roman": "witamin",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "چىش",
+   "roman": "chish",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "چېركاۋ",
+   "roman": "cherkaw",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "پىشلاق",
+   "roman": "pishlaq",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "چاي",
+   "roman": "chay",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "پويىز",
+   "roman": "poyiz",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "يۇلتۇز",
+   "roman": "yultuz",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "يىلان",
+   "roman": "yilan",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "يالغان",
+   "roman": "yalghan",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ھەپتە",
+   "roman": "hepte",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ھايات",
+   "roman": "hayat",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ھېكايە",
+   "roman": "hekaye",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ھەيكەل",
+   "roman": "heykel",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "مۈشۈك",
+   "roman": "mushuk",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "لۇغەت",
+   "roman": "lughet",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "كۆل",
+   "roman": "kol",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "قۇم",
+   "roman": "qum",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "سۇ",
+   "roman": "su",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "سۈت",
+   "roman": "sut",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "سۈلھ",
+   "roman": "sulh",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ئەرەب",
+   "roman": "ereb",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "تۆگە",
+   "roman": "toge",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "تۈلكە",
+   "roman": "tulke",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "تىيىن",
+   "roman": "tiyin",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "تاش",
+   "roman": "tash",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "تاماق",
+   "roman": "tamaq",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "بۇقا",
+   "roman": "buqa",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ئۆي",
+   "roman": "oy",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ئۇرۇش",
+   "roman": "urush",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ئات",
+   "roman": "at",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "نېمىس",
+   "roman": "nemis",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "قان",
+   "roman": "qan",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "қазан",
+   "roman": "qazan",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "تاج",
+   "roman": "taj",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "بالا",
+   "roman": "bala",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "بور",
+   "roman": "bor",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "بار",
+   "roman": "bar",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ئارام",
+   "roman": "aram",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "نۆل",
+   "roman": "nol",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "بىر",
+   "roman": "bir",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ئىككى",
+   "roman": "ikki",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ئۈچ",
+   "roman": "uch",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "باش",
+   "roman": "bash",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "خان",
+   "roman": "xan",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "قوي",
+   "roman": "qoy",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "كۆز",
+   "roman": "koz",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "тағ",
+   "roman": "tagh",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "كوسا",
+   "roman": "kosa",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "Әрмәнстан",
+   "roman": "ermenstan",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "كور",
+   "roman": "kor",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ئالما",
+   "roman": "alma",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "yil",
+   "roman": "yil",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "бала",
+   "roman": "bala",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "шәһәр",
+   "roman": "sheher",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "бурун",
+   "roman": "burun",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "سان",
+   "roman": "san",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "سامان",
+   "roman": "saman",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ئادەم",
+   "roman": "adem",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "تەخسە",
+   "roman": "texse",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "چاشكا",
+   "roman": "chashka",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "چوكا",
+   "roman": "choka",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "دەپتەر",
+   "roman": "depter",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ژۇرنال",
+   "roman": "zhurnal",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "قەغەز",
+   "roman": "qeghez",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "كىتاب",
+   "roman": "kitab",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "كىچىك",
+   "roman": "kichik",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "قايسى",
+   "roman": "qaysi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "كىم",
+   "roman": "kim",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "گېزىت",
+   "roman": "gezit",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "луғәт",
+   "roman": "lughet",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ئادىل",
+   "roman": "adil",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "قەلەم",
+   "roman": "qelem",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "تەرجىمە",
+   "roman": "terjime",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "тәрҗимә",
+   "roman": "terjime",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ئەركىن",
+   "roman": "erkin",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ئەمەس",
+   "roman": "emes",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "لەڭمەن",
+   "roman": "lengmen",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "تۆت",
+   "roman": "tot",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ئىككىنچى",
+   "roman": "ikkinchi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ئۈچىنچى",
+   "roman": "uchinchi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "بىرىنچى",
+   "roman": "birinchi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "تۆتىنچى",
+   "roman": "totinchi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "مەن",
+   "roman": "men",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "بىز",
+   "roman": "biz",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "مېنىڭ",
+   "roman": "mening",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "بىزنىڭ",
+   "roman": "bizning",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "مېنى",
+   "roman": "meni",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "بىزنى",
+   "roman": "bizni",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ماڭا",
+   "roman": "ma'nga",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "بىزگە",
+   "roman": "bizge",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "مەندە",
+   "roman": "mende",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "بىزدە",
+   "roman": "bizde",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "مەندىن",
+   "roman": "mendin",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "بىزدىن",
+   "roman": "bizdin",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ئۇ",
+   "roman": "u",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ئۇلار",
+   "roman": "ular",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ئۇنىڭ",
+   "roman": "uning",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ئۇنى",
+   "roman": "uni",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ئۇنىڭغا",
+   "roman": "uninggha",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ئۇنىڭدا",
+   "roman": "uningda",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ئۇنىڭدىن",
+   "roman": "uningdin",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ئۇلارنىڭ",
+   "roman": "ularning",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ئۇلارنى",
+   "roman": "ularni",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ئۇلارغا",
+   "roman": "ulargha",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ئۇلاردا",
+   "roman": "ularda",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ئۇلاردىن",
+   "roman": "ulardin",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "شۇ",
+   "roman": "shu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ئاۋۇ",
+   "roman": "awu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ئاشۇ",
+   "roman": "ashu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ماۋۇ",
+   "roman": "mawu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "مۇشۇ",
+   "roman": "mushu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "بۇ",
+   "roman": "bu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "күн",
+   "roman": "kun",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ياخشى",
+   "roman": "yaxshi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "فېۋرال",
+   "roman": "fewral",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "يانۋار",
+   "roman": "yanwar",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "مارت",
+   "roman": "mart",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "قۇلاق",
+   "roman": "qulaq",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "بۇرۇن",
+   "roman": "burun",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "تىل",
+   "roman": "til",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "چاچ",
+   "roman": "chach",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "تېرە",
+   "roman": "tere",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "سۆڭەك",
+   "roman": "so'ngek",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ئائىلە",
+   "roman": "a'ile",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "گۆش",
+   "roman": "gosh",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "زەيتۇن",
+   "roman": "zeytun",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "تاغ",
+   "roman": "tagh",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "مەكتەپ",
+   "roman": "mektep",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ئاق",
+   "roman": "aq",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "سائەت",
+   "roman": "sa'et",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "مەركىزىي",
+   "roman": "merkiziy",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "بۇلۇڭ",
+   "roman": "bulung",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ئۇنىۋېرسىتېتى",
+   "roman": "uniwersiteti",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "مىللەتلەر",
+   "roman": "milletler",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "نادان",
+   "roman": "nadan",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "مانتا",
+   "roman": "manta",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ئۇيغۇر",
+   "roman": "uyghur",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "باقماق",
+   "roman": "baqmaq",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "كوبالت",
+   "roman": "kobalt",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "بروم",
+   "roman": "brom",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "يود",
+   "roman": "yod",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "үзүм",
+   "roman": "uzum",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "بەك",
+   "roman": "bek",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "بەت",
+   "roman": "bet",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "باپ",
+   "roman": "bap",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "قار",
+   "roman": "qar",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ئىنگىلىز",
+   "roman": "in'giliz",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "موميا",
+   "roman": "momya",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "سۈپەت",
+   "roman": "supet",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ناشتا",
+   "roman": "nashta",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "بوستان",
+   "roman": "bostan",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "таш",
+   "roman": "tash",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ئالتە",
+   "roman": "alte",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "يەتتە",
+   "roman": "yette",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "سەككىز",
+   "roman": "sekkiz",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "توققۇز",
+   "roman": "toqquz",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "گۈڭگۈرت",
+   "roman": "gunggurt",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "گۇگۇت",
+   "roman": "gugut",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "كەچۈرۈڭ",
+   "roman": "kechurung",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "بەش",
+   "roman": "besh",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ئون",
+   "roman": "on",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "بەشىنچى",
+   "roman": "beshinchi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ئالتىنچى",
+   "roman": "altinchi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "يەتتىنچى",
+   "roman": "yettinchi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "سەككىزىنچى",
+   "roman": "sekkizinchi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "توققۇزىنچى",
+   "roman": "toqquzinchi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ئونىنچى",
+   "roman": "oninchi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "بانان",
+   "roman": "banan",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ئانا",
+   "roman": "ana",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "دادا",
+   "roman": "dada",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ياخشىمۇسىز",
+   "roman": "yaxshimusiz",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "نېمە",
+   "roman": "neme",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ياق",
+   "roman": "yaq",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ھەئە",
+   "roman": "he'e",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ياخشىمۇسىلەر",
+   "roman": "yaxshimusiler",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "پروفېسسور",
+   "roman": "professor",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "جەڭچى",
+   "roman": "jengchi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "خىزمەتچى",
+   "roman": "xizmetchi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ساقچى",
+   "roman": "saqchi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "شوپۇر",
+   "roman": "shopur",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ئىشچى",
+   "roman": "ishchi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ئېغىز",
+   "roman": "eghiz",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "پۇت",
+   "roman": "put",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "تاپشۇرۇق",
+   "roman": "tapshuruq",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "تېلېفون",
+   "roman": "telefon",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "تېلېۋىزور",
+   "roman": "telewizor",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "چاقىرغۇ",
+   "roman": "chaqirghu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "رەسىم",
+   "roman": "resim",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "قاش",
+   "roman": "qash",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "كومپيۇتېر",
+   "roman": "kompyuter",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ئىشخانا",
+   "roman": "ishxana",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "كىنوخانا",
+   "roman": "kinoxana",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "دوختۇرخانا",
+   "roman": "doxturxana",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "يانفون",
+   "roman": "yanfon",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "قوغۇن",
+   "roman": "qoghun",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "زىرە",
+   "roman": "zire",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "مۇئەللىم",
+   "roman": "mu'ellim",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ئوقۇتقۇچى",
+   "roman": "oqutquchi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "مۇئەللىمە",
+   "roman": "mu'ellime",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "جوزا",
+   "roman": "joza",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "چۈشۈرمەك",
+   "roman": "chushurmek",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ئاشخانا",
+   "roman": "ashxana",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ئەتە",
+   "roman": "ete",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "بۈگۈن",
+   "roman": "bugun",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "چىرايلىق",
+   "roman": "chirayliq",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "دەرسخانا",
+   "roman": "dersxana",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "دوپپا",
+   "roman": "doppa",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "شەنبە",
+   "roman": "shenbe",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "دۈشەنبە",
+   "roman": "dushenbe",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "سەيشەنبە",
+   "roman": "seyshenbe",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "چارشەنبە",
+   "roman": "charshenbe",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "پەيشەنبە",
+   "roman": "peyshenbe",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "جۈمە",
+   "roman": "jume",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "يەكشەنبە",
+   "roman": "yekshenbe",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "قانداق",
+   "roman": "qandaq",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "كاۋاپ",
+   "roman": "kawap",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "كونا",
+   "roman": "kona",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "يېڭى",
+   "roman": "ye'ngi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ھاۋا",
+   "roman": "hawa",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ھەم",
+   "roman": "hem",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ئوچۇق",
+   "roman": "ochuq",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "قامۇس",
+   "roman": "qamus",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "چۆل",
+   "roman": "chol",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "قارا",
+   "roman": "qara",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "خەنزۇ",
+   "roman": "xenzu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "خەنزۇچە",
+   "roman": "xenzuche",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ئېسىل",
+   "roman": "esil",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "يىگىرمە",
+   "roman": "yigirme",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ماگىزىن",
+   "roman": "magizin",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ناماز",
+   "roman": "namaz",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "نورۇز",
+   "roman": "noruz",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "بىلەن",
+   "roman": "bilen",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ئوغۇل",
+   "roman": "oghul",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "قىز",
+   "roman": "qiz",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "قاراچاي",
+   "roman": "qarachay",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ئاۋۋال",
+   "roman": "awwal",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ئەدەبىيات",
+   "roman": "edebiyat",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "بۇلاق",
+   "roman": "bulaq",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ئاغىنە",
+   "roman": "aghine",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "نۆلىنچى",
+   "roman": "nolinchi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ئوتتۇز",
+   "roman": "ottuz",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "قىرىق",
+   "roman": "qiriq",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ئەللىك",
+   "roman": "ellik",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ئاتمىش",
+   "roman": "atmish",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "يەتمىش",
+   "roman": "yetmish",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "سەكسەن",
+   "roman": "seksen",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "توقسان",
+   "roman": "toqsan",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "يۈز",
+   "roman": "yuz",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "مىڭ",
+   "roman": "ming",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "مىليون",
+   "roman": "milyon",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "مىلياردېر",
+   "roman": "milyarder",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "مىليارد",
+   "roman": "milyard",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "باغۋەنچىلىك",
+   "roman": "baghwenchilik",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "زىلزىلە",
+   "roman": "zilzile",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "دەرس",
+   "roman": "ders",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "لازا",
+   "roman": "laza",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "قىزىلمۇچ",
+   "roman": "qizilmuch",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "قىزىل",
+   "roman": "qizil",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "مۇرچ",
+   "roman": "murch",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ئانچە",
+   "roman": "anche",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "يىراق",
+   "roman": "yiraq",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "يېقىن",
+   "roman": "yeqin",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "شىركەت",
+   "roman": "shirket",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ئاداش",
+   "roman": "adash",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ئۈلپەت",
+   "roman": "ulpet",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "چايدان",
+   "roman": "chaydan",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "تېرموس",
+   "roman": "termos",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "тартма",
+   "roman": "tartma",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "милләт",
+   "roman": "millet",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "تاس",
+   "roman": "tas",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "كارۋان",
+   "roman": "karwan",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "بولماق",
+   "roman": "bolmaq",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "شوخلا",
+   "roman": "shoxla",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "پەمىدۇر",
+   "roman": "pemidur",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "تونۇر",
+   "roman": "tonur",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "يەڭگە",
+   "roman": "yengge",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "يىگىت",
+   "roman": "yigit",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ئوماق",
+   "roman": "omaq",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "قىزچاق",
+   "roman": "qizchaq",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "خەتتاتلىق",
+   "roman": "xettatliq",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "كۈلكىلىك",
+   "roman": "kulkilik",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "вә",
+   "roman": "we",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "پېئىل",
+   "roman": "pe'il",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ماروژنا",
+   "roman": "marozhna",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "خىتاي",
+   "roman": "xitay",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ئوقۇغۇچى",
+   "roman": "oqughuchi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "بىلمەك",
+   "roman": "bilmek",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ئۆلمەك",
+   "roman": "olmek",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ئوقۇماق",
+   "roman": "oqumaq",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ياسىماق",
+   "roman": "yasimaq",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "بارماق",
+   "roman": "barmaq",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ساق",
+   "roman": "saq",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "قۇش",
+   "roman": "qush",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "لوم",
+   "roman": "lom",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "باس",
+   "roman": "bas",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "көк",
+   "roman": "kok",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "иш",
+   "roman": "ish",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "تام",
+   "roman": "tam",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "توق",
+   "roman": "toq",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "يول",
+   "roman": "yol",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "يوق",
+   "roman": "yoq",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "پال",
+   "roman": "pal",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "زاپاس",
+   "roman": "zapas",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ئوبلاست",
+   "roman": "oblast",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ۋېلسىپىت",
+   "roman": "welsipit",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "جۇمھۇرىيەت",
+   "roman": "jumhuriyet",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "رەندە",
+   "roman": "rende",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ئاچقۇچ",
+   "roman": "achquch",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "دەرۋازا",
+   "roman": "derwaza",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "پېشانە",
+   "roman": "peshane",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "موگۇ",
+   "roman": "mogu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "چىڭسەي",
+   "roman": "chingsey",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "سۆز",
+   "roman": "soz",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ياشىماق",
+   "roman": "yashimaq",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "تاشماق",
+   "roman": "tashmaq",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ئەپسۇس",
+   "roman": "epsus",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ياز",
+   "roman": "yaz",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "уйғур",
+   "roman": "uyghur",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "قات",
+   "roman": "qat",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "كارىز",
+   "roman": "kariz",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "مول",
+   "roman": "mol",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "يولداش",
+   "roman": "yoldash",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ئايال",
+   "roman": "ayal",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ئەر",
+   "roman": "er",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ئارال",
+   "roman": "aral",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "يارا",
+   "roman": "yara",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "گۈل",
+   "roman": "gul",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "گۈللەر",
+   "roman": "guller",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "چېچەك",
+   "roman": "chechek",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ئىنەك",
+   "roman": "inek",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ئاسمان",
+   "roman": "asman",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "تىز",
+   "roman": "tiz",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ئەل",
+   "roman": "el",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "جاۋاب",
+   "roman": "jawab",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "يېشىل",
+   "roman": "yeshil",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "بىزنىڭكىلەر",
+   "roman": "bizningkiler",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "تاملار",
+   "roman": "tamlar",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ئۆيلەر",
+   "roman": "oyler",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ۇ",
+   "roman": "u",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "öy",
+   "roman": "oy",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "بىڭگۇر",
+   "roman": "binggur",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "سامسا",
+   "roman": "samsa",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "دۇتتار",
+   "roman": "duttar",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "تەمبۈر",
+   "roman": "tembur",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "پىياز",
+   "roman": "piyaz",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ئىلھام",
+   "roman": "ilham",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "قۇرت",
+   "roman": "qurt",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "كۆك",
+   "roman": "kok",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "يازماق",
+   "roman": "yazmaq",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ئۆگەنمەك",
+   "roman": "ogenmek",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ھازىر",
+   "roman": "hazir",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ھازىرقى",
+   "roman": "hazirqi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "مۇسۇلمان",
+   "roman": "musulman",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "مۇسۇلمانچە",
+   "roman": "musulmanche",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ئىقتىساد",
+   "roman": "iqtisad",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "لاياقەت",
+   "roman": "layaqet",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "لاياقەتلىك",
+   "roman": "layaqetlik",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "كىنىشكا",
+   "roman": "kinishka",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "سوۋغا",
+   "roman": "sowgha",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ئەگەر",
+   "roman": "eger",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "پۇل",
+   "roman": "pul",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "پاكىز",
+   "roman": "pakiz",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "پاك",
+   "roman": "pak",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "پاك-پاكىز",
+   "roman": "pak-pakiz",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ئەسقاتماق",
+   "roman": "esqatmaq",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "деңиз",
+   "roman": "de'ngiz",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ئىزدىمەك",
+   "roman": "izdimek",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "چۈشەنمەك",
+   "roman": "chushenmek",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "پاشا",
+   "roman": "pasha",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "راۋاپ",
+   "roman": "rawap",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "داپ",
+   "roman": "dap",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ساتار",
+   "roman": "satar",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ساپايى",
+   "roman": "sapayi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "غېجەك",
+   "roman": "ghejek",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "سۇناي",
+   "roman": "sunay",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ناغرا",
+   "roman": "naghra",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "بالىمان",
+   "roman": "baliman",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ئاپتاپپەرەس",
+   "roman": "aptapperes",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "مۇھەببەت",
+   "roman": "muhebbet",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "توپچى",
+   "roman": "topchi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ۋاپات",
+   "roman": "wapat",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "مۇھەررىر",
+   "roman": "muherrir",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ماكان",
+   "roman": "makan",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ئىش",
+   "roman": "ish",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ئىشلار",
+   "roman": "ishlar",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ئاداشلار",
+   "roman": "adashlar",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ئاراللار",
+   "roman": "arallar",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "مايمۇنلار",
+   "roman": "maymunlar",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "توپلار",
+   "roman": "toplar",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "دوستلار",
+   "roman": "dostlar",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "باغلار",
+   "roman": "baghlar",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "چىشلار",
+   "roman": "chishlar",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "غازلار",
+   "roman": "ghazlar",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "چايلار",
+   "roman": "chaylar",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "يىلانلار",
+   "roman": "yilanlar",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ھەپتىلەر",
+   "roman": "heptiler",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ھاياتلار",
+   "roman": "hayatlar",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "مۈشۈكلەر",
+   "roman": "mushukler",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "لۇغەتلەر",
+   "roman": "lughetler",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "كۆللەر",
+   "roman": "koller",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "قۇملار",
+   "roman": "qumlar",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "سۇلار",
+   "roman": "sular",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "سۈتلەر",
+   "roman": "sutler",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "تاشلار",
+   "roman": "tashlar",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "بۇقىلار",
+   "roman": "buqilar",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "قانلار",
+   "roman": "qanlar",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ئاسمانلار",
+   "roman": "asmanlar",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ئاغىنىلەر",
+   "roman": "aghiniler",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ئانىلار",
+   "roman": "anilar",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ئاپتاپپەرەسلەر",
+   "roman": "aptapperesler",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ئاچقۇچلار",
+   "roman": "achquchlar",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ئوقۇتقۇچىلار",
+   "roman": "oqutquchilar",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ئوقۇغۇچىلار",
+   "roman": "oqughuchilar",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ئىنەكلەر",
+   "roman": "inekler",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ئۇيغۇرلار",
+   "roman": "uyghurlar",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ئۈلپەتلەر",
+   "roman": "ulpetler",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ئەللەر",
+   "roman": "eller",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ئەپسۇسلار",
+   "roman": "epsuslar",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ئالمىلار",
+   "roman": "almilar",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ئۈزۈملەر",
+   "roman": "uzumler",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "قويلار",
+   "roman": "qoylar",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ئائىلىلەر",
+   "roman": "a'ililer",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "بالىلار",
+   "roman": "balilar",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "بالالار",
+   "roman": "balalar",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "بىلىملەر",
+   "roman": "bilimler",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "بىلىم",
+   "roman": "bilim",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "بىئەپ",
+   "roman": "bi'ep",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ئەپ",
+   "roman": "ep",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ئەپلەر",
+   "roman": "epler",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ئاتلار",
+   "roman": "atlar",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ئىسىم",
+   "roman": "isim",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ئۈزۈمنىڭ",
+   "roman": "uzumning",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ئۈزۈملەرنىڭ",
+   "roman": "uzumlerning",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ئۈزۈمنى",
+   "roman": "uzumni",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ئۈزۈملەرنى",
+   "roman": "uzumlerni",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ئۈزۈمگە",
+   "roman": "uzumge",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ئۈزۈملەرگە",
+   "roman": "uzumlerge",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ئۈزۈمدە",
+   "roman": "uzumde",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ئۈزۈملەردە",
+   "roman": "uzumlerde",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ئۈزۈمدىن",
+   "roman": "uzumdin",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ئۈزۈملەردىن",
+   "roman": "uzumlerdin",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ئۆينىڭ",
+   "roman": "oyning",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ئۆيلەرنىڭ",
+   "roman": "oylerning",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ئۆينى",
+   "roman": "oyni",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ئۆيلەرنى",
+   "roman": "oylerni",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ئۆيگە",
+   "roman": "oyge",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ئۆيلەرگە",
+   "roman": "oylerge",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ئۆيدە",
+   "roman": "oyde",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ئۆيلەردە",
+   "roman": "oylerde",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ئۆيدىن",
+   "roman": "oydin",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ئۆيلەردىن",
+   "roman": "oylerdin",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ئۆيۈم",
+   "roman": "oyum",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ئۆيلىرىم",
+   "roman": "oylirim",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ئۆيۈمنىڭ",
+   "roman": "oyumning",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ئۆيلىرىمنىڭ",
+   "roman": "oylirimning",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ئۆيۈمنى",
+   "roman": "oyumni",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ئۆيلىرىمنى",
+   "roman": "oylirimni",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ئۆيۈمگە",
+   "roman": "oyumge",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ئۆيلىرىمگە",
+   "roman": "oylirimge",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ئۆيىمىز",
+   "roman": "oyimiz",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ئۆيلىرىمىز",
+   "roman": "oylirimiz",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ئۆيدىكى",
+   "roman": "oydiki",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ئۆيلەردىكى",
+   "roman": "oylerdiki",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ئۆيگىچە",
+   "roman": "oygiche",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ئۆيلەرگىچە",
+   "roman": "oylergiche",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ئېشەك",
+   "roman": "eshek",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ئېشەكلەر",
+   "roman": "eshekler",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ئېشىكى",
+   "roman": "eshiki",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "موللامنىڭ",
+   "roman": "mollamning",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "موللا",
+   "roman": "molla",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "قۇلىقى",
+   "roman": "quliqi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "موللام",
+   "roman": "mollam",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "كۈن",
+   "roman": "kun",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "دوختۇر",
+   "roman": "doxtur",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ئاش",
+   "roman": "ash",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ياش",
+   "roman": "yash",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ئاس",
+   "roman": "as",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "خانا",
+   "roman": "xana",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "يۇتۇم",
+   "roman": "yutum",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ئوتلام",
+   "roman": "otlam",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "يەر",
+   "roman": "yer",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ئالماش",
+   "roman": "almash",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "كېلىش",
+   "roman": "kelish",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "كەلمەك",
+   "roman": "kelmek",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "بالام",
+   "roman": "balam",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "قەلىمىم",
+   "roman": "qelimim",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "قولۇم",
+   "roman": "qolum",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "كۆزۈم",
+   "roman": "kozum",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "بالىمىز",
+   "roman": "balimiz",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ئۆيمۇئۆي",
+   "roman": "oymu'oy",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "كوچىمۇكوچا",
+   "roman": "kochimukocha",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ـمۇـ",
+   "roman": "-mu-",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "كوچا",
+   "roman": "kocha",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ھويلىمۇھويلا",
+   "roman": "hoylimuhoyla",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "يېزىمۇيېزا",
+   "roman": "yezimuyeza",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "قولمۇقول",
+   "roman": "qolmuqol",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ياغاچچى",
+   "roman": "yaghachchi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "تۆمۈرچى",
+   "roman": "tomurchi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "پادىچى",
+   "roman": "padichi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "سىرداش",
+   "roman": "sirdash",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "كۈچلۈك",
+   "roman": "kuchluk",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "بىچارە",
+   "roman": "bichare",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "نائۈمىد",
+   "roman": "na'umid",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "بەتقىلىق",
+   "roman": "betqiliq",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ئاشقازان",
+   "roman": "ashqazan",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "تۆگىقۇش",
+   "roman": "togiqush",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ھۇۋقۇش",
+   "roman": "huwqush",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ئاقساقال",
+   "roman": "aqsaqal",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "قىزىلگۈل",
+   "roman": "qizilgul",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "بەلباغ",
+   "roman": "belbagh",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "بىلەزۈك",
+   "roman": "bilezuk",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "قىش-ياز",
+   "roman": "qish-yaz",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "جانلىق",
+   "roman": "janliq",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "تۇرۇشلۇق",
+   "roman": "turushluq",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "قەلىمىمىز",
+   "roman": "qelimimiz",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "قولىمىز",
+   "roman": "qolimiz",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "كۆزىمىز",
+   "roman": "kozimiz",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "دانە",
+   "roman": "dane",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "يامغۇر",
+   "roman": "yamghur",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "بېلىق",
+   "roman": "beliq",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "كۆرمەك",
+   "roman": "kormek",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "فتور",
+   "roman": "ftor",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "دۆلەتلەر",
+   "roman": "doletler",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "تەشكىلاتى",
+   "roman": "teshkilati",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "دۆلەت",
+   "roman": "dolet",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "بالايىم",
+   "roman": "balayim",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ـيـ",
+   "roman": "-y-",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "يان",
+   "roman": "yan",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "چۈش",
+   "roman": "chush",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ھەرە",
+   "roman": "here",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ئەتمەك",
+   "roman": "etmek",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "دىخان",
+   "roman": "dixan",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "خىل",
+   "roman": "xil",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "غۇلاچ",
+   "roman": "ghulach",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "غېرىچ",
+   "roman": "gherich",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "خىت",
+   "roman": "xit",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "مېۋە",
+   "roman": "mewe",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ـلىرـ",
+   "roman": "-lir-",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ئۇزۇنراق",
+   "roman": "uzunraq",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "كىچىكرەك",
+   "roman": "kichikrek",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "قىپقىزىل",
+   "roman": "qipqizil",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ـپـ",
+   "roman": "-p-",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "سۈپسۈزۈك",
+   "roman": "supsuzuk",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ئاپئاق",
+   "roman": "ap'aq",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ئاپئايان",
+   "roman": "ap'ayan",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ئاپئاشكارا",
+   "roman": "ap'ashkara",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ئاشكارا",
+   "roman": "ashkara",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "قۇمچاق",
+   "roman": "qumchaq",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "گۆھەر",
+   "roman": "goher",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ئاي",
+   "roman": "ay",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ئاشپەز",
+   "roman": "ashpez",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ۋىلايەت",
+   "roman": "wilayet",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ئوينىماق",
+   "roman": "oynimaq",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "يىل",
+   "roman": "yil",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ۋە",
+   "roman": "we",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "җумһурийәт",
+   "roman": "jumhuriyet",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "پىرەنىك",
+   "roman": "pirenik",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ھايۋان",
+   "roman": "haywan",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "توشقان",
+   "roman": "toshqan",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "پىل",
+   "roman": "pil",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ماي",
+   "roman": "may",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "كۈچ",
+   "roman": "kuch",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ئېتىقاد",
+   "roman": "etiqad",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ئاپارماق",
+   "roman": "aparmaq",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "كەتمەن",
+   "roman": "ketmen",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "يار",
+   "roman": "yar",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "تۈركۈم",
+   "roman": "turkum",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "تورت",
+   "roman": "tort",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ئايرىلىش",
+   "roman": "ayrilish",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "айрилиш",
+   "roman": "ayrilish",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "шәкилсиз",
+   "roman": "shekilsiz",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "пәрваз",
+   "roman": "perwaz",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "әпсус",
+   "roman": "epsus",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "سۈزۈك",
+   "roman": "suzuk",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "сүзүк",
+   "roman": "suzuk",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "шундақ",
+   "roman": "shundaq",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "يورۇقلۇق",
+   "roman": "yoruqluq",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "йоруқлуқ",
+   "roman": "yoruqluq",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "تەڭداش",
+   "roman": "tengdash",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ئۆسۈملۈكلەر",
+   "roman": "osumlukler",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "پاسكىنا",
+   "roman": "paskina",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "قاراڭغۇ",
+   "roman": "qarangghu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "چاغدا",
+   "roman": "chaghda",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "يالىڭاچ",
+   "roman": "yali'ngach",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ياردەمچى",
+   "roman": "yardemchi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ئالەم",
+   "roman": "alem",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "پۈتكۈل",
+   "roman": "putkul",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "تامام",
+   "roman": "tamam",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "نومۇس",
+   "roman": "nomus",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "خۇرسەن",
+   "roman": "xursen",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "پەيدا",
+   "roman": "peyda",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "كېچە",
+   "roman": "keche",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "كۈندۈز",
+   "roman": "kunduz",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "دېڭىز",
+   "roman": "de'ngiz",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "پەسىل",
+   "roman": "pesil",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "غارايىپ",
+   "roman": "gharayip",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "چوڭ",
+   "roman": "chong",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "قانات",
+   "roman": "qanat",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "كۆكتات",
+   "roman": "koktat",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "شەكىل",
+   "roman": "shekil",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "شەكىلسىز",
+   "roman": "shekilsiz",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "دەرەخ",
+   "roman": "derex",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "مۇنداق",
+   "roman": "mundaq",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ھەرگىز",
+   "roman": "hergiz",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ئوخشاش",
+   "roman": "oxshash",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "چىراي",
+   "roman": "chiray",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "بۇيرۇق",
+   "roman": "buyruq",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ئاغزاكى",
+   "roman": "aghzaki",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "بېسىم",
+   "roman": "besim",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "داۋاملىق",
+   "roman": "dawamliq",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "قۇللۇق",
+   "roman": "qulluq",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "تۇرماق",
+   "roman": "turmaq",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "مەخلۇق",
+   "roman": "mexluq",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ئىنسان",
+   "roman": "insan",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ھاياتلىق",
+   "roman": "hayatliq",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ناھەق",
+   "roman": "naheq",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "بايان",
+   "roman": "bayan",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "دەريا",
+   "roman": "derya",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "مۇداپىئەسى",
+   "roman": "mudapi'esi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "چېگرا",
+   "roman": "chegra",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ۋاقىت",
+   "roman": "waqit",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "تېخىمۇ",
+   "roman": "teximu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "كۆپلىگەن",
+   "roman": "kopligen",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "كىشىلەر",
+   "roman": "kishiler",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ئارىسىدا",
+   "roman": "arisida",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "بىردىن-بىر",
+   "roman": "birdin-bir",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "دۇرۇس",
+   "roman": "durus",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "كىشى",
+   "roman": "kishi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "بايقىماق",
+   "roman": "bayqimaq",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ئەركەك",
+   "roman": "erkek",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "چىشى",
+   "roman": "chishi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "جۈپ",
+   "roman": "jup",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ئايلىق",
+   "roman": "ayliq",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ئوزۇق",
+   "roman": "ozuq",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ئوزۇق-تۈلۈك",
+   "roman": "ozuq-tuluk",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "كۆپىيىش",
+   "roman": "kopiyish",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "مەملىكەت",
+   "roman": "memliket",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "بويىچە",
+   "roman": "boyiche",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "يېپىلماق",
+   "roman": "yepilmaq",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "باشلىماق",
+   "roman": "bashlimaq",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "تاشلاندى",
+   "roman": "tashlandi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "شەرقىي",
+   "roman": "sherqiy",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ئورنىغا",
+   "roman": "ornigha",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "چوققىسى",
+   "roman": "choqqisi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ئىسسىق",
+   "roman": "issiq",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "زىمىستان",
+   "roman": "zimistan",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "سەھىيە",
+   "roman": "sehiye",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "گىرىپتار",
+   "roman": "giriptar",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "تەكىتلىمەك",
+   "roman": "tekitlimek",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "بىلدۈرمەك",
+   "roman": "bildurmek",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ۋاباسى",
+   "roman": "wabasi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "شەھەر",
+   "roman": "sheher",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "دېھقان",
+   "roman": "dehqan",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "مەجبۇر",
+   "roman": "mejbur",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "سىياسىي",
+   "roman": "siyasiy",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "مەركىزى",
+   "roman": "merkizi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "تەتقىقات",
+   "roman": "tetqiqat",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "دۇنيا",
+   "roman": "dunya",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ھەرقايسى",
+   "roman": "herqaysi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "تەكشۈرۈش",
+   "roman": "tekshurush",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "توغرىلىق",
+   "roman": "toghriliq",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "نوپۇزلۇق",
+   "roman": "nopuzluq",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "بارغانسېرى",
+   "roman": "barghanseri",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "قاراش",
+   "roman": "qarash",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "سەلبىي",
+   "roman": "selbiy",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "غەرب",
+   "roman": "gherb",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ئەللىرى",
+   "roman": "elliri",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "مەلۇم",
+   "roman": "melum",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "بولۇشىچە",
+   "roman": "bolushiche",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "دوكلات",
+   "roman": "doklat",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ئىجابىي",
+   "roman": "ijabiy",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "شىمالىي",
+   "roman": "shimaliy",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ناچار",
+   "roman": "nachar",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ئىقتىسادىي",
+   "roman": "iqtisadiy",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "نىسبەتەن",
+   "roman": "nisbeten",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "دوستانە",
+   "roman": "dostane",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "قاتناش",
+   "roman": "qatnash",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ئەقىل",
+   "roman": "eqil",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "پوزىتسىيە",
+   "roman": "pozitsiye",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "مۇتلەق",
+   "roman": "mutleq",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "خەلق",
+   "roman": "xelq",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ھەمكارلىق",
+   "roman": "hemkarliq",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "مۆتىدىل",
+   "roman": "motidil",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "سەۋەب",
+   "roman": "seweb",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ئەمما",
+   "roman": "emma",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ئىپادىلىك",
+   "roman": "ipadilik",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ئەڭ",
+   "roman": "eng",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "نەرسە",
+   "roman": "nerse",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ئىستاكان",
+   "roman": "istakan",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ساۋاقداش",
+   "roman": "sawaqdash",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "تاشلىق",
+   "roman": "tashliq",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ئېگىز",
+   "roman": "egiz",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "قېرى",
+   "roman": "qeri",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "سېرىق",
+   "roman": "seriq",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "يامان",
+   "roman": "yaman",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "لېكىن",
+   "roman": "lekin",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "بولۇۋالماق",
+   "roman": "boluwalmaq",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "سېلىشتۇرماق",
+   "roman": "selishturmaq",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "قۇرۇلۇش",
+   "roman": "qurulush",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "تۇغۇلماق",
+   "roman": "tughulmaq",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "قېرىنداشلىق",
+   "roman": "qerindashliq",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ۋىجدان",
+   "roman": "wijdan",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ھەممە",
+   "roman": "hemme",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "مۇئامىلە",
+   "roman": "mu'amile",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "مۇناسىۋەت",
+   "roman": "munasiwet",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "قايتماق",
+   "roman": "qaytmaq",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "قىلماق",
+   "roman": "qilmaq",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "سەي",
+   "roman": "sey",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "توغرا",
+   "roman": "toghra",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ئاياغ",
+   "roman": "ayagh",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "دېمەك",
+   "roman": "demek",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ئوڭاي",
+   "roman": "o'ngay",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "يەنە",
+   "roman": "yene",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "تويماق",
+   "roman": "toymaq",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "قەيەر",
+   "roman": "qeyer",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ئوتخور",
+   "roman": "otxor",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "قايران",
+   "roman": "qayran",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "تۇخۇم",
+   "roman": "tuxum",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ئاستا",
+   "roman": "asta",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "سۆزلىمەك",
+   "roman": "sozlimek",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "غىزا",
+   "roman": "ghiza",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "كەچلىك",
+   "roman": "kechlik",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "پالىماق",
+   "roman": "palimaq",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "سىنىپ",
+   "roman": "sinip",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "يانچۇق",
+   "roman": "yanchuq",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ئىشلىمەك",
+   "roman": "ishlimek",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "يېمەك",
+   "roman": "yemek",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ئادەتتە",
+   "roman": "adette",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "كالتەك",
+   "roman": "kaltek",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "نېمىشقا",
+   "roman": "nemishqa",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "بىرگە",
+   "roman": "birge",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "تىنچلىق",
+   "roman": "tinchliq",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "يۇمشاق",
+   "roman": "yumshaq",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "كېيىن",
+   "roman": "keyin",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "قاچان",
+   "roman": "qachan",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ئەسكەرتمە",
+   "roman": "eskertme",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "مەست",
+   "roman": "mest",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "قانچە",
+   "roman": "qanche",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "شۇڭا",
+   "roman": "shu'nga",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "شەھۋەت",
+   "roman": "shehwet",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "قاتتىق",
+   "roman": "qattiq",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "كاۋاك",
+   "roman": "kawak",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "تونۇماق",
+   "roman": "tonumaq",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "كۆلەڭگە",
+   "roman": "kolengge",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "تىنچ",
+   "roman": "tinch",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "پۈتۈن",
+   "roman": "putun",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ياراتماق",
+   "roman": "yaratmaq",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "بوشلۇق",
+   "roman": "boshluq",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ئۈستىدە",
+   "roman": "ustide",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ئايرىماق",
+   "roman": "ayrimaq",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ئاتىماق",
+   "roman": "atimaq",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "يورۇق",
+   "roman": "yoruq",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "جىسىم",
+   "roman": "jisim",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ھالەت",
+   "roman": "halet",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "تۇغماق",
+   "roman": "tughmaq",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "خوتۇن",
+   "roman": "xotun",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ئەۋلاد",
+   "roman": "ewlad",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ئىجرا",
+   "roman": "ijra",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "تۆۋەن",
+   "roman": "towen",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "يۈزى",
+   "roman": "yuzi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "قۇتۇلماق",
+   "roman": "qutulmaq",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "داۋام",
+   "roman": "dawam",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "توختىماق",
+   "roman": "toxtimaq",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "كىرمەك",
+   "roman": "kirmek",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "كېمە",
+   "roman": "keme",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "نەپەس",
+   "roman": "nepes",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "يوقىماق",
+   "roman": "yoqimaq",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "شامال",
+   "roman": "shamal",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "يېپىق",
+   "roman": "yepiq",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "كۈز",
+   "roman": "kuz",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "لەيلىمەك",
+   "roman": "leylimek",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "كۆرۈنمەك",
+   "roman": "korunmek",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "بېسىلماق",
+   "roman": "besilmaq",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ياغماق",
+   "roman": "yaghmaq",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ئۇلغايماق",
+   "roman": "ulghaymaq",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ئاخىرلاشماق",
+   "roman": "axirlashmaq",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ئاخىر",
+   "roman": "axir",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "مۇۋەپپەق",
+   "roman": "muweppeq",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "مۇۋەققەت",
+   "roman": "muweqqet",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ھۆكۈمەت",
+   "roman": "hokumet",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ئۆسۈملۈك",
+   "roman": "osumluk",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "پەرۋاز",
+   "roman": "perwaz",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "بۈركۈت",
+   "roman": "burkut",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "تۈن",
+   "roman": "tun",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "تۆلەم",
+   "roman": "tolem",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "قەرز",
+   "roman": "qerz",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "چاكار",
+   "roman": "chakar",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "شەپقەت",
+   "roman": "shepqet",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "بۇيرۇتماق",
+   "roman": "buyrutmaq",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "مۇمكىن",
+   "roman": "mumkin",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "پادىشا",
+   "roman": "padisha",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "كەڭچىلىك",
+   "roman": "kengchilik",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "چوقۇم",
+   "roman": "choqum",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "كەچۈرۈم",
+   "roman": "kechurum",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "غوجا",
+   "roman": "ghoja",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "زىندان",
+   "roman": "zindan",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ئاغرىتماق",
+   "roman": "aghritmaq",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "غەزەپ",
+   "roman": "ghezep",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ۋەھشىي",
+   "roman": "wehshiy",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "تاپشۇرماق",
+   "roman": "tapshurmaq",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ئەۋزەل",
+   "roman": "ewzel",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "مەڭگۈ",
+   "roman": "menggu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "دوزاخ",
+   "roman": "dozax",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "سورىماق",
+   "roman": "sorimaq",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "چاقىرماق",
+   "roman": "chaqirmaq",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ئەھۋال",
+   "roman": "ehwal",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "قۇتۇپ",
+   "roman": "qutup",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "جەنۇبىي",
+   "roman": "jenubiy",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "جەنۇب",
+   "roman": "jenub",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "كۈمۈش",
+   "roman": "kumush",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "كۆرۈشۈش",
+   "roman": "korushush",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ئولتۇرۇش",
+   "roman": "olturush",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ئۈمىد",
+   "roman": "umid",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ئىنتايىن",
+   "roman": "intayin",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "مىراس",
+   "roman": "miras",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "مۈلۈك",
+   "roman": "muluk",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "خۇشال",
+   "roman": "xushal",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ئوتتۇرا",
+   "roman": "ottura",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "خىزمەت",
+   "roman": "xizmet",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ناھىيە",
+   "roman": "nahiye",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ئوڭۇشلۇق",
+   "roman": "o'ngushluq",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "يىغىلىش",
+   "roman": "yighilish",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "كۆپچىلىك",
+   "roman": "kopchilik",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "لازىم",
+   "roman": "lazim",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "خوجايىن",
+   "roman": "xojayin",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ھېسابات",
+   "roman": "hesabat",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ھېساب",
+   "roman": "hesab",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "قەھۋە",
+   "roman": "qehwe",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ئالد",
+   "roman": "ald",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "مەرھەمەت",
+   "roman": "merhemet",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ئەمچەك",
+   "roman": "emchek",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "قورۇنماق",
+   "roman": "qorunmaq",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "خىجىل",
+   "roman": "xijil",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "زىيا",
+   "roman": "ziya",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "سويۇقلۇق",
+   "roman": "soyuqluq",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "چوشقا",
+   "roman": "choshqa",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "قىش",
+   "roman": "qish",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "زىيان",
+   "roman": "ziyan",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "كىيىم",
+   "roman": "kiyim",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "رەڭ",
+   "roman": "reng",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "كۆكۈچ",
+   "roman": "kokuch",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "قاچىلىماق",
+   "roman": "qachilimaq",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "چاتاق",
+   "roman": "chataq",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ئالدىراش",
+   "roman": "aldirash",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ئالدىرىماق",
+   "roman": "aldirimaq",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "مائارىپ",
+   "roman": "ma'arip",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "تەمىن",
+   "roman": "temin",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "تەمىنلىمەك",
+   "roman": "teminlimek",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "جەمئىي",
+   "roman": "jem'iy",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ئىشەنچلىك",
+   "roman": "ishenchlik",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ئىشەنچسىز",
+   "roman": "ishenchsiz",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ئىشەنچ",
+   "roman": "ishench",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "بايلىق",
+   "roman": "bayliq",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "تەرەپ",
+   "roman": "terep",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "سەمىمىيەت",
+   "roman": "semimiyet",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "جەننەت",
+   "roman": "jennet",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ھەقىقىي",
+   "roman": "heqiqiy",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "سادىق",
+   "roman": "sadiq",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ياردەم",
+   "roman": "yardem",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ئەتىۋار",
+   "roman": "etiwar",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ئاڭ",
+   "roman": "ang",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ئامراق",
+   "roman": "amraq",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "پەرى",
+   "roman": "peri",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ئىناۋەت",
+   "roman": "inawet",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ئىناۋەتسىز",
+   "roman": "inawetsiz",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "تەلىمات",
+   "roman": "telimat",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ئازاب",
+   "roman": "azab",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ئوقۇبەت",
+   "roman": "oqubet",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ئاگاھ",
+   "roman": "agah",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "سەنئەت",
+   "roman": "sen'et",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "خاتىرە",
+   "roman": "xatire",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "داڭلىق",
+   "roman": "dangliq",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "رەتلىك",
+   "roman": "retlik",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "زاۋۇت",
+   "roman": "zawut",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "سامساق",
+   "roman": "samsaq",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "سوغۇق",
+   "roman": "soghuq",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "تەلەت",
+   "roman": "telet",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "شىكايەت",
+   "roman": "shikayet",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "بوشىماق",
+   "roman": "boshimaq",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ئېتىز",
+   "roman": "etiz",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "تىلەمچى",
+   "roman": "tilemchi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ئىشسىز",
+   "roman": "ishsiz",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ئۆزگەرتىش",
+   "roman": "ozgertish",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ۋەيران",
+   "roman": "weyran",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "قۇل",
+   "roman": "qul",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "قەدىر",
+   "roman": "qedir",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "كۆڭۈل",
+   "roman": "ko'ngul",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "بىلىملىك",
+   "roman": "bilimlik",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ئالىيجاناب",
+   "roman": "aliyjanab",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "كۆرسىتىش",
+   "roman": "korsitish",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ساياھەت",
+   "roman": "sayahet",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ۋېلىسىپىت",
+   "roman": "welisipit",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "كېرەك",
+   "roman": "kerek",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "قېلىن",
+   "roman": "qelin",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "زۇكام",
+   "roman": "zukam",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "مەززىلىك",
+   "roman": "mezzilik",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "شەك",
+   "roman": "shek",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ھاياجان",
+   "roman": "hayajan",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "دېرىزە",
+   "roman": "derize",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "گۈزەل",
+   "roman": "guzel",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "قىزىقارلىق",
+   "roman": "qiziqarliq",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "پاكىت",
+   "roman": "pakit",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "دائىم",
+   "roman": "da'im",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ئەلۋەتتە",
+   "roman": "elwette",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "نۇرغۇن",
+   "roman": "nurghun",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "بولمىسۇن",
+   "roman": "bolmisun",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "قىممەت",
+   "roman": "qimmet",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ھەرقانداق",
+   "roman": "herqandaq",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "تاماشىبىن",
+   "roman": "tamashibin",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "تاماشا",
+   "roman": "tamasha",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ئويلىماق",
+   "roman": "oylimaq",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "يۈزە",
+   "roman": "yuze",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ئۇسۇل",
+   "roman": "usul",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ئويناش",
+   "roman": "oynash",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "كۆڭۈللۈك",
+   "roman": "ko'ngulluk",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "تاللاش",
+   "roman": "tallash",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "بىراۋ",
+   "roman": "biraw",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "قالتىس",
+   "roman": "qaltis",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "مىسال",
+   "roman": "misal",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "بىخەتەر",
+   "roman": "bixeter",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "يوشۇرۇن",
+   "roman": "yoshurun",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "بەرمەك",
+   "roman": "bermek",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "بىزار",
+   "roman": "bizar",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ئالاقە",
+   "roman": "alaqe",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ئاشىق",
+   "roman": "ashiq",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "خاتا",
+   "roman": "xata",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ئومۇمىي",
+   "roman": "omumiy",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ھەممىسى",
+   "roman": "hemmisi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ئوخشىتىش",
+   "roman": "oxshitish",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ئەرزان",
+   "roman": "erzan",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ئاۋاز",
+   "roman": "awaz",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "تاۋۇش",
+   "roman": "tawush",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ئۈزمەك",
+   "roman": "uzmek",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "راھەت",
+   "roman": "rahet",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "پىرقىرىماق",
+   "roman": "pirqirimaq",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "زېھىن",
+   "roman": "zehin",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "زەھەر",
+   "roman": "zeher",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "زۆرۈر",
+   "roman": "zorur",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ساپالىق",
+   "roman": "sapaliq",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "خۇشپۇراق",
+   "roman": "xushpuraq",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "كارىۋات",
+   "roman": "kariwat",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "تاتلىق",
+   "roman": "tatliq",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ئۇسسۇز",
+   "roman": "ussuz",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ئۇسسۇل",
+   "roman": "ussul",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "جازىبىدار",
+   "roman": "jazibidar",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ئىشقۋاز",
+   "roman": "ishqwaz",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "خالىي",
+   "roman": "xaliy",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "مودا",
+   "roman": "moda",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ناھايىتى",
+   "roman": "nahayiti",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ئۇخلىماق",
+   "roman": "uxlimaq",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "قاباھەتلىك",
+   "roman": "qabahetlik",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "قاباھەت",
+   "roman": "qabahet",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "شېرىن",
+   "roman": "sherin",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "خىيال",
+   "roman": "xiyal",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "نېمىدېگەن",
+   "roman": "nemidegen",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ھۇرۇن",
+   "roman": "hurun",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ئىشقىلىپ",
+   "roman": "ishqilip",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "غەيرىي",
+   "roman": "gheyriy",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "كۈنلۈك",
+   "roman": "kunluk",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "زامان",
+   "roman": "zaman",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ئۇيقۇتاب",
+   "roman": "uyqutab",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "تۇتماق",
+   "roman": "tutmaq",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "كېلىچەك",
+   "roman": "kelichek",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ساتماق",
+   "roman": "satmaq",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ساتقۇن",
+   "roman": "satqun",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "رىياسەت",
+   "roman": "riyaset",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "مېھمان",
+   "roman": "mehman",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "يولۇچى",
+   "roman": "yoluchi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "مېھمانخانا",
+   "roman": "mehmanxana",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "تىلىمەك",
+   "roman": "tilimek",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "يىغلىماق",
+   "roman": "yighlimaq",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "چاقماق",
+   "roman": "chaqmaq",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "قەدىرسىز",
+   "roman": "qedirsiz",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ھەمياستۇق",
+   "roman": "hemyastuq",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ياشاش",
+   "roman": "yashash",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "قوۋۇشماق",
+   "roman": "qowushmaq",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "جۈملە",
+   "roman": "jumle",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ئېنىق",
+   "roman": "eniq",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "تۇيغۇ",
+   "roman": "tuyghu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "شەخسىي",
+   "roman": "shexsiy",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "توقۇنماق",
+   "roman": "toqunmaq",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "تەگمەك",
+   "roman": "tegmek",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "دۇخوپكا",
+   "roman": "duxopka",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "دولقۇنلۇق",
+   "roman": "dolqunluq",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "دولقۇن",
+   "roman": "dolqun",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "تەرتىپ",
+   "roman": "tertip",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "تەرتىپسىز",
+   "roman": "tertipsiz",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "نازۇك",
+   "roman": "nazuk",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ئەسل",
+   "roman": "esl",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ھەربىي",
+   "roman": "herbiy",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "سوپۇن",
+   "roman": "sopun",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "مۇقەررەر",
+   "roman": "muqerrer",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "پەخەس",
+   "roman": "pexes",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "گۇناھ",
+   "roman": "gunah",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "نەسىھەت",
+   "roman": "nesihet",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "كۈچەيمەك",
+   "roman": "kucheymek",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "يىلتىز",
+   "roman": "yiltiz",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "قومۇرماق",
+   "roman": "qomurmaq",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "بويسۇنماق",
+   "roman": "boysunmaq",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ياشلىق",
+   "roman": "yashliq",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "نەپەر",
+   "roman": "neper",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ئايرودروم",
+   "roman": "ayrodrom",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ئاۋىئاتسىيە",
+   "roman": "awi'atsiye",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "تىلشۇناسلىق",
+   "roman": "tilshunasliq",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "تىلشۇناس",
+   "roman": "tilshunas",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "سېتىۋالغۇچى",
+   "roman": "setiwalghuchi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "يازغۇچى",
+   "roman": "yazghuchi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ياراتقۇچى",
+   "roman": "yaratquchi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "تەكشۈرگۈچى",
+   "roman": "tekshurguchi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "كۆزەتكۈچى",
+   "roman": "kozetkuchi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "بىرلىك",
+   "roman": "birlik",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "تۇيۇقسىز",
+   "roman": "tuyuqsiz",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "تەشكىلات",
+   "roman": "teshkilat",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "رەھبىرىي",
+   "roman": "rehbiriy",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "زاۋال",
+   "roman": "zawal",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "يېدۇق",
+   "roman": "yeduq",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "يېدىم",
+   "roman": "yedim",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ئالاقىلىك",
+   "roman": "alaqilik",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "تارقىماق",
+   "roman": "tarqimaq",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ئۇچۇر",
+   "roman": "uchur",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "تاراتقۇ",
+   "roman": "taratqu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "مەجبۇرىي",
+   "roman": "mejburiy",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ئەلچىخانا",
+   "roman": "elchixana",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "تەرىپ",
+   "roman": "terip",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ئىجتىمائىي",
+   "roman": "ijtima'iy",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ئاممىۋى",
+   "roman": "ammiwi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ھەققىدە",
+   "roman": "heqqide",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "توغرىسىدا",
+   "roman": "toghrisida",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "پۈتۈكچى",
+   "roman": "putukchi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "زۆرۇر",
+   "roman": "zorur",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "لازىملىق",
+   "roman": "lazimliq",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "مۇلاھىزە",
+   "roman": "mulahize",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "غەلەت",
+   "roman": "ghelet",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "تېرىقە",
+   "roman": "teriqe",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "قىسىم",
+   "roman": "qisim",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ئەھل",
+   "roman": "ehl",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "چالا",
+   "roman": "chala",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "كۆيۈك",
+   "roman": "koyuk",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "نەم",
+   "roman": "nem",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ئاپتاپ",
+   "roman": "aptap",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ئاقماق",
+   "roman": "aqmaq",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ئىنايەت",
+   "roman": "inayet",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "تىياتىرخانا",
+   "roman": "tiyatirxana",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "شاپتۇل",
+   "roman": "shaptul",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ئورۇن",
+   "roman": "orun",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "جەمئىيىتى",
+   "roman": "jem'iyiti",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "پاجىئە",
+   "roman": "paji'e",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "زىيالىي",
+   "roman": "ziyaliy",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "مەلۇمات",
+   "roman": "melumat",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "باراۋەر",
+   "roman": "barawer",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "جەمئىيەت",
+   "roman": "jem'iyet",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "لايىق",
+   "roman": "layiq",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "قوبۇل",
+   "roman": "qobul",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "قايتىپ",
+   "roman": "qaytip",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "كۆرۈپ",
+   "roman": "korup",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "خاپا",
+   "roman": "xapa",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "بولۇپ",
+   "roman": "bolup",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "چىقماق",
+   "roman": "chiqmaq",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "خىلاپ",
+   "roman": "xilap",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "سوراق",
+   "roman": "soraq",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ئەكېلىپ",
+   "roman": "ekelip",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ئەكەلمەك",
+   "roman": "ekelmek",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ئۆلۈپ",
+   "roman": "olup",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ئاچلىق",
+   "roman": "achliq",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ئاچ",
+   "roman": "ach",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ماروژنى",
+   "roman": "marozhni",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "مۇز",
+   "roman": "muz",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "دۇكان",
+   "roman": "dukan",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "مىلتىق",
+   "roman": "miltiq",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "دىنىي",
+   "roman": "diniy",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "دىنسىزلىق",
+   "roman": "dinsizliq",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "سايلام",
+   "roman": "saylam",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "پەرق",
+   "roman": "perq",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "مۇتەخەسسىس",
+   "roman": "mutexessis",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "مۇراجىئەت",
+   "roman": "muraji'et",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ياتاقخانا",
+   "roman": "yataqxana",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "تەرەتخانا",
+   "roman": "teretxana",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ئىشىك",
+   "roman": "ishik",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "قەۋەت",
+   "roman": "qewet",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "شەربەت",
+   "roman": "sherbet",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "سەۋر",
+   "roman": "sewr",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "دەرد",
+   "roman": "derd",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "تولماق",
+   "roman": "tolmaq",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "سولماق",
+   "roman": "solmaq",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "باشقا",
+   "roman": "bashqa",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "مەسىلە",
+   "roman": "mesile",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ئۇزاق",
+   "roman": "uzaq",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "جەم",
+   "roman": "jem",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ئۇزۇن",
+   "roman": "uzun",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "سالامەت",
+   "roman": "salamet",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "سالامەتلىك",
+   "roman": "salametlik",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "بىردەم",
+   "roman": "birdem",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ئالاقىچى",
+   "roman": "alaqichi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ئولتۇراق",
+   "roman": "olturaq",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "شاگىرت",
+   "roman": "shagirt",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "قېرىنداش",
+   "roman": "qerindash",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "يېزا",
+   "roman": "yeza",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "خەلقئارا",
+   "roman": "xelq'ara",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ئاشكارىلىماق",
+   "roman": "ashkarilimaq",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "لاگېر",
+   "roman": "lager",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ئۇقتۇرۇش",
+   "roman": "uqturush",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "تارقىتىلىش",
+   "roman": "tarqitilish",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "تاپشۇرۇپ",
+   "roman": "tapshurup",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "مۇخبىر",
+   "roman": "muxbir",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ئېنىقلىماق",
+   "roman": "eniqlimaq",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "قايتا",
+   "roman": "qayta",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ۋەقە",
+   "roman": "weqe",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ئارقا",
+   "roman": "arqa",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "پەقەت",
+   "roman": "peqet",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "سۈرئەت",
+   "roman": "sur'et",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "خۇددى",
+   "roman": "xuddi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "سۆيمەك",
+   "roman": "soymek",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "مەلىكە",
+   "roman": "melike",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ھېچ",
+   "roman": "hech",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "خالا",
+   "roman": "xala",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "چارە",
+   "roman": "chare",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "نېمىدىن",
+   "roman": "nemidin",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ئاڭلىماق",
+   "roman": "anglimaq",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "قىيىن",
+   "roman": "qiyin",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ياتاق",
+   "roman": "yataq",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "مەشىق",
+   "roman": "meshiq",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "دەرستىن",
+   "roman": "derstin",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "پائالىيەت",
+   "roman": "pa'aliyet",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "يېرىم",
+   "roman": "yerim",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "تۈزلەڭ",
+   "roman": "tuzleng",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "تۈزلەڭلىك",
+   "roman": "tuzlenglik",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "كېلىپ",
+   "roman": "kelip",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "قىلايلى",
+   "roman": "qilayli",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "مۇنار",
+   "roman": "munar",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "تاي",
+   "roman": "tay",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "سودا",
+   "roman": "soda",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "جاڭيۇ",
+   "roman": "jangyu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "җаңйу",
+   "roman": "jangyu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "خەۋپ",
+   "roman": "xewp",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "خەۋپسىز",
+   "roman": "xewpsiz",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "مەسلىھەتچى",
+   "roman": "meslihetchi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ئارتۇق",
+   "roman": "artuq",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ياتماق",
+   "roman": "yatmaq",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "قەبىھ",
+   "roman": "qebih",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ئوخشىماق",
+   "roman": "oxshimaq",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "لىمون",
+   "roman": "limon",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "مەجلىس",
+   "roman": "mejlis",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "كىشىلىك",
+   "roman": "kishilik",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ھوقۇق",
+   "roman": "hoquq",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ئېلان",
+   "roman": "elan",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "تەييار",
+   "roman": "teyyar",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "مەخسۇس",
+   "roman": "mexsus",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "مۇراسىم",
+   "roman": "murasim",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "يەرمەنكە",
+   "roman": "yermenke",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "كېڭەش",
+   "roman": "ke'ngesh",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "تۇلپار",
+   "roman": "tulpar",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ئىتتىپاق",
+   "roman": "ittipaq",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "قاچاق",
+   "roman": "qachaq",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "بىراق",
+   "roman": "biraq",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "لاك",
+   "roman": "lak",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "لېگەن",
+   "roman": "legen",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "پارا",
+   "roman": "para",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "كىپىنەك",
+   "roman": "kipinek",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "چۆمۈلە",
+   "roman": "chomule",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "كىندىك",
+   "roman": "kindik",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "جىگەر",
+   "roman": "jiger",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "بۆرەك",
+   "roman": "borek",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ساقال",
+   "roman": "saqal",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "مىڭە",
+   "roman": "mi'nge",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "دۇفۇ",
+   "roman": "dufu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "بەرەڭگە",
+   "roman": "berengge",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "شوخل",
+   "roman": "shoxl",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "بولكا",
+   "roman": "bolka",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ئاۋات",
+   "roman": "awat",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "urush",
+   "roman": "urush",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "باي",
+   "roman": "bay",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ئالتۇن",
+   "roman": "altun",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "تۈپ",
+   "roman": "tup",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "موزاي",
+   "roman": "mozay",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "يۈرەك",
+   "roman": "yurek",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "شاھ",
+   "roman": "shah",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "بايراق",
+   "roman": "bayraq",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "күмүш",
+   "roman": "kumush",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "توز",
+   "roman": "toz",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "kümüsh",
+   "roman": "kumush",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ئۆپكە",
+   "roman": "opke",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "تاجسىمان",
+   "roman": "tajsiman",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "جالاپ",
+   "roman": "jalap",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "تارتما",
+   "roman": "tartma",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "تارتمىلار",
+   "roman": "tartmilar",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "نېمىسچە",
+   "roman": "nemische",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ئىشلەتكۈچى",
+   "roman": "ishletkuchi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "باشلانغۇچ",
+   "roman": "bashlan'ghuch",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "دەرىجە",
+   "roman": "derije",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "تەم",
+   "roman": "tem",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "تەمسىز",
+   "roman": "temsiz",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "تەملىك",
+   "roman": "temlik",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "سودىگەر",
+   "roman": "sodiger",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "سومكا",
+   "roman": "somka",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "بىنا",
+   "roman": "bina",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ئىملا",
+   "roman": "imla",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ماشىنا",
+   "roman": "mashina",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "تاماكا",
+   "roman": "tamaka",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ئامبۇلاتورىيە",
+   "roman": "ambulatoriye",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "كۈمۈشلەر",
+   "roman": "kumushler",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "kümüshler",
+   "roman": "kumushler",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "مەنبە",
+   "roman": "menbe",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "بەخت",
+   "roman": "bext",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "بايرام",
+   "roman": "bayram",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ئورمان",
+   "roman": "orman",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "پارتىيە",
+   "roman": "partiye",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "قۇشلار",
+   "roman": "qushlar",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "پروپاگانداسىنىنڭ",
+   "roman": "propagandasininng",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "پروپاگاندا",
+   "roman": "propaganda",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ئوق",
+   "roman": "oq",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "قانال",
+   "roman": "qanal",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ئارپا",
+   "roman": "arpa",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "төт",
+   "roman": "tot",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ۋوتكا",
+   "roman": "wotka",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ئادالەت",
+   "roman": "adalet",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "өсүмлүк",
+   "roman": "osumluk",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "زالىم",
+   "roman": "zalim",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "يىغىن",
+   "roman": "yighin",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ئەمگەك",
+   "roman": "emgek",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "мәҗбурий",
+   "roman": "mejburiy",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "mejburiy",
+   "roman": "mejburiy",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "emgek",
+   "roman": "emgek",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "әмгәк",
+   "roman": "emgek",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "jangyu",
+   "roman": "jangyu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "تەس",
+   "roman": "tes",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "شۇنداق",
+   "roman": "shundaq",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "كەسىپ",
+   "roman": "kesip",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "رەھمەت",
+   "roman": "rehmet",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ئ‍ىمتىھان",
+   "roman": "imtihan",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ئاپەت",
+   "roman": "apet",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ئارزۇ",
+   "roman": "arzu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "تاتار",
+   "roman": "tatar",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "قۇرال",
+   "roman": "qural",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "فوسفور",
+   "roman": "fosfor",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "قۇسماق",
+   "roman": "qusmaq",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "تۈزلەڭلەر",
+   "roman": "tuzlengler",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "جەسۇر",
+   "roman": "jesur",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ھۆر",
+   "roman": "hor",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "قىزىقىش",
+   "roman": "qiziqish",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ئارغىماق",
+   "roman": "arghimaq",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "مالائىك",
+   "roman": "mala'ik",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "شەرق",
+   "roman": "sherq",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ئېھتىياج",
+   "roman": "ehtiyaj",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "كېپىنەك",
+   "roman": "kepinek",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "زەكەر",
+   "roman": "zeker",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "җәнуб",
+   "roman": "jenub",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "jenub",
+   "roman": "jenub",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "sheher",
+   "roman": "sheher",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "perwaz",
+   "roman": "perwaz",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "خەۋەر",
+   "roman": "xewer",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "xewer",
+   "roman": "xewer",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "پىچاق",
+   "roman": "pichaq",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "سۈمۈرمەك",
+   "roman": "sumurmek",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "جىھاد",
+   "roman": "jihad",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "җиһад",
+   "roman": "jihad",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "جاي",
+   "roman": "jay",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ornigha",
+   "roman": "ornigha",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "سەلجۇقىي",
+   "roman": "seljuqiy",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ئۆستەڭ",
+   "roman": "osteng",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "رايونى",
+   "roman": "rayoni",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "уруш",
+   "roman": "urush",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "شىمال",
+   "roman": "shimal",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "جانان",
+   "roman": "janan",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ئاكا",
+   "roman": "aka",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "خۇش",
+   "roman": "xush",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "دانالىق",
+   "roman": "danaliq",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "رېفېراندۇم",
+   "roman": "referandum",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "بۇلۇت",
+   "roman": "bulut",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ئىشان",
+   "roman": "ishan",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "چولاق",
+   "roman": "cholaq",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "دىنوزاۋر",
+   "roman": "dinozawr",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "مۇتەپەككۇر",
+   "roman": "mutepekkur",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "دىن",
+   "roman": "din",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "غەربىي",
+   "roman": "gherbiy",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ئوت",
+   "roman": "ot",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "تىللار",
+   "roman": "tillar",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "قوشۇق",
+   "roman": "qoshuq",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ئەتىمال",
+   "roman": "etimal",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "تاجاۋۇز",
+   "roman": "tajawuz",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "باشقۇرۇش",
+   "roman": "bashqurush",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "تەنقىد",
+   "roman": "tenqid",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "جىنايى",
+   "roman": "jinayi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ھاجەت",
+   "roman": "hajet",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "تاشقى",
+   "roman": "tashqi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "شائىر",
+   "roman": "sha'ir",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "شائىرە",
+   "roman": "sha'ire",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ئىرانلىق",
+   "roman": "iranliq",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "سۇرىيەلىك",
+   "roman": "suriyelik",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "مىسىرلىق",
+   "roman": "misirliq",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "سەنئەتكار",
+   "roman": "sen'etkar",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "مەدەنىيەت",
+   "roman": "medeniyet",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "قىتئە",
+   "roman": "qit'e",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "مۇقەددەس",
+   "roman": "muqeddes",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "قەھۋەخانا",
+   "roman": "qehwexana",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ئاسىيالىق",
+   "roman": "asiyaliq",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ئارسلان",
+   "roman": "arslan",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "باج",
+   "roman": "baj",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "شاھزادە",
+   "roman": "shahzade",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "باشاق",
+   "roman": "bashaq",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "توي",
+   "roman": "toy",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "شىر",
+   "roman": "shir",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ئاساس",
+   "roman": "asas",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "لالە",
+   "roman": "lale",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "нисбәтән",
+   "roman": "nisbeten",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "urux",
+   "roman": "urux",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "kümüx",
+   "roman": "kumux",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "еғиз",
+   "roman": "eghiz",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ëghiz",
+   "roman": "eghiz",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ئاسلان",
+   "roman": "aslan",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "كىت",
+   "roman": "kit",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "تۇز",
+   "roman": "tuz",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "شېكەر",
+   "roman": "sheker",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ۋاكسىنا",
+   "roman": "waksina",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ۋىرۇس",
+   "roman": "wirus",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "بۆك",
+   "roman": "bok",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ئۆچكە",
+   "roman": "ochke",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ئۆشكە",
+   "roman": "oshke",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "يۈگەن",
+   "roman": "yugen",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ئېرىق",
+   "roman": "eriq",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "سەكسەنپۇت",
+   "roman": "seksenput",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "قالۇن",
+   "roman": "qalun",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "قارشى",
+   "roman": "qarshi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "داشۈئې",
+   "roman": "dashu'e",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ئۇنىۋېرسىتېت",
+   "roman": "uniwersitet",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ئېلىپبە",
+   "roman": "elipbe",
    "source": "wiktionary-kaikki-cc-by-sa"
   }
  ]

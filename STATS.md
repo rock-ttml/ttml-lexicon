@@ -2,8 +2,8 @@
 
 更新：2026-12-29 · [← 返回 README](README.md) · [最新抓包日志](logs/fetch/latest.md) · [Actions](https://github.com/rock-ttml/ttml-lexicon/actions/workflows/sync.yml)
 
-- 词表：63 种语言 · 119,083 条
-- 单字表：63 种语言 · 79,411 字
+- 词表：63 种语言 · 123,488 条
+- 单字表：63 种语言 · 79,544 字
 - 覆盖：46/46 种注音语言，缺口 0 种（无）
 - 词表/单字表冲突：829 处（以词表为准，逐步核对）
 
@@ -35,8 +35,10 @@
 | 格陵兰语 | `kl` | 1,643 | [data/kl.json](data/kl.json) |
 | 闽南语 | `nan` | 1,627 | [data/nan.json](data/nan.json) |
 | 韩语 | `ko` | 1,574 | [data/ko.json](data/ko.json) |
+| 信德语 | `sd` | 1,550 | [data/sd.json](data/sd.json) |
 | 越南语 | `vi` | 1,534 | [data/vi.json](data/vi.json) |
 | 纳瓦霍语 | `nv` | 1,531 | [data/nv.json](data/nv.json) |
+| 维吾尔语 | `ug` | 1,513 | [data/ug.json](data/ug.json) |
 | 阿拉伯语 | `ar` | 1,500 | [data/ar.json](data/ar.json) |
 | 保加利亚语 | `bg` | 1,500 | [data/bg.json](data/bg.json) |
 | 捷克语 | `cs` | 1,500 | [data/cs.json](data/cs.json) |
@@ -59,21 +61,19 @@
 | 瑞典语 | `sv` | 1,500 | [data/sv.json](data/sv.json) |
 | 他加禄语 | `tl` | 1,500 | [data/tl.json](data/tl.json) |
 | 土耳其语 | `tr` | 1,500 | [data/tr.json](data/tr.json) |
+| 土库曼语 | `tk` | 1,481 | [data/tk.json](data/tk.json) |
 | 毛利语 | `mi` | 1,438 | [data/mi.json](data/mi.json) |
 | 奥吉布瓦语 | `oj` | 1,406 | [data/oj.json](data/oj.json) |
 | 克丘亚语 | `qu` | 1,296 | [data/qu.json](data/qu.json) |
 | 夏威夷语 | `haw` | 1,049 | [data/haw.json](data/haw.json) |
 | 帕皮阿门托语 | `pap` | 980 | [data/pap.json](data/pap.json) |
 | 苗语 | `hmn` | 631 | [data/hmn.json](data/hmn.json) |
+| 俾路支语 | `bal` | 424 | [data/bal.json](data/bal.json) |
 | 斐济语 | `fj` | 412 | [data/fj.json](data/fj.json) |
 | 萨摩亚语 | `sm` | 410 | [data/sm.json](data/sm.json) |
 | 因纽特语 | `iu` | 364 | [data/iu.json](data/iu.json) |
 | 汤加语 | `to` | 251 | [data/to.json](data/to.json) |
 | 古苗语 | `gumiao` | 174 | [data/gumiao.json](data/gumiao.json) |
-| 俾路支语 | `bal` | 150 | [data/bal.json](data/bal.json) |
-| 信德语 | `sd` | 150 | [data/sd.json](data/sd.json) |
-| 土库曼语 | `tk` | 150 | [data/tk.json](data/tk.json) |
-| 维吾尔语 | `ug` | 113 | [data/ug.json](data/ug.json) |
 
 ## 单字表
 
@@ -96,20 +96,22 @@
 | 苗语 | `hmn` | 129 | [data/char/hmn.json](data/char/hmn.json) |
 | 古苗语 | `gumiao` | 118 | [data/char/gumiao.json](data/char/gumiao.json) |
 | 切罗基语 | `chr` | 85 | [data/char/chr.json](data/char/chr.json) |
+| 维吾尔语 | `ug` | 79 | [data/char/ug.json](data/char/ug.json) |
+| 信德语 | `sd` | 77 | [data/char/sd.json](data/char/sd.json) |
+| 土库曼语 | `tk` | 73 | [data/char/tk.json](data/char/tk.json) |
 | 阿拉伯语 | `ar` | 58 | [data/char/ar.json](data/char/ar.json) |
 | 塞尔维亚语 | `sr` | 53 | [data/char/sr.json](data/char/sr.json) |
 | 俄语 | `ru` | 51 | [data/char/ru.json](data/char/ru.json) |
 | 泰语 | `th` | 51 | [data/char/th.json](data/char/th.json) |
-| 信德语 | `sd` | 48 | [data/char/sd.json](data/char/sd.json) |
 | 印地语 | `hi` | 45 | [data/char/hi.json](data/char/hi.json) |
 | 马拉地语 | `mr` | 45 | [data/char/mr.json](data/char/mr.json) |
 | 波斯语 | `fa` | 43 | [data/char/fa.json](data/char/fa.json) |
 | 希腊语 | `el` | 41 | [data/char/el.json](data/char/el.json) |
+| 俾路支语 | `bal` | 37 | [data/char/bal.json](data/char/bal.json) |
 | 乌克兰语 | `uk` | 37 | [data/char/uk.json](data/char/uk.json) |
 | 帕皮阿门托语 | `pap` | 36 | [data/char/pap.json](data/char/pap.json) |
 | 葡萄牙语 | `pt` | 36 | [data/char/pt.json](data/char/pt.json) |
 | 法语 | `fr` | 35 | [data/char/fr.json](data/char/fr.json) |
-| 俾路支语 | `bal` | 34 | [data/char/bal.json](data/char/bal.json) |
 | 西班牙语 | `es` | 34 | [data/char/es.json](data/char/es.json) |
 | 白俄罗斯语 | `be` | 33 | [data/char/be.json](data/char/be.json) |
 | 匈牙利语 | `hu` | 33 | [data/char/hu.json](data/char/hu.json) |
@@ -132,9 +134,7 @@
 | 马来语 | `ms` | 26 | [data/char/ms.json](data/char/ms.json) |
 | 纳瓦霍语 | `nv` | 26 | [data/char/nv.json](data/char/nv.json) |
 | 克丘亚语 | `qu` | 26 | [data/char/qu.json](data/char/qu.json) |
-| 土库曼语 | `tk` | 26 | [data/char/tk.json](data/char/tk.json) |
 | 他加禄语 | `tl` | 26 | [data/char/tl.json](data/char/tl.json) |
-| 维吾尔语 | `ug` | 25 | [data/char/ug.json](data/char/ug.json) |
 | 斐济语 | `fj` | 24 | [data/char/fj.json](data/char/fj.json) |
 | 奥吉布瓦语 | `oj` | 23 | [data/char/oj.json](data/char/oj.json) |
 | 夏威夷语 | `haw` | 19 | [data/char/haw.json](data/char/haw.json) |

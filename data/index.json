@@ -3,9 +3,9 @@
  "tool": "https://rock-ttml.github.io/ttml-editor/",
  "stats": {
   "word_langs": 67,
-  "word_entries": 119083,
+  "word_entries": 123488,
   "char_langs": 67,
-  "char_entries": 79411,
+  "char_entries": 79544,
   "contrib_files": 0,
   "expected_langs": 46,
   "covered_langs": 46,
@@ -24,10 +24,10 @@
   {
    "lang": "bal",
    "name": "俾路支语",
-   "count": 150,
+   "count": 424,
    "file": "data/bal.json",
-   "sha256": "c0fb28a3d89c3774",
-   "bytes": 13966
+   "sha256": "5793dfa77241b0ad",
+   "bytes": 42036
   },
   {
    "lang": "be",
@@ -384,10 +384,10 @@
   {
    "lang": "sd",
    "name": "信德语",
-   "count": 150,
+   "count": 1550,
    "file": "data/sd.json",
-   "sha256": "92cd0ccc4778310a",
-   "bytes": 14294
+   "sha256": "cfb8b9814d43ae72",
+   "bytes": 152727
   },
   {
    "lang": "shanghai",
@@ -456,10 +456,10 @@
   {
    "lang": "tk",
    "name": "土库曼语",
-   "count": 150,
+   "count": 1481,
    "file": "data/tk.json",
-   "sha256": "0d6cb62d36d281bc",
-   "bytes": 14237
+   "sha256": "e1f65ad547baac51",
+   "bytes": 141536
   },
   {
    "lang": "tl",
@@ -488,10 +488,10 @@
   {
    "lang": "ug",
    "name": "维吾尔语",
-   "count": 113,
+   "count": 1513,
    "file": "data/ug.json",
-   "sha256": "9a0c0002ec9e7c4c",
-   "bytes": 11590
+   "sha256": "f850b0834e7f8655",
+   "bytes": 153140
   },
   {
    "lang": "uk",
@@ -562,10 +562,10 @@
   {
    "lang": "bal",
    "name": "俾路支语",
-   "count": 34,
+   "count": 37,
    "file": "data/char/bal.json",
-   "sha256": "3a7ed4580e245a8e",
-   "bytes": 1991
+   "sha256": "3b56f70d518c7004",
+   "bytes": 2150
   },
   {
    "lang": "be",
@@ -922,10 +922,10 @@
   {
    "lang": "sd",
    "name": "信德语",
-   "count": 48,
+   "count": 77,
    "file": "data/char/sd.json",
-   "sha256": "0c7b720e28e55bbd",
-   "bytes": 2760
+   "sha256": "9fff5f4c92f90669",
+   "bytes": 4357
   },
   {
    "lang": "shanghai",
@@ -994,10 +994,10 @@
   {
    "lang": "tk",
    "name": "土库曼语",
-   "count": 26,
+   "count": 73,
    "file": "data/char/tk.json",
-   "sha256": "7002dbf584dae5a6",
-   "bytes": 1539
+   "sha256": "5a7bc84acab82853",
+   "bytes": 4034
   },
   {
    "lang": "tl",
@@ -1026,10 +1026,10 @@
   {
    "lang": "ug",
    "name": "维吾尔语",
-   "count": 25,
+   "count": 79,
    "file": "data/char/ug.json",
-   "sha256": "e406da558970a5aa",
-   "bytes": 1511
+   "sha256": "6cc5a0ef5a1670d4",
+   "bytes": 4359
   },
   {
    "lang": "uk",
