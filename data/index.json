@@ -16,7 +16,7 @@
    "char": 9668,
    "char_raw_sum": 29548
   },
-  "gloss_entries": 116845,
+  "gloss_entries": 117106,
   "expression_entries": 1221,
   "contrib_files": 0,
   "expected_langs": 46,
@@ -54,8 +54,8 @@
    "name": "保加利亚语",
    "count": 1500,
    "file": "data/bg.json",
-   "sha256": "3c9b2eb89af659a0",
-   "bytes": 288931
+   "sha256": "82fc33ff6bdce100",
+   "bytes": 288930
   },
   {
    "lang": "chr",
@@ -70,8 +70,8 @@
    "name": "晋语",
    "count": 3000,
    "file": "data/cjy.json",
-   "sha256": "3e0336b95d0ba089",
-   "bytes": 648544
+   "sha256": "beb6ad464368ce70",
+   "bytes": 648562
   },
   {
    "lang": "cs",
@@ -102,8 +102,8 @@
    "name": "东北话",
    "count": 3000,
    "file": "data/dongbei.json",
-   "sha256": "f7093014311eaabc",
-   "bytes": 646585
+   "sha256": "70c43f6dabf3dc06",
+   "bytes": 646603
   },
   {
    "lang": "el",
@@ -118,8 +118,8 @@
    "name": "英语",
    "count": 1870,
    "file": "data/en.json",
-   "sha256": "b00d19f87767b214",
-   "bytes": 410899
+   "sha256": "2a556b5a5e315c61",
+   "bytes": 414898
   },
   {
    "lang": "es",
@@ -190,8 +190,8 @@
    "name": "客家话",
    "count": 3000,
    "file": "data/hak.json",
-   "sha256": "523dccde7ab06b2b",
-   "bytes": 648499
+   "sha256": "136d3aab8273ca3f",
+   "bytes": 648517
   },
   {
    "lang": "haw",
@@ -230,8 +230,8 @@
    "name": "湘语",
    "count": 3000,
    "file": "data/hsn.json",
-   "sha256": "5a5229ead6cafa04",
-   "bytes": 647725
+   "sha256": "4e4978061af1f9f2",
+   "bytes": 647743
   },
   {
    "lang": "hu",
@@ -278,8 +278,8 @@
    "name": "日语",
    "count": 2599,
    "file": "data/ja.json",
-   "sha256": "bea0aa54b7eb2701",
-   "bytes": 425071
+   "sha256": "b6e76b6f2461e0ba",
+   "bytes": 425548
   },
   {
    "lang": "kl",
@@ -358,8 +358,8 @@
    "name": "荷兰语",
    "count": 1500,
    "file": "data/nl.json",
-   "sha256": "abdfb7a986944173",
-   "bytes": 236129
+   "sha256": "2c7826066af95376",
+   "bytes": 245527
   },
   {
    "lang": "no",
@@ -438,8 +438,8 @@
    "name": "俄语",
    "count": 2062,
    "file": "data/ru.json",
-   "sha256": "f8988814af0c74f5",
-   "bytes": 377120
+   "sha256": "f5a2d2c134437e43",
+   "bytes": 377118
   },
   {
    "lang": "sd",
@@ -590,8 +590,8 @@
    "name": "乌克兰语",
    "count": 2686,
    "file": "data/uk.json",
-   "sha256": "5181108d6fa1bcb1",
-   "bytes": 468562
+   "sha256": "e7b5c14d8bfcb730",
+   "bytes": 468558
   },
   {
    "lang": "vi",
@@ -606,16 +606,16 @@
    "name": "吴语",
    "count": 3000,
    "file": "data/wuu.json",
-   "sha256": "eab6683c3232bc1b",
-   "bytes": 643835
+   "sha256": "1fc08d152cee57d5",
+   "bytes": 643853
   },
   {
    "lang": "yue",
    "name": "粤语",
    "count": 11998,
    "file": "data/yue.json",
-   "sha256": "16ababa07e316cb8",
-   "bytes": 2026790
+   "sha256": "9bc88394f3d0aa10",
+   "bytes": 2026846
   },
   {
    "lang": "yuebai",
@@ -630,16 +630,16 @@
    "name": "普通话",
    "count": 3000,
    "file": "data/zh.json",
-   "sha256": "fd9c23d6c82706b1",
-   "bytes": 495001
+   "sha256": "b9dc7c4699b19f78",
+   "bytes": 495036
   },
   {
    "lang": "zhuji",
    "name": "蛮讲话（温州泰顺）",
    "count": 3000,
    "file": "data/zhuji.json",
-   "sha256": "23f5cd8c650a9976",
-   "bytes": 645963
+   "sha256": "ec24381bd370dd78",
+   "bytes": 645981
   }
  ],
  "char_tables": [

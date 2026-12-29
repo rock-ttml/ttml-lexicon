@@ -146,7 +146,8 @@
   {
    "text": "やっと",
    "roman": "yatto",
-   "source": "tool-ja-word"
+   "source": "tool-ja-word",
+   "gloss": "at last, finally, at length"
   },
   {
    "text": "一人",
@@ -321,7 +322,8 @@
   {
    "text": "何度も",
    "roman": "nandomo",
-   "source": "tool-ja-word"
+   "source": "tool-ja-word",
+   "gloss": "again and again (repeatedly)"
   },
   {
    "text": "余所",
@@ -668,7 +670,8 @@
   {
    "text": "夢中",
    "roman": "muchuu",
-   "source": "tool-ja-word"
+   "source": "tool-ja-word",
+   "gloss": "absorbed (fully occupied with one's thoughts; engrossed)"
   },
   {
    "text": "大丈夫",
@@ -1128,7 +1131,8 @@
   {
    "text": "撫でる",
    "roman": "naderu",
-   "source": "tool-ja-word"
+   "source": "tool-ja-word",
+   "gloss": "to stroke, to caress"
   },
   {
    "text": "故郷",
@@ -1140,7 +1144,8 @@
   {
    "text": "散らかる",
    "roman": "chirakaru",
-   "source": "tool-ja-word"
+   "source": "tool-ja-word",
+   "gloss": "to be scattered around; lie in disorder"
   },
   {
    "text": "新しい",
@@ -1542,12 +1547,14 @@
   {
    "text": "澄む",
    "roman": "sumu",
-   "source": "tool-ja-word"
+   "source": "tool-ja-word",
+   "gloss": "to become clear, to become transparent"
   },
   {
    "text": "濁る",
    "roman": "nigoru",
-   "source": "tool-ja-word"
+   "source": "tool-ja-word",
+   "gloss": "get muddy, dirty"
   },
   {
    "text": "濡れる",
@@ -1557,7 +1564,8 @@
   {
    "text": "無くす",
    "roman": "nakusu",
-   "source": "tool-ja-word"
+   "source": "tool-ja-word",
+   "gloss": "to lose (something)"
   },
   {
    "text": "無邪気",
@@ -1786,7 +1794,8 @@
   {
    "text": "純情",
    "roman": "junjou",
-   "source": "tool-ja-word"
+   "source": "tool-ja-word",
+   "gloss": "innocent, pure in heart"
   },
   {
    "text": "終わり",
@@ -1871,7 +1880,8 @@
   {
    "text": "苦しい",
    "roman": "kurushii",
-   "source": "seed"
+   "source": "seed",
+   "gloss": "physically painful, agonizing"
   },
   {
    "text": "荒れ",
@@ -2236,7 +2246,8 @@
   {
    "text": "逃避",
    "roman": "touhi",
-   "source": "tool-ja-word"
+   "source": "tool-ja-word",
+   "gloss": "escape"
   },
   {
    "text": "逃避行",
