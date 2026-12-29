@@ -1,0 +1,87 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
+<title>TTML Lexicon · AI 注音词库</title><link rel="icon" href="assets/logo-rounded.svg">
+<style>
+*{box-sizing:border-box}body{margin:0;font-family:-apple-system,"PingFang SC","Microsoft YaHei",sans-serif;background:#0b0b10;color:#f5f5f7}
+.wrap{max-width:980px;margin:auto;padding:20px 16px 60px}header{text-align:center;padding:18px 0 8px}
+header img{width:84px;height:84px;border-radius:20px}h1{margin:10px 0 4px;font-size:26px}.sub{color:#a1a1aa;font-size:14px}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:10px;margin:18px 0}
+.card{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.1);border-radius:16px;padding:14px;backdrop-filter:blur(14px)}
+.card b{font-size:22px;display:block}.card span{color:#a1a1aa;font-size:13px}
+h2{margin:26px 0 10px;font-size:19px}.badge{display:inline-block;background:#fa2d48;color:#fff;border-radius:999px;padding:1px 9px;font-size:12px;vertical-align:2px}
+input,select{width:100%;padding:12px 14px;border-radius:999px;border:1px solid rgba(255,255,255,.16);background:rgba(255,255,255,.07);color:#fff;font-size:16px;outline:none}
+.row{display:flex;gap:10px}.row select{width:38%}.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{border:1px solid rgba(255,255,255,.16);background:rgba(255,255,255,.06);color:#fff;border-radius:999px;padding:7px 12px;cursor:pointer;font-size:14px}
+.chip.on{background:#fa2d48;border-color:#fa2d48}.chip small{opacity:.75}
+table{width:100%;border-collapse:collapse;font-size:14px}td,th{padding:8px 6px;border-bottom:1px solid rgba(255,255,255,.08);text-align:left;vertical-align:top}
+th{color:#a1a1aa;font-weight:500}.roman{color:#7dd3fc}.muted{color:#a1a1aa;font-size:13px}
+a{color:#fa2d48;text-decoration:none}.links{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+.links a{border:1px solid rgba(255,255,255,.16);padding:7px 13px;border-radius:999px;color:#fff;background:rgba(255,255,255,.06);font-size:14px}
+.empty{color:#a1a1aa;padding:14px 0}@media(max-width:560px){.row{flex-direction:column}.row select{width:100%}td:nth-child(4),th:nth-child(4){display:none}}
+</style></head><body><div class="wrap">
+<header><a href="https://rock-ttml.github.io/ttml-editor/"><img src="assets/logo-rounded.svg" alt="TTML Editor"></a>
+<h1>TTML Lexicon · AI 注音词库</h1><div class="sub">中国方言 + 国际语言 · 每天自动抓包、自我升级 · 点语言浏览，搜索看读音</div>
+<div class="links" style="justify-content:center">
+<a href="https://github.com/rock-ttml/ttml-lexicon">GitHub 仓库</a><a href="https://rock-ttml.github.io/ttml-editor/">TTML Editor</a>
+<a href="https://github.com/rock-ttml/ttml-lexicon/blob/main/logs/fetch/latest.md">抓包日志</a>
+<a href="https://github.com/rock-ttml/ttml-lexicon/blob/main/STATS.md">统计</a></div></header>
+
+<div class="stats" id="stats"></div>
+
+<h2>🆕 最近新增 <span class="badge" id="recentCount"></span></h2>
+<div class="card"><table><thead><tr><th>日期</th><th>语言</th><th>词</th><th>读音</th><th>来源</th></tr></thead><tbody id="recent"></tbody></table>
+<div class="muted" id="recentNote"></div></div>
+
+<h2>✨ 优化变化（择优 / 淘汰）</h2>
+<div class="card" id="changes">加载中…</div>
+
+<h2>🔍 搜索词库</h2>
+<div class="row"><input id="q" placeholder="搜词或读音，如 蝴蝶 / mais / hedonist" autocomplete="off">
+<select id="scope"><option value="all">全部词表</option></select></div>
+<div id="result" class="muted" style="margin-top:10px">输入关键词搜索；或点下方语言浏览样例。</div>
+
+<h2>🌐 各语言词表</h2><div class="chips" id="langs"></div>
+<div class="card" style="margin-top:12px"><div id="langTitle" style="font-weight:600;margin-bottom:6px">选一种语言</div>
+<table><thead><tr><th>词</th><th>读音</th><th>来源</th></tr></thead><tbody id="samples"></tbody></table>
+<div class="muted" id="langNote"></div></div>
+
+<h2>📚 单字读音表</h2><div class="chips" id="chars"></div>
+<p class="muted">数据来源：维基词典 kaikki（CC BY-SA 4.0）、汉字音典 MCPDict（MIT）、小学堂吴语资料库（PDM）、工具内置表与用户贡献。每天北京时间 08:30 自动抓包新增、自我升级择优淘汰，本页随仓库数据实时更新。</p>
+</div>
+<script>
+const $=id=>document.getElementById(id),esc=s=>String(s??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+let tables=[],cache={};
+async function j(u){const r=await fetch(u);if(!r.ok)throw new Error(u);return r.json()}
+(async()=>{
+ try{
+  const idx=await j('data/index.json');tables=idx.word_tables;const st=idx.stats;
+  $('stats').innerHTML=[[st.word_entries,'词表条数 · '+st.word_langs+' 语言'],[st.char_entries,'单字读音 · '+st.char_langs+' 语言'],[st.covered_langs+'/'+st.expected_langs,'注音语言覆盖'],[idx.generated,'数据更新']].map(x=>`<div class="card"><b>${esc(x[0])}</b><span>${esc(x[1])}</span></div>`).join('');
+  $('langs').innerHTML=tables.slice().sort((a,b)=>b.count-a.count).map(t=>`<button class="chip" data-lang="${t.lang}">${esc(t.name)} <small>${t.count}</small></button>`).join('');
+  $('chars').innerHTML=idx.char_tables.slice().sort((a,b)=>b.count-a.count).map(t=>`<span class="chip">${esc(t.name)} <small>${t.count} 字</small></span>`).join('');
+  $('scope').innerHTML='<option value="all">全部词表</option>'+tables.map(t=>`<option value="${t.lang}">${esc(t.name)}</option>`).join('');
+  document.querySelectorAll('#langs .chip').forEach(b=>b.onclick=()=>showLang(b.dataset.lang,b));
+  const rec=await j('data/meta/recent.json').catch(()=>({entries:[]}));
+  $('recentCount').textContent=rec.entries.length+' 条';
+  $('recent').innerHTML=rec.entries.slice(0,50).map(e=>`<tr><td>${esc(e.date)}</td><td>${esc(e.name||e.lang)}</td><td>${esc(e.text)}</td><td class="roman">${esc(e.roman)}</td><td class="muted">${esc(e.source)}</td></tr>`).join('')||'<tr><td colspan="5" class="empty">暂无新增记录</td></tr>';
+  $('recentNote').textContent=rec.entries.length>50?`只显示最近 50 条，共 ${rec.entries.length} 条，全部见 data/meta/recent.json`:'每天抓包新增自动出现在这里（日期 · 语言 · 词 · 读音 · 来源）。';
+  const ch=await j('data/meta/changes.json').catch(()=>null);
+  if(ch){const s=ch.summary||{};
+   $('changes').innerHTML=`<div>更新 ${esc(ch.updated||'')} · 已评分 ${esc(s.entries_scored??'-')} 条 · 均分 ${esc(s.avg_score??'-')} · <b>淘汰低质 ${esc(s.pruned_low_quality??0)} 条</b> · <b>冲突择优 ${esc(s.conflicts_resolved_high_freq??0)} 条</b> · 词表/单字表冲突 ${esc(s.word_char_conflicts??'-')} 处（词表读音优先）</div>`
+   +((ch.resolved||[]).length?`<h3>择优保留</h3><table><tr><th>语言</th><th>词</th><th>保留读音</th><th>淘汰读音</th></tr>${ch.resolved.slice(0,30).map(e=>`<tr><td>${esc(e.name||e.lang)}</td><td>${esc(e.text)}</td><td class="roman">${esc(e.kept)}</td><td class="muted">${esc(e.dropped)}</td></tr>`).join('')}</table>`:'')
+   +((ch.pruned||[]).length?`<h3>淘汰低质</h3><table><tr><th>语言</th><th>词</th><th>读音</th><th>来源/分</th></tr>${ch.pruned.slice(0,30).map(e=>`<tr><td>${esc(e.name||e.lang)}</td><td>${esc(e.text)}</td><td class="roman">${esc(e.roman)}</td><td class="muted">${esc(e.source)} · ${esc(e.score)}</td></tr>`).join('')}</table>`:'')
+   +`<div class="muted" style="margin-top:8px">${esc(ch.note||'')}</div>`;
+  }else $('changes').textContent='暂无优化记录';
+  const first=tables.find(t=>t.lang==='gumiao')||tables[0];if(first)showLang(first.lang,document.querySelector(`#langs [data-lang="${first.lang}"]`));
+ }catch(e){$('result').textContent='数据加载失败，请刷新重试。'}
+})();
+async function load(lang){if(!cache[lang])cache[lang]=await j('data/'+lang+'.json');return cache[lang]}
+async function showLang(lang,btn){document.querySelectorAll('#langs .chip').forEach(x=>x.classList.toggle('on',x===btn));
+ const d=await load(lang);$('langTitle').textContent=`${d.name}（${lang}）· ${d.count} 条`;
+ $('samples').innerHTML=d.entries.slice(0,60).map(e=>`<tr><td>${esc(e.text)}</td><td class="roman">${esc(Array.isArray(e.roman)?e.roman.join(' / '):e.roman)}</td><td class="muted">${esc(e.source||'')}</td></tr>`).join('');
+ $('langNote').innerHTML=d.count>60?`显示前 60 条，全部 ${d.count} 条见 <a href="https://github.com/rock-ttml/ttml-lexicon/blob/main/data/${lang}.json">data/${lang}.json</a>，也可用上方搜索。`:'';}
+let timer;$('q').addEventListener('input',()=>{clearTimeout(timer);timer=setTimeout(search,250)});$('scope').onchange=search;
+async function search(){const q=$('q').value.trim().toLowerCase();if(!q){$('result').textContent='输入关键词搜索；或点下方语言浏览样例。';return}
+ $('result').textContent='搜索中…';const scope=$('scope').value;const list=scope==='all'?tables:tables.filter(t=>t.lang===scope);let hits=[];
+ for(const t of list){const d=await load(t.lang);for(const e of d.entries){const r=Array.isArray(e.roman)?e.roman.join(' '):e.roman;
+  if(e.text.toLowerCase().includes(q)||String(r).toLowerCase().includes(q))hits.push({name:t.name,...e,roman:r});if(hits.length>=100)break}if(hits.length>=100)break}
+ $('result').innerHTML=hits.length?`<div class="card"><table><tr><th>语言</th><th>词</th><th>读音</th><th>来源</th></tr>${hits.map(e=>`<tr><td>${esc(e.name)}</td><td>${esc(e.text)}</td><td class="roman">${esc(e.roman)}</td><td class="muted">${esc(e.source||'')}</td></tr>`).join('')}</table><div class="muted">命中 ${hits.length} 条${hits.length>=100?'（只显示前 100）':''}</div></div>`:'没找到，换个词试试。';}
+</script></body></html>

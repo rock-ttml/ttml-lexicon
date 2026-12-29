@@ -42,7 +42,7 @@ def fetch_lang(lang,limit,chunk):
         raw=r.read().decode("utf-8","ignore")
     path=ROOT/"data"/f"{lang}.json"
     d=json.loads(path.read_text(encoding="utf-8")) if path.exists() else {"lang":lang,"name":zh,"count":0,"entries":[]}
-    seen={e["text"] for e in d["entries"]}; added=0; samples=[]
+    seen={e["text"] for e in d["entries"]}; added=0; samples=[]; added_entries=[]
     for line in raw.splitlines()[1:]:  # 首行可能被 Range 截断
         if added>=limit: break
         try: e=json.loads(line)
@@ -57,13 +57,13 @@ def fetch_lang(lang,limit,chunk):
             roman=deaccent(word)  # 拉丁文字语言:去音符即转写
         if not roman or not re.fullmatch(r"[a-z'’-]+",roman): continue
         d["entries"].append({"text":word,"roman":roman,"source":"wiktionary-kaikki-cc-by-sa"})
-        seen.add(word); added+=1
+        seen.add(word); added+=1; added_entries.append({"text":word,"roman":roman,"source":"wiktionary-kaikki-cc-by-sa"})
         if len(samples)<20: samples.append(f"{word} = {roman}")
     if added:
         d["count"]=len(d["entries"])
         path.write_text(json.dumps(d,ensure_ascii=False,indent=1)+"\n",encoding="utf-8")
     print(f"{lang} {zh}: 新增 {added} 条 (offset {offset})")
-    return {"lang":lang,"name":zh,"added":added,"url":url,"offset":offset,"size":size,"note":"","samples":samples}
+    return {"lang":lang,"name":zh,"added":added,"url":url,"offset":offset,"size":size,"note":"","samples":samples,"entries":added_entries}
 def write_log(results,total):
     """每天一份抓包日志按日期归档: logs/fetch/YYYY-MM-DD.md(北京时间),
     同日多次运行追加小节;latest.md 指向最近一次;README.md 为归档索引。
@@ -125,5 +125,15 @@ def main():
             print(f"{lang} 抓取失败跳过: {ex}")
             results.append({"lang":lang,"name":LANGS.get(lang,("",lang))[1],"added":0,"note":f"抓取失败跳过：{ex}","samples":[]})
     print(f"合计新增 {total} 条")
+    # 最近新增供展示页: data/meta/recent.json(保留最近500条,新在前)
+    try:
+        rp=ROOT/"data"/"meta"/"recent.json"; rp.parent.mkdir(parents=True,exist_ok=True)
+        old=json.loads(rp.read_text(encoding="utf-8")).get("entries",[]) if rp.exists() else []
+        day=datetime.now(timezone(timedelta(hours=8))).strftime("%Y-%m-%d")
+        new=[{"date":day,"lang":r["lang"],"name":r["name"],"text":e["text"],"roman":e["roman"],"source":e["source"],"type":"新增"} for r in results for e in r.get("entries",[])]
+        keys={(x["lang"],x["text"]) for x in new}
+        merged=(new+[x for x in old if (x.get("lang"),x.get("text")) not in keys])[:500]
+        rp.write_text(json.dumps({"updated":day,"entries":merged},ensure_ascii=False,indent=1)+"\n",encoding="utf-8")
+    except Exception as ex: print(f"recent.json 写入跳过: {ex}")
     write_log(results,total)
 if __name__=="__main__": main()
