@@ -1,5 +1,5 @@
 {
- "entries_scored": 64825,
+ "entries_scored": 65325,
  "avg_score": 20.6,
  "pruned_low_quality": 0,
  "conflicts_resolved_high_freq": 0,
@@ -28,7 +28,6 @@
   "cs",
   "da",
   "fi",
-  "ro",
-  "hu"
+  "ro"
  ]
 }

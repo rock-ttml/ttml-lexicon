@@ -10,7 +10,7 @@
 <!-- lexicon-auto:start -->
 ## 词库一览
 
-**3153** 条词表 · **61672** 字单字表 · 覆盖 **22/46** 种语言 · 更新 2026-12-29
+**3653** 条词表 · **61672** 字单字表 · 覆盖 **23/46** 种语言 · 更新 2026-12-29
 
 ### 🆕 最近新增
 
@@ -18,23 +18,23 @@
 
 | 词 | 读音 | 语言 |
 | --- | --- | --- |
-| гедоніст | hedonist | 乌克兰语 |
-| витягнутий | vytjahnutyj | 乌克兰语 |
-| витягувати | vytjahuvaty | 乌克兰语 |
-| висовувати | vysovuvaty | 乌克兰语 |
-| озія | ozija | 乌克兰语 |
-| дейтерій | dejterij | 乌克兰语 |
-| їда | jida | 乌克兰语 |
-| їдою | jidoju | 乌克兰语 |
-| їді | jidi | 乌克兰语 |
-| їди | jidy | 乌克兰语 |
+| Blanka | blanka | 匈牙利语 |
+| C | c | 匈牙利语 |
+| D | d | 匈牙利语 |
+| Don | don | 匈牙利语 |
+| E | e | 匈牙利语 |
+| Edit | edit | 匈牙利语 |
+| Excel | excel | 匈牙利语 |
+| F | f | 匈牙利语 |
+| Ft | ft | 匈牙利语 |
+| Föld | fold | 匈牙利语 |
 
 ### ✨ 优化变化
 
-质量评分 64825 条（均分 20.6）· 淘汰低质 0 条 · 冲突择优 0 处 · 词表/单字表冲突 740 处（以词表为准）
+质量评分 65325 条（均分 20.6）· 淘汰低质 0 条 · 冲突择优 0 处 · 词表/单字表冲突 740 处（以词表为准）
 
 <details>
-<summary><b>🌐 各语言条数（26 种，点开看）</b></summary>
+<summary><b>🌐 各语言条数（27 种，点开看）</b></summary>
 
 | 语言 | 词表 | 单字表 |
 | --- | ---: | ---: |
@@ -51,21 +51,22 @@
 | [蛮讲话（温州泰顺）](data/zhuji.json) | 149 | 3532 |
 | [日语](data/ja.json) | 436 | 755 |
 | [粤语](data/yue.json) | 165 | 572 |
+| [意大利语](data/it.json) | 200 | 0 |
+| [荷兰语](data/nl.json) | 200 | 0 |
+| [瑞典语](data/sv.json) | 200 | 0 |
 | [越白（旧表，已并入吴语）](data/yuebai.json) | 197 | 0 |
 | [闽南语](data/nan.json) | 178 | 0 |
 | [古苗语](data/gumiao.json) | 174 | 0 |
 | [苗语](data/hmn.json) | 142 | 0 |
-| [意大利语](data/it.json) | 100 | 0 |
-| [荷兰语](data/nl.json) | 100 | 0 |
-| [瑞典语](data/sv.json) | 100 | 0 |
+| [乌克兰语](data/uk.json) | 120 | 0 |
+| [匈牙利语](data/hu.json) | 100 | 0 |
 | [俄语](data/ru.json) | 39 | 47 |
 | [韩语](data/ko.json) | 45 | 0 |
 | [泰语](data/th.json) | 40 | 0 |
 | [越南语](data/vi.json) | 40 | 0 |
 | [希腊语](data/char/el.json) | 0 | 36 |
-| [乌克兰语](data/uk.json) | 20 | 0 |
 
-缺口语言：zh、ar、he、hi、fa、mr、bg、sr、mk、be、id、ms、tl、fr、de、es、pt、tr、pl、cs、da、fi、ro、hu（靠每日抓包、大模型补读与贡献积累）
+缺口语言：zh、ar、he、hi、fa、mr、bg、sr、mk、be、id、ms、tl、fr、de、es、pt、tr、pl、cs、da、fi、ro（靠每日抓包、大模型补读与贡献积累）
 
 </details>
 

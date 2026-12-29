@@ -137,12 +137,6 @@
    "name": "罗马尼亚语",
    "status": "awaiting-llm-seed",
    "prompt": "为罗马尼亚语(ro)歌词注音生成50个高频词条,格式 text/roman(全小写拉丁转写,无声调符号)/source=ai-seed,逐条核实后经PR入仓,不得编造读音。"
-  },
-  {
-   "lang": "hu",
-   "name": "匈牙利语",
-   "status": "awaiting-llm-seed",
-   "prompt": "为匈牙利语(hu)歌词注音生成50个高频词条,格式 text/roman(全小写拉丁转写,无声调符号)/source=ai-seed,逐条核实后经PR入仓,不得编造读音。"
   }
  ]
 }

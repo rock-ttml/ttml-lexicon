@@ -2,13 +2,13 @@
  "generated": "2026-12-29",
  "tool": "https://rock-ttml.github.io/ttml-editor/",
  "stats": {
-  "word_langs": 25,
-  "word_entries": 3153,
+  "word_langs": 26,
+  "word_entries": 3653,
   "char_langs": 15,
   "char_entries": 61672,
   "contrib_files": 0,
   "expected_langs": 46,
-  "covered_langs": 22,
+  "covered_langs": 23,
   "missing_langs": [
    "zh",
    "ar",
@@ -32,8 +32,7 @@
    "cs",
    "da",
    "fi",
-   "ro",
-   "hu"
+   "ro"
   ],
   "word_char_conflicts": 740
  },
@@ -95,12 +94,20 @@
    "bytes": 8436
   },
   {
+   "lang": "hu",
+   "name": "匈牙利语",
+   "count": 100,
+   "file": "data/hu.json",
+   "sha256": "4a17b262fa7ca306",
+   "bytes": 9032
+  },
+  {
    "lang": "it",
    "name": "意大利语",
-   "count": 100,
+   "count": 200,
    "file": "data/it.json",
-   "sha256": "36223309e74fd348",
-   "bytes": 10108
+   "sha256": "dcacb39c853215f9",
+   "bytes": 20293
   },
   {
    "lang": "ja",
@@ -129,10 +136,10 @@
   {
    "lang": "nl",
    "name": "荷兰语",
-   "count": 100,
+   "count": 200,
    "file": "data/nl.json",
-   "sha256": "b31643871cf7d7a5",
-   "bytes": 10124
+   "sha256": "c17b9965f981d98a",
+   "bytes": 19832
   },
   {
    "lang": "ru",
@@ -177,10 +184,10 @@
   {
    "lang": "sv",
    "name": "瑞典语",
-   "count": 100,
+   "count": 200,
    "file": "data/sv.json",
-   "sha256": "296d482041021527",
-   "bytes": 9935
+   "sha256": "f726bacb9bb0c897",
+   "bytes": 19659
   },
   {
    "lang": "th",
@@ -193,10 +200,10 @@
   {
    "lang": "uk",
    "name": "乌克兰语",
-   "count": 20,
+   "count": 120,
    "file": "data/uk.json",
-   "sha256": "3f8db39b512e232d",
-   "bytes": 2132
+   "sha256": "e52d771455d2255e",
+   "bytes": 12517
   },
   {
    "lang": "vi",
