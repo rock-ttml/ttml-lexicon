@@ -2,9 +2,9 @@
 
 更新：2026-12-29 · [← 返回 README](README.md) · [最新抓包日志](logs/fetch/latest.md) · [Actions](https://github.com/rock-ttml/ttml-lexicon/actions/workflows/sync.yml)
 
-- 词表：26 种语言 · 3788 条
+- 词表：23 种语言 · 3788 条
 - 单字表：12 种语言 · 61672 字
-- 覆盖：25/46 种注音语言，缺口 21 种（ar、he、hi、fa、mr、bg、sr、mk、be、id、ms、tl、fr、de、pt、tr、pl、cs、da、fi、ro）
+- 覆盖：23/46 种注音语言，缺口 23 种（zh、ar、he、hi、fa、mr、bg、sr、mk、be、id、ms、tl、fr、de、es、pt、tr、pl、cs、da、fi、ro）
 - 词表/单字表冲突：740 处（以词表为准，逐步核对）
 
 ## 词表
@@ -34,9 +34,6 @@
 | 越南语 | `vi` | 40 | [data/vi.json](data/vi.json) |
 | 俄语 | `ru` | 39 | [data/ru.json](data/ru.json) |
 | 希腊语 | `el` | 30 | [data/el.json](data/el.json) |
-| 英语 | `en` | 0 | [data/en.json](data/en.json) |
-| 西班牙语 | `es` | 0 | [data/es.json](data/es.json) |
-| 普通话 | `zh` | 0 | [data/zh.json](data/zh.json) |
 
 ## 单字表
 
