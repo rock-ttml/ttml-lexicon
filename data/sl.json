@@ -1,0 +1,906 @@
+{
+ "lang": "sl",
+ "name": "斯洛文尼亚语",
+ "count": 150,
+ "entries": [
+  {
+   "text": "dalj",
+   "roman": "dalj",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "comparative degree of dáleč"
+  },
+  {
+   "text": "najdalj",
+   "roman": "najdalj",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "superlative degree of dáleč"
+  },
+  {
+   "text": "pogosteje",
+   "roman": "pogosteje",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "comparative degree of pogọ̑sto"
+  },
+  {
+   "text": "najpogosteje",
+   "roman": "najpogosteje",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "superlative degree of pogọ̑sto"
+  },
+  {
+   "text": "najpozneje",
+   "roman": "najpozneje",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "superlative degree of pôzno"
+  },
+  {
+   "text": "pozneje",
+   "roman": "pozneje",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "comparative degree of pôzno"
+  },
+  {
+   "text": "pravilneje",
+   "roman": "pravilneje",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "comparative degree of pravȋlno"
+  },
+  {
+   "text": "najpravilneje",
+   "roman": "najpravilneje",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "superlative degree of pravȋlno"
+  },
+  {
+   "text": "redkeje",
+   "roman": "redkeje",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "comparative degree of rédko"
+  },
+  {
+   "text": "najredkeje",
+   "roman": "najredkeje",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "superlative degree of rédko"
+  },
+  {
+   "text": "Kozorog",
+   "roman": "kozorog",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "Capricornus"
+  },
+  {
+   "text": "veliko",
+   "roman": "veliko",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "many"
+  },
+  {
+   "text": "pegi",
+   "roman": "pegi",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "dative/locative singular of pega"
+  },
+  {
+   "text": "gospod",
+   "roman": "gospod",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "gentleman"
+  },
+  {
+   "text": "raderfordij",
+   "roman": "raderfordij",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "rutherfordium"
+  },
+  {
+   "text": "siborgij",
+   "roman": "siborgij",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "seaborgium"
+  },
+  {
+   "text": "borij",
+   "roman": "borij",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "bohrium"
+  },
+  {
+   "text": "hasij",
+   "roman": "hasij",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "hassium"
+  },
+  {
+   "text": "majtnerij",
+   "roman": "majtnerij",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "meitnerium"
+  },
+  {
+   "text": "rentgenij",
+   "roman": "rentgenij",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "roentgenium"
+  },
+  {
+   "text": "kopernicij",
+   "roman": "kopernicij",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "copernicium"
+  },
+  {
+   "text": "flerovij",
+   "roman": "flerovij",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "flerovium"
+  },
+  {
+   "text": "livermorij",
+   "roman": "livermorij",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "livermorium"
+  },
+  {
+   "text": "Gorica",
+   "roman": "gorica",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "Gorizia (a town in Italy)"
+  },
+  {
+   "text": "besedotvoren",
+   "roman": "besedotvoren",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "word-formational, morphological (of or pertaining to word formation)"
+  },
+  {
+   "text": "besedotvorje",
+   "roman": "besedotvorje",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "word formation, derivational morphology"
+  },
+  {
+   "text": "glasoslovje",
+   "roman": "glasoslovje",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "phonology, phonetics"
+  },
+  {
+   "text": "izpeljanka",
+   "roman": "izpeljanka",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "derivative, derivation (derived word)"
+  },
+  {
+   "text": "izpeljati",
+   "roman": "izpeljati",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "to derive (word, through derivational morphology)"
+  },
+  {
+   "text": "sinhrono",
+   "roman": "sinhrono",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "synchronously, synchronically"
+  },
+  {
+   "text": "sinhron",
+   "roman": "sinhron",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "synchronous"
+  },
+  {
+   "text": "odvisen",
+   "roman": "odvisen",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "dependent"
+  },
+  {
+   "text": "neodvisen",
+   "roman": "neodvisen",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "independent"
+  },
+  {
+   "text": "beseden",
+   "roman": "beseden",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "of or pertaining to a word"
+  },
+  {
+   "text": "predhodnik",
+   "roman": "predhodnik",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "predecessor, precursor, forerunner"
+  },
+  {
+   "text": "strukturalen",
+   "roman": "strukturalen",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "structural"
+  },
+  {
+   "text": "priponski",
+   "roman": "priponski",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "suffixal"
+  },
+  {
+   "text": "obrazilo",
+   "roman": "obrazilo",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "element (morphological element)"
+  },
+  {
+   "text": "oblikoslovje",
+   "roman": "oblikoslovje",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "morphology"
+  },
+  {
+   "text": "oblikosloven",
+   "roman": "oblikosloven",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "morphological"
+  },
+  {
+   "text": "vsaj",
+   "roman": "vsaj",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "at least"
+  },
+  {
+   "text": "izglagolski",
+   "roman": "izglagolski",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "deverbative"
+  },
+  {
+   "text": "deverbativen",
+   "roman": "deverbativen",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "deverbative"
+  },
+  {
+   "text": "dejanje",
+   "roman": "dejanje",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "action, act"
+  },
+  {
+   "text": "abstraktno",
+   "roman": "abstraktno",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "abstractly"
+  },
+  {
+   "text": "drugoten",
+   "roman": "drugoten",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "secondary"
+  },
+  {
+   "text": "orodje",
+   "roman": "orodje",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "tool, instrument"
+  },
+  {
+   "text": "kopel",
+   "roman": "kopel",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "bath (act)"
+  },
+  {
+   "text": "godba",
+   "roman": "godba",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "band, orchestra"
+  },
+  {
+   "text": "nosilec",
+   "roman": "nosilec",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "carrier (someone who carries)"
+  },
+  {
+   "text": "prvoten",
+   "roman": "prvoten",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "original"
+  },
+  {
+   "text": "dajalec",
+   "roman": "dajalec",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "giver, donor"
+  },
+  {
+   "text": "prebivalec",
+   "roman": "prebivalec",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "resident, inhabitant"
+  },
+  {
+   "text": "vrstnost",
+   "roman": "vrstnost",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "type, sort (as a property)"
+  },
+  {
+   "text": "vrsten",
+   "roman": "vrsten",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "of or pertaining to a type or sort (of something)"
+  },
+  {
+   "text": "vrst",
+   "roman": "vrst",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "obsolete form of vŕsta"
+  },
+  {
+   "text": "kategorialen",
+   "roman": "kategorialen",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "categorical, categorial"
+  },
+  {
+   "text": "vrstilen",
+   "roman": "vrstilen",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "ordinal (of numerals)"
+  },
+  {
+   "text": "bogastvo",
+   "roman": "bogastvo",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "wealth, fortune"
+  },
+  {
+   "text": "mladina",
+   "roman": "mladina",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "youth"
+  },
+  {
+   "text": "pravilen",
+   "roman": "pravilen",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "correct, right, proper"
+  },
+  {
+   "text": "starec",
+   "roman": "starec",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "old man"
+  },
+  {
+   "text": "novinec",
+   "roman": "novinec",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "novice, newcomer, newbie, freshman"
+  },
+  {
+   "text": "zlaten",
+   "roman": "zlaten",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "golden (made of gold)"
+  },
+  {
+   "text": "pomenski",
+   "roman": "pomenski",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "semantic"
+  },
+  {
+   "text": "ustreznik",
+   "roman": "ustreznik",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "equivalent"
+  },
+  {
+   "text": "plutokracija",
+   "roman": "plutokracija",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "plutocracy"
+  },
+  {
+   "text": "turoben",
+   "roman": "turoben",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "gloomy, sad"
+  },
+  {
+   "text": "teokracija",
+   "roman": "teokracija",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "theocracy"
+  },
+  {
+   "text": "modra",
+   "roman": "modra",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "inflection of moder:"
+  },
+  {
+   "text": "modri",
+   "roman": "modri",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "inflection of moder:"
+  },
+  {
+   "text": "modro",
+   "roman": "modro",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "inflection of moder:"
+  },
+  {
+   "text": "vojvodstvo",
+   "roman": "vojvodstvo",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "duchy, dukedom, voivodeship"
+  },
+  {
+   "text": "sevati",
+   "roman": "sevati",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "to radiate"
+  },
+  {
+   "text": "siriti",
+   "roman": "siriti",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "-ovati",
+   "roman": "ovati",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "Forms imperfective verbs from perfective verbs."
+  },
+  {
+   "text": "parlamentu",
+   "roman": "parlamentu",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "dative/locative singular of parlamȅnt"
+  },
+  {
+   "text": "Fonda",
+   "roman": "fonda",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "a surname"
+  },
+  {
+   "text": "mikrosekunda",
+   "roman": "mikrosekunda",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "microsecond"
+  },
+  {
+   "text": "Domen",
+   "roman": "domen",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "a male given name"
+  },
+  {
+   "text": "Bence",
+   "roman": "bence",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "a surname"
+  },
+  {
+   "text": "Goslar",
+   "roman": "goslar",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "a surname"
+  },
+  {
+   "text": "programja",
+   "roman": "programja",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "genitive singular of programje"
+  },
+  {
+   "text": "meji",
+   "roman": "meji",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "inflection of meja:"
+  },
+  {
+   "text": "momentu",
+   "roman": "momentu",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "dative/locative singular of moment"
+  },
+  {
+   "text": "golen",
+   "roman": "golen",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "synonym of golenica"
+  },
+  {
+   "text": "bresti",
+   "roman": "bresti",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "to wade"
+  },
+  {
+   "text": "oddajnik",
+   "roman": "oddajnik",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "transmitter (of electromagnetic waves)"
+  },
+  {
+   "text": "srednjevaloven",
+   "roman": "srednjevaloven",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "mediumwave"
+  },
+  {
+   "text": "dolgovaloven",
+   "roman": "dolgovaloven",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "longwave"
+  },
+  {
+   "text": "kratkovaloven",
+   "roman": "kratkovaloven",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "shortwave"
+  },
+  {
+   "text": "ultrakratkovaloven",
+   "roman": "ultrakratkovaloven",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "very high frequency (VHF)"
+  },
+  {
+   "text": "zobozdravstvo",
+   "roman": "zobozdravstvo",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "dental clinic, dentist"
+  },
+  {
+   "text": "zahoden",
+   "roman": "zahoden",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "western"
+  },
+  {
+   "text": "severen",
+   "roman": "severen",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "northern"
+  },
+  {
+   "text": "vzhoden",
+   "roman": "vzhoden",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "eastern"
+  },
+  {
+   "text": "radoveden",
+   "roman": "radoveden",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "curious"
+  },
+  {
+   "text": "herbivor",
+   "roman": "herbivor",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "herbivore"
+  },
+  {
+   "text": "jedec",
+   "roman": "jedec",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "eater (someone or something that eats)"
+  },
+  {
+   "text": "vsejedec",
+   "roman": "vsejedec",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "omnivore"
+  },
+  {
+   "text": "travojedec",
+   "roman": "travojedec",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "graminivore, grass-eater"
+  },
+  {
+   "text": "vegetarijanec",
+   "roman": "vegetarijanec",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "vegetarian (person who does not eat meat)"
+  },
+  {
+   "text": "modrost",
+   "roman": "modrost",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "blueness"
+  },
+  {
+   "text": "modrec",
+   "roman": "modrec",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "wise man"
+  },
+  {
+   "text": "komaj",
+   "roman": "komaj",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "barely, hardly"
+  },
+  {
+   "text": "trinajst",
+   "roman": "trinajst",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "thirteen"
+  },
+  {
+   "text": "petnajst",
+   "roman": "petnajst",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "fifteen"
+  },
+  {
+   "text": "devetnajst",
+   "roman": "devetnajst",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "nineteen"
+  },
+  {
+   "text": "licenca",
+   "roman": "licenca",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "license (authorization to exploit a foreign patent, model, trademark)"
+  },
+  {
+   "text": "Kranj",
+   "roman": "kranj",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "Kranj (a city in Slovenia)"
+  },
+  {
+   "text": "koder",
+   "roman": "koder",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "curl (lock of curling hair)"
+  },
+  {
+   "text": "krinka",
+   "roman": "krinka",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "mask"
+  },
+  {
+   "text": "internacionalizem",
+   "roman": "internacionalizem",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "internationalism"
+  },
+  {
+   "text": "sloke",
+   "roman": "sloke",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "inflection of sloka:"
+  },
+  {
+   "text": "nevihta",
+   "roman": "nevihta",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "storm"
+  },
+  {
+   "text": "policijski",
+   "roman": "policijski",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "police"
+  },
+  {
+   "text": "Zala",
+   "roman": "zala",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "a female given name"
+  },
+  {
+   "text": "sposoditi",
+   "roman": "sposoditi",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "to borrow (receive temporarily)"
+  },
+  {
+   "text": "izposoditi",
+   "roman": "izposoditi",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "to borrow (receive temporarily)"
+  },
+  {
+   "text": "posoditi",
+   "roman": "posoditi",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "to lend (to allow to be used temporarily)"
+  },
+  {
+   "text": "Us",
+   "roman": "us",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "a surname"
+  },
+  {
+   "text": "nismo",
+   "roman": "nismo",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "negative first-person plural present of bíti"
+  },
+  {
+   "text": "Kline",
+   "roman": "kline",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "a surname"
+  },
+  {
+   "text": "ajd",
+   "roman": "ajd",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "come on, c'mon"
+  },
+  {
+   "text": "birtija",
+   "roman": "birtija",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "inn, pub, tavern"
+  },
+  {
+   "text": "Bavarska",
+   "roman": "bavarska",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "Bavaria (a historic region, former duchy, former kingdom, and modern state of Germany; the modern state includes parts o"
+  },
+  {
+   "text": "sloma",
+   "roman": "sloma",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "dative dual of sel"
+  },
+  {
+   "text": "ledina",
+   "roman": "ledina",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "fallow"
+  },
+  {
+   "text": "vabiti",
+   "roman": "vabiti",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "to lure, to entice"
+  },
+  {
+   "text": "strojiti",
+   "roman": "strojiti",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "to tan (leather)"
+  },
+  {
+   "text": "letu",
+   "roman": "letu",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "dative/locative singular of leto"
+  },
+  {
+   "text": "sedemnajst",
+   "roman": "sedemnajst",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "seventeen"
+  },
+  {
+   "text": "breka",
+   "roman": "breka",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "alternative form of brek (“wild service tree”)"
+  },
+  {
+   "text": "dvajset",
+   "roman": "dvajset",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "twenty"
+  },
+  {
+   "text": "devetdeset",
+   "roman": "devetdeset",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "ninety"
+  },
+  {
+   "text": "enaindvajset",
+   "roman": "enaindvajset",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "twenty-one"
+  },
+  {
+   "text": "osemdeset",
+   "roman": "osemdeset",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "eighty"
+  },
+  {
+   "text": "osemnajst",
+   "roman": "osemnajst",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "eighteen"
+  },
+  {
+   "text": "petdeset",
+   "roman": "petdeset",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "fifty"
+  },
+  {
+   "text": "sedemdeset",
+   "roman": "sedemdeset",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "seventy"
+  },
+  {
+   "text": "Urbar",
+   "roman": "urbar",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "a surname"
+  },
+  {
+   "text": "klopa",
+   "roman": "klopa",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "inflection of klȍp:"
+  },
+  {
+   "text": "Mavrlen",
+   "roman": "mavrlen",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "a village settled by the Gottscheers in Carniola in southeastern Slovenia"
+  },
+  {
+   "text": "Bilpa",
+   "roman": "bilpa",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "a creek and a combination of two settlements which that creek divided (namely Spodnja Bilpa or 'Lower Bilpa' and Zgornja"
+  },
+  {
+   "text": "Gvajana",
+   "roman": "gvajana",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "Guyana (a country in South America)"
+  },
+  {
+   "text": "heksagon",
+   "roman": "heksagon",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "hexagon"
+  },
+  {
+   "text": "raz-",
+   "roman": "raz",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "Forms perfective verbs that denote destruction, breaking into pieces, undoing or removing:"
+  },
+  {
+   "text": "Amon",
+   "roman": "amon",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "a surname"
+  },
+  {
+   "text": "abstrakcija",
+   "roman": "abstrakcija",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "abstraction"
+  },
+  {
+   "text": "pri-",
+   "roman": "pri",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "Forms perfective verbs with the following meanings:"
+  }
+ ]
+}

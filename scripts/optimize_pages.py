@@ -56,6 +56,9 @@ def optimize_index_html(index, check=False):
          "<th>原文</th><th>翻译</th><th>音译</th><th>语言</th>"),
     ]:
         s = s.replace(old_h, new_h)
+    # 翻译列自愈：只显示真释义，没有显示 —，绝不回退原文冒充翻译
+    s = re.sub(r"// 翻译列:[^\n]*\nconst ZH_TEXT=new Set\(\[[^\]]*\]\);\nconst transOf=\(e,lang\)=>\{const t=String\(e\.translation\|\|e\.gloss\|\|e\.meaning\|\|''\)\.trim\(\);if\(t\)return t;\n return ZH_TEXT\.has\(lang\)&&/[^/]*/\.test\(e\.text\|\|''\)\?e\.text:'—'\};",
+               "// 翻译列:只显示真释义 translation/gloss/meaning,没有显示 —,绝不回退原文冒充翻译\nconst transOf=(e,lang)=>{const t=String(e.translation||e.gloss||e.meaning||'').trim();\n return t&&t!==String(e.text||'').trim()?t:'—'};", s)
     # 数据请求防缓存：每日更新后打开页面即是新统计，不吃旧缓存
     s = s.replace("const r=await fetch(u);", "const r=await fetch(u,{cache:'no-store'});")
     if not s.endswith("\n"): s += "\n"

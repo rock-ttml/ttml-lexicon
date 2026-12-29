@@ -1,0 +1,212 @@
+{
+ "lang": "ps",
+ "name": "普什图语",
+ "count": 34,
+ "source": "词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）",
+ "entries": [
+  {
+   "text": "ا",
+   "roman": [
+    "alif"
+   ]
+  },
+  {
+   "text": "ت",
+   "roman": [
+    "te"
+   ]
+  },
+  {
+   "text": "پ",
+   "roman": [
+    "pe"
+   ]
+  },
+  {
+   "text": "ث",
+   "roman": [
+    "se"
+   ]
+  },
+  {
+   "text": "ج",
+   "roman": [
+    "jim"
+   ]
+  },
+  {
+   "text": "ح",
+   "roman": [
+    "he"
+   ]
+  },
+  {
+   "text": "خ",
+   "roman": [
+    "xe"
+   ]
+  },
+  {
+   "text": "د",
+   "roman": [
+    "dal"
+   ]
+  },
+  {
+   "text": "ذ",
+   "roman": [
+    "zal"
+   ]
+  },
+  {
+   "text": "ز",
+   "roman": [
+    "ze"
+   ]
+  },
+  {
+   "text": "س",
+   "roman": [
+    "sin"
+   ]
+  },
+  {
+   "text": "ش",
+   "roman": [
+    "sin"
+   ]
+  },
+  {
+   "text": "ص",
+   "roman": [
+    "swad"
+   ]
+  },
+  {
+   "text": "ض",
+   "roman": [
+    "dwad"
+   ]
+  },
+  {
+   "text": "ط",
+   "roman": [
+    "twe"
+   ]
+  },
+  {
+   "text": "ظ",
+   "roman": [
+    "zwe"
+   ]
+  },
+  {
+   "text": "غ",
+   "roman": [
+    "gayn"
+   ]
+  },
+  {
+   "text": "ف",
+   "roman": [
+    "fe"
+   ]
+  },
+  {
+   "text": "ق",
+   "roman": [
+    "qaf"
+   ]
+  },
+  {
+   "text": "ک",
+   "roman": [
+    "kaf"
+   ]
+  },
+  {
+   "text": "ل",
+   "roman": [
+    "lam"
+   ]
+  },
+  {
+   "text": "م",
+   "roman": [
+    "mim"
+   ]
+  },
+  {
+   "text": "ن",
+   "roman": [
+    "nun"
+   ]
+  },
+  {
+   "text": "ژ",
+   "roman": [
+    "ze"
+   ]
+  },
+  {
+   "text": "چ",
+   "roman": [
+    "ce"
+   ]
+  },
+  {
+   "text": "آ",
+   "roman": [
+    "a"
+   ]
+  },
+  {
+   "text": "ب",
+   "roman": [
+    "b"
+   ]
+  },
+  {
+   "text": "ر",
+   "roman": [
+    "r"
+   ]
+  },
+  {
+   "text": "ع",
+   "roman": [
+    "'"
+   ]
+  },
+  {
+   "text": "ه",
+   "roman": [
+    "h"
+   ]
+  },
+  {
+   "text": "و",
+   "roman": [
+    "w"
+   ]
+  },
+  {
+   "text": "ي",
+   "roman": [
+    "y"
+   ]
+  },
+  {
+   "text": "گ",
+   "roman": [
+    "g"
+   ]
+  },
+  {
+   "text": "ی",
+   "roman": [
+    "y"
+   ]
+  }
+ ]
+}

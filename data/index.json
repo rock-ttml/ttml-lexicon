@@ -2,12 +2,12 @@
  "generated": "2026-12-29",
  "tool": "https://rock-ttml.github.io/ttml-editor/",
  "stats": {
-  "word_langs": 67,
-  "word_entries": 123432,
-  "word_entries_dedup": 122900,
-  "char_langs": 67,
-  "char_entries": 79463,
-  "char_entries_dedup": 59583,
+  "word_langs": 77,
+  "word_entries": 125388,
+  "word_entries_dedup": 124856,
+  "char_langs": 77,
+  "char_entries": 79749,
+  "char_entries_dedup": 59869,
   "wuu_display": {
    "word": 3077,
    "word_multi": 87,
@@ -16,6 +16,8 @@
    "char": 9668,
    "char_raw_sum": 29548
   },
+  "gloss_entries": 116921,
+  "expression_entries": 1221,
   "contrib_files": 0,
   "expected_langs": 46,
   "covered_langs": 46,
@@ -28,536 +30,616 @@
    "name": "阿拉伯语",
    "count": 1499,
    "file": "data/ar.json",
-   "sha256": "c47b21c29d83253c",
-   "bytes": 142696
+   "sha256": "88c49dbe970bceab",
+   "bytes": 189963
   },
   {
    "lang": "bal",
    "name": "俾路支语",
    "count": 424,
    "file": "data/bal.json",
-   "sha256": "85543d33ed6137fd",
-   "bytes": 41958
+   "sha256": "efde88e1355e4aa7",
+   "bytes": 52314
   },
   {
    "lang": "be",
    "name": "白俄罗斯语",
    "count": 2999,
    "file": "data/be.json",
-   "sha256": "a06477992b40e2ea",
-   "bytes": 302569
+   "sha256": "42702432c5c8ed86",
+   "bytes": 424873
   },
   {
    "lang": "bg",
    "name": "保加利亚语",
    "count": 1500,
    "file": "data/bg.json",
-   "sha256": "c083818e1d4c766c",
-   "bytes": 149401
+   "sha256": "57f71a072960f2fc",
+   "bytes": 223991
   },
   {
    "lang": "chr",
    "name": "切罗基语",
    "count": 1650,
    "file": "data/chr.json",
-   "sha256": "0363a1b1a76656a7",
-   "bytes": 168466
+   "sha256": "dc0835eb4f687eec",
+   "bytes": 234243
   },
   {
    "lang": "cjy",
    "name": "晋语",
    "count": 3000,
    "file": "data/cjy.json",
-   "sha256": "bd79ebe7e3beb86f",
-   "bytes": 448496
+   "sha256": "6b6f8d94e0262f2f",
+   "bytes": 555302
   },
   {
    "lang": "cs",
    "name": "捷克语",
    "count": 1500,
    "file": "data/cs.json",
-   "sha256": "3b3eaa8bba41759f",
-   "bytes": 138583
+   "sha256": "1a1dcd32af89b50f",
+   "bytes": 192839
   },
   {
    "lang": "da",
    "name": "丹麦语",
    "count": 1500,
    "file": "data/da.json",
-   "sha256": "57f2c35ba03a80ee",
-   "bytes": 139253
+   "sha256": "473d34ec8c9388cd",
+   "bytes": 186815
   },
   {
    "lang": "de",
    "name": "德语",
    "count": 1500,
    "file": "data/de.json",
-   "sha256": "6625ed0e0774d309",
-   "bytes": 140311
+   "sha256": "1e43ce0cc3ecebe6",
+   "bytes": 204457
   },
   {
    "lang": "dongbei",
    "name": "东北话",
    "count": 3000,
    "file": "data/dongbei.json",
-   "sha256": "575e3dd471769433",
-   "bytes": 447323
+   "sha256": "68ab6af1a82859eb",
+   "bytes": 554628
   },
   {
    "lang": "el",
    "name": "希腊语",
    "count": 3076,
    "file": "data/el.json",
-   "sha256": "f678e3c0f31bf156",
-   "bytes": 319693
+   "sha256": "2e397d34f9a0c99c",
+   "bytes": 457456
   },
   {
    "lang": "en",
    "name": "英语",
-   "count": 1500,
+   "count": 1870,
    "file": "data/en.json",
-   "sha256": "7933e5c48f7f2549",
-   "bytes": 145009
+   "sha256": "fd4b00ed2ec02775",
+   "bytes": 283252
   },
   {
    "lang": "es",
    "name": "西班牙语",
    "count": 1500,
    "file": "data/es.json",
-   "sha256": "d70f6668e171da29",
-   "bytes": 139662
+   "sha256": "81310ef02989daaa",
+   "bytes": 196850
+  },
+  {
+   "lang": "et",
+   "name": "爱沙尼亚语",
+   "count": 150,
+   "file": "data/et.json",
+   "sha256": "94fcee948d428ee7",
+   "bytes": 21367
   },
   {
    "lang": "fa",
    "name": "波斯语",
    "count": 1500,
    "file": "data/fa.json",
-   "sha256": "86af6539644261ca",
-   "bytes": 143973
+   "sha256": "d8642e4e9339db02",
+   "bytes": 189751
   },
   {
    "lang": "fi",
    "name": "芬兰语",
    "count": 1500,
    "file": "data/fi.json",
-   "sha256": "1f3741374cbd357d",
-   "bytes": 139565
+   "sha256": "51758d6b854703ce",
+   "bytes": 203758
   },
   {
    "lang": "fj",
    "name": "斐济语",
-   "count": 412,
+   "count": 433,
    "file": "data/fj.json",
-   "sha256": "e34985f9448e123d",
-   "bytes": 37912
+   "sha256": "640895aee9cab5f6",
+   "bytes": 64981
   },
   {
    "lang": "fr",
    "name": "法语",
    "count": 1500,
    "file": "data/fr.json",
-   "sha256": "eb22e0bcdf03413e",
-   "bytes": 141522
+   "sha256": "04897d17b946b862",
+   "bytes": 192067
   },
   {
    "lang": "gan",
    "name": "赣语",
    "count": 3000,
    "file": "data/gan.json",
-   "sha256": "c2f1a7f9e93a779e",
-   "bytes": 448901
+   "sha256": "640c1f89ecde3fc2",
+   "bytes": 556372
   },
   {
    "lang": "gumiao",
    "name": "古苗语",
    "count": 174,
    "file": "data/gumiao.json",
-   "sha256": "bb978fd4ffdabe18",
-   "bytes": 12471
+   "sha256": "e15cfc31858228eb",
+   "bytes": 18788
   },
   {
    "lang": "hak",
    "name": "客家话",
    "count": 3000,
    "file": "data/hak.json",
-   "sha256": "2f32cf750610cb56",
-   "bytes": 448960
+   "sha256": "c5e8ba18404b225e",
+   "bytes": 555354
   },
   {
    "lang": "haw",
    "name": "夏威夷语",
    "count": 1049,
    "file": "data/haw.json",
-   "sha256": "c50c5273fcc483aa",
-   "bytes": 97589
+   "sha256": "649f096cdd47b546",
+   "bytes": 140040
   },
   {
    "lang": "he",
    "name": "希伯来语",
-   "count": 3060,
+   "count": 3063,
    "file": "data/he.json",
-   "sha256": "7bdd6c2ff0487b83",
-   "bytes": 296729
+   "sha256": "dee9491cac26a659",
+   "bytes": 450333
   },
   {
    "lang": "hi",
    "name": "印地语",
    "count": 2876,
    "file": "data/hi.json",
-   "sha256": "f219cfe9bf4aa707",
-   "bytes": 295457
+   "sha256": "2c9addbc72298ec5",
+   "bytes": 400151
   },
   {
    "lang": "hmn",
    "name": "苗语",
    "count": 631,
    "file": "data/hmn.json",
-   "sha256": "0c60ed03a4a390b9",
-   "bytes": 53865
+   "sha256": "4e9c6cdc01f09a05",
+   "bytes": 76588
   },
   {
    "lang": "hsn",
    "name": "湘语",
    "count": 3000,
    "file": "data/hsn.json",
-   "sha256": "7a64d6b9335d7358",
-   "bytes": 447537
+   "sha256": "5c8ba126dfa390f1",
+   "bytes": 554291
   },
   {
    "lang": "hu",
    "name": "匈牙利语",
    "count": 1500,
    "file": "data/hu.json",
-   "sha256": "a8e454d58ac85b06",
-   "bytes": 136903
+   "sha256": "4b2d2311ea218784",
+   "bytes": 213913
   },
   {
    "lang": "id",
    "name": "印尼语",
    "count": 2469,
    "file": "data/id.json",
-   "sha256": "1307b6f090fd7c91",
-   "bytes": 228013
+   "sha256": "ef53ac34512cc8b8",
+   "bytes": 346077
+  },
+  {
+   "lang": "is",
+   "name": "冰岛语",
+   "count": 150,
+   "file": "data/is.json",
+   "sha256": "f96c6603d08c1533",
+   "bytes": 20327
   },
   {
    "lang": "it",
    "name": "意大利语",
    "count": 1500,
    "file": "data/it.json",
-   "sha256": "23ce66359be3674a",
-   "bytes": 141628
+   "sha256": "34a76cf13e5dd29c",
+   "bytes": 188431
   },
   {
    "lang": "iu",
    "name": "因纽特语",
-   "count": 364,
+   "count": 381,
    "file": "data/iu.json",
-   "sha256": "b4a79e9bc087b61d",
-   "bytes": 35723
+   "sha256": "665d0aeced697724",
+   "bytes": 53378
   },
   {
    "lang": "ja",
    "name": "日语",
-   "count": 2581,
+   "count": 2599,
    "file": "data/ja.json",
-   "sha256": "f468209ec19978d6",
-   "bytes": 244693
+   "sha256": "2294936d7a77104c",
+   "bytes": 339975
   },
   {
    "lang": "kl",
    "name": "格陵兰语",
    "count": 1643,
    "file": "data/kl.json",
-   "sha256": "ed81455ed1cca6a4",
-   "bytes": 163475
+   "sha256": "0e58fe7d106e82be",
+   "bytes": 218853
   },
   {
    "lang": "ko",
    "name": "韩语",
    "count": 1572,
    "file": "data/ko.json",
-   "sha256": "4652d84f51a807b6",
-   "bytes": 147614
+   "sha256": "9ce1588e6b0a36f0",
+   "bytes": 221932
+  },
+  {
+   "lang": "ky",
+   "name": "吉尔吉斯语",
+   "count": 149,
+   "file": "data/ky.json",
+   "sha256": "edc879d9b47d6500",
+   "bytes": 21176
   },
   {
    "lang": "mi",
    "name": "毛利语",
    "count": 1438,
    "file": "data/mi.json",
-   "sha256": "b26bc086a42e644a",
-   "bytes": 135462
+   "sha256": "300d7bfe879db842",
+   "bytes": 190262
   },
   {
    "lang": "mk",
    "name": "马其顿语",
    "count": 2999,
    "file": "data/mk.json",
-   "sha256": "aed1cc738d04cacb",
-   "bytes": 300492
+   "sha256": "0f92c7f69eecdc4a",
+   "bytes": 398195
   },
   {
    "lang": "mr",
    "name": "马拉地语",
    "count": 1500,
    "file": "data/mr.json",
-   "sha256": "75fddedf9122410f",
-   "bytes": 152900
+   "sha256": "fa4e07c8863e292c",
+   "bytes": 204703
   },
   {
    "lang": "ms",
    "name": "马来语",
    "count": 1500,
    "file": "data/ms.json",
-   "sha256": "7b996fb6145a2ef4",
-   "bytes": 137845
+   "sha256": "9d0ba0c25ba7e51c",
+   "bytes": 202696
+  },
+  {
+   "lang": "mt",
+   "name": "马耳他语",
+   "count": 150,
+   "file": "data/mt.json",
+   "sha256": "25457179fe451ce2",
+   "bytes": 19170
   },
   {
    "lang": "nan",
    "name": "闽南语",
    "count": 1627,
    "file": "data/nan.json",
-   "sha256": "ffe8bb97fac75f49",
-   "bytes": 153592
+   "sha256": "4088d18f5d8f04bd",
+   "bytes": 162620
   },
   {
    "lang": "nl",
    "name": "荷兰语",
    "count": 1500,
    "file": "data/nl.json",
-   "sha256": "d3d57a2f03e618dc",
-   "bytes": 140425
+   "sha256": "9bb9723ab71d7631",
+   "bytes": 190542
+  },
+  {
+   "lang": "no",
+   "name": "挪威语",
+   "count": 148,
+   "file": "data/no.json",
+   "sha256": "89d777da830a5b39",
+   "bytes": 21927
   },
   {
    "lang": "nv",
    "name": "纳瓦霍语",
    "count": 1531,
    "file": "data/nv.json",
-   "sha256": "0d569e99809ce803",
-   "bytes": 147415
+   "sha256": "7b00ed905107918f",
+   "bytes": 228605
   },
   {
    "lang": "oj",
    "name": "奥吉布瓦语",
    "count": 1406,
    "file": "data/oj.json",
-   "sha256": "9f946b501c184752",
-   "bytes": 142083
+   "sha256": "06eef63afee23785",
+   "bytes": 200688
   },
   {
    "lang": "pap",
    "name": "帕皮阿门托语",
    "count": 980,
    "file": "data/pap.json",
-   "sha256": "e3c88e96cbaa40da",
-   "bytes": 91848
+   "sha256": "2495685afe59e7a8",
+   "bytes": 118734
   },
   {
    "lang": "pl",
    "name": "波兰语",
    "count": 1500,
    "file": "data/pl.json",
-   "sha256": "6e15ff7de96a8491",
-   "bytes": 137904
+   "sha256": "538983a0fba8e961",
+   "bytes": 223475
+  },
+  {
+   "lang": "ps",
+   "name": "普什图语",
+   "count": 150,
+   "file": "data/ps.json",
+   "sha256": "4b71acdadd2eab97",
+   "bytes": 21830
   },
   {
    "lang": "pt",
    "name": "葡萄牙语",
    "count": 1500,
    "file": "data/pt.json",
-   "sha256": "c63621a8a954b342",
-   "bytes": 139475
+   "sha256": "76f4bae40a1f6172",
+   "bytes": 214750
   },
   {
    "lang": "qu",
    "name": "克丘亚语",
    "count": 1296,
    "file": "data/qu.json",
-   "sha256": "7e89eee24b27111d",
-   "bytes": 122973
+   "sha256": "eed52d0211520205",
+   "bytes": 168386
   },
   {
    "lang": "ro",
    "name": "罗马尼亚语",
    "count": 1500,
    "file": "data/ro.json",
-   "sha256": "7db529902772a972",
-   "bytes": 140288
+   "sha256": "bcb8ec8f2e9bb917",
+   "bytes": 174219
   },
   {
    "lang": "ru",
    "name": "俄语",
    "count": 2062,
    "file": "data/ru.json",
-   "sha256": "161511340c478cf2",
-   "bytes": 207897
+   "sha256": "c38258ad2dd8932c",
+   "bytes": 295794
   },
   {
    "lang": "sd",
    "name": "信德语",
    "count": 1547,
    "file": "data/sd.json",
-   "sha256": "3a77c26e7122be82",
-   "bytes": 152390
+   "sha256": "f547d6692b1db21f",
+   "bytes": 200543
   },
   {
    "lang": "shanghai",
    "name": "上海话（旧表，已并入吴语）",
    "count": 132,
    "file": "data/shanghai.json",
-   "sha256": "56e9af91de61ec48",
-   "bytes": 10112
+   "sha256": "37d23ddc95008df4",
+   "bytes": 15066
   },
   {
    "lang": "shaoxing",
    "name": "绍兴话（旧表，已并入吴语）",
    "count": 141,
    "file": "data/shaoxing.json",
-   "sha256": "f59892f71984afa8",
-   "bytes": 10767
+   "sha256": "1d4fbe20b5adeae4",
+   "bytes": 16113
   },
   {
    "lang": "sichuan",
    "name": "四川话",
    "count": 3000,
    "file": "data/sichuan.json",
-   "sha256": "bc811873d368f6c4",
-   "bytes": 445462
+   "sha256": "5cbc0618792ae1e7",
+   "bytes": 552777
+  },
+  {
+   "lang": "sk",
+   "name": "斯洛伐克语",
+   "count": 149,
+   "file": "data/sk.json",
+   "sha256": "d04759931f4f7c26",
+   "bytes": 20146
+  },
+  {
+   "lang": "sl",
+   "name": "斯洛文尼亚语",
+   "count": 150,
+   "file": "data/sl.json",
+   "sha256": "c48b2e3dbb8d15fe",
+   "bytes": 20245
   },
   {
    "lang": "sm",
    "name": "萨摩亚语",
-   "count": 410,
+   "count": 425,
    "file": "data/sm.json",
-   "sha256": "7cd53a8090dd67cc",
-   "bytes": 37913
+   "sha256": "d18ee12a8890fdcd",
+   "bytes": 53688
+  },
+  {
+   "lang": "sq",
+   "name": "阿尔巴尼亚语",
+   "count": 150,
+   "file": "data/sq.json",
+   "sha256": "f98e2b3510a838e7",
+   "bytes": 20155
   },
   {
    "lang": "sr",
    "name": "塞尔维亚语",
    "count": 1500,
    "file": "data/sr.json",
-   "sha256": "5d7975aeb6668634",
-   "bytes": 138943
+   "sha256": "f9d2c4d62012a8c8",
+   "bytes": 185258
   },
   {
    "lang": "suzhou",
    "name": "苏州话（旧表，已并入吴语）",
    "count": 139,
    "file": "data/suzhou.json",
-   "sha256": "b4ecb4e56ce9c3d0",
-   "bytes": 10645
+   "sha256": "c95fa41cd9d98ad1",
+   "bytes": 15657
   },
   {
    "lang": "sv",
    "name": "瑞典语",
    "count": 1500,
    "file": "data/sv.json",
-   "sha256": "8605064b7686fae9",
-   "bytes": 139986
+   "sha256": "388f18c8eda3b0c5",
+   "bytes": 193205
+  },
+  {
+   "lang": "tg",
+   "name": "塔吉克语",
+   "count": 149,
+   "file": "data/tg.json",
+   "sha256": "8ee08639fbf7d0b8",
+   "bytes": 19695
   },
   {
    "lang": "th",
    "name": "泰语",
    "count": 3085,
    "file": "data/th.json",
-   "sha256": "a7deceb1b1cacdf3",
-   "bytes": 332577
+   "sha256": "2e209cad28322ae4",
+   "bytes": 472854
   },
   {
    "lang": "tk",
    "name": "土库曼语",
    "count": 1481,
    "file": "data/tk.json",
-   "sha256": "e1f65ad547baac51",
-   "bytes": 141536
+   "sha256": "14b0cd392081bcd8",
+   "bytes": 188006
   },
   {
    "lang": "tl",
    "name": "他加禄语",
    "count": 1500,
    "file": "data/tl.json",
-   "sha256": "db3762bc21ab489e",
-   "bytes": 137922
+   "sha256": "357b044d813fbf11",
+   "bytes": 202116
   },
   {
    "lang": "to",
    "name": "汤加语",
-   "count": 251,
+   "count": 268,
    "file": "data/to.json",
-   "sha256": "2b554eed295124d4",
-   "bytes": 23218
+   "sha256": "6c5b25d6e7ce8538",
+   "bytes": 33593
   },
   {
    "lang": "tr",
    "name": "土耳其语",
    "count": 1500,
    "file": "data/tr.json",
-   "sha256": "a545173b7dc194ab",
-   "bytes": 136660
+   "sha256": "c3f0b6190a0e35d4",
+   "bytes": 190282
   },
   {
    "lang": "ug",
    "name": "维吾尔语",
    "count": 1513,
    "file": "data/ug.json",
-   "sha256": "a9f2b2fa44123dac",
-   "bytes": 153132
+   "sha256": "bba75fb74d5e9044",
+   "bytes": 207506
   },
   {
    "lang": "uk",
    "name": "乌克兰语",
    "count": 2686,
    "file": "data/uk.json",
-   "sha256": "0596049379f6efa3",
-   "bytes": 267140
+   "sha256": "e1d4b8d3f2c3c25f",
+   "bytes": 371995
   },
   {
    "lang": "vi",
    "name": "越南语",
    "count": 1534,
    "file": "data/vi.json",
-   "sha256": "4fe65a8ad55aa58a",
-   "bytes": 136549
+   "sha256": "75260f8fec6af4e6",
+   "bytes": 201034
   },
   {
    "lang": "wuu",
    "name": "吴语",
    "count": 3000,
    "file": "data/wuu.json",
-   "sha256": "5c05b369b566632e",
-   "bytes": 446791
+   "sha256": "c440b654638c0dd0",
+   "bytes": 552951
   },
   {
    "lang": "yue",
    "name": "粤语",
    "count": 11998,
    "file": "data/yue.json",
-   "sha256": "45717c71d61a64cd",
-   "bytes": 1117815
+   "sha256": "0352e381c7f20397",
+   "bytes": 1607737
   },
   {
    "lang": "yuebai",
    "name": "越白（旧表，已并入吴语）",
    "count": 197,
    "file": "data/yuebai.json",
-   "sha256": "d6bd4ca10984a167",
-   "bytes": 14842
+   "sha256": "3fe905746dddd478",
+   "bytes": 21788
   },
   {
    "lang": "zh",
    "name": "普通话",
    "count": 3000,
    "file": "data/zh.json",
-   "sha256": "10f6ec1f82d6d958",
-   "bytes": 280256
+   "sha256": "e60c147db61e4049",
+   "bytes": 398457
   },
   {
    "lang": "zhuji",
    "name": "蛮讲话（温州泰顺）",
    "count": 3000,
    "file": "data/zhuji.json",
-   "sha256": "27b456d7fa8b5f7f",
-   "bytes": 446392
+   "sha256": "db32311b90879829",
+   "bytes": 553154
   }
  ],
  "char_tables": [
@@ -652,10 +734,10 @@
   {
    "lang": "en",
    "name": "英语",
-   "count": 27,
+   "count": 28,
    "file": "data/char/en.json",
-   "sha256": "5c3ee8477ec87ef1",
-   "bytes": 1581
+   "sha256": "228b60caa6001f0c",
+   "bytes": 1634
   },
   {
    "lang": "es",
@@ -664,6 +746,14 @@
    "file": "data/char/es.json",
    "sha256": "df1c27d500e3a1ff",
    "bytes": 1958
+  },
+  {
+   "lang": "et",
+   "name": "爱沙尼亚语",
+   "count": 23,
+   "file": "data/char/et.json",
+   "sha256": "e4f8388325959446",
+   "bytes": 1385
   },
   {
    "lang": "fa",
@@ -778,6 +868,14 @@
    "bytes": 1849
   },
   {
+   "lang": "is",
+   "name": "冰岛语",
+   "count": 29,
+   "file": "data/char/is.json",
+   "sha256": "d21033314a0eaac7",
+   "bytes": 1694
+  },
+  {
    "lang": "it",
    "name": "意大利语",
    "count": 30,
@@ -818,6 +916,14 @@
    "bytes": 11749
   },
   {
+   "lang": "ky",
+   "name": "吉尔吉斯语",
+   "count": 36,
+   "file": "data/char/ky.json",
+   "sha256": "9285f29ce7b198c8",
+   "bytes": 2099
+  },
+  {
    "lang": "mi",
    "name": "毛利语",
    "count": 16,
@@ -850,6 +956,14 @@
    "bytes": 1531
   },
   {
+   "lang": "mt",
+   "name": "马耳他语",
+   "count": 25,
+   "file": "data/char/mt.json",
+   "sha256": "10f0851c891d42b2",
+   "bytes": 1483
+  },
+  {
    "lang": "nan",
    "name": "闽南语",
    "count": 140,
@@ -864,6 +978,14 @@
    "file": "data/char/nl.json",
    "sha256": "7c2168c685daeef4",
    "bytes": 1796
+  },
+  {
+   "lang": "no",
+   "name": "挪威语",
+   "count": 25,
+   "file": "data/char/no.json",
+   "sha256": "f41d65e07c344b62",
+   "bytes": 1479
   },
   {
    "lang": "nv",
@@ -896,6 +1018,14 @@
    "file": "data/char/pl.json",
    "sha256": "9667ab4c06ca0e27",
    "bytes": 1743
+  },
+  {
+   "lang": "ps",
+   "name": "普什图语",
+   "count": 34,
+   "file": "data/char/ps.json",
+   "sha256": "7fe4623de5635bfe",
+   "bytes": 2029
   },
   {
    "lang": "pt",
@@ -962,12 +1092,36 @@
    "bytes": 232547
   },
   {
+   "lang": "sk",
+   "name": "斯洛伐克语",
+   "count": 32,
+   "file": "data/char/sk.json",
+   "sha256": "1f482e74ed88adfb",
+   "bytes": 1857
+  },
+  {
+   "lang": "sl",
+   "name": "斯洛文尼亚语",
+   "count": 22,
+   "file": "data/char/sl.json",
+   "sha256": "0a5d67a8abdd57e0",
+   "bytes": 1332
+  },
+  {
    "lang": "sm",
    "name": "萨摩亚语",
    "count": 17,
    "file": "data/char/sm.json",
    "sha256": "4b1f93e20241c218",
    "bytes": 1066
+  },
+  {
+   "lang": "sq",
+   "name": "阿尔巴尼亚语",
+   "count": 26,
+   "file": "data/char/sq.json",
+   "sha256": "8f74ac9a00aef842",
+   "bytes": 1542
   },
   {
    "lang": "sr",
@@ -992,6 +1146,14 @@
    "file": "data/char/sv.json",
    "sha256": "918adaac5f169592",
    "bytes": 1796
+  },
+  {
+   "lang": "tg",
+   "name": "塔吉克语",
+   "count": 33,
+   "file": "data/char/tg.json",
+   "sha256": "10ec7b01f72873a9",
+   "bytes": 1939
   },
   {
    "lang": "th",

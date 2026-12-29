@@ -1,0 +1,907 @@
+{
+ "lang": "ps",
+ "name": "普什图语",
+ "count": 150,
+ "entries": [
+  {
+   "text": "ا",
+   "roman": "alif",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "The first letter of the Pashto alphabet, written in the Arabic script; followed by ب."
+  },
+  {
+   "text": "ت",
+   "roman": "te",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "The fourth letter of the Pashto alphabet, written in the Arabic script; preceded by پ and followed by ټ."
+  },
+  {
+   "text": "يوم",
+   "roman": "yum",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "spade"
+  },
+  {
+   "text": "بحر",
+   "roman": "bahr",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "sea"
+  },
+  {
+   "text": "آواز",
+   "roman": "awaz",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "voice, sound"
+  },
+  {
+   "text": "قطر",
+   "roman": "qater",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "Qatar (a country in West Asia in the Middle East)"
+  },
+  {
+   "text": "نه",
+   "roman": "ne",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "nine"
+  },
+  {
+   "text": "جهاز",
+   "roman": "jahaz",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "ship"
+  },
+  {
+   "text": "کتاب",
+   "roman": "kitab",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "book"
+  },
+  {
+   "text": "اسد",
+   "roman": "asad",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "lion"
+  },
+  {
+   "text": "مرد",
+   "roman": "mard",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "man, male, person"
+  },
+  {
+   "text": "مگر",
+   "roman": "magar",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "alternative form of مګر"
+  },
+  {
+   "text": "مجاهد",
+   "roman": "mujahid",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "exerting effort, endeavoring"
+  },
+  {
+   "text": "مني",
+   "roman": "mani",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "semen, sperm"
+  },
+  {
+   "text": "طالب",
+   "roman": "talib",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "student"
+  },
+  {
+   "text": "یونان",
+   "roman": "yunan",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "Greece (a country in Southeastern Europe)"
+  },
+  {
+   "text": "الو",
+   "roman": "alu",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "plum"
+  },
+  {
+   "text": "پ",
+   "roman": "pe",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "The third letter of the Pashto alphabet, written in the Arabic script; preceded by ب and followed by ت."
+  },
+  {
+   "text": "شمال",
+   "roman": "simal",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "north"
+  },
+  {
+   "text": "شاهد",
+   "roman": "sahed",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "witness"
+  },
+  {
+   "text": "وزير",
+   "roman": "wezir",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "Wazir, a Pashtun tribe"
+  },
+  {
+   "text": "محمد",
+   "roman": "mohammad",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "Muhammad"
+  },
+  {
+   "text": "ث",
+   "roman": "se",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "The sixth letter of the Pashto alphabet, written in the Arabic script; preceded by ټ and followed by ج."
+  },
+  {
+   "text": "ج",
+   "roman": "jim",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "The seventh letter of the Pashto alphabet, written in the Arabic script; preceded by ث and followed by ځ."
+  },
+  {
+   "text": "ح",
+   "roman": "he",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "The eleventh letter of the Pashto alphabet, written in the Arabic script; preceded by څ and followed by خ."
+  },
+  {
+   "text": "خ",
+   "roman": "xe",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "The twelfth letter of the Pashto alphabet, written in the Arabic script; preceded by ح and followed by د."
+  },
+  {
+   "text": "د",
+   "roman": "dal",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "The thirteenth letter of the Pashto alphabet, written in the Arabic script; preceded by خ and followed by ډ."
+  },
+  {
+   "text": "ذ",
+   "roman": "zal",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "The fifteenth letter of the Pashto alphabet, written in the Arabic script; preceded by ډ and followed by ر."
+  },
+  {
+   "text": "ز",
+   "roman": "ze",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "The eighteenth letter of the Pashto alphabet, written in the Arabic script; preceded by ړ and followed by ژ."
+  },
+  {
+   "text": "س",
+   "roman": "sin",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "The twenty-first letter of the Pashto alphabet, written in the Arabic script; preceded by ږ and followed by ش."
+  },
+  {
+   "text": "ش",
+   "roman": "sin",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "The twenty-second letter of the Pashto alphabet, written in the Arabic script; preceded by س and followed by ښ."
+  },
+  {
+   "text": "ص",
+   "roman": "swad",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "The twenty-fourth letter of the Pashto alphabet, written in the Arabic script; preceded by ښ and followed by ض."
+  },
+  {
+   "text": "ض",
+   "roman": "dwad",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "The twenty-fifth letter of the Pashto alphabet, written in the Arabic script; preceded by ص and followed by ط."
+  },
+  {
+   "text": "ط",
+   "roman": "twe",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "The twenty-sixth letter of the Pashto alphabet, written in the Arabic script; preceded by ض and followed by ظ."
+  },
+  {
+   "text": "ظ",
+   "roman": "zwe",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "The twenty-seventh letter of the Pashto alphabet, written in the Arabic script; preceded by ط and followed by ع."
+  },
+  {
+   "text": "غ",
+   "roman": "gayn",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "The twenty-ninth letter of the Pashto alphabet, written in the Arabic script; preceded by ع and followed by ف."
+  },
+  {
+   "text": "ف",
+   "roman": "fe",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "The thirtieth letter of the Pashto alphabet, written in the Arabic script; preceded by غ and followed by ق."
+  },
+  {
+   "text": "ق",
+   "roman": "qaf",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "The thirty-first letter of the Pashto alphabet, written in the Arabic script; preceded by ف and followed by ک."
+  },
+  {
+   "text": "ک",
+   "roman": "kaf",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "The thirty-second letter of the Pashto alphabet, written in the Arabic script; preceded by ق and followed by ګ."
+  },
+  {
+   "text": "ل",
+   "roman": "lam",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "The thirty-fourth letter of the Pashto alphabet, written in the Arabic script; preceded by ګ and followed by م."
+  },
+  {
+   "text": "م",
+   "roman": "mim",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "The thirty-fifth letter of the Pashto alphabet, written in the Arabic script; preceded by ل and followed by ن."
+  },
+  {
+   "text": "ن",
+   "roman": "nun",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "The thirty-sixth letter of the Pashto alphabet, written in the Arabic script; preceded by م and followed by ڼ."
+  },
+  {
+   "text": "مردم",
+   "roman": "mardum",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "people, the world, mankind, humanity"
+  },
+  {
+   "text": "قطب",
+   "roman": "qutb",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "pole"
+  },
+  {
+   "text": "پښتو",
+   "roman": "paxto",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "Pashto language"
+  },
+  {
+   "text": "سرطان",
+   "roman": "saratan",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "crawfish, crayfish, crab"
+  },
+  {
+   "text": "پل",
+   "roman": "pal",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "footprint"
+  },
+  {
+   "text": "فرانسه",
+   "roman": "faransa",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "France (a country located primarily in Western Europe)"
+  },
+  {
+   "text": "انار",
+   "roman": "anar",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "pomegranate"
+  },
+  {
+   "text": "انسان",
+   "roman": "insan",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "human, man"
+  },
+  {
+   "text": "چای",
+   "roman": "cay",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "tea"
+  },
+  {
+   "text": "غلط",
+   "roman": "galat",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "wrong"
+  },
+  {
+   "text": "عراق",
+   "roman": "'iraq",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "Iraq (a country in West Asia in the Middle East)"
+  },
+  {
+   "text": "دوست",
+   "roman": "dost",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "friend"
+  },
+  {
+   "text": "روزنامه",
+   "roman": "roznama",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "newspaper"
+  },
+  {
+   "text": "اجازه",
+   "roman": "ijaza",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "permission"
+  },
+  {
+   "text": "اور",
+   "roman": "or",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "fire"
+  },
+  {
+   "text": "فردوس",
+   "roman": "firdaws",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "the highest level of paradise"
+  },
+  {
+   "text": "سوریه",
+   "roman": "surya",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "Syria (a country in West Asia in the Middle East)"
+  },
+  {
+   "text": "آره",
+   "roman": "ara",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "original"
+  },
+  {
+   "text": "بودا",
+   "roman": "buda",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "Buddha"
+  },
+  {
+   "text": "زبر",
+   "roman": "zabar",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "fatha"
+  },
+  {
+   "text": "برج",
+   "roman": "braj",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "tower"
+  },
+  {
+   "text": "پاکستان",
+   "roman": "pakistan",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "Pakistan (a country in South Asia)"
+  },
+  {
+   "text": "ژ",
+   "roman": "ze",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "The nineteenth letter of the Pashto alphabet, written in the Arabic script; preceded by ز and followed by ږ."
+  },
+  {
+   "text": "پروت",
+   "roman": "prot",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "lying"
+  },
+  {
+   "text": "لرغونپوهنه",
+   "roman": "lergunpohena",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "archaeology"
+  },
+  {
+   "text": "مذهب",
+   "roman": "mazhab",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "religion"
+  },
+  {
+   "text": "بوټان",
+   "roman": "butan",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "Bhutan (a country in South Asia, in the Himalayas)"
+  },
+  {
+   "text": "اسټراليا",
+   "roman": "astralya",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "Australia (a country consisting of a main island, the island of Tasmania and other smaller islands, located in Oceania;"
+  },
+  {
+   "text": "سوماليا",
+   "roman": "somalya",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "Somalia (a country in East Africa, in the Horn of Africa)"
+  },
+  {
+   "text": "اېکوادور",
+   "roman": "ekwador",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "Ecuador (a country in South America)"
+  },
+  {
+   "text": "پنځپوهنه",
+   "roman": "penzpohena",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "physics"
+  },
+  {
+   "text": "افغانستان",
+   "roman": "afganistan",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "Afghanistan (a landlocked country between Central Asia and South Asia)"
+  },
+  {
+   "text": "توت",
+   "roman": "tut",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "mulberry"
+  },
+  {
+   "text": "آلمان",
+   "roman": "alman",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "Germany (a country in Central Europe)"
+  },
+  {
+   "text": "چین",
+   "roman": "cin",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "China (a cultural region and civilization in East Asia, occupying the region around the Yellow, Yangtze, and Pearl River"
+  },
+  {
+   "text": "هند",
+   "roman": "hind",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "India (a country in South Asia)"
+  },
+  {
+   "text": "اسپانيا",
+   "roman": "aspanya",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "Spain (a country in Southern Europe, including most of the Iberian peninsula)"
+  },
+  {
+   "text": "پاریس",
+   "roman": "paris",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "Paris (the capital and largest city of France)"
+  },
+  {
+   "text": "رم",
+   "roman": "ram",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "fear, fright"
+  },
+  {
+   "text": "مسکو",
+   "roman": "maskaw",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "Moscow (a federal city, the capital of Russia)"
+  },
+  {
+   "text": "ماهی",
+   "roman": "mahay",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "fish"
+  },
+  {
+   "text": "زعفران",
+   "roman": "za'faran",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "saffron"
+  },
+  {
+   "text": "کوکو",
+   "roman": "koko",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "sweet, cute, adorable"
+  },
+  {
+   "text": "بابا",
+   "roman": "baba",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "dad, daddy"
+  },
+  {
+   "text": "انگشت",
+   "roman": "angust",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "finger"
+  },
+  {
+   "text": "بازو",
+   "roman": "bazu",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "arm"
+  },
+  {
+   "text": "مو",
+   "roman": "mo",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "our (affixed form)"
+  },
+  {
+   "text": "ساده",
+   "roman": "sada",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "simple, uncomplicated, unpretentious, artless, primitive"
+  },
+  {
+   "text": "بچه",
+   "roman": "baca",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "lad, fellow, boy"
+  },
+  {
+   "text": "بلبل",
+   "roman": "bulbul",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "nightingale"
+  },
+  {
+   "text": "بد",
+   "roman": "bad",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "badly"
+  },
+  {
+   "text": "باد",
+   "roman": "bad",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "wind"
+  },
+  {
+   "text": "باغ",
+   "roman": "bag",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "garden"
+  },
+  {
+   "text": "چ",
+   "roman": "ce",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "The ninth letter of the Pashto alphabet, written in the Arabic script; preceded by ځ and followed by څ."
+  },
+  {
+   "text": "قهوه",
+   "roman": "qahwa",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "coffee"
+  },
+  {
+   "text": "اردن",
+   "roman": "urdun",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "Jordan (a country in West Asia in the Middle East)"
+  },
+  {
+   "text": "فلسطین",
+   "roman": "falastin",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "Palestine (the region in Western Asia in the Middle East between the Mediterranean Sea and the Jordan River)"
+  },
+  {
+   "text": "خوب",
+   "roman": "xob",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "sleep, dream"
+  },
+  {
+   "text": "لبنان",
+   "roman": "lubnan",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "Lebanon (a country in West Asia in the Middle East)"
+  },
+  {
+   "text": "زر",
+   "roman": "zer",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "thousand"
+  },
+  {
+   "text": "باران",
+   "roman": "baran",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "rain"
+  },
+  {
+   "text": "شاعر",
+   "roman": "sa'ir",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "poet"
+  },
+  {
+   "text": "ابدی",
+   "roman": "abadi",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "eternal, endless"
+  },
+  {
+   "text": "کشور",
+   "roman": "kiswar",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "land, region, territory, country"
+  },
+  {
+   "text": "در",
+   "roman": "dar",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "toward you (pronominal prefix of the second person)"
+  },
+  {
+   "text": "سرباز",
+   "roman": "sarbaz",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "a bold spirit, a daredevil"
+  },
+  {
+   "text": "بغداد",
+   "roman": "bagdad",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "Baghdad (the capital city of Iraq)"
+  },
+  {
+   "text": "شکر",
+   "roman": "sukr",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "gratitude, thanks"
+  },
+  {
+   "text": "پسته",
+   "roman": "pista",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "pistachio"
+  },
+  {
+   "text": "هندوانه",
+   "roman": "hindvana",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "watermelon"
+  },
+  {
+   "text": "به",
+   "roman": "ba",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "will (indicating future action)"
+  },
+  {
+   "text": "بادام",
+   "roman": "badam",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "almond"
+  },
+  {
+   "text": "را",
+   "roman": "ra",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "toward me or us (pronominal prefix of the first person)"
+  },
+  {
+   "text": "نو",
+   "roman": "nu",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "navel"
+  },
+  {
+   "text": "فقط",
+   "roman": "faqat",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "only"
+  },
+  {
+   "text": "تخت",
+   "roman": "taxt",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "throne"
+  },
+  {
+   "text": "صورت",
+   "roman": "surat",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "form; shape"
+  },
+  {
+   "text": "تاجیکستان",
+   "roman": "tajikistan",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "Tajikistan (a country in Central Asia; capital: Dushanbe)"
+  },
+  {
+   "text": "دارو",
+   "roman": "daru",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "alcohol"
+  },
+  {
+   "text": "دانش",
+   "roman": "danis",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "knowledge"
+  },
+  {
+   "text": "ارزان",
+   "roman": "arzan",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "cheap"
+  },
+  {
+   "text": "او",
+   "roman": "aw",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "and"
+  },
+  {
+   "text": "ساک",
+   "roman": "sak",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "Vaisakha (second month of the Vikrami calendar)"
+  },
+  {
+   "text": "آهن",
+   "roman": "ahin",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "iron (metal)"
+  },
+  {
+   "text": "دره",
+   "roman": "dara",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "valley"
+  },
+  {
+   "text": "نور",
+   "roman": "nwar",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "alternative form of لمر"
+  },
+  {
+   "text": "روش",
+   "roman": "rawis",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "manner, behaviour"
+  },
+  {
+   "text": "بندر",
+   "roman": "bandar",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "port; harbour"
+  },
+  {
+   "text": "ترش",
+   "roman": "turs",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "sour"
+  },
+  {
+   "text": "ته",
+   "roman": "ta",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "to"
+  },
+  {
+   "text": "مثل",
+   "roman": "misl",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "similarity, likeness"
+  },
+  {
+   "text": "احساس",
+   "roman": "ihsas",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "feeling"
+  },
+  {
+   "text": "خام",
+   "roman": "xam",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "raw, uncooked (of food)"
+  },
+  {
+   "text": "که",
+   "roman": "ke",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "if"
+  },
+  {
+   "text": "کند",
+   "roman": "kand",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "ravine, gorge"
+  },
+  {
+   "text": "آجر",
+   "roman": "ajur",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "brick (baked in a kiln)"
+  },
+  {
+   "text": "ملت",
+   "roman": "millat",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "nation"
+  },
+  {
+   "text": "شبنم",
+   "roman": "sabnam",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "dew"
+  },
+  {
+   "text": "فهرست",
+   "roman": "fihrist",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "list"
+  },
+  {
+   "text": "نوم",
+   "roman": "num",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "name"
+  },
+  {
+   "text": "هدف",
+   "roman": "hedef",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "goal"
+  },
+  {
+   "text": "آهنگ",
+   "roman": "ahang",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "melody, musical theme, tune"
+  },
+  {
+   "text": "تاشکند",
+   "roman": "taskand",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "Tashkent (the capital city of Uzbekistan)"
+  },
+  {
+   "text": "هرات",
+   "roman": "harat",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "Herat (a city in Afghanistan)"
+  },
+  {
+   "text": "دی",
+   "roman": "day",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "he (visible masculine singular third person)"
+  },
+  {
+   "text": "جام",
+   "roman": "jam",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "cup, goblet"
+  },
+  {
+   "text": "جنوب",
+   "roman": "junub",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "south"
+  },
+  {
+   "text": "حکومت",
+   "roman": "hukumat",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "government"
+  }
+ ]
+}

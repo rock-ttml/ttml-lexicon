@@ -1,0 +1,907 @@
+{
+ "lang": "et",
+ "name": "爱沙尼亚语",
+ "count": 150,
+ "entries": [
+  {
+   "text": "üksi",
+   "roman": "uksi",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "alone"
+  },
+  {
+   "text": "rahvaarvu",
+   "roman": "rahvaarvu",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "genitive singular of rahvaarv"
+  },
+  {
+   "text": "Krõõt",
+   "roman": "kroot",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "a female given name"
+  },
+  {
+   "text": "üles",
+   "roman": "ules",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "up, upwards, aloft, above"
+  },
+  {
+   "text": "jaatada",
+   "roman": "jaatada",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "Da-infinitive of jaatama."
+  },
+  {
+   "text": "eitada",
+   "roman": "eitada",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "Da-infinitive of eitama."
+  },
+  {
+   "text": "sarjad",
+   "roman": "sarjad",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "nominative plural of sari"
+  },
+  {
+   "text": "kududa",
+   "roman": "kududa",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "Da-infinitive of kuduma."
+  },
+  {
+   "text": "püsida",
+   "roman": "pusida",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "Da-infinitive of püsima."
+  },
+  {
+   "text": "kõike",
+   "roman": "koike",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "partitive singular of kõik"
+  },
+  {
+   "text": "Pearu",
+   "roman": "pearu",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "a male given name"
+  },
+  {
+   "text": "ajaloo",
+   "roman": "ajaloo",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "genitive singular of ajalugu"
+  },
+  {
+   "text": "rakku",
+   "roman": "rakku",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "partitive singular of rakk"
+  },
+  {
+   "text": "pähkli",
+   "roman": "pahkli",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "genitive singular of pähkel"
+  },
+  {
+   "text": "pähklit",
+   "roman": "pahklit",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "partitive singular of pähkel"
+  },
+  {
+   "text": "annab",
+   "roman": "annab",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "third-person singular present indicative of andma"
+  },
+  {
+   "text": "armastuse",
+   "roman": "armastuse",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "genitive singular of armastus"
+  },
+  {
+   "text": "armastust",
+   "roman": "armastust",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "partitive singular of armastus"
+  },
+  {
+   "text": "õrnus",
+   "roman": "ornus",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "tenderness, gentleness, delicacy"
+  },
+  {
+   "text": "õrnuse",
+   "roman": "ornuse",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "genitive singular of õrnus"
+  },
+  {
+   "text": "õrnust",
+   "roman": "ornust",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "partitive singular of õrnus"
+  },
+  {
+   "text": "hoomata",
+   "roman": "hoomata",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "Da-infinitive of hoomama."
+  },
+  {
+   "text": "lendan",
+   "roman": "lendan",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "first-person singular present indicative of lendama"
+  },
+  {
+   "text": "tsivilisatsioon",
+   "roman": "tsivilisatsioon",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "civilisation, civilization"
+  },
+  {
+   "text": "misjonär",
+   "roman": "misjonar",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "missionary"
+  },
+  {
+   "text": "misjonäri",
+   "roman": "misjonari",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "genitive singular of misjonär"
+  },
+  {
+   "text": "vapper",
+   "roman": "vapper",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "brave, intrepid, courageous, valiant"
+  },
+  {
+   "text": "noore",
+   "roman": "noore",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "genitive singular of noor"
+  },
+  {
+   "text": "noort",
+   "roman": "noort",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "partitive singular of noor"
+  },
+  {
+   "text": "noorem",
+   "roman": "noorem",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "comparative degree of noor"
+  },
+  {
+   "text": "noorim",
+   "roman": "noorim",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "superlative degree of noor"
+  },
+  {
+   "text": "vapraim",
+   "roman": "vapraim",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "superlative degree of vapper"
+  },
+  {
+   "text": "vapram",
+   "roman": "vapram",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "comparative degree of vapper"
+  },
+  {
+   "text": "vapra",
+   "roman": "vapra",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "genitive singular of vapper"
+  },
+  {
+   "text": "vaprat",
+   "roman": "vaprat",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "partitive singular of vapper"
+  },
+  {
+   "text": "meilt",
+   "roman": "meilt",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "ablative plural of me"
+  },
+  {
+   "text": "meiks",
+   "roman": "meiks",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "translative plural of me"
+  },
+  {
+   "text": "lumesadu",
+   "roman": "lumesadu",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "snowfall"
+  },
+  {
+   "text": "neiu",
+   "roman": "neiu",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "a young unmarried woman, a teenager, or a slightly older girl"
+  },
+  {
+   "text": "helisema",
+   "roman": "helisema",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "to ring, sound"
+  },
+  {
+   "text": "heliseda",
+   "roman": "heliseda",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "Da-infinitive of helisema."
+  },
+  {
+   "text": "igaüks",
+   "roman": "igauks",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "everyone, everybody"
+  },
+  {
+   "text": "temperatuuri",
+   "roman": "temperatuuri",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "inflection of temperatuur:"
+  },
+  {
+   "text": "ühikas",
+   "roman": "uhikas",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "dorm (dormitory)"
+  },
+  {
+   "text": "bussijaam",
+   "roman": "bussijaam",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "bus station"
+  },
+  {
+   "text": "autobussijaam",
+   "roman": "autobussijaam",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "synonym of bussijaam"
+  },
+  {
+   "text": "lõppjaam",
+   "roman": "loppjaam",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "endstation, terminal"
+  },
+  {
+   "text": "igaühe",
+   "roman": "igauhe",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "genitive singular of igaüks"
+  },
+  {
+   "text": "igaüht",
+   "roman": "igauht",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "partitive singular of igaüks"
+  },
+  {
+   "text": "igaühte",
+   "roman": "igauhte",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "partitive singular of igaüks"
+  },
+  {
+   "text": "igatüht",
+   "roman": "igatuht",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "partitive singular of igaüks"
+  },
+  {
+   "text": "igatühte",
+   "roman": "igatuhte",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "partitive singular of igaüks"
+  },
+  {
+   "text": "mandariin",
+   "roman": "mandariin",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "tangerine, mandarin orange"
+  },
+  {
+   "text": "rakist",
+   "roman": "rakist",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "elative singular of rakk ('parrel'; 'small dog')"
+  },
+  {
+   "text": "vaktsiin",
+   "roman": "vaktsiin",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "vaccine"
+  },
+  {
+   "text": "papillaarne",
+   "roman": "papillaarne",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "papillary"
+  },
+  {
+   "text": "paluda",
+   "roman": "paluda",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "Da-infinitive of paluma."
+  },
+  {
+   "text": "sust",
+   "roman": "sust",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "elative singular of sa (“you”)"
+  },
+  {
+   "text": "avangardist",
+   "roman": "avangardist",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "avant-gardist"
+  },
+  {
+   "text": "invasioon",
+   "roman": "invasioon",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "invasion (of another country's territory)"
+  },
+  {
+   "text": "taset",
+   "roman": "taset",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "partitive singular of tase"
+  },
+  {
+   "text": "sonetist",
+   "roman": "sonetist",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "elative singular of sonett"
+  },
+  {
+   "text": "patriarh",
+   "roman": "patriarh",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "patriarch"
+  },
+  {
+   "text": "Aav",
+   "roman": "aav",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "a surname"
+  },
+  {
+   "text": "tuppa",
+   "roman": "tuppa",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "illative singular of tuba"
+  },
+  {
+   "text": "hoomama",
+   "roman": "hoomama",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "to grasp, comprehend, fathom"
+  },
+  {
+   "text": "nugat",
+   "roman": "nugat",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "nougat"
+  },
+  {
+   "text": "inimrööv",
+   "roman": "inimroov",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "kidnapping"
+  },
+  {
+   "text": "hiit",
+   "roman": "hiit",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "partitive singular of hiis"
+  },
+  {
+   "text": "kompleksne",
+   "roman": "kompleksne",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "complex (consisting of several different, interconnected, or similar parts, encompassing them comprehensively as a whole"
+  },
+  {
+   "text": "unele",
+   "roman": "unele",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "allative singular of uni"
+  },
+  {
+   "text": "desovetiseerida",
+   "roman": "desovetiseerida",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "Da-infinitive of desovetiseerima."
+  },
+  {
+   "text": "desovjetiseerida",
+   "roman": "desovjetiseerida",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "Da-infinitive of desovjetiseerima."
+  },
+  {
+   "text": "deaktiveerida",
+   "roman": "deaktiveerida",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "Da-infinitive of deaktiveerima."
+  },
+  {
+   "text": "veebel",
+   "roman": "veebel",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "sergeant first class (refers to the OR-7 rank in the Estonian Land Forces, ranking above nooremveebel and below vanemvee"
+  },
+  {
+   "text": "pooljagu",
+   "roman": "pooljagu",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "fireteam"
+  },
+  {
+   "text": "lipnik",
+   "roman": "lipnik",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "ensign - the most junior commissioned officer rank, mainly for reserve officers"
+  },
+  {
+   "text": "lehkama",
+   "roman": "lehkama",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "to pong, to stink (to excrete and spread unpleasant odours)"
+  },
+  {
+   "text": "lehk",
+   "roman": "lehk",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "smell, stink"
+  },
+  {
+   "text": "ringmängulaul",
+   "roman": "ringmangulaul",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "ring game song (a song used in a children's game with a ring of people)"
+  },
+  {
+   "text": "iluduse",
+   "roman": "iluduse",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "genitive singular of iludus"
+  },
+  {
+   "text": "iludust",
+   "roman": "iludust",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "partitive singular of iludus"
+  },
+  {
+   "text": "jalavägi",
+   "roman": "jalavagi",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "infantry"
+  },
+  {
+   "text": "staap",
+   "roman": "staap",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "staff, headquarters, HQ"
+  },
+  {
+   "text": "preili",
+   "roman": "preili",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "miss, an unmarried woman"
+  },
+  {
+   "text": "armuke",
+   "roman": "armuke",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "lover, mistress"
+  },
+  {
+   "text": "piiraja",
+   "roman": "piiraja",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "limiter"
+  },
+  {
+   "text": "piirajat",
+   "roman": "piirajat",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "partitive singular of piiraja"
+  },
+  {
+   "text": "piiramine",
+   "roman": "piiramine",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "siege, besieging"
+  },
+  {
+   "text": "piiramist",
+   "roman": "piiramist",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "partitive singular of piiramine"
+  },
+  {
+   "text": "piiramise",
+   "roman": "piiramise",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "genitive singular of piiramine"
+  },
+  {
+   "text": "piiramatus",
+   "roman": "piiramatus",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "unrestrictedness, unlimitedness, indefiniteness"
+  },
+  {
+   "text": "piiramatust",
+   "roman": "piiramatust",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "partitive singular of piiramatus"
+  },
+  {
+   "text": "piiramatuse",
+   "roman": "piiramatuse",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "genitive singular of piiramatus"
+  },
+  {
+   "text": "piirdumine",
+   "roman": "piirdumine",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "limitation to, restriction to"
+  },
+  {
+   "text": "piirdumise",
+   "roman": "piirdumise",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "genitive singular of piirdumine"
+  },
+  {
+   "text": "piirdumist",
+   "roman": "piirdumist",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "partitive singular of piirdumine"
+  },
+  {
+   "text": "piiratus",
+   "roman": "piiratus",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "restrictedness, limitedness; definiteness, finiteness"
+  },
+  {
+   "text": "piirang",
+   "roman": "piirang",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "restriction, limitation"
+  },
+  {
+   "text": "mürgi",
+   "roman": "murgi",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "genitive singular of mürk"
+  },
+  {
+   "text": "mürki",
+   "roman": "murki",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "partitive singular of mürk"
+  },
+  {
+   "text": "Merli",
+   "roman": "merli",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "a female given name, a variant of Merle"
+  },
+  {
+   "text": "Jõgeva",
+   "roman": "jogeva",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "Jõgeva (a town in Jõgeva County, Estonia)"
+  },
+  {
+   "text": "ainsa",
+   "roman": "ainsa",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "genitive singular of ainus"
+  },
+  {
+   "text": "ainsat",
+   "roman": "ainsat",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "partitive singular of ainus"
+  },
+  {
+   "text": "ainust",
+   "roman": "ainust",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "partitive singular of ainus"
+  },
+  {
+   "text": "mininovelli",
+   "roman": "mininovelli",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "genitive singular of mininovell"
+  },
+  {
+   "text": "mininovell",
+   "roman": "mininovell",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "A short short story."
+  },
+  {
+   "text": "ekraan",
+   "roman": "ekraan",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "screen; display"
+  },
+  {
+   "text": "ekraani",
+   "roman": "ekraani",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "genitive singular of ekraan"
+  },
+  {
+   "text": "vutt",
+   "roman": "vutt",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "quail"
+  },
+  {
+   "text": "põldvarblane",
+   "roman": "poldvarblane",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "tree sparrow (Passer montanus)"
+  },
+  {
+   "text": "põldvarblast",
+   "roman": "poldvarblast",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "partitive singular of põldvarblane"
+  },
+  {
+   "text": "põldvarblase",
+   "roman": "poldvarblase",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "genitive singular of põldvarblane"
+  },
+  {
+   "text": "triolett",
+   "roman": "triolett",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "triolet"
+  },
+  {
+   "text": "sonett",
+   "roman": "sonett",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "sonnet"
+  },
+  {
+   "text": "kleeps",
+   "roman": "kleeps",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "sticker (adhesive label or decal)"
+  },
+  {
+   "text": "prooton",
+   "roman": "prooton",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "A proton."
+  },
+  {
+   "text": "prootonit",
+   "roman": "prootonit",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "partitive singular of prooton"
+  },
+  {
+   "text": "prootoni",
+   "roman": "prootoni",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "genitive singular of prooton"
+  },
+  {
+   "text": "prootonipumpa",
+   "roman": "prootonipumpa",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "partitive singular of prootonipump"
+  },
+  {
+   "text": "prootonipumba",
+   "roman": "prootonipumba",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "genitive singular of prootonipump"
+  },
+  {
+   "text": "prootonipump",
+   "roman": "prootonipump",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "A proton pump."
+  },
+  {
+   "text": "inhibiitor",
+   "roman": "inhibiitor",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "inhibitor (a substance that inhibits a biological process or chemical reaction)"
+  },
+  {
+   "text": "inhibiitorit",
+   "roman": "inhibiitorit",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "partitive singular of inhibiitor"
+  },
+  {
+   "text": "inhibiitori",
+   "roman": "inhibiitori",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "genitive singular of inhibiitor"
+  },
+  {
+   "text": "tantsusamm",
+   "roman": "tantsusamm",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "dance step"
+  },
+  {
+   "text": "samm",
+   "roman": "samm",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "step"
+  },
+  {
+   "text": "tantsusammu",
+   "roman": "tantsusammu",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "genitive singular of tantsusamm"
+  },
+  {
+   "text": "valetama",
+   "roman": "valetama",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "to lie (to deliberately distort facts, to tell a lie)"
+  },
+  {
+   "text": "tuhnima",
+   "roman": "tuhnima",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "to burrow, to dig, to roam"
+  },
+  {
+   "text": "tee-ise",
+   "roman": "tee-ise",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "do-it-yourself"
+  },
+  {
+   "text": "soneti",
+   "roman": "soneti",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "genitive singular of sonett"
+  },
+  {
+   "text": "hümn",
+   "roman": "humn",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "hymn"
+  },
+  {
+   "text": "kakodeemon",
+   "roman": "kakodeemon",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "cacodemon"
+  },
+  {
+   "text": "abina",
+   "roman": "abina",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "essive singular of abi"
+  },
+  {
+   "text": "olukorrad",
+   "roman": "olukorrad",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "nominative plural of olukord"
+  },
+  {
+   "text": "olukord",
+   "roman": "olukord",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "situation (the general state of affairs, the state of affairs at a certain point in time)"
+  },
+  {
+   "text": "meditsiinilised",
+   "roman": "meditsiinilised",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "nominative plural of meditsiiniline"
+  },
+  {
+   "text": "meditsiiniline",
+   "roman": "meditsiiniline",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "medical"
+  },
+  {
+   "text": "pärdiku",
+   "roman": "pardiku",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "genitive singular of pärdik"
+  },
+  {
+   "text": "pärdikut",
+   "roman": "pardikut",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "partitive singular of pärdik"
+  },
+  {
+   "text": "animatroonikat",
+   "roman": "animatroonikat",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "partitive singular of animatroonika"
+  },
+  {
+   "text": "animatroonika",
+   "roman": "animatroonika",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "animatronics (a form of robotics)"
+  },
+  {
+   "text": "mahun",
+   "roman": "mahun",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "first-person singular present indicative of mahtuma"
+  },
+  {
+   "text": "käibemaks",
+   "roman": "kaibemaks",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "sales tax (equivalent to value added tax in Estonia)"
+  },
+  {
+   "text": "Sepa",
+   "roman": "sepa",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "a surname"
+  },
+  {
+   "text": "rabamurakas",
+   "roman": "rabamurakas",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "cloudberry (species)"
+  },
+  {
+   "text": "piirisse",
+   "roman": "piirisse",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "illative singular of piir"
+  },
+  {
+   "text": "piiris",
+   "roman": "piiris",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "inessive singular of piir"
+  }
+ ]
+}

@@ -1,0 +1,901 @@
+{
+ "lang": "tg",
+ "name": "塔吉克语",
+ "count": 149,
+ "entries": [
+  {
+   "text": "Тошканд",
+   "roman": "toskand",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "Tashkent (the capital city of Uzbekistan)"
+  },
+  {
+   "text": "синоним",
+   "roman": "sinonim",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "synonym"
+  },
+  {
+   "text": "маршрутка",
+   "roman": "marsrutka",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "minibus"
+  },
+  {
+   "text": "антоним",
+   "roman": "antonim",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "antonym"
+  },
+  {
+   "text": "Эрон",
+   "roman": "eron",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "Iran (a country in West Asia)"
+  },
+  {
+   "text": "Теҳрон",
+   "roman": "tehron",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "Tehran (the capital city of Iran)"
+  },
+  {
+   "text": "луғат",
+   "roman": "lugat",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "dictionary"
+  },
+  {
+   "text": "маҷалла",
+   "roman": "majalla",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "magazine"
+  },
+  {
+   "text": "умед",
+   "roman": "umed",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "hope"
+  },
+  {
+   "text": "сода",
+   "roman": "soda",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "simple"
+  },
+  {
+   "text": "гараж",
+   "roman": "garaz",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "garage"
+  },
+  {
+   "text": "ям",
+   "roman": "yam",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "sea"
+  },
+  {
+   "text": "табор",
+   "roman": "tabor",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "relative"
+  },
+  {
+   "text": "мафҳум",
+   "roman": "mafhum",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "concept"
+  },
+  {
+   "text": "зебоӣ",
+   "roman": "zeboyi",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "beauty"
+  },
+  {
+   "text": "ҷонишин",
+   "roman": "jonisin",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "heir, successor"
+  },
+  {
+   "text": "рақам",
+   "roman": "raqam",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "integer"
+  },
+  {
+   "text": "илм",
+   "roman": "ilm",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "science"
+  },
+  {
+   "text": "бел",
+   "roman": "bel",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "shovel, spade"
+  },
+  {
+   "text": "чойхона",
+   "roman": "coyxona",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "teahouse"
+  },
+  {
+   "text": "рез",
+   "roman": "rez",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "small, minute"
+  },
+  {
+   "text": "боз",
+   "roman": "boz",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "falcon"
+  },
+  {
+   "text": "душ",
+   "roman": "dus",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "shower (device for bathing)"
+  },
+  {
+   "text": "ангур",
+   "roman": "angur",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "grape"
+  },
+  {
+   "text": "оташ",
+   "roman": "otas",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "fire"
+  },
+  {
+   "text": "шер",
+   "roman": "ser",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "lion"
+  },
+  {
+   "text": "шир",
+   "roman": "sir",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "milk"
+  },
+  {
+   "text": "биҳишт",
+   "roman": "bihist",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "paradise"
+  },
+  {
+   "text": "ту",
+   "roman": "tu",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "you, thou (informal, grammatically singular)"
+  },
+  {
+   "text": "бале",
+   "roman": "bale",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "yes"
+  },
+  {
+   "text": "дӯш",
+   "roman": "dus",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "shoulder"
+  },
+  {
+   "text": "китф",
+   "roman": "kitf",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "shoulder"
+  },
+  {
+   "text": "ҷамоат",
+   "roman": "jamoat",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "congregation"
+  },
+  {
+   "text": "деҳа",
+   "roman": "deha",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "village"
+  },
+  {
+   "text": "анбоштан",
+   "roman": "anbostan",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "to fill up"
+  },
+  {
+   "text": "баргашт",
+   "roman": "bargast",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "return"
+  },
+  {
+   "text": "баргаштан",
+   "roman": "bargastan",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "to return"
+  },
+  {
+   "text": "гардидан",
+   "roman": "gardidan",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "to turn"
+  },
+  {
+   "text": "киштан",
+   "roman": "kistan",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "to sow"
+  },
+  {
+   "text": "чаридан",
+   "roman": "caridan",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "to graze"
+  },
+  {
+   "text": "овардан",
+   "roman": "ovardan",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "to bring"
+  },
+  {
+   "text": "бурдан",
+   "roman": "burdan",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "to carry"
+  },
+  {
+   "text": "шуморидан",
+   "roman": "sumoridan",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "to count"
+  },
+  {
+   "text": "шумурдан",
+   "roman": "sumurdan",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "to add up"
+  },
+  {
+   "text": "гандидан",
+   "roman": "gandidan",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "to rot, decay, go bad, spoil"
+  },
+  {
+   "text": "пазируфтан",
+   "roman": "paziruftan",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "to accept"
+  },
+  {
+   "text": "рафтан",
+   "roman": "raftan",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "to go"
+  },
+  {
+   "text": "рӯфтан",
+   "roman": "ruftan",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "to sweep"
+  },
+  {
+   "text": "гуфтан",
+   "roman": "guftan",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "to say"
+  },
+  {
+   "text": "афкандан",
+   "roman": "afkandan",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "to throw"
+  },
+  {
+   "text": "озмудан",
+   "roman": "ozmudan",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "to test"
+  },
+  {
+   "text": "андохтан",
+   "roman": "andoxtan",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "to throw"
+  },
+  {
+   "text": "анҷомидан",
+   "roman": "anjomidan",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "to end"
+  },
+  {
+   "text": "арзидан",
+   "roman": "arzidan",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "to cost"
+  },
+  {
+   "text": "афрӯхтан",
+   "roman": "afruxtan",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "to kindle"
+  },
+  {
+   "text": "варзидан",
+   "roman": "varzidan",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "to exercise"
+  },
+  {
+   "text": "варзиш",
+   "roman": "varzis",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "sport (activity)"
+  },
+  {
+   "text": "муқаддамотӣ",
+   "roman": "muqaddamoti",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "elementary"
+  },
+  {
+   "text": "ҷилд",
+   "roman": "jild",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "binding (of a book)"
+  },
+  {
+   "text": "донишгоҳ",
+   "roman": "donisgoh",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "university"
+  },
+  {
+   "text": "бемористон",
+   "roman": "bemoriston",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "hospital"
+  },
+  {
+   "text": "бемор",
+   "roman": "bemor",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "sick"
+  },
+  {
+   "text": "ҳаётӣ",
+   "roman": "hayoti",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "vital"
+  },
+  {
+   "text": "феъл",
+   "roman": "fe'l",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "act"
+  },
+  {
+   "text": "либос",
+   "roman": "libos",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "clothing"
+  },
+  {
+   "text": "ғизо",
+   "roman": "gizo",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "food"
+  },
+  {
+   "text": "номидан",
+   "roman": "nomidan",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "to name"
+  },
+  {
+   "text": "ғавғо",
+   "roman": "gavgo",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "noise, clamor"
+  },
+  {
+   "text": "Ислом",
+   "roman": "islom",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "Islam"
+  },
+  {
+   "text": "форум",
+   "roman": "forum",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "forum"
+  },
+  {
+   "text": "ӯ",
+   "roman": "u",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "The twenty-fifth letter of the Tajik alphabet, written in the Cyrillic script."
+  },
+  {
+   "text": "вай",
+   "roman": "vay",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "he, she"
+  },
+  {
+   "text": "шумо",
+   "roman": "sumo",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "you (informal and grammatically plural)"
+  },
+  {
+   "text": "эшон",
+   "roman": "eson",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "they"
+  },
+  {
+   "text": "онҳо",
+   "roman": "onho",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "they"
+  },
+  {
+   "text": "ҳа",
+   "roman": "ha",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "yes"
+  },
+  {
+   "text": "дуруст",
+   "roman": "durust",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "correct"
+  },
+  {
+   "text": "боридан",
+   "roman": "boridan",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "to rain"
+  },
+  {
+   "text": "донишҷӯ",
+   "roman": "donisju",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "student"
+  },
+  {
+   "text": "дониш",
+   "roman": "donis",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "knowledge"
+  },
+  {
+   "text": "адабиёт",
+   "roman": "adabiyot",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "literature"
+  },
+  {
+   "text": "фолклор",
+   "roman": "folklor",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "folklore"
+  },
+  {
+   "text": "дилчасп",
+   "roman": "dilcasp",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "beloved"
+  },
+  {
+   "text": "риёзиёт",
+   "roman": "riyoziyot",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "mathematics"
+  },
+  {
+   "text": "бодинҷон",
+   "roman": "bodinjon",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "eggplant, aubergine, brinjal"
+  },
+  {
+   "text": "боқлаҷон",
+   "roman": "boqlajon",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "synonym of бодинҷон (bodinjon, “aubergine”)"
+  },
+  {
+   "text": "бодимҷон",
+   "roman": "bodimjon",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "alternative form of бодинҷон (bodinjon)"
+  },
+  {
+   "text": "Финландия",
+   "roman": "finlandiya",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "alternative form of Финляндия (Finlyandiya)"
+  },
+  {
+   "text": "тул",
+   "roman": "tul",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "length"
+  },
+  {
+   "text": "туз",
+   "roman": "tuz",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "ace (card with a single spot)"
+  },
+  {
+   "text": "Покистон",
+   "roman": "pokiston",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "Pakistan (a country in South Asia)"
+  },
+  {
+   "text": "шарм",
+   "roman": "sarm",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "shame"
+  },
+  {
+   "text": "дастур",
+   "roman": "dastur",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "grammar"
+  },
+  {
+   "text": "ошпазхона",
+   "roman": "ospazxona",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "kitchen"
+  },
+  {
+   "text": "геометрия",
+   "roman": "geometriya",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "geometry"
+  },
+  {
+   "text": "Улан-Батор",
+   "roman": "ulan-bator",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "Ulaanbaatar (the capital city of Mongolia)"
+  },
+  {
+   "text": "атмосфера",
+   "roman": "atmosfera",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "atmosphere"
+  },
+  {
+   "text": "додаҳо",
+   "roman": "dodaho",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "data"
+  },
+  {
+   "text": "дилер",
+   "roman": "diler",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "dealer, drug dealer"
+  },
+  {
+   "text": "нома",
+   "roman": "noma",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "letter"
+  },
+  {
+   "text": "мода",
+   "roman": "moda",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "fashion"
+  },
+  {
+   "text": "хотиб",
+   "roman": "xotib",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "preacher"
+  },
+  {
+   "text": "тобеъ",
+   "roman": "tobe'",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "function"
+  },
+  {
+   "text": "галактика",
+   "roman": "galaktika",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "galaxy"
+  },
+  {
+   "text": "астрономия",
+   "roman": "astronomiya",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "astronomy"
+  },
+  {
+   "text": "картошка",
+   "roman": "kartoska",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "potato"
+  },
+  {
+   "text": "бактерия",
+   "roman": "bakteriya",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "bacterium"
+  },
+  {
+   "text": "баскетбол",
+   "roman": "basketbol",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "basketball"
+  },
+  {
+   "text": "ботаника",
+   "roman": "botanika",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "botany"
+  },
+  {
+   "text": "милиция",
+   "roman": "miliciya",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "pre-1998 spelling of милитсия (militsiya)"
+  },
+  {
+   "text": "аллергия",
+   "roman": "allergiya",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "allergy"
+  },
+  {
+   "text": "кинотеатр",
+   "roman": "kinoteatr",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "cinema, movie theatre"
+  },
+  {
+   "text": "орфография",
+   "roman": "orfografiya",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "spelling, orthography"
+  },
+  {
+   "text": "Кипр",
+   "roman": "kipr",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "Cyprus (an island and country in the Mediterranean Sea, normally considered politically part of Europe but geographicall"
+  },
+  {
+   "text": "киса",
+   "roman": "kisa",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "wallet"
+  },
+  {
+   "text": "троллейбус",
+   "roman": "trolleybus",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "trolley bus"
+  },
+  {
+   "text": "доллар",
+   "roman": "dollar",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "dollar"
+  },
+  {
+   "text": "климат",
+   "roman": "klimat",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "climate"
+  },
+  {
+   "text": "курбока",
+   "roman": "kurboka",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "misspelling of қурбоқа (qurboqa, “frog, toad”)"
+  },
+  {
+   "text": "апа",
+   "roman": "apa",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "elder sister"
+  },
+  {
+   "text": "эскалатор",
+   "roman": "eskalator",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "escalator (mechanical device)"
+  },
+  {
+   "text": "қалам",
+   "roman": "qalam",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "pencil"
+  },
+  {
+   "text": "масҷид",
+   "roman": "masjid",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "mosque"
+  },
+  {
+   "text": "прокурор",
+   "roman": "prokuror",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "prosecutor"
+  },
+  {
+   "text": "узбек",
+   "roman": "uzbek",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "alternative form of ӯзбек (üzbek)"
+  },
+  {
+   "text": "шайъ",
+   "roman": "say'",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "object"
+  },
+  {
+   "text": "агрономия",
+   "roman": "agronomiya",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "agronomy"
+  },
+  {
+   "text": "масо",
+   "roman": "maso",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "evening"
+  },
+  {
+   "text": "тахт",
+   "roman": "taxt",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "throne"
+  },
+  {
+   "text": "фашизм",
+   "roman": "fasizm",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "fascism"
+  },
+  {
+   "text": "цирк",
+   "roman": "cirk",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "pre-1998 spelling of сирк (sirk)"
+  },
+  {
+   "text": "Викимедиа",
+   "roman": "vikimedia",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "Wikimedia"
+  },
+  {
+   "text": "маънӣ",
+   "roman": "ma'ni",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "meaning"
+  },
+  {
+   "text": "ҳисоб",
+   "roman": "hisob",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "arithmetic (mathematics of numbers)"
+  },
+  {
+   "text": "кабел",
+   "roman": "kabel",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "cable"
+  },
+  {
+   "text": "Тунис",
+   "roman": "tunis",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "Tunisia (a country in North Africa)"
+  },
+  {
+   "text": "футболист",
+   "roman": "futbolist",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "soccer player"
+  },
+  {
+   "text": "сабзӣ",
+   "roman": "sabzi",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "carrot"
+  },
+  {
+   "text": "суруд",
+   "roman": "surud",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "song"
+  },
+  {
+   "text": "тарона",
+   "roman": "tarona",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "song"
+  },
+  {
+   "text": "госпиталь",
+   "roman": "gospital",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "pre-1998 spelling of госпитал (gospital)"
+  },
+  {
+   "text": "ором",
+   "roman": "orom",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "quiet"
+  },
+  {
+   "text": "каш",
+   "roman": "kas",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "present stem of кашидан (kašidan)"
+  },
+  {
+   "text": "алфа",
+   "roman": "alfa",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "alpha (letter of the Greek alphabet)"
+  },
+  {
+   "text": "бета",
+   "roman": "beta",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "beta (letter of the Greek alphabet)"
+  },
+  {
+   "text": "делта",
+   "roman": "delta",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "delta (letter of the Greek alphabet)"
+  },
+  {
+   "text": "гамма",
+   "roman": "gamma",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "gamma (letter of the Greek alphabet)"
+  },
+  {
+   "text": "Исфаҳон",
+   "roman": "isfahon",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "Isfahan (a city in Iran, the seat of Isfahan County's Central District and the capital of Isfahan Province, the third la"
+  },
+  {
+   "text": "Душанбе",
+   "roman": "dusanbe",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "Dushanbe (the capital city of Tajikistan)"
+  }
+ ]
+}

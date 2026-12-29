@@ -1,5 +1,5 @@
 <!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
-<meta name="description" content="TTML Lexicon AI 注音词库：中国方言与国际语言，122,900 条词表（去重）、59,583 字单字表（去重），覆盖 46/46 种注音语言，每天自动抓包与自我升级。更新 2026-12-29。"><title>TTML Lexicon · AI 注音词库</title><link rel="icon" href="assets/logo-rounded.svg">
+<meta name="description" content="TTML Lexicon AI 注音词库：中国方言与国际语言，124,856 条词表（去重）、59,869 字单字表（去重），覆盖 46/46 种注音语言，每天自动抓包与自我升级。更新 2026-12-29。"><title>TTML Lexicon · AI 注音词库</title><link rel="icon" href="assets/logo-rounded.svg">
 <style>
 *{box-sizing:border-box}body{margin:0;font-family:-apple-system,"PingFang SC","Microsoft YaHei",sans-serif;background:#0b0b10;color:#f5f5f7}
 .wrap{max-width:980px;margin:auto;padding:20px 16px 60px}header{text-align:center;padding:18px 0 8px}
@@ -17,7 +17,7 @@ th{color:#a1a1aa;font-weight:500}.roman{color:#7dd3fc}.muted{color:#a1a1aa;font-
 a{color:#fa2d48;text-decoration:none}.links{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
 .links a{border:1px solid rgba(255,255,255,.16);padding:7px 13px;border-radius:999px;color:#fff;background:rgba(255,255,255,.06);font-size:14px}
 .empty{color:#a1a1aa;padding:14px 0}@media(max-width:560px){.row{flex-direction:column}.row select{width:100%}table{font-size:13px}td,th{padding:7px 4px;word-break:break-word}}
-</style><!-- lexicon-page-auto:2026-12-29 word=122900 char=59583 covered=46/46 --></head><body><div class="wrap">
+</style><!-- lexicon-page-auto:2026-12-29 word=124856 char=59869 covered=46/46 --></head><body><div class="wrap">
 <header><a href="https://rock-ttml.github.io/ttml-lexicon/"><img src="assets/logo-rounded.svg" alt="TTML Lexicon"></a>
 <h1>TTML Lexicon · AI 注音词库</h1><div class="sub">中国方言 + 国际语言 · 每天自动抓包、自我升级 · 点语言浏览，表格按原文 · 翻译 · 音译 · 语言四列展示</div>
 <div class="links" style="justify-content:center">
@@ -55,10 +55,9 @@ let tables=[],rawTables=[],cache={},displayStats=null;const fmt=n=>Number(n||0).
 const HIDDEN=new Set(['suzhou','shanghai','shaoxing','yuebai']);
 const dispLang=l=>HIDDEN.has(l)?'wuu':l;
 const dispName=(l,n)=>dispLang(l)==='wuu'?'吴语':(n||l);
-// 翻译列:优先条目 translation/gloss;中文方言原文即中文译文;其余暂无释义显示 —
-const ZH_TEXT=new Set(['zh','yue','nan','hak','wuu','suzhou','shanghai','shaoxing','yuebai','zhuji','sichuan','hsn','gan','cjy','dongbei','hmn','gumiao']);
-const transOf=(e,lang)=>{const t=String(e.translation||e.gloss||e.meaning||'').trim();if(t)return t;
- return ZH_TEXT.has(lang)&&/[\u4e00-\u9fff]/.test(e.text||'')?e.text:'—'};
+// 翻译列:只显示真释义 translation/gloss/meaning,没有显示 —,绝不回退原文冒充翻译
+const transOf=(e,lang)=>{const t=String(e.translation||e.gloss||e.meaning||'').trim();
+ return t&&t!==String(e.text||'').trim()?t:'—'};
 function aggregate(list,kind,st){const m=new Map();for(const t of list){const k=dispLang(t.lang);
  if(!m.has(k))m.set(k,{...t,lang:k,name:dispName(t.lang,t.name),count:0});
  const o=m.get(k);o.count+=t.count;if(t.lang===k){o.name=t.name;o.file=t.file}}

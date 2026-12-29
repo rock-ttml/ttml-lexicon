@@ -24,6 +24,17 @@ def score(e):
     return s
 def main():
     import optimize_lexicon; optimize_lexicon.main()  # 先清理/去重/冲突登记,再评分
+    # 翻译列真释义回填:所有语言补 gloss(粤语口语译普通话/CC词典/kaikki续扫),
+    # 挂在每日同步工作流已有的自升级步内,失败不阻断同步
+    try:
+        import sys as _sys
+        _argv=_sys.argv; _sys.argv=[_argv[0],"--max-mb","24","--langs-per-run","16"]
+        try:
+            import backfill_gloss; backfill_gloss.main()
+        finally:
+            _sys.argv=_argv
+    except Exception as e:
+        print(f"释义回填跳过: {e}")
     pruned=resolved=0; scores=[]; pruned_list=[]; resolved_list=[]
     for p in sorted((ROOT/"data").rglob("*.json")):
         if p.name=="index.json" or "meta" in p.parts: continue

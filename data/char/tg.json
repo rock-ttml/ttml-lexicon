@@ -1,0 +1,206 @@
+{
+ "lang": "tg",
+ "name": "塔吉克语",
+ "count": 33,
+ "source": "词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）",
+ "entries": [
+  {
+   "text": "ӯ",
+   "roman": [
+    "u"
+   ]
+  },
+  {
+   "text": "Б",
+   "roman": [
+    "b"
+   ]
+  },
+  {
+   "text": "В",
+   "roman": [
+    "v"
+   ]
+  },
+  {
+   "text": "Д",
+   "roman": [
+    "d"
+   ]
+  },
+  {
+   "text": "И",
+   "roman": [
+    "i"
+   ]
+  },
+  {
+   "text": "К",
+   "roman": [
+    "k"
+   ]
+  },
+  {
+   "text": "П",
+   "roman": [
+    "p"
+   ]
+  },
+  {
+   "text": "Т",
+   "roman": [
+    "t"
+   ]
+  },
+  {
+   "text": "У",
+   "roman": [
+    "u"
+   ]
+  },
+  {
+   "text": "Ф",
+   "roman": [
+    "f"
+   ]
+  },
+  {
+   "text": "Э",
+   "roman": [
+    "e"
+   ]
+  },
+  {
+   "text": "а",
+   "roman": [
+    "a"
+   ]
+  },
+  {
+   "text": "г",
+   "roman": [
+    "g"
+   ]
+  },
+  {
+   "text": "е",
+   "roman": [
+    "e"
+   ]
+  },
+  {
+   "text": "ж",
+   "roman": [
+    "zh"
+   ]
+  },
+  {
+   "text": "з",
+   "roman": [
+    "z"
+   ]
+  },
+  {
+   "text": "й",
+   "roman": [
+    "y"
+   ]
+  },
+  {
+   "text": "л",
+   "roman": [
+    "l"
+   ]
+  },
+  {
+   "text": "м",
+   "roman": [
+    "m"
+   ]
+  },
+  {
+   "text": "н",
+   "roman": [
+    "n"
+   ]
+  },
+  {
+   "text": "о",
+   "roman": [
+    "o"
+   ]
+  },
+  {
+   "text": "р",
+   "roman": [
+    "r"
+   ]
+  },
+  {
+   "text": "с",
+   "roman": [
+    "s"
+   ]
+  },
+  {
+   "text": "х",
+   "roman": [
+    "kh"
+   ]
+  },
+  {
+   "text": "ц",
+   "roman": [
+    "ts"
+   ]
+  },
+  {
+   "text": "ч",
+   "roman": [
+    "ch"
+   ]
+  },
+  {
+   "text": "ш",
+   "roman": [
+    "sh"
+   ]
+  },
+  {
+   "text": "ъ",
+   "roman": [
+    "'"
+   ]
+  },
+  {
+   "text": "ь",
+   "roman": [
+    "'"
+   ]
+  },
+  {
+   "text": "я",
+   "roman": [
+    "ya"
+   ]
+  },
+  {
+   "text": "ё",
+   "roman": [
+    "yo"
+   ]
+  },
+  {
+   "text": "ғ",
+   "roman": [
+    "gh"
+   ]
+  },
+  {
+   "text": "қ",
+   "roman": [
+    "q"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,901 @@
+{
+ "lang": "ky",
+ "name": "吉尔吉斯语",
+ "count": 149,
+ "entries": [
+  {
+   "text": "Жуба",
+   "roman": "juba",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "Juba (the capital and largest city of South Sudan)"
+  },
+  {
+   "text": "согушчул",
+   "roman": "soguscul",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "militant"
+  },
+  {
+   "text": "укук",
+   "roman": "ukuk",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "right (legal or moral entitlement)"
+  },
+  {
+   "text": "соот",
+   "roman": "soot",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "vessel, armor"
+  },
+  {
+   "text": "аркар",
+   "roman": "arkar",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "argali"
+  },
+  {
+   "text": "Цүрих",
+   "roman": "tsurih",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "the capital city of Zurich canton, Switzerland, on Lake Zurich."
+  },
+  {
+   "text": "Үскүдар",
+   "roman": "uskudar",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "Uskudar (a district of Istanbul, Turkey)"
+  },
+  {
+   "text": "сенин",
+   "roman": "senin",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "genitive of сен (sen)"
+  },
+  {
+   "text": "биздин",
+   "roman": "bizdin",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "genitive of биз (biz)"
+  },
+  {
+   "text": "согуу",
+   "roman": "soguu",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "hit"
+  },
+  {
+   "text": "киндик",
+   "roman": "kindik",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "umbilical cord, navel"
+  },
+  {
+   "text": "үчбурч",
+   "roman": "ucburc",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "triangle"
+  },
+  {
+   "text": "тикбурч",
+   "roman": "tikburc",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "rectangle"
+  },
+  {
+   "text": "төртбурч",
+   "roman": "tortburc",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "quadrilateral, quadrangle, tetragon"
+  },
+  {
+   "text": "облус",
+   "roman": "oblus",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "oblast"
+  },
+  {
+   "text": "өзгөртүм",
+   "roman": "ozgortum",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "evolution"
+  },
+  {
+   "text": "Карасуубазар",
+   "roman": "karasuubazar",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "Bilohirsk (a city in Ukraine)"
+  },
+  {
+   "text": "Акмечит",
+   "roman": "akmecit",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "Simferopol (the capital city of the Autonomous Republic of Crimea, Ukraine and capital city of the Republic of Crimea, R"
+  },
+  {
+   "text": "Бакчасарай",
+   "roman": "bakcasaray",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "Bakhchisaray (a city in Ukraine)"
+  },
+  {
+   "text": "Керич",
+   "roman": "keric",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "Kerch (a city in Ukraine)"
+  },
+  {
+   "text": "көбөйтүүчү",
+   "roman": "koboytuucu",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "multiplicand"
+  },
+  {
+   "text": "бөлүнүүчү",
+   "roman": "bolunuucu",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "dividend"
+  },
+  {
+   "text": "көптөгүч",
+   "roman": "koptoguc",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "multiplier"
+  },
+  {
+   "text": "бөлүүчү",
+   "roman": "boluucu",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "divisor"
+  },
+  {
+   "text": "кошум",
+   "roman": "kosum",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "addition"
+  },
+  {
+   "text": "кемитме",
+   "roman": "kemitme",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "subtraction"
+  },
+  {
+   "text": "көбөйтүндү",
+   "roman": "koboytundu",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "product"
+  },
+  {
+   "text": "өткөрмө",
+   "roman": "otkormo",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "password"
+  },
+  {
+   "text": "кабаркагаз",
+   "roman": "kabarkagaz",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "journal"
+  },
+  {
+   "text": "чакжазма",
+   "roman": "cakjazma",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "magazine"
+  },
+  {
+   "text": "экитилдүүлүк",
+   "roman": "ekitilduuluk",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "bilingualism"
+  },
+  {
+   "text": "Токмок",
+   "roman": "tokmok",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "Tokmok (a city in the Chuy Region, Kyrgyzstan)"
+  },
+  {
+   "text": "Кант",
+   "roman": "kant",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "Kant (a city in the Chuy Region, Kyrgyzstan)"
+  },
+  {
+   "text": "токот",
+   "roman": "tokot",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "slap (blow)"
+  },
+  {
+   "text": "эзме",
+   "roman": "ezme",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "puree, paste"
+  },
+  {
+   "text": "түркүк",
+   "roman": "turkuk",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "column, pillar"
+  },
+  {
+   "text": "оргума",
+   "roman": "orguma",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "fountain"
+  },
+  {
+   "text": "гүлбак",
+   "roman": "gulbak",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "boulevard"
+  },
+  {
+   "text": "наама",
+   "roman": "naama",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "music"
+  },
+  {
+   "text": "пайдубал",
+   "roman": "paydubal",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "foundation"
+  },
+  {
+   "text": "негиз",
+   "roman": "negiz",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "foundation, background"
+  },
+  {
+   "text": "негизги",
+   "roman": "negizgi",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "basic, fundamental"
+  },
+  {
+   "text": "билимдик",
+   "roman": "bilimdik",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "science"
+  },
+  {
+   "text": "энебийлик",
+   "roman": "enebiylik",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "matriarchy"
+  },
+  {
+   "text": "атабийлик",
+   "roman": "atabiylik",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "patriarchy"
+  },
+  {
+   "text": "дүйнөлүк",
+   "roman": "duynoluk",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "world; global, worldwide"
+  },
+  {
+   "text": "булбул",
+   "roman": "bulbul",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "nightingale"
+  },
+  {
+   "text": "Дүзже",
+   "roman": "duzje",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "Düzce (a city in Turkey)"
+  },
+  {
+   "text": "Эрзурум",
+   "roman": "erzurum",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "Erzurum (a city in Erzurum Province, Turkey)"
+  },
+  {
+   "text": "Айжан",
+   "roman": "ayjan",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "a female given name, Ayjan"
+  },
+  {
+   "text": "Айсулуу",
+   "roman": "aysuluu",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "a female given name"
+  },
+  {
+   "text": "Курманжан",
+   "roman": "kurmanjan",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "a female given name"
+  },
+  {
+   "text": "Курманбек",
+   "roman": "kurmanbek",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "a male given name, Kurmanbek"
+  },
+  {
+   "text": "сейил",
+   "roman": "seyil",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "stroll, walk"
+  },
+  {
+   "text": "Жанболот",
+   "roman": "janbolot",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "a male given name, Janbolot"
+  },
+  {
+   "text": "Олжобай",
+   "roman": "oljobay",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "a male given name, Oljobay"
+  },
+  {
+   "text": "Жибек",
+   "roman": "jibek",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "a female given name"
+  },
+  {
+   "text": "Бекболот",
+   "roman": "bekbolot",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "a male given name, Bekbolot"
+  },
+  {
+   "text": "Бекжан",
+   "roman": "bekjan",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "a male given name, Bekjan"
+  },
+  {
+   "text": "тиштөө",
+   "roman": "tistoo",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "to bite"
+  },
+  {
+   "text": "доор",
+   "roman": "door",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "period, era, epoch"
+  },
+  {
+   "text": "далил",
+   "roman": "dalil",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "proof"
+  },
+  {
+   "text": "далилсиз",
+   "roman": "dalilsiz",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "proofless, unsubstantiated (not backed up by evidence)"
+  },
+  {
+   "text": "Айдаркен",
+   "roman": "aydarken",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "Aydarken (a city in the Batken Region, Kyrgyzstan)"
+  },
+  {
+   "text": "Чолпон",
+   "roman": "colpon",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "Venus"
+  },
+  {
+   "text": "Таалай",
+   "roman": "taalay",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "a male given name, Taalay"
+  },
+  {
+   "text": "Нурбек",
+   "roman": "nurbek",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "a male given name, Nurbek"
+  },
+  {
+   "text": "Нурсултан",
+   "roman": "nursultan",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "a male given name, Nursultan"
+  },
+  {
+   "text": "Нуржан",
+   "roman": "nurjan",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "a male given name, Nurjan"
+  },
+  {
+   "text": "Санжар",
+   "roman": "sanjar",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "a male given name, Sanjar"
+  },
+  {
+   "text": "Гүлжигит",
+   "roman": "guljigit",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "a male given name, Guljigit"
+  },
+  {
+   "text": "консулдук",
+   "roman": "konsulduk",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "consular"
+  },
+  {
+   "text": "мажилис",
+   "roman": "majilis",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "majlis, council, parliament"
+  },
+  {
+   "text": "көкжал",
+   "roman": "kokjal",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "hyena"
+  },
+  {
+   "text": "кээжим",
+   "roman": "keejim",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "band"
+  },
+  {
+   "text": "اۅلۉم",
+   "roman": "olum",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "death"
+  },
+  {
+   "text": "جڭگ",
+   "roman": "jang",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "war, fight"
+  },
+  {
+   "text": "احمەق",
+   "roman": "ahmeq",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "stupid, idiot"
+  },
+  {
+   "text": "Кара-Балта",
+   "roman": "kara-balta",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "Kara-Balta (a city in Chüy, Kyrgyzstan)"
+  },
+  {
+   "text": "Кара-Суу",
+   "roman": "kara-suu",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "Kara-Suu (a city, capital, and district of Jalal-Abad, Kyrgyzstan)"
+  },
+  {
+   "text": "Майлуу-Суу",
+   "roman": "mayluu-suu",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "Mayluu-Suu (a city in Jalal-Abad, Kyrgyzstan)"
+  },
+  {
+   "text": "Таш-Көмүр",
+   "roman": "tas-komur",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "Tash-Kömür (a city in Jalal-Abad, Kyrgyzstan)"
+  },
+  {
+   "text": "Чолпон-Ата",
+   "roman": "colpon-ata",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "Cholpon-Ata (a city in Issyk-Kul district, Issyk-Kul, Kyrgyzstan)"
+  },
+  {
+   "text": "Кочкор-Ата",
+   "roman": "kockor-ata",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "Kochkor-Ata (a city in Nooken district, Jalal-Abad, Kyrgyzstan)"
+  },
+  {
+   "text": "Кербен",
+   "roman": "kerben",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "Kerben (a city in Aksy district, Jalal-Abad, Kyrgyzstan)"
+  },
+  {
+   "text": "Каракол",
+   "roman": "karakol",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "Karakol (the capital of the Issyk-Kul Region, Kyrgyzstan)"
+  },
+  {
+   "text": "Кемин",
+   "roman": "kemin",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "Kemin (a city and district of Issyk-Kol, Kyrgyzstan)"
+  },
+  {
+   "text": "Ноокат",
+   "roman": "nookat",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "Nookat (a city and district of Osh, Kyrgyzstan)"
+  },
+  {
+   "text": "Кадамжай",
+   "roman": "kadamjay",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "Kadamjay (a city and district of Batken, Kyrgyzstan)"
+  },
+  {
+   "text": "Сүлүктү",
+   "roman": "suluktu",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "Sülüktü (a city in Batken, Kyrgyzstan)"
+  },
+  {
+   "text": "Токтогул",
+   "roman": "toktogul",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "Toktogul (a city in Jalal-Abad, Kyrgyzstan)"
+  },
+  {
+   "text": "Орловка",
+   "roman": "orlovka",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "Orlovka (a city in Kemin district, Chuy, Kyrgyzstan)"
+  },
+  {
+   "text": "Шопоков",
+   "roman": "sopokov",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "Shopokov (a city in Sokuluk district, Chuy, Kyrgyzstan)"
+  },
+  {
+   "text": "Грекия",
+   "roman": "grekiya",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "Greece (a country in Southeastern Europe)"
+  },
+  {
+   "text": "Ташкен",
+   "roman": "tasken",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "Tashkent (the capital city of Uzbekistan)"
+  },
+  {
+   "text": "ормон",
+   "roman": "ormon",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "forest, wood"
+  },
+  {
+   "text": "саясий",
+   "roman": "sayasiy",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "political"
+  },
+  {
+   "text": "көмүртек",
+   "roman": "komurtek",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "carbon"
+  },
+  {
+   "text": "жербөбөк",
+   "roman": "jerbobok",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "meerkat (Suricata suricatta)"
+  },
+  {
+   "text": "канзаада",
+   "roman": "kanzaada",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "prince"
+  },
+  {
+   "text": "канбийке",
+   "roman": "kanbiyke",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "princess"
+  },
+  {
+   "text": "шаа",
+   "roman": "saa",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "shah"
+  },
+  {
+   "text": "сөөлкаман",
+   "roman": "soolkaman",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "warthog"
+  },
+  {
+   "text": "буйрутма",
+   "roman": "buyrutma",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "order"
+  },
+  {
+   "text": "баланит",
+   "roman": "balanit",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "balanitis"
+  },
+  {
+   "text": "өркөч",
+   "roman": "orkoc",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "camel's hump"
+  },
+  {
+   "text": "бакча",
+   "roman": "bakca",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "garden"
+  },
+  {
+   "text": "опелсинь",
+   "roman": "opelsin",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "orange"
+  },
+  {
+   "text": "көркөмөнөр",
+   "roman": "korkomonor",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "art"
+  },
+  {
+   "text": "көркөмөнөрчү",
+   "roman": "korkomonorcu",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "artist"
+  },
+  {
+   "text": "Лос-Анжелес",
+   "roman": "los-anjeles",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "Los Angeles (a city in California, United States, North America)"
+  },
+  {
+   "text": "Жоржия",
+   "roman": "jorjiya",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "Georgia (a state in the Southern United States)"
+  },
+  {
+   "text": "Виржиния",
+   "roman": "virjiniya",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "Virginia (a state of the United States)"
+  },
+  {
+   "text": "Уикисөздүк",
+   "roman": "uikisozduk",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "Wiktionary Wiktionary"
+  },
+  {
+   "text": "сөздүкчү",
+   "roman": "sozdukcu",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "lexicographer"
+  },
+  {
+   "text": "зумурут",
+   "roman": "zumurut",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "emerald (gemstone)"
+  },
+  {
+   "text": "Гөтеборг",
+   "roman": "goteborg",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "Gothenburg (a city in Sweden)"
+  },
+  {
+   "text": "Малмө",
+   "roman": "malmo",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "Malmö (a city in Sweden)"
+  },
+  {
+   "text": "Мөнхенгладбах",
+   "roman": "monhengladbah",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "Mönchengladbach (a city in North Rhine-Westphalia, Germany)"
+  },
+  {
+   "text": "Лүбек",
+   "roman": "lubek",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "Lübeck (a city in Schleswig-Holstein, Germany)"
+  },
+  {
+   "text": "Саарбрүккен",
+   "roman": "saarbrukken",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "Saarbrücken (the capital city of Saarland, Germany)"
+  },
+  {
+   "text": "бирөө",
+   "roman": "biroo",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "one (in a grouр together)"
+  },
+  {
+   "text": "экөө",
+   "roman": "ekoo",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "two (in a grouр together)"
+  },
+  {
+   "text": "үчөө",
+   "roman": "ucoo",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "three (in a grouр together)"
+  },
+  {
+   "text": "төртөө",
+   "roman": "tortoo",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "four (in a grouр together)"
+  },
+  {
+   "text": "бешөө",
+   "roman": "besoo",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "five (in a grouр together)"
+  },
+  {
+   "text": "жетөө",
+   "roman": "jetoo",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "seven (in a grouр together)"
+  },
+  {
+   "text": "Таш-Дөбө",
+   "roman": "tas-dobo",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "Tash-Döbö (a village in Kyrgyzstan)"
+  },
+  {
+   "text": "жумбаш",
+   "roman": "jumbas",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "a Russian person, Russian, Russki"
+  },
+  {
+   "text": "дүкөн",
+   "roman": "dukon",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "shop, stall"
+  },
+  {
+   "text": "кардар",
+   "roman": "kardar",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "client"
+  },
+  {
+   "text": "үлүл",
+   "roman": "ulul",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "snail"
+  },
+  {
+   "text": "күнчө",
+   "roman": "kunco",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "newspaper, journal"
+  },
+  {
+   "text": "кайрат",
+   "roman": "kayrat",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "courage"
+  },
+  {
+   "text": "устара",
+   "roman": "ustara",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "razor"
+  },
+  {
+   "text": "керик",
+   "roman": "kerik",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "rhinoceros"
+  },
+  {
+   "text": "жамбаш",
+   "roman": "jambas",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "side"
+  },
+  {
+   "text": "кепе",
+   "roman": "kepe",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "hut, shed"
+  },
+  {
+   "text": "кепич",
+   "roman": "kepic",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "leather galoshes"
+  },
+  {
+   "text": "мергенчи",
+   "roman": "mergenci",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "hunter"
+  },
+  {
+   "text": "сүлөөсүн",
+   "roman": "suloosun",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "lynx"
+  },
+  {
+   "text": "Самаркан",
+   "roman": "samarkan",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "Samarkand (a city in Uzbekistan)"
+  },
+  {
+   "text": "күндөлүк",
+   "roman": "kundoluk",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "diary, journal"
+  },
+  {
+   "text": "жүзүк",
+   "roman": "juzuk",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "ring"
+  },
+  {
+   "text": "олуттуу",
+   "roman": "oluttuu",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "important, serious"
+  },
+  {
+   "text": "зериктирме",
+   "roman": "zeriktirme",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "boring"
+  },
+  {
+   "text": "жүгүртмө",
+   "roman": "jugurtmo",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "schedule"
+  },
+  {
+   "text": "жолдомо",
+   "roman": "joldomo",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "tourist voucher"
+  },
+  {
+   "text": "дарамет",
+   "roman": "daramet",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "potential"
+  }
+ ]
+}

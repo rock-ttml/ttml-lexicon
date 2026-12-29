@@ -1,0 +1,907 @@
+{
+ "lang": "is",
+ "name": "冰岛语",
+ "count": 150,
+ "entries": [
+  {
+   "text": "Bretlandseyjar",
+   "roman": "bretlandseyjar",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "the British Isles"
+  },
+  {
+   "text": "hekla",
+   "roman": "hekla",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "to crochet"
+  },
+  {
+   "text": "einhjól",
+   "roman": "einhjol",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "unicycle"
+  },
+  {
+   "text": "róa",
+   "roman": "roa",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "to row, to propel a vessel with oars"
+  },
+  {
+   "text": "kynbundinn",
+   "roman": "kynbundinn",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "sexual"
+  },
+  {
+   "text": "fljúgandi",
+   "roman": "fljugandi",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "present participle of fljúga"
+  },
+  {
+   "text": "dreymandi",
+   "roman": "dreymandi",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "present participle of dreyma"
+  },
+  {
+   "text": "ilmandi",
+   "roman": "ilmandi",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "fragrant"
+  },
+  {
+   "text": "sofandi",
+   "roman": "sofandi",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "present participle of sofa"
+  },
+  {
+   "text": "einmana",
+   "roman": "einmana",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "lonely"
+  },
+  {
+   "text": "stjarfur",
+   "roman": "stjarfur",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "rigid, stiff with fear, etc., catatonic"
+  },
+  {
+   "text": "tolls",
+   "roman": "tolls",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "indefinite genitive singular of tollur"
+  },
+  {
+   "text": "safírblár",
+   "roman": "safirblar",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "sapphire coloured"
+  },
+  {
+   "text": "fjólublár",
+   "roman": "fjolublar",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "purple, violet"
+  },
+  {
+   "text": "melding",
+   "roman": "melding",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "message, notice"
+  },
+  {
+   "text": "bónus",
+   "roman": "bonus",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "bonus (something extra that is good)"
+  },
+  {
+   "text": "sippuband",
+   "roman": "sippuband",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "skipping rope, jump rope"
+  },
+  {
+   "text": "ós",
+   "roman": "os",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "estuary, mouth of the river"
+  },
+  {
+   "text": "reik",
+   "roman": "reik",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "parting of the hair"
+  },
+  {
+   "text": "Elli",
+   "roman": "elli",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "diminutive form male given names starting with Erl- or El-, such as Erlendur, Erlingur, Ellert"
+  },
+  {
+   "text": "hvirfilvindur",
+   "roman": "hvirfilvindur",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "tornado, whirlwind"
+  },
+  {
+   "text": "háhyrningur",
+   "roman": "hahyrningur",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "orca, killer whale"
+  },
+  {
+   "text": "höfundur",
+   "roman": "hofundur",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "author (of a written work)"
+  },
+  {
+   "text": "skina",
+   "roman": "skina",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "a small plate covering a keyhole"
+  },
+  {
+   "text": "töff",
+   "roman": "toff",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "cool, fashionable, impressive"
+  },
+  {
+   "text": "Kormákur",
+   "roman": "kormakur",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "a male given name from Old Irish, equivalent to English Cormac"
+  },
+  {
+   "text": "lenda",
+   "roman": "lenda",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "to land"
+  },
+  {
+   "text": "Saxelfur",
+   "roman": "saxelfur",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "Elbe (a major river in central Europe that passes through the Czech Republic and Germany before flowing into the North S"
+  },
+  {
+   "text": "lapsus",
+   "roman": "lapsus",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "flaw, fault"
+  },
+  {
+   "text": "sigli",
+   "roman": "sigli",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "first-person singular present indicative/conjunctive active of sigla"
+  },
+  {
+   "text": "voff",
+   "roman": "voff",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "woof!"
+  },
+  {
+   "text": "fúx",
+   "roman": "fux",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "underachiever"
+  },
+  {
+   "text": "bekkjarlalli",
+   "roman": "bekkjarlalli",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "underachiever"
+  },
+  {
+   "text": "statisti",
+   "roman": "statisti",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "an extra (background actor)"
+  },
+  {
+   "text": "-ismi",
+   "roman": "ismi",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "-ism"
+  },
+  {
+   "text": "gaggalagú",
+   "roman": "gaggalagu",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "cock-a-doodle-doo, the cry of the rooster."
+  },
+  {
+   "text": "Bakkus",
+   "roman": "bakkus",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "Bacchus"
+  },
+  {
+   "text": "vasi",
+   "roman": "vasi",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "vase"
+  },
+  {
+   "text": "sverja",
+   "roman": "sverja",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "to swear (make an oath)"
+  },
+  {
+   "text": "hugi",
+   "roman": "hugi",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "mind, thought"
+  },
+  {
+   "text": "fyrrverandi",
+   "roman": "fyrrverandi",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "former, ex-"
+  },
+  {
+   "text": "frónsk",
+   "roman": "fronsk",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "strong feminine nominative singular of frónskur"
+  },
+  {
+   "text": "okkur",
+   "roman": "okkur",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "accusative of við; us"
+  },
+  {
+   "text": "okkar",
+   "roman": "okkar",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "genitive of við"
+  },
+  {
+   "text": "ykkur",
+   "roman": "ykkur",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "accusative plural of þið"
+  },
+  {
+   "text": "ykkar",
+   "roman": "ykkar",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "genitive plural of þú"
+  },
+  {
+   "text": "hennar",
+   "roman": "hennar",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "genitive of hún; her, hers"
+  },
+  {
+   "text": "texti",
+   "roman": "texti",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "a text"
+  },
+  {
+   "text": "skáld",
+   "roman": "skald",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "a poet"
+  },
+  {
+   "text": "rannsókn",
+   "roman": "rannsokn",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "investigation, research"
+  },
+  {
+   "text": "hljóta",
+   "roman": "hljota",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "to obtain, to get, to receive, to draw, to take"
+  },
+  {
+   "text": "nám",
+   "roman": "nam",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "studies, studying"
+  },
+  {
+   "text": "nánd",
+   "roman": "nand",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "proximity, closeness, nearness"
+  },
+  {
+   "text": "sálmabók",
+   "roman": "salmabok",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "hymnal, hymn book"
+  },
+  {
+   "text": "brautskrá",
+   "roman": "brautskra",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "to graduate (someone) (from a school, etc.)"
+  },
+  {
+   "text": "gríska",
+   "roman": "griska",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "Greek (language)"
+  },
+  {
+   "text": "farsími",
+   "roman": "farsimi",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "mobile phone"
+  },
+  {
+   "text": "GSM-sími",
+   "roman": "gsm-simi",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "mobile phone"
+  },
+  {
+   "text": "gemsi",
+   "roman": "gemsi",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "one-year-old sheep"
+  },
+  {
+   "text": "ofmetinn",
+   "roman": "ofmetinn",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "overrated"
+  },
+  {
+   "text": "vanmetinn",
+   "roman": "vanmetinn",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "underrated"
+  },
+  {
+   "text": "gegna",
+   "roman": "gegna",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "to hold (a position), to serve (a purpose)"
+  },
+  {
+   "text": "yngri",
+   "roman": "yngri",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "younger; comparative degree of ungur"
+  },
+  {
+   "text": "latínuskóli",
+   "roman": "latinuskoli",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "a secondary school with emphasis on Latin (often along with Greek and classical studies)"
+  },
+  {
+   "text": "skömm",
+   "roman": "skomm",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "shame"
+  },
+  {
+   "text": "piltur",
+   "roman": "piltur",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "lad, young boy"
+  },
+  {
+   "text": "látast",
+   "roman": "latast",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "to pass away, to die"
+  },
+  {
+   "text": "rúmur",
+   "roman": "rumur",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "spacious"
+  },
+  {
+   "text": "fóstur",
+   "roman": "fostur",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "fostering"
+  },
+  {
+   "text": "ból",
+   "roman": "bol",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "dwelling, abode, home"
+  },
+  {
+   "text": "nefna",
+   "roman": "nefna",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "to name (give a name to)"
+  },
+  {
+   "text": "yfirvald",
+   "roman": "yfirvald",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "authority"
+  },
+  {
+   "text": "sáttur",
+   "roman": "sattur",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "reconciled, content"
+  },
+  {
+   "text": "semja",
+   "roman": "semja",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "to negotiate"
+  },
+  {
+   "text": "seinna",
+   "roman": "seinna",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "later"
+  },
+  {
+   "text": "Benedikt",
+   "roman": "benedikt",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "a male given name from Latin, equivalent to English Benedict"
+  },
+  {
+   "text": "Finnur",
+   "roman": "finnur",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "a Sami"
+  },
+  {
+   "text": "gildi",
+   "roman": "gildi",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "value, worth"
+  },
+  {
+   "text": "fylki",
+   "roman": "fylki",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "a province, a county, a shire"
+  },
+  {
+   "text": "undirflokkur",
+   "roman": "undirflokkur",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "a subset, a subgroup; a group within a larger group"
+  },
+  {
+   "text": "eind",
+   "roman": "eind",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "unit"
+  },
+  {
+   "text": "rauna",
+   "roman": "rauna",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "indefinite genitive plural of raun"
+  },
+  {
+   "text": "altari",
+   "roman": "altari",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "altar"
+  },
+  {
+   "text": "krýna",
+   "roman": "kryna",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "to crown"
+  },
+  {
+   "text": "andlangs",
+   "roman": "andlangs",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "indefinite genitive singular of andlangur"
+  },
+  {
+   "text": "björg",
+   "roman": "bjorg",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "aid, rescue, help"
+  },
+  {
+   "text": "gröf",
+   "roman": "grof",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "grave"
+  },
+  {
+   "text": "flaga",
+   "roman": "flaga",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "flake"
+  },
+  {
+   "text": "ávarp",
+   "roman": "avarp",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "an address (act of addressing)"
+  },
+  {
+   "text": "ávarpa",
+   "roman": "avarpa",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "to address"
+  },
+  {
+   "text": "haglabyssa",
+   "roman": "haglabyssa",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "shotgun"
+  },
+  {
+   "text": "frymi",
+   "roman": "frymi",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "protoplasm"
+  },
+  {
+   "text": "pláneta",
+   "roman": "planeta",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "planet"
+  },
+  {
+   "text": "púma",
+   "roman": "puma",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "puma (Puma concolor)"
+  },
+  {
+   "text": "grákráka",
+   "roman": "grakraka",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "hooded crow (Corvus cornix)"
+  },
+  {
+   "text": "bólga",
+   "roman": "bolga",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "an inflammation, a swelling"
+  },
+  {
+   "text": "bókfinka",
+   "roman": "bokfinka",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "chaffinch (Fringilla coelebs)"
+  },
+  {
+   "text": "stemma",
+   "roman": "stemma",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "to stop, block, stem"
+  },
+  {
+   "text": "símasamband",
+   "roman": "simasamband",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "telephone connection"
+  },
+  {
+   "text": "heimasími",
+   "roman": "heimasimi",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "home phone"
+  },
+  {
+   "text": "treysta",
+   "roman": "treysta",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "to strengthen, to reinforce"
+  },
+  {
+   "text": "sósa",
+   "roman": "sosa",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "sauce"
+  },
+  {
+   "text": "sósublettur",
+   "roman": "sosublettur",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "sauce stain"
+  },
+  {
+   "text": "trójuhestur",
+   "roman": "trojuhestur",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "a Trojan horse, a hollow wooden horse in which the Greeks hid in order to access Troy"
+  },
+  {
+   "text": "kjallari",
+   "roman": "kjallari",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "cellar, basement (lowest floor of a house)"
+  },
+  {
+   "text": "hjallur",
+   "roman": "hjallur",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "shed for drying fish"
+  },
+  {
+   "text": "hólmur",
+   "roman": "holmur",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "islet"
+  },
+  {
+   "text": "hrossafluga",
+   "roman": "hrossafluga",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "cranefly, daddy longlegs (Tipulidae)"
+  },
+  {
+   "text": "kroppur",
+   "roman": "kroppur",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "body"
+  },
+  {
+   "text": "stemmi",
+   "roman": "stemmi",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "first-person singular present indicative of stemma"
+  },
+  {
+   "text": "aldina",
+   "roman": "aldina",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "indefinite genitive plural of aldin"
+  },
+  {
+   "text": "aldini",
+   "roman": "aldini",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "indefinite dative singular of aldin"
+  },
+  {
+   "text": "jóga",
+   "roman": "joga",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "yoga"
+  },
+  {
+   "text": "geri",
+   "roman": "geri",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "indefinite dative singular of ger"
+  },
+  {
+   "text": "rándýr",
+   "roman": "randyr",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "carnivore"
+  },
+  {
+   "text": "sólar",
+   "roman": "solar",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "indefinite genitive singular of sól"
+  },
+  {
+   "text": "herstígvél",
+   "roman": "herstigvel",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "army boot"
+  },
+  {
+   "text": "finnast",
+   "roman": "finnast",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "to feel, to find, to think"
+  },
+  {
+   "text": "stunda",
+   "roman": "stunda",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "to pursue, to practice, to study"
+  },
+  {
+   "text": "klaki",
+   "roman": "klaki",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "ice, frozen surface (often particularly a frozen road surface)"
+  },
+  {
+   "text": "ísmoli",
+   "roman": "ismoli",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "ice cube"
+  },
+  {
+   "text": "hnappur",
+   "roman": "hnappur",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "button"
+  },
+  {
+   "text": "hneppa",
+   "roman": "hneppa",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "to button"
+  },
+  {
+   "text": "drepast",
+   "roman": "drepast",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "to die"
+  },
+  {
+   "text": "hvorugur",
+   "roman": "hvorugur",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "neither"
+  },
+  {
+   "text": "Mikael",
+   "roman": "mikael",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "Michael."
+  },
+  {
+   "text": "eiturlyfjanotandi",
+   "roman": "eiturlyfjanotandi",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "drug user, user"
+  },
+  {
+   "text": "eiturlyf",
+   "roman": "eiturlyf",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "a drug (as used recreationally and considered unhealthy)"
+  },
+  {
+   "text": "hindartré",
+   "roman": "hindartre",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "Japanese cedar (Cryptomeria japonica)"
+  },
+  {
+   "text": "lauftré",
+   "roman": "lauftre",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "deciduous tree"
+  },
+  {
+   "text": "barrtré",
+   "roman": "barrtre",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "conifer"
+  },
+  {
+   "text": "beykitré",
+   "roman": "beykitre",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "beech tree"
+  },
+  {
+   "text": "ítarlegur",
+   "roman": "itarlegur",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "detailed, thorough, in-depth, elaborate, minute"
+  },
+  {
+   "text": "harmi",
+   "roman": "harmi",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "indefinite dative singular of harmur"
+  },
+  {
+   "text": "steinbítur",
+   "roman": "steinbitur",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "seawolf, catfish (Anarhichas lupus)"
+  },
+  {
+   "text": "hýsill",
+   "roman": "hysill",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "host"
+  },
+  {
+   "text": "hýjungur",
+   "roman": "hyjungur",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "a down, a sparse beard, usually present during adolescence"
+  },
+  {
+   "text": "horfa",
+   "roman": "horfa",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "look, aspect"
+  },
+  {
+   "text": "akarn",
+   "roman": "akarn",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "acorn (fruit of an oak)"
+  },
+  {
+   "text": "hefta",
+   "roman": "hefta",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "to bind"
+  },
+  {
+   "text": "hefti",
+   "roman": "hefti",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "installment, part (of a book etc.)"
+  },
+  {
+   "text": "undirspil",
+   "roman": "undirspil",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "accompaniment"
+  },
+  {
+   "text": "undirleikur",
+   "roman": "undirleikur",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "accompaniment"
+  },
+  {
+   "text": "djús",
+   "roman": "djus",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "juice"
+  },
+  {
+   "text": "stressa",
+   "roman": "stressa",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "to stress"
+  },
+  {
+   "text": "járna",
+   "roman": "jarna",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "to shoe a horse, to put horseshoes on"
+  },
+  {
+   "text": "mát",
+   "roman": "mat",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "checkmate"
+  },
+  {
+   "text": "tana",
+   "roman": "tana",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "to sunbathe with the intention of obtaining a tan skin color"
+  },
+  {
+   "text": "hátt",
+   "roman": "hatt",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "indefinite accusative singular of háttur"
+  },
+  {
+   "text": "glymja",
+   "roman": "glymja",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "to boom, to rumble"
+  }
+ ]
+}

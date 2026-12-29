@@ -1,0 +1,224 @@
+{
+ "lang": "ky",
+ "name": "吉尔吉斯语",
+ "count": 36,
+ "source": "词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）",
+ "entries": [
+  {
+   "text": "А",
+   "roman": [
+    "a"
+   ]
+  },
+  {
+   "text": "Б",
+   "roman": [
+    "b"
+   ]
+  },
+  {
+   "text": "В",
+   "roman": [
+    "v"
+   ]
+  },
+  {
+   "text": "Г",
+   "roman": [
+    "g"
+   ]
+  },
+  {
+   "text": "Д",
+   "roman": [
+    "d"
+   ]
+  },
+  {
+   "text": "Ж",
+   "roman": [
+    "zh"
+   ]
+  },
+  {
+   "text": "К",
+   "roman": [
+    "k"
+   ]
+  },
+  {
+   "text": "Л",
+   "roman": [
+    "l"
+   ]
+  },
+  {
+   "text": "М",
+   "roman": [
+    "m"
+   ]
+  },
+  {
+   "text": "Н",
+   "roman": [
+    "n"
+   ]
+  },
+  {
+   "text": "О",
+   "roman": [
+    "o"
+   ]
+  },
+  {
+   "text": "С",
+   "roman": [
+    "s"
+   ]
+  },
+  {
+   "text": "Т",
+   "roman": [
+    "t"
+   ]
+  },
+  {
+   "text": "У",
+   "roman": [
+    "u"
+   ]
+  },
+  {
+   "text": "Ц",
+   "roman": [
+    "ts"
+   ]
+  },
+  {
+   "text": "Ч",
+   "roman": [
+    "ch"
+   ]
+  },
+  {
+   "text": "Ш",
+   "roman": [
+    "sh"
+   ]
+  },
+  {
+   "text": "Э",
+   "roman": [
+    "e"
+   ]
+  },
+  {
+   "text": "е",
+   "roman": [
+    "e"
+   ]
+  },
+  {
+   "text": "з",
+   "roman": [
+    "z"
+   ]
+  },
+  {
+   "text": "и",
+   "roman": [
+    "i"
+   ]
+  },
+  {
+   "text": "й",
+   "roman": [
+    "y"
+   ]
+  },
+  {
+   "text": "п",
+   "roman": [
+    "p"
+   ]
+  },
+  {
+   "text": "р",
+   "roman": [
+    "r"
+   ]
+  },
+  {
+   "text": "х",
+   "roman": [
+    "kh"
+   ]
+  },
+  {
+   "text": "ь",
+   "roman": [
+    "'"
+   ]
+  },
+  {
+   "text": "я",
+   "roman": [
+    "ya"
+   ]
+  },
+  {
+   "text": "Ү",
+   "roman": [
+    "u"
+   ]
+  },
+  {
+   "text": "ө",
+   "roman": [
+    "o"
+   ]
+  },
+  {
+   "text": "ا",
+   "roman": [
+    "a"
+   ]
+  },
+  {
+   "text": "ج",
+   "roman": [
+    "j"
+   ]
+  },
+  {
+   "text": "ح",
+   "roman": [
+    "h"
+   ]
+  },
+  {
+   "text": "ق",
+   "roman": [
+    "q"
+   ]
+  },
+  {
+   "text": "ل",
+   "roman": [
+    "l"
+   ]
+  },
+  {
+   "text": "م",
+   "roman": [
+    "m"
+   ]
+  },
+  {
+   "text": "گ",
+   "roman": [
+    "g"
+   ]
+  }
+ ]
+}

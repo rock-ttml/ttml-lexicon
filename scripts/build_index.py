@@ -38,11 +38,9 @@ def scan(folder,prefix):
 def norm(r): return " ".join(r) if isinstance(r,list) else str(r)
 ZH_TEXT_LANGS={"zh","yue","nan","hak","wuu","suzhou","shanghai","shaoxing","yuebai","zhuji","sichuan","hsn","gan","cjy","dongbei","hmn","gumiao"}
 def trans_of(e):
- # 翻译列:优先条目 translation/gloss;中文方言原文即中文译文;其余暂无显示 —
+ # 翻译列:只显示真释义 translation/gloss/meaning,没有显示 —,绝不回退原文冒充翻译
  t=str(e.get("translation") or e.get("gloss") or e.get("meaning") or "").strip()
- if t: return t
- if e.get("lang") in ZH_TEXT_LANGS and re.search(r"[\u4e00-\u9fff]",str(e.get("text",""))): return str(e["text"])
- return "—"
+ return t if t and t!=str(e.get("text","")).strip() else "—"
 
 def fmt(n):
  try: return f"{int(n):,}"
@@ -125,13 +123,20 @@ def main():
    w=wmap.get((x["lang"],e["text"]))
    if w and w!=norm(e["roman"]): conflicts+=1
  agg_words=aggregate(words); agg_chars=aggregate(chars)
+ # 翻译释义真实条数:带 gloss 的词条数 + 普通话表达式条数(工具条数显示用真实拉取数)
+ gloss_entries=0
+ for x in words:
+  d=json.loads((ROOT/x["file"]).read_text(encoding="utf-8"))
+  gloss_entries+=sum(1 for e in d.get("entries",[]) if str(e.get("gloss") or e.get("translation") or "").strip())
+ try: expr_entries=len(json.loads((ROOT/"data"/"expressions"/"zh.json").read_text(encoding="utf-8")).get("entries",[]))
+ except Exception: expr_entries=0
  wuu_word=next((x for x in agg_words if x["lang"]=="wuu"),{})
  wuu_char=next((x for x in agg_chars if x["lang"]=="wuu"),{})
  # word_entries/char_entries 保留各文件条数之和（后台口径）；展示一律用 *_dedup 去重口径
  index={"generated":date.today().isoformat(),"tool":"https://rock-ttml.github.io/ttml-editor/",
   "stats":{"word_langs":len(words),"word_entries":sum(x["count"] for x in words),"word_entries_dedup":sum(x["count"] for x in agg_words),"char_langs":len(chars),"char_entries":sum(x["count"] for x in chars),"char_entries_dedup":sum(x["count"] for x in agg_chars),
    "wuu_display":{"word":wuu_word.get("count",0),"word_multi":wuu_word.get("multi_count",0),"word_single":wuu_word.get("single_count",0),"word_raw_sum":wuu_word.get("raw_count",0),"char":wuu_char.get("count",0),"char_raw_sum":wuu_char.get("raw_count",0)},
-   "contrib_files":len(contrib),"expected_langs":len(EXPECTED),"covered_langs":len([l for l in EXPECTED if l in have]),"missing_langs":[l for l in EXPECTED if l not in have],"word_char_conflicts":conflicts},
+   "gloss_entries":gloss_entries,"expression_entries":expr_entries,"contrib_files":len(contrib),"expected_langs":len(EXPECTED),"covered_langs":len([l for l in EXPECTED if l in have]),"missing_langs":[l for l in EXPECTED if l not in have],"word_char_conflicts":conflicts},
   "word_tables":words,"char_tables":chars}
  (ROOT/"data"/"index.json").write_text(json.dumps(index,ensure_ascii=False,indent=1)+"\n",encoding="utf-8")
  st=index["stats"]; wd=st["wuu_display"]

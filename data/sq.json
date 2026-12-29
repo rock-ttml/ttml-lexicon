@@ -1,0 +1,907 @@
+{
+ "lang": "sq",
+ "name": "阿尔巴尼亚语",
+ "count": 150,
+ "entries": [
+  {
+   "text": "-im",
+   "roman": "im",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "-ism, -ation, -ment; Suffixed to nouns or verbs to form masculine abstract nouns of practice (action or incidence), resu"
+  },
+  {
+   "text": "-tore",
+   "roman": "tore",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "-er"
+  },
+  {
+   "text": "cigares",
+   "roman": "cigares",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "definite dative/ablative singular of cigare (“cigarette”)"
+  },
+  {
+   "text": "apokalipsi",
+   "roman": "apokalipsi",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "inflection of apokalips:"
+  },
+  {
+   "text": "apokalips",
+   "roman": "apokalips",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "apocalypse"
+  },
+  {
+   "text": "paradoks",
+   "roman": "paradoks",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "paradox"
+  },
+  {
+   "text": "hyll",
+   "roman": "hyll",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "star"
+  },
+  {
+   "text": "amam",
+   "roman": "amam",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "dialectal form of hamam"
+  },
+  {
+   "text": "drita",
+   "roman": "drita",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "inflection of dritë (“light”):"
+  },
+  {
+   "text": "shkronja",
+   "roman": "shkronja",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "indefinite nominative plural of shkronjë"
+  },
+  {
+   "text": "katër",
+   "roman": "kater",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "four"
+  },
+  {
+   "text": "caci",
+   "roman": "caci",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "third-person singular aorist indicative of cac"
+  },
+  {
+   "text": "ahe",
+   "roman": "ahe",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "indefinite nominative/accusative plural of ah"
+  },
+  {
+   "text": "mielli",
+   "roman": "mielli",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "inflection of miell:"
+  },
+  {
+   "text": "varra",
+   "roman": "varra",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "inflection of varrë:"
+  },
+  {
+   "text": "epiteti",
+   "roman": "epiteti",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "inflection of epitet:"
+  },
+  {
+   "text": "bulevardin",
+   "roman": "bulevardin",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "definite accusative singular of bulevard"
+  },
+  {
+   "text": "cupin",
+   "roman": "cupin",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "definite accusative singular of cup"
+  },
+  {
+   "text": "ujk",
+   "roman": "ujk",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "wolf"
+  },
+  {
+   "text": "cutin",
+   "roman": "cutin",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "third-person plural present indicative of cut"
+  },
+  {
+   "text": "ulk",
+   "roman": "ulk",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "wolf"
+  },
+  {
+   "text": "amë",
+   "roman": "ame",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "mother"
+  },
+  {
+   "text": "galaktika",
+   "roman": "galaktika",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "galaxy"
+  },
+  {
+   "text": "njeri",
+   "roman": "njeri",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "man"
+  },
+  {
+   "text": "alpe",
+   "roman": "alpe",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "high mountain range, alps"
+  },
+  {
+   "text": "Nevil",
+   "roman": "nevil",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "a male given name"
+  },
+  {
+   "text": "arnis",
+   "roman": "arnis",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "deny, withhold, reject"
+  },
+  {
+   "text": "parabole",
+   "roman": "parabole",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "indefinite dative/ablative singular of parabolë"
+  },
+  {
+   "text": "ri-",
+   "roman": "ri",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "denotes repetition. re-, again"
+  },
+  {
+   "text": "vyer",
+   "roman": "vyer",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "precious, valued, worthy"
+  },
+  {
+   "text": "verri",
+   "roman": "verri",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "inflection of verr:"
+  },
+  {
+   "text": "ngjalë",
+   "roman": "ngjale",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "eel"
+  },
+  {
+   "text": "tisi",
+   "roman": "tisi",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "inflection of tis:"
+  },
+  {
+   "text": "Suedia",
+   "roman": "suedia",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "definite nominative singular of Suedi"
+  },
+  {
+   "text": "abside",
+   "roman": "abside",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "indefinite dative/ablative singular of absidë"
+  },
+  {
+   "text": "loke",
+   "roman": "loke",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "dear (addressed to a mother)"
+  },
+  {
+   "text": "pinguin",
+   "roman": "pinguin",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "penguin"
+  },
+  {
+   "text": "cark",
+   "roman": "cark",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "alternative form of thark and possibly cak"
+  },
+  {
+   "text": "bardak",
+   "roman": "bardak",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "alternative form of bardhak (“glass; jug”)"
+  },
+  {
+   "text": "kaliumi",
+   "roman": "kaliumi",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "potassium"
+  },
+  {
+   "text": "shembull",
+   "roman": "shembull",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "example"
+  },
+  {
+   "text": "kolla",
+   "roman": "kolla",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "definite nominative singular of kollë"
+  },
+  {
+   "text": "kaut",
+   "roman": "kaut",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "definite dative/ablative singular of ka"
+  },
+  {
+   "text": "vrug",
+   "roman": "vrug",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "mildew blight, downy mildew (Peronospora)"
+  },
+  {
+   "text": "çam",
+   "roman": "cam",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "Cham (an Albanian from Çamëri (“Chameria”), Albanians from Epirus - a region geographically divided between (southern) A"
+  },
+  {
+   "text": "foka",
+   "roman": "foka",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "inflection of fokë:"
+  },
+  {
+   "text": "Adnan",
+   "roman": "adnan",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "a male given name from Arabic"
+  },
+  {
+   "text": "-em",
+   "roman": "em",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "used to form the 1st person singular present tense of verbs in mediopassive voice (indicative mood)."
+  },
+  {
+   "text": "Kore",
+   "roman": "kore",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "Korea (peninsular country in East Asia)"
+  },
+  {
+   "text": "ind",
+   "roman": "ind",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "cotton or wool thread in weaving"
+  },
+  {
+   "text": "kerr",
+   "roman": "kerr",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "wagon"
+  },
+  {
+   "text": "gjuhë",
+   "roman": "gjuhe",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "tongue (organ)"
+  },
+  {
+   "text": "brazdë",
+   "roman": "brazde",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "furrow"
+  },
+  {
+   "text": "stralli",
+   "roman": "stralli",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "inflection of strall:"
+  },
+  {
+   "text": "krin",
+   "roman": "krin",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "mane"
+  },
+  {
+   "text": "Jona",
+   "roman": "jona",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "a female given name"
+  },
+  {
+   "text": "galina",
+   "roman": "galina",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "inflection of galinë:"
+  },
+  {
+   "text": "pre",
+   "roman": "pre",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "prey"
+  },
+  {
+   "text": "kurve",
+   "roman": "kurve",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "indefinite genitive singular of kurvë"
+  },
+  {
+   "text": "rezultat",
+   "roman": "rezultat",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "result"
+  },
+  {
+   "text": "onomastika",
+   "roman": "onomastika",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "definite nominative singular of onomastikë"
+  },
+  {
+   "text": "veza",
+   "roman": "veza",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "definite nominative singular of vezë"
+  },
+  {
+   "text": "hidrat",
+   "roman": "hidrat",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "hydrate"
+  },
+  {
+   "text": "gajde",
+   "roman": "gajde",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "bagpipes"
+  },
+  {
+   "text": "parku",
+   "roman": "parku",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "inflection of park:"
+  },
+  {
+   "text": "radiolog",
+   "roman": "radiolog",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "radiologist"
+  },
+  {
+   "text": "hiperbola",
+   "roman": "hiperbola",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "inflection of hiperbolë:"
+  },
+  {
+   "text": "troje",
+   "roman": "troje",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "indefinite nominative/accusative plural of truall"
+  },
+  {
+   "text": "noçkë",
+   "roman": "nocke",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "protruding part of a bone, e.g. ankle, knuckle, fetlock"
+  },
+  {
+   "text": "aromat",
+   "roman": "aromat",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "definite nominative/accusative plural of aromë"
+  },
+  {
+   "text": "Mateo",
+   "roman": "mateo",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "a male given name"
+  },
+  {
+   "text": "mundur",
+   "roman": "mundur",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "possible"
+  },
+  {
+   "text": "mjau",
+   "roman": "mjau",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "meow (cry of a cat)"
+  },
+  {
+   "text": "bukurshkrim",
+   "roman": "bukurshkrim",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "calligraphy"
+  },
+  {
+   "text": "buçallë",
+   "roman": "bucalle",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "drone (pipe)"
+  },
+  {
+   "text": "bulkth",
+   "roman": "bulkth",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "cricket (insect)"
+  },
+  {
+   "text": "afrikane",
+   "roman": "afrikane",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "African (a native of Africa)"
+  },
+  {
+   "text": "tekste",
+   "roman": "tekste",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "plural of tekst"
+  },
+  {
+   "text": "kandidat",
+   "roman": "kandidat",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "candidate"
+  },
+  {
+   "text": "nis",
+   "roman": "nis",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "to start, to begin"
+  },
+  {
+   "text": "gorro",
+   "roman": "gorro",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "alternative form of goro"
+  },
+  {
+   "text": "tarifa",
+   "roman": "tarifa",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "inflection of tarifë:"
+  },
+  {
+   "text": "curane",
+   "roman": "curane",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "feminine singular/plural of curan"
+  },
+  {
+   "text": "zarar",
+   "roman": "zarar",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "damage, harm"
+  },
+  {
+   "text": "maskara",
+   "roman": "maskara",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "scoundrel"
+  },
+  {
+   "text": "këpucë",
+   "roman": "kepuce",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "shoe"
+  },
+  {
+   "text": "shishe",
+   "roman": "shishe",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "bottle"
+  },
+  {
+   "text": "qese",
+   "roman": "qese",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "bag, pouch"
+  },
+  {
+   "text": "katror",
+   "roman": "katror",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "square"
+  },
+  {
+   "text": "trekëndësh",
+   "roman": "trekendesh",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "triangle"
+  },
+  {
+   "text": "demografi",
+   "roman": "demografi",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "demography"
+  },
+  {
+   "text": "angari",
+   "roman": "angari",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "corvee, forced labour"
+  },
+  {
+   "text": "erotik",
+   "roman": "erotik",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "erotic"
+  },
+  {
+   "text": "Mentor",
+   "roman": "mentor",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "a male given name from Illyrian"
+  },
+  {
+   "text": "historik",
+   "roman": "historik",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "historical"
+  },
+  {
+   "text": "Valdo",
+   "roman": "valdo",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "a male given name"
+  },
+  {
+   "text": "fugare",
+   "roman": "fugare",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "bonfire"
+  },
+  {
+   "text": "Kristiana",
+   "roman": "kristiana",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "a female given name"
+  },
+  {
+   "text": "Abdi",
+   "roman": "abdi",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "a male given name"
+  },
+  {
+   "text": "Fikret",
+   "roman": "fikret",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "a male given name"
+  },
+  {
+   "text": "Harun",
+   "roman": "harun",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "Aaron"
+  },
+  {
+   "text": "Mahir",
+   "roman": "mahir",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "a male given name from Arabic"
+  },
+  {
+   "text": "Halil",
+   "roman": "halil",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "a male given name from Arabic"
+  },
+  {
+   "text": "Osman",
+   "roman": "osman",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "a male given name from Arabic"
+  },
+  {
+   "text": "Ferit",
+   "roman": "ferit",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "a male given name"
+  },
+  {
+   "text": "cepi",
+   "roman": "cepi",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "inflection of cep:"
+  },
+  {
+   "text": "Sinan",
+   "roman": "sinan",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "a male given name"
+  },
+  {
+   "text": "mili-",
+   "roman": "mili",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "milli-"
+  },
+  {
+   "text": "Samanta",
+   "roman": "samanta",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "a female given name"
+  },
+  {
+   "text": "Ronaldo",
+   "roman": "ronaldo",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "a male given name"
+  },
+  {
+   "text": "deles",
+   "roman": "deles",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "definite dative/ablative singular of dele"
+  },
+  {
+   "text": "apati",
+   "roman": "apati",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "apathy"
+  },
+  {
+   "text": "Fabio",
+   "roman": "fabio",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "a male given name"
+  },
+  {
+   "text": "Pirro",
+   "roman": "pirro",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "a male given name"
+  },
+  {
+   "text": "kinematika",
+   "roman": "kinematika",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "definite nominative singular of kinematikë"
+  },
+  {
+   "text": "piva",
+   "roman": "piva",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "first-person singular aorist indicative of pi"
+  },
+  {
+   "text": "legat",
+   "roman": "legat",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "definite nominative/accusative plural of legë"
+  },
+  {
+   "text": "librat",
+   "roman": "librat",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "definite nominative/accusative plural of libër"
+  },
+  {
+   "text": "Marjan",
+   "roman": "marjan",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "a male given name"
+  },
+  {
+   "text": "aferim",
+   "roman": "aferim",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "bravo!"
+  },
+  {
+   "text": "anashkaloj",
+   "roman": "anashkaloj",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "to bypass"
+  },
+  {
+   "text": "arrestoj",
+   "roman": "arrestoj",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "to arrest"
+  },
+  {
+   "text": "asgjësoj",
+   "roman": "asgjesoj",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "to annihilate"
+  },
+  {
+   "text": "grih",
+   "roman": "grih",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "to sharpen"
+  },
+  {
+   "text": "buja",
+   "roman": "buja",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "definite nominative singular of bujë"
+  },
+  {
+   "text": "dialekt",
+   "roman": "dialekt",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "dialect"
+  },
+  {
+   "text": "vrime",
+   "roman": "vrime",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "indefinite dative/ablative singular of vrimë"
+  },
+  {
+   "text": "tipik",
+   "roman": "tipik",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "typical"
+  },
+  {
+   "text": "folka",
+   "roman": "folka",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "third-person singular present admirative of flas"
+  },
+  {
+   "text": "bica",
+   "roman": "bica",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "indefinite nominative/accusative plural of bic"
+  },
+  {
+   "text": "tret",
+   "roman": "tret",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "to dissolve, digest, melt down, lose weight"
+  },
+  {
+   "text": "hormon",
+   "roman": "hormon",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "hormone"
+  },
+  {
+   "text": "kusur",
+   "roman": "kusur",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "change (money given back when more than the exact price of an item is given)"
+  },
+  {
+   "text": "bunar",
+   "roman": "bunar",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "well"
+  },
+  {
+   "text": "tunda",
+   "roman": "tunda",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "first-person singular aorist indicative of tund"
+  },
+  {
+   "text": "venit",
+   "roman": "venit",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "to wither"
+  },
+  {
+   "text": "abis",
+   "roman": "abis",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "abyss, deep"
+  },
+  {
+   "text": "grek",
+   "roman": "grek",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "Greek; person from Greece"
+  },
+  {
+   "text": "varre",
+   "roman": "varre",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "indefinite dative/ablative singular of varrë"
+  },
+  {
+   "text": "buhi",
+   "roman": "buhi",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "festive meal with all the trimmings; joyful celebration"
+  },
+  {
+   "text": "stola",
+   "roman": "stola",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "indefinite nominative/accusative plural of stol"
+  },
+  {
+   "text": "cace",
+   "roman": "cace",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "second-person singular aorist indicative of cac"
+  },
+  {
+   "text": "finja",
+   "roman": "finja",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "inflection of finjë:"
+  },
+  {
+   "text": "fjalorth",
+   "roman": "fjalorth",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "glossary"
+  },
+  {
+   "text": "libraria",
+   "roman": "libraria",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "definite nominative singular of librari"
+  },
+  {
+   "text": "librari",
+   "roman": "librari",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "library, bookshop, bookstore"
+  },
+  {
+   "text": "kangur",
+   "roman": "kangur",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "kangaroo"
+  },
+  {
+   "text": "buzëqeshje",
+   "roman": "buzeqeshje",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "smile"
+  },
+  {
+   "text": "buzëqesh",
+   "roman": "buzeqesh",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "to smile"
+  },
+  {
+   "text": "njer",
+   "roman": "njer",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "alternative form of njeri"
+  }
+ ]
+}

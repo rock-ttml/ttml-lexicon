@@ -10,31 +10,31 @@
 <!-- lexicon-auto:start -->
 ## 词库一览
 
-**122,900** 条词表（去重） · **59,583** 字单字表（去重） · 覆盖 **46/46** 种语言 · 更新 2026-12-29
+**124,856** 条词表（去重） · **59,869** 字单字表（去重） · 覆盖 **46/46** 种语言 · 更新 2026-12-29
 
 ### 🆕 最近新增
 
-2026-12-29 · 来源 单字转入
+2026-12-29 · 来源 维基词典
 
 | 原文 | 翻译 | 音译 | 语言 |
 | --- | --- | --- | --- |
-| A | — | a | 土库曼语 |
-| B | — | b | 土库曼语 |
-| E | — | e | 土库曼语 |
-| G | — | g | 土库曼语 |
-| H | — | h | 土库曼语 |
-| M | — | m | 土库曼语 |
-| O | — | o | 土库曼语 |
-| R | — | r | 土库曼语 |
-| S | — | s | 土库曼语 |
-| T | — | t | 土库曼语 |
+| üksi | alone | uksi | 爱沙尼亚语 |
+| rahvaarvu | genitive singular of rahvaarv | rahvaarvu | 爱沙尼亚语 |
+| Krõõt | a female given name | kroot | 爱沙尼亚语 |
+| üles | up, upwards, aloft, above | ules | 爱沙尼亚语 |
+| jaatada | Da-infinitive of jaatama. | jaatada | 爱沙尼亚语 |
+| eitada | Da-infinitive of eitama. | eitada | 爱沙尼亚语 |
+| sarjad | nominative plural of sari | sarjad | 爱沙尼亚语 |
+| kududa | Da-infinitive of kuduma. | kududa | 爱沙尼亚语 |
+| püsida | Da-infinitive of püsima. | pusida | 爱沙尼亚语 |
+| kõike | partitive singular of kõik | koike | 爱沙尼亚语 |
 
 ### ✨ 优化变化
 
 均分 55.0 · 淘汰 0 · 择优 0 · 同字异读 829 处（[明细](data/meta/conflicts.json)）
 
 <details>
-<summary><b>🌐 各语言条数（63 种，点开看）</b></summary>
+<summary><b>🌐 各语言条数（73 种，点开看）</b></summary>
 
 | 语言 | 词表（条） | 单字表（字） |
 | --- | ---: | ---: |
@@ -48,16 +48,17 @@
 | [四川话](data/sichuan.json) | 3,000 | 4,151 |
 | [赣语](data/gan.json) | 3,000 | 3,867 |
 | [蛮讲话（温州泰顺）](data/zhuji.json) | 3,000 | 3,565 |
-| [日语](data/ja.json) | 2,581 | 1,861 |
+| [日语](data/ja.json) | 2,599 | 1,861 |
 | [泰语](data/th.json) | 3,085 | 51 |
 | [希腊语](data/el.json) | 3,076 | 41 |
-| [希伯来语](data/he.json) | 3,060 | 27 |
+| [希伯来语](data/he.json) | 3,063 | 27 |
 | [白俄罗斯语](data/be.json) | 2,999 | 32 |
 | [马其顿语](data/mk.json) | 2,999 | 32 |
 | [印地语](data/hi.json) | 2,876 | 45 |
 | [乌克兰语](data/uk.json) | 2,686 | 36 |
 | [印尼语](data/id.json) | 2,469 | 32 |
 | [俄语](data/ru.json) | 2,062 | 51 |
+| [英语](data/en.json) | 1,870 | 28 |
 | [韩语](data/ko.json) | 1,572 | 207 |
 | [闽南语](data/nan.json) | 1,627 | 140 |
 | [切罗基语](data/chr.json) | 1,650 | 85 |
@@ -85,7 +86,6 @@
 | [意大利语](data/it.json) | 1,500 | 30 |
 | [波兰语](data/pl.json) | 1,500 | 30 |
 | [丹麦语](data/da.json) | 1,500 | 29 |
-| [英语](data/en.json) | 1,500 | 27 |
 | [罗马尼亚语](data/ro.json) | 1,500 | 27 |
 | [马来语](data/ms.json) | 1,500 | 26 |
 | [他加禄语](data/tl.json) | 1,500 | 26 |
@@ -96,11 +96,21 @@
 | [帕皮阿门托语](data/pap.json) | 980 | 36 |
 | [苗语](data/hmn.json) | 631 | 129 |
 | [俾路支语](data/bal.json) | 424 | 37 |
-| [斐济语](data/fj.json) | 412 | 24 |
-| [萨摩亚语](data/sm.json) | 410 | 17 |
-| [因纽特语](data/iu.json) | 364 | 19 |
+| [斐济语](data/fj.json) | 433 | 24 |
+| [萨摩亚语](data/sm.json) | 425 | 17 |
+| [因纽特语](data/iu.json) | 381 | 19 |
 | [古苗语](data/gumiao.json) | 174 | 118 |
-| [汤加语](data/to.json) | 251 | 18 |
+| [汤加语](data/to.json) | 268 | 18 |
+| [吉尔吉斯语](data/ky.json) | 149 | 36 |
+| [普什图语](data/ps.json) | 150 | 34 |
+| [塔吉克语](data/tg.json) | 149 | 33 |
+| [斯洛伐克语](data/sk.json) | 149 | 32 |
+| [冰岛语](data/is.json) | 150 | 29 |
+| [阿尔巴尼亚语](data/sq.json) | 150 | 26 |
+| [马耳他语](data/mt.json) | 150 | 25 |
+| [爱沙尼亚语](data/et.json) | 150 | 23 |
+| [挪威语](data/no.json) | 148 | 25 |
+| [斯洛文尼亚语](data/sl.json) | 150 | 22 |
 
 吴语：词表与单字表分开计，均为吴语/苏州/上海/绍兴/越白五张分表合并后按词形/字形去重，不再五表相加；同一字在各分表的不同读音保留在后台数据。
 
