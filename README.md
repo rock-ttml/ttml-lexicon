@@ -17,7 +17,8 @@ data/
   <lang>.json       词表：{lang, name, count, entries:[{text, roman, source}]}
   char/<lang>.json  单字读音表：{lang, name, count, source, entries:[{text, roman:[...]}]}
 contrib/            用户导出的学习词库放这里提 PR（文件名 <lang>-<用户名>.json）
-scripts/            validate.py 结构校验、build_index.py 统计索引
+scripts/            validate.py 结构校验、build_index.py 统计索引、sync_from_tool.mjs 从工具仓同步种子
+工作流：push 校验+索引统计自动更新；每天 08:30（北京时间）从工具仓同步内置词库种子（只增不删）
 .github/            校验工作流、PR 模板、词条纠错 Issue 模板
 ```
 
