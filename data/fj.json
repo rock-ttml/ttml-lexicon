@@ -1,7 +1,7 @@
 {
  "lang": "fj",
  "name": "斐济语",
- "count": 150,
+ "count": 412,
  "entries": [
   {
    "text": "June",
@@ -751,6 +751,1316 @@
   {
    "text": "lewe",
    "roman": "lewe",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "cava",
+   "roman": "cava",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "uvi",
+   "roman": "uvi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "dogo",
+   "roman": "dogo",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "namu",
+   "roman": "namu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "wasa",
+   "roman": "wasa",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ceva",
+   "roman": "ceva",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "kutu",
+   "roman": "kutu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "kuro",
+   "roman": "kuro",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ulo",
+   "roman": "ulo",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "cala",
+   "roman": "cala",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "moce",
+   "roman": "moce",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "vitu",
+   "roman": "vitu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "tolu",
+   "roman": "tolu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "walu",
+   "roman": "walu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "oti",
+   "roman": "oti",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ratu",
+   "roman": "ratu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "kuku",
+   "roman": "kuku",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "keli",
+   "roman": "keli",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "vou",
+   "roman": "vou",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "vonu",
+   "roman": "vonu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "mudu",
+   "roman": "mudu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "uca",
+   "roman": "uca",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ucu",
+   "roman": "ucu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "vanua",
+   "roman": "vanua",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "duva",
+   "roman": "duva",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ruve",
+   "roman": "ruve",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "vutu",
+   "roman": "vutu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "buli",
+   "roman": "buli",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "taci",
+   "roman": "taci",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "dovu",
+   "roman": "dovu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "dali",
+   "roman": "dali",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "tubu",
+   "roman": "tubu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "tagi",
+   "roman": "tagi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "vua",
+   "roman": "vua",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "vula",
+   "roman": "vula",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "damu",
+   "roman": "damu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "kaivalagi",
+   "roman": "kaivalagi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "caga",
+   "roman": "caga",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "yadre",
+   "roman": "yadre",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "drau",
+   "roman": "drau",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "rau",
+   "roman": "rau",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "buke",
+   "roman": "buke",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "vosa",
+   "roman": "vosa",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "kabu",
+   "roman": "kabu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "lise",
+   "roman": "lise",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "vico",
+   "roman": "vico",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "lasa",
+   "roman": "lasa",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "vuso",
+   "roman": "vuso",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "koda",
+   "roman": "koda",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "wati",
+   "roman": "wati",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "savu",
+   "roman": "savu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "wawa",
+   "roman": "wawa",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "vili",
+   "roman": "vili",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "timo",
+   "roman": "timo",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "lau",
+   "roman": "lau",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "lolo",
+   "roman": "lolo",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "tui",
+   "roman": "tui",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "bola",
+   "roman": "bola",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "kameli",
+   "roman": "kameli",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "dina",
+   "roman": "dina",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "calata",
+   "roman": "calata",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "mua",
+   "roman": "mua",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "colata",
+   "roman": "colata",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "duna",
+   "roman": "duna",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "bebe",
+   "roman": "bebe",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "bata",
+   "roman": "bata",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "bese",
+   "roman": "bese",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "cata",
+   "roman": "cata",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "dra",
+   "roman": "dra",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "sali",
+   "roman": "sali",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "vola",
+   "roman": "vola",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "cibi",
+   "roman": "cibi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "tavola",
+   "roman": "tavola",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "tavuto",
+   "roman": "tavuto",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "mou",
+   "roman": "mou",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "milioni",
+   "roman": "milioni",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "siti",
+   "roman": "siti",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "basi",
+   "roman": "basi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "moli",
+   "roman": "moli",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "cula",
+   "roman": "cula",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "rara",
+   "roman": "rara",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "taika",
+   "roman": "taika",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "bune",
+   "roman": "bune",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "fika",
+   "roman": "fika",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "aua",
+   "roman": "aua",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "nuku",
+   "roman": "nuku",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "kuita",
+   "roman": "kuita",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "pusi",
+   "roman": "pusi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "baravi",
+   "roman": "baravi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "tini",
+   "roman": "tini",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "valu",
+   "roman": "valu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "doa",
+   "roman": "doa",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "sipi",
+   "roman": "sipi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "lotu",
+   "roman": "lotu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "soko",
+   "roman": "soko",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "sara",
+   "roman": "sara",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "lawa",
+   "roman": "lawa",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "saqamoli",
+   "roman": "saqamoli",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "sese",
+   "roman": "sese",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "dolo",
+   "roman": "dolo",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "kira",
+   "roman": "kira",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "yaqona",
+   "roman": "yaqona",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "bukana",
+   "roman": "bukana",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "dalo",
+   "roman": "dalo",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "kaiViti",
+   "roman": "kaiviti",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "qara",
+   "roman": "qara",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "yaca",
+   "roman": "yaca",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "maiu",
+   "roman": "maiu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "koli",
+   "roman": "koli",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "nawa",
+   "roman": "nawa",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "beka",
+   "roman": "beka",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "iko",
+   "roman": "iko",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "draki",
+   "roman": "draki",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "keke",
+   "roman": "keke",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "bose",
+   "roman": "bose",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "volia",
+   "roman": "volia",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "sinu",
+   "roman": "sinu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "kibo",
+   "roman": "kibo",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "cei",
+   "roman": "cei",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "vava",
+   "roman": "vava",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "tivi",
+   "roman": "tivi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "alewa",
+   "roman": "alewa",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "wele",
+   "roman": "wele",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "soro",
+   "roman": "soro",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "koya",
+   "roman": "koya",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "tagica",
+   "roman": "tagica",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "tanoa",
+   "roman": "tanoa",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "tuitui",
+   "roman": "tuitui",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "bitu",
+   "roman": "bitu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "malolo",
+   "roman": "malolo",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ciwa",
+   "roman": "ciwa",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "loloa",
+   "roman": "loloa",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "caka",
+   "roman": "caka",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "maoli",
+   "roman": "maoli",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "varada",
+   "roman": "varada",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "kokoda",
+   "roman": "kokoda",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "keda",
+   "roman": "keda",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "wasoma",
+   "roman": "wasoma",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "yadi",
+   "roman": "yadi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "soki",
+   "roman": "soki",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "miniti",
+   "roman": "miniti",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ruasagavulu",
+   "roman": "ruasagavulu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "yaqa",
+   "roman": "yaqa",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "uto",
+   "roman": "uto",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "vudi",
+   "roman": "vudi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "qasi",
+   "roman": "qasi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "cagi",
+   "roman": "cagi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "qio",
+   "roman": "qio",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "tolusagavulu",
+   "roman": "tolusagavulu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "vasagavulu",
+   "roman": "vasagavulu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "limasagavulu",
+   "roman": "limasagavulu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "onosagavulu",
+   "roman": "onosagavulu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "vitusagavulu",
+   "roman": "vitusagavulu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "walusagavulu",
+   "roman": "walusagavulu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ciwasagavulu",
+   "roman": "ciwasagavulu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ramarama",
+   "roman": "ramarama",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "taratara",
+   "roman": "taratara",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "vuaka",
+   "roman": "vuaka",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "cila",
+   "roman": "cila",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "tataka",
+   "roman": "tataka",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "weleti",
+   "roman": "weleti",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "vacu",
+   "roman": "vacu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "sovu",
+   "roman": "sovu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "gusu",
+   "roman": "gusu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "otela",
+   "roman": "otela",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "yava",
+   "roman": "yava",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "mausi",
+   "roman": "mausi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "vuni",
+   "roman": "vuni",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "drodrolagi",
+   "roman": "drodrolagi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "vadra",
+   "roman": "vadra",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "vulavula",
+   "roman": "vulavula",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "sucu",
+   "roman": "sucu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "rarawa",
+   "roman": "rarawa",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "qasikalolo",
+   "roman": "qasikalolo",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "imocemoce",
+   "roman": "imocemoce",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "idavodavo",
+   "roman": "idavodavo",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "vavalagi",
+   "roman": "vavalagi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "vinivo",
+   "roman": "vinivo",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "idrekedreke",
+   "roman": "idrekedreke",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "idabedabe",
+   "roman": "idabedabe",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ibulubulu",
+   "roman": "ibulubulu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "qaravatu",
+   "roman": "qaravatu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "tavaya",
+   "roman": "tavaya",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "kaveti",
+   "roman": "kaveti",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "kadrala",
+   "roman": "kadrala",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "kareti",
+   "roman": "kareti",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "motoka",
+   "roman": "motoka",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "qele",
+   "roman": "qele",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "rogoca",
+   "roman": "rogoca",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "senikau",
+   "roman": "senikau",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "kalavo",
+   "roman": "kalavo",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "rarama",
+   "roman": "rarama",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "keitou",
+   "roman": "keitou",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "kedatou",
+   "roman": "kedatou",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "kemudou",
+   "roman": "kemudou",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "iratou",
+   "roman": "iratou",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "kemuni",
+   "roman": "kemuni",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "keimami",
+   "roman": "keimami",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "kemudrau",
+   "roman": "kemudrau",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "kedaru",
+   "roman": "kedaru",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "keirau",
+   "roman": "keirau",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "kaqaru",
+   "roman": "kaqaru",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "laione",
+   "roman": "laione",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "elevaniti",
+   "roman": "elevaniti",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "maqe",
+   "roman": "maqe",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "leopate",
+   "roman": "leopate",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "bulumakau",
+   "roman": "bulumakau",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "bafalo",
+   "roman": "bafalo",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "fokisi",
+   "roman": "fokisi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "vinaka",
+   "roman": "vinaka",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "layalaya",
+   "roman": "layalaya",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "parataisi",
+   "roman": "parataisi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "kavika",
+   "roman": "kavika",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "drekoni",
+   "roman": "drekoni",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "macou",
+   "roman": "macou",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "viritalawalawa",
+   "roman": "viritalawalawa",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "lawalawa",
+   "roman": "lawalawa",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "matanitu",
+   "roman": "matanitu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "turaga",
+   "roman": "turaga",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "qauri",
+   "roman": "qauri",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "vakasalewalewa",
+   "roman": "vakasalewalewa",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "daliga",
+   "roman": "daliga",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "madrai",
+   "roman": "madrai",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "vokai",
+   "roman": "vokai",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ilakolako",
+   "roman": "ilakolako",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ilesulesu",
+   "roman": "ilesulesu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "elefadi",
+   "roman": "elefadi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "sagavulu",
+   "roman": "sagavulu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "yalewa",
+   "roman": "yalewa",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "qasivi",
+   "roman": "qasivi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "borete",
+   "roman": "borete",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "cakacaka",
+   "roman": "cakacaka",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "vakacaca",
+   "roman": "vakacaca",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "cakava",
+   "roman": "cakava",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "cakacakataka",
+   "roman": "cakacakataka",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "cilava",
+   "roman": "cilava",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "cinava",
+   "roman": "cinava",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "bosea",
+   "roman": "bosea",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "damudamu",
+   "roman": "damudamu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "lomalagi",
+   "roman": "lomalagi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "tokalau",
+   "roman": "tokalau",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "manumanu",
+   "roman": "manumanu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "salisali",
+   "roman": "salisali",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "isoro",
+   "roman": "isoro",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "iviu",
+   "roman": "iviu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "vicovico",
+   "roman": "vicovico",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "yabia",
+   "roman": "yabia",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "ilavo",
+   "roman": "ilavo",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "balekana",
+   "roman": "balekana",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "benisini",
+   "roman": "benisini",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "berata",
+   "roman": "berata",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "vakabira",
+   "roman": "vakabira",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "vakabogibogi",
+   "roman": "vakabogibogi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "buliloa",
+   "roman": "buliloa",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "bulukau",
+   "roman": "bulukau",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "tarakari",
+   "roman": "tarakari",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "tavidi",
+   "roman": "tavidi",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "niumonia",
+   "roman": "niumonia",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "niusiveva",
+   "roman": "niusiveva",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "kasalu",
+   "roman": "kasalu",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "kokoroti",
+   "roman": "kokoroti",
+   "source": "wiktionary-kaikki-cc-by-sa"
+  },
+  {
+   "text": "koroturaga",
+   "roman": "koroturaga",
    "source": "wiktionary-kaikki-cc-by-sa"
   }
  ]
