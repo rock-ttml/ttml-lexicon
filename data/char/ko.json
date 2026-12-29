@@ -1,7 +1,7 @@
 {
  "lang": "ko",
  "name": "韩语",
- "count": 210,
+ "count": 230,
  "source": "词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）",
  "entries": [
   {
@@ -1262,6 +1262,126 @@
    "text": "r",
    "roman": [
     "r"
+   ]
+  },
+  {
+   "text": "고",
+   "roman": [
+    "go"
+   ]
+  },
+  {
+   "text": "단",
+   "roman": [
+    "dan"
+   ]
+  },
+  {
+   "text": "던",
+   "roman": [
+    "deon"
+   ]
+  },
+  {
+   "text": "들",
+   "roman": [
+    "deul"
+   ]
+  },
+  {
+   "text": "랑",
+   "roman": [
+    "rang"
+   ]
+  },
+  {
+   "text": "로",
+   "roman": [
+    "ro"
+   ]
+  },
+  {
+   "text": "리",
+   "roman": [
+    "ri"
+   ]
+  },
+  {
+   "text": "못",
+   "roman": [
+    "mot"
+   ]
+  },
+  {
+   "text": "봐",
+   "roman": [
+    "bwa"
+   ]
+  },
+  {
+   "text": "속",
+   "roman": [
+    "sok"
+   ]
+  },
+  {
+   "text": "아",
+   "roman": [
+    "a"
+   ]
+  },
+  {
+   "text": "약",
+   "roman": [
+    "yak"
+   ]
+  },
+  {
+   "text": "었",
+   "roman": [
+    "seon"
+   ]
+  },
+  {
+   "text": "우",
+   "roman": [
+    "u"
+   ]
+  },
+  {
+   "text": "잊",
+   "roman": [
+    "it"
+   ]
+  },
+  {
+   "text": "잡",
+   "roman": [
+    "jap"
+   ]
+  },
+  {
+   "text": "중",
+   "roman": [
+    "jung"
+   ]
+  },
+  {
+   "text": "지",
+   "roman": [
+    "ji"
+   ]
+  },
+  {
+   "text": "팠",
+   "roman": [
+    "pas"
+   ]
+  },
+  {
+   "text": "했",
+   "roman": [
+    "haet"
    ]
   }
  ]

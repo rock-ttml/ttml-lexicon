@@ -1,6 +1,13 @@
 {
  "conflicts": [
   {
+   "lang": "ko",
+   "text": "해",
+   "keep": "hae",
+   "contrib": "ae",
+   "from": "zjbenjamin.json"
+  },
+  {
    "lang": "yue",
    "text": "万",
    "keep": "maan6",

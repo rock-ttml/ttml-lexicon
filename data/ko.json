@@ -1,7 +1,7 @@
 {
  "lang": "ko",
  "name": "韩语",
- "count": 1618,
+ "count": 1643,
  "entries": [
   {
    "text": "감사합니다",
@@ -11158,6 +11158,131 @@
   {
    "text": "후회만가득가득했던",
    "roman": "hu hoe man gadeuk gadeuk haetdeon",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "고",
+   "roman": "go",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "단",
+   "roman": "dan",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "던",
+   "roman": "deon",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "들",
+   "roman": "deul",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "랑",
+   "roman": "rang",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "로",
+   "roman": "ro",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "리",
+   "roman": "ri",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "못",
+   "roman": "mot",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "봐",
+   "roman": "bwa",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "서로사랑한단말도못했었네요",
+   "roman": "seo ro sa rang han dan mal do mot aess eon ne yo",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "속",
+   "roman": "sok",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "아",
+   "roman": "a",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "약",
+   "roman": "yak",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "었",
+   "roman": "seon",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "우",
+   "roman": "u",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "우리너무사랑해서아팠었네요",
+   "roman": "u ri neo mu sa rang hae seo a pas seon ne yo",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "우리사랑했던날들생각해봐요",
+   "roman": "u ri sa rang haet deon nal deul saeng gak ae bwa yo",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "우리소중했던약속잊지는말아요",
+   "roman": "u ri so jung haet deon yak sok it ji neun mar a yo",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "이제나의손을잡고눈을감아요",
+   "roman": "i je na ui son eul jap go nun eul gam a yo",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "잊",
+   "roman": "it",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "잡",
+   "roman": "jap",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "중",
+   "roman": "jung",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "지",
+   "roman": "ji",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "팠",
+   "roman": "pas",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "했",
+   "roman": "haet",
    "source": "contrib:zjbenjamin"
   }
  ]

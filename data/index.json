@@ -3,11 +3,11 @@
  "tool": "https://rock-ttml.github.io/ttml-editor/",
  "stats": {
   "word_langs": 86,
-  "word_entries": 127018,
-  "word_entries_dedup": 126486,
+  "word_entries": 127043,
+  "word_entries_dedup": 126511,
   "char_langs": 86,
-  "char_entries": 80030,
-  "char_entries_dedup": 60150,
+  "char_entries": 80050,
+  "char_entries_dedup": 60170,
   "wuu_display": {
    "word": 3077,
    "word_multi": 87,
@@ -332,10 +332,10 @@
   {
    "lang": "ko",
    "name": "韩语",
-   "count": 1618,
+   "count": 1643,
    "file": "data/ko.json",
-   "sha256": "5fefefcbb387bc30",
-   "bytes": 292097
+   "sha256": "d6f3da7ab46fd6a1",
+   "bytes": 294497
   },
   {
    "lang": "ky",
@@ -702,8 +702,8 @@
    "name": "普通话",
    "count": 3000,
    "file": "data/zh.json",
-   "sha256": "6c5893309c291a54",
-   "bytes": 495221
+   "sha256": "39d314347c131e0f",
+   "bytes": 495302
   },
   {
    "lang": "zu",
@@ -1022,10 +1022,10 @@
   {
    "lang": "ko",
    "name": "韩语",
-   "count": 210,
+   "count": 230,
    "file": "data/char/ko.json",
-   "sha256": "6337f03caa2d1155",
-   "bytes": 11905
+   "sha256": "a881837e1035acc6",
+   "bytes": 13022
   },
   {
    "lang": "ky",

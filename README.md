@@ -10,7 +10,7 @@
 <!-- lexicon-auto:start -->
 ## 词库一览
 
-**126,486** 条词表（去重） · **60,150** 字单字表（去重） · 覆盖 **46/46** 种语言 · 更新 2026-12-29
+**126,511** 条词表（去重） · **60,170** 字单字表（去重） · 覆盖 **46/46** 种语言 · 更新 2026-12-29
 
 ### 🆕 最近新增
 
@@ -18,16 +18,16 @@
 
 | 原文 | 翻译 | 音译 | 语言 |
 | --- | --- | --- | --- |
-| O | — | o | 瑞⁠典⁠语 |
-| 一 | 一个 | ya | 粤⁠语 |
-| 一世不变 | — | ya sai ba bin | 粤⁠语 |
-| 一息间跟你偶遇彼此有种吸引 | — | ya si gan gan nei ou yu bei ci yau zung ka yan | 粤⁠语 |
-| 一生不管疾病贫苦帮你挡风雨 | — | ya sang ba gun za bing pan fu bong nei dong fong yu | 粤⁠语 |
-| 上课却昐望落堂已是何日 | — | soeng fo koe fan mong lo tong yi si ho ya | 粤⁠语 |
-| 与你四散陌路仍再度重遇 | — | yu nei sei san ma lou ying zoi dou cung yu | 粤⁠语 |
-| 两 | 两人 | loeng | 粤⁠语 |
-| 之 | (possessive particle, literary equivalent of 的) | zi | 粤⁠语 |
-| 人 | — | yan | 粤⁠语 |
+| 고 | — | go | 韩⁠语 |
+| 단 | — | dan | 韩⁠语 |
+| 던 | — | deon | 韩⁠语 |
+| 들 | — | deul | 韩⁠语 |
+| 랑 | — | rang | 韩⁠语 |
+| 로 | — | ro | 韩⁠语 |
+| 리 | — | ri | 韩⁠语 |
+| 못 | — | mot | 韩⁠语 |
+| 봐 | — | bwa | 韩⁠语 |
+| 서로사랑한단말도못했었네요 | — | seo ro sa rang han dan mal do mot aess eon ne yo | 韩⁠语 |
 
 ### ✨ 优化变化
 
@@ -60,7 +60,7 @@
 | [俄语](data/ru.json) | 2,064 | 51 |
 | [闽南语](data/nan.json) | 1,707 | 208 |
 | [英语](data/en.json) | 1,870 | 28 |
-| [韩语](data/ko.json) | 1,618 | 210 |
+| [韩语](data/ko.json) | 1,643 | 230 |
 | [切罗基语](data/chr.json) | 1,650 | 85 |
 | [越南语](data/vi.json) | 1,534 | 160 |
 | [格陵兰语](data/kl.json) | 1,643 | 29 |
