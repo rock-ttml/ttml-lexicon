@@ -163,7 +163,7 @@ def low_quality(zh, en=""):
     latin = len(re.findall(r"[A-Za-z]", zh))
     if latin > 12 and latin > len(zh) * 0.5:
         return True
-    if re.search(r"([\u4e00-\u9fff]{2,})\1\1", zh):
+    if re.search(r"([\u4e00-\u9fff]{1,3})\1\1\1", zh):
         return True
     if t2s(zh) != zh:
         return True
@@ -210,6 +210,8 @@ def collect():
         files.append((p, d))
         for e in d.get("entries", []):
             g = str(e.get("gloss") or "").strip()
+            if not g:
+                g = str(e.get("gloss_en") or "").strip()
             if g and not is_zh(g) and g not in seen:
                 seen.add(g)
                 todo.append(g)
@@ -222,7 +224,7 @@ def apply(files, cache):
     for p, d in files:
         n = 0
         for e in d.get("entries", []):
-            g = str(e.get("gloss") or "").strip()
+            g = str(e.get("gloss") or "").strip() or str(e.get("gloss_en") or "").strip()
             if not g or is_zh(g):
                 continue
             zh = cache.get(g)
@@ -233,7 +235,7 @@ def apply(files, cache):
             elif zh == "":
                 # 已确认翻不出：清空 gloss 展示「—」，英文留 gloss_en 待重试
                 e["gloss_en"] = g
-                e["gloss"] = ""
+                e.pop("gloss", None)  # 空 gloss 删字段，validate 不收空字符串
                 n += 1
         if n:
             d["count"] = len(d.get("entries", []))

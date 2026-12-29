@@ -7,31 +7,36 @@
    "text": "一",
    "roman": "iq",
    "source": "dialect-words",
-   "gloss": "one"
+   "gloss": "一个",
+   "gloss_en": "one"
   },
   {
    "text": "一生",
    "roman": "iq san",
    "source": "seed",
-   "gloss": "all one's life; throughout one's life"
+   "gloss": "一个人一生",
+   "gloss_en": "all one's life; throughout one's life"
   },
   {
    "text": "一道",
    "roman": "iq dau",
    "source": "dialect-words",
-   "gloss": "together"
+   "gloss": "共同",
+   "gloss_en": "together"
   },
   {
    "text": "世界",
    "roman": "sy ka",
    "source": "seed",
-   "gloss": "world"
+   "gloss": "世界",
+   "gloss_en": "world"
   },
   {
    "text": "买",
    "roman": "ma",
    "source": "dialect-words",
-   "gloss": "to buy"
+   "gloss": "购买",
+   "gloss_en": "to buy"
   },
   {
    "text": "事体",
@@ -43,7 +48,7 @@
    "text": "人",
    "roman": "nin",
    "source": "dialect-words",
-   "gloss": "person; people (CL:個|个,位,名)"
+   "gloss": "person; people (CL:个|个,位,名)"
   },
   {
    "text": "今朝",
@@ -55,7 +60,8 @@
    "text": "介",
    "roman": "ka",
    "source": "dialect-words",
-   "gloss": "to introduce"
+   "gloss": "引入",
+   "gloss_en": "to introduce"
   },
   {
    "text": "伊",
@@ -79,13 +85,15 @@
    "text": "你们",
    "roman": "na",
    "source": "dialect-words",
-   "gloss": "you (plural)"
+   "gloss": "你 (多元)",
+   "gloss_en": "you (plural)"
   },
   {
    "text": "來",
    "roman": "le",
    "source": "dialect-words",
-   "gloss": "to come"
+   "gloss": "为了来",
+   "gloss_en": "to come"
   },
   {
    "text": "侬",
@@ -97,49 +105,57 @@
    "text": "倷",
    "roman": "na",
    "source": "dialect-words",
-   "gloss": "you (dialect)"
+   "gloss": "你 (辩证)",
+   "gloss_en": "you (dialect)"
   },
   {
    "text": "傷心",
    "roman": "san shin",
    "source": "seed",
-   "gloss": "sorrow; sadness"
+   "gloss": "悲伤",
+   "gloss_en": "sorrow; sadness"
   },
   {
    "text": "光明",
    "roman": "kuaon min",
    "source": "seed",
-   "gloss": "guileless"
+   "gloss": "无",
+   "gloss_en": "guileless"
   },
   {
    "text": "入",
    "roman": "zeq",
    "source": "dialect-words",
-   "gloss": "to enter; to go into"
+   "gloss": "进入",
+   "gloss_en": "to enter; to go into"
   },
   {
    "text": "关",
    "roman": "kue",
    "source": "dialect-words",
-   "gloss": "(noun) 1. gateway; 2. Chinese surname; 3. customs; 4. (adjective) 1. relate to; (adverb) regarding"
+   "gloss": "(名词) 1.门口；2.中文姓氏；3.海关；4. (形容词) 1.与；(动词) 相关",
+   "gloss_en": "(noun) 1. gateway; 2. Chinese surname; 3. customs; 4. (adjective) 1. relate to; (adverb) regarding"
   },
   {
    "text": "出",
    "roman": "tseq",
    "source": "dialect-words",
-   "gloss": "(adjective) outside; (verb) to pay (salary)"
+   "gloss": "(形容词) 外面；(动词) 付出 (工资)",
+   "gloss_en": "(adjective) outside; (verb) to pay (salary)"
   },
   {
    "text": "分手",
    "roman": "fen seu",
    "source": "seed",
-   "gloss": "to part company"
+   "gloss": "公司分公司",
+   "gloss_en": "to part company"
   },
   {
    "text": "勇氣",
    "roman": "yon qi",
    "source": "seed",
-   "gloss": "courage"
+   "gloss": "勇气",
+   "gloss_en": "courage"
   },
   {
    "text": "勿",
@@ -151,55 +167,63 @@
    "text": "去",
    "roman": "qi",
    "source": "dialect-words",
-   "gloss": "to go"
+   "gloss": "走了",
+   "gloss_en": "to go"
   },
   {
    "text": "吃",
    "roman": "qieq",
    "source": "dialect-words",
-   "gloss": "to eat; to consume"
+   "gloss": "吃，消费",
+   "gloss_en": "to eat; to consume"
   },
   {
    "text": "听",
    "roman": "thin",
    "source": "dialect-words",
-   "gloss": "smile (archaic)"
+   "gloss": "微笑 (古老)",
+   "gloss_en": "smile (archaic)"
   },
   {
    "text": "吴语",
    "roman": "yueq bah",
    "source": "seed",
-   "gloss": "Wu dialects (spoken primarily in Shanghai and surrounding areas)"
+   "gloss": "武方言 (主要在上海和周边地区使用)",
+   "gloss_en": "Wu dialects (spoken primarily in Shanghai and surrounding areas)"
   },
   {
    "text": "命",
    "roman": "min",
    "source": "dialect-words",
-   "gloss": "life"
+   "gloss": "生命",
+   "gloss_en": "life"
   },
   {
    "text": "命運",
    "roman": "min yuin",
    "source": "seed",
-   "gloss": "fate; destiny"
+   "gloss": "命运",
+   "gloss_en": "fate; destiny"
   },
   {
    "text": "咯",
    "roman": "loq",
    "source": "dialect-words",
-   "gloss": "(idiophones) 1. Sound of knocking, clucking, chuckling, etc.; (final particle) Similar as \"囉\""
+   "gloss": "(idiophones) 1. Sound of knocking, clucking, chuckling, etc.; (final particle) Similar as \"啰\""
   },
   {
    "text": "哉",
    "roman": "tse",
    "source": "dialect-words",
-   "gloss": "(exclamatory or interrogative particle)"
+   "gloss": "(除或审问的粒子)",
+   "gloss_en": "(exclamatory or interrogative particle)"
   },
   {
    "text": "哭",
    "roman": "khoq",
    "source": "dialect-words",
-   "gloss": "to cry; to weep"
+   "gloss": "哭泣",
+   "gloss_en": "to cry; to weep"
   },
   {
    "text": "啥体",
@@ -215,31 +239,36 @@
    "text": "嗟",
    "roman": "tsia",
    "source": "dialect-words",
-   "gloss": "sigh"
+   "gloss": "叹息",
+   "gloss_en": "sigh"
   },
   {
    "text": "回憶",
    "roman": "we yi",
    "source": "seed",
-   "gloss": "to recall"
+   "gloss": "提醒",
+   "gloss_en": "to recall"
   },
   {
    "text": "坐",
    "roman": "zu",
    "source": "dialect-words",
-   "gloss": "surname Zuo"
+   "gloss": "姓氏: 苏",
+   "gloss_en": "surname Zuo"
   },
   {
    "text": "声",
    "roman": "san",
    "source": "dialect-words",
-   "gloss": "(noun) 1. reputation; (verb)"
+   "gloss": "声誉 (名词)",
+   "gloss_en": "(noun) 1. reputation; (verb)"
   },
   {
    "text": "夜",
    "roman": "ya",
    "source": "dialect-words",
-   "gloss": "(slang) 1. late; 2. night shift"
+   "gloss": "晚上",
+   "gloss_en": "(slang) 1. late; 2. night shift"
   },
   {
    "text": "夜到",
@@ -250,445 +279,513 @@
    "text": "夢",
    "roman": "mon",
    "source": "dialect-words",
-   "gloss": "dream (CL:場|场)"
+   "gloss": "dream (CL:场|场)"
   },
   {
    "text": "夢想",
    "roman": "mon shian",
    "source": "seed",
-   "gloss": "(fig.) to dream of"
+   "gloss": "梦想中的",
+   "gloss_en": "(fig.) to dream of"
   },
   {
    "text": "大",
    "roman": "du",
    "source": "dialect-words",
-   "gloss": "big; large; great"
+   "gloss": "大，伟大",
+   "gloss_en": "big; large; great"
   },
   {
    "text": "天",
    "roman": "ti",
    "source": "dialect-words",
-   "gloss": "(noun) my God!"
+   "gloss": "我的上帝!",
+   "gloss_en": "(noun) my God!"
   },
   {
    "text": "天空",
    "roman": "ti khon",
    "source": "seed",
-   "gloss": "sky"
+   "gloss": "天空",
+   "gloss_en": "sky"
   },
   {
    "text": "太陽",
    "roman": "ta yan",
    "source": "seed",
-   "gloss": "sun"
+   "gloss": "太阳",
+   "gloss_en": "sun"
   },
   {
    "text": "头",
    "roman": "deu",
    "source": "dialect-words",
-   "gloss": "head"
+   "gloss": "头",
+   "gloss_en": "head"
   },
   {
    "text": "好",
    "roman": "hau",
    "source": "dialect-words",
-   "gloss": "good"
+   "gloss": "很好",
+   "gloss_en": "good"
   },
   {
    "text": "孤單",
    "roman": "ku te",
    "source": "seed",
-   "gloss": "lone"
+   "gloss": "孤独",
+   "gloss_en": "lone"
   },
   {
    "text": "守候",
    "roman": "seu heu",
    "source": "seed",
-   "gloss": "to wait for"
+   "gloss": "待待",
+   "gloss_en": "to wait for"
   },
   {
    "text": "家",
    "roman": "ka",
    "source": "dialect-words",
-   "gloss": "used in 傢伙|家伙 and 傢俱|家俱"
+   "gloss": "used in 家伙|家伙 and 家俱|家俱"
   },
   {
    "text": "寂寞",
    "roman": "zi moq",
    "source": "seed",
-   "gloss": "lonely"
+   "gloss": "孤独",
+   "gloss_en": "lonely"
   },
   {
    "text": "小",
    "roman": "shiau",
    "source": "dialect-words",
-   "gloss": "(slang) (curse language) fuck"
+   "gloss": "(shlan) (诅咒语言)操",
+   "gloss_en": "(slang) (curse language) fuck"
   },
   {
    "text": "山",
    "roman": "se",
    "source": "dialect-words",
-   "gloss": "surname Shan"
+   "gloss": "姓名 珊",
+   "gloss_en": "surname Shan"
   },
   {
    "text": "希望",
    "roman": "shi mon",
    "source": "seed",
-   "gloss": "to hope"
+   "gloss": "为了希望",
+   "gloss_en": "to hope"
   },
   {
    "text": "年",
    "roman": "ni",
    "source": "dialect-words",
-   "gloss": "surname Nian"
+   "gloss": "姓名 尼安",
+   "gloss_en": "surname Nian"
   },
   {
    "text": "幸福",
    "roman": "hin foq",
    "source": "seed",
-   "gloss": "(noun) well-being"
+   "gloss": "幸福感",
+   "gloss_en": "(noun) well-being"
   },
   {
    "text": "开",
    "roman": "khe",
    "source": "dialect-words",
-   "gloss": "(verb) (of meeting, exhibition or events) to hold"
+   "gloss": "(动词) (会议，展览或活动)",
+   "gloss_en": "(verb) (of meeting, exhibition or events) to hold"
   },
   {
    "text": "弗",
    "roman": "feh",
    "source": "dialect-words",
-   "gloss": "(literary) not"
+   "gloss": "没有",
+   "gloss_en": "(literary) not"
   },
   {
    "text": "微笑",
    "roman": "vi shiau",
    "source": "seed",
-   "gloss": "smile"
+   "gloss": "微笑",
+   "gloss_en": "smile"
   },
   {
    "text": "心",
    "roman": "shin",
    "source": "dialect-words",
-   "gloss": "heart"
+   "gloss": "灵魂",
+   "gloss_en": "heart"
   },
   {
    "text": "心裡",
    "roman": "shin li",
    "source": "seed",
-   "gloss": "(noun) In mind"
+   "gloss": "想到一个",
+   "gloss_en": "(noun) In mind"
   },
   {
    "text": "忘記",
    "roman": "mon ji",
    "source": "seed",
-   "gloss": "to forget"
+   "gloss": "忘记",
+   "gloss_en": "to forget"
   },
   {
    "text": "快樂",
    "roman": "kua loq",
    "source": "seed",
-   "gloss": "happy; joyful"
+   "gloss": "快乐；欢乐",
+   "gloss_en": "happy; joyful"
   },
   {
    "text": "思念",
    "roman": "sy ni",
    "source": "seed",
-   "gloss": "to think of"
+   "gloss": "想想",
+   "gloss_en": "to think of"
   },
   {
    "text": "悲傷",
    "roman": "be san",
    "source": "seed",
-   "gloss": "sad; sorrowful"
+   "gloss": "悲伤",
+   "gloss_en": "sad; sorrowful"
   },
   {
    "text": "情",
    "roman": "zin",
    "source": "dialect-words",
-   "gloss": "affection"
+   "gloss": "亲切",
+   "gloss_en": "affection"
   },
   {
    "text": "想",
    "roman": "shian",
    "source": "dialect-words",
-   "gloss": "to imagine"
+   "gloss": "想象",
+   "gloss_en": "to imagine"
   },
   {
    "text": "愛",
    "roman": "e",
    "source": "dialect-words",
-   "gloss": "(slang) want"
+   "gloss": "想做什么?",
+   "gloss_en": "(slang) want"
   },
   {
    "text": "感謝",
    "roman": "koe zia",
    "source": "seed",
-   "gloss": "to thank; to be grateful"
+   "gloss": "感谢；感恩",
+   "gloss_en": "to thank; to be grateful"
   },
   {
    "text": "我",
    "roman": "ngo",
    "source": "dialect-words",
-   "gloss": "I; me; my"
+   "gloss": "我，我的",
+   "gloss_en": "I; me; my"
   },
   {
    "text": "我们",
    "roman": "nga",
    "source": "dialect-words",
-   "gloss": "we; us; ourselves"
+   "gloss": "我们，我们自己",
+   "gloss_en": "we; us; ourselves"
   },
   {
    "text": "手",
    "roman": "seu",
    "source": "dialect-words",
-   "gloss": "(noun) 1. classifier for used goods (firsthand, second-hand); 2. (financial terminology) the unit of tradable stocks"
+   "gloss": "(名词) 1.二手商品分类器 (第一手，二手)；2. (金融术语) 交易可供库存的单位",
+   "gloss_en": "(noun) 1. classifier for used goods (firsthand, second-hand); 2. (financial terminology) the unit of tradable stocks"
   },
   {
    "text": "承諾",
    "roman": "zen noq",
    "source": "seed",
-   "gloss": "to commit"
+   "gloss": "承诺",
+   "gloss_en": "to commit"
   },
   {
    "text": "拨",
    "roman": "pah",
    "source": "dialect-words",
-   "gloss": "to push aside with the hand, foot, a stick etc"
+   "gloss": "用手，脚，棍子等推到一边",
+   "gloss_en": "to push aside with the hand, foot, a stick etc"
   },
   {
    "text": "掛念",
    "roman": "kua ni",
    "source": "seed",
-   "gloss": "to feel anxious about; to have (sth) weighing on one's mind"
+   "gloss": "担心自己；对自己的心有着 (th) 沉重的",
+   "gloss_en": "to feel anxious about; to have (sth) weighing on one's mind"
   },
   {
    "text": "搿",
    "roman": "geq",
    "source": "dialect-words",
-   "gloss": "to hug"
+   "gloss": "拥抱",
+   "gloss_en": "to hug"
   },
   {
    "text": "擁抱",
    "roman": "yon bau",
    "source": "seed",
-   "gloss": "(verb) Cuddle"
+   "gloss": "抱",
+   "gloss_en": "(verb) Cuddle"
   },
   {
    "text": "故鄉",
    "roman": "ku shian",
    "source": "seed",
-   "gloss": "(noun) Hometown"
+   "gloss": "自己的家乡",
+   "gloss_en": "(noun) Hometown"
   },
   {
    "text": "新",
    "roman": "shin",
    "source": "dialect-words",
-   "gloss": "new"
+   "gloss": "新的",
+   "gloss_en": "new"
   },
   {
    "text": "无",
    "roman": "vu",
    "source": "dialect-words",
-   "gloss": "used in 南無|南无"
+   "gloss": "used in 南无|南无"
   },
   {
    "text": "日",
    "roman": "nieq",
    "source": "dialect-words",
-   "gloss": "(bound form) sun"
+   "gloss": "太阳",
+   "gloss_en": "(bound form) sun"
   },
   {
    "text": "旧",
    "roman": "jieu",
    "source": "dialect-words",
-   "gloss": "(adjective) 1. ex-; (adjective) general term of something that is solid \"一舊\""
+   "gloss": "(adjective) 1. ex-; (adjective) general term of something that is solid \"一旧\""
   },
   {
    "text": "早",
    "roman": "zau",
    "source": "dialect-words",
-   "gloss": "early"
+   "gloss": "早期",
+   "gloss_en": "early"
   },
   {
    "text": "时",
    "roman": "zy",
    "source": "dialect-words",
-   "gloss": "surname Shi"
+   "gloss": "姓名 希",
+   "gloss_en": "surname Shi"
   },
   {
    "text": "星",
    "roman": "shin",
    "source": "dialect-words",
-   "gloss": "(noun) 1. planet; 2. Sparks; 3. Celebrity; (slang) to slap (someone's face)"
+   "gloss": "星球",
+   "gloss_en": "(noun) 1. planet; 2. Sparks; 3. Celebrity; (slang) to slap (someone's face)"
   },
   {
    "text": "星星",
    "roman": "shin shin",
    "source": "seed",
-   "gloss": "stars"
+   "gloss": "星星",
+   "gloss_en": "stars"
   },
   {
    "text": "是",
    "roman": "zy",
    "source": "dialect-words",
-   "gloss": "to be (followed by substantives only)"
+   "gloss": "应 (仅仅由实体字母接下来)",
+   "gloss_en": "to be (followed by substantives only)"
   },
   {
    "text": "時",
    "roman": "zy",
    "source": "dialect-words",
-   "gloss": "surname Shi"
+   "gloss": "姓名 希",
+   "gloss_en": "surname Shi"
   },
   {
    "text": "月",
    "roman": "yueq",
    "source": "dialect-words",
-   "gloss": "moon"
+   "gloss": "月亮",
+   "gloss_en": "moon"
   },
   {
    "text": "月亮",
    "roman": "yueq lian",
    "source": "seed",
-   "gloss": "the moon"
+   "gloss": "月亮",
+   "gloss_en": "the moon"
   },
   {
    "text": "有",
    "roman": "yeu",
    "source": "dialect-words",
-   "gloss": "to have; there is"
+   "gloss": "必须有",
+   "gloss_en": "to have; there is"
   },
   {
    "text": "朋友",
    "roman": "ban yeu",
    "source": "seed",
-   "gloss": "friend"
+   "gloss": "朋友",
+   "gloss_en": "friend"
   },
   {
    "text": "未來",
    "roman": "vi le",
    "source": "seed",
-   "gloss": "future"
+   "gloss": "未来",
+   "gloss_en": "future"
   },
   {
    "text": "来",
    "roman": "le",
    "source": "dialect-words",
-   "gloss": "to come"
+   "gloss": "为了来",
+   "gloss_en": "to come"
   },
   {
    "text": "梦",
    "roman": "mon",
    "source": "dialect-words",
-   "gloss": "dream (CL:場|场)"
+   "gloss": "dream (CL:场|场)"
   },
   {
    "text": "欢喜",
    "roman": "huoe shi",
    "source": "dialect-words",
-   "gloss": "happy"
+   "gloss": "幸福",
+   "gloss_en": "happy"
   },
   {
    "text": "歌",
    "roman": "ku",
    "source": "dialect-words",
-   "gloss": "(verb) praise"
+   "gloss": "赞美",
+   "gloss_en": "(verb) praise"
   },
   {
    "text": "歡喜",
    "roman": "huoe shi",
    "source": "dialect-words",
-   "gloss": "happy"
+   "gloss": "幸福",
+   "gloss_en": "happy"
   },
   {
    "text": "歲月",
    "roman": "soe yueq",
    "source": "seed",
-   "gloss": "years"
+   "gloss": "年",
+   "gloss_en": "years"
   },
   {
    "text": "死",
    "roman": "shi",
    "source": "dialect-words",
-   "gloss": "to die"
+   "gloss": "死亡",
+   "gloss_en": "to die"
   },
   {
    "text": "水",
    "roman": "sy",
    "source": "dialect-words",
-   "gloss": "(slang) 1. money; (of person)"
+   "gloss": "钱，(人)",
+   "gloss_en": "(slang) 1. money; (of person)"
   },
   {
    "text": "永恆",
    "roman": "yong hen",
    "source": "seed",
-   "gloss": "forever"
+   "gloss": "永远",
+   "gloss_en": "forever"
   },
   {
    "text": "永遠",
    "roman": "yong yoe",
    "source": "seed",
-   "gloss": "forever"
+   "gloss": "永远",
+   "gloss_en": "forever"
   },
   {
    "text": "没",
    "roman": "mi",
    "source": "dialect-words",
-   "gloss": "(determiner) 1. No (e.g. no fun); (preposition) Be without; (adjective) submerged"
+   "gloss": "(决定者) 1.不 (例如没有乐趣)；(预言) 没有；(形容词) 沉浸",
+   "gloss_en": "(determiner) 1. No (e.g. no fun); (preposition) Be without; (adjective) submerged"
   },
   {
    "text": "没有",
    "roman": "mi",
    "source": "dialect-words",
-   "gloss": "haven't"
+   "gloss": "没有",
+   "gloss_en": "haven't"
   },
   {
    "text": "海",
    "roman": "he",
    "source": "dialect-words",
-   "gloss": "surname Hai"
+   "gloss": "姓氏: 哈伊",
+   "gloss_en": "surname Hai"
   },
   {
    "text": "渠",
    "roman": "ji",
    "source": "dialect-words",
-   "gloss": "surname Qu"
+   "gloss": "姓名 Qu",
+   "gloss_en": "surname Qu"
   },
   {
    "text": "溫柔",
    "roman": "uen yeu",
    "source": "seed",
-   "gloss": "gentle and soft; tender; sweet (commonly used to describe a girl or woman)"
+   "gloss": "温柔和柔软；温柔；甜蜜 (通常用于描述女孩或女人)",
+   "gloss_en": "gentle and soft; tender; sweet (commonly used to describe a girl or woman)"
   },
   {
    "text": "火",
    "roman": "hu",
    "source": "dialect-words",
-   "gloss": "surname Huo"
+   "gloss": "姓名 胡",
+   "gloss_en": "surname Huo"
   },
   {
    "text": "無",
    "roman": "vu",
    "source": "dialect-words",
-   "gloss": "used in 南無|南无"
+   "gloss": "used in 南无|南无"
   },
   {
    "text": "無奈",
    "roman": "vu ne",
    "source": "seed",
-   "gloss": "to have no alternative"
+   "gloss": "没有其他选择",
+   "gloss_en": "to have no alternative"
   },
   {
    "text": "煞",
    "roman": "sah",
    "source": "dialect-words",
-   "gloss": "to terminate"
+   "gloss": "终止",
+   "gloss_en": "to terminate"
   },
   {
    "text": "爱",
    "roman": "e",
    "source": "dialect-words",
-   "gloss": "(slang) want"
+   "gloss": "想做什么?",
+   "gloss_en": "(slang) want"
   },
   {
    "text": "物事",
@@ -700,19 +797,22 @@
    "text": "珍惜",
    "roman": "zen shieq",
    "source": "seed",
-   "gloss": "to treasure"
+   "gloss": "为了珍藏",
+   "gloss_en": "to treasure"
   },
   {
    "text": "現實",
    "roman": "yi zeq",
    "source": "seed",
-   "gloss": "reality; actuality"
+   "gloss": "现实",
+   "gloss_en": "reality; actuality"
   },
   {
    "text": "生",
    "roman": "san",
    "source": "dialect-words",
-   "gloss": "to grow; to give birth; to produce; to be born"
+   "gloss": "长大，生育",
+   "gloss_en": "to grow; to give birth; to produce; to be born"
   },
   {
    "text": "留下來",
@@ -723,25 +823,29 @@
    "text": "痛苦",
    "roman": "thon khu",
    "source": "seed",
-   "gloss": "pain; suffering; anguish"
+   "gloss": "痛苦",
+   "gloss_en": "pain; suffering; anguish"
   },
   {
    "text": "白",
    "roman": "baq",
    "source": "dialect-words",
-   "gloss": "surname Bai"
+   "gloss": "姓氏: Bai",
+   "gloss_en": "surname Bai"
   },
   {
    "text": "看",
    "roman": "kho",
    "source": "dialect-words",
-   "gloss": "to look after; to take care of"
+   "gloss": "照顾",
+   "gloss_en": "to look after; to take care of"
   },
   {
    "text": "真",
    "roman": "zen",
    "source": "dialect-words",
-   "gloss": "really"
+   "gloss": "非常重要",
+   "gloss_en": "really"
   },
   {
    "text": "真当",
@@ -757,7 +861,8 @@
    "text": "眼",
    "roman": "nge",
    "source": "dialect-words",
-   "gloss": "(noun) 1. the unit of needles; 2. eyesight"
+   "gloss": "(名词) 1.针的单位；2.视力",
+   "gloss_en": "(noun) 1. the unit of needles; 2. eyesight"
   },
   {
    "text": "眼淚",
@@ -769,115 +874,133 @@
    "text": "睏",
    "roman": "khuen",
    "source": "dialect-words",
-   "gloss": "sleepy"
+   "gloss": "睡觉",
+   "gloss_en": "sleepy"
   },
   {
    "text": "瞬間",
    "roman": "sen ke",
    "source": "seed",
-   "gloss": "in an instant; in a flash"
+   "gloss": "在一瞬间",
+   "gloss_en": "in an instant; in a flash"
   },
   {
    "text": "知",
    "roman": "zy",
    "source": "dialect-words",
-   "gloss": "(adverb) 1. yes; (noun)"
+   "gloss": "(动词) 1.是的；(名词)",
+   "gloss_en": "(adverb) 1. yes; (noun)"
   },
   {
    "text": "笑",
    "roman": "shiau",
    "source": "dialect-words",
-   "gloss": "to laugh; to smile"
+   "gloss": "笑",
+   "gloss_en": "to laugh; to smile"
   },
   {
    "text": "等待",
    "roman": "den de",
    "source": "seed",
-   "gloss": "to wait; to wait for"
+   "gloss": "等待",
+   "gloss_en": "to wait; to wait for"
   },
   {
    "text": "紅",
    "roman": "ghon",
    "source": "dialect-words",
-   "gloss": "(figurative noun) blood (usually it refers to bleeding)"
+   "gloss": "(形容名词) 血液 (通常指出血)",
+   "gloss_en": "(figurative noun) blood (usually it refers to bleeding)"
   },
   {
    "text": "緣",
    "roman": "yoe",
    "source": "dialect-words",
-   "gloss": "cause"
+   "gloss": "原因",
+   "gloss_en": "cause"
   },
   {
    "text": "緣分",
    "roman": "yoe ven",
    "source": "seed",
-   "gloss": "fate or chance that brings people together"
+   "gloss": "结合的人的命运或偶然",
+   "gloss_en": "fate or chance that brings people together"
   },
   {
    "text": "红",
    "roman": "ghon",
    "source": "dialect-words",
-   "gloss": "(figurative noun) blood (usually it refers to bleeding)"
+   "gloss": "(形容名词) 血液 (通常指出血)",
+   "gloss_en": "(figurative noun) blood (usually it refers to bleeding)"
   },
   {
    "text": "缘",
    "roman": "yoe",
    "source": "dialect-words",
-   "gloss": "cause"
+   "gloss": "原因",
+   "gloss_en": "cause"
   },
   {
    "text": "聲",
    "roman": "san",
    "source": "dialect-words",
-   "gloss": "(noun) 1. reputation; (verb)"
+   "gloss": "声誉 (名词)",
+   "gloss_en": "(noun) 1. reputation; (verb)"
   },
   {
    "text": "聽",
    "roman": "thin",
    "source": "dialect-words",
-   "gloss": "to listen to; to hear"
+   "gloss": "听取",
+   "gloss_en": "to listen to; to hear"
   },
   {
    "text": "自己",
    "roman": "zy ji",
    "source": "seed",
-   "gloss": "oneself; (attributive) one's own"
+   "gloss": "自己的；(属性)",
+   "gloss_en": "oneself; (attributive) one's own"
   },
   {
    "text": "自由",
    "roman": "zy yeu",
    "source": "seed",
-   "gloss": "freedom; liberty"
+   "gloss": "自由",
+   "gloss_en": "freedom; liberty"
   },
   {
    "text": "舊",
    "roman": "jieu",
    "source": "dialect-words",
-   "gloss": "(adjective) 1. ex-; (adjective) general term of something that is solid \"一舊\""
+   "gloss": "(adjective) 1. ex-; (adjective) general term of something that is solid \"一旧\""
   },
   {
    "text": "花",
    "roman": "ho",
    "source": "dialect-words",
-   "gloss": "(noun) 1. female; (adjective)"
+   "gloss": "(名词) 1.女；(形容词)",
+   "gloss_en": "(noun) 1. female; (adjective)"
   },
   {
    "text": "茶",
    "roman": "zo",
    "source": "dialect-words",
-   "gloss": "tea"
+   "gloss": "茶",
+   "gloss_en": "tea"
   },
   {
    "text": "落",
    "roman": "loq",
    "source": "dialect-words",
-   "gloss": "(verb) to climb down (stairs)"
+   "gloss": "爬下楼梯",
+   "gloss_en": "(verb) to climb down (stairs)"
   },
   {
    "text": "行",
    "roman": "ghan",
    "source": "dialect-words",
-   "gloss": "(noun) 1. Company; (of career classifier) 1.trade; 2. Industry; 3. Profession; (of unit) 1. row; 2. Line"
+   "gloss": "(名词) 1.公司 (职业分类) 1.贸易；2.行业；3.职业；(单位) 1.行；2.行",
+   "gloss_en": "(noun) 1. Company; (of career classifier) 1.trade; 2. Industry; 3. Profession; (of unit) 1. row; 2. Line"
   },
   {
    "text": "覅",
@@ -889,19 +1012,22 @@
    "text": "記",
    "roman": "ji",
    "source": "dialect-words",
-   "gloss": "address after one's name who is very close"
+   "gloss": "接着一个非常接近的人的名字的地址",
+   "gloss_en": "address after one's name who is very close"
   },
   {
    "text": "話",
    "roman": "gho",
    "source": "dialect-words",
-   "gloss": "(verb) in charge"
+   "gloss": "负责人",
+   "gloss_en": "(verb) in charge"
   },
   {
    "text": "講",
    "roman": "kaon",
    "source": "dialect-words",
-   "gloss": "(verb) to tell"
+   "gloss": "告诉",
+   "gloss_en": "(verb) to tell"
   },
   {
    "text": "讀白",
@@ -912,7 +1038,8 @@
    "text": "记",
    "roman": "ji",
    "source": "dialect-words",
-   "gloss": "address after one's name who is very close"
+   "gloss": "接着一个非常接近的人的名字的地址",
+   "gloss_en": "address after one's name who is very close"
   },
   {
    "text": "讲",
@@ -924,7 +1051,8 @@
    "text": "话",
    "roman": "gho",
    "source": "dialect-words",
-   "gloss": "(verb) in charge"
+   "gloss": "负责人",
+   "gloss_en": "(verb) in charge"
   },
   {
    "text": "读白",
@@ -935,31 +1063,36 @@
    "text": "買",
    "roman": "ma",
    "source": "dialect-words",
-   "gloss": "to buy"
+   "gloss": "购买",
+   "gloss_en": "to buy"
   },
   {
    "text": "賣",
    "roman": "ma",
    "source": "dialect-words",
-   "gloss": "to sell"
+   "gloss": "卖掉",
+   "gloss_en": "to sell"
   },
   {
    "text": "走",
    "roman": "zeu",
    "source": "dialect-words",
-   "gloss": "to walk"
+   "gloss": "走路",
+   "gloss_en": "to walk"
   },
   {
    "text": "起",
    "roman": "qi",
    "source": "dialect-words",
-   "gloss": "to rise"
+   "gloss": "升起",
+   "gloss_en": "to rise"
   },
   {
    "text": "路",
    "roman": "lu",
    "source": "dialect-words",
-   "gloss": "surname Lu"
+   "gloss": "姓名 卢",
+   "gloss_en": "surname Lu"
   },
   {
    "text": "辰光",
@@ -971,13 +1104,15 @@
    "text": "近",
    "roman": "jin",
    "source": "dialect-words",
-   "gloss": "near"
+   "gloss": "附近",
+   "gloss_en": "near"
   },
   {
    "text": "远",
    "roman": "yoe",
    "source": "dialect-words",
-   "gloss": "far"
+   "gloss": "远处",
+   "gloss_en": "far"
   },
   {
    "text": "迭个",
@@ -988,109 +1123,126 @@
    "text": "道",
    "roman": "dau",
    "source": "dialect-words",
-   "gloss": "road; path (CL:條|条,股)"
+   "gloss": "road; path (CL:条|条,股)"
   },
   {
    "text": "道白",
    "roman": "dau bah",
    "source": "seed",
-   "gloss": "spoken lines in opera"
+   "gloss": "歌剧中的口头行",
+   "gloss_en": "spoken lines in opera"
   },
   {
    "text": "遠",
    "roman": "yoe",
    "source": "dialect-words",
-   "gloss": "far"
+   "gloss": "远处",
+   "gloss_en": "far"
   },
   {
    "text": "遠方",
    "roman": "yoe faon",
    "source": "seed",
-   "gloss": "In far distance"
+   "gloss": "在远处",
+   "gloss_en": "In far distance"
   },
   {
    "text": "酒",
    "roman": "jieu",
    "source": "dialect-words",
-   "gloss": "wine (esp. rice wine)"
+   "gloss": "葡萄酒 (尤其是酒)",
+   "gloss_en": "wine (esp. rice wine)"
   },
   {
    "text": "醉",
    "roman": "zoe",
    "source": "dialect-words",
-   "gloss": "drunk"
+   "gloss": "醉酒",
+   "gloss_en": "drunk"
   },
   {
    "text": "醒",
    "roman": "shin",
    "source": "dialect-words",
-   "gloss": "(adjective) 1. smart; 2. clever; (slang) give (money, advice, somethings as gift)"
+   "gloss": "(形容词) 1.聪明；2.聪明；(口语) 给 (钱，建议，作为礼物)",
+   "gloss_en": "(adjective) 1. smart; 2. clever; (slang) give (money, advice, somethings as gift)"
   },
   {
    "text": "金",
    "roman": "jin",
    "source": "dialect-words",
-   "gloss": "(slang) faeces; (noun) Chinese surname"
+   "gloss": "子 (语) 子 (名词) 汉语姓氏",
+   "gloss_en": "(slang) faeces; (noun) Chinese surname"
   },
   {
    "text": "銀",
    "roman": "nin",
    "source": "dialect-words",
-   "gloss": "(noun) coin; cash"
+   "gloss": "货币；现金",
+   "gloss_en": "(noun) coin; cash"
   },
   {
    "text": "錢",
    "roman": "zi",
    "source": "dialect-words",
-   "gloss": "surname Qian"
+   "gloss": "姓氏",
+   "gloss_en": "surname Qian"
   },
   {
    "text": "钱",
    "roman": "zi",
    "source": "dialect-words",
-   "gloss": "surname Qian"
+   "gloss": "姓氏",
+   "gloss_en": "surname Qian"
   },
   {
    "text": "银",
    "roman": "nin",
    "source": "dialect-words",
-   "gloss": "(noun) coin; cash"
+   "gloss": "货币；现金",
+   "gloss_en": "(noun) coin; cash"
   },
   {
    "text": "長",
    "roman": "zan",
    "source": "dialect-words",
-   "gloss": "(noun) (of skills) forte; strength (of time or distance) 1. length; (adjective) long"
+   "gloss": "(名词) (技能) 强度；强度 (时间或距离) 1.长度；(形容词) 长度",
+   "gloss_en": "(noun) (of skills) forte; strength (of time or distance) 1. length; (adjective) long"
   },
   {
    "text": "长",
    "roman": "zan",
    "source": "dialect-words",
-   "gloss": "(noun) (of skills) forte; strength (of time or distance) 1. length; (adjective) long"
+   "gloss": "(名词) (技能) 强度；强度 (时间或距离) 1.长度；(形容词) 长度",
+   "gloss_en": "(noun) (of skills) forte; strength (of time or distance) 1. length; (adjective) long"
   },
   {
    "text": "門",
    "roman": "men",
    "source": "dialect-words",
-   "gloss": "surname Men"
+   "gloss": "姓氏 男人",
+   "gloss_en": "surname Men"
   },
   {
    "text": "開",
    "roman": "khe",
    "source": "dialect-words",
-   "gloss": "(verb) (of meeting, exhibition or events) to hold"
+   "gloss": "(动词) (会议，展览或活动)",
+   "gloss_en": "(verb) (of meeting, exhibition or events) to hold"
   },
   {
    "text": "關",
    "roman": "kue",
    "source": "dialect-words",
-   "gloss": "(noun) 1. gateway; 2. Chinese surname; 3. customs; 4. (adjective) 1. relate to; (adverb) regarding"
+   "gloss": "(名词) 1.门口；2.中文姓氏；3.海关；4. (形容词) 1.与；(动词) 相关",
+   "gloss_en": "(noun) 1. gateway; 2. Chinese surname; 3. customs; 4. (adjective) 1. relate to; (adverb) regarding"
   },
   {
    "text": "门",
    "roman": "men",
    "source": "dialect-words",
-   "gloss": "surname Men"
+   "gloss": "姓氏 男人",
+   "gloss_en": "surname Men"
   },
   {
    "text": "陪你",
@@ -1101,73 +1253,85 @@
    "text": "離開",
    "roman": "li khe",
    "source": "seed",
-   "gloss": "quit"
+   "gloss": "放弃",
+   "gloss_en": "quit"
   },
   {
    "text": "雨",
    "roman": "yu",
    "source": "dialect-words",
-   "gloss": "rain"
+   "gloss": "雨",
+   "gloss_en": "rain"
   },
   {
    "text": "青春",
    "roman": "shin tshen",
    "source": "seed",
-   "gloss": "youth"
+   "gloss": "年轻人",
+   "gloss_en": "youth"
   },
   {
    "text": "頭",
    "roman": "deu",
    "source": "dialect-words",
-   "gloss": "head"
+   "gloss": "头",
+   "gloss_en": "head"
   },
   {
    "text": "風",
    "roman": "fon",
    "source": "dialect-words",
-   "gloss": "wind"
+   "gloss": "风",
+   "gloss_en": "wind"
   },
   {
    "text": "風雨",
    "roman": "fon yu",
    "source": "seed",
-   "gloss": "wind and rain"
+   "gloss": "风和雨",
+   "gloss_en": "wind and rain"
   },
   {
    "text": "风",
    "roman": "fon",
    "source": "dialect-words",
-   "gloss": "wind"
+   "gloss": "风",
+   "gloss_en": "wind"
   },
   {
    "text": "飛",
    "roman": "fi",
    "source": "dialect-words",
-   "gloss": "(verb) (of relationship) 1. to break up (with a boy"
+   "gloss": "1.与男孩分手",
+   "gloss_en": "(verb) (of relationship) 1. to break up (with a boy"
   },
   {
    "text": "飞",
    "roman": "fi",
    "source": "dialect-words",
-   "gloss": "(verb) (of relationship) 1. to break up (with a boy"
+   "gloss": "1.与男孩分手",
+   "gloss_en": "(verb) (of relationship) 1. to break up (with a boy"
   },
   {
    "text": "飯",
    "roman": "ve",
    "source": "dialect-words",
-   "gloss": "cooked rice"
+   "gloss": "米",
+   "gloss_en": "cooked rice"
   },
   {
    "text": "饭",
    "roman": "ve",
    "source": "dialect-words",
-   "gloss": "cooked rice"
+   "gloss": "米",
+   "gloss_en": "cooked rice"
   },
   {
    "text": "黑暗",
    "roman": "heq oe",
    "source": "seed",
-   "gloss": "dark"
+   "gloss": "黑暗",
+   "gloss_en": "dark"
   },
   {
    "text": "𠊎",

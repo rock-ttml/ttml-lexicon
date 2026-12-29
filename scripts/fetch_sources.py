@@ -161,8 +161,8 @@ def write_log(results,total):
     if dayfile.exists():
         dayfile.write_text(dayfile.read_text(encoding="utf-8").rstrip()+"\n\n"+section,encoding="utf-8")
     else:
-        dayfile.write_text(f"# 抓包日志 {day}\n\n[← 全部抓包日志](README.md) · [最新一次](latest.md) · [Actions 运行页](https://github.com/rock-ttml/ttml-lexicon/actions/workflows/sync.yml)\n\n"+section,encoding="utf-8")
-    (logdir/"latest.md").write_text(f"# 最新抓包日志（{day}）\n\n[← 全部抓包日志](README.md) · [当日归档]({day}.md) · [Actions 运行页](https://github.com/rock-ttml/ttml-lexicon/actions/workflows/sync.yml)\n\n"+section,encoding="utf-8")
+        dayfile.write_text(f"# 抓包日志 {day}\n\n[← 全部抓包日志](README.md) · [最新一次](latest.md) · [巡查日志](../self-check/latest.md) · [Actions 运行页](https://github.com/rock-ttml/ttml-lexicon/actions/workflows/sync.yml)\n\n"+section,encoding="utf-8")
+    (logdir/"latest.md").write_text(f"# 最新抓包日志（{day}）\n\n[← 全部抓包日志](README.md) · [当日归档]({day}.md) · [巡查日志](../self-check/latest.md) · [Actions 运行页](https://github.com/rock-ttml/ttml-lexicon/actions/workflows/sync.yml)\n\n"+section,encoding="utf-8")
     days=sorted([f.stem for f in logdir.glob("????-??-??.md")],reverse=True)
     idx=["# 抓包日志\n\n每天 08:30 自动生成，按日期归档。\n\n",
          "- [最新一次抓包](latest.md)\n",

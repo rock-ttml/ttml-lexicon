@@ -19,9 +19,50 @@ def tidy_md(text):
     text = re.sub(r"\n{3,}", "\n\n", text)
     return text.strip() + "\n"
 
+NAV_BUTTONS = [
+    ("工具站", "https://rock-ttml.github.io/ttml-editor/", "nav-tool.svg", "#fa2d48"),
+    ("歌词库", "https://github.com/rock-ttml/ttml-lyrics", "nav-lyrics.svg", "#7dd3fc"),
+    ("词库网页", "https://rock-ttml.github.io/ttml-lexicon/", "nav-lexicon.svg", "#fa2d48"),
+    ("统计", "STATS.md", "nav-stats.svg", "#a1a1aa"),
+    ("抓包日志", "logs/fetch/latest.md", "nav-fetch-log.svg", "#facc15"),
+    ("巡查日志", "logs/self-check/latest.md", "nav-self-check.svg", "#4ade80"),
+    ("Actions", "https://github.com/rock-ttml/ttml-lexicon/actions/workflows/sync.yml", "nav-actions.svg", "#a1a1aa"),
+]
+def nav_svg(label, color):
+    # 小尺寸胶囊 SVG 标签按钮:深色毛玻璃风与词库页一致,文字不溢出
+    w = 34 + len(label) * 15 if any("\u4e00" <= c <= "\u9fff" for c in label) else 34 + len(label) * 8
+    return (f'<svg xmlns="http://www.w3.org/2000/svg" width="{w}" height="30" viewBox="0 0 {w} 30">'
+            f'<rect x="0.5" y="0.5" width="{w-1}" height="29" rx="14.5" fill="#1c1c24" fill-opacity="0.92" stroke="#ffffff" stroke-opacity="0.16"/>'
+            f'<circle cx="15" cy="15" r="4" fill="{color}"/>'
+            f'<text x="{w//2 + 7}" y="20" font-family="-apple-system,PingFang SC,Microsoft YaHei,sans-serif" '
+            f'font-size="13" fill="#f5f5f7" text-anchor="middle">{label}</text></svg>\n')
+def ensure_nav_buttons(check=False):
+    changed = False
+    for label, url, fname, color in NAV_BUTTONS:
+        p = ROOT / "assets" / fname
+        svg = nav_svg(label, color)
+        if not p.exists() or p.read_text(encoding="utf-8") != svg:
+            changed = True
+            if not check:
+                p.parent.mkdir(parents=True, exist_ok=True)
+                p.write_text(svg, encoding="utf-8")
+    return changed
+def nav_html():
+    return " ".join(f'<a href="{url}"><img src="assets/{fname}" alt="{label}" height="30"></a>'
+                    for label, url, fname, color in NAV_BUTTONS)
+
 def optimize_readme(check=False):
     p = ROOT / "README.md"; s = p.read_text(encoding="utf-8"); orig = s
+    ensure_nav_buttons(check)
+    # 顶部导航:小胶囊 SVG 标签按钮(用户定版),纯文字链接自动升级不回退
+    s = re.sub(r'<p align="center">AI 注音词库 · 中国方言与国际语言<br>\n.*?</p>',
+               '<p align="center">AI 注音词库 · 中国方言与国际语言<br>\n' + nav_html() + '</p>',
+               s, count=1, flags=re.S)
     # 导航补齐：词库网页 + 统计（logo 已跳词库网页，文字入口也要有）
+    if ">巡查日志</a>" not in s:
+        s = s.replace('<a href="logs/fetch/latest.md">抓包日志</a>',
+                      '<a href="logs/fetch/latest.md">抓包日志</a> · '
+                      '<a href="logs/self-check/latest.md">巡查日志</a>', 1)
     if ">词库网页</a>" not in s:
         s = s.replace('<a href="logs/fetch/latest.md">抓包日志</a>',
                       '<a href="https://rock-ttml.github.io/ttml-lexicon/">词库网页</a> · '

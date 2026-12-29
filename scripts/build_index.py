@@ -10,7 +10,9 @@ ROOT=Path(__file__).resolve().parent.parent
 HIDDEN_ALIAS={"suzhou":"wuu","shanghai":"wuu","shaoxing":"wuu","yuebai":"wuu"}
 def disp_lang(lang): return HIDDEN_ALIAS.get(lang,lang)
 def disp_name(lang,name=None): return "吴语" if disp_lang(lang)=="wuu" else (name or lang)
-def entry_name(e): return disp_name(e.get("lang",""),e.get("name") or e.get("lang",""))
+def entry_name(e):
+ n=disp_name(e.get("lang",""),e.get("name") or e.get("lang",""))
+ return "\u2060".join(n)  # WORD JOINER 防 GitHub App 语言列逐字竖排
 def aggregate(tables):
  out={}
  for x in tables:
