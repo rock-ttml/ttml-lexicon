@@ -66,3 +66,11 @@ scripts/            validate.py 结构校验、build_index.py 统计索引、syn
 - 工具站：https://rock-ttml.github.io/ttml-editor/
 - 工具仓库：https://github.com/rock-ttml/ttml-editor
 - 歌词仓库：https://github.com/rock-ttml/ttml-lyrics
+
+## 词库优化（2026-12-29）
+
+- `data/index.json` 每表带 `sha256`/`bytes`，工具拉取只下变更表（增量缓存），6 小时内不重复拉。
+- 冲突处理：导入/拉取同词不同读音保留本机版本并报告冲突条数，不静默覆盖；`scripts/normalize.py` 合并完全重复、冲突保留首条并报告。
+- 统计：`stats` 含覆盖语言数（46 种注音语言中已覆盖 18 种）、缺口语言清单 `missing_langs`、词表/单字表冲突数；缺口语言暂无种子数据，不硬凑，靠大模型补读与用户贡献积累。
+- 校验：`validate.py` 查归一化重复、词表缺 `source`、index 的 count/sha256 一致性。
+- 工具注音区显示本机条数、各语言条数、本地命中率与上次拉取新增/冲突。

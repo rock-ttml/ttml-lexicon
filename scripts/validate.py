@@ -27,6 +27,7 @@ def check_word_file(path):
     if d.get("count") != len(entries):
         errors.append(f"{path.relative_to(ROOT)}: count={d.get('count')} 与 entries {len(entries)} 不一致")
     seen = set()
+    seen_norm = {}
     for e in entries:
         text = str(e.get("text", "")).strip()
         roman = e.get("roman")
@@ -36,6 +37,12 @@ def check_word_file(path):
         if text in seen:
             errors.append(f"{path.relative_to(ROOT)}: 重复词条 {text}")
         seen.add(text)
+        nk = "".join(text.split()).lower()
+        if nk in seen_norm and seen_norm[nk] != text:
+            errors.append(f"{path.relative_to(ROOT)}: 归一化重复 {text} / {seen_norm[nk]}")
+        seen_norm[nk] = text
+        if "char" not in path.parts and not str(e.get("source", "")).strip():
+            errors.append(f"{path.relative_to(ROOT)}: {text} 缺 source")
         if isinstance(roman, list):
             if not roman or not all(isinstance(r, str) and r.strip() for r in roman):
                 errors.append(f"{path.relative_to(ROOT)}: {text} roman 数组为空/含空")
@@ -91,6 +98,20 @@ def main():
     if contrib.exists():
         for p in sorted(contrib.glob("*.json")):
             check_contrib(p)
+    # index 一致性: count/sha256/覆盖缺口
+    idxp = ROOT / "data" / "index.json"
+    if idxp.exists():
+        import hashlib
+        idx = json.loads(idxp.read_text(encoding="utf-8"))
+        for t in idx.get("word_tables", []) + idx.get("char_tables", []):
+            fp = ROOT / t["file"]
+            if not fp.exists():
+                errors.append(f"index 指向不存在文件 {t['file']}"); continue
+            if t.get("sha256") and hashlib.sha256(fp.read_bytes()).hexdigest()[:16] != t["sha256"]:
+                errors.append(f"{t['file']}: sha256 与 index 不一致, 请跑 build_index.py")
+            d = json.loads(fp.read_text(encoding="utf-8"))
+            if t.get("count") != len(d.get("entries", [])):
+                errors.append(f"{t['file']}: count 与 index 不一致")
     if errors:
         print("\n".join(errors))
         print(f"校验失败：{len(errors)} 处")

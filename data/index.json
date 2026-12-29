@@ -6,134 +6,209 @@
   "word_entries": 2833,
   "char_langs": 15,
   "char_entries": 61672,
-  "contrib_files": 0
+  "contrib_files": 0,
+  "expected_langs": 46,
+  "covered_langs": 18,
+  "missing_langs": [
+   "zh",
+   "uk",
+   "ar",
+   "he",
+   "hi",
+   "fa",
+   "mr",
+   "bg",
+   "sr",
+   "mk",
+   "be",
+   "id",
+   "ms",
+   "tl",
+   "fr",
+   "de",
+   "es",
+   "pt",
+   "it",
+   "nl",
+   "sv",
+   "tr",
+   "pl",
+   "cs",
+   "da",
+   "fi",
+   "ro",
+   "hu"
+  ],
+  "word_char_conflicts": 740
  },
  "word_tables": [
   {
    "lang": "cjy",
    "name": "晋语",
    "count": 109,
-   "file": "data/cjy.json"
+   "file": "data/cjy.json",
+   "sha256": "5a5048a7a606f29f",
+   "bytes": 8299
   },
   {
    "lang": "dongbei",
    "name": "东北话",
    "count": 118,
-   "file": "data/dongbei.json"
+   "file": "data/dongbei.json",
+   "sha256": "f10ab8f1307e8254",
+   "bytes": 9072
   },
   {
    "lang": "gan",
    "name": "赣语",
    "count": 109,
-   "file": "data/gan.json"
+   "file": "data/gan.json",
+   "sha256": "0d10af6296acb4f4",
+   "bytes": 8315
   },
   {
    "lang": "gumiao",
    "name": "古苗语",
    "count": 174,
-   "file": "data/gumiao.json"
+   "file": "data/gumiao.json",
+   "sha256": "bb978fd4ffdabe18",
+   "bytes": 12471
   },
   {
    "lang": "hak",
    "name": "客家话",
    "count": 104,
-   "file": "data/hak.json"
+   "file": "data/hak.json",
+   "sha256": "3d4a2873f7baf50b",
+   "bytes": 7973
   },
   {
    "lang": "hmn",
    "name": "苗语",
    "count": 142,
-   "file": "data/hmn.json"
+   "file": "data/hmn.json",
+   "sha256": "eceaec272d414b62",
+   "bytes": 9894
   },
   {
    "lang": "hsn",
    "name": "湘语",
    "count": 111,
-   "file": "data/hsn.json"
+   "file": "data/hsn.json",
+   "sha256": "9bc0ce15c6ceee62",
+   "bytes": 8436
   },
   {
    "lang": "ja",
    "name": "日语",
    "count": 436,
-   "file": "data/ja.json"
+   "file": "data/ja.json",
+   "sha256": "cd906a6252c7e434",
+   "bytes": 35177
   },
   {
    "lang": "ko",
    "name": "韩语",
    "count": 45,
-   "file": "data/ko.json"
+   "file": "data/ko.json",
+   "sha256": "1a7a14742369d364",
+   "bytes": 3349
   },
   {
    "lang": "nan",
    "name": "闽南语",
    "count": 178,
-   "file": "data/nan.json"
+   "file": "data/nan.json",
+   "sha256": "594081a1133edcd7",
+   "bytes": 13768
   },
   {
    "lang": "ru",
    "name": "俄语",
    "count": 39,
-   "file": "data/ru.json"
+   "file": "data/ru.json",
+   "sha256": "a31fee0e3a831406",
+   "bytes": 3139
   },
   {
    "lang": "shanghai",
    "name": "上海话（旧表，已并入吴语）",
    "count": 132,
-   "file": "data/shanghai.json"
+   "file": "data/shanghai.json",
+   "sha256": "56e9af91de61ec48",
+   "bytes": 10112
   },
   {
    "lang": "shaoxing",
    "name": "绍兴话（旧表，已并入吴语）",
    "count": 141,
-   "file": "data/shaoxing.json"
+   "file": "data/shaoxing.json",
+   "sha256": "f59892f71984afa8",
+   "bytes": 10767
   },
   {
    "lang": "sichuan",
    "name": "四川话",
    "count": 139,
-   "file": "data/sichuan.json"
+   "file": "data/sichuan.json",
+   "sha256": "ba9596617fb00776",
+   "bytes": 10645
   },
   {
    "lang": "suzhou",
    "name": "苏州话（旧表，已并入吴语）",
    "count": 139,
-   "file": "data/suzhou.json"
+   "file": "data/suzhou.json",
+   "sha256": "b4ecb4e56ce9c3d0",
+   "bytes": 10645
   },
   {
    "lang": "th",
    "name": "泰语",
    "count": 40,
-   "file": "data/th.json"
+   "file": "data/th.json",
+   "sha256": "dce08b1413739b66",
+   "bytes": 3295
   },
   {
    "lang": "vi",
    "name": "越南语",
    "count": 40,
-   "file": "data/vi.json"
+   "file": "data/vi.json",
+   "sha256": "2c525b77b095e986",
+   "bytes": 3035
   },
   {
    "lang": "wuu",
    "name": "吴语",
    "count": 126,
-   "file": "data/wuu.json"
+   "file": "data/wuu.json",
+   "sha256": "5ad904af1639cb94",
+   "bytes": 9582
   },
   {
    "lang": "yue",
    "name": "粤语",
    "count": 165,
-   "file": "data/yue.json"
+   "file": "data/yue.json",
+   "sha256": "f6405fd0aa9fa3a7",
+   "bytes": 13596
   },
   {
    "lang": "yuebai",
    "name": "越白（旧表，已并入吴语）",
    "count": 197,
-   "file": "data/yuebai.json"
+   "file": "data/yuebai.json",
+   "sha256": "d6bd4ca10984a167",
+   "bytes": 14842
   },
   {
    "lang": "zhuji",
    "name": "蛮讲话（温州泰顺）",
    "count": 149,
-   "file": "data/zhuji.json"
+   "file": "data/zhuji.json",
+   "sha256": "0e485a80bc567c42",
+   "bytes": 11451
   }
  ],
  "char_tables": [
@@ -141,91 +216,121 @@
    "lang": "cjy",
    "name": "晋语",
    "count": 5036,
-   "file": "data/char/cjy.json"
+   "file": "data/char/cjy.json",
+   "sha256": "7d299675df46a0c6",
+   "bytes": 283561
   },
   {
    "lang": "dongbei",
    "name": "东北话",
    "count": 4900,
-   "file": "data/char/dongbei.json"
+   "file": "data/char/dongbei.json",
+   "sha256": "26f2799c0d077a3e",
+   "bytes": 274928
   },
   {
    "lang": "el",
    "name": "希腊语",
    "count": 36,
-   "file": "data/char/el.json"
+   "file": "data/char/el.json",
+   "sha256": "02686e0715d186d6",
+   "bytes": 2030
   },
   {
    "lang": "gan",
    "name": "赣语",
    "count": 3859,
-   "file": "data/char/gan.json"
+   "file": "data/char/gan.json",
+   "sha256": "9f609396143bd076",
+   "bytes": 217839
   },
   {
    "lang": "hak",
    "name": "客家话",
    "count": 4387,
-   "file": "data/char/hak.json"
+   "file": "data/char/hak.json",
+   "sha256": "fa669c8d7197a122",
+   "bytes": 247024
   },
   {
    "lang": "hsn",
    "name": "湘语",
    "count": 4979,
-   "file": "data/char/hsn.json"
+   "file": "data/char/hsn.json",
+   "sha256": "a4b9c0cbd08f7dd7",
+   "bytes": 279051
   },
   {
    "lang": "ja",
    "name": "日语",
    "count": 755,
-   "file": "data/char/ja.json"
+   "file": "data/char/ja.json",
+   "sha256": "db0f4520072b19ef",
+   "bytes": 43059
   },
   {
    "lang": "ru",
    "name": "俄语",
    "count": 47,
-   "file": "data/char/ru.json"
+   "file": "data/char/ru.json",
+   "sha256": "630027967098f38e",
+   "bytes": 2623
   },
   {
    "lang": "shanghai",
    "name": "上海话（旧表，已并入吴语）",
    "count": 6731,
-   "file": "data/char/shanghai.json"
+   "file": "data/char/shanghai.json",
+   "sha256": "348ec8a7799e1cfd",
+   "bytes": 377985
   },
   {
    "lang": "shaoxing",
    "name": "绍兴话（旧表，已并入吴语）",
    "count": 6423,
-   "file": "data/char/shaoxing.json"
+   "file": "data/char/shaoxing.json",
+   "sha256": "8a00d643464758d1",
+   "bytes": 362259
   },
   {
    "lang": "sichuan",
    "name": "四川话",
    "count": 4149,
-   "file": "data/char/sichuan.json"
+   "file": "data/char/sichuan.json",
+   "sha256": "9bbefbbf51d784b7",
+   "bytes": 232435
   },
   {
    "lang": "suzhou",
    "name": "苏州话（旧表，已并入吴语）",
    "count": 8206,
-   "file": "data/char/suzhou.json"
+   "file": "data/char/suzhou.json",
+   "sha256": "941c9584da77f7e3",
+   "bytes": 459784
   },
   {
    "lang": "wuu",
    "name": "吴语",
    "count": 8060,
-   "file": "data/char/wuu.json"
+   "file": "data/char/wuu.json",
+   "sha256": "c742d104b8b1867b",
+   "bytes": 452703
   },
   {
    "lang": "yue",
    "name": "粤语",
    "count": 572,
-   "file": "data/char/yue.json"
+   "file": "data/char/yue.json",
+   "sha256": "c59724bb0a8a30dc",
+   "bytes": 32946
   },
   {
    "lang": "zhuji",
    "name": "蛮讲话（温州泰顺）",
    "count": 3532,
-   "file": "data/char/zhuji.json"
+   "file": "data/char/zhuji.json",
+   "sha256": "360b13f89d4f8e7a",
+   "bytes": 199983
   }
  ]
 }
