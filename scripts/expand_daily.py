@@ -80,7 +80,8 @@ def add_entries(lang, cand, limit):
     for text, roman, source in cand:
         if len(added) >= room:
             break
-        text, roman = text.strip(), roman.strip().lower()
+        text, roman = text.strip(), roman.strip().lower().replace("’","'")
+        if not re.search(r"[^\W\d_]",text,re.UNICODE) or re.search(r"\d$",text): continue  # 垃圾/伪词条不入
         if not text or not roman or text in have or "".join(text.split()).lower() in have_norm:
             continue
         d["entries"].append({"text": text, "roman": roman, "source": source})

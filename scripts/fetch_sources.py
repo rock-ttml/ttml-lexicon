@@ -82,6 +82,7 @@ def fetch_lang(lang,limit,chunk):
         except Exception: continue
         word=str(e.get("word") or "").strip()
         if not word or word in seen or len(word)>24 or " " in word: continue
+        if not re.search(r"[^\W\d_]",word,re.UNICODE) or any(c.isdigit() for c in word): continue  # 纯标点/带数字伪词条不入
         if lang=="yue" and len(word)==1 and not ("\u4e00"<=word<="\u9fff"): continue  # 生僻扩展区单字不入词表
         roman=""
         # 粤语 forms 标 Jyutping/Yale 而非 romanization,且粤拼带声调数字:
@@ -97,7 +98,8 @@ def fetch_lang(lang,limit,chunk):
                     roman=deaccent(str(so["roman"])); break
         if not roman and re.fullmatch(r"[A-Za-zÀ-ÖØ-öø-ÿ'’-]+",word):
             roman=deaccent(word)  # 拉丁文字语言:去音符即转写
-        if not roman or not re.fullmatch(r"[a-z'’-]+|[a-z]+[1-6]( [a-z]+[1-6])*",roman): continue
+        roman=roman.replace("’","'").strip("-")
+        if not roman or not re.fullmatch(r"[a-z'-]+|[a-z]+[1-6]( [a-z]+[1-6])*",roman): continue
         d["entries"].append({"text":word,"roman":roman,"source":"wiktionary-kaikki-cc-by-sa"})
         seen.add(word); added+=1; added_entries.append({"text":word,"roman":roman,"source":"wiktionary-kaikki-cc-by-sa"})
         if len(samples)<20: samples.append(f"{word} = {roman}")

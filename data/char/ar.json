@@ -1,7 +1,7 @@
 {
  "lang": "ar",
  "name": "阿拉伯语",
- "count": 58,
+ "count": 57,
  "source": "词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）",
  "entries": [
   {
@@ -103,7 +103,7 @@
   {
    "text": "ف",
    "roman": [
-    "fa-"
+    "fa"
    ]
   },
   {
@@ -139,19 +139,13 @@
   {
    "text": "ه",
    "roman": [
-    "-hu"
+    "hu"
    ]
   },
   {
    "text": "ي",
    "roman": [
-    "ya-"
-   ]
-  },
-  {
-   "text": "۝",
-   "roman": [
-    "s"
+    "ya"
    ]
   },
   {

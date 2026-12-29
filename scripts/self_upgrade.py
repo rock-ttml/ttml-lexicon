@@ -8,14 +8,22 @@ ROOT=Path(__file__).resolve().parent.parent
 NAMES={"zh":"普通话","uk":"乌克兰语","ar":"阿拉伯语","he":"希伯来语","hi":"印地语","fa":"波斯语","mr":"马拉地语","bg":"保加利亚语","sr":"塞尔维亚语","mk":"马其顿语","be":"白俄罗斯语","id":"印尼语","ms":"马来语","tl":"他加禄语","fr":"法语","de":"德语","es":"西班牙语","pt":"葡萄牙语","it":"意大利语","nl":"荷兰语","sv":"瑞典语","tr":"土耳其语","pl":"波兰语","cs":"捷克语","da":"丹麦语","fi":"芬兰语","ro":"罗马尼亚语","hu":"匈牙利语","el":"希腊语"}
 def norm(r): return " ".join(r) if isinstance(r,list) else str(r)
 def score(e):
+    # 来源分级 + 读音合法性。拼音/闽南语声调符号、粤拼声调数字都是合法读音,不扣分
+    # (旧版一律扣分,普通话/粤语条目均分被严重低估)。
     s=0; src=str(e.get("source",""))
-    s+= 30 if src in ("seed","manual") or src.startswith("tool-") else 10 if src else 0
+    if src in ("seed","manual") or src.startswith("tool-"): s+=40
+    elif src=="dialect-words": s+=35
+    elif src.startswith("cc-") or src.startswith("musicbrainz"): s+=30
+    elif src.startswith("wiktionary"): s+=25
+    elif src.startswith("char-table"): s+=20
+    elif src: s+=15
     s+= min(int(e.get("n") or e.get("freq") or 0),20)
     r=norm(e.get("roman",""))
-    if r and r==r.lower() and not re.search(r"[\u3400-\u9fff，。！？、；：\d]",r): s+=20
-    if re.search(r"[āáǎàēéěèīíǐìōóǒòūúǔùǖǘǚǜ]",r): s-=30
+    if r and r==r.lower() and not re.search(r"[\u3400-\u9fff，。！？、；：]",r): s+=30
+    if r and re.search(r"[^\W\d_]",r): s+=10
     return s
 def main():
+    import optimize_lexicon; optimize_lexicon.main()  # 先清理/去重/冲突登记,再评分
     pruned=resolved=0; scores=[]; pruned_list=[]; resolved_list=[]
     for p in sorted((ROOT/"data").rglob("*.json")):
         if p.name=="index.json" or "meta" in p.parts: continue

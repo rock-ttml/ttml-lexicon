@@ -5,6 +5,7 @@ roman 全小写（粤拼声调数字除外仍为小写字母+数字）；contrib
 退出码非 0 表示有错误，CI 与本地共用。"""
 import json
 import re
+import unicodedata
 import sys
 from pathlib import Path
 
@@ -24,6 +25,8 @@ def check_word_file(path):
     if not isinstance(entries, list):
         errors.append(f"{path.relative_to(ROOT)}: entries 不是数组")
         return
+    if "char" in path.parts and not str(d.get("source", "")).strip():
+        errors.append(f"{path.relative_to(ROOT)}: 单字表缺文件级 source")
     if d.get("count") != len(entries):
         errors.append(f"{path.relative_to(ROOT)}: count={d.get('count')} 与 entries {len(entries)} 不一致")
     seen = set()
@@ -34,6 +37,12 @@ def check_word_file(path):
         if not text:
             errors.append(f"{path.relative_to(ROOT)}: 空 text")
             continue
+        if text != unicodedata.normalize("NFC", text):
+            errors.append(f"{path.relative_to(ROOT)}: {text} 非 NFC")
+        if not re.search(r"[^\W\d_]", text, re.UNICODE):
+            errors.append(f"{path.relative_to(ROOT)}: 垃圾词条 text 无字母 {text!r}")
+        if re.search(r"\d$", text) and re.search(r"[^\W\d_]", re.sub(r"\d+$", "", text), re.UNICODE):
+            errors.append(f"{path.relative_to(ROOT)}: 伪词条 text 带数字后缀 {text}")
         if text in seen:
             errors.append(f"{path.relative_to(ROOT)}: 重复词条 {text}")
         seen.add(text)
@@ -57,6 +66,10 @@ def check_word_file(path):
                 errors.append(f"{path.relative_to(ROOT)}: {text} roman 非全小写 {v}")
             if re.search(r"[，。！？、；：]", v):
                 errors.append(f"{path.relative_to(ROOT)}: {text} roman 含中文标点 {v}")
+            if (v.startswith("-") and not text.startswith("-")) or (v.endswith("-") and not text.endswith("-")):
+                errors.append(f"{path.relative_to(ROOT)}: {text} roman 首尾连字符残留 {v}")
+            if "’" in v or "ʼ" in v:
+                errors.append(f"{path.relative_to(ROOT)}: {text} roman 弯引号未归一 {v}")
 
 
 def check_contrib(path):
@@ -97,8 +110,12 @@ def main():
     for p in sorted((ROOT / "data" / "expressions").glob("*.json")):
         d=json.loads(p.read_text(encoding="utf-8"))
         if d.get("count")!=len(d.get("entries",[])): errors.append(f"{p.name}: count不一致")
+        seen_expr=set()
         for e in d.get("entries",[]):
             if not e.get("text") or not e.get("kind") or not e.get("source"): errors.append(f"{p.name}: 表达式缺字段 {e}")
+            k="".join(str(e.get("text","")).split()).casefold()
+            if k in seen_expr: errors.append(f"{p.name}: 表达式重复 {e.get('text')}")
+            seen_expr.add(k)
     contrib = ROOT / "contrib"
     if contrib.exists():
         for p in sorted(contrib.glob("*.json")):

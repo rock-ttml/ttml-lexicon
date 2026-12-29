@@ -58,6 +58,7 @@ def optimize_index_html(index, check=False):
 def main():
     check = "--check" in sys.argv
     if not check:
+        import optimize_lexicon; optimize_lexicon.main()
         import build_char_tables; build_char_tables.main()
         import build_index; build_index.main()
     index = json.loads((ROOT / "data" / "index.json").read_text(encoding="utf-8"))

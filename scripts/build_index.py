@@ -63,7 +63,7 @@ def readme_section(index,words,chars):
   L+=[f"| {esc(e.get('text',''))} | {esc(norm(e.get('roman','')))} | {esc(entry_name(e))} |\n" for e in recent]
  else: L+=["暂无新增记录。\n"]
  L+=["\n### ✨ 优化变化\n\n",
- f"质量评分 {summ.get('entries_scored','-')} 条（均分 {summ.get('avg_score','-')}）· 淘汰低质 {summ.get('pruned_low_quality',len(pruned))} 条 · 冲突择优 {summ.get('conflicts_resolved_high_freq',len(resolved))} 处 · 词表/单字表冲突 {st['word_char_conflicts']} 处（以词表为准）\n"]
+ f"质量评分 {summ.get('entries_scored','-')} 条（均分 {summ.get('avg_score','-')}）· 淘汰低质 {summ.get('pruned_low_quality',len(pruned))} 条 · 冲突择优 {summ.get('conflicts_resolved_high_freq',len(resolved))} 处 · 词表/单字表同字异读 {st['word_char_conflicts']} 处（方言口语读/粤语多音字，以词表为准，明细见 [data/meta/conflicts.json](data/meta/conflicts.json)）· 每日自动清理垃圾条目、规范化与去重（scripts/optimize_lexicon.py）\n"]
  for title,items in [("淘汰",pruned),("择优",resolved)]:
   if items:
    L+=[f"\n{title}：\n\n| 词 | 保留 | 淘汰 | 语言 |\n| --- | --- | --- | --- |\n"]

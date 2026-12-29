@@ -1,7 +1,7 @@
 {
  "lang": "sd",
  "name": "信德语",
- "count": 77,
+ "count": 75,
  "source": "词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）",
  "entries": [
   {
@@ -116,12 +116,6 @@
    "text": "ط",
    "roman": [
     "t"
-   ]
-  },
-  {
-   "text": "ع",
-   "roman": [
-    "'"
    ]
   },
   {
@@ -299,18 +293,6 @@
    ]
   },
   {
-   "text": "۾",
-   "roman": [
-    "me"
-   ]
-  },
-  {
-   "text": "۽",
-   "roman": [
-    "ai"
-   ]
-  },
-  {
    "text": "ؤ",
    "roman": [
     "w"
@@ -464,6 +446,12 @@
    "text": "ल",
    "roman": [
     "la"
+   ]
+  },
+  {
+   "text": "ع",
+   "roman": [
+    "'"
    ]
   }
  ]
