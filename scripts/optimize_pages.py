@@ -110,6 +110,11 @@ def optimize_index_html(index, check=False):
                       "td.roman{word-break:break-all}"
                       "td:last-child,th:last-child{white-space:nowrap;width:1%}"
                       "td:last-child .muted{display:block;white-space:nowrap;font-size:12px}", 1)
+    # 词库加速镜像自愈:大陆免VPN,同源Pages超时回退jsDelivr/gh-proxy/raw
+    if "lexicon-mirror-20261229" not in s:
+        s = s.replace("async function j(u){const r=await fetch(u,{cache:'no-store'});if(!r.ok)throw new Error(u);return r.json()}",
+            "/* lexicon-mirror-20261229 大陆免VPN:同源Pages优先,超时回退jsDelivr/gh-proxy/raw */\n"
+            "async function j(u){const bases=['','https://cdn.jsdelivr.net/gh/rock-ttml/ttml-lexicon@main/','https://gcore.jsdelivr.net/gh/rock-ttml/ttml-lexicon@main/','https://gh-proxy.com/https://raw.githubusercontent.com/rock-ttml/ttml-lexicon/main/','https://raw.githubusercontent.com/rock-ttml/ttml-lexicon/main/'];let err;for(const b of bases){try{const ctl=new AbortController();const to=setTimeout(()=>ctl.abort(),b?15000:8000);const r=await fetch(b+u,{cache:'no-store',signal:ctl.signal});clearTimeout(to);if(!r.ok)throw new Error(u);return await r.json()}catch(e){err=e}}throw err}")
     # 数据请求防缓存：每日更新后打开页面即是新统计，不吃旧缓存
     s = s.replace("const r=await fetch(u);", "const r=await fetch(u,{cache:'no-store'});")
     if not s.endswith("\n"): s += "\n"
