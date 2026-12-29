@@ -34,8 +34,8 @@ jobs:
       - name: 每日抓包公开词库源
         if: github.event_name != 'push'
         run: python3 scripts/fetch_sources.py
-        - name: 贡献词条并入
-          run: python3 scripts/merge_contrib.py
+      - name: 贡献词条并入
+        run: python3 scripts/merge_contrib.py
       - name: 词库自我升级
         run: python3 scripts/self_upgrade.py
       - name: 重建统计索引
