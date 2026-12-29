@@ -19,7 +19,7 @@ jobs:
   sync:
     if: github.actor != 'github-actions[bot]'
     runs-on: ubuntu-latest
-    timeout-minutes: 15
+    timeout-minutes: 30
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -34,9 +34,12 @@ jobs:
       - name: 从工具仓同步内置词库种子
         if: github.event_name != 'push'
         run: node scripts/sync_from_tool.mjs
-      - name: 抓取批量源
+      - name: 拉取上游词库
         if: github.event_name != 'push'
         run: python3 scripts/fetch_sources.py
+      - name: 每日扩充词库
+        if: github.event_name != 'push'
+        run: python3 scripts/expand_daily.py
       - name: 抓取音乐元数据
         if: github.event_name != 'push'
         run: python3 scripts/fetch_music_meta.py --limit 30
@@ -52,8 +55,8 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          if git diff --quiet; then echo "无变更"; exit 0; fi
-          git add data/ logs/ README.md STATS.md index.html
-          git commit -m "chore(sync): 每日词库同步与统计更新"
           git pull --rebase origin main
+          if git diff --quiet; then echo "无变更"; exit 0; fi
+          git add data logs/ README.md STATS.md index.html
+          git commit -m "chore(sync): 每日词库同步与统计更新"
           git push
