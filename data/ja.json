@@ -329,7 +329,8 @@
   {
    "text": "余所",
    "roman": "yoso",
-   "source": "tool-ja-word"
+   "source": "tool-ja-word",
+   "gloss_en": "another place; somewhere else; elsewhere"
   },
   {
    "text": "信じて",
@@ -439,7 +440,8 @@
   {
    "text": "別れ",
    "roman": "wakare",
-   "source": "tool-ja-word"
+   "source": "tool-ja-word",
+   "gloss_en": "parting, separation, farewell, goodbye"
   },
   {
    "text": "別れる",
@@ -1311,7 +1313,8 @@
   {
    "text": "染まる",
    "roman": "somaru",
-   "source": "tool-ja-word"
+   "source": "tool-ja-word",
+   "gloss_en": "to be dyed, to be stained"
   },
   {
    "text": "柳",
@@ -2132,12 +2135,15 @@
   {
    "text": "誰か",
    "roman": "dareka",
-   "source": "tool-ja-word"
+   "source": "tool-ja-word",
+   "gloss": "某人",
+   "gloss_en": "somebody, someone"
   },
   {
    "text": "誰も",
    "roman": "daremo",
-   "source": "tool-ja-word"
+   "source": "tool-ja-word",
+   "gloss_en": "no one, nobody"
   },
   {
    "text": "赤い",
@@ -5654,7 +5660,8 @@
   {
    "text": "ちぇ",
    "roman": "che",
-   "source": "char-table:工具内置假名表+汉字读音兜底表"
+   "source": "char-table:工具内置假名表+汉字读音兜底表",
+   "gloss_en": "The hiragana syllable ちぇ (che). Its equivalent in katakana is チェ (che)."
   },
   {
    "text": "ちゃ",

@@ -2,12 +2,12 @@
  "generated": "2026-12-29",
  "tool": "https://rock-ttml.github.io/ttml-editor/",
  "stats": {
-  "word_langs": 87,
-  "word_entries": 129793,
-  "word_entries_dedup": 129261,
-  "char_langs": 87,
-  "char_entries": 83523,
-  "char_entries_dedup": 63643,
+  "word_langs": 86,
+  "word_entries": 126793,
+  "word_entries_dedup": 126261,
+  "char_langs": 86,
+  "char_entries": 79958,
+  "char_entries_dedup": 60078,
   "wuu_display": {
    "word": 3077,
    "word_multi": 87,
@@ -16,13 +16,13 @@
    "char": 9668,
    "char_raw_sum": 29548
   },
-  "gloss_entries": 120324,
+  "gloss_entries": 117351,
   "expression_entries": 1544,
   "contrib_files": 0,
   "expected_langs": 46,
   "covered_langs": 46,
   "missing_langs": [],
-  "word_char_conflicts": 919
+  "word_char_conflicts": 829
  },
  "word_tables": [
   {
@@ -318,8 +318,8 @@
    "name": "日语",
    "count": 2599,
    "file": "data/ja.json",
-   "sha256": "ce8fe6a86e4f4802",
-   "bytes": 426150
+   "sha256": "c34adae5d4793f0b",
+   "bytes": 426499
   },
   {
    "lang": "kl",
@@ -704,14 +704,6 @@
    "file": "data/zh.json",
    "sha256": "fd9c23d6c82706b1",
    "bytes": 495001
-  },
-  {
-   "lang": "zhuji",
-   "name": "蛮讲话（温州泰顺）",
-   "count": 3000,
-   "file": "data/zhuji.json",
-   "sha256": "23f5cd8c650a9976",
-   "bytes": 645963
   },
   {
    "lang": "zu",
@@ -1402,14 +1394,6 @@
    "file": "data/char/zh.json",
    "sha256": "b6ea451f04d24c6b",
    "bytes": 342526
-  },
-  {
-   "lang": "zhuji",
-   "name": "蛮讲话（温州泰顺）",
-   "count": 3565,
-   "file": "data/char/zhuji.json",
-   "sha256": "3c84a10f27cbf297",
-   "bytes": 201825
   },
   {
    "lang": "zu",
