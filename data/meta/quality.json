@@ -1,6 +1,6 @@
 {
- "entries_scored": 64525,
- "avg_score": 20.5,
+ "entries_scored": 64825,
+ "avg_score": 20.6,
  "pruned_low_quality": 0,
  "conflicts_resolved_high_freq": 0,
  "word_char_conflicts": 740,
@@ -23,9 +23,6 @@
   "de",
   "es",
   "pt",
-  "it",
-  "nl",
-  "sv",
   "tr",
   "pl",
   "cs",

@@ -103,24 +103,6 @@
    "prompt": "为葡萄牙语(pt)歌词注音生成50个高频词条,格式 text/roman(全小写拉丁转写,无声调符号)/source=ai-seed,逐条核实后经PR入仓,不得编造读音。"
   },
   {
-   "lang": "it",
-   "name": "意大利语",
-   "status": "awaiting-llm-seed",
-   "prompt": "为意大利语(it)歌词注音生成50个高频词条,格式 text/roman(全小写拉丁转写,无声调符号)/source=ai-seed,逐条核实后经PR入仓,不得编造读音。"
-  },
-  {
-   "lang": "nl",
-   "name": "荷兰语",
-   "status": "awaiting-llm-seed",
-   "prompt": "为荷兰语(nl)歌词注音生成50个高频词条,格式 text/roman(全小写拉丁转写,无声调符号)/source=ai-seed,逐条核实后经PR入仓,不得编造读音。"
-  },
-  {
-   "lang": "sv",
-   "name": "瑞典语",
-   "status": "awaiting-llm-seed",
-   "prompt": "为瑞典语(sv)歌词注音生成50个高频词条,格式 text/roman(全小写拉丁转写,无声调符号)/source=ai-seed,逐条核实后经PR入仓,不得编造读音。"
-  },
-  {
    "lang": "tr",
    "name": "土耳其语",
    "status": "awaiting-llm-seed",
