@@ -3,7 +3,7 @@
  "tool": "https://rock-ttml.github.io/ttml-editor/",
  "stats": {
   "word_langs": 44,
-  "word_entries": 28734,
+  "word_entries": 43510,
   "char_langs": 15,
   "char_entries": 69791,
   "contrib_files": 0,
@@ -60,10 +60,10 @@
   {
    "lang": "el",
    "name": "希腊语",
-   "count": 60,
+   "count": 3060,
    "file": "data/el.json",
-   "sha256": "22ce81607fcaf6ee",
-   "bytes": 7082
+   "sha256": "45d5315ce0803a3c",
+   "bytes": 317864
   },
   {
    "lang": "en",
@@ -196,10 +196,10 @@
   {
    "lang": "ko",
    "name": "韩语",
-   "count": 239,
+   "count": 1574,
    "file": "data/ko.json",
-   "sha256": "7fc41367addbe4f0",
-   "bytes": 21363
+   "sha256": "fce51cad4a2d3463",
+   "bytes": 147785
   },
   {
    "lang": "mi",
@@ -212,10 +212,10 @@
   {
    "lang": "nan",
    "name": "闽南语",
-   "count": 178,
+   "count": 1627,
    "file": "data/nan.json",
-   "sha256": "594081a1133edcd7",
-   "bytes": 13768
+   "sha256": "ffe8bb97fac75f49",
+   "bytes": 153592
   },
   {
    "lang": "nl",
@@ -260,10 +260,10 @@
   {
    "lang": "ru",
    "name": "俄语",
-   "count": 69,
+   "count": 2032,
    "file": "data/ru.json",
-   "sha256": "ac09056a9fa4adb5",
-   "bytes": 6322
+   "sha256": "cf4efafdf98cb423",
+   "bytes": 204734
   },
   {
    "lang": "shanghai",
@@ -316,10 +316,10 @@
   {
    "lang": "th",
    "name": "泰语",
-   "count": 85,
+   "count": 3085,
    "file": "data/th.json",
-   "sha256": "fd336167084966cb",
-   "bytes": 8978
+   "sha256": "1bb352c31ea3d009",
+   "bytes": 332586
   },
   {
    "lang": "to",
@@ -332,18 +332,18 @@
   {
    "lang": "uk",
    "name": "乌克兰语",
-   "count": 152,
+   "count": 2687,
    "file": "data/uk.json",
-   "sha256": "3686d87f857d5648",
-   "bytes": 15927
+   "sha256": "993de07b0c1d7138",
+   "bytes": 267228
   },
   {
    "lang": "vi",
    "name": "越南语",
-   "count": 40,
+   "count": 1534,
    "file": "data/vi.json",
-   "sha256": "2c525b77b095e986",
-   "bytes": 3035
+   "sha256": "4fe65a8ad55aa58a",
+   "bytes": 136549
   },
   {
    "lang": "wuu",

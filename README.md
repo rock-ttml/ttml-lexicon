@@ -10,7 +10,7 @@
 <!-- lexicon-auto:start -->
 ## 词库一览
 
-**28,734** 条词表 · **69,791** 字单字表 · 覆盖 **27/46** 种语言 · 更新 2026-12-29
+**43,510** 条词表 · **69,791** 字单字表 · 覆盖 **27/46** 种语言 · 更新 2026-12-29
 
 ### 🆕 最近新增
 
@@ -18,16 +18,16 @@
 
 | 词 | 读音 | 语言 |
 | --- | --- | --- |
-| X | x | 韩语 |
-| OK | ok | 韩语 |
-| 明日 | myeong'il | 韩语 |
-| 安心 | ansim | 韩语 |
-| 安全 | anjeon | 韩语 |
-| 美德 | mideok | 韩语 |
-| 여자 | yeoja | 韩语 |
-| 여성 | yeoseong | 韩语 |
-| 引退 | intoe | 韩语 |
-| 引力 | illyeok | 韩语 |
+| in | in | 闽南语 |
+| sun | sun | 闽南语 |
+| it | it | 闽南语 |
+| pit | pit | 闽南语 |
+| at | at | 闽南语 |
+| ban | ban | 闽南语 |
+| bat | bat | 闽南语 |
+| chat | chat | 闽南语 |
+| ke | ke | 闽南语 |
+| hit | hit | 闽南语 |
 
 ### ✨ 优化变化
 
@@ -63,16 +63,20 @@
 | [赣语](data/gan.json) | 109 | 3,859 |
 | [蛮讲话（温州泰顺）](data/zhuji.json) | 149 | 3,532 |
 | [日语](data/ja.json) | 2,626 | 755 |
+| [希腊语](data/el.json) | 3,060 | 36 |
+| [泰语](data/th.json) | 3,085 | 0 |
 | [希伯来语](data/he.json) | 3,030 | 0 |
 | [普通话](data/zh.json) | 3,000 | 0 |
 | [印地语](data/hi.json) | 2,876 | 0 |
-| [韩语](data/ko.json) | 239 | 0 |
+| [乌克兰语](data/uk.json) | 2,687 | 0 |
+| [俄语](data/ru.json) | 2,032 | 47 |
+| [闽南语](data/nan.json) | 1,627 | 0 |
+| [韩语](data/ko.json) | 1,574 | 0 |
+| [越南语](data/vi.json) | 1,534 | 0 |
 | [意大利语](data/it.json) | 200 | 0 |
 | [荷兰语](data/nl.json) | 200 | 0 |
 | [瑞典语](data/sv.json) | 200 | 0 |
-| [闽南语](data/nan.json) | 178 | 0 |
 | [古苗语](data/gumiao.json) | 174 | 0 |
-| [乌克兰语](data/uk.json) | 152 | 0 |
 | [切罗基语](data/chr.json) | 150 | 0 |
 | [斐济语](data/fj.json) | 150 | 0 |
 | [夏威夷语](data/haw.json) | 150 | 0 |
@@ -86,11 +90,7 @@
 | [萨摩亚语](data/sm.json) | 149 | 0 |
 | [因纽特语](data/iu.json) | 143 | 0 |
 | [苗语](data/hmn.json) | 142 | 0 |
-| [俄语](data/ru.json) | 69 | 47 |
 | [匈牙利语](data/hu.json) | 100 | 0 |
-| [希腊语](data/el.json) | 60 | 36 |
-| [泰语](data/th.json) | 85 | 0 |
-| [越南语](data/vi.json) | 40 | 0 |
 
 已建表待积累：英语、西班牙语（歌词库出现或抓包到即自动填充）
 
