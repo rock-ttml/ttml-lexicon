@@ -11,9 +11,73 @@
 - **翻译区**（翻译设置 → 翻译学习词库）：入口链本仓库；手动修正的翻译自动存本机，点「生成翻译」时先用学习词条填空行再生成其余。
 - 大模型补读成功、手动修正的注音/翻译存**本机**学习词库（按语言分库、不自动上传）。**一键贡献歌词时自动同步注音**：登录 GitHub 点「贡献歌词」成功后，本首歌的注音词条自动同步到本仓库 `contrib/<用户名>.json`（有写权限直推、无写权限自动 fork 提 PR），不用额外操作，失败不阻断歌词贡献；只传所贡献歌词的注音词条，不上传整份本机学习词库。
 
-> ## 👀 [打开词库展示页（最近新增 · 优化变化 · 各语言条数样例 · 搜索）](https://rock-ttml.github.io/ttml-lexicon/)
->
-> 点进去即可看：最近新增词条（日期/语言/词/读音/来源）、优化择优/淘汰变化、各语言条数与样例、全文搜索。
+<!-- lexicon-auto:start -->
+## 词库一览（自动更新）
+
+更新：2026-12-29 · 词表 22 种语言 2853 条 · 单字表 15 种语言 61672 字 · 覆盖 19/46 种注音语言 · [最新抓包日志](logs/fetch/latest.md) · [全部日志](logs/fetch/README.md) · [Actions](https://github.com/rock-ttml/ttml-lexicon/actions/workflows/sync.yml)
+
+### 🆕 最近新增
+
+| 日期 | 语言 | 词 | 读音 | 来源 |
+| --- | --- | --- | --- | --- |
+| 2026-12-29 | 乌克兰语 | гедоніст | hedonist | wiktionary-kaikki-cc-by-sa |
+| 2026-12-29 | 乌克兰语 | витягнутий | vytjahnutyj | wiktionary-kaikki-cc-by-sa |
+| 2026-12-29 | 乌克兰语 | витягувати | vytjahuvaty | wiktionary-kaikki-cc-by-sa |
+| 2026-12-29 | 乌克兰语 | висовувати | vysovuvaty | wiktionary-kaikki-cc-by-sa |
+| 2026-12-29 | 乌克兰语 | озія | ozija | wiktionary-kaikki-cc-by-sa |
+| 2026-12-29 | 乌克兰语 | дейтерій | dejterij | wiktionary-kaikki-cc-by-sa |
+| 2026-12-29 | 乌克兰语 | їда | jida | wiktionary-kaikki-cc-by-sa |
+| 2026-12-29 | 乌克兰语 | їдою | jidoju | wiktionary-kaikki-cc-by-sa |
+| 2026-12-29 | 乌克兰语 | їді | jidi | wiktionary-kaikki-cc-by-sa |
+| 2026-12-29 | 乌克兰语 | їди | jidy | wiktionary-kaikki-cc-by-sa |
+| 2026-12-29 | 乌克兰语 | дзвеніти | dzvenity | wiktionary-kaikki-cc-by-sa |
+| 2026-12-29 | 乌克兰语 | хлібозаготівля | xlibozahotivlja | wiktionary-kaikki-cc-by-sa |
+| 2026-12-29 | 乌克兰语 | жіночка | zinocka | wiktionary-kaikki-cc-by-sa |
+| 2026-12-29 | 乌克兰语 | піжама | pizama | wiktionary-kaikki-cc-by-sa |
+| 2026-12-29 | 乌克兰语 | жадати | zadaty | wiktionary-kaikki-cc-by-sa |
+| 2026-12-29 | 乌克兰语 | єство | jestvo | wiktionary-kaikki-cc-by-sa |
+| 2026-12-29 | 乌克兰语 | кордоні | kordoni | wiktionary-kaikki-cc-by-sa |
+| 2026-12-29 | 乌克兰语 | дурками | durkamy | wiktionary-kaikki-cc-by-sa |
+| 2026-12-29 | 乌克兰语 | дурком | durkom | wiktionary-kaikki-cc-by-sa |
+| 2026-12-29 | 乌克兰语 | зернами | zernamy | wiktionary-kaikki-cc-by-sa |
+
+### ✨ 优化变化
+
+- 质量评分：64525 条，均分 20.5
+- 淘汰低质：0 条 · 冲突择优：0 处 · 词表/单字表冲突：740 处（以词表读音为准）
+- 本次无淘汰/择优明细。
+
+### 🌐 各语言条数
+
+| 语言 | 代码 | 词表 | 单字表 | 文件 |
+| --- | --- | ---: | ---: | --- |
+| 苏州话（旧表，已并入吴语） | `suzhou` | 139 | 8206 | [data/suzhou.json](data/suzhou.json) |
+| 吴语 | `wuu` | 126 | 8060 | [data/wuu.json](data/wuu.json) |
+| 上海话（旧表，已并入吴语） | `shanghai` | 132 | 6731 | [data/shanghai.json](data/shanghai.json) |
+| 绍兴话（旧表，已并入吴语） | `shaoxing` | 141 | 6423 | [data/shaoxing.json](data/shaoxing.json) |
+| 晋语 | `cjy` | 109 | 5036 | [data/cjy.json](data/cjy.json) |
+| 湘语 | `hsn` | 111 | 4979 | [data/hsn.json](data/hsn.json) |
+| 东北话 | `dongbei` | 118 | 4900 | [data/dongbei.json](data/dongbei.json) |
+| 客家话 | `hak` | 104 | 4387 | [data/hak.json](data/hak.json) |
+| 四川话 | `sichuan` | 139 | 4149 | [data/sichuan.json](data/sichuan.json) |
+| 赣语 | `gan` | 109 | 3859 | [data/gan.json](data/gan.json) |
+| 蛮讲话（温州泰顺） | `zhuji` | 149 | 3532 | [data/zhuji.json](data/zhuji.json) |
+| 日语 | `ja` | 436 | 755 | [data/ja.json](data/ja.json) |
+| 粤语 | `yue` | 165 | 572 | [data/yue.json](data/yue.json) |
+| 越白（旧表，已并入吴语） | `yuebai` | 197 | 0 | [data/yuebai.json](data/yuebai.json) |
+| 闽南语 | `nan` | 178 | 0 | [data/nan.json](data/nan.json) |
+| 古苗语 | `gumiao` | 174 | 0 | [data/gumiao.json](data/gumiao.json) |
+| 苗语 | `hmn` | 142 | 0 | [data/hmn.json](data/hmn.json) |
+| 俄语 | `ru` | 39 | 47 | [data/ru.json](data/ru.json) |
+| 韩语 | `ko` | 45 | 0 | [data/ko.json](data/ko.json) |
+| 泰语 | `th` | 40 | 0 | [data/th.json](data/th.json) |
+| 越南语 | `vi` | 40 | 0 | [data/vi.json](data/vi.json) |
+| 希腊语 | `el` | 0 | 36 | [data/char/el.json](data/char/el.json) |
+| 乌克兰语 | `uk` | 20 | 0 | [data/uk.json](data/uk.json) |
+
+缺口语言（暂无种子，靠抓包/大模型补读/贡献积累）：zh、ar、he、hi、fa、mr、bg、sr、mk、be、id、ms、tl、fr、de、es、pt、it、nl、sv、tr、pl、cs、da、fi、ro、hu
+
+<!-- lexicon-auto:end -->
 
 ## 结构
 
