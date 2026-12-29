@@ -1,7 +1,7 @@
 {
  "lang": "sd",
  "name": "信德语",
- "count": 1550,
+ "count": 1547,
  "entries": [
   {
    "text": "صبح",
@@ -375,7 +375,7 @@
   },
   {
    "text": "يعني",
-   "roman": "ya’ni",
+   "roman": "ya'ni",
    "source": "wiktionary-kaikki-cc-by-sa"
   },
   {
@@ -841,11 +841,6 @@
   {
    "text": "ط",
    "roman": "t",
-   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）"
-  },
-  {
-   "text": "ع",
-   "roman": "'",
    "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）"
   },
   {
@@ -1911,16 +1906,6 @@
   {
    "text": "حوض",
    "roman": "hauzu",
-   "source": "wiktionary-kaikki-cc-by-sa"
-  },
-  {
-   "text": "۾",
-   "roman": "me",
-   "source": "wiktionary-kaikki-cc-by-sa"
-  },
-  {
-   "text": "۽",
-   "roman": "ai",
    "source": "wiktionary-kaikki-cc-by-sa"
   },
   {

@@ -1,7 +1,7 @@
 {
  "lang": "ja",
  "name": "日语",
- "count": 2626,
+ "count": 2581,
  "entries": [
   {
    "text": "ありがとう",
@@ -4564,28 +4564,8 @@
    "source": "char-table:工具内置假名表+汉字读音兜底表"
   },
   {
-   "text": "今2",
-   "roman": "ima",
-   "source": "char-table:工具内置假名表+汉字读音兜底表"
-  },
-  {
    "text": "写真",
    "roman": "shashin",
-   "source": "char-table:工具内置假名表+汉字读音兜底表"
-  },
-  {
-   "text": "刻2",
-   "roman": "koku",
-   "source": "char-table:工具内置假名表+汉字读音兜底表"
-  },
-  {
-   "text": "嘘2",
-   "roman": "uso",
-   "source": "char-table:工具内置假名表+汉字读音兜底表"
-  },
-  {
-   "text": "太2",
-   "roman": "futo",
    "source": "char-table:工具内置假名表+汉字读音兜底表"
   },
   {
@@ -4599,18 +4579,8 @@
    "source": "char-table:工具内置假名表+汉字读音兜底表"
   },
   {
-   "text": "始2",
-   "roman": "hajime",
-   "source": "char-table:工具内置假名表+汉字读音兜底表"
-  },
-  {
    "text": "屋根",
    "roman": "yane",
-   "source": "char-table:工具内置假名表+汉字读音兜底表"
-  },
-  {
-   "text": "度2",
-   "roman": "tabi",
    "source": "char-table:工具内置假名表+汉字读音兜底表"
   },
   {
@@ -4624,48 +4594,13 @@
    "source": "char-table:工具内置假名表+汉字读音兜底表"
   },
   {
-   "text": "怒2",
-   "roman": "ikari",
-   "source": "char-table:工具内置假名表+汉字读音兜底表"
-  },
-  {
    "text": "恐怖",
    "roman": "kyoufu",
    "source": "char-table:工具内置假名表+汉字读音兜底表"
   },
   {
-   "text": "折2",
-   "roman": "ori",
-   "source": "char-table:工具内置假名表+汉字读音兜底表"
-  },
-  {
-   "text": "明2",
-   "roman": "ashita",
-   "source": "char-table:工具内置假名表+汉字读音兜底表"
-  },
-  {
-   "text": "曲2",
-   "roman": "kyoku",
-   "source": "char-table:工具内置假名表+汉字读音兜底表"
-  },
-  {
-   "text": "月2",
-   "roman": "tsuki",
-   "source": "char-table:工具内置假名表+汉字读音兜底表"
-  },
-  {
    "text": "期待",
    "roman": "kitai",
-   "source": "char-table:工具内置假名表+汉字读音兜底表"
-  },
-  {
-   "text": "本2",
-   "roman": "hon",
-   "source": "char-table:工具内置假名表+汉字读音兜底表"
-  },
-  {
-   "text": "止2",
-   "roman": "yame",
    "source": "char-table:工具内置假名表+汉字读音兜底表"
   },
   {
@@ -4679,43 +4614,13 @@
    "source": "char-table:工具内置假名表+汉字读音兜底表"
   },
   {
-   "text": "自2",
-   "roman": "mizuka",
-   "source": "char-table:工具内置假名表+汉字读音兜底表"
-  },
-  {
-   "text": "静2",
-   "roman": "shizuka",
-   "source": "char-table:工具内置假名表+汉字读音兜底表"
-  },
-  {
    "text": "黄昏",
    "roman": "tasogare",
    "source": "char-table:工具内置假名表+汉字读音兜底表"
   },
   {
-   "text": "天使2",
-   "roman": "tenshi",
-   "source": "char-table:工具内置假名表+汉字读音兜底表"
-  },
-  {
-   "text": "希望2",
-   "roman": "kibou",
-   "source": "char-table:工具内置假名表+汉字读音兜底表"
-  },
-  {
    "text": "真夜中",
    "roman": "mayonaka",
-   "source": "char-table:工具内置假名表+汉字读音兜底表"
-  },
-  {
-   "text": "部屋2",
-   "roman": "heya",
-   "source": "char-table:工具内置假名表+汉字读音兜底表"
-  },
-  {
-   "text": "魔法2",
-   "roman": "mahou",
    "source": "char-table:工具内置假名表+汉字读音兜底表"
   },
   {
@@ -5629,43 +5534,8 @@
    "source": "char-table:工具内置假名表+汉字读音兜底表"
   },
   {
-   "text": "側2",
-   "roman": "gawa",
-   "source": "char-table:工具内置假名表+汉字读音兜底表"
-  },
-  {
-   "text": "傷2",
-   "roman": "kizu",
-   "source": "char-table:工具内置假名表+汉字读音兜底表"
-  },
-  {
-   "text": "僕2",
-   "roman": "boku",
-   "source": "char-table:工具内置假名表+汉字读音兜底表"
-  },
-  {
-   "text": "動2",
-   "roman": "ugo",
-   "source": "char-table:工具内置假名表+汉字读音兜底表"
-  },
-  {
-   "text": "夢2",
-   "roman": "yume",
-   "source": "char-table:工具内置假名表+汉字读音兜底表"
-  },
-  {
-   "text": "夢3",
-   "roman": "yume",
-   "source": "char-table:工具内置假名表+汉字读音兜底表"
-  },
-  {
    "text": "悪魔",
    "roman": "akuma",
-   "source": "char-table:工具内置假名表+汉字读音兜底表"
-  },
-  {
-   "text": "愛2",
-   "roman": "ai",
    "source": "char-table:工具内置假名表+汉字读音兜底表"
   },
   {
@@ -5674,103 +5544,13 @@
    "source": "char-table:工具内置假名表+汉字读音兜底表"
   },
   {
-   "text": "熱2",
-   "roman": "netsu",
-   "source": "char-table:工具内置假名表+汉字读音兜底表"
-  },
-  {
    "text": "真実",
    "roman": "shinjitsu",
    "source": "char-table:工具内置假名表+汉字读音兜底表"
   },
   {
-   "text": "終2",
-   "roman": "owari",
-   "source": "char-table:工具内置假名表+汉字读音兜底表"
-  },
-  {
    "text": "絶望",
    "roman": "zetsubou",
-   "source": "char-table:工具内置假名表+汉字读音兜底表"
-  },
-  {
-   "text": "葉2",
-   "roman": "ha",
-   "source": "char-table:工具内置假名表+汉字读音兜底表"
-  },
-  {
-   "text": "覚2",
-   "roman": "same",
-   "source": "char-table:工具内置假名表+汉字读音兜底表"
-  },
-  {
-   "text": "記2",
-   "roman": "ki",
-   "source": "char-table:工具内置假名表+汉字读音兜底表"
-  },
-  {
-   "text": "話2",
-   "roman": "hanashi",
-   "source": "char-table:工具内置假名表+汉字读音兜底表"
-  },
-  {
-   "text": "話3",
-   "roman": "wa",
-   "source": "char-table:工具内置假名表+汉字读音兜底表"
-  },
-  {
-   "text": "運2",
-   "roman": "un",
-   "source": "char-table:工具内置假名表+汉字读音兜底表"
-  },
-  {
-   "text": "遠2",
-   "roman": "too",
-   "source": "char-table:工具内置假名表+汉字读音兜底表"
-  },
-  {
-   "text": "長2",
-   "roman": "naga",
-   "source": "char-table:工具内置假名表+汉字读音兜底表"
-  },
-  {
-   "text": "間2",
-   "roman": "aida",
-   "source": "char-table:工具内置假名表+汉字读音兜底表"
-  },
-  {
-   "text": "際2",
-   "roman": "sai",
-   "source": "char-table:工具内置假名表+汉字读音兜底表"
-  },
-  {
-   "text": "頭2",
-   "roman": "atama",
-   "source": "char-table:工具内置假名表+汉字读音兜底表"
-  },
-  {
-   "text": "願2",
-   "roman": "nega",
-   "source": "char-table:工具内置假名表+汉字读音兜底表"
-  },
-  {
-   "text": "風2",
-   "roman": "kaze",
-   "source": "char-table:工具内置假名表+汉字读音兜底表"
-  },
-  {
-   "text": "馬2",
-   "roman": "uma",
-   "source": "char-table:工具内置假名表+汉字读音兜底表"
-  },
-  {
-   "text": "魚2",
-   "roman": "sakana",
-   "source": "char-table:工具内置假名表+汉字读音兜底表"
-  },
-  {
-   "text": "鳥2",
-   "roman": "tori",
    "source": "char-table:工具内置假名表+汉字读音兜底表"
   },
   {
@@ -7170,7 +6950,7 @@
   },
   {
    "text": "こん",
-   "roman": "-kon",
+   "roman": "kon",
    "source": "wiktionary-kaikki-cc-by-sa"
   },
   {
@@ -7356,11 +7136,6 @@
   {
    "text": "〇",
    "roman": "zero",
-   "source": "wiktionary-kaikki-cc-by-sa"
-  },
-  {
-   "text": "○",
-   "roman": "maru",
    "source": "wiktionary-kaikki-cc-by-sa"
   },
   {
@@ -7645,7 +7420,7 @@
   },
   {
    "text": "体",
-   "roman": "-tai",
+   "roman": "tai",
    "source": "wiktionary-kaikki-cc-by-sa"
   },
   {
@@ -7660,7 +7435,7 @@
   },
   {
    "text": "佩",
-   "roman": "-hai",
+   "roman": "hai",
    "source": "wiktionary-kaikki-cc-by-sa"
   },
   {
@@ -7910,7 +7685,7 @@
   },
   {
    "text": "具",
-   "roman": "-gu",
+   "roman": "gu",
    "source": "wiktionary-kaikki-cc-by-sa"
   },
   {
@@ -7930,7 +7705,7 @@
   },
   {
    "text": "冊",
-   "roman": "-satsu",
+   "roman": "satsu",
    "source": "wiktionary-kaikki-cc-by-sa"
   },
   {
@@ -8050,7 +7825,7 @@
   },
   {
    "text": "則",
-   "roman": "-soku",
+   "roman": "soku",
    "source": "wiktionary-kaikki-cc-by-sa"
   },
   {
@@ -8185,7 +7960,7 @@
   },
   {
    "text": "匹",
-   "roman": "-hiki",
+   "roman": "hiki",
    "source": "wiktionary-kaikki-cc-by-sa"
   },
   {
@@ -8330,7 +8105,7 @@
   },
   {
    "text": "台",
-   "roman": "-dai",
+   "roman": "dai",
    "source": "wiktionary-kaikki-cc-by-sa"
   },
   {
@@ -8350,7 +8125,7 @@
   },
   {
    "text": "合",
-   "roman": "-go",
+   "roman": "go",
    "source": "wiktionary-kaikki-cc-by-sa"
   },
   {
@@ -8465,7 +8240,7 @@
   },
   {
    "text": "問",
-   "roman": "-mon",
+   "roman": "mon",
    "source": "wiktionary-kaikki-cc-by-sa"
   },
   {
@@ -8570,7 +8345,7 @@
   },
   {
    "text": "囲",
-   "roman": "-wi",
+   "roman": "wi",
    "source": "wiktionary-kaikki-cc-by-sa"
   },
   {
@@ -9075,7 +8850,7 @@
   },
   {
    "text": "宇",
-   "roman": "-u",
+   "roman": "u",
    "source": "wiktionary-kaikki-cc-by-sa"
   },
   {
@@ -9375,7 +9150,7 @@
   },
   {
    "text": "巡",
-   "roman": "-jun",
+   "roman": "jun",
    "source": "wiktionary-kaikki-cc-by-sa"
   },
   {
@@ -9900,7 +9675,7 @@
   },
   {
    "text": "投",
-   "roman": "-to",
+   "roman": "to",
    "source": "wiktionary-kaikki-cc-by-sa"
   },
   {
@@ -9910,7 +9685,7 @@
   },
   {
    "text": "択",
-   "roman": "-taku",
+   "roman": "taku",
    "source": "wiktionary-kaikki-cc-by-sa"
   },
   {
@@ -9950,7 +9725,7 @@
   },
   {
    "text": "挺",
-   "roman": "-cho",
+   "roman": "cho",
    "source": "wiktionary-kaikki-cc-by-sa"
   },
   {
@@ -10035,7 +9810,7 @@
   },
   {
    "text": "敗",
-   "roman": "-hai",
+   "roman": "hai",
    "source": "wiktionary-kaikki-cc-by-sa"
   },
   {
@@ -10230,7 +10005,7 @@
   },
   {
    "text": "服",
-   "roman": "-fuku",
+   "roman": "fuku",
    "source": "wiktionary-kaikki-cc-by-sa"
   },
   {
@@ -10325,7 +10100,7 @@
   },
   {
    "text": "杯",
-   "roman": "-hai",
+   "roman": "hai",
    "source": "wiktionary-kaikki-cc-by-sa"
   },
   {
@@ -10360,7 +10135,7 @@
   },
   {
    "text": "果",
-   "roman": "-kwa",
+   "roman": "kwa",
    "source": "wiktionary-kaikki-cc-by-sa"
   },
   {
@@ -10485,7 +10260,7 @@
   },
   {
    "text": "校",
-   "roman": "-ko",
+   "roman": "ko",
    "source": "wiktionary-kaikki-cc-by-sa"
   },
   {
@@ -10645,7 +10420,7 @@
   },
   {
    "text": "棟",
-   "roman": "-mune",
+   "roman": "mune",
    "source": "wiktionary-kaikki-cc-by-sa"
   },
   {
@@ -11105,7 +10880,7 @@
   },
   {
    "text": "泊",
-   "roman": "-haku",
+   "roman": "haku",
    "source": "wiktionary-kaikki-cc-by-sa"
   },
   {
@@ -11165,7 +10940,7 @@
   },
   {
    "text": "浪",
-   "roman": "-ro",
+   "roman": "ro",
    "source": "wiktionary-kaikki-cc-by-sa"
   },
   {
@@ -11755,7 +11530,7 @@
   },
   {
    "text": "疋",
-   "roman": "-hiki",
+   "roman": "hiki",
    "source": "wiktionary-kaikki-cc-by-sa"
   },
   {
@@ -11915,7 +11690,7 @@
   },
   {
    "text": "盤",
-   "roman": "-ban",
+   "roman": "ban",
    "source": "wiktionary-kaikki-cc-by-sa"
   },
   {
@@ -12270,7 +12045,7 @@
   },
   {
    "text": "竿",
-   "roman": "-kan",
+   "roman": "kan",
    "source": "wiktionary-kaikki-cc-by-sa"
   },
   {
@@ -12650,7 +12425,7 @@
   },
   {
    "text": "絇",
-   "roman": "-suga",
+   "roman": "suga",
    "source": "wiktionary-kaikki-cc-by-sa"
   },
   {

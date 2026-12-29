@@ -1,7 +1,7 @@
 {
  "lang": "yue",
  "name": "粤语",
- "count": 12000,
+ "count": 11998,
  "entries": [
   {
    "text": "一世",
@@ -384,11 +384,6 @@
    "source": "seed"
   },
   {
-   "text": "快樂2",
-   "roman": "faai3 lok6",
-   "source": "tool-yue-word"
-  },
-  {
    "text": "思念",
    "roman": "si1 nim6",
    "source": "seed"
@@ -730,11 +725,6 @@
   },
   {
    "text": "邊度",
-   "roman": "bin1 dou6",
-   "source": "tool-yue-word"
-  },
-  {
-   "text": "邊度2",
    "roman": "bin1 dou6",
    "source": "tool-yue-word"
   },

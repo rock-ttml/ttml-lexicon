@@ -1,0 +1,1625 @@
+{
+ "updated": "2026-12-29",
+ "note": "词表/单字表同字异读登记:不删数据,工具取词表读音优先、单字表兜底;方言多为口语读vs文读、粤语多为多音字,两边都可能是对的,供人工核对。",
+ "word_char_conflicts": 829,
+ "by_lang": {
+  "cjy": 87,
+  "dongbei": 52,
+  "gan": 49,
+  "hak": 32,
+  "hsn": 70,
+  "shanghai": 66,
+  "shaoxing": 86,
+  "sichuan": 71,
+  "suzhou": 72,
+  "wuu": 65,
+  "yue": 89,
+  "zhuji": 90
+ },
+ "samples": [
+  {
+   "lang": "cjy",
+   "text": "买",
+   "word_roman": "mai",
+   "word_source": "dialect-words",
+   "char_roman": "maee",
+   "kind": "方言口语读(词表)vs文读(单字表)"
+  },
+  {
+   "lang": "cjy",
+   "text": "人",
+   "word_roman": "ren",
+   "word_source": "dialect-words",
+   "char_roman": "zeng",
+   "kind": "方言口语读(词表)vs文读(单字表)"
+  },
+  {
+   "lang": "cjy",
+   "text": "來",
+   "word_roman": "lai",
+   "word_source": "dialect-words",
+   "char_roman": "laee",
+   "kind": "方言口语读(词表)vs文读(单字表)"
+  },
+  {
+   "lang": "cjy",
+   "text": "关",
+   "word_roman": "guan",
+   "word_source": "dialect-words",
+   "char_roman": "guaen",
+   "kind": "方言口语读(词表)vs文读(单字表)"
+  },
+  {
+   "lang": "cjy",
+   "text": "出",
+   "word_roman": "chu",
+   "word_source": "dialect-words",
+   "char_roman": "zhueq",
+   "kind": "方言口语读(词表)vs文读(单字表)"
+  },
+  {
+   "lang": "cjy",
+   "text": "去",
+   "word_roman": "qu",
+   "word_source": "dialect-words",
+   "char_roman": "keq",
+   "kind": "方言口语读(词表)vs文读(单字表)"
+  },
+  {
+   "lang": "cjy",
+   "text": "吃",
+   "word_roman": "chi",
+   "word_source": "dialect-words",
+   "char_roman": "zheq",
+   "kind": "方言口语读(词表)vs文读(单字表)"
+  },
+  {
+   "lang": "cjy",
+   "text": "听",
+   "word_roman": "ting",
+   "word_source": "dialect-words",
+   "char_roman": "ti",
+   "kind": "方言口语读(词表)vs文读(单字表)"
+  },
+  {
+   "lang": "cjy",
+   "text": "命",
+   "word_roman": "ming",
+   "word_source": "dialect-words",
+   "char_roman": "mi",
+   "kind": "方言口语读(词表)vs文读(单字表)"
+  },
+  {
+   "lang": "cjy",
+   "text": "哭",
+   "word_roman": "ku",
+   "word_source": "dialect-words",
+   "char_roman": "kueq",
+   "kind": "方言口语读(词表)vs文读(单字表)"
+  },
+  {
+   "lang": "cjy",
+   "text": "圪",
+   "word_roman": "ge",
+   "word_source": "dialect-words",
+   "char_roman": "keq",
+   "kind": "方言口语读(词表)vs文读(单字表)"
+  },
+  {
+   "lang": "cjy",
+   "text": "坐",
+   "word_roman": "zuo",
+   "word_source": "dialect-words",
+   "char_roman": "zue",
+   "kind": "方言口语读(词表)vs文读(单字表)"
+  },
+  {
+   "lang": "cjy",
+   "text": "声",
+   "word_roman": "seng",
+   "word_source": "dialect-words",
+   "char_roman": "si",
+   "kind": "方言口语读(词表)vs文读(单字表)"
+  },
+  {
+   "lang": "cjy",
+   "text": "夜",
+   "word_roman": "ye",
+   "word_source": "dialect-words",
+   "char_roman": "ie",
+   "kind": "方言口语读(词表)vs文读(单字表)"
+  },
+  {
+   "lang": "cjy",
+   "text": "大",
+   "word_roman": "da",
+   "word_source": "dialect-words",
+   "char_roman": "ta",
+   "kind": "方言口语读(词表)vs文读(单字表)"
+  },
+  {
+   "lang": "cjy",
+   "text": "天",
+   "word_roman": "tian",
+   "word_source": "dialect-words",
+   "char_roman": "tie",
+   "kind": "方言口语读(词表)vs文读(单字表)"
+  },
+  {
+   "lang": "cjy",
+   "text": "头",
+   "word_roman": "tou",
+   "word_source": "dialect-words",
+   "char_roman": "teu",
+   "kind": "方言口语读(词表)vs文读(单字表)"
+  },
+  {
+   "lang": "cjy",
+   "text": "好",
+   "word_roman": "hao",
+   "word_source": "dialect-words",
+   "char_roman": "hoo",
+   "kind": "方言口语读(词表)vs文读(单字表)"
+  },
+  {
+   "lang": "cjy",
+   "text": "家",
+   "word_roman": "jia",
+   "word_source": "dialect-words",
+   "char_roman": "a",
+   "kind": "方言口语读(词表)vs文读(单字表)"
+  },
+  {
+   "lang": "cjy",
+   "text": "小",
+   "word_roman": "xiao",
+   "word_source": "dialect-words",
+   "char_roman": "shioo",
+   "kind": "方言口语读(词表)vs文读(单字表)"
+  },
+  {
+   "lang": "cjy",
+   "text": "山",
+   "word_roman": "shan",
+   "word_source": "dialect-words",
+   "char_roman": "saen",
+   "kind": "方言口语读(词表)vs文读(单字表)"
+  },
+  {
+   "lang": "cjy",
+   "text": "年",
+   "word_roman": "nian",
+   "word_source": "dialect-words",
+   "char_roman": "nie",
+   "kind": "方言口语读(词表)vs文读(单字表)"
+  },
+  {
+   "lang": "cjy",
+   "text": "开",
+   "word_roman": "kai",
+   "word_source": "dialect-words",
+   "char_roman": "kaee",
+   "kind": "方言口语读(词表)vs文读(单字表)"
+  },
+  {
+   "lang": "cjy",
+   "text": "心",
+   "word_roman": "xin",
+   "word_source": "dialect-words",
+   "char_roman": "shing",
+   "kind": "方言口语读(词表)vs文读(单字表)"
+  },
+  {
+   "lang": "cjy",
+   "text": "情",
+   "word_roman": "qing",
+   "word_source": "dialect-words",
+   "char_roman": "ing",
+   "kind": "方言口语读(词表)vs文读(单字表)"
+  },
+  {
+   "lang": "cjy",
+   "text": "想",
+   "word_roman": "xiang",
+   "word_source": "dialect-words",
+   "char_roman": "shion",
+   "kind": "方言口语读(词表)vs文读(单字表)"
+  },
+  {
+   "lang": "cjy",
+   "text": "愛",
+   "word_roman": "ai",
+   "word_source": "dialect-words",
+   "char_roman": "ghaee",
+   "kind": "方言口语读(词表)vs文读(单字表)"
+  },
+  {
+   "lang": "cjy",
+   "text": "我",
+   "word_roman": "wo",
+   "word_source": "dialect-words",
+   "char_roman": "gha",
+   "kind": "方言口语读(词表)vs文读(单字表)"
+  },
+  {
+   "lang": "cjy",
+   "text": "手",
+   "word_roman": "shou",
+   "word_source": "dialect-words",
+   "char_roman": "seu",
+   "kind": "方言口语读(词表)vs文读(单字表)"
+  },
+  {
+   "lang": "cjy",
+   "text": "新",
+   "word_roman": "xin",
+   "word_source": "dialect-words",
+   "char_roman": "shing",
+   "kind": "方言口语读(词表)vs文读(单字表)"
+  },
+  {
+   "lang": "cjy",
+   "text": "日",
+   "word_roman": "ri",
+   "word_source": "dialect-words",
+   "char_roman": "zeng",
+   "kind": "方言口语读(词表)vs文读(单字表)"
+  },
+  {
+   "lang": "cjy",
+   "text": "旧",
+   "word_roman": "jiu",
+   "word_source": "dialect-words",
+   "char_roman": "ieu",
+   "kind": "方言口语读(词表)vs文读(单字表)"
+  },
+  {
+   "lang": "cjy",
+   "text": "早",
+   "word_roman": "zao",
+   "word_source": "dialect-words",
+   "char_roman": "zoo",
+   "kind": "方言口语读(词表)vs文读(单字表)"
+  },
+  {
+   "lang": "cjy",
+   "text": "星",
+   "word_roman": "xing",
+   "word_source": "dialect-words",
+   "char_roman": "shi",
+   "kind": "方言口语读(词表)vs文读(单字表)"
+  },
+  {
+   "lang": "cjy",
+   "text": "月",
+   "word_roman": "yue",
+   "word_source": "dialect-words",
+   "char_roman": "yeq",
+   "kind": "方言口语读(词表)vs文读(单字表)"
+  },
+  {
+   "lang": "cjy",
+   "text": "有",
+   "word_roman": "you",
+   "word_source": "dialect-words",
+   "char_roman": "ieu",
+   "kind": "方言口语读(词表)vs文读(单字表)"
+  },
+  {
+   "lang": "cjy",
+   "text": "来",
+   "word_roman": "lai",
+   "word_source": "dialect-words",
+   "char_roman": "laee",
+   "kind": "方言口语读(词表)vs文读(单字表)"
+  },
+  {
+   "lang": "cjy",
+   "text": "歌",
+   "word_roman": "ge",
+   "word_source": "dialect-words",
+   "char_roman": "ke",
+   "kind": "方言口语读(词表)vs文读(单字表)"
+  },
+  {
+   "lang": "cjy",
+   "text": "水",
+   "word_roman": "shui",
+   "word_source": "dialect-words",
+   "char_roman": "suei",
+   "kind": "方言口语读(词表)vs文读(单字表)"
+  },
+  {
+   "lang": "cjy",
+   "text": "沒",
+   "word_roman": "me",
+   "word_source": "dialect-words",
+   "char_roman": "meq",
+   "kind": "方言口语读(词表)vs文读(单字表)"
+  },
+  {
+   "lang": "cjy",
+   "text": "没",
+   "word_roman": "me",
+   "word_source": "dialect-words",
+   "char_roman": "meq",
+   "kind": "方言口语读(词表)vs文读(单字表)"
+  },
+  {
+   "lang": "cjy",
+   "text": "海",
+   "word_roman": "hai",
+   "word_source": "dialect-words",
+   "char_roman": "haee",
+   "kind": "方言口语读(词表)vs文读(单字表)"
+  },
+  {
+   "lang": "cjy",
+   "text": "火",
+   "word_roman": "huo",
+   "word_source": "dialect-words",
+   "char_roman": "huaq",
+   "kind": "方言口语读(词表)vs文读(单字表)"
+  },
+  {
+   "lang": "cjy",
+   "text": "爱",
+   "word_roman": "ai",
+   "word_source": "dialect-words",
+   "char_roman": "ghaee",
+   "kind": "方言口语读(词表)vs文读(单字表)"
+  },
+  {
+   "lang": "cjy",
+   "text": "甚",
+   "word_roman": "sen",
+   "word_source": "dialect-words",
+   "char_roman": "seng",
+   "kind": "方言口语读(词表)vs文读(单字表)"
+  },
+  {
+   "lang": "cjy",
+   "text": "白",
+   "word_roman": "bai",
+   "word_source": "dialect-words",
+   "char_roman": "paee",
+   "kind": "方言口语读(词表)vs文读(单字表)"
+  },
+  {
+   "lang": "cjy",
+   "text": "看",
+   "word_roman": "kan",
+   "word_source": "dialect-words",
+   "char_roman": "kaen",
+   "kind": "方言口语读(词表)vs文读(单字表)"
+  },
+  {
+   "lang": "cjy",
+   "text": "真",
+   "word_roman": "zhen",
+   "word_source": "dialect-words",
+   "char_roman": "zeng",
+   "kind": "方言口语读(词表)vs文读(单字表)"
+  },
+  {
+   "lang": "cjy",
+   "text": "眼",
+   "word_roman": "yan",
+   "word_source": "dialect-words",
+   "char_roman": "ie",
+   "kind": "方言口语读(词表)vs文读(单字表)"
+  },
+  {
+   "lang": "cjy",
+   "text": "睡",
+   "word_roman": "shui",
+   "word_source": "dialect-words",
+   "char_roman": "suei",
+   "kind": "方言口语读(词表)vs文读(单字表)"
+  },
+  {
+   "lang": "cjy",
+   "text": "知",
+   "word_roman": "zhi",
+   "word_source": "dialect-words",
+   "char_roman": "zi",
+   "kind": "方言口语读(词表)vs文读(单字表)"
+  },
+  {
+   "lang": "cjy",
+   "text": "笑",
+   "word_roman": "xiao",
+   "word_source": "dialect-words",
+   "char_roman": "shioo",
+   "kind": "方言口语读(词表)vs文读(单字表)"
+  },
+  {
+   "lang": "cjy",
+   "text": "紅",
+   "word_roman": "hong",
+   "word_source": "dialect-words",
+   "char_roman": "hung",
+   "kind": "方言口语读(词表)vs文读(单字表)"
+  },
+  {
+   "lang": "cjy",
+   "text": "红",
+   "word_roman": "hong",
+   "word_source": "dialect-words",
+   "char_roman": "hung",
+   "kind": "方言口语读(词表)vs文读(单字表)"
+  },
+  {
+   "lang": "cjy",
+   "text": "聲",
+   "word_roman": "seng",
+   "word_source": "dialect-words",
+   "char_roman": "zheng",
+   "kind": "方言口语读(词表)vs文读(单字表)"
+  },
+  {
+   "lang": "cjy",
+   "text": "聽",
+   "word_roman": "ting",
+   "word_source": "dialect-words",
+   "char_roman": "ti",
+   "kind": "方言口语读(词表)vs文读(单字表)"
+  },
+  {
+   "lang": "cjy",
+   "text": "舊",
+   "word_roman": "jiu",
+   "word_source": "dialect-words",
+   "char_roman": "ieu",
+   "kind": "方言口语读(词表)vs文读(单字表)"
+  },
+  {
+   "lang": "cjy",
+   "text": "茶",
+   "word_roman": "cha",
+   "word_source": "dialect-words",
+   "char_roman": "zha",
+   "kind": "方言口语读(词表)vs文读(单字表)"
+  },
+  {
+   "lang": "cjy",
+   "text": "落",
+   "word_roman": "luo",
+   "word_source": "dialect-words",
+   "char_roman": "la",
+   "kind": "方言口语读(词表)vs文读(单字表)"
+  },
+  {
+   "lang": "cjy",
+   "text": "行",
+   "word_roman": "xing",
+   "word_source": "dialect-words",
+   "char_roman": "hon",
+   "kind": "方言口语读(词表)vs文读(单字表)"
+  },
+  {
+   "lang": "cjy",
+   "text": "記",
+   "word_roman": "ji",
+   "word_source": "dialect-words",
+   "char_roman": "i",
+   "kind": "方言口语读(词表)vs文读(单字表)"
+  },
+  {
+   "lang": "cjy",
+   "text": "講",
+   "word_roman": "jiang",
+   "word_source": "dialect-words",
+   "char_roman": "ion",
+   "kind": "方言口语读(词表)vs文读(单字表)"
+  },
+  {
+   "lang": "cjy",
+   "text": "记",
+   "word_roman": "ji",
+   "word_source": "dialect-words",
+   "char_roman": "i",
+   "kind": "方言口语读(词表)vs文读(单字表)"
+  },
+  {
+   "lang": "cjy",
+   "text": "讲",
+   "word_roman": "jiang",
+   "word_source": "dialect-words",
+   "char_roman": "ion",
+   "kind": "方言口语读(词表)vs文读(单字表)"
+  },
+  {
+   "lang": "cjy",
+   "text": "買",
+   "word_roman": "mai",
+   "word_source": "dialect-words",
+   "char_roman": "maee",
+   "kind": "方言口语读(词表)vs文读(单字表)"
+  },
+  {
+   "lang": "cjy",
+   "text": "走",
+   "word_roman": "zou",
+   "word_source": "dialect-words",
+   "char_roman": "zeu",
+   "kind": "方言口语读(词表)vs文读(单字表)"
+  },
+  {
+   "lang": "cjy",
+   "text": "起",
+   "word_roman": "qi",
+   "word_source": "dialect-words",
+   "char_roman": "i",
+   "kind": "方言口语读(词表)vs文读(单字表)"
+  },
+  {
+   "lang": "cjy",
+   "text": "路",
+   "word_roman": "lu",
+   "word_source": "dialect-words",
+   "char_roman": "leu",
+   "kind": "方言口语读(词表)vs文读(单字表)"
+  },
+  {
+   "lang": "cjy",
+   "text": "近",
+   "word_roman": "jin",
+   "word_source": "dialect-words",
+   "char_roman": "ing",
+   "kind": "方言口语读(词表)vs文读(单字表)"
+  },
+  {
+   "lang": "cjy",
+   "text": "远",
+   "word_roman": "yuan",
+   "word_source": "dialect-words",
+   "char_roman": "ye",
+   "kind": "方言口语读(词表)vs文读(单字表)"
+  },
+  {
+   "lang": "cjy",
+   "text": "遠",
+   "word_roman": "yuan",
+   "word_source": "dialect-words",
+   "char_roman": "ye",
+   "kind": "方言口语读(词表)vs文读(单字表)"
+  },
+  {
+   "lang": "cjy",
+   "text": "酒",
+   "word_roman": "jiu",
+   "word_source": "dialect-words",
+   "char_roman": "ieu",
+   "kind": "方言口语读(词表)vs文读(单字表)"
+  },
+  {
+   "lang": "cjy",
+   "text": "醉",
+   "word_roman": "zui",
+   "word_source": "dialect-words",
+   "char_roman": "zuei",
+   "kind": "方言口语读(词表)vs文读(单字表)"
+  },
+  {
+   "lang": "cjy",
+   "text": "醒",
+   "word_roman": "xing",
+   "word_source": "dialect-words",
+   "char_roman": "shi",
+   "kind": "方言口语读(词表)vs文读(单字表)"
+  },
+  {
+   "lang": "cjy",
+   "text": "金",
+   "word_roman": "jin",
+   "word_source": "dialect-words",
+   "char_roman": "ing",
+   "kind": "方言口语读(词表)vs文读(单字表)"
+  },
+  {
+   "lang": "cjy",
+   "text": "銀",
+   "word_roman": "yin",
+   "word_source": "dialect-words",
+   "char_roman": "ing",
+   "kind": "方言口语读(词表)vs文读(单字表)"
+  },
+  {
+   "lang": "cjy",
+   "text": "錢",
+   "word_roman": "qian",
+   "word_source": "dialect-words",
+   "char_roman": "ie",
+   "kind": "方言口语读(词表)vs文读(单字表)"
+  },
+  {
+   "lang": "cjy",
+   "text": "钱",
+   "word_roman": "qian",
+   "word_source": "dialect-words",
+   "char_roman": "ie",
+   "kind": "方言口语读(词表)vs文读(单字表)"
+  },
+  {
+   "lang": "cjy",
+   "text": "银",
+   "word_roman": "yin",
+   "word_source": "dialect-words",
+   "char_roman": "ing",
+   "kind": "方言口语读(词表)vs文读(单字表)"
+  },
+  {
+   "lang": "cjy",
+   "text": "長",
+   "word_roman": "chang",
+   "word_source": "dialect-words",
+   "char_roman": "zon",
+   "kind": "方言口语读(词表)vs文读(单字表)"
+  },
+  {
+   "lang": "cjy",
+   "text": "长",
+   "word_roman": "chang",
+   "word_source": "dialect-words",
+   "char_roman": "zon",
+   "kind": "方言口语读(词表)vs文读(单字表)"
+  },
+  {
+   "lang": "cjy",
+   "text": "開",
+   "word_roman": "kai",
+   "word_source": "dialect-words",
+   "char_roman": "kaee",
+   "kind": "方言口语读(词表)vs文读(单字表)"
+  },
+  {
+   "lang": "cjy",
+   "text": "關",
+   "word_roman": "guan",
+   "word_source": "dialect-words",
+   "char_roman": "guaen",
+   "kind": "方言口语读(词表)vs文读(单字表)"
+  },
+  {
+   "lang": "cjy",
+   "text": "雨",
+   "word_roman": "yu",
+   "word_source": "dialect-words",
+   "char_roman": "y",
+   "kind": "方言口语读(词表)vs文读(单字表)"
+  },
+  {
+   "lang": "cjy",
+   "text": "頭",
+   "word_roman": "tou",
+   "word_source": "dialect-words",
+   "char_roman": "teu",
+   "kind": "方言口语读(词表)vs文读(单字表)"
+  },
+  {
+   "lang": "cjy",
+   "text": "飯",
+   "word_roman": "fan",
+   "word_source": "dialect-words",
+   "char_roman": "faen",
+   "kind": "方言口语读(词表)vs文读(单字表)"
+  },
+  {
+   "lang": "cjy",
+   "text": "饭",
+   "word_roman": "fan",
+   "word_source": "dialect-words",
+   "char_roman": "faen",
+   "kind": "方言口语读(词表)vs文读(单字表)"
+  },
+  {
+   "lang": "dongbei",
+   "text": "他",
+   "word_roman": "ta",
+   "word_source": "dialect-words",
+   "char_roman": "tha",
+   "kind": "方言口语读(词表)vs文读(单字表)"
+  },
+  {
+   "lang": "dongbei",
+   "text": "出",
+   "word_roman": "chu",
+   "word_source": "dialect-words",
+   "char_roman": "jhu",
+   "kind": "方言口语读(词表)vs文读(单字表)"
+  },
+  {
+   "lang": "dongbei",
+   "text": "去",
+   "word_roman": "qu",
+   "word_source": "dialect-words",
+   "char_roman": "y",
+   "kind": "方言口语读(词表)vs文读(单字表)"
+  },
+  {
+   "lang": "dongbei",
+   "text": "吃",
+   "word_roman": "chi",
+   "word_source": "dialect-words",
+   "char_roman": "jhi",
+   "kind": "方言口语读(词表)vs文读(单字表)"
+  },
+  {
+   "lang": "dongbei",
+   "text": "听",
+   "word_roman": "ting",
+   "word_source": "dialect-words",
+   "char_roman": "thing",
+   "kind": "方言口语读(词表)vs文读(单字表)"
+  },
+  {
+   "lang": "dongbei",
+   "text": "咋",
+   "word_roman": "za",
+   "word_source": "dialect-words",
+   "char_roman": "a",
+   "kind": "方言口语读(词表)vs文读(单字表)"
+  },
+  {
+   "lang": "dongbei",
+   "text": "哭",
+   "word_roman": "ku",
+   "word_source": "dialect-words",
+   "char_roman": "khu",
+   "kind": "方言口语读(词表)vs文读(单字表)"
+  },
+  {
+   "lang": "dongbei",
+   "text": "坐",
+   "word_roman": "zuo",
+   "word_source": "dialect-words",
+   "char_roman": "uo",
+   "kind": "方言口语读(词表)vs文读(单字表)"
+  },
+  {
+   "lang": "dongbei",
+   "text": "夜",
+   "word_roman": "ye",
+   "word_source": "dialect-words",
+   "char_roman": "ie",
+   "kind": "方言口语读(词表)vs文读(单字表)"
+  },
+  {
+   "lang": "dongbei",
+   "text": "天",
+   "word_roman": "tian",
+   "word_source": "dialect-words",
+   "char_roman": "thian",
+   "kind": "方言口语读(词表)vs文读(单字表)"
+  },
+  {
+   "lang": "dongbei",
+   "text": "头",
+   "word_roman": "tou",
+   "word_source": "dialect-words",
+   "char_roman": "thou",
+   "kind": "方言口语读(词表)vs文读(单字表)"
+  },
+  {
+   "lang": "dongbei",
+   "text": "好",
+   "word_roman": "hao",
+   "word_source": "dialect-words",
+   "char_roman": "hau",
+   "kind": "方言口语读(词表)vs文读(单字表)"
+  },
+  {
+   "lang": "dongbei",
+   "text": "家",
+   "word_roman": "jia",
+   "word_source": "dialect-words",
+   "char_roman": "ia",
+   "kind": "方言口语读(词表)vs文读(单字表)"
+  },
+  {
+   "lang": "dongbei",
+   "text": "小",
+   "word_roman": "xiao",
+   "word_source": "dialect-words",
+   "char_roman": "shiau",
+   "kind": "方言口语读(词表)vs文读(单字表)"
+  },
+  {
+   "lang": "dongbei",
+   "text": "开",
+   "word_roman": "kai",
+   "word_source": "dialect-words",
+   "char_roman": "khai",
+   "kind": "方言口语读(词表)vs文读(单字表)"
+  },
+  {
+   "lang": "dongbei",
+   "text": "心",
+   "word_roman": "xin",
+   "word_source": "dialect-words",
+   "char_roman": "shin",
+   "kind": "方言口语读(词表)vs文读(单字表)"
+  },
+  {
+   "lang": "dongbei",
+   "text": "情",
+   "word_roman": "qing",
+   "word_source": "dialect-words",
+   "char_roman": "ing",
+   "kind": "方言口语读(词表)vs文读(单字表)"
+  },
+  {
+   "lang": "dongbei",
+   "text": "想",
+   "word_roman": "xiang",
+   "word_source": "dialect-words",
+   "char_roman": "shiang",
+   "kind": "方言口语读(词表)vs文读(单字表)"
+  },
+  {
+   "lang": "dongbei",
+   "text": "我",
+   "word_roman": "wo",
+   "word_source": "dialect-words",
+   "char_roman": "uo",
+   "kind": "方言口语读(词表)vs文读(单字表)"
+  },
+  {
+   "lang": "dongbei",
+   "text": "新",
+   "word_roman": "xin",
+   "word_source": "dialect-words",
+   "char_roman": "shin",
+   "kind": "方言口语读(词表)vs文读(单字表)"
+  },
+  {
+   "lang": "dongbei",
+   "text": "旧",
+   "word_roman": "jiu",
+   "word_source": "dialect-words",
+   "char_roman": "iou",
+   "kind": "方言口语读(词表)vs文读(单字表)"
+  },
+  {
+   "lang": "dongbei",
+   "text": "早",
+   "word_roman": "zao",
+   "word_source": "dialect-words",
+   "char_roman": "au",
+   "kind": "方言口语读(词表)vs文读(单字表)"
+  },
+  {
+   "lang": "dongbei",
+   "text": "星",
+   "word_roman": "xing",
+   "word_source": "dialect-words",
+   "char_roman": "shing",
+   "kind": "方言口语读(词表)vs文读(单字表)"
+  },
+  {
+   "lang": "dongbei",
+   "text": "是",
+   "word_roman": "si",
+   "word_source": "dialect-words",
+   "char_roman": "shi",
+   "kind": "方言口语读(词表)vs文读(单字表)"
+  },
+  {
+   "lang": "dongbei",
+   "text": "月",
+   "word_roman": "yue",
+   "word_source": "dialect-words",
+   "char_roman": "ye",
+   "kind": "方言口语读(词表)vs文读(单字表)"
+  },
+  {
+   "lang": "dongbei",
+   "text": "有",
+   "word_roman": "you",
+   "word_source": "dialect-words",
+   "char_roman": "iou",
+   "kind": "方言口语读(词表)vs文读(单字表)"
+  },
+  {
+   "lang": "dongbei",
+   "text": "歌",
+   "word_roman": "ge",
+   "word_source": "dialect-words",
+   "char_roman": "ke",
+   "kind": "方言口语读(词表)vs文读(单字表)"
+  },
+  {
+   "lang": "dongbei",
+   "text": "水",
+   "word_roman": "shui",
+   "word_source": "dialect-words",
+   "char_roman": "suei",
+   "kind": "方言口语读(词表)vs文读(单字表)"
+  },
+  {
+   "lang": "dongbei",
+   "text": "没",
+   "word_roman": "mei",
+   "word_source": "dialect-words",
+   "char_roman": "me",
+   "kind": "方言口语读(词表)vs文读(单字表)"
+  },
+  {
+   "lang": "dongbei",
+   "text": "爱",
+   "word_roman": "ai",
+   "word_source": "dialect-words",
+   "char_roman": "nai",
+   "kind": "方言口语读(词表)vs文读(单字表)"
+  },
+  {
+   "lang": "dongbei",
+   "text": "看",
+   "word_roman": "kan",
+   "word_source": "dialect-words",
+   "char_roman": "khan",
+   "kind": "方言口语读(词表)vs文读(单字表)"
+  },
+  {
+   "lang": "dongbei",
+   "text": "眼",
+   "word_roman": "yan",
+   "word_source": "dialect-words",
+   "char_roman": "ian",
+   "kind": "方言口语读(词表)vs文读(单字表)"
+  },
+  {
+   "lang": "dongbei",
+   "text": "睡",
+   "word_roman": "shui",
+   "word_source": "dialect-words",
+   "char_roman": "suei",
+   "kind": "方言口语读(词表)vs文读(单字表)"
+  },
+  {
+   "lang": "dongbei",
+   "text": "笑",
+   "word_roman": "xiao",
+   "word_source": "dialect-words",
+   "char_roman": "shiau",
+   "kind": "方言口语读(词表)vs文读(单字表)"
+  },
+  {
+   "lang": "dongbei",
+   "text": "红",
+   "word_roman": "hong",
+   "word_source": "dialect-words",
+   "char_roman": "hung",
+   "kind": "方言口语读(词表)vs文读(单字表)"
+  },
+  {
+   "lang": "dongbei",
+   "text": "茶",
+   "word_roman": "cha",
+   "word_source": "dialect-words",
+   "char_roman": "jha",
+   "kind": "方言口语读(词表)vs文读(单字表)"
+  },
+  {
+   "lang": "dongbei",
+   "text": "落",
+   "word_roman": "luo",
+   "word_source": "dialect-words",
+   "char_roman": "la",
+   "kind": "方言口语读(词表)vs文读(单字表)"
+  },
+  {
+   "lang": "dongbei",
+   "text": "行",
+   "word_roman": "xing",
+   "word_source": "dialect-words",
+   "char_roman": "hang",
+   "kind": "方言口语读(词表)vs文读(单字表)"
+  },
+  {
+   "lang": "dongbei",
+   "text": "记",
+   "word_roman": "ji",
+   "word_source": "dialect-words",
+   "char_roman": "i",
+   "kind": "方言口语读(词表)vs文读(单字表)"
+  },
+  {
+   "lang": "dongbei",
+   "text": "讲",
+   "word_roman": "jiang",
+   "word_source": "dialect-words",
+   "char_roman": "iang",
+   "kind": "方言口语读(词表)vs文读(单字表)"
+  },
+  {
+   "lang": "dongbei",
+   "text": "走",
+   "word_roman": "zou",
+   "word_source": "dialect-words",
+   "char_roman": "ou",
+   "kind": "方言口语读(词表)vs文读(单字表)"
+  },
+  {
+   "lang": "dongbei",
+   "text": "起",
+   "word_roman": "qi",
+   "word_source": "dialect-words",
+   "char_roman": "i",
+   "kind": "方言口语读(词表)vs文读(单字表)"
+  },
+  {
+   "lang": "dongbei",
+   "text": "近",
+   "word_roman": "jin",
+   "word_source": "dialect-words",
+   "char_roman": "in",
+   "kind": "方言口语读(词表)vs文读(单字表)"
+  },
+  {
+   "lang": "dongbei",
+   "text": "远",
+   "word_roman": "yuan",
+   "word_source": "dialect-words",
+   "char_roman": "yan",
+   "kind": "方言口语读(词表)vs文读(单字表)"
+  },
+  {
+   "lang": "dongbei",
+   "text": "酒",
+   "word_roman": "jiu",
+   "word_source": "dialect-words",
+   "char_roman": "iou",
+   "kind": "方言口语读(词表)vs文读(单字表)"
+  },
+  {
+   "lang": "dongbei",
+   "text": "醉",
+   "word_roman": "zui",
+   "word_source": "dialect-words",
+   "char_roman": "uei",
+   "kind": "方言口语读(词表)vs文读(单字表)"
+  },
+  {
+   "lang": "dongbei",
+   "text": "醒",
+   "word_roman": "xing",
+   "word_source": "dialect-words",
+   "char_roman": "shing",
+   "kind": "方言口语读(词表)vs文读(单字表)"
+  },
+  {
+   "lang": "dongbei",
+   "text": "金",
+   "word_roman": "jin",
+   "word_source": "dialect-words",
+   "char_roman": "in",
+   "kind": "方言口语读(词表)vs文读(单字表)"
+  },
+  {
+   "lang": "dongbei",
+   "text": "钱",
+   "word_roman": "qian",
+   "word_source": "dialect-words",
+   "char_roman": "ian",
+   "kind": "方言口语读(词表)vs文读(单字表)"
+  },
+  {
+   "lang": "dongbei",
+   "text": "银",
+   "word_roman": "yin",
+   "word_source": "dialect-words",
+   "char_roman": "in",
+   "kind": "方言口语读(词表)vs文读(单字表)"
+  },
+  {
+   "lang": "dongbei",
+   "text": "长",
+   "word_roman": "chang",
+   "word_source": "dialect-words",
+   "char_roman": "zhang",
+   "kind": "方言口语读(词表)vs文读(单字表)"
+  },
+  {
+   "lang": "dongbei",
+   "text": "雨",
+   "word_roman": "yu",
+   "word_source": "dialect-words",
+   "char_roman": "y",
+   "kind": "方言口语读(词表)vs文读(单字表)"
+  },
+  {
+   "lang": "gan",
+   "text": "人",
+   "word_roman": "nin",
+   "word_source": "dialect-words",
+   "char_roman": "lin",
+   "kind": "方言口语读(词表)vs文读(单字表)"
+  },
+  {
+   "lang": "gan",
+   "text": "他",
+   "word_roman": "ta",
+   "word_source": "dialect-words",
+   "char_roman": "tha",
+   "kind": "方言口语读(词表)vs文读(单字表)"
+  },
+  {
+   "lang": "gan",
+   "text": "來",
+   "word_roman": "loi",
+   "word_source": "dialect-words",
+   "char_roman": "lai",
+   "kind": "方言口语读(词表)vs文读(单字表)"
+  },
+  {
+   "lang": "gan",
+   "text": "出",
+   "word_roman": "cud",
+   "word_source": "dialect-words",
+   "char_roman": "zhit",
+   "kind": "方言口语读(词表)vs文读(单字表)"
+  },
+  {
+   "lang": "gan",
+   "text": "吃",
+   "word_roman": "qia",
+   "word_source": "dialect-words",
+   "char_roman": "qiaq",
+   "kind": "方言口语读(词表)vs文读(单字表)"
+  },
+  {
+   "lang": "gan",
+   "text": "听",
+   "word_roman": "tang",
+   "word_source": "dialect-words",
+   "char_roman": "thin",
+   "kind": "方言口语读(词表)vs文读(单字表)"
+  },
+  {
+   "lang": "gan",
+   "text": "命",
+   "word_roman": "miang",
+   "word_source": "dialect-words",
+   "char_roman": "min",
+   "kind": "方言口语读(词表)vs文读(单字表)"
+  },
+  {
+   "lang": "gan",
+   "text": "哭",
+   "word_roman": "ku",
+   "word_source": "dialect-words",
+   "char_roman": "khuq",
+   "kind": "方言口语读(词表)vs文读(单字表)"
+  },
+  {
+   "lang": "gan",
+   "text": "坐",
+   "word_roman": "co",
+   "word_source": "dialect-words",
+   "char_roman": "zho",
+   "kind": "方言口语读(词表)vs文读(单字表)"
+  },
+  {
+   "lang": "gan",
+   "text": "声",
+   "word_roman": "sang",
+   "word_source": "dialect-words",
+   "char_roman": "sin",
+   "kind": "方言口语读(词表)vs文读(单字表)"
+  },
+  {
+   "lang": "gan",
+   "text": "大",
+   "word_roman": "tai",
+   "word_source": "dialect-words",
+   "char_roman": "tho",
+   "kind": "方言口语读(词表)vs文读(单字表)"
+  },
+  {
+   "lang": "gan",
+   "text": "天",
+   "word_roman": "tien",
+   "word_source": "dialect-words",
+   "char_roman": "thien",
+   "kind": "方言口语读(词表)vs文读(单字表)"
+  },
+  {
+   "lang": "gan",
+   "text": "头",
+   "word_roman": "teu",
+   "word_source": "dialect-words",
+   "char_roman": "theu",
+   "kind": "方言口语读(词表)vs文读(单字表)"
+  },
+  {
+   "lang": "gan",
+   "text": "好",
+   "word_roman": "hao",
+   "word_source": "dialect-words",
+   "char_roman": "hau",
+   "kind": "方言口语读(词表)vs文读(单字表)"
+  },
+  {
+   "lang": "gan",
+   "text": "小",
+   "word_roman": "xiao",
+   "word_source": "dialect-words",
+   "char_roman": "shieu",
+   "kind": "方言口语读(词表)vs文读(单字表)"
+  },
+  {
+   "lang": "gan",
+   "text": "年",
+   "word_roman": "nien",
+   "word_source": "dialect-words",
+   "char_roman": "nyien",
+   "kind": "方言口语读(词表)vs文读(单字表)"
+  },
+  {
+   "lang": "gan",
+   "text": "开",
+   "word_roman": "koi",
+   "word_source": "dialect-words",
+   "char_roman": "khai",
+   "kind": "方言口语读(词表)vs文读(单字表)"
+  },
+  {
+   "lang": "gan",
+   "text": "心",
+   "word_roman": "xin",
+   "word_source": "dialect-words",
+   "char_roman": "shin",
+   "kind": "方言口语读(词表)vs文读(单字表)"
+  },
+  {
+   "lang": "gan",
+   "text": "恰",
+   "word_roman": "qia",
+   "word_source": "dialect-words",
+   "char_roman": "khat",
+   "kind": "方言口语读(词表)vs文读(单字表)"
+  },
+  {
+   "lang": "gan",
+   "text": "情",
+   "word_roman": "cin",
+   "word_source": "dialect-words",
+   "char_roman": "qin",
+   "kind": "方言口语读(词表)vs文读(单字表)"
+  },
+  {
+   "lang": "gan",
+   "text": "想",
+   "word_roman": "siong",
+   "word_source": "dialect-words",
+   "char_roman": "shiong",
+   "kind": "方言口语读(词表)vs文读(单字表)"
+  },
+  {
+   "lang": "gan",
+   "text": "手",
+   "word_roman": "su",
+   "word_source": "dialect-words",
+   "char_roman": "siu",
+   "kind": "方言口语读(词表)vs文读(单字表)"
+  },
+  {
+   "lang": "gan",
+   "text": "新",
+   "word_roman": "xin",
+   "word_source": "dialect-words",
+   "char_roman": "shin",
+   "kind": "方言口语读(词表)vs文读(单字表)"
+  },
+  {
+   "lang": "gan",
+   "text": "日",
+   "word_roman": "ngid",
+   "word_source": "dialect-words",
+   "char_roman": "lit",
+   "kind": "方言口语读(词表)vs文读(单字表)"
+  },
+  {
+   "lang": "gan",
+   "text": "早",
+   "word_roman": "zao",
+   "word_source": "dialect-words",
+   "char_roman": "zau",
+   "kind": "方言口语读(词表)vs文读(单字表)"
+  },
+  {
+   "lang": "gan",
+   "text": "星",
+   "word_roman": "xin",
+   "word_source": "dialect-words",
+   "char_roman": "shin",
+   "kind": "方言口语读(词表)vs文读(单字表)"
+  },
+  {
+   "lang": "gan",
+   "text": "月",
+   "word_roman": "ngiet",
+   "word_source": "dialect-words",
+   "char_roman": "nyyot",
+   "kind": "方言口语读(词表)vs文读(单字表)"
+  },
+  {
+   "lang": "gan",
+   "text": "来",
+   "word_roman": "loi",
+   "word_source": "dialect-words",
+   "char_roman": "lai",
+   "kind": "方言口语读(词表)vs文读(单字表)"
+  },
+  {
+   "lang": "gan",
+   "text": "海",
+   "word_roman": "hoi",
+   "word_source": "dialect-words",
+   "char_roman": "hai",
+   "kind": "方言口语读(词表)vs文读(单字表)"
+  },
+  {
+   "lang": "gan",
+   "text": "生",
+   "word_roman": "sang",
+   "word_source": "dialect-words",
+   "char_roman": "sen",
+   "kind": "方言口语读(词表)vs文读(单字表)"
+  },
+  {
+   "lang": "gan",
+   "text": "白",
+   "word_roman": "pag",
+   "word_source": "dialect-words",
+   "char_roman": "phet",
+   "kind": "方言口语读(词表)vs文读(单字表)"
+  },
+  {
+   "lang": "gan",
+   "text": "看",
+   "word_roman": "kon",
+   "word_source": "dialect-words",
+   "char_roman": "khon",
+   "kind": "方言口语读(词表)vs文读(单字表)"
+  },
+  {
+   "lang": "gan",
+   "text": "睡",
+   "word_roman": "soi",
+   "word_source": "dialect-words",
+   "char_roman": "sui",
+   "kind": "方言口语读(词表)vs文读(单字表)"
+  },
+  {
+   "lang": "gan",
+   "text": "笑",
+   "word_roman": "xiao",
+   "word_source": "dialect-words",
+   "char_roman": "shieu",
+   "kind": "方言口语读(词表)vs文读(单字表)"
+  },
+  {
+   "lang": "gan",
+   "text": "聲",
+   "word_roman": "sang",
+   "word_source": "dialect-words",
+   "char_roman": "sin",
+   "kind": "方言口语读(词表)vs文读(单字表)"
+  },
+  {
+   "lang": "gan",
+   "text": "聽",
+   "word_roman": "tang",
+   "word_source": "dialect-words",
+   "char_roman": "thin",
+   "kind": "方言口语读(词表)vs文读(单字表)"
+  },
+  {
+   "lang": "gan",
+   "text": "落",
+   "word_roman": "log",
+   "word_source": "dialect-words",
+   "char_roman": "loq",
+   "kind": "方言口语读(词表)vs文读(单字表)"
+  },
+  {
+   "lang": "gan",
+   "text": "行",
+   "word_roman": "hang",
+   "word_source": "dialect-words",
+   "char_roman": "hen",
+   "kind": "方言口语读(词表)vs文读(单字表)"
+  },
+  {
+   "lang": "gan",
+   "text": "講",
+   "word_roman": "gong",
+   "word_source": "dialect-words",
+   "char_roman": "kong",
+   "kind": "方言口语读(词表)vs文读(单字表)"
+  },
+  {
+   "lang": "gan",
+   "text": "讲",
+   "word_roman": "gong",
+   "word_source": "dialect-words",
+   "char_roman": "kong",
+   "kind": "方言口语读(词表)vs文读(单字表)"
+  },
+  {
+   "lang": "gan",
+   "text": "醒",
+   "word_roman": "xiang",
+   "word_source": "dialect-words",
+   "char_roman": "shiang",
+   "kind": "方言口语读(词表)vs文读(单字表)"
+  },
+  {
+   "lang": "gan",
+   "text": "銀",
+   "word_roman": "ngin",
+   "word_source": "dialect-words",
+   "char_roman": "nyin",
+   "kind": "方言口语读(词表)vs文读(单字表)"
+  },
+  {
+   "lang": "gan",
+   "text": "银",
+   "word_roman": "ngin",
+   "word_source": "dialect-words",
+   "char_roman": "nyin",
+   "kind": "方言口语读(词表)vs文读(单字表)"
+  },
+  {
+   "lang": "gan",
+   "text": "長",
+   "word_roman": "cong",
+   "word_source": "dialect-words",
+   "char_roman": "zong",
+   "kind": "方言口语读(词表)vs文读(单字表)"
+  },
+  {
+   "lang": "gan",
+   "text": "长",
+   "word_roman": "cong",
+   "word_source": "dialect-words",
+   "char_roman": "zong",
+   "kind": "方言口语读(词表)vs文读(单字表)"
+  },
+  {
+   "lang": "gan",
+   "text": "開",
+   "word_roman": "koi",
+   "word_source": "dialect-words",
+   "char_roman": "khai",
+   "kind": "方言口语读(词表)vs文读(单字表)"
+  },
+  {
+   "lang": "gan",
+   "text": "頭",
+   "word_roman": "teu",
+   "word_source": "dialect-words",
+   "char_roman": "theu",
+   "kind": "方言口语读(词表)vs文读(单字表)"
+  },
+  {
+   "lang": "gan",
+   "text": "飛",
+   "word_roman": "bi",
+   "word_source": "dialect-words",
+   "char_roman": "fii",
+   "kind": "方言口语读(词表)vs文读(单字表)"
+  },
+  {
+   "lang": "gan",
+   "text": "飞",
+   "word_roman": "bi",
+   "word_source": "dialect-words",
+   "char_roman": "fii",
+   "kind": "方言口语读(词表)vs文读(单字表)"
+  },
+  {
+   "lang": "hak",
+   "text": "你",
+   "word_roman": "ngi",
+   "word_source": "dialect-words",
+   "char_roman": "ni",
+   "kind": "方言口语读(词表)vs文读(单字表)"
+  },
+  {
+   "lang": "hak",
+   "text": "入",
+   "word_roman": "ngib",
+   "word_source": "dialect-words",
+   "char_roman": "ngip",
+   "kind": "方言口语读(词表)vs文读(单字表)"
+  },
+  {
+   "lang": "hak",
+   "text": "出",
+   "word_roman": "cud",
+   "word_source": "dialect-words",
+   "char_roman": "zhut",
+   "kind": "方言口语读(词表)vs文读(单字表)"
+  },
+  {
+   "lang": "hak",
+   "text": "命",
+   "word_roman": "miang",
+   "word_source": "dialect-words",
+   "char_roman": "min",
+   "kind": "方言口语读(词表)vs文读(单字表)"
+  },
+  {
+   "lang": "hak",
+   "text": "哭",
+   "word_roman": "kug",
+   "word_source": "dialect-words",
+   "char_roman": "khuk",
+   "kind": "方言口语读(词表)vs文读(单字表)"
+  },
+  {
+   "lang": "hak",
+   "text": "坐",
+   "word_roman": "co",
+   "word_source": "dialect-words",
+   "char_roman": "zho",
+   "kind": "方言口语读(词表)vs文读(单字表)"
+  },
+  {
+   "lang": "hak",
+   "text": "夜",
+   "word_roman": "ya",
+   "word_source": "dialect-words",
+   "char_roman": "ia",
+   "kind": "方言口语读(词表)vs文读(单字表)"
+  },
+  {
+   "lang": "hak",
+   "text": "大",
+   "word_roman": "tai",
+   "word_source": "dialect-words",
+   "char_roman": "thai",
+   "kind": "方言口语读(词表)vs文读(单字表)"
+  },
+  {
+   "lang": "hak",
+   "text": "天",
+   "word_roman": "tien",
+   "word_source": "dialect-words",
+   "char_roman": "thien",
+   "kind": "方言口语读(词表)vs文读(单字表)"
+  },
+  {
+   "lang": "hak",
+   "text": "好",
+   "word_roman": "ho",
+   "word_source": "dialect-words",
+   "char_roman": "hau",
+   "kind": "方言口语读(词表)vs文读(单字表)"
+  },
+  {
+   "lang": "hak",
+   "text": "年",
+   "word_roman": "nien",
+   "word_source": "dialect-words",
+   "char_roman": "ngian",
+   "kind": "方言口语读(词表)vs文读(单字表)"
+  },
+  {
+   "lang": "hak",
+   "text": "情",
+   "word_roman": "cin",
+   "word_source": "dialect-words",
+   "char_roman": "zhin",
+   "kind": "方言口语读(词表)vs文读(单字表)"
+  }
+ ],
+ "dedup_removed": 0,
+ "dedup_samples": [],
+ "junk_removed": 0,
+ "junk_samples": []
+}
