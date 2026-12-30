@@ -139,6 +139,9 @@ body,.glass,.drawer>button,.search input,.scopebtn,.chip,footer a,.statcap,.scop
 .totalnum .badge{top:6px;right:0}
 .statcaps{justify-content:center;align-items:center}
 @media(max-width:420px){.totalnum:has(.badge:not(:empty)){padding-right:42px}}
+/* total-unit-roll-20261230 已收录小字+大数字滚动+条 */
+.total .unit{font-size:15px;color:#a1a1aa;font-weight:500;margin:0 8px;vertical-align:14px}
+@media(prefers-color-scheme:light){.total .unit{color:#636366}}
 </style><!-- lexicon-design-20261230 深色毛玻璃精简版 --><!-- lexicon-page-auto:2026-12-30 word=126674 char=60229 covered=46/46 --></head><body><canvas id="bgBalls" aria-hidden="true"></canvas><div class="wrap">
 <header><a href="https://rock-ttml.github.io/ttml-lexicon/"><img src="assets/logo-rounded.svg" alt="TTML Lexicon"></a>
 <h1>TTML Lexicon</h1><div class="sub">AI 注音词库 · 中国方言与国际语言</div></header>
@@ -186,7 +189,7 @@ async function j(u){const bases=['','https://cdn.jsdelivr.net/gh/rock-ttml/ttml-
   const idx=await j('data/index.json');rawTables=idx.word_tables;const st=idx.stats;displayStats=st;tables=aggregate(rawTables,'word',st);charTablesCache=aggregate(idx.char_tables,'char',st);
   const upd=esc(String(idx.generated).slice(5));
   const capRecent=n=>n!=null?`更新 ${upd} · 新增 ${fmt(n)} 条`:`更新 ${upd}`;
-  $('stats').innerHTML=`<span class="totalnum"><b>${fmt(st.word_entries_dedup??st.word_entries)}</b><span class="badge" id="recentCount"></span></span><div class="statcaps"><span class="statcap">${tables.filter(t=>t.count>0).length} 种语言</span><span class="statcap" id="updateCap">${capRecent(st.recent_count)}</span></div>`;
+  $('stats').innerHTML=`<span class="totalnum"><span class="unit">已收录</span><b id="totalNum">0</b><span class="unit">条</span><span class="badge" id="recentCount"></span></span><div class="statcaps"><span class="statcap">${tables.filter(t=>t.count>0).length} 种语言</span><span class="statcap" id="updateCap">${capRecent(st.recent_count)}</span></div>`;;(()=>{const el=$('totalNum'),target=st.word_entries_dedup??st.word_entries;if(!el||!target)return;if(matchMedia('(prefers-reduced-motion: reduce)').matches){el.textContent=fmt(target);return}const t0=performance.now(),dur=1500;const tick=t=>{const k=Math.min(1,(t-t0)/dur),e=1-Math.pow(1-k,3);el.textContent=fmt(Math.round(target*e));if(k<1)requestAnimationFrame(tick)};requestAnimationFrame(tick)})()
   if(st.recent_count!=null)$('recentCount').textContent=fmt(st.recent_count)+' 条';
   else idle(()=>ensureRecent().then(rec=>{const c=$('updateCap');if(c)c.textContent=capRecent(rec.entries.length);$('recentCount').textContent=fmt(rec.entries.length)+' 条'}).catch(()=>{}));
   idle(()=>{ // 抽屉芯片与搜索范围:首屏画完再建,不挡大数字

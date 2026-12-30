@@ -300,6 +300,13 @@ def optimize_index_html(index, check=False):
         s = s.replace("</style>", "/* about-only-20261230 页脚按钮说明收进关于我们,页脚只留关于我们入口 */\n</style>", 1)
     if "badge-tight-20261230" not in s:
         s = s.replace("</style>", '/* badge-tight-20261230 红角标紧贴数字右上角,整体居中胶囊行对齐 */\n.totalnum:has(.badge:not(:empty)){padding-right:46px}\n.totalnum .badge{top:6px;right:0}\n.statcaps{justify-content:center;align-items:center}\n@media(max-width:420px){.totalnum:has(.badge:not(:empty)){padding-right:42px}}\n' + "</style>", 1)
+    if "total-unit-roll-20261230" not in s:
+        s = s.replace('$(\'stats\').innerHTML=`<span class="totalnum"><b>${fmt(st.word_entries_dedup??st.word_entries)}</b><span class="badge" id="recentCount"></span></span>', '$(\'stats\').innerHTML=`<span class="totalnum"><span class="unit">已收录</span><b id="totalNum">0</b><span class="unit">条</span><span class="badge" id="recentCount"></span></span>', 1)
+        _i = s.find('id="totalNum"')
+        if _i > 0:
+            _j = s.find("`;", _i)
+            s = s[:_j+2] + ";(()=>{const el=$('totalNum'),target=st.word_entries_dedup??st.word_entries;if(!el||!target)return;if(matchMedia('(prefers-reduced-motion: reduce)').matches){el.textContent=fmt(target);return}const t0=performance.now(),dur=1500;const tick=t=>{const k=Math.min(1,(t-t0)/dur),e=1-Math.pow(1-k,3);el.textContent=fmt(Math.round(target*e));if(k<1)requestAnimationFrame(tick)};requestAnimationFrame(tick)})()" + s[_j+2:]
+        s = s.replace("</style>", '/* total-unit-roll-20261230 已收录小字+大数字滚动+条 */\n.total .unit{font-size:15px;color:#a1a1aa;font-weight:500;margin:0 8px;vertical-align:14px}\n@media(prefers-color-scheme:light){.total .unit{color:#636366}}\n' + "</style>", 1)
     # 数字玻璃自愈(2026-12-30):数字加大半透明渐变字,去掉词表条数描述行
     if "numglass-20261230" not in s:
         s = s.replace("<span>词表条数（去重）</span>", "")
