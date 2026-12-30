@@ -293,6 +293,11 @@ def optimize_index_html(index, check=False):
     # 菜单毛玻璃自愈(2026-12-30):下拉半透明透球色,白天黑夜都透文字清晰
     if "menu-glass-20261230" not in s:
         s = s.replace("</style>", '/* menu-glass-20261230 下拉菜单毛玻璃半透明透球色,白天黑夜都透文字清晰 */\n.scopemenu{background:rgba(28,28,36,.52);backdrop-filter:blur(20px) saturate(180%);-webkit-backdrop-filter:blur(20px) saturate(180%)}\n@media(prefers-color-scheme:light){.scopemenu{background:rgba(255,255,255,.42)}}\n' + "</style>", 1)
+    # 关于我们单独放自愈(2026-12-30):页脚按钮说明收进关于我们抽屉
+    if "about-only-20261230" not in s:
+        s = re.sub(r"<footer>.*?</footer>\n?", "", s, count=1, flags=re.S)
+        s = s.replace('<a href="https://github.com/rock-ttml">组织主页</a>\n</div>', '<a href="https://github.com/rock-ttml">组织主页</a>\n' + '<div style="margin-top:10px;display:flex;flex-wrap:wrap;gap:8px"><a class="chip" href="https://github.com/rock-ttml/ttml-lexicon">GitHub 仓库</a><a class="chip" href="https://rock-ttml.github.io/ttml-editor/">TTML Editor</a><a class="chip" href="https://github.com/rock-ttml/ttml-lexicon/blob/main/STATS.md">统计</a><a class="chip" href="https://github.com/rock-ttml/ttml-lexicon/blob/main/logs/fetch/latest.md">抓包日志</a></div><div style="margin-top:10px">每天 08:30 自动抓包与自我升级 · 来源见仓库授权说明</div>' + '\n</div>', 1)
+        s = s.replace("</style>", "/* about-only-20261230 页脚按钮说明收进关于我们,页脚只留关于我们入口 */\n</style>", 1)
     # 数字玻璃自愈(2026-12-30):数字加大半透明渐变字,去掉词表条数描述行
     if "numglass-20261230" not in s:
         s = s.replace("<span>词表条数（去重）</span>", "")
