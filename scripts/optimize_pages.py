@@ -298,6 +298,8 @@ def optimize_index_html(index, check=False):
         s = re.sub(r"<footer>.*?</footer>\n?", "", s, count=1, flags=re.S)
         s = s.replace('<a href="https://github.com/rock-ttml">组织主页</a>\n</div>', '<a href="https://github.com/rock-ttml">组织主页</a>\n' + '<div style="margin-top:10px;display:flex;flex-wrap:wrap;gap:8px"><a class="chip" href="https://github.com/rock-ttml/ttml-lexicon">GitHub 仓库</a><a class="chip" href="https://rock-ttml.github.io/ttml-editor/">TTML Editor</a><a class="chip" href="https://github.com/rock-ttml/ttml-lexicon/blob/main/STATS.md">统计</a><a class="chip" href="https://github.com/rock-ttml/ttml-lexicon/blob/main/logs/fetch/latest.md">抓包日志</a></div><div style="margin-top:10px">每天 08:30 自动抓包与自我升级 · 来源见仓库授权说明</div>' + '\n</div>', 1)
         s = s.replace("</style>", "/* about-only-20261230 页脚按钮说明收进关于我们,页脚只留关于我们入口 */\n</style>", 1)
+    if "badge-tight-20261230" not in s:
+        s = s.replace("</style>", '/* badge-tight-20261230 红角标紧贴数字右上角,整体居中胶囊行对齐 */\n.totalnum:has(.badge:not(:empty)){padding-right:46px}\n.totalnum .badge{top:6px;right:0}\n.statcaps{justify-content:center;align-items:center}\n@media(max-width:420px){.totalnum:has(.badge:not(:empty)){padding-right:42px}}\n' + "</style>", 1)
     # 数字玻璃自愈(2026-12-30):数字加大半透明渐变字,去掉词表条数描述行
     if "numglass-20261230" not in s:
         s = s.replace("<span>词表条数（去重）</span>", "")

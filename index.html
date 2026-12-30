@@ -134,6 +134,11 @@ body,.glass,.drawer>button,.search input,.scopebtn,.chip,footer a,.statcap,.scop
 .scopemenu{background:rgba(28,28,36,.52);backdrop-filter:blur(20px) saturate(180%);-webkit-backdrop-filter:blur(20px) saturate(180%)}
 @media(prefers-color-scheme:light){.scopemenu{background:rgba(255,255,255,.42)}}
 /* about-only-20261230 页脚按钮说明收进关于我们,页脚只留关于我们入口 */
+/* badge-tight-20261230 红角标紧贴数字右上角,整体居中胶囊行对齐 */
+.totalnum:has(.badge:not(:empty)){padding-right:46px}
+.totalnum .badge{top:6px;right:0}
+.statcaps{justify-content:center;align-items:center}
+@media(max-width:420px){.totalnum:has(.badge:not(:empty)){padding-right:42px}}
 </style><!-- lexicon-design-20261230 深色毛玻璃精简版 --><!-- lexicon-page-auto:2026-12-30 word=126674 char=60229 covered=46/46 --></head><body><canvas id="bgBalls" aria-hidden="true"></canvas><div class="wrap">
 <header><a href="https://rock-ttml.github.io/ttml-lexicon/"><img src="assets/logo-rounded.svg" alt="TTML Lexicon"></a>
 <h1>TTML Lexicon</h1><div class="sub">AI 注音词库 · 中国方言与国际语言</div></header>
