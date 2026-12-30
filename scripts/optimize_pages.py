@@ -350,6 +350,8 @@ def optimize_index_html(index, check=False):
     if s != orig and not check: p.write_text(s, encoding="utf-8")
     if "total-inline-20261230" not in s:
         s = s.replace("</style>", '/* total-inline-20261230 已收录+大数字+条同行基线,角标贴右上窄屏不换行 */\n.totalnum{display:inline-flex!important;align-items:baseline;flex-wrap:nowrap;white-space:nowrap;justify-content:center}\n.totalnum b{display:inline-block!important}\n.total .unit{flex:none;margin:0 6px;vertical-align:baseline}\n.totalnum:has(.badge:not(:empty)){padding-right:48px}\n.totalnum .badge{top:2px;right:0}\n@media(max-width:420px){.total b{font-size:52px}.total .unit{font-size:13px;margin:0 4px}.totalnum:has(.badge:not(:empty)){padding-right:44px}}\n' + "</style>", 1)
+    if "menu-opaque-20261230" not in s:
+        s = s.replace("</style>", '/* menu-opaque-20261230 菜单底色加深,毛玻璃保留不透下方文字 */\n.scopemenu{background:rgba(22,22,30,.88)!important;backdrop-filter:blur(24px) saturate(160%);-webkit-backdrop-filter:blur(24px) saturate(160%)}\n@media(prefers-color-scheme:light){.scopemenu{background:rgba(255,255,255,.88)!important}}\n' + "</style>", 1)
     return s != orig
 
 def main():
