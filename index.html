@@ -272,7 +272,7 @@ function on(e){if(e.gamma==null||e.beta==null)return;if(bx===null){bx=e.gamma;by
 function start(){addEventListener('deviceorientation',on,{passive:true})}
 if(typeof DeviceOrientationEvent.requestPermission==='function'){const ask=()=>{DeviceOrientationEvent.requestPermission().then(r=>{if(r==='granted')start()}).catch(()=>{})};addEventListener('click',ask,{once:true})}else start();
 })();
-</script><script>/* gravity-balls-20261230 多色模糊球:物理重力感应滚动堆积,预模糊精灵无实时filter,切后台暂停,reduced-motion静止 */
+</script><script>/* breathing-balls-20261230 模糊球呼吸缩放+自动随机缓慢漂移,无重力 */
 (()=>{const cv=document.getElementById('bgBalls');if(!cv)return;const ctx=cv.getContext('2d');
 const reduced=matchMedia('(prefers-reduced-motion: reduce)').matches;
 const COLORS=[[255,59,48],[10,132,255],[191,90,242],[64,224,208],[255,159,10],[255,100,180],[100,210,255],[48,209,88]];
@@ -281,49 +281,26 @@ const sprites=COLORS.map(c=>{const s=document.createElement('canvas');s.width=s.
  gr.addColorStop(0,`rgba(${c[0]},${c[1]},${c[2]},.40)`);gr.addColorStop(.45,`rgba(${c[0]},${c[1]},${c[2]},.24)`);
  gr.addColorStop(.78,`rgba(${c[0]},${c[1]},${c[2]},.08)`);gr.addColorStop(1,`rgba(${c[0]},${c[1]},${c[2]},0)`);
  g.fillStyle=gr;g.fillRect(0,0,256,256);return s});
-let W=0,H=0,balls=[],gx=0,gy=300,hasSensor=false,raf=0,last=0,settled=0;
+let W=0,H=0,balls=[],raf=0;
 function resize(){const dpr=Math.min(devicePixelRatio||1,1.5);W=innerWidth;H=innerHeight;
- cv.width=W*dpr;cv.height=H*dpr;cv.style.width=W+'px';cv.style.height=H+'px';ctx.setTransform(dpr,0,0,dpr,0,0);
- for(const b of balls){b.x=Math.max(b.r,Math.min(W-b.r,b.x));b.y=Math.max(b.r,Math.min(H-b.r,b.y))}draw()}
+ cv.width=W*dpr;cv.height=H*dpr;cv.style.width=W+'px';cv.style.height=H+'px';ctx.setTransform(dpr,0,0,dpr,0,0);draw(performance.now())}
 function init(){const n=Math.max(6,Math.min(9,Math.round(innerWidth*innerHeight/115000)));balls=[];
- for(let i=0;i<n;i++){const r=52+Math.pow(Math.random(),1.5)*96;balls.push({x:r+Math.random()*Math.max(1,innerWidth-2*r),
-  y:r+Math.random()*Math.max(1,innerHeight*.7),vx:(Math.random()-.5)*90,vy:(Math.random()-.5)*60,r,
-  sx:.84+Math.random()*.34,sy:.84+Math.random()*.34,rot:Math.random()*6.28,vr:(Math.random()-.5)*.5,q:0,qv:0,qa:0,
+ for(let i=0;i<n;i++){const r=52+Math.pow(Math.random(),1.5)*96;balls.push({
+  x:Math.random(),y:Math.random(),r,ax:20+Math.random()*46,ay:16+Math.random()*38,
+  px:Math.random()*6.28,py:Math.random()*6.28,tx:14000+Math.random()*16000,ty:16000+Math.random()*18000,
+  bp:Math.random()*6.28,bt:4200+Math.random()*3600,ba:.10+Math.random()*.10,
+  sx:.86+Math.random()*.3,sy:.86+Math.random()*.3,rot:Math.random()*6.28,
   s:sprites[(i*3+((Math.random()*sprites.length)|0))%sprites.length]})}}
-function draw(){ctx.clearRect(0,0,W,H);ctx.globalCompositeOperation='source-over';
- for(const b of balls){const d=b.r*2.6;ctx.save();ctx.translate(b.x,b.y);ctx.rotate(b.qa);ctx.scale((1-b.q)*b.sx,(1+b.q*.65)*b.sy);ctx.rotate(b.rot-b.qa);ctx.drawImage(b.s,-d/2,-d/2,d,d);ctx.restore()}}
-function hit(b,ang,sp){if(sp>90){b.qa=ang;b.q=Math.min(.24,sp/1500);b.qv=0}}
-function step(t){raf=0;if(document.hidden)return;const dt=Math.min(.033,last?(t-last)/1000:.016);last=t;
- if(!hasSensor)gx=Math.sin(t/4200)*36; // 无传感器:微风轻晃,不死堆
- let energy=0;
- for(const b of balls){b.vx+=gx*dt;b.vy+=gy*dt;const drag=Math.pow(.74,dt);b.qv+=(-b.q*190-b.qv*9)*dt;b.q+=b.qv*dt;b.rot+=b.vr*dt;b.vx*=drag;b.vy*=drag;
-  b.x+=b.vx*dt;b.y+=b.vy*dt;
-  if(b.x<b.r){b.x=b.r;hit(b,0,Math.abs(b.vx));b.vx=Math.abs(b.vx)*.9}if(b.x>W-b.r){b.x=W-b.r;hit(b,0,Math.abs(b.vx));b.vx=-Math.abs(b.vx)*.9}
-  if(b.y<b.r){b.y=b.r;hit(b,1.57,Math.abs(b.vy));b.vy=Math.abs(b.vy)*.9}
-  if(b.y>H-b.r){b.y=H-b.r;hit(b,1.57,Math.abs(b.vy));b.vy=-Math.abs(b.vy)*.88;b.vx*=Math.pow(.4,dt)} // 落地滚动摩擦
-  energy+=b.vx*b.vx+b.vy*b.vy}
- for(let i=0;i<balls.length;i++)for(let j=i+1;j<balls.length;j++){const a=balls[i],b=balls[j];
-  let dx=b.x-a.x,dy=b.y-a.y;const min=(a.r+b.r)*.82,d2=dx*dx+dy*dy;
-  if(d2>min*min||d2===0)continue;const d=Math.sqrt(d2);dx/=d;dy/=d;const push=(min-d)/2;
-  a.x-=dx*push;a.y-=dy*push;b.x+=dx*push;b.y+=dy*push;
-  const rvx=b.vx-a.vx,rvy=b.vy-a.vy,vn=rvx*dx+rvy*dy;
-  if(vn<0){const imp=-vn*.95;a.vx-=imp*dx;a.vy-=imp*dy;b.vx+=imp*dx;b.vy+=imp*dy;hit(a,Math.atan2(dy,dx),-vn);hit(b,Math.atan2(dy,dx),-vn)}}
- draw();
- settled=energy<balls.length*9?settled+1:0;
- if(settled<25)raf=requestAnimationFrame(step);else last=0} // 静止休眠,倾斜再唤醒
-function wake(){settled=0;if(!raf&&!document.hidden&&!reduced){last=0;raf=requestAnimationFrame(step)}}
-function on(e){if(e.gamma==null||e.beta==null)return;hasSensor=true;const G=620,rad=Math.PI/180;
- const tx=G*Math.sin(e.gamma*rad),ty=G*Math.sin(Math.max(-90,Math.min(90,e.beta))*rad);gx+=(tx-gx)*.45;gy+=(ty-gy)*.45;wake()}
-function start(){addEventListener('deviceorientation',on,{passive:true})}
-init();resize();addEventListener('resize',()=>{resize();wake()},{passive:true});
-matchMedia('(prefers-color-scheme: light)').addEventListener?.('change',()=>{draw();wake()});
-document.addEventListener('visibilitychange',()=>{if(document.hidden){if(raf)cancelAnimationFrame(raf);raf=0;last=0}else wake()});
-if(reduced){draw();return}
-wake();
-if('DeviceOrientationEvent'in window){
- if(typeof DeviceOrientationEvent.requestPermission==='function'){
-  addEventListener('click',()=>DeviceOrientationEvent.requestPermission().then(r=>{if(r==='granted')start()}).catch(()=>{}),{once:true});
- }else start()}
+function draw(t){ctx.clearRect(0,0,W,H);
+ for(const b of balls){const x=b.x*W+Math.sin(t/b.tx*6.28+b.px)*b.ax;
+  const y=b.y*H+Math.cos(t/b.ty*6.28+b.py)*b.ay;
+  const br=1+Math.sin(t/b.bt*6.28+b.bp)*b.ba,d=b.r*2.6*br;
+  ctx.save();ctx.translate(x,y);ctx.rotate(b.rot);ctx.scale(b.sx,b.sy);
+  ctx.drawImage(b.s,-d/2,-d/2,d,d);ctx.restore()}}
+function loop(t){raf=0;if(document.hidden)return;draw(t);raf=requestAnimationFrame(loop)}
+init();resize();addEventListener('resize',resize,{passive:true});
+document.addEventListener('visibilitychange',()=>{if(document.hidden){if(raf)cancelAnimationFrame(raf);raf=0}else if(!reduced&&!raf)raf=requestAnimationFrame(loop)});
+if(!reduced)raf=requestAnimationFrame(loop);
 })();
 </script><script>/* live-poll-20261230 60秒轮询索引实时增加,断网停统计显示已暂停,恢复续 */
 (()=>{let timer=0,cur=null;const fmt=n=>Number(n||0).toLocaleString('zh-CN');
