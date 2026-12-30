@@ -1,6 +1,6 @@
 {
  "generated": "2026-12-30",
- "generated_at": "2026-12-30T20:40+08:00",
+ "generated_at": "2026-12-30T20:50+08:00",
  "tool": "https://rock-ttml.github.io/ttml-editor/",
  "stats": {
   "word_langs": 98,
@@ -17,7 +17,7 @@
    "char": 9668,
    "char_raw_sum": 29548
   },
-  "gloss_entries": 123243,
+  "gloss_entries": 123255,
   "recent_count": 11064,
   "expression_entries": 1784,
   "contrib_files": 1,
@@ -184,8 +184,8 @@
    "name": "巴斯克语",
    "count": 2521,
    "file": "data/eu.json",
-   "sha256": "389fb9ccb1b502d8",
-   "bytes": 352818
+   "sha256": "466c6c8d81df0c5a",
+   "bytes": 353463
   },
   {
    "lang": "fa",

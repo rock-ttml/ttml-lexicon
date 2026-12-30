@@ -895,7 +895,8 @@
    "text": "ze",
    "roman": "ze",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss_en": "colloquial form of zer (“what”)"
+   "gloss_en": "The name of the Latin script letter C/c.",
+   "gloss": "拉丁字母C/c的名称"
   },
   {
    "text": "paper",
@@ -981,7 +982,7 @@
    "text": "babazorro",
    "roman": "babazorro",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss_en": "bean sack"
+   "gloss_en": "of, from or relating to the province of Álava, Basque Country, Spain"
   },
   {
    "text": "aprobetxategi",
@@ -1240,7 +1241,7 @@
    "text": "so",
    "roman": "so",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss_en": "[with dative or allative] looking at"
+   "gloss_en": "looking at"
   },
   {
    "text": "lapar",
@@ -1689,13 +1690,15 @@
    "text": "gabe",
    "roman": "gabe",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss_en": "[with partitive or absolutive] without"
+   "gloss_en": "without",
+   "gloss": "没有"
   },
   {
    "text": "curriculum",
    "roman": "curriculum",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss_en": "curriculum"
+   "gloss_en": "curriculum vitae",
+   "gloss": "课程简历"
   },
   {
    "text": "poeta",
@@ -1776,7 +1779,7 @@
    "text": "cancer",
    "roman": "cancer",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss_en": "Cancer"
+   "gloss_en": "Cancer (someone with a Cancer star sign)"
   },
   {
    "text": "ler",
@@ -2115,7 +2118,7 @@
    "text": "-a",
    "roman": "-a",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss_en": "Used to form yes/no questions."
+   "gloss_en": "Absolutive singular suffix."
   },
   {
    "text": "logika",
@@ -2235,7 +2238,7 @@
    "text": "-en",
    "roman": "-en",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss_en": "allomorphic form of -n (“that, which”)"
+   "gloss_en": "Used to form the superlative form of adjectives and adverbs."
   },
   {
    "text": "hire",
@@ -2368,7 +2371,7 @@
    "text": "raid",
    "roman": "raid",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss_en": "raid"
+   "gloss_en": "long-distance race, rally"
   },
   {
    "text": "rally",
@@ -2544,7 +2547,7 @@
    "text": "aerosol",
    "roman": "aerosol",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss_en": "aerosol"
+   "gloss_en": "aerosol can"
   },
   {
    "text": "abio",
@@ -2582,7 +2585,7 @@
    "text": "bati",
    "roman": "bati",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss_en": "dative of bat"
+   "gloss_en": "dative indefinite of bat"
   },
   {
    "text": "bero",
@@ -2953,7 +2956,7 @@
    "text": "azeri",
    "roman": "azeri",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss_en": "astute, sly"
+   "gloss_en": "fox (carnivorous canine member of or resembling the species Vulpes vulpes)"
   },
   {
    "text": "jan",
@@ -4547,13 +4550,14 @@
    "text": "baten",
    "roman": "baten",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss_en": "genitive of bat"
+   "gloss_en": "genitive indefinite of bat"
   },
   {
    "text": "bata",
    "roman": "bata",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss_en": "one, someone"
+   "gloss_en": "absolutive singular of bat (“one”)",
+   "gloss": "bat (“one”) 的通格单数形式"
   },
   {
    "text": "hiena",
@@ -4640,7 +4644,8 @@
    "text": "suma",
    "roman": "suma",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss_en": "smell (sense)"
+   "gloss_en": "amount, quantity",
+   "gloss": "量，数量"
   },
   {
    "text": "robotika",
@@ -7221,7 +7226,8 @@
    "text": "barrena",
    "roman": "barrena",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss_en": "[with inessive or ablative] through"
+   "gloss_en": "through",
+   "gloss": "通过"
   },
   {
    "text": "kaixo",
@@ -7659,7 +7665,7 @@
    "text": "batez",
    "roman": "batez",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss_en": "instrumental of bat"
+   "gloss_en": "instrumental indefinite of bat"
   },
   {
    "text": "untxi",
@@ -8665,7 +8671,8 @@
    "text": "batak",
    "roman": "batak",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss_en": "ergative of bata (“one”)"
+   "gloss_en": "ergative singular of bat (“one”)",
+   "gloss": "bat (“one”) 的作格单数形式"
   },
   {
    "text": "abesbatza",
@@ -9034,7 +9041,8 @@
    "text": "mugan",
    "roman": "mugan",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss_en": "after (a period of time (in the past))"
+   "gloss_en": "inessive singular of muga (“border”)",
+   "gloss": "muga (“border”) 的内格单数形式"
   },
   {
    "text": "talde",
@@ -9175,7 +9183,7 @@
    "text": "lehendakari",
    "roman": "lehendakari",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss_en": "lehendakari"
+   "gloss_en": "president, prime minister"
   },
   {
    "text": "ihar",
@@ -9293,7 +9301,8 @@
    "text": "gabez",
    "roman": "gabez",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss_en": "[with absolutive] without"
+   "gloss_en": "without",
+   "gloss": "没有"
   },
   {
    "text": "sineresi",
@@ -9470,7 +9479,8 @@
    "text": "urdin",
    "roman": "urdin",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss_en": "turbid water"
+   "gloss_en": "blue",
+   "gloss": "蓝色"
   },
   {
    "text": "hür",
@@ -11025,7 +11035,7 @@
    "text": "txotx",
    "roman": "txotx",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss_en": "toothpick"
+   "gloss_en": "Used to announce that the barrel in which cider is kept is about to be opened."
   },
   {
    "text": "afari",
@@ -12009,7 +12019,8 @@
    "text": "despit",
    "roman": "despit",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss_en": "[with genitive] despite, in spite of"
+   "gloss_en": "despite, in spite of",
+   "gloss": "尽管"
   },
   {
    "text": "oilar",
@@ -12706,7 +12717,8 @@
    "text": "aurrean",
    "roman": "aurrean",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss_en": "in front of"
+   "gloss_en": "inessive singular of aurre",
+   "gloss": "aurre 的内格单数形式"
   },
   {
    "text": "baketu",
@@ -13212,7 +13224,7 @@
    "text": "zuhur",
    "roman": "zuhur",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss_en": "an intelligent/judicious person"
+   "gloss_en": "intelligent, thoughtful, prudent, judicious"
   },
   {
    "text": "gudari",
@@ -13699,7 +13711,7 @@
    "text": "bila",
    "roman": "bila",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss_en": "[with absolutive or genitive] looking for, in search of"
+   "gloss_en": "looking for, in search of"
   },
   {
    "text": "iker",
