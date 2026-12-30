@@ -21,8 +21,8 @@ footer{text-align:center;padding:22px}footer a{display:inline-block;padding:9px 
 <div class="card" id="list">加载中…</div>
 <footer><a href="about.html">返回关于我们</a></footer>
 </div>
-<script type="application/json" id="history">[{"time": "2026-12-30 13:57", "conclusion": "未发现问题", "issues": [], "fixed": [], "notes": ["词表 126261 条 · 86 种语言 · 数据日期 2026-12-30"]}]</script>
+<script type="application/json" id="history">[{"time": "2026-12-31 05:47", "conclusion": "未发现问题", "issues": [], "fixed": [], "notes": ["词表 137325 条 · 98 种语言 · 数据日期 2026-12-30"]}, {"time": "2026-12-30 13:57", "conclusion": "未发现问题", "issues": [], "fixed": [], "notes": ["词表 126261 条 · 86 种语言 · 数据日期 2026-12-30"]}]</script>
 <script>const h=JSON.parse(document.getElementById('history').textContent);
-document.getElementById('list').innerHTML=h.length?h.map(x=>'<div class="row"><span>'+x.time+'</span><b>'+x.conclusion+'</b></div>'+((x.fixed||[]).map(f=>'<div class="muted">已修复：'+f+'</div>').join(''))+((x.issues||[]).map(f=>'<div class="muted">待处理：'+f+'</div>').join(''))).join(''):'暂无记录，今晚 23:59 第一次自检。';
+document.getElementById('list').innerHTML=h.length?h.map((x,i)=>'<div class="row"><span>'+x.time+'</span><b>'+x.conclusion+'</b></div>'+((x.fixed||[]).map(f=>'<div class="muted">已修复：'+f+'</div>').join(''))+((x.issues||[]).map(f=>'<div class="muted">待处理：'+f+'</div>').join(''))).join(''):'暂无记录，今晚 23:59 第一次自检。';
 document.addEventListener('contextmenu',e=>e.preventDefault());</script>
 </body></html>
