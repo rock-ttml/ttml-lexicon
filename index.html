@@ -88,10 +88,13 @@ body::after{background:radial-gradient(36% 30% at 78% 82%,rgba(124,58,237,.15),t
 .drawer{content-visibility:auto;contain-intrinsic-size:auto 64px}
 body.bgpause::before,body.bgpause::after{animation-play-state:paused}
 /* badge-corner-20261230 红标签移总条数右上角小角标,抽屉标题旁不重复 */
-.totalnum{position:relative;display:inline-block}
-.totalnum .badge{position:absolute;top:4px;left:100%;margin-left:8px;white-space:nowrap}
+/* badge-inside-20261230 角标收进数字容器内右对齐,窄屏不超边不横滚 */
+html,body{overflow-x:clip}
+.totalnum{position:relative;display:inline-block;max-width:100%}
+.totalnum:has(.badge:not(:empty)){padding-right:66px}
+.totalnum .badge{position:absolute;top:4px;right:0;white-space:nowrap}
 .totalnum .badge:empty{display:none}
-@media(max-width:420px){.totalnum .badge{margin-left:5px;padding:1px 7px;font-size:11px}}
+@media(max-width:420px){.totalnum:has(.badge:not(:empty)){padding-right:58px}.totalnum .badge{padding:1px 7px;font-size:11px}}
 /* gravity-20261230 重力感应视差:logo/标题/大数字/背景小幅跟随,不晕不卡 */
 :root{--gx:0;--gy:0}
 header img{transform:translate3d(calc(var(--gx)*6px),calc(var(--gy)*4px),0)}

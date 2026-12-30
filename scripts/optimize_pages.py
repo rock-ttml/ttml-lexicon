@@ -227,11 +227,22 @@ def optimize_index_html(index, check=False):
     if "badge-corner-20261230" not in s:
         s = s.replace("</style>",
             "/* badge-corner-20261230 红标签移总条数右上角小角标,抽屉标题旁不重复 */\n"
-            ".totalnum{position:relative;display:inline-block}\n"
-            ".totalnum .badge{position:absolute;top:4px;left:100%;margin-left:8px;white-space:nowrap}\n"
+            "html,body{overflow-x:clip}\n"
+            ".totalnum{position:relative;display:inline-block;max-width:100%}\n"
+            ".totalnum:has(.badge:not(:empty)){padding-right:66px}\n"
+            ".totalnum .badge{position:absolute;top:4px;right:0;white-space:nowrap}\n"
             ".totalnum .badge:empty{display:none}\n"
-            "@media(max-width:420px){.totalnum .badge{margin-left:5px;padding:1px 7px;font-size:11px}}\n"
+            "@media(max-width:420px){.totalnum:has(.badge:not(:empty)){padding-right:58px}.totalnum .badge{padding:1px 7px;font-size:11px}}\n"
             "</style>", 1)
+    # 角标溢出自愈(2026-12-30):旧 left:100% 角标超屏,收进容器内右对齐
+    if "badge-inside-20261230" not in s:
+        s = s.replace(".totalnum{position:relative;display:inline-block}",
+                      "html,body{overflow-x:clip}\n.totalnum{position:relative;display:inline-block;max-width:100%}\n.totalnum:has(.badge:not(:empty)){padding-right:66px}")
+        s = s.replace(".totalnum .badge{position:absolute;top:4px;left:100%;margin-left:8px;white-space:nowrap}",
+                      ".totalnum .badge{position:absolute;top:4px;right:0;white-space:nowrap}")
+        s = s.replace("@media(max-width:420px){.totalnum .badge{margin-left:5px;padding:1px 7px;font-size:11px}}",
+                      "@media(max-width:420px){.totalnum:has(.badge:not(:empty)){padding-right:58px}.totalnum .badge{padding:1px 7px;font-size:11px}}")
+        s = s.replace("/* badge-corner-20261230", "/* badge-inside-20261230 角标收进数字容器内右对齐,窄屏不超边不横滚 */\n/* badge-corner-20261230", 1)
     # 重力感应自愈(2026-12-30):logo到总条数小幅视差,权限点击授权,reduced-motion静止
     if "gravity-20261230" not in s:
         s = s.replace("</style>", '/* gravity-20261230 重力感应视差:logo/标题/大数字/背景小幅跟随,不晕不卡 */\n:root{--gx:0;--gy:0}\nheader img{transform:translate3d(calc(var(--gx)*6px),calc(var(--gy)*4px),0)}\nheader h1{transform:translate3d(calc(var(--gx)*3px),calc(var(--gy)*2px),0)}\nheader .sub{transform:translate3d(calc(var(--gx)*2px),calc(var(--gy)*1.5px),0)}\n.totalnum{transform:translate3d(calc(var(--gx)*4px),calc(var(--gy)*2.5px),0)}\n@media(prefers-reduced-motion:reduce){header img,header h1,header .sub,.totalnum{transform:none}}\n' + "</style>", 1)
