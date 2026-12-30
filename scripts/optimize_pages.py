@@ -390,6 +390,9 @@ def optimize_index_html(index, check=False):
         s = s.replace("function loop(t){raf=0;if(document.hidden)return;if(!window.__lexAnim)draw(t);raf=requestAnimationFrame(loop)}", "let pauseAt=0,pauseAcc=0;function loop(t){raf=0;if(document.hidden)return;if(window.__lexAnim){if(!pauseAt)pauseAt=t}else{if(pauseAt){pauseAcc+=t-pauseAt;pauseAt=0}draw(t-pauseAcc)}raf=requestAnimationFrame(loop)}", 1)
     if not s.endswith("\n"): s += "\n"
     if s != orig and not check: p.write_text(s, encoding="utf-8")
+    if "num-bright-20261230" not in s:
+        s = s.replace("</style>", '/* num-bright-20261230 玻璃数字防浏览器强制深色压暗 */\n:root{color-scheme:light dark}\n.total b{forced-color-adjust:none;-webkit-text-fill-color:transparent;background:linear-gradient(165deg,#fff,rgba(255,255,255,.88) 50%,#fff);-webkit-background-clip:text;background-clip:text;color:#fff;filter:drop-shadow(0 1px 0 rgba(255,255,255,.5)) drop-shadow(0 10px 24px rgba(0,0,0,.35))}\n@media(prefers-color-scheme:light){.total b{background:linear-gradient(165deg,#181820,rgba(24,24,32,.82) 50%,#181820);-webkit-background-clip:text;background-clip:text;color:#181820}}\n' + "</style>", 1)
+        s = s.replace('<meta name="theme-color"', '<meta name="color-scheme" content="light dark"><meta name="theme-color"', 1)
     return s != orig
 
 
