@@ -365,6 +365,8 @@ def optimize_index_html(index, check=False):
         s = s.replace("</style>", '/* no-longpress-20261230 全页禁长按,输入框除外 */\n*{user-select:none;-webkit-user-select:none;-webkit-touch-callout:none}\ninput,textarea{user-select:text;-webkit-user-select:text;-webkit-touch-callout:default}\n' + "</style>", 1).replace("</body>", "<script>/* no-longpress-20261230 */document.addEventListener('contextmenu',e=>{if(!e.target.closest('input,textarea'))e.preventDefault()});</script>" + "</body>", 1)
     if "no-blue-tap-20261230" not in s:
         s = s.replace("</style>", '/* no-blue-tap-20261230 去安卓蓝色块,关于我们胶囊毛玻璃 */\n*{-webkit-tap-highlight-color:transparent}\n::selection{background:transparent}\nfooter a{display:inline-block;padding:9px 22px;border-radius:999px;background:rgba(127,127,140,.16);backdrop-filter:blur(18px) saturate(160%);-webkit-backdrop-filter:blur(18px) saturate(160%);color:inherit;text-decoration:none}\nfooter a:active{background:rgba(127,127,140,.28)}\n' + "</style>", 1)
+    if "hide-scrollbar-20261230" not in s:
+        s = s.replace("</style>", '/* hide-scrollbar-20261230 隐藏滚动条仍可滚动 */\nhtml{scrollbar-width:none;-ms-overflow-style:none}\n::-webkit-scrollbar{display:none;width:0;height:0}\n' + "</style>", 1)
     return s != orig
 
 def main():
