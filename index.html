@@ -11,7 +11,7 @@ h1{margin:14px 0 6px;font-size:30px;letter-spacing:.2px}
 .total b{font-size:52px;font-weight:800;letter-spacing:-.5px;display:block;line-height:1.12;font-variant-numeric:tabular-nums}
 .total>span{color:#a1a1aa;font-size:13px;display:block;margin-top:2px}
 .statline{text-align:center;color:#8e8e96;font-size:13px;line-height:1.75;margin:10px 0 22px}.statline span{white-space:nowrap}
-.glass{background:rgba(255,255,255,.055);border:1px solid rgba(255,255,255,.09);border-radius:20px;backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px)}
+.glass{background:rgba(255,255,255,.055);border:1px solid rgba(255,255,255,.09);border-radius:20px;}
 .search{display:flex;gap:8px;padding:8px;margin:0 0 14px;width:100%}
 .search input{flex:1;min-width:0;border:0;background:transparent;color:#fff;font-size:16px;padding:10px 12px;outline:none}
 .search input::placeholder{color:#7c7c85}
@@ -21,7 +21,7 @@ h1{margin:14px 0 6px;font-size:30px;letter-spacing:.2px}
 .scopebtn .chev{width:22px;height:22px;flex:none;border:1px solid rgba(255,255,255,.16);border-radius:50%;display:grid;place-items:center;transition:transform .35s cubic-bezier(.32,.72,.24,1)}
 .scopebtn .chev svg{width:11px;height:11px}
 .scopewrap.open .scopebtn .chev{transform:rotate(180deg)}
-.scopemenu{position:absolute;right:0;top:calc(100% + 8px);z-index:30;min-width:168px;max-height:46vh;overflow:auto;padding:6px;border-radius:16px;background:rgba(28,28,36,.92);border:1px solid rgba(255,255,255,.12);backdrop-filter:blur(20px);-webkit-backdrop-filter:blur(20px);box-shadow:0 18px 44px rgba(0,0,0,.5);opacity:0;transform:translateY(-6px) scale(.98);transform-origin:top right;pointer-events:none;transition:opacity .25s ease,transform .3s cubic-bezier(.32,.72,.24,1)}
+.scopemenu{position:absolute;right:0;top:calc(100% + 8px);z-index:30;min-width:168px;max-height:46vh;overflow:auto;padding:6px;border-radius:16px;background:rgba(28,28,36,.92);border:1px solid rgba(255,255,255,.12);;box-shadow:0 18px 44px rgba(0,0,0,.5);opacity:0;transform:translateY(-6px) scale(.98);transform-origin:top right;pointer-events:none;transition:opacity .25s ease,transform .3s cubic-bezier(.32,.72,.24,1)}
 .scopewrap.open .scopemenu{opacity:1;transform:none;pointer-events:auto}
 .scopemenu button{display:flex;width:100%;align-items:center;gap:8px;background:none;border:0;color:#f5f5f7;font:inherit;font-size:14px;text-align:left;padding:9px 11px;border-radius:10px;cursor:pointer;white-space:nowrap;transition:background .2s ease}
 .scopemenu button small{color:#8e8e96;margin-left:auto}
@@ -78,12 +78,15 @@ body::after{background:radial-gradient(36% 30% at 78% 82%,rgba(124,58,237,.15),t
 @media(prefers-reduced-motion:reduce){body::before,body::after{animation:none}}
 /* statcaps-20261230 大数字下只留两胶囊:语言数+更新日期,单字/覆盖不占首屏 */
 .statcaps{display:flex;justify-content:center;gap:8px;margin:12px 0 22px;flex-wrap:nowrap}
-.statcap{white-space:nowrap;color:#c7c7cc;font-size:12.5px;border:1px solid rgba(255,255,255,.12);background:rgba(255,255,255,.055);border-radius:999px;padding:5px 13px;backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);font-variant-numeric:tabular-nums}
+.statcap{white-space:nowrap;color:#c7c7cc;font-size:12.5px;border:1px solid rgba(255,255,255,.12);background:rgba(255,255,255,.055);border-radius:999px;padding:5px 13px;font-variant-numeric:tabular-nums}
 /* glass-v2-20261230 无边框无高光:只靠半透明底色与背景区分,干净 */
-.glass{background:linear-gradient(160deg,rgba(255,255,255,.08),rgba(255,255,255,.03) 55%,rgba(255,255,255,.05));border:0;box-shadow:0 16px 38px rgba(0,0,0,.28);backdrop-filter:blur(14px) saturate(160%);-webkit-backdrop-filter:blur(14px) saturate(160%)}
+.glass{background:linear-gradient(160deg,rgba(255,255,255,.08),rgba(255,255,255,.03) 55%,rgba(255,255,255,.05));border:0;box-shadow:0 16px 38px rgba(0,0,0,.28);}
 .scopebtn,.chip,footer a,.statcap{background:rgba(255,255,255,.07);border:0;box-shadow:none}
 .scopebtn .chev,.drawer .chev{border:0;background:rgba(255,255,255,.09)}
 .chip.on{background:#fa2d48}
+/* lexicon-perf-20261230 性能:无backdrop实时模糊,抽屉离屏跳过渲染,背景切后台暂停 */
+.drawer{content-visibility:auto;contain-intrinsic-size:auto 64px}
+body.bgpause::before,body.bgpause::after{animation-play-state:paused}
 </style><!-- lexicon-design-20261230 深色毛玻璃精简版 --><!-- lexicon-page-auto:2026-12-30 word=126674 char=60229 covered=46/46 --></head><body><div class="wrap">
 <header><a href="https://rock-ttml.github.io/ttml-lexicon/"><img src="assets/logo-rounded.svg" alt="TTML Lexicon"></a>
 <h1>TTML Lexicon</h1><div class="sub">AI 注音词库 · 中国方言与国际语言</div></header>
@@ -91,14 +94,14 @@ body::after{background:radial-gradient(36% 30% at 78% 82%,rgba(124,58,237,.15),t
 <div class="search glass"><input id="q" placeholder="搜原文、翻译或音译" autocomplete="off">
 <div class="scopewrap" id="scopeWrap"><button type="button" class="scopebtn" id="scopeBtn" aria-haspopup="listbox" aria-expanded="false"><span id="scopeLabel">全部</span><span class="chev"><svg viewBox="0 0 12 12" fill="none"><path d="M2.5 4.5 6 8l3.5-3.5" stroke="#a1a1aa" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span></button><div class="scopemenu" id="scopeMenu" role="listbox"></div></div></div>
 <div id="result" class="muted"></div>
-<div class="drawer glass"><button type="button" aria-expanded="false">最近新增 <span class="badge" id="recentCount"></span><span class="chev"><svg viewBox="0 0 12 12" fill="none"><path d="M2.5 4.5 6 8l3.5-3.5" stroke="#a1a1aa" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span></button><div class="bodywrap"><div class="bodyinner"><div class="secbody"><table><thead><tr><th>原文</th><th>翻译</th><th>音译</th><th>语言</th></tr></thead><tbody id="recent"></tbody></table>
+<div class="drawer glass" data-lazy="recent"><button type="button" aria-expanded="false">最近新增 <span class="badge" id="recentCount"></span><span class="chev"><svg viewBox="0 0 12 12" fill="none"><path d="M2.5 4.5 6 8l3.5-3.5" stroke="#a1a1aa" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span></button><div class="bodywrap"><div class="bodyinner"><div class="secbody"><table><thead><tr><th>原文</th><th>翻译</th><th>音译</th><th>语言</th></tr></thead><tbody id="recent"></tbody></table>
 <div class="muted" id="recentNote"></div></div></div></div></div>
-<div class="drawer glass"><button type="button" aria-expanded="false">各语言词表<span class="chev"><svg viewBox="0 0 12 12" fill="none"><path d="M2.5 4.5 6 8l3.5-3.5" stroke="#a1a1aa" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span></button><div class="bodywrap"><div class="bodyinner"><div class="secbody"><div class="chips" id="langs"></div>
+<div class="drawer glass" data-lazy="langs"><button type="button" aria-expanded="false">各语言词表<span class="chev"><svg viewBox="0 0 12 12" fill="none"><path d="M2.5 4.5 6 8l3.5-3.5" stroke="#a1a1aa" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span></button><div class="bodywrap"><div class="bodyinner"><div class="secbody"><div class="chips" id="langs"></div>
 <div id="langTitle" style="font-weight:600;margin:14px 0 6px">选一种语言</div>
 <table><thead><tr><th>原文</th><th>翻译</th><th>音译</th><th>语言</th></tr></thead><tbody id="samples"></tbody></table>
 <div class="muted" id="langNote"></div></div></div></div></div>
-<div class="drawer glass"><button type="button" aria-expanded="false">单字读音表<span class="chev"><svg viewBox="0 0 12 12" fill="none"><path d="M2.5 4.5 6 8l3.5-3.5" stroke="#a1a1aa" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span></button><div class="bodywrap"><div class="bodyinner"><div class="secbody"><div class="chips" id="chars"></div></div></div></div></div>
-<div class="drawer glass"><button type="button" aria-expanded="false">优化变化<span class="chev"><svg viewBox="0 0 12 12" fill="none"><path d="M2.5 4.5 6 8l3.5-3.5" stroke="#a1a1aa" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span></button><div class="bodywrap"><div class="bodyinner"><div class="secbody" id="changes">加载中…</div></div></div></div>
+<div class="drawer glass" data-lazy="chars"><button type="button" aria-expanded="false">单字读音表<span class="chev"><svg viewBox="0 0 12 12" fill="none"><path d="M2.5 4.5 6 8l3.5-3.5" stroke="#a1a1aa" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span></button><div class="bodywrap"><div class="bodyinner"><div class="secbody"><div class="chips" id="chars"></div></div></div></div></div>
+<div class="drawer glass" data-lazy="changes"><button type="button" aria-expanded="false">优化变化<span class="chev"><svg viewBox="0 0 12 12" fill="none"><path d="M2.5 4.5 6 8l3.5-3.5" stroke="#a1a1aa" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span></button><div class="bodywrap"><div class="bodyinner"><div class="secbody" id="changes">展开后加载…</div></div></div></div>
 <div class="drawer glass"><button type="button" aria-expanded="false">关于我们<span class="chev"><svg viewBox="0 0 12 12" fill="none"><path d="M2.5 4.5 6 8l3.5-3.5" stroke="#a1a1aa" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span></button><div class="bodywrap"><div class="bodyinner"><div class="secbody muted" style="line-height:1.9">
 TTML Editor 组织 · 运营者 Rock<br>
 <a href="https://github.com/rock-ttml/ttml-editor">TTML Editor 工具</a> ·
@@ -126,30 +129,43 @@ function aggregate(list,kind,st){const m=new Map();for(const t of list){const k=
  if(st&&st.wuu_display&&m.has('wuu'))m.get('wuu').count=st.wuu_display[kind];
  return[...m.values()]}
 /* lexicon-mirror-20261229 大陆免VPN:同源Pages优先,超时回退jsDelivr/gh-proxy/raw */
-async function j(u){const bases=['','https://cdn.jsdelivr.net/gh/rock-ttml/ttml-lexicon@main/','https://gcore.jsdelivr.net/gh/rock-ttml/ttml-lexicon@main/','https://gh-proxy.com/https://raw.githubusercontent.com/rock-ttml/ttml-lexicon/main/','https://raw.githubusercontent.com/rock-ttml/ttml-lexicon/main/'];let err;for(const b of bases){try{const ctl=new AbortController();const to=setTimeout(()=>ctl.abort(),b?15000:8000);const r=await fetch(b+u,{cache:'no-store',signal:ctl.signal});clearTimeout(to);if(!r.ok)throw new Error(u);return await r.json()}catch(e){err=e}}throw err}
+async function j(u){const bases=['','https://cdn.jsdelivr.net/gh/rock-ttml/ttml-lexicon@main/','https://gcore.jsdelivr.net/gh/rock-ttml/ttml-lexicon@main/','https://gh-proxy.com/https://raw.githubusercontent.com/rock-ttml/ttml-lexicon/main/','https://raw.githubusercontent.com/rock-ttml/ttml-lexicon/main/'];let err;for(const b of bases){try{const ctl=new AbortController();const to=setTimeout(()=>ctl.abort(),b?15000:8000);const r=await fetch(b+u,{cache:u==='data/index.json'?'no-store':'default',signal:ctl.signal});clearTimeout(to);if(!r.ok)throw new Error(u);return await r.json()}catch(e){err=e}}throw err}
 (async()=>{
  try{
-  const idx=await j('data/index.json');rawTables=idx.word_tables;const st=idx.stats;displayStats=st;tables=aggregate(rawTables,'word',st);const charTables=aggregate(idx.char_tables,'char',st);
-  $('stats').innerHTML=`<b>${fmt(st.word_entries_dedup??st.word_entries)}</b><span>词表条数（去重）</span><div class="statcaps"><span class="statcap">${tables.filter(t=>t.count>0).length} 种语言</span><span class="statcap">更新 ${esc(String(idx.generated).slice(5))}</span></div>`;
-  $('langs').innerHTML=tables.filter(t=>t.count>0).slice().sort((a,b)=>b.count-a.count).map(t=>`<button class="chip" data-lang="${t.lang}">${esc(t.name)} <small>词表 ${fmt(t.count)}</small></button>`).join('');
-  $('chars').innerHTML=charTables.slice().sort((a,b)=>b.count-a.count).map(t=>`<span class="chip">${esc(t.name)} <small>单字 ${fmt(t.count)} 字</small></span>`).join('');
-  buildScope(tables.filter(t=>t.count>0).slice().sort((a,b)=>b.count-a.count));
-  document.querySelectorAll('#langs .chip').forEach(b=>b.onclick=()=>showLang(b.dataset.lang,b));
-  const rec=await j('data/meta/recent.json').catch(()=>({entries:[]}));
-  $('recentCount').textContent=rec.entries.length+' 条';
-  $('recent').innerHTML=[...new Map(rec.entries.map(e=>[dispLang(e.lang)+'|'+e.text+'|'+e.roman,e])).values()].slice(0,50).map(e=>`<tr><td>${esc(e.text)}</td><td>${esc(transOf(e,e.lang))}</td><td class="roman">${esc(e.roman)}</td><td>${esc(dispName(e.lang,e.name))}<div class="muted">${esc(e.date||'')}</div></td></tr>`).join('')||'<tr><td colspan="4" class="empty">暂无新增记录</td></tr>';
-  $('recentNote').textContent=rec.entries.length>50?`只显示最近 50 条，共 ${rec.entries.length} 条，全部见 data/meta/recent.json`:'每天抓包新增自动出现在这里（原文 · 翻译 · 音译 · 语言）。';
-  const ch=await j('data/meta/changes.json').catch(()=>null);
-  if(ch){const s=ch.summary||{};
-   $('changes').innerHTML=`<div>更新 ${esc(ch.updated||'')} · 已评分 ${esc(s.entries_scored??'-')} 条 · 均分 ${esc(s.avg_score??'-')} · <b>淘汰低质 ${esc(s.pruned_low_quality??0)} 条</b> · <b>冲突择优 ${esc(s.conflicts_resolved_high_freq??0)} 条</b> · 词表/单字表冲突 ${esc(s.word_char_conflicts??'-')} 处（词表读音优先）</div>`
-   +((ch.resolved||[]).length?`<h3>择优保留</h3><table><tr><th>原文</th><th>翻译</th><th>音译</th><th>语言</th></tr>${ch.resolved.slice(0,30).map(e=>`<tr><td>${esc(e.text)}</td><td>${esc(transOf(e,e.lang))}</td><td class="roman">${esc(e.kept)}<div class="muted">淘汰 ${esc(e.dropped)}</div></td><td>${esc(dispName(e.lang,e.name))}</td></tr>`).join('')}</table>`:'')
-   +((ch.pruned||[]).length?`<h3>淘汰低质</h3><table><tr><th>原文</th><th>翻译</th><th>音译</th><th>语言</th></tr>${ch.pruned.slice(0,30).map(e=>`<tr><td>${esc(e.text)}</td><td>${esc(transOf(e,e.lang))}</td><td class="roman">${esc(e.roman)}</td><td>${esc(dispName(e.lang,e.name))}<div class="muted">${esc(e.source)} · ${esc(e.score)}</div></td></tr>`).join('')}</table>`:'')
-   +`<div class="muted" style="margin-top:8px">${esc(ch.note||'')}</div>`;
-  }else $('changes').textContent='暂无优化记录';
-  const first=tables.find(t=>t.lang==='gumiao')||tables[0];if(first)showLang(first.lang,document.querySelector(`#langs [data-lang="${first.lang}"]`));
+  const idx=await j('data/index.json');rawTables=idx.word_tables;const st=idx.stats;displayStats=st;tables=aggregate(rawTables,'word',st);charTablesCache=aggregate(idx.char_tables,'char',st);
+  const upd=esc(String(idx.generated).slice(5));
+  const capRecent=n=>n!=null?`更新 ${upd} · 新增 ${fmt(n)} 条`:`更新 ${upd}`;
+  $('stats').innerHTML=`<b>${fmt(st.word_entries_dedup??st.word_entries)}</b><span>词表条数（去重）</span><div class="statcaps"><span class="statcap">${tables.filter(t=>t.count>0).length} 种语言</span><span class="statcap" id="updateCap">${capRecent(st.recent_count)}</span></div>`;
+  if(st.recent_count!=null)$('recentCount').textContent=fmt(st.recent_count)+' 条';
+  else idle(()=>ensureRecent().then(rec=>{const c=$('updateCap');if(c)c.textContent=capRecent(rec.entries.length);$('recentCount').textContent=fmt(rec.entries.length)+' 条'}).catch(()=>{}));
+  idle(()=>{ // 抽屉芯片与搜索范围:首屏画完再建,不挡大数字
+   $('langs').innerHTML=tables.filter(t=>t.count>0).slice().sort((a,b)=>b.count-a.count).map(t=>`<button class="chip" data-lang="${t.lang}">${esc(t.name)} <small>词表 ${fmt(t.count)}</small></button>`).join('');
+   document.querySelectorAll('#langs .chip').forEach(b=>b.onclick=()=>showLang(b.dataset.lang,b));
+   buildScope(tables.filter(t=>t.count>0).slice().sort((a,b)=>b.count-a.count));
+  });
  }catch(e){$('result').textContent='数据加载失败，请刷新重试。'}
 })();
-async function load(lang){if(!cache[lang])cache[lang]=await j('data/'+lang+'.json');return cache[lang]}
+let charTablesCache=[],recentPromise=null,changesPromise=null,langsShown=false;
+const idle=fn=>('requestIdleCallback'in window?requestIdleCallback(fn,{timeout:1200}):setTimeout(fn,60));
+function ensureRecent(){if(!recentPromise)recentPromise=j('data/meta/recent.json').catch(()=>({entries:[]}));return recentPromise}
+async function lazyRecent(){const rec=await ensureRecent();
+ $('recentCount').textContent=fmt(rec.entries.length)+' 条';
+ $('recent').innerHTML=[...new Map(rec.entries.map(e=>[dispLang(e.lang)+'|'+e.text+'|'+e.roman,e])).values()].slice(0,50).map(e=>`<tr><td>${esc(e.text)}</td><td>${esc(transOf(e,e.lang))}</td><td class="roman">${esc(e.roman)}</td><td>${esc(dispName(e.lang,e.name))}<div class="muted">${esc(e.date||'')}</div></td></tr>`).join('')||'<tr><td colspan="4" class="empty">暂无新增记录</td></tr>';
+ $('recentNote').textContent=rec.entries.length>50?`只显示最近 50 条，共 ${fmt(rec.entries.length)} 条，全部见 data/meta/recent.json`:'每天抓包新增自动出现在这里（原文 · 翻译 · 音译 · 语言）。';}
+async function lazyChanges(){if(!changesPromise)changesPromise=j('data/meta/changes.json').catch(()=>null);
+ const ch=await changesPromise;
+ if(ch){const s=ch.summary||{};
+  $('changes').innerHTML=`<div>更新 ${esc(ch.updated||'')} · 已评分 ${esc(s.entries_scored??'-')} 条 · 均分 ${esc(s.avg_score??'-')} · <b>淘汰低质 ${esc(s.pruned_low_quality??0)} 条</b> · <b>冲突择优 ${esc(s.conflicts_resolved_high_freq??0)} 条</b> · 词表/单字表冲突 ${esc(s.word_char_conflicts??'-')} 处（词表读音优先）</div>`
+  +((ch.resolved||[]).length?`<h3>择优保留</h3><table><tr><th>原文</th><th>翻译</th><th>音译</th><th>语言</th></tr>${ch.resolved.slice(0,30).map(e=>`<tr><td>${esc(e.text)}</td><td>${esc(transOf(e,e.lang))}</td><td class="roman">${esc(e.kept)}<div class="muted">淘汰 ${esc(e.dropped)}</div></td><td>${esc(dispName(e.lang,e.name))}</td></tr>`).join('')}</table>`:'')
+  +((ch.pruned||[]).length?`<h3>淘汰低质</h3><table><tr><th>原文</th><th>翻译</th><th>音译</th><th>语言</th></tr>${ch.pruned.slice(0,30).map(e=>`<tr><td>${esc(e.text)}</td><td>${esc(transOf(e,e.lang))}</td><td class="roman">${esc(e.roman)}</td><td>${esc(dispName(e.lang,e.name))}<div class="muted">${esc(e.source)} · ${esc(e.score)}</div></td></tr>`).join('')}</table>`:'')
+  +`<div class="muted" style="margin-top:8px">${esc(ch.note||'')}</div>`;
+ }else $('changes').textContent='暂无优化记录';}
+function lazyDrawer(kind){
+ if(kind==='recent')lazyRecent();
+ else if(kind==='changes')lazyChanges();
+ else if(kind==='chars'&&!$('chars').innerHTML)$('chars').innerHTML=charTablesCache.slice().sort((a,b)=>b.count-a.count).map(t=>`<span class="chip">${esc(t.name)} <small>单字 ${fmt(t.count)} 字</small></span>`).join('');
+ else if(kind==='langs'&&!langsShown){langsShown=true;const first=tables.find(t=>t.lang==='gumiao')||tables[0];if(first)showLang(first.lang,document.querySelector(`#langs [data-lang="${first.lang}"]`))}}
+function load(lang){if(!cache[lang])cache[lang]=j('data/'+lang+'.json');return cache[lang]}
 async function showLang(lang,btn){document.querySelectorAll('#langs .chip').forEach(x=>x.classList.toggle('on',x===btn));
  const langs=lang==='wuu'?['wuu',...HIDDEN]:[lang];let entries=[];
  for(const l of langs){try{const d=await load(l);entries=entries.concat(d.entries)}catch(e){}}
@@ -167,12 +183,18 @@ function buildScope(list){const items=[{lang:'all',name:'全部',count:null},...
 function closeScope(){$('scopeWrap').classList.remove('open');$('scopeBtn').setAttribute('aria-expanded','false')}
 $('scopeBtn').onclick=e=>{e.stopPropagation();const o=$('scopeWrap').classList.toggle('open');$('scopeBtn').setAttribute('aria-expanded',o)};
 document.addEventListener('click',e=>{if(!$('scopeWrap').contains(e.target))closeScope()});
-let timer;$('q').addEventListener('input',()=>{clearTimeout(timer);timer=setTimeout(search,250)});
-async function search(){const q=$('q').value.trim().toLowerCase();if(!q){$('result').textContent='';return}
+let timer;$('q').addEventListener('input',()=>{clearTimeout(timer);timer=setTimeout(search,300)});
+let searchSeq=0;
+async function search(){const seq=++searchSeq;const q=$('q').value.trim().toLowerCase();if(!q){$('result').textContent='';return}
  $('result').textContent='搜索中…';const scope=scopeVal;const list=scope==='all'?rawTables:rawTables.filter(t=>dispLang(t.lang)===scope);let hits=[];const seen=new Set();
- for(const t of list){const d=await load(t.lang);for(const e of d.entries){const r=Array.isArray(e.roman)?e.roman.join(' '):e.roman;
-  const k=dispLang(t.lang)+'|'+e.text+'|'+r;
-  if(!seen.has(k)&&(e.text.toLowerCase().includes(q)||String(r).toLowerCase().includes(q)||String(e.gloss||e.translation||'').toLowerCase().includes(q))){seen.add(k);hits.push({name:dispName(t.lang,t.name),lang:t.lang,...e,roman:r})}if(hits.length>=100)break}if(hits.length>=100)break}
+ for(let i=0;i<list.length&&hits.length<100;i+=6){ // 并行6表一批,命中够100即停,不再逐表串行等
+  const batch=await Promise.all(list.slice(i,i+6).map(t=>load(t.lang).then(d=>[t,d]).catch(()=>[t,null])));
+  if(seq!==searchSeq)return; // 输入已变,旧结果丢弃
+  for(const[t,d]of batch){if(!d)continue;for(const e of d.entries){const r=Array.isArray(e.roman)?e.roman.join(' '):e.roman;
+   const k=dispLang(t.lang)+'|'+e.text+'|'+r;
+   if(!seen.has(k)&&(e.text.toLowerCase().includes(q)||String(r).toLowerCase().includes(q)||String(e.gloss||e.translation||'').toLowerCase().includes(q))){seen.add(k);hits.push({name:dispName(t.lang,t.name),lang:t.lang,...e,roman:r})}if(hits.length>=100)break}if(hits.length>=100)break}}
+ if(seq!==searchSeq)return;
  $('result').innerHTML=hits.length?`<div class="card"><table><tr><th>原文</th><th>翻译</th><th>音译</th><th>语言</th></tr>${hits.map(e=>`<tr><td>${esc(e.text)}</td><td>${esc(transOf(e,e.lang))}</td><td class="roman">${esc(e.roman)}</td><td>${esc(e.name)}</td></tr>`).join('')}</table><div class="muted">命中 ${hits.length} 条${hits.length>=100?'（只显示前 100）':''}</div></div>`:'没找到，换个词试试。';}
-document.querySelectorAll('.drawer>button').forEach(b=>b.onclick=()=>{const d=b.parentElement,o=d.classList.toggle('open');b.setAttribute('aria-expanded',o)});
+document.querySelectorAll('.drawer>button').forEach(b=>b.onclick=()=>{const d=b.parentElement,o=d.classList.toggle('open');b.setAttribute('aria-expanded',o);if(o&&d.dataset.lazy)lazyDrawer(d.dataset.lazy)});
+document.addEventListener('visibilitychange',()=>document.body.classList.toggle('bgpause',document.hidden));
 </script></body></html>

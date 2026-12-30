@@ -134,6 +134,8 @@ def main():
  for x in words:
   d=json.loads((ROOT/x["file"]).read_text(encoding="utf-8"))
   gloss_entries+=sum(1 for e in d.get("entries",[]) if str(e.get("gloss") or e.get("translation") or "").strip())
+ try: recent_count=len(json.loads((ROOT/"data"/"meta"/"recent.json").read_text(encoding="utf-8")).get("entries",[]))
+ except Exception: recent_count=0
  try: expr_entries=len(json.loads((ROOT/"data"/"expressions"/"zh.json").read_text(encoding="utf-8")).get("entries",[]))
  except Exception: expr_entries=0
  wuu_word=next((x for x in agg_words if x["lang"]=="wuu"),{})
@@ -142,7 +144,7 @@ def main():
  index={"generated":today_cst(),"tool":"https://rock-ttml.github.io/ttml-editor/",
   "stats":{"word_langs":len(words),"word_entries":sum(x["count"] for x in words),"word_entries_dedup":sum(x["count"] for x in agg_words),"char_langs":len(chars),"char_entries":sum(x["count"] for x in chars),"char_entries_dedup":sum(x["count"] for x in agg_chars),
    "wuu_display":{"word":wuu_word.get("count",0),"word_multi":wuu_word.get("multi_count",0),"word_single":wuu_word.get("single_count",0),"word_raw_sum":wuu_word.get("raw_count",0),"char":wuu_char.get("count",0),"char_raw_sum":wuu_char.get("raw_count",0)},
-   "gloss_entries":gloss_entries,"expression_entries":expr_entries,"contrib_files":len(contrib),"expected_langs":len(EXPECTED),"covered_langs":len([l for l in EXPECTED if l in have]),"missing_langs":[l for l in EXPECTED if l not in have],"word_char_conflicts":conflicts},
+   "gloss_entries":gloss_entries,"recent_count":recent_count,"expression_entries":expr_entries,"contrib_files":len(contrib),"expected_langs":len(EXPECTED),"covered_langs":len([l for l in EXPECTED if l in have]),"missing_langs":[l for l in EXPECTED if l not in have],"word_char_conflicts":conflicts},
   "word_tables":words,"char_tables":chars}
  (ROOT/"data"/"index.json").write_text(json.dumps(index,ensure_ascii=False,indent=1)+"\n",encoding="utf-8")
  st=index["stats"]; wd=st["wuu_display"]

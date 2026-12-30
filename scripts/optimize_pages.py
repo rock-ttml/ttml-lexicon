@@ -191,23 +191,34 @@ def optimize_index_html(index, check=False):
     s = s.replace('<div class="statline">${tables', '<div class="statline"><span>${tables')
     # 大数字描述简化自愈(2026-12-30):首屏只留「N 种语言」「更新 MM-DD」两胶囊,
     # 单字/注音覆盖不占首屏(抽屉与统计页仍有),旧两行灰字不得回流
-    s = re.sub(r'<div class="statline">.*?</div>`;', lambda m: '<div class="statcaps"><span class="statcap">${tables.filter(t=>t.count>0).length} 种语言</span><span class="statcap">更新 ${esc(String(idx.generated).slice(5))}</span></div>`;', s, count=1)
+    s = re.sub(r'<div class="statline">.*?</div>`;', lambda m: '<div class="statcaps"><span class="statcap">${tables.filter(t=>t.count>0).length} 种语言</span><span class="statcap" id="updateCap">${capRecent(st.recent_count)}</span></div>`;', s, count=1)
     if "statcaps-20261230" not in s:
         s = s.replace("</style>",
             "/* statcaps-20261230 大数字下只留两胶囊:语言数+更新日期,单字/覆盖不占首屏 */\n"
             ".statcaps{display:flex;justify-content:center;gap:8px;margin:12px 0 22px;flex-wrap:nowrap}\n"
             ".statcap{white-space:nowrap;color:#c7c7cc;font-size:12.5px;border:1px solid rgba(255,255,255,.12);"
             "background:rgba(255,255,255,.055);border-radius:999px;padding:5px 13px;"
-            "backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);font-variant-numeric:tabular-nums}\n"
+            "font-variant-numeric:tabular-nums}\n"
             "</style>", 1)
     # 毛玻璃v2自愈(2026-12-30):无边框无高光,只靠半透明底色区分
     if "glass-v2-20261230" not in s:
         s = s.replace("</style>",
             "/* glass-v2-20261230 无边框无高光:只靠半透明底色与背景区分,干净 */\n"
-            ".glass{background:linear-gradient(160deg,rgba(255,255,255,.08),rgba(255,255,255,.03) 55%,rgba(255,255,255,.05));border:0;box-shadow:0 16px 38px rgba(0,0,0,.28);backdrop-filter:blur(14px) saturate(160%);-webkit-backdrop-filter:blur(14px) saturate(160% ) }\n"
+            ".glass{background:linear-gradient(160deg,rgba(255,255,255,.08),rgba(255,255,255,.03) 55%,rgba(255,255,255,.05));border:0;box-shadow:0 16px 38px rgba(0,0,0,.28);}\n"
             ".scopebtn,.chip,footer a,.statcap{background:rgba(255,255,255,.07);border:0;box-shadow:none}\n"
             ".scopebtn .chev,.drawer .chev{border:0;background:rgba(255,255,255,.09 ) }\n"
             ".chip.on{background:#fa2d48}\n"
+            "</style>", 1)
+    # 性能+胶囊自愈(2026-12-30):胶囊「更新 MM-DD · 新增 N 条」(recent_count 真实数,
+      # build_index 写入 stats);首屏只拉 index,最近新增/优化变化展开抽屉才加载,
+      # 芯片 idle 建,搜索防抖300ms+并行6表+旧结果丢弃,无 backdrop 实时模糊防卡
+    s = s.replace('<span class="statcap">更新 ${esc(String(idx.generated).slice(5))}</span>',
+                  '<span class="statcap" id="updateCap">${capRecent(st.recent_count)}</span>')
+    if "lexicon-perf-20261230" not in s:
+        s = s.replace("</style>",
+            "/* lexicon-perf-20261230 性能:无backdrop实时模糊,抽屉离屏跳过渲染,背景切后台暂停 */\n"
+            ".drawer{content-visibility:auto;contain-intrinsic-size:auto 64px}\n"
+            "body.bgpause::before,body.bgpause::after{animation-play-state:paused}\n"
             "</style>", 1)
     # 展示页定版自愈(2026-12-30):列表默认折叠(details.sec 默认收起,点展开才看),标题不用 emoji
     for _e in ("🆕 ","✨ ","🔍 ","🌐 ","📚 "):
