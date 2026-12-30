@@ -3,7 +3,7 @@
 
 查:页面链接/模板一致/数据完整/性能标记。能自动修的(模板不一致)
 跑 optimize_pages --pages-only 修复后复检。无论有没有问题都写日志:
-logs/site-check/latest.md + 按日归档 + data/meta/site-check.json(about 页展示)。
+日志只写进独立网页 check.html(历史内嵌页面),仓库不建日志文件;入口在关于我们页脚。
 """
 import json, re, subprocess, sys
 from datetime import datetime, timedelta, timezone
@@ -37,7 +37,8 @@ except Exception as e:
 # 性能/定版标记
 for name, html, marks in [
     ("index", index, ["smooth-anim-20261230", "overflow-x:clip", "prefers-reduced-motion", "backdrop-filter"]),
-    ("about", about, ["about-template-20261230", "no-longpress-20261230", "hide-scrollbar-20261230", "site-check-log"]),
+    ("about", about, ["about-template-20261230", "no-longpress-20261230", "hide-scrollbar-20261230", "check.html"]),
+    ("check", read("check.html"), ["check-template-20261230"]),
 ]:
     for m in marks:
         if m not in html: issues.append(f"{name} 缺标记 {m}")
@@ -88,32 +89,18 @@ conclusion = "未发现问题" if not issues and not fixed else (
     "发现问题已自动修复" if fixed and not issues else "发现问题待处理")
 entry = {"time": stamp, "conclusion": conclusion, "issues": issues, "fixed": fixed, "notes": notes}
 
-# 历史记录(保留最近 30 次)
-meta_p = ROOT / "data/meta/site-check.json"
-history = []
-if meta_p.exists():
-    try: history = json.loads(meta_p.read_text(encoding="utf-8")).get("history", [])
-    except Exception: history = []
+# 历史记录内嵌 check.html(保留最近30次),不写仓库日志文件
+history = op.load_check_history() if 'op' in dir() else []
 history = [h for h in history if h.get("time") != stamp]
 history.insert(0, entry)
 history = history[:30]
-meta_p.parent.mkdir(parents=True, exist_ok=True)
-meta_p.write_text(json.dumps({"updated": stamp, "latest": entry, "history": history},
-                             ensure_ascii=False, indent=1), encoding="utf-8")
+(ROOT / "check.html").write_text(op.render_check_html(history), encoding="utf-8")
 
-lines = [f"# 站点自检日志 · {stamp}（北京时间）", "",
-         f"结论：**{conclusion}**", ""]
+lines = [f"站点自检 · {stamp}（北京时间）", f"结论：{conclusion}"]
 for n in notes: lines.append(f"- {n}")
-if fixed: lines += ["", "## 已自动修复"] + [f"- {x}" for x in fixed]
-if issues: lines += ["", "## 待处理"] + [f"- {x}" for x in issues]
+for x in fixed: lines.append(f"- 已自动修复: {x}")
+for x in issues: lines.append(f"- 待处理: {x}")
 if not issues and not fixed:
-    lines += ["", "页面链接、模板一致、数据完整、性能标记全部正常，未发现问题。"]
-lines += ["", "## 最近记录", ""]
-for h in history[:14]:
-    lines.append(f"- {h['time']} · {h['conclusion']}")
+    lines.append("页面链接、模板一致、数据完整、性能标记全部正常，未发现问题。")
 text = "\n".join(lines) + "\n"
-log_dir = ROOT / "logs/site-check"
-log_dir.mkdir(parents=True, exist_ok=True)
-(log_dir / "latest.md").write_text(text, encoding="utf-8")
-(log_dir / f"{day}.md").write_text(text, encoding="utf-8")
 print(text)
