@@ -10,7 +10,7 @@ permissions:
   contents: write
 
 concurrency:
-  group: site-check
+  group: lexicon-sync
   cancel-in-progress: false
 
 jobs:
