@@ -209,6 +209,19 @@ body.animating .glass{background:rgba(28,28,36,.92)}
 .statcap,footer a{backdrop-filter:saturate(150%) brightness(1.06) contrast(1.04) blur(14px);-webkit-backdrop-filter:saturate(150%) brightness(1.06) contrast(1.04) blur(14px)}
 @media(prefers-color-scheme:light){.search.glass,.statcap,footer a{backdrop-filter:saturate(150%) brightness(1.03) contrast(1.02) blur(16px);-webkit-backdrop-filter:saturate(150%) brightness(1.03) contrast(1.02) blur(16px)}}
 body.animating .statcap{backdrop-filter:none!important;-webkit-backdrop-filter:none!important}
+/* no-flash-expand-20261230 展开不闪:动画期不切实色不关毛玻璃,内容不淡入,高度Q弹保留 */
+.drawer{transition:none!important}
+.drawer .bodyinner{opacity:1!important;transition:none!important;animation:none!important}
+.drawer .secbody table,.drawer .secbody .chips{animation:none!important}
+body.animating .glass{background:linear-gradient(160deg,rgba(255,255,255,.10),rgba(255,255,255,.04) 55%,rgba(255,255,255,.06));backdrop-filter:blur(18px) saturate(170%)!important;-webkit-backdrop-filter:blur(18px) saturate(170%)!important}
+body.animating .search.glass{backdrop-filter:saturate(150%) brightness(1.06) contrast(1.04) blur(18px)!important;-webkit-backdrop-filter:saturate(150%) brightness(1.06) contrast(1.04) blur(18px)!important}
+body.animating .statcap,body.animating footer a{backdrop-filter:saturate(150%) brightness(1.06) contrast(1.04) blur(14px)!important;-webkit-backdrop-filter:saturate(150%) brightness(1.06) contrast(1.04) blur(14px)!important}
+body.animating .scopemenu{background:rgba(22,22,30,.88)!important;backdrop-filter:blur(24px) saturate(160%)!important;-webkit-backdrop-filter:blur(24px) saturate(160%)!important}
+@media(prefers-color-scheme:light){
+ body.animating .glass{background:linear-gradient(160deg,rgba(255,255,255,.55),rgba(255,255,255,.32) 55%,rgba(255,255,255,.42))}
+ body.animating .search.glass,body.animating .statcap,body.animating footer a{backdrop-filter:saturate(150%) brightness(1.03) contrast(1.02) blur(16px)!important;-webkit-backdrop-filter:saturate(150%) brightness(1.03) contrast(1.02) blur(16px)!important}
+ body.animating .scopemenu{background:rgba(255,255,255,.88)!important}
+}
 </style><!-- lexicon-design-20261230 深色毛玻璃精简版 --><!-- lexicon-page-auto:2026-12-30 word=126261 char=60078 covered=46/46 --></head><body><canvas id="bgBalls" aria-hidden="true"></canvas><div class="wrap">
 <header><a href="https://rock-ttml.github.io/ttml-lexicon/"><img src="assets/logo-rounded.svg" alt="TTML Lexicon"></a>
 <h1>TTML Lexicon</h1><div class="sub">AI 注音词库 · 中国方言与国际语言</div></header>
@@ -277,7 +290,7 @@ function lazyDrawer(kind){
  if(kind==='recent')lazyRecent();
  else if(kind==='changes')lazyChanges();
  else if(kind==='chars'&&!$('chars').innerHTML)$('chars').innerHTML=charTablesCache.slice().sort((a,b)=>b.count-a.count).map(t=>`<span class="chip">${esc(t.name)} <small>单字 ${fmt(t.count)} 字</small></span>`).join('');
- else if(kind==='langs'&&!langsShown){langsShown=true;const first=tables.find(t=>t.lang==='gumiao')||tables[0];if(first)showLang(first.lang,document.querySelector(`#langs [data-lang="${first.lang}"]`))}}
+ else if(kind==='langs'&&!langsShown&&tables.length){langsShown=true;const first=tables.find(t=>t.lang==='gumiao')||tables[0];if(first)showLang(first.lang,document.querySelector(`#langs [data-lang="${first.lang}"]`))}}
 function load(lang){if(!cache[lang])cache[lang]=j('data/'+lang+'.json');return cache[lang]}
 async function showLang(lang,btn){document.querySelectorAll('#langs .chip').forEach(x=>x.classList.toggle('on',x===btn));
  const langs=lang==='wuu'?['wuu',...HIDDEN]:[lang];let entries=[];
@@ -309,11 +322,11 @@ async function search(){const seq=++searchSeq;const q=$('q').value.trim().toLowe
  if(seq!==searchSeq)return;
  $('result').innerHTML=hits.length?`<div class="card"><table><tr><th>原文</th><th>翻译</th><th>音译</th><th>语言</th></tr>${hits.map(e=>`<tr><td>${esc(e.text)}</td><td>${esc(transOf(e,e.lang))}</td><td class="roman">${esc(e.roman)}</td><td>${esc(e.name)}</td></tr>`).join('')}</table><div class="muted">命中 ${hits.length} 条${hits.length>=100?'（只显示前 100）':''}</div></div>`:'没找到，换个词试试。';}
 /* smooth-anim-20261230 预渲染+动画期暂停背景 */
-let animTimer=0;function animating(){document.body.classList.add('animating');window.__lexAnim=true;clearTimeout(animTimer);animTimer=setTimeout(()=>{document.body.classList.remove('animating');window.__lexAnim=false},520)}
+let animTimer=0;function animating(){window.__lexAnim=true;clearTimeout(animTimer);animTimer=setTimeout(()=>{window.__lexAnim=false},520)}
 document.querySelectorAll('.drawer>button').forEach(b=>{const d=b.parentElement;
  b.addEventListener('pointerdown',()=>{if(d.dataset.lazy)lazyDrawer(d.dataset.lazy)},{passive:true});
- b.onclick=()=>{animating();requestAnimationFrame(()=>{const o=d.classList.toggle('open');b.setAttribute('aria-expanded',o);if(o&&d.dataset.lazy)lazyDrawer(d.dataset.lazy)})}});
-idle(()=>{lazyDrawer('recent');lazyDrawer('chars')});
+ b.onclick=()=>{animating();const o=d.classList.toggle('open');b.setAttribute('aria-expanded',o);if(o&&d.dataset.lazy)lazyDrawer(d.dataset.lazy)}});
+idle(()=>{lazyDrawer('recent');lazyDrawer('chars');idle(()=>lazyDrawer('langs'))});
 document.addEventListener('visibilitychange',()=>document.body.classList.toggle('bgpause',document.hidden));
 </script><script>/* gravity-20261230 */
 (()=>{if(matchMedia('(prefers-reduced-motion: reduce)').matches||!('DeviceOrientationEvent'in window))return;
@@ -349,7 +362,7 @@ function draw(t){ctx.clearRect(0,0,W,H);
   const br=1+Math.sin(t/b.bt*6.28+b.bp)*b.ba,d=b.r*2.6*br;
   ctx.save();ctx.translate(x,y);ctx.rotate(b.rot);ctx.scale(b.sx,b.sy);
   ctx.drawImage(b.s,-d/2,-d/2,d,d);ctx.restore()}}
-function loop(t){raf=0;if(document.hidden)return;if(!window.__lexAnim)draw(t);raf=requestAnimationFrame(loop)}
+let pauseAt=0,pauseAcc=0;function loop(t){raf=0;if(document.hidden)return;if(window.__lexAnim){if(!pauseAt)pauseAt=t}else{if(pauseAt){pauseAcc+=t-pauseAt;pauseAt=0}draw(t-pauseAcc)}raf=requestAnimationFrame(loop)}
 init();resize();addEventListener('resize',resize,{passive:true});
 document.addEventListener('visibilitychange',()=>{if(document.hidden){if(raf)cancelAnimationFrame(raf);raf=0}else if(!reduced&&!raf)raf=requestAnimationFrame(loop)});
 if(!reduced)raf=requestAnimationFrame(loop);
