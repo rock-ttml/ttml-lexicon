@@ -290,6 +290,9 @@ def optimize_index_html(index, check=False):
         s = s.replace('if(vn<0){const imp=-vn*.78;a.vx-=imp*dx;a.vy-=imp*dy;b.vx+=imp*dx;b.vy+=imp*dy}', 'if(vn<0){const imp=-vn*.95;a.vx-=imp*dx;a.vy-=imp*dy;b.vx+=imp*dx;b.vy+=imp*dy;hit(a,Math.atan2(dy,dx),-vn);hit(b,Math.atan2(dy,dx),-vn)}', 1)
         s = s.replace("function step(t){", "function hit(b,ang,sp){if(sp>90){b.qa=ang;b.q=Math.min(.24,sp/1500);b.qv=0}}\nfunction step(t){", 1)
         s = s.replace("</style>", "/* bouncy-balls-20261230 球放大减少不规则高弹力形变,球色干净通透不脏 */\n</style>", 1)
+    # 菜单毛玻璃自愈(2026-12-30):下拉半透明透球色,白天黑夜都透文字清晰
+    if "menu-glass-20261230" not in s:
+        s = s.replace("</style>", '/* menu-glass-20261230 下拉菜单毛玻璃半透明透球色,白天黑夜都透文字清晰 */\n.scopemenu{background:rgba(28,28,36,.52);backdrop-filter:blur(20px) saturate(180%);-webkit-backdrop-filter:blur(20px) saturate(180%)}\n@media(prefers-color-scheme:light){.scopemenu{background:rgba(255,255,255,.42)}}\n' + "</style>", 1)
     # 数字玻璃自愈(2026-12-30):数字加大半透明渐变字,去掉词表条数描述行
     if "numglass-20261230" not in s:
         s = s.replace("<span>词表条数（去重）</span>", "")
