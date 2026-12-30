@@ -23,6 +23,7 @@ NAV_BUTTONS = [
     ("工具站", "https://rock-ttml.github.io/ttml-editor/", "nav-tool.svg", "#fa2d48"),
     ("歌词库", "https://github.com/rock-ttml/ttml-lyrics", "nav-lyrics.svg", "#7dd3fc"),
     ("词库网页", "https://rock-ttml.github.io/ttml-lexicon/", "nav-lexicon.svg", "#fa2d48"),
+    ("大陆镜像", "https://modelscope.cn/studios/rockdev2003/ttml-lexicon", "nav-mirror.svg", "#4ade80"),
     ("统计", "STATS.md", "nav-stats.svg", "#a1a1aa"),
     ("抓包日志", "logs/fetch/latest.md", "nav-fetch-log.svg", "#facc15"),
     ("巡查日志", "logs/self-check/latest.md", "nav-self-check.svg", "#4ade80"),
@@ -221,7 +222,7 @@ def optimize_index_html(index, check=False):
             "body.bgpause::before,body.bgpause::after{animation-play-state:paused}\n"
             "</style>", 1)
     # 展示页定版自愈(2026-12-30):列表默认折叠(details.sec 默认收起,点展开才看),标题不用 emoji
-    for _e in ("🆕 ","✨ ","🔍 ","🌐 ","📚 "):
+    for _e in ("","","🔍 ","","📚 "):
         s = s.replace(_e, "")
     # 四列表格定版自愈：原文|翻译|音译|语言，每日工作流跑到这里自动保持，不回退旧三列
     for old_h, new_h in [

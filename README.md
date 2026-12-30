@@ -3,7 +3,7 @@
 <h1 align="center">TTML Lexicon</h1>
 
 <p align="center">AI 注音词库 · 中国方言与国际语言<br>
-<a href="https://rock-ttml.github.io/ttml-editor/"><img src="assets/nav-tool.svg" alt="工具站" height="30"></a> <a href="https://github.com/rock-ttml/ttml-lyrics"><img src="assets/nav-lyrics.svg" alt="歌词库" height="30"></a> <a href="https://rock-ttml.github.io/ttml-lexicon/"><img src="assets/nav-lexicon.svg" alt="词库网页" height="30"></a> <a href="STATS.md"><img src="assets/nav-stats.svg" alt="统计" height="30"></a> <a href="logs/fetch/latest.md"><img src="assets/nav-fetch-log.svg" alt="抓包日志" height="30"></a> <a href="logs/self-check/latest.md"><img src="assets/nav-self-check.svg" alt="巡查日志" height="30"></a> <a href="https://github.com/rock-ttml/ttml-lexicon/actions/workflows/sync.yml"><img src="assets/nav-actions.svg" alt="Actions" height="30"></a></p>
+<a href="https://rock-ttml.github.io/ttml-editor/"><img src="assets/nav-tool.svg" alt="工具站" height="30"></a> <a href="https://github.com/rock-ttml/ttml-lyrics"><img src="assets/nav-lyrics.svg" alt="歌词库" height="30"></a> <a href="https://rock-ttml.github.io/ttml-lexicon/"><img src="assets/nav-lexicon.svg" alt="词库网页" height="30"></a> <a href="https://modelscope.cn/studios/rockdev2003/ttml-lexicon"><img src="assets/nav-mirror.svg" alt="大陆镜像" height="30"></a> <a href="STATS.md"><img src="assets/nav-stats.svg" alt="统计" height="30"></a> <a href="logs/fetch/latest.md"><img src="assets/nav-fetch-log.svg" alt="抓包日志" height="30"></a> <a href="logs/self-check/latest.md"><img src="assets/nav-self-check.svg" alt="巡查日志" height="30"></a> <a href="https://github.com/rock-ttml/ttml-lexicon/actions/workflows/sync.yml"><img src="assets/nav-actions.svg" alt="Actions" height="30"></a></p>
 
 [TTML Editor](https://rock-ttml.github.io/ttml-editor/) 的注音词库：方言与国际语言的词表、单字读音表。工具生成注音/翻译时自动拉取合并，本地命中不调大模型、省额度；大模型补读与手动修正存本机学习词库，一键贡献歌词时注音词条自动同步到本仓库。
 
@@ -12,7 +12,7 @@
 
 **126,674** 条词表（去重） · **60,229** 字单字表（去重） · 覆盖 **46/46** 种语言 · 更新 2026-12-30
 
-### 🆕 最近新增
+### 最近新增
 
 2026-12-30 · 来源 contrib:zjbenjamin
 
@@ -29,12 +29,12 @@
 | п | — | p | 俄⁠语 |
 | р | — | r | 俄⁠语 |
 
-### ✨ 优化变化
+### 优化变化
 
 均分 75.1 · 淘汰 0 · 择优 14 · 同字异读 874 处（合法异读 679 · 疑似普通话混入待核 195）（[明细](data/meta/conflicts.json)）
 
 <details>
-<summary><b>🌐 各语言条数（82 种，点开看）</b></summary>
+<summary><b>各语言条数（82 种，点开看）</b></summary>
 
 | 语言 | 词表（条） | 单字表（字） |
 | --- | ---: | ---: |

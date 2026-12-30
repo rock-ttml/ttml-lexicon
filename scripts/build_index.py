@@ -66,7 +66,7 @@ def readme_section(index,words,chars):
  pruned=ch.get("pruned",[])[:10]; resolved=ch.get("resolved",[])[:10]
  L=["<!-- lexicon-auto:start -->\n","## 词库一览\n\n",
  f"**{fmt(st.get('word_entries_dedup',st['word_entries']))}** 条词表（去重） · **{fmt(st.get('char_entries_dedup',st['char_entries']))}** 字单字表（去重） · 覆盖 **{st['covered_langs']}/{st['expected_langs']}** 种语言 · 更新 {index['generated']}\n\n",
- "### 🆕 最近新增\n\n"]
+ "### 最近新增\n\n"]
  if recent:
   dates=sorted({e.get("date","") for e in recent if e.get("date")})
   def short_src(x):
@@ -77,7 +77,7 @@ def readme_section(index,words,chars):
   L+=[f"{'、'.join(dates)} · 来源 {'、'.join(srcs)}\n\n","| 原文 | 翻译 | 音译 | 语言 |\n| --- | --- | --- | --- |\n"]
   L+=[f"| {esc(e.get('text',''))} | {esc(trans_of(e))} | {esc(norm(e.get('roman','')))} | {esc(entry_name(e))} |\n" for e in recent]
  else: L+=["暂无新增记录。\n"]
- L+=["\n### ✨ 优化变化\n\n",
+ L+=["\n### 优化变化\n\n",
  f"均分 {summ.get('avg_score','-')} · 淘汰 {summ.get('pruned_low_quality',len(pruned))} · 择优 {summ.get('conflicts_resolved_high_freq',len(resolved))} · 同字异读 {st['word_char_conflicts']} 处{_kind_note}（[明细](data/meta/conflicts.json)）\n"]
  for title,items in [("淘汰",pruned),("择优",resolved)]:
   if items:
@@ -96,7 +96,7 @@ def readme_section(index,words,chars):
   if k=="wuu": return f"{fmt(v['word'])} 条（多字词 {fmt(v['word_multi'])} · 单字条目 {fmt(v['word_single'])}）"
   return fmt(v["word"])
  def char_cell(k,v): return f"{fmt(v['char'])} 字" if k=="wuu" else fmt(v["char"])
- L+=[f"\n<details>\n<summary><b>🌐 各语言条数（{len(shown)} 种，点开看）</b></summary>\n\n","| 语言 | 词表（条） | 单字表（字） |\n| --- | ---: | ---: |\n"]
+ L+=[f"\n<details>\n<summary><b>各语言条数（{len(shown)} 种，点开看）</b></summary>\n\n","| 语言 | 词表（条） | 单字表（字） |\n| --- | ---: | ---: |\n"]
  L+=[f"| [{esc(v['name'])}]({v['file']}) | {word_cell(k,v)} | {char_cell(k,v)} |\n" for k,v in sorted(shown.items(),key=lambda kv:-(kv[1]["word"]+kv[1]["char"]))]
  if "wuu" in shown: L+=["\n吴语：词表与单字表分开计，均为吴语/苏州/上海/绍兴/越白五张分表合并后按词形/字形去重，不再五表相加；同一字在各分表的不同读音保留在后台数据。\n"]
  if pending: L+=[f"\n已建表待积累：{'、'.join(pending)}（歌词库出现或抓包到即自动填充）\n"]
