@@ -226,6 +226,13 @@ body.animating .scopemenu{background:rgba(22,22,30,.88)!important;backdrop-filte
 :root{color-scheme:light dark}
 .total b{forced-color-adjust:none;-webkit-text-fill-color:transparent;background:linear-gradient(165deg,#fff,rgba(255,255,255,.88) 50%,#fff);-webkit-background-clip:text;background-clip:text;color:#fff;filter:drop-shadow(0 1px 0 rgba(255,255,255,.5)) drop-shadow(0 10px 24px rgba(0,0,0,.35))}
 @media(prefers-color-scheme:light){.total b{background:linear-gradient(165deg,#181820,rgba(24,24,32,.82) 50%,#181820);-webkit-background-clip:text;background-clip:text;color:#181820}}
+/* badge-bubble-20261230 红标签CSS气泡:尾巴+漂浮呼吸,Q弹入场 */
+.totalnum:has(.badge:not(:empty)){padding-right:118px}
+.totalnum .badge{top:-6px;right:0;padding:5px 11px;font-size:12.5px;border-radius:999px;box-shadow:0 8px 22px rgba(250,45,72,.45);animation:bubbleFloat 2.6s ease-in-out infinite;transform-origin:20% 100%}
+.totalnum .badge::after{content:'';position:absolute;left:14px;bottom:-5px;width:10px;height:10px;background:#fa2d48;border-radius:2px;transform:rotate(45deg)}
+@keyframes bubbleFloat{0%,100%{transform:translateY(0) scale(1)}50%{transform:translateY(-4px) scale(1.04)}}
+@media(max-width:420px){.totalnum:has(.badge:not(:empty)){padding-right:108px}.totalnum .badge{font-size:11.5px;padding:4px 9px}}
+@media(prefers-reduced-motion:reduce){.totalnum .badge{animation:none}}
 </style><!-- lexicon-design-20261230 深色毛玻璃精简版 --><!-- lexicon-page-auto:2026-12-30 word=126261 char=60078 covered=46/46 --></head><body><canvas id="bgBalls" aria-hidden="true"></canvas><div class="wrap">
 <header><a href="https://rock-ttml.github.io/ttml-lexicon/"><img src="assets/logo-rounded.svg" alt="TTML Lexicon"></a>
 <h1>TTML Lexicon</h1><div class="sub">AI 注音词库 · 中国方言与国际语言</div></header>
@@ -263,11 +270,11 @@ async function j(u){const bases=['','https://cdn.jsdelivr.net/gh/rock-ttml/ttml-
 (async()=>{
  try{
   const idx=await j('data/index.json');rawTables=idx.word_tables;const st=idx.stats;displayStats=st;tables=aggregate(rawTables,'word',st);charTablesCache=aggregate(idx.char_tables,'char',st);
-  const upd=esc(String(idx.generated).slice(5));
-  const capRecent=n=>n!=null?`更新 ${upd} · 新增 ${fmt(n)} 条`:`更新 ${upd}`;
+  const upd=(()=>{const d=new Date(idx.generated_at||idx.generated);return isNaN(d)?esc(String(idx.generated)):d.getFullYear()+'年'+(d.getMonth()+1)+'月'+d.getDate()+'日'+String(d.getHours()).padStart(2,'0')+'时'+String(d.getMinutes()).padStart(2,'0')+'分'})();
+  const capRecent=n=>`更新于${upd}`;
   $('stats').innerHTML=`<span class="totalnum"><span class="unit">已收录</span><b id="totalNum">0</b><span class="unit">条</span><span class="badge" id="recentCount"></span></span><div class="statcaps"><span class="statcap">${tables.filter(t=>t.count>0).length} 种语言</span><span class="statcap" id="updateCap">${capRecent(st.recent_count)}</span></div>`;;(()=>{const el=$('totalNum'),target=st.word_entries_dedup??st.word_entries;if(!el||!target)return;if(matchMedia('(prefers-reduced-motion: reduce)').matches){el.textContent=fmt(target);return}const t0=performance.now(),dur=1500;const tick=t=>{const k=Math.min(1,(t-t0)/dur),e=1-Math.pow(1-k,3);el.textContent=fmt(Math.round((target-(st.recent_count||0))+(st.recent_count||0)*e));if(k<1)requestAnimationFrame(tick)};requestAnimationFrame(tick)})()
-  if(st.recent_count!=null)$('recentCount').textContent=fmt(st.recent_count)+' 条';
-  else idle(()=>ensureRecent().then(rec=>{const c=$('updateCap');if(c)c.textContent=capRecent(rec.entries.length);$('recentCount').textContent=fmt(rec.entries.length)+' 条'}).catch(()=>{}));
+  if(st.recent_count!=null)$('recentCount').textContent='今日新增 '+fmt(st.recent_count)+' 条';
+  else idle(()=>ensureRecent().then(rec=>{const c=$('updateCap');if(c)c.textContent=capRecent(rec.entries.length);$('recentCount').textContent='今日新增 '+fmt(rec.entries.length)+' 条'}).catch(()=>{}));
   idle(()=>{ // 抽屉芯片与搜索范围:首屏画完再建,不挡大数字
    $('langs').innerHTML=tables.filter(t=>t.count>0).slice().sort((a,b)=>b.count-a.count).map(t=>`<button class="chip" data-lang="${t.lang}">${esc(t.name)} <small>词表 ${fmt(t.count)}</small></button>`).join('');
    document.querySelectorAll('#langs .chip').forEach(b=>b.onclick=()=>showLang(b.dataset.lang,b));
@@ -279,7 +286,7 @@ let charTablesCache=[],recentPromise=null,changesPromise=null,langsShown=false;
 const idle=fn=>('requestIdleCallback'in window?requestIdleCallback(fn,{timeout:1200}):setTimeout(fn,60));
 function ensureRecent(){if(!recentPromise)recentPromise=j('data/meta/recent.json').catch(()=>({entries:[]}));return recentPromise}
 async function lazyRecent(){const rec=await ensureRecent();
- $('recentCount').textContent=fmt(rec.entries.length)+' 条';
+ $('recentCount').textContent='今日新增 '+fmt(rec.entries.length)+' 条';
  $('recent').innerHTML=[...new Map(rec.entries.map(e=>[dispLang(e.lang)+'|'+e.text+'|'+e.roman,e])).values()].slice(0,50).map(e=>`<tr><td>${esc(e.text)}</td><td>${esc(transOf(e,e.lang))}</td><td class="roman">${esc(e.roman)}</td><td>${esc(dispName(e.lang,e.name))}<div class="muted">${esc(e.date||'')}</div></td></tr>`).join('')||'<tr><td colspan="4" class="empty">暂无新增记录</td></tr>';
  $('recentNote').textContent=rec.entries.length>50?`只显示最近 50 条，共 ${fmt(rec.entries.length)} 条，全部见 data/meta/recent.json`:'每天抓包新增自动出现在这里（原文 · 翻译 · 音译 · 语言）。';}
 async function lazyChanges(){if(!changesPromise)changesPromise=j('data/meta/changes.json').catch(()=>null);
@@ -375,7 +382,7 @@ if(!reduced)raf=requestAnimationFrame(loop);
 (()=>{let timer=0,cur=null;const fmt=n=>Number(n||0).toLocaleString('zh-CN');
 function roll(to){const el=document.getElementById('totalNum');if(!el)return;const from=(cur??parseInt(el.textContent.replace(/[^0-9]/g,'')))||0;cur=to;if(from===to){el.textContent=fmt(to);return}const t0=performance.now(),dur=1200;const tick=t=>{const k=Math.min(1,(t-t0)/dur),e=1-Math.pow(1-k,3);el.textContent=fmt(Math.round(from+(to-from)*e));if(k<1&&navigator.onLine)requestAnimationFrame(tick)};requestAnimationFrame(tick)}
 function paused(on){const c=document.getElementById('updateCap');if(!c)return;if(on&&!c.textContent.includes('已暂停'))c.dataset.prev=c.textContent,c.textContent=c.textContent+' · 已暂停';if(!on&&c.dataset.prev)c.textContent=c.dataset.prev,delete c.dataset.prev}
-async function poll(){if(!navigator.onLine||document.hidden)return;try{const r=await fetch('data/index.json',{cache:'no-store'});if(!r.ok)throw 0;const idx=await r.json(),st=idx.stats,to=st.word_entries_dedup??st.word_entries;paused(false);if(to)roll(to);const c=document.getElementById('updateCap');if(c&&st.recent_count!=null)c.textContent='更新 '+String(idx.generated).slice(5)+' · 新增 '+fmt(st.recent_count)+' 条';const b=document.getElementById('recentCount');if(b&&st.recent_count!=null)b.textContent=fmt(st.recent_count)+' 条'}catch(e){paused(true)}}
+async function poll(){if(!navigator.onLine||document.hidden)return;try{const r=await fetch('data/index.json',{cache:'no-store'});if(!r.ok)throw 0;const idx=await r.json(),st=idx.stats,to=st.word_entries_dedup??st.word_entries;paused(false);if(to)roll(to);const c=document.getElementById('updateCap');if(c&&st.recent_count!=null)c.textContent='更新于'+(()=>{const d=new Date(idx.generated_at||idx.generated);return isNaN(d)?String(idx.generated):d.getFullYear()+'年'+(d.getMonth()+1)+'月'+d.getDate()+'日'+String(d.getHours()).padStart(2,'0')+'时'+String(d.getMinutes()).padStart(2,'0')+'分'})();const b=document.getElementById('recentCount');if(b&&st.recent_count!=null)b.textContent='今日新增 '+fmt(st.recent_count)+' 条'}catch(e){paused(true)}}
 function start(){if(timer||!navigator.onLine)return;timer=setInterval(poll,60000)}function stop(){clearInterval(timer);timer=0;paused(true)}
 addEventListener('offline',stop);addEventListener('online',()=>{paused(false);poll();start()});
 document.addEventListener('visibilitychange',()=>{if(document.hidden){clearInterval(timer);timer=0}else{poll();start()}});

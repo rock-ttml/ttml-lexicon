@@ -141,7 +141,7 @@ def main():
  wuu_word=next((x for x in agg_words if x["lang"]=="wuu"),{})
  wuu_char=next((x for x in agg_chars if x["lang"]=="wuu"),{})
  # word_entries/char_entries 保留各文件条数之和（后台口径）；展示一律用 *_dedup 去重口径
- index={"generated":today_cst(),"tool":"https://rock-ttml.github.io/ttml-editor/",
+ index={"generated":today_cst(),"generated_at":datetime.now(timezone(timedelta(hours=8))).isoformat(timespec="minutes"),"tool":"https://rock-ttml.github.io/ttml-editor/",
   "stats":{"word_langs":len(words),"word_entries":sum(x["count"] for x in words),"word_entries_dedup":sum(x["count"] for x in agg_words),"char_langs":len(chars),"char_entries":sum(x["count"] for x in chars),"char_entries_dedup":sum(x["count"] for x in agg_chars),
    "wuu_display":{"word":wuu_word.get("count",0),"word_multi":wuu_word.get("multi_count",0),"word_single":wuu_word.get("single_count",0),"word_raw_sum":wuu_word.get("raw_count",0),"char":wuu_char.get("count",0),"char_raw_sum":wuu_char.get("raw_count",0)},
    "gloss_entries":gloss_entries,"recent_count":recent_count,"expression_entries":expr_entries,"contrib_files":len(contrib),"expected_langs":len(EXPECTED),"covered_langs":len([l for l in EXPECTED if l in have]),"missing_langs":[l for l in EXPECTED if l not in have],"word_char_conflicts":conflicts},
