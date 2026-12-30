@@ -154,7 +154,8 @@ def optimize_index_html(index, check=False):
         s = s.replace("</head>", marker + "</head>", 1)
     # 展示页视觉定版自愈(2026-12-30):深色毛玻璃精简版,首屏只留 logo/标题/大数字/搜索/折叠卡
     # optimize 只更新 meta/标记,不覆盖页面结构;旧统计卡片网格与顶部链接行不得回流
-    s = s.replace('<details class="sec" open>', '<details class="sec glass">')
+    # 折叠区为自制抽屉(.drawer),不用原生 details;每日链不得回退
+    s = s.replace('class="drawer glass open"', 'class="drawer glass"')
     # 展示页定版自愈(2026-12-30):列表默认折叠(details.sec 默认收起,点展开才看),标题不用 emoji
     for _e in ("🆕 ","✨ ","🔍 ","🌐 ","📚 "):
         s = s.replace(_e, "")
