@@ -24,7 +24,6 @@ NAV_BUTTONS = [
     ("歌词库", "https://github.com/rock-ttml/ttml-lyrics", "nav-lyrics.svg", "#7dd3fc"),
     ("词库网页", "https://rock-ttml.github.io/ttml-lexicon/", "nav-lexicon.svg", "#fa2d48"),
     ("大陆镜像", "https://modelscope.cn/studios/rockdev2003/ttml-lexicon", "nav-mirror.svg", "#4ade80"),
-    ("Cloudflare", "https://ttml-lexicon.pages.dev", "nav-cloudflare.svg", "#f6821f"),
     ("统计", "STATS.md", "nav-stats.svg", "#a1a1aa"),
     ("抓包日志", "logs/fetch/latest.md", "nav-fetch-log.svg", "#facc15"),
     ("巡查日志", "logs/self-check/latest.md", "nav-self-check.svg", "#4ade80"),
@@ -81,8 +80,6 @@ README_SECTIONS_20261229 = {
 | 闽南语 | 250 / 1,627，最低：罗马字条目源里无匹配释义，如实留空显示「—」，每日回填继续试 |
 
 没有真释义就不显示，绝不拿原文或英文冒充翻译。
-
-**Cloudflare 入口**：[词库页](https://ttml-lexicon.pages.dev) · [工具页](https://ttml-editor-e07.pages.dev)，海外入口、大陆直连不保证，关联仓库自动部署。
 
 **加速镜像**：工具拉词表走大陆免 VPN 镜像链 jsDelivr → gcore → fastly → gh-proxy → raw 兜底，任一超时自动切下一个；新词条进镜像可能延迟数小时，索引 sha 校验防旧数据覆盖本机学习。
 
@@ -382,6 +379,8 @@ def optimize_index_html(index, check=False):
         s = s.replace("document.querySelectorAll('.drawer>button').forEach(b=>b.onclick=()=>{const d=b.parentElement,o=d.classList.toggle('open');b.setAttribute('aria-expanded',o);if(o&&d.dataset.lazy)lazyDrawer(d.dataset.lazy)});", "/* smooth-anim-20261230 预渲染+动画期暂停背景 */\nlet animTimer=0;function animating(){document.body.classList.add('animating');window.__lexAnim=true;clearTimeout(animTimer);animTimer=setTimeout(()=>{document.body.classList.remove('animating');window.__lexAnim=false},520)}\ndocument.querySelectorAll('.drawer>button').forEach(b=>{const d=b.parentElement;\n b.addEventListener('pointerdown',()=>{if(d.dataset.lazy)lazyDrawer(d.dataset.lazy)},{passive:true});\n b.onclick=()=>{animating();requestAnimationFrame(()=>{const o=d.classList.toggle('open');b.setAttribute('aria-expanded',o);if(o&&d.dataset.lazy)lazyDrawer(d.dataset.lazy)})}});\nidle(()=>{lazyDrawer('recent');lazyDrawer('chars')});", 1)
         s = s.replace("function loop(t){raf=0;if(document.hidden)return;draw(t);raf=requestAnimationFrame(loop)}",
                       "function loop(t){raf=0;if(document.hidden)return;if(!window.__lexAnim)draw(t);raf=requestAnimationFrame(loop)}", 1)
+    if "liquid-glass-20261230" not in s:
+        s = s.replace("</style>", '/* liquid-glass-20261230 借AndroidLiquidGlass配方:调色(saturate150%+brightness+contrast)先于blur,仅门面搜索胶囊/统计胶囊/页脚胶囊,无高光边无描边,展开动画期停重绘 */\n.search.glass{backdrop-filter:saturate(150%) brightness(1.06) contrast(1.04) blur(18px);-webkit-backdrop-filter:saturate(150%) brightness(1.06) contrast(1.04) blur(18px)}\n.statcap,footer a{backdrop-filter:saturate(150%) brightness(1.06) contrast(1.04) blur(14px);-webkit-backdrop-filter:saturate(150%) brightness(1.06) contrast(1.04) blur(14px)}\n@media(prefers-color-scheme:light){.search.glass,.statcap,footer a{backdrop-filter:saturate(150%) brightness(1.03) contrast(1.02) blur(16px);-webkit-backdrop-filter:saturate(150%) brightness(1.03) contrast(1.02) blur(16px)}}\nbody.animating .statcap{backdrop-filter:none!important;-webkit-backdrop-filter:none!important}\n' + "</style>", 1)
     if not s.endswith("\n"): s += "\n"
     if s != orig and not check: p.write_text(s, encoding="utf-8")
     return s != orig
