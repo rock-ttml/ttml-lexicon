@@ -369,13 +369,13 @@ def main():
     # 最近新增展示（每语言取样例 20 条置顶，与 expand_yue 口径一致）
     try:
         rp = ROOT / "data" / "meta" / "recent.json"
-        old = load_json(rp, {}).get("entries", [])
+        _old_doc = load_json(rp, {}); old = _old_doc.get("entries", [])
         new = [{"date": day, "lang": r["lang"], "name": r["name"], "text": e["text"],
                 "roman": e["roman"], "source": e["source"], "type": "新增"}
                for r in results for e in r["entries"][:20]]
         keys = {(x["lang"], x["text"]) for x in new}
         merged = (new + [x for x in old if (x.get("lang"), x.get("text")) not in keys])[:500]
-        rp.write_text(json.dumps({"updated": day, "entries": merged},
+        rp.write_text(json.dumps({"updated": day, "today_added": (int(_old_doc.get("today_added",0)) if _old_doc.get("updated")==day else 0)+total, "entries": merged},
                                  ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
     except Exception as ex:
         print(f"recent.json 写入跳过：{ex}")
