@@ -1,7 +1,8 @@
 #!/usr/bin/env python3
 """重建 data/index.json、STATS.md 与 README 自动展示段：条数、sha256、覆盖缺口、最近新增、优化变化。"""
 import json, hashlib, re
-from datetime import date
+from datetime import date, datetime, timezone, timedelta
+def today_cst(): return datetime.now(timezone(timedelta(hours=8))).strftime("%Y-%m-%d")
 from pathlib import Path
 ROOT=Path(__file__).resolve().parent.parent
 # 旧吴语分表已并入吴语：数据文件保留后台兼容，README/STATS 展示只列吴语一项。
@@ -138,7 +139,7 @@ def main():
  wuu_word=next((x for x in agg_words if x["lang"]=="wuu"),{})
  wuu_char=next((x for x in agg_chars if x["lang"]=="wuu"),{})
  # word_entries/char_entries 保留各文件条数之和（后台口径）；展示一律用 *_dedup 去重口径
- index={"generated":date.today().isoformat(),"tool":"https://rock-ttml.github.io/ttml-editor/",
+ index={"generated":today_cst(),"tool":"https://rock-ttml.github.io/ttml-editor/",
   "stats":{"word_langs":len(words),"word_entries":sum(x["count"] for x in words),"word_entries_dedup":sum(x["count"] for x in agg_words),"char_langs":len(chars),"char_entries":sum(x["count"] for x in chars),"char_entries_dedup":sum(x["count"] for x in agg_chars),
    "wuu_display":{"word":wuu_word.get("count",0),"word_multi":wuu_word.get("multi_count",0),"word_single":wuu_word.get("single_count",0),"word_raw_sum":wuu_word.get("raw_count",0),"char":wuu_char.get("count",0),"char_raw_sum":wuu_char.get("raw_count",0)},
    "gloss_entries":gloss_entries,"expression_entries":expr_entries,"contrib_files":len(contrib),"expected_langs":len(EXPECTED),"covered_langs":len([l for l in EXPECTED if l in have]),"missing_langs":[l for l in EXPECTED if l not in have],"word_char_conflicts":conflicts},

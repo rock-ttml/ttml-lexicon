@@ -8,7 +8,8 @@
 （JSON 坏/索引条数对不上）才非零退出，其余不拖垮整链。
 """
 import json, re, sys, urllib.request
-from datetime import date
+from datetime import date, datetime, timezone, timedelta
+def today_cst(): return datetime.now(timezone(timedelta(hours=8))).strftime("%Y-%m-%d")
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -26,7 +27,7 @@ def load(p, default=None):
 
 
 def main():
-    day = date.today().isoformat()
+    day = today_cst()
     warns = []
     fatal = []
     tables = []

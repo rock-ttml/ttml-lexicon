@@ -13,7 +13,8 @@
   绝不拿英文或原文冒充翻译），英文仍存 gloss_en 待下轮重试。
 """
 import argparse, json, re, sys
-from datetime import date
+from datetime import date, datetime, timezone, timedelta
+def today_cst(): return datetime.now(timezone(timedelta(hours=8))).strftime("%Y-%m-%d")
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -183,7 +184,7 @@ def coverage(files):
     return rows
 
 def write_log(stats, rows):
-    day = date.today().isoformat()
+    day = today_cst()
     low = sorted(rows, key=lambda r: (r[3] / r[2] if r[2] else 1))[:8]
     sec = (f"\n## {day} · 翻译进化：新翻 {stats['translated']} · 模板 {stats['templated']} · "
            f"样式优化 {stats['styled']} · 低质重翻 {stats['retranslated']} · 套用 {stats['applied']}\n\n"
