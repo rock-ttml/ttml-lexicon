@@ -129,6 +129,7 @@ body,.glass,.drawer>button,.search input,.scopebtn,.chip,footer a,.statcap,.scop
 .totalnum .badge{top:8px}
 @media(max-width:560px){.total b{font-size:60px}}
 @media(prefers-color-scheme:light){.total b{background:linear-gradient(165deg,rgba(28,28,30,.94),rgba(28,28,30,.48) 55%,rgba(28,28,30,.75));-webkit-background-clip:text;background-clip:text;filter:drop-shadow(0 10px 24px rgba(60,40,80,.18))}}
+/* bouncy-balls-20261230 球放大减少不规则高弹力形变,球色干净通透不脏 */
 </style><!-- lexicon-design-20261230 深色毛玻璃精简版 --><!-- lexicon-page-auto:2026-12-30 word=126674 char=60229 covered=46/46 --></head><body><canvas id="bgBalls" aria-hidden="true"></canvas><div class="wrap">
 <header><a href="https://rock-ttml.github.io/ttml-lexicon/"><img src="assets/logo-rounded.svg" alt="TTML Lexicon"></a>
 <h1>TTML Lexicon</h1><div class="sub">AI 注音词库 · 中国方言与国际语言</div></header>
@@ -254,35 +255,36 @@ const reduced=matchMedia('(prefers-reduced-motion: reduce)').matches;
 const COLORS=[[255,59,48],[10,132,255],[191,90,242],[64,224,208],[255,159,10],[255,100,180],[100,210,255],[48,209,88]];
 const sprites=COLORS.map(c=>{const s=document.createElement('canvas');s.width=s.height=256;const g=s.getContext('2d');
  const gr=g.createRadialGradient(128,128,0,128,128,128);
- gr.addColorStop(0,`rgba(${c[0]},${c[1]},${c[2]},.52)`);gr.addColorStop(.45,`rgba(${c[0]},${c[1]},${c[2]},.34)`);
- gr.addColorStop(.78,`rgba(${c[0]},${c[1]},${c[2]},.13)`);gr.addColorStop(1,`rgba(${c[0]},${c[1]},${c[2]},0)`);
+ gr.addColorStop(0,`rgba(${c[0]},${c[1]},${c[2]},.40)`);gr.addColorStop(.45,`rgba(${c[0]},${c[1]},${c[2]},.24)`);
+ gr.addColorStop(.78,`rgba(${c[0]},${c[1]},${c[2]},.08)`);gr.addColorStop(1,`rgba(${c[0]},${c[1]},${c[2]},0)`);
  g.fillStyle=gr;g.fillRect(0,0,256,256);return s});
 let W=0,H=0,balls=[],gx=0,gy=300,hasSensor=false,raf=0,last=0,settled=0;
 function resize(){const dpr=Math.min(devicePixelRatio||1,1.5);W=innerWidth;H=innerHeight;
  cv.width=W*dpr;cv.height=H*dpr;cv.style.width=W+'px';cv.style.height=H+'px';ctx.setTransform(dpr,0,0,dpr,0,0);
  for(const b of balls){b.x=Math.max(b.r,Math.min(W-b.r,b.x));b.y=Math.max(b.r,Math.min(H-b.r,b.y))}draw()}
-function init(){const n=Math.max(10,Math.min(16,Math.round(innerWidth*innerHeight/52000)));balls=[];
- for(let i=0;i<n;i++){const r=34+Math.random()*62;balls.push({x:r+Math.random()*Math.max(1,innerWidth-2*r),
-  y:r+Math.random()*Math.max(1,innerHeight*.7),vx:(Math.random()-.5)*60,vy:(Math.random()-.5)*40,r,
-  s:sprites[i%sprites.length]})}}
-function draw(){ctx.clearRect(0,0,W,H);ctx.globalCompositeOperation=matchMedia('(prefers-color-scheme: light)').matches?'source-over':'lighter';
- for(const b of balls){const d=b.r*2.6;ctx.drawImage(b.s,b.x-d/2,b.y-d/2,d,d)}
- ctx.globalCompositeOperation='source-over'}
+function init(){const n=Math.max(6,Math.min(9,Math.round(innerWidth*innerHeight/115000)));balls=[];
+ for(let i=0;i<n;i++){const r=52+Math.pow(Math.random(),1.5)*96;balls.push({x:r+Math.random()*Math.max(1,innerWidth-2*r),
+  y:r+Math.random()*Math.max(1,innerHeight*.7),vx:(Math.random()-.5)*90,vy:(Math.random()-.5)*60,r,
+  sx:.84+Math.random()*.34,sy:.84+Math.random()*.34,rot:Math.random()*6.28,vr:(Math.random()-.5)*.5,q:0,qv:0,qa:0,
+  s:sprites[(i*3+((Math.random()*sprites.length)|0))%sprites.length]})}}
+function draw(){ctx.clearRect(0,0,W,H);ctx.globalCompositeOperation='source-over';
+ for(const b of balls){const d=b.r*2.6;ctx.save();ctx.translate(b.x,b.y);ctx.rotate(b.qa);ctx.scale((1-b.q)*b.sx,(1+b.q*.65)*b.sy);ctx.rotate(b.rot-b.qa);ctx.drawImage(b.s,-d/2,-d/2,d,d);ctx.restore()}}
+function hit(b,ang,sp){if(sp>90){b.qa=ang;b.q=Math.min(.24,sp/1500);b.qv=0}}
 function step(t){raf=0;if(document.hidden)return;const dt=Math.min(.033,last?(t-last)/1000:.016);last=t;
  if(!hasSensor)gx=Math.sin(t/4200)*36; // 无传感器:微风轻晃,不死堆
  let energy=0;
- for(const b of balls){b.vx+=gx*dt;b.vy+=gy*dt;const drag=Math.pow(.55,dt);b.vx*=drag;b.vy*=drag;
+ for(const b of balls){b.vx+=gx*dt;b.vy+=gy*dt;const drag=Math.pow(.74,dt);b.qv+=(-b.q*190-b.qv*9)*dt;b.q+=b.qv*dt;b.rot+=b.vr*dt;b.vx*=drag;b.vy*=drag;
   b.x+=b.vx*dt;b.y+=b.vy*dt;
-  if(b.x<b.r){b.x=b.r;b.vx=Math.abs(b.vx)*.72}if(b.x>W-b.r){b.x=W-b.r;b.vx=-Math.abs(b.vx)*.72}
-  if(b.y<b.r){b.y=b.r;b.vy=Math.abs(b.vy)*.72}
-  if(b.y>H-b.r){b.y=H-b.r;b.vy=-Math.abs(b.vy)*.68;b.vx*=Math.pow(.12,dt)} // 落地滚动摩擦
+  if(b.x<b.r){b.x=b.r;hit(b,0,Math.abs(b.vx));b.vx=Math.abs(b.vx)*.9}if(b.x>W-b.r){b.x=W-b.r;hit(b,0,Math.abs(b.vx));b.vx=-Math.abs(b.vx)*.9}
+  if(b.y<b.r){b.y=b.r;hit(b,1.57,Math.abs(b.vy));b.vy=Math.abs(b.vy)*.9}
+  if(b.y>H-b.r){b.y=H-b.r;hit(b,1.57,Math.abs(b.vy));b.vy=-Math.abs(b.vy)*.88;b.vx*=Math.pow(.4,dt)} // 落地滚动摩擦
   energy+=b.vx*b.vx+b.vy*b.vy}
  for(let i=0;i<balls.length;i++)for(let j=i+1;j<balls.length;j++){const a=balls[i],b=balls[j];
   let dx=b.x-a.x,dy=b.y-a.y;const min=(a.r+b.r)*.82,d2=dx*dx+dy*dy;
   if(d2>min*min||d2===0)continue;const d=Math.sqrt(d2);dx/=d;dy/=d;const push=(min-d)/2;
   a.x-=dx*push;a.y-=dy*push;b.x+=dx*push;b.y+=dy*push;
   const rvx=b.vx-a.vx,rvy=b.vy-a.vy,vn=rvx*dx+rvy*dy;
-  if(vn<0){const imp=-vn*.78;a.vx-=imp*dx;a.vy-=imp*dy;b.vx+=imp*dx;b.vy+=imp*dy}}
+  if(vn<0){const imp=-vn*.95;a.vx-=imp*dx;a.vy-=imp*dy;b.vx+=imp*dx;b.vy+=imp*dy;hit(a,Math.atan2(dy,dx),-vn);hit(b,Math.atan2(dy,dx),-vn)}}
  draw();
  settled=energy<balls.length*9?settled+1:0;
  if(settled<25)raf=requestAnimationFrame(step);else last=0} // 静止休眠,倾斜再唤醒

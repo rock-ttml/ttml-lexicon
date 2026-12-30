@@ -277,6 +277,19 @@ def optimize_index_html(index, check=False):
         s = s.replace('const drag=Math.pow(.35,dt);', 'const drag=Math.pow(.55,dt);')
         s = s.replace('if(settled<50)raf=requestAnimationFrame(step);', 'if(settled<25)raf=requestAnimationFrame(step);')
         s = s.replace("</style>", '/* bright-balls-20261230 高明度鲜亮球+高灵敏度重力:轻倾明显滚动,低通平滑不抖 */\n' + "</style>", 1)
+    # 弹力球自愈(2026-12-30):球放大减少不规则,高弹力碰撞+轻微形变,球色干净通透不脏
+    if "bouncy-balls-20261230" not in s:
+        s = s.replace('gr.addColorStop(0,`rgba(${c[0]},${c[1]},${c[2]},.52)`);gr.addColorStop(.45,`rgba(${c[0]},${c[1]},${c[2]},.34)`);', 'gr.addColorStop(0,`rgba(${c[0]},${c[1]},${c[2]},.40)`);gr.addColorStop(.45,`rgba(${c[0]},${c[1]},${c[2]},.24)`);', 1)
+        s = s.replace('gr.addColorStop(.78,`rgba(${c[0]},${c[1]},${c[2]},.13)`);', 'gr.addColorStop(.78,`rgba(${c[0]},${c[1]},${c[2]},.08)`);', 1)
+        s = s.replace('function init(){const n=Math.max(10,Math.min(16,Math.round(innerWidth*innerHeight/52000)));balls=[];\n for(let i=0;i<n;i++){const r=34+Math.random()*62;balls.push({x:r+Math.random()*Math.max(1,innerWidth-2*r),\n  y:r+Math.random()*Math.max(1,innerHeight*.7),vx:(Math.random()-.5)*60,vy:(Math.random()-.5)*40,r,\n  s:sprites[i%sprites.length]})}}', 'function init(){const n=Math.max(6,Math.min(9,Math.round(innerWidth*innerHeight/115000)));balls=[];\n for(let i=0;i<n;i++){const r=52+Math.pow(Math.random(),1.5)*96;balls.push({x:r+Math.random()*Math.max(1,innerWidth-2*r),\n  y:r+Math.random()*Math.max(1,innerHeight*.7),vx:(Math.random()-.5)*90,vy:(Math.random()-.5)*60,r,\n  sx:.84+Math.random()*.34,sy:.84+Math.random()*.34,rot:Math.random()*6.28,vr:(Math.random()-.5)*.5,q:0,qv:0,qa:0,\n  s:sprites[(i*3+((Math.random()*sprites.length)|0))%sprites.length]})}}', 1)
+        s = s.replace("function draw(){ctx.clearRect(0,0,W,H);ctx.globalCompositeOperation=matchMedia('(prefers-color-scheme: light)').matches?'source-over':'lighter';\n for(const b of balls){const d=b.r*2.6;ctx.drawImage(b.s,b.x-d/2,b.y-d/2,d,d)}\n ctx.globalCompositeOperation='source-over'}", "function draw(){ctx.clearRect(0,0,W,H);ctx.globalCompositeOperation='source-over';\n for(const b of balls){const d=b.r*2.6;ctx.save();ctx.translate(b.x,b.y);ctx.rotate(b.qa);ctx.scale((1-b.q)*b.sx,(1+b.q*.65)*b.sy);ctx.rotate(b.rot-b.qa);ctx.drawImage(b.s,-d/2,-d/2,d,d);ctx.restore()}}", 1)
+        s = s.replace('const drag=Math.pow(.55,dt);', 'const drag=Math.pow(.74,dt);b.qv+=(-b.q*190-b.qv*9)*dt;b.q+=b.qv*dt;b.rot+=b.vr*dt;', 1)
+        s = s.replace('if(b.x<b.r){b.x=b.r;b.vx=Math.abs(b.vx)*.72}if(b.x>W-b.r){b.x=W-b.r;b.vx=-Math.abs(b.vx)*.72}', 'if(b.x<b.r){b.x=b.r;hit(b,0,Math.abs(b.vx));b.vx=Math.abs(b.vx)*.9}if(b.x>W-b.r){b.x=W-b.r;hit(b,0,Math.abs(b.vx));b.vx=-Math.abs(b.vx)*.9}', 1)
+        s = s.replace('if(b.y<b.r){b.y=b.r;b.vy=Math.abs(b.vy)*.72}', 'if(b.y<b.r){b.y=b.r;hit(b,1.57,Math.abs(b.vy));b.vy=Math.abs(b.vy)*.9}', 1)
+        s = s.replace('if(b.y>H-b.r){b.y=H-b.r;b.vy=-Math.abs(b.vy)*.68;b.vx*=Math.pow(.12,dt)}', 'if(b.y>H-b.r){b.y=H-b.r;hit(b,1.57,Math.abs(b.vy));b.vy=-Math.abs(b.vy)*.88;b.vx*=Math.pow(.4,dt)}', 1)
+        s = s.replace('if(vn<0){const imp=-vn*.78;a.vx-=imp*dx;a.vy-=imp*dy;b.vx+=imp*dx;b.vy+=imp*dy}', 'if(vn<0){const imp=-vn*.95;a.vx-=imp*dx;a.vy-=imp*dy;b.vx+=imp*dx;b.vy+=imp*dy;hit(a,Math.atan2(dy,dx),-vn);hit(b,Math.atan2(dy,dx),-vn)}', 1)
+        s = s.replace("function step(t){", "function hit(b,ang,sp){if(sp>90){b.qa=ang;b.q=Math.min(.24,sp/1500);b.qv=0}}\nfunction step(t){", 1)
+        s = s.replace("</style>", "/* bouncy-balls-20261230 球放大减少不规则高弹力形变,球色干净通透不脏 */\n</style>", 1)
     # 数字玻璃自愈(2026-12-30):数字加大半透明渐变字,去掉词表条数描述行
     if "numglass-20261230" not in s:
         s = s.replace("<span>词表条数（去重）</span>", "")
