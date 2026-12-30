@@ -227,11 +227,11 @@ body.animating .scopemenu{background:rgba(22,22,30,.88)!important;backdrop-filte
 .total b{forced-color-adjust:none;-webkit-text-fill-color:transparent;background:linear-gradient(165deg,#fff,rgba(255,255,255,.88) 50%,#fff);-webkit-background-clip:text;background-clip:text;color:#fff;filter:drop-shadow(0 1px 0 rgba(255,255,255,.5)) drop-shadow(0 10px 24px rgba(0,0,0,.35))}
 @media(prefers-color-scheme:light){.total b{background:linear-gradient(165deg,#181820,rgba(24,24,32,.82) 50%,#181820);-webkit-background-clip:text;background-clip:text;color:#181820}}
 /* badge-bubble-20261230 红标签CSS气泡:尾巴+漂浮呼吸,Q弹入场 */
-.totalnum:has(.badge:not(:empty)){padding-right:118px}
-.totalnum .badge{top:-6px;right:0;padding:5px 11px;font-size:12.5px;border-radius:999px;box-shadow:0 8px 22px rgba(250,45,72,.45);animation:bubbleFloat 2.6s ease-in-out infinite;transform-origin:20% 100%}
-.totalnum .badge::after{content:'';position:absolute;left:14px;bottom:-5px;width:10px;height:10px;background:#fa2d48;border-radius:2px;transform:rotate(45deg)}
-@keyframes bubbleFloat{0%,100%{transform:translateY(0) scale(1)}50%{transform:translateY(-4px) scale(1.04)}}
-@media(max-width:420px){.totalnum:has(.badge:not(:empty)){padding-right:108px}.totalnum .badge{font-size:11.5px;padding:4px 9px}}
+.totalnum:has(.badge:not(:empty)){padding-right:100px}
+.totalnum .badge{top:-4px;right:0;padding:2px 8px;font-size:11px;font-weight:600;border-radius:999px;box-shadow:0 3px 10px rgba(250,45,72,.28);animation:bubbleFloat 4.5s ease-in-out infinite;transform-origin:20% 100%}
+.totalnum .badge::after{content:'';position:absolute;left:12px;bottom:-3px;width:7px;height:7px;background:#fa2d48;border-radius:1px;transform:rotate(45deg)}
+@keyframes bubbleFloat{0%,100%{transform:translateY(0)}50%{transform:translateY(-1.5px)}}
+@media(max-width:420px){.totalnum:has(.badge:not(:empty)){padding-right:92px}.totalnum .badge{font-size:10.5px;padding:2px 7px}}
 @media(prefers-reduced-motion:reduce){.totalnum .badge{animation:none}}
 </style><!-- lexicon-design-20261230 深色毛玻璃精简版 --><!-- lexicon-page-auto:2026-12-30 word=137325 char=60516 covered=46/46 --></head><body><canvas id="bgBalls" aria-hidden="true"></canvas><div class="wrap">
 <header><a href="https://rock-ttml.github.io/ttml-lexicon/"><img src="assets/logo-rounded.svg" alt="TTML Lexicon"></a>
