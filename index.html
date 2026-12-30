@@ -274,7 +274,7 @@ async function j(u){const bases=['','https://cdn.jsdelivr.net/gh/rock-ttml/ttml-
   const capRecent=n=>`更新于${upd}`;
   $('stats').innerHTML=`<span class="totalnum"><span class="unit">已收录</span><b id="totalNum">0</b><span class="unit">条</span><span class="badge" id="recentCount"></span></span><div class="statcaps"><span class="statcap">${tables.filter(t=>t.count>0).length} 种语言</span><span class="statcap" id="updateCap">${capRecent(st.recent_count)}</span></div>`;;(()=>{const el=$('totalNum'),target=st.word_entries_dedup??st.word_entries;if(!el||!target)return;if(matchMedia('(prefers-reduced-motion: reduce)').matches){el.textContent=fmt(target);return}const t0=performance.now(),dur=1500;const tick=t=>{const k=Math.min(1,(t-t0)/dur),e=1-Math.pow(1-k,3);el.textContent=fmt(Math.round((target-(st.recent_count||0))+(st.recent_count||0)*e));if(k<1)requestAnimationFrame(tick)};requestAnimationFrame(tick)})()
   if(st.recent_count!=null)$('recentCount').textContent='今日新增 '+fmt(st.recent_count)+' 条';
-  else idle(()=>ensureRecent().then(rec=>{const c=$('updateCap');if(c)c.textContent=capRecent(rec.entries.length);$('recentCount').textContent='今日新增 '+fmt(rec.entries.length)+' 条'}).catch(()=>{}));
+  else idle(()=>ensureRecent().then(rec=>{const c=$('updateCap');if(c)c.textContent=capRecent(rec.entries.length);$('recentCount').textContent='今日新增 '+fmt(rec.today_added??rec.entries.length)+' 条'}).catch(()=>{}));
   idle(()=>{ // 抽屉芯片与搜索范围:首屏画完再建,不挡大数字
    $('langs').innerHTML=tables.filter(t=>t.count>0).slice().sort((a,b)=>b.count-a.count).map(t=>`<button class="chip" data-lang="${t.lang}">${esc(t.name)} <small>词表 ${fmt(t.count)}</small></button>`).join('');
    document.querySelectorAll('#langs .chip').forEach(b=>b.onclick=()=>showLang(b.dataset.lang,b));
@@ -286,9 +286,9 @@ let charTablesCache=[],recentPromise=null,changesPromise=null,langsShown=false;
 const idle=fn=>('requestIdleCallback'in window?requestIdleCallback(fn,{timeout:1200}):setTimeout(fn,60));
 function ensureRecent(){if(!recentPromise)recentPromise=j('data/meta/recent.json').catch(()=>({entries:[]}));return recentPromise}
 async function lazyRecent(){const rec=await ensureRecent();
- $('recentCount').textContent='今日新增 '+fmt(rec.entries.length)+' 条';
+ $('recentCount').textContent='今日新增 '+fmt(rec.today_added??rec.entries.length)+' 条';
  $('recent').innerHTML=[...new Map(rec.entries.map(e=>[dispLang(e.lang)+'|'+e.text+'|'+e.roman,e])).values()].slice(0,50).map(e=>`<tr><td>${esc(e.text)}</td><td>${esc(transOf(e,e.lang))}</td><td class="roman">${esc(e.roman)}</td><td>${esc(dispName(e.lang,e.name))}<div class="muted">${esc(e.date||'')}</div></td></tr>`).join('')||'<tr><td colspan="4" class="empty">暂无新增记录</td></tr>';
- $('recentNote').textContent=rec.entries.length>50?`只显示最近 50 条，共 ${fmt(rec.entries.length)} 条，全部见 data/meta/recent.json`:'每天抓包新增自动出现在这里（原文 · 翻译 · 音译 · 语言）。';}
+ $('recentNote').textContent=rec.entries.length>50?`只显示最近 50 条，今日新增 ${fmt(rec.today_added??rec.entries.length)} 条，最近记录保留 ${fmt(rec.entries.length)} 条见 data/meta/recent.json`:'每天抓包新增自动出现在这里（原文 · 翻译 · 音译 · 语言）。';}
 async function lazyChanges(){if(!changesPromise)changesPromise=j('data/meta/changes.json').catch(()=>null);
  const ch=await changesPromise;
  if(ch){const s=ch.summary||{};
@@ -387,4 +387,5 @@ function start(){if(timer||!navigator.onLine)return;timer=setInterval(poll,60000
 addEventListener('offline',stop);addEventListener('online',()=>{paused(false);poll();start()});
 document.addEventListener('visibilitychange',()=>{if(document.hidden){clearInterval(timer);timer=0}else{poll();start()}});
 if(navigator.onLine)start();else paused(true)})();
-</script><script>/* no-longpress-20261230 */document.addEventListener('contextmenu',e=>{if(!e.target.closest('input,textarea'))e.preventDefault()});</script></body></html>
+</script><script>/* no-longpress-20261230 */document.addEventListener('contextmenu',e=>{if(!e.target.closest('input,textarea'))e.preventDefault()});</script><!-- badge-count-fix-20261230 今日新增以today_added/recent_count为准,recent列表500条上限不覆盖气泡 -->
+</body></html>

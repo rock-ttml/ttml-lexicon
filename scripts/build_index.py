@@ -141,11 +141,18 @@ def main():
  wuu_word=next((x for x in agg_words if x["lang"]=="wuu"),{})
  wuu_char=next((x for x in agg_chars if x["lang"]=="wuu"),{})
  # word_entries/char_entries 保留各文件条数之和（后台口径）；展示一律用 *_dedup 去重口径
- index={"generated":today_cst(),"generated_at":datetime.now(timezone(timedelta(hours=8))).isoformat(timespec="minutes"),"tool":"https://rock-ttml.github.io/ttml-editor/",
+ _gen_at=datetime.now(timezone(timedelta(hours=8))).isoformat(timespec="minutes")
+ index={"generated":today_cst(),"generated_at":_gen_at,"tool":"https://rock-ttml.github.io/ttml-editor/",
   "stats":{"word_langs":len(words),"word_entries":sum(x["count"] for x in words),"word_entries_dedup":sum(x["count"] for x in agg_words),"char_langs":len(chars),"char_entries":sum(x["count"] for x in chars),"char_entries_dedup":sum(x["count"] for x in agg_chars),
    "wuu_display":{"word":wuu_word.get("count",0),"word_multi":wuu_word.get("multi_count",0),"word_single":wuu_word.get("single_count",0),"word_raw_sum":wuu_word.get("raw_count",0),"char":wuu_char.get("count",0),"char_raw_sum":wuu_char.get("raw_count",0)},
    "gloss_entries":gloss_entries,"recent_count":recent_count,"expression_entries":expr_entries,"contrib_files":len(contrib),"expected_langs":len(EXPECTED),"covered_langs":len([l for l in EXPECTED if l in have]),"missing_langs":[l for l in EXPECTED if l not in have],"word_char_conflicts":conflicts},
   "word_tables":words,"char_tables":chars}
+ # 数据没变时保留旧 generated_at:同步链一天跑多次,更新时间不能每次重建就跳
+ try:
+  _old=json.loads((ROOT/"data"/"index.json").read_text(encoding="utf-8"))
+  if _old.get("generated")==index["generated"] and _old.get("stats")==index["stats"] and _old.get("word_tables")==index["word_tables"] and _old.get("char_tables")==index["char_tables"] and _old.get("generated_at"):
+   index["generated_at"]=_old["generated_at"]
+ except Exception: pass
  (ROOT/"data"/"index.json").write_text(json.dumps(index,ensure_ascii=False,indent=1)+"\n",encoding="utf-8")
  st=index["stats"]; wd=st["wuu_display"]
  lines=["# 词库统计\n\n",f"更新：{index['generated']} · [← 返回 README](README.md) · [最新抓包日志](logs/fetch/latest.md) · [Actions](https://github.com/rock-ttml/ttml-lexicon/actions/workflows/sync.yml)\n\n",

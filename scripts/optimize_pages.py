@@ -389,7 +389,6 @@ def optimize_index_html(index, check=False):
         s = s.replace("else if(kind==='langs'&&!langsShown){langsShown=true;", "else if(kind==='langs'&&!langsShown&&tables.length){langsShown=true;", 1)
         s = s.replace("function loop(t){raf=0;if(document.hidden)return;if(!window.__lexAnim)draw(t);raf=requestAnimationFrame(loop)}", "let pauseAt=0,pauseAcc=0;function loop(t){raf=0;if(document.hidden)return;if(window.__lexAnim){if(!pauseAt)pauseAt=t}else{if(pauseAt){pauseAcc+=t-pauseAt;pauseAt=0}draw(t-pauseAcc)}raf=requestAnimationFrame(loop)}", 1)
     if not s.endswith("\n"): s += "\n"
-    if s != orig and not check: p.write_text(s, encoding="utf-8")
     if "num-bright-20261230" not in s:
         s = s.replace("</style>", '/* num-bright-20261230 玻璃数字防浏览器强制深色压暗 */\n:root{color-scheme:light dark}\n.total b{forced-color-adjust:none;-webkit-text-fill-color:transparent;background:linear-gradient(165deg,#fff,rgba(255,255,255,.88) 50%,#fff);-webkit-background-clip:text;background-clip:text;color:#fff;filter:drop-shadow(0 1px 0 rgba(255,255,255,.5)) drop-shadow(0 10px 24px rgba(0,0,0,.35))}\n@media(prefers-color-scheme:light){.total b{background:linear-gradient(165deg,#181820,rgba(24,24,32,.82) 50%,#181820);-webkit-background-clip:text;background-clip:text;color:#181820}}\n' + "</style>", 1)
         s = s.replace('<meta name="theme-color"', '<meta name="color-scheme" content="light dark"><meta name="theme-color"', 1)
@@ -397,8 +396,15 @@ def optimize_index_html(index, check=False):
         s = s.replace("</style>", "/* badge-bubble-20261230 红标签CSS气泡:尾巴+漂浮呼吸,Q弹入场 */\n.totalnum:has(.badge:not(:empty)){padding-right:100px}\n.totalnum .badge{top:-4px;right:0;padding:2px 8px;font-size:11px;font-weight:600;border-radius:999px;box-shadow:0 3px 10px rgba(250,45,72,.28);animation:bubbleFloat 4.5s ease-in-out infinite;transform-origin:20% 100%}\n.totalnum .badge::after{content:'';position:absolute;left:12px;bottom:-3px;width:7px;height:7px;background:#fa2d48;border-radius:1px;transform:rotate(45deg)}\n@keyframes bubbleFloat{0%,100%{transform:translateY(0)}50%{transform:translateY(-1.5px)}}\n@media(max-width:420px){.totalnum:has(.badge:not(:empty)){padding-right:92px}.totalnum .badge{font-size:10.5px;padding:2px 7px}}\n@media(prefers-reduced-motion:reduce){.totalnum .badge{animation:none}}\n" + "</style>", 1)
     s = s.replace("const upd=esc(String(idx.generated).slice(5));", "const upd=(()=>{const d=new Date(idx.generated_at||idx.generated);return isNaN(d)?esc(String(idx.generated)):d.getFullYear()+'年'+(d.getMonth()+1)+'月'+d.getDate()+'日'+String(d.getHours()).padStart(2,'0')+'时'+String(d.getMinutes()).padStart(2,'0')+'分'})();")
     s = s.replace("const capRecent=n=>n!=null?`更新 ${upd} · 新增 ${fmt(n)} 条`:`更新 ${upd}`;", "const capRecent=n=>`更新于${upd}`;")
-    s = s.replace("'今日新增 '+fmt(st.recent_count)+' 条'", "'今日新增 '+fmt(st.recent_count)+' 条'").replace("fmt(st.recent_count)+' 条'", "'今日新增 '+fmt(st.recent_count)+' 条'")
-    s = s.replace("fmt(rec.entries.length)+' 条'", "'今日新增 '+fmt(rec.entries.length)+' 条'")
+    # badge-count-fix-20261230:今日新增只认 index.recent_count / recent.today_added,
+    # recent.entries 是保留上限500的示例列表,绝不能覆盖气泡(否则11064与500乱变);
+    # 替换必须幂等,已带「今日新增」前缀的不再叠加
+    s = s.replace("b.textContent=fmt(st.recent_count)+' 条'", "b.textContent='今日新增 '+fmt(st.recent_count)+' 条'")
+    s = s.replace("'今日新增 '+fmt(rec.entries.length)+' 条'", "'今日新增 '+fmt(rec.today_added??rec.entries.length)+' 条'")
+    s = s.replace("fmt(rec.entries.length)+' 条'", "'今日新增 '+fmt(rec.today_added??rec.entries.length)+' 条'")
+    s = s.replace("`只显示最近 50 条，共 ${fmt(rec.entries.length)} 条，全部见 data/meta/recent.json`",
+                  "`只显示最近 50 条，今日新增 ${fmt(rec.today_added??rec.entries.length)} 条，最近记录保留 ${fmt(rec.entries.length)} 条见 data/meta/recent.json`")
+    if s != orig and not check: p.write_text(s, encoding="utf-8")
     return s != orig
 
 
