@@ -37,6 +37,12 @@ html{scrollbar-width:none;-ms-overflow-style:none}
 @keyframes jellyIn{0%{transform:scaleY(.92);opacity:0}55%{transform:scaleY(1.025);opacity:1}78%{transform:scaleY(.992)}100%{transform:scaleY(1)}}
 .scopemenu{transition:opacity .26s ease,transform .46s cubic-bezier(.2,1.35,.32,1)!important}
 @media(prefers-reduced-motion:reduce){.drawer.open .bodyinner{animation:none}}
+/* chgrid-center-20261230 */
+.chgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin:6px 0 12px}
+.chgrid>div{background:rgba(127,127,140,.14);border-radius:16px;padding:16px 4px;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;min-height:78px;box-sizing:border-box;line-height:1.25}
+.chgrid b{display:block;font-size:19px;line-height:1.2;white-space:nowrap;font-variant-numeric:tabular-nums;text-align:center}
+.chgrid b.date{font-size:14px;letter-spacing:-.03em}
+.chgrid span{display:block;font-size:11px;opacity:.65;margin-top:7px;white-space:nowrap;text-align:center}
 </style></head><body><div class="wrap">
 <a href="./"><img src="assets/logo-rounded.svg" alt="TTML Lexicon"></a>
 <h1>关于我们</h1><div class="muted">TTML Editor 组织 · 运营者 Rock</div>
@@ -49,6 +55,6 @@ html{scrollbar-width:none;-ms-overflow-style:none}
 <div class="muted" style="margin-top:12px">每天 08:30 自动抓包与自我升级 · 来源见仓库授权说明</div></div>
 <script>/* no-longpress-20261230 */document.addEventListener('contextmenu',e=>{if(!e.target.closest('input,textarea'))e.preventDefault()});</script><div class="card"><h2>优化变化</h2><div id="ch">加载中…</div><div class="muted">每天 08:30，词库会自动抓新词、给条目评分，低质的淘汰，同字异读择优保留，翻译列统一成简体中文。数字每天都在变，这里放的是最新一轮的结果。</div></div>
 <div class="card"><h2>词库从哪来</h2><div class="muted">国际语言和方言读音主要来自维基词典（kaikki）、CC-CEDICT、CC-Canto、汉字音典和小学堂，都是授权明确的公开来源；不抓音乐软件的歌词。贡献歌词时带上的注音也会并进词表，只增不覆盖。</div></div>
-<script>fetch('data/meta/changes.json').then(r=>r.json()).then(ch=>{const s=ch.summary||{};document.getElementById('ch').innerHTML='<div style="display:grid;grid-template-columns:repeat(3,1fr);gap:8px;text-align:center">'+[[s.avg_score,'均分'],[s.entries_scored,'已评分'],[ch.updated,'更新'],[s.pruned_low_quality,'淘汰低质'],[s.conflicts_resolved_high_freq,'冲突择优'],[s.word_char_conflicts,'同字异读']].map(x=>'<div style="background:rgba(127,127,140,.14);border-radius:12px;padding:10px 6px"><b style="display:block;font-size:17px">'+(x[0]??'-')+'</b><span style="font-size:11px;opacity:.65">'+x[1]+'</span></div>').join('')+'</div>'}).catch(()=>document.getElementById('ch').textContent='暂时读不到，稍后再看。')</script>
+<script>fetch('data/meta/changes.json').then(r=>r.json()).then(ch=>{const s=ch.summary||{};document.getElementById('ch').innerHTML='<div class="chgrid">'+[[s.avg_score,'均分'],[s.entries_scored,'已评分'],[ch.updated,'更新'],[s.pruned_low_quality,'淘汰低质'],[s.conflicts_resolved_high_freq,'冲突择优'],[s.word_char_conflicts,'同字异读']].map((x,i)=>'<div><b'+(i==2?' class="date"':'')+'>'+(x[0]??'-')+'</b><span>'+x[1]+'</span></div>').join('')+'</div>'}).catch(()=>document.getElementById('ch').textContent='暂时读不到，稍后再看。')</script>
 <footer style="text-align:center;padding:22px 0 6px"><a href="check.html">站点自检日志</a></footer>
 </div></body></html>
