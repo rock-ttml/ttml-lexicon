@@ -1,0 +1,51 @@
+name: 每日站点自检
+
+on:
+  schedule:
+    # 15:59 UTC = 北京时间 23:59
+    - cron: '59 15 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: site-check
+  cancel-in-progress: false
+
+jobs:
+  site-check:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: 运行站点自检
+        run: python3 scripts/site_check.py
+
+      - name: 优化页面
+        run: python3 scripts/optimize_pages.py --pages-only
+
+      - name: 提交并推送（如有变化）
+        run: |
+          git add check.html index.html about.html assets/
+          if git diff --cached --quiet; then
+            echo "无变化，不提交。"
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "chore: 每日站点自检（北京时间 23:59）"
+          # 推送前同步远端最新 main；冲突时中止，禁止用旧页面覆盖远端新内容
+          git fetch origin main
+          if ! git rebase origin/main; then
+            git rebase --abort
+            echo "::error::与远端 main 冲突，已中止推送，未覆盖远端页面。"
+            exit 1
+          fi
+          git push origin HEAD:main
