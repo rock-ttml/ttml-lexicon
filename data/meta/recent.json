@@ -770,6 +770,132 @@
    "date": "2026-12-30",
    "lang": "ru",
    "name": "俄语",
+   "text": "в",
+   "roman": "v",
+   "source": "contrib:zjbenjamin",
+   "type": "贡献新增"
+  },
+  {
+   "date": "2026-12-30",
+   "lang": "ru",
+   "name": "俄语",
+   "text": "г",
+   "roman": "g",
+   "source": "contrib:zjbenjamin",
+   "type": "贡献新增"
+  },
+  {
+   "date": "2026-12-30",
+   "lang": "ru",
+   "name": "俄语",
+   "text": "е",
+   "roman": "e",
+   "source": "contrib:zjbenjamin",
+   "type": "贡献新增"
+  },
+  {
+   "date": "2026-12-30",
+   "lang": "ru",
+   "name": "俄语",
+   "text": "з",
+   "roman": "z",
+   "source": "contrib:zjbenjamin",
+   "type": "贡献新增"
+  },
+  {
+   "date": "2026-12-30",
+   "lang": "ru",
+   "name": "俄语",
+   "text": "к",
+   "roman": "k",
+   "source": "contrib:zjbenjamin",
+   "type": "贡献新增"
+  },
+  {
+   "date": "2026-12-30",
+   "lang": "ru",
+   "name": "俄语",
+   "text": "н",
+   "roman": "n",
+   "source": "contrib:zjbenjamin",
+   "type": "贡献新增"
+  },
+  {
+   "date": "2026-12-30",
+   "lang": "ru",
+   "name": "俄语",
+   "text": "о",
+   "roman": "o",
+   "source": "contrib:zjbenjamin",
+   "type": "贡献新增"
+  },
+  {
+   "date": "2026-12-30",
+   "lang": "ru",
+   "name": "俄语",
+   "text": "п",
+   "roman": "p",
+   "source": "contrib:zjbenjamin",
+   "type": "贡献新增"
+  },
+  {
+   "date": "2026-12-30",
+   "lang": "ru",
+   "name": "俄语",
+   "text": "р",
+   "roman": "r",
+   "source": "contrib:zjbenjamin",
+   "type": "贡献新增"
+  },
+  {
+   "date": "2026-12-30",
+   "lang": "ru",
+   "name": "俄语",
+   "text": "т",
+   "roman": "t",
+   "source": "contrib:zjbenjamin",
+   "type": "贡献新增"
+  },
+  {
+   "date": "2026-12-30",
+   "lang": "ru",
+   "name": "俄语",
+   "text": "у",
+   "roman": "u",
+   "source": "contrib:zjbenjamin",
+   "type": "贡献新增"
+  },
+  {
+   "date": "2026-12-30",
+   "lang": "ru",
+   "name": "俄语",
+   "text": "я",
+   "roman": "ya",
+   "source": "contrib:zjbenjamin",
+   "type": "贡献新增"
+  },
+  {
+   "date": "2026-12-30",
+   "lang": "sv",
+   "name": "瑞典语",
+   "text": "O",
+   "roman": "o",
+   "source": "contrib:zjbenjamin",
+   "type": "贡献新增"
+  },
+  {
+   "date": "2026-12-30",
+   "lang": "fr",
+   "name": "法语",
+   "text": "Y",
+   "roman": "y",
+   "source": "contrib:zjbenjamin",
+   "type": "贡献新增"
+  },
+  {
+   "date": "2026-12-30",
+   "lang": "ru",
+   "name": "俄语",
    "text": "В",
    "roman": "v",
    "source": "contrib:zjbenjamin",
@@ -1286,7 +1412,8 @@
    "text": "r",
    "roman": "r",
    "source": "contrib:zjbenjamin",
-   "type": "贡献新增"
+   "type": "贡献新增",
+   "gloss": "The eighteenth letter of the French alphabet, written in the Latin script."
   },
   {
    "date": "2026-12-30",
@@ -4573,136 +4700,6 @@
    "source": "contrib:zjbenjamin",
    "type": "贡献新增",
    "gloss": "surname Gao"
-  },
-  {
-   "date": "2026-12-30",
-   "lang": "nan",
-   "name": "闽南语",
-   "text": "麦",
-   "roman": "mài",
-   "source": "contrib:zjbenjamin",
-   "type": "贡献新增",
-   "gloss": "姓名 梅",
-   "gloss_en": "surname Mai"
-  },
-  {
-   "date": "2026-12-29",
-   "lang": "no",
-   "name": "挪威语",
-   "text": "A",
-   "roman": "a",
-   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）",
-   "type": "新增"
-  },
-  {
-   "date": "2026-12-29",
-   "lang": "no",
-   "name": "挪威语",
-   "text": "B",
-   "roman": "b",
-   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）",
-   "type": "新增"
-  },
-  {
-   "date": "2026-12-29",
-   "lang": "no",
-   "name": "挪威语",
-   "text": "C",
-   "roman": "c",
-   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）",
-   "type": "新增"
-  },
-  {
-   "date": "2026-12-29",
-   "lang": "no",
-   "name": "挪威语",
-   "text": "I",
-   "roman": "i",
-   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）",
-   "type": "新增"
-  },
-  {
-   "date": "2026-12-29",
-   "lang": "no",
-   "name": "挪威语",
-   "text": "S",
-   "roman": "s",
-   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）",
-   "type": "新增"
-  },
-  {
-   "date": "2026-12-29",
-   "lang": "no",
-   "name": "挪威语",
-   "text": "T",
-   "roman": "t",
-   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）",
-   "type": "新增"
-  },
-  {
-   "date": "2026-12-29",
-   "lang": "no",
-   "name": "挪威语",
-   "text": "V",
-   "roman": "v",
-   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）",
-   "type": "新增"
-  },
-  {
-   "date": "2026-12-29",
-   "lang": "no",
-   "name": "挪威语",
-   "text": "W",
-   "roman": "w",
-   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）",
-   "type": "新增"
-  },
-  {
-   "date": "2026-12-29",
-   "lang": "no",
-   "name": "挪威语",
-   "text": "Y",
-   "roman": "y",
-   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）",
-   "type": "新增"
-  },
-  {
-   "date": "2026-12-29",
-   "lang": "no",
-   "name": "挪威语",
-   "text": "u",
-   "roman": "u",
-   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）",
-   "type": "新增"
-  },
-  {
-   "date": "2026-12-29",
-   "lang": "no",
-   "name": "挪威语",
-   "text": "x",
-   "roman": "x",
-   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）",
-   "type": "新增"
-  },
-  {
-   "date": "2026-12-29",
-   "lang": "no",
-   "name": "挪威语",
-   "text": "jemini",
-   "roman": "jemini",
-   "source": "wiktionary-kaikki-cc-by-sa",
-   "type": "新增",
-   "gloss": "good lord, for Christ's sake"
-  },
-  {
-   "date": "2026-12-29",
-   "lang": "no",
-   "name": "挪威语",
-   "text": "bomba",
-   "roman": "bomba",
-   "source": "wiktionary-kaikki-cc-by-sa",
-   "type": "新增",
-   "gloss": "As if a bombshell had gone off; extremely untidy."
   }
  ]
 }

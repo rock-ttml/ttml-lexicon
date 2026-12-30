@@ -191,8 +191,8 @@
    "name": "法语",
    "count": 1517,
    "file": "data/fr.json",
-   "sha256": "21b69cb9d0a36771",
-   "bytes": 240219
+   "sha256": "d23d7224800dbdfd",
+   "bytes": 240312
   },
   {
    "lang": "ga",
@@ -703,8 +703,8 @@
    "name": "普通话",
    "count": 3000,
    "file": "data/zh.json",
-   "sha256": "d51b6b219b68510b",
-   "bytes": 496189
+   "sha256": "8cf8d19326af0f02",
+   "bytes": 496489
   },
   {
    "lang": "zu",
