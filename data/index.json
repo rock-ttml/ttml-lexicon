@@ -1,6 +1,6 @@
 {
  "generated": "2026-12-30",
- "generated_at": "2026-12-30T20:29+08:00",
+ "generated_at": "2026-12-30T20:40+08:00",
  "tool": "https://rock-ttml.github.io/ttml-editor/",
  "stats": {
   "word_langs": 98,
@@ -808,8 +808,8 @@
    "name": "祖鲁语",
    "count": 745,
    "file": "data/zu.json",
-   "sha256": "2c60fb4287b6e0d9",
-   "bytes": 108134
+   "sha256": "cca30b1d67d15510",
+   "bytes": 110418
   }
  ],
  "char_tables": [

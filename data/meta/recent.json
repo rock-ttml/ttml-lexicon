@@ -255,6 +255,132 @@
   },
   {
    "date": "2026-12-30",
+   "lang": "fr",
+   "name": "法语",
+   "text": "Y",
+   "roman": "y",
+   "source": "contrib:zjbenjamin",
+   "type": "贡献新增"
+  },
+  {
+   "date": "2026-12-30",
+   "lang": "ru",
+   "name": "俄语",
+   "text": "в",
+   "roman": "v",
+   "source": "contrib:zjbenjamin",
+   "type": "贡献新增"
+  },
+  {
+   "date": "2026-12-30",
+   "lang": "ru",
+   "name": "俄语",
+   "text": "г",
+   "roman": "g",
+   "source": "contrib:zjbenjamin",
+   "type": "贡献新增"
+  },
+  {
+   "date": "2026-12-30",
+   "lang": "ru",
+   "name": "俄语",
+   "text": "е",
+   "roman": "e",
+   "source": "contrib:zjbenjamin",
+   "type": "贡献新增"
+  },
+  {
+   "date": "2026-12-30",
+   "lang": "ru",
+   "name": "俄语",
+   "text": "з",
+   "roman": "z",
+   "source": "contrib:zjbenjamin",
+   "type": "贡献新增"
+  },
+  {
+   "date": "2026-12-30",
+   "lang": "ru",
+   "name": "俄语",
+   "text": "к",
+   "roman": "k",
+   "source": "contrib:zjbenjamin",
+   "type": "贡献新增"
+  },
+  {
+   "date": "2026-12-30",
+   "lang": "ru",
+   "name": "俄语",
+   "text": "н",
+   "roman": "n",
+   "source": "contrib:zjbenjamin",
+   "type": "贡献新增"
+  },
+  {
+   "date": "2026-12-30",
+   "lang": "ru",
+   "name": "俄语",
+   "text": "о",
+   "roman": "o",
+   "source": "contrib:zjbenjamin",
+   "type": "贡献新增"
+  },
+  {
+   "date": "2026-12-30",
+   "lang": "ru",
+   "name": "俄语",
+   "text": "п",
+   "roman": "p",
+   "source": "contrib:zjbenjamin",
+   "type": "贡献新增"
+  },
+  {
+   "date": "2026-12-30",
+   "lang": "ru",
+   "name": "俄语",
+   "text": "р",
+   "roman": "r",
+   "source": "contrib:zjbenjamin",
+   "type": "贡献新增"
+  },
+  {
+   "date": "2026-12-30",
+   "lang": "ru",
+   "name": "俄语",
+   "text": "т",
+   "roman": "t",
+   "source": "contrib:zjbenjamin",
+   "type": "贡献新增"
+  },
+  {
+   "date": "2026-12-30",
+   "lang": "ru",
+   "name": "俄语",
+   "text": "у",
+   "roman": "u",
+   "source": "contrib:zjbenjamin",
+   "type": "贡献新增"
+  },
+  {
+   "date": "2026-12-30",
+   "lang": "ru",
+   "name": "俄语",
+   "text": "я",
+   "roman": "ya",
+   "source": "contrib:zjbenjamin",
+   "type": "贡献新增"
+  },
+  {
+   "date": "2026-12-30",
+   "lang": "sv",
+   "name": "瑞典语",
+   "text": "O",
+   "roman": "o",
+   "source": "contrib:zjbenjamin",
+   "type": "贡献新增"
+  },
+  {
+   "date": "2026-12-30",
    "lang": "eu",
    "name": "巴斯克语",
    "text": "E",
@@ -839,7 +965,8 @@
    "text": "R",
    "roman": "r",
    "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）",
-   "type": "新增"
+   "type": "新增",
+   "gloss": "The eighteenth letter of the Zulu alphabet, written in the Latin script."
   },
   {
    "date": "2026-12-30",
@@ -848,7 +975,8 @@
    "text": "S",
    "roman": "s",
    "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）",
-   "type": "新增"
+   "type": "新增",
+   "gloss": "The nineteenth letter of the Zulu alphabet, written in the Latin script."
   },
   {
    "date": "2026-12-30",
@@ -857,7 +985,8 @@
    "text": "a",
    "roman": "a",
    "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）",
-   "type": "新增"
+   "type": "新增",
+   "gloss": "The first letter of the Zulu alphabet, written in the Latin script."
   },
   {
    "date": "2026-12-30",
@@ -866,7 +995,8 @@
    "text": "b",
    "roman": "b",
    "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）",
-   "type": "新增"
+   "type": "新增",
+   "gloss": "The second letter of the Zulu alphabet, written in the Latin script."
   },
   {
    "date": "2026-12-30",
@@ -875,7 +1005,8 @@
    "text": "c",
    "roman": "c",
    "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）",
-   "type": "新增"
+   "type": "新增",
+   "gloss": "The third letter of the Zulu alphabet, written in the Latin script."
   },
   {
    "date": "2026-12-30",
@@ -884,7 +1015,8 @@
    "text": "d",
    "roman": "d",
    "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）",
-   "type": "新增"
+   "type": "新增",
+   "gloss": "The fourth letter of the Zulu alphabet, written in the Latin script."
   },
   {
    "date": "2026-12-30",
@@ -893,7 +1025,8 @@
    "text": "e",
    "roman": "e",
    "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）",
-   "type": "新增"
+   "type": "新增",
+   "gloss": "The fifth letter of the Zulu alphabet, written in the Latin script."
   },
   {
    "date": "2026-12-30",
@@ -902,7 +1035,8 @@
    "text": "f",
    "roman": "f",
    "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）",
-   "type": "新增"
+   "type": "新增",
+   "gloss": "The sixth letter of the Zulu alphabet, written in the Latin script."
   },
   {
    "date": "2026-12-30",
@@ -911,7 +1045,8 @@
    "text": "g",
    "roman": "g",
    "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）",
-   "type": "新增"
+   "type": "新增",
+   "gloss": "The seventh letter of the Zulu alphabet, written in the Latin script."
   },
   {
    "date": "2026-12-30",
@@ -920,7 +1055,8 @@
    "text": "h",
    "roman": "h",
    "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）",
-   "type": "新增"
+   "type": "新增",
+   "gloss": "The eighth letter of the Zulu alphabet, written in the Latin script."
   },
   {
    "date": "2026-12-30",
@@ -938,7 +1074,8 @@
    "text": "j",
    "roman": "j",
    "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）",
-   "type": "新增"
+   "type": "新增",
+   "gloss": "The tenth letter of the Zulu alphabet, written in the Latin script."
   },
   {
    "date": "2026-12-30",
@@ -947,7 +1084,8 @@
    "text": "k",
    "roman": "k",
    "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）",
-   "type": "新增"
+   "type": "新增",
+   "gloss": "The eleventh letter of the Zulu alphabet, written in the Latin script."
   },
   {
    "date": "2026-12-30",
@@ -956,7 +1094,8 @@
    "text": "l",
    "roman": "l",
    "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）",
-   "type": "新增"
+   "type": "新增",
+   "gloss": "The twelfth letter of the Zulu alphabet, written in the Latin script."
   },
   {
    "date": "2026-12-30",
@@ -965,7 +1104,8 @@
    "text": "m",
    "roman": "m",
    "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）",
-   "type": "新增"
+   "type": "新增",
+   "gloss": "The thirteenth letter of the Zulu alphabet, written in the Latin script."
   },
   {
    "date": "2026-12-30",
@@ -974,7 +1114,8 @@
    "text": "n",
    "roman": "n",
    "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）",
-   "type": "新增"
+   "type": "新增",
+   "gloss": "The fourteenth letter of the Zulu alphabet, written in the Latin script."
   },
   {
    "date": "2026-12-30",
@@ -983,7 +1124,8 @@
    "text": "o",
    "roman": "o",
    "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）",
-   "type": "新增"
+   "type": "新增",
+   "gloss": "The fifteenth letter of the Zulu alphabet, written in the Latin script."
   },
   {
    "date": "2026-12-30",
@@ -992,7 +1134,8 @@
    "text": "p",
    "roman": "p",
    "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）",
-   "type": "新增"
+   "type": "新增",
+   "gloss": "The sixteenth letter of the Zulu alphabet, written in the Latin script."
   },
   {
    "date": "2026-12-30",
@@ -1001,7 +1144,8 @@
    "text": "q",
    "roman": "q",
    "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）",
-   "type": "新增"
+   "type": "新增",
+   "gloss": "The seventeenth letter of the Zulu alphabet, written in the Latin script."
   },
   {
    "date": "2026-12-30",
@@ -1010,7 +1154,8 @@
    "text": "t",
    "roman": "t",
    "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）",
-   "type": "新增"
+   "type": "新增",
+   "gloss": "The twentieth letter of the Zulu alphabet, written in the Latin script."
   },
   {
    "date": "2026-12-30",
@@ -5080,159 +5225,6 @@
    "source": "wiktionary-kaikki-cc-by-sa",
    "type": "新增",
    "gloss_en": "of"
-  },
-  {
-   "date": "2026-12-30",
-   "lang": "ln",
-   "name": "林加拉语",
-   "text": "ya",
-   "roman": "ya",
-   "gloss": "其他",
-   "source": "wiktionary-kaikki-cc-by-sa",
-   "type": "新增",
-   "gloss_en": "to come"
-  },
-  {
-   "date": "2026-12-30",
-   "lang": "ln",
-   "name": "林加拉语",
-   "text": "loko",
-   "roman": "loko",
-   "gloss": "耳聋",
-   "source": "wiktionary-kaikki-cc-by-sa",
-   "type": "新增",
-   "gloss_en": "deaf"
-  },
-  {
-   "date": "2026-12-30",
-   "lang": "ln",
-   "name": "林加拉语",
-   "text": "loko",
-   "roman": "loko",
-   "gloss": "耳聋",
-   "source": "wiktionary-kaikki-cc-by-sa",
-   "type": "新增",
-   "gloss_en": "to bewitch"
-  },
-  {
-   "date": "2026-12-30",
-   "lang": "ln",
-   "name": "林加拉语",
-   "text": "sika",
-   "roman": "sika",
-   "gloss": "新的",
-   "source": "wiktionary-kaikki-cc-by-sa",
-   "type": "新增",
-   "gloss_en": "new"
-  },
-  {
-   "date": "2026-12-30",
-   "lang": "ln",
-   "name": "林加拉语",
-   "text": "sika",
-   "roman": "sika",
-   "gloss": "新的",
-   "source": "wiktionary-kaikki-cc-by-sa",
-   "type": "新增",
-   "gloss_en": "now, current"
-  },
-  {
-   "date": "2026-12-30",
-   "lang": "ln",
-   "name": "林加拉语",
-   "text": "pene",
-   "roman": "pene",
-   "gloss": "接近",
-   "source": "wiktionary-kaikki-cc-by-sa",
-   "type": "新增",
-   "gloss_en": "close, near"
-  },
-  {
-   "date": "2026-12-30",
-   "lang": "ln",
-   "name": "林加拉语",
-   "text": "poso",
-   "roman": "poso",
-   "gloss": "星期六",
-   "source": "wiktionary-kaikki-cc-by-sa",
-   "type": "新增",
-   "gloss_en": "Saturday"
-  },
-  {
-   "date": "2026-12-30",
-   "lang": "ln",
-   "name": "林加拉语",
-   "text": "mata",
-   "roman": "mata",
-   "gloss": "为了上升",
-   "source": "wiktionary-kaikki-cc-by-sa",
-   "type": "新增",
-   "gloss_en": "to go up"
-  },
-  {
-   "date": "2026-12-30",
-   "lang": "ln",
-   "name": "林加拉语",
-   "text": "meta",
-   "roman": "meta",
-   "gloss": "布",
-   "source": "wiktionary-kaikki-cc-by-sa",
-   "type": "新增",
-   "gloss_en": "waterfall"
-  },
-  {
-   "date": "2026-12-30",
-   "lang": "ln",
-   "name": "林加拉语",
-   "text": "kota",
-   "roman": "kota",
-   "gloss": "进入",
-   "source": "wiktionary-kaikki-cc-by-sa",
-   "type": "新增",
-   "gloss_en": "to enter"
-  },
-  {
-   "date": "2026-12-30",
-   "lang": "ln",
-   "name": "林加拉语",
-   "text": "kela",
-   "roman": "kela",
-   "gloss": "创造",
-   "source": "wiktionary-kaikki-cc-by-sa",
-   "type": "新增",
-   "gloss_en": "to create"
-  },
-  {
-   "date": "2026-12-30",
-   "lang": "ln",
-   "name": "林加拉语",
-   "text": "tunga",
-   "roman": "tunga",
-   "gloss": "to thin, to become thinner, to slim",
-   "source": "wiktionary-kaikki-cc-by-sa",
-   "type": "新增"
-  },
-  {
-   "date": "2026-12-30",
-   "lang": "ln",
-   "name": "林加拉语",
-   "text": "lipa",
-   "roman": "lipa",
-   "gloss": "面包",
-   "source": "wiktionary-kaikki-cc-by-sa",
-   "type": "新增",
-   "gloss_en": "bread"
-  },
-  {
-   "date": "2026-12-30",
-   "lang": "ln",
-   "name": "林加拉语",
-   "text": "sili",
-   "roman": "sili",
-   "gloss": "子",
-   "source": "wiktionary-kaikki-cc-by-sa",
-   "type": "新增",
-   "gloss_en": "louse"
   }
  ],
  "today_added": 11064

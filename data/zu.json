@@ -993,52 +993,62 @@
   {
    "text": "R",
    "roman": "r",
-   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）"
+   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）",
+   "gloss_en": "The eighteenth letter of the Zulu alphabet, written in the Latin script."
   },
   {
    "text": "S",
    "roman": "s",
-   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）"
+   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）",
+   "gloss_en": "The nineteenth letter of the Zulu alphabet, written in the Latin script."
   },
   {
    "text": "a",
    "roman": "a",
-   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）"
+   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）",
+   "gloss_en": "The first letter of the Zulu alphabet, written in the Latin script."
   },
   {
    "text": "b",
    "roman": "b",
-   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）"
+   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）",
+   "gloss_en": "The second letter of the Zulu alphabet, written in the Latin script."
   },
   {
    "text": "c",
    "roman": "c",
-   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）"
+   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）",
+   "gloss_en": "The third letter of the Zulu alphabet, written in the Latin script."
   },
   {
    "text": "d",
    "roman": "d",
-   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）"
+   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）",
+   "gloss_en": "The fourth letter of the Zulu alphabet, written in the Latin script."
   },
   {
    "text": "e",
    "roman": "e",
-   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）"
+   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）",
+   "gloss_en": "The fifth letter of the Zulu alphabet, written in the Latin script."
   },
   {
    "text": "f",
    "roman": "f",
-   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）"
+   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）",
+   "gloss_en": "The sixth letter of the Zulu alphabet, written in the Latin script."
   },
   {
    "text": "g",
    "roman": "g",
-   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）"
+   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）",
+   "gloss_en": "The seventh letter of the Zulu alphabet, written in the Latin script."
   },
   {
    "text": "h",
    "roman": "h",
-   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）"
+   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）",
+   "gloss_en": "The eighth letter of the Zulu alphabet, written in the Latin script."
   },
   {
    "text": "i",
@@ -1048,77 +1058,92 @@
   {
    "text": "j",
    "roman": "j",
-   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）"
+   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）",
+   "gloss_en": "The tenth letter of the Zulu alphabet, written in the Latin script."
   },
   {
    "text": "k",
    "roman": "k",
-   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）"
+   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）",
+   "gloss_en": "The eleventh letter of the Zulu alphabet, written in the Latin script."
   },
   {
    "text": "l",
    "roman": "l",
-   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）"
+   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）",
+   "gloss_en": "The twelfth letter of the Zulu alphabet, written in the Latin script."
   },
   {
    "text": "m",
    "roman": "m",
-   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）"
+   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）",
+   "gloss_en": "The thirteenth letter of the Zulu alphabet, written in the Latin script."
   },
   {
    "text": "n",
    "roman": "n",
-   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）"
+   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）",
+   "gloss_en": "The fourteenth letter of the Zulu alphabet, written in the Latin script."
   },
   {
    "text": "o",
    "roman": "o",
-   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）"
+   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）",
+   "gloss_en": "The fifteenth letter of the Zulu alphabet, written in the Latin script."
   },
   {
    "text": "p",
    "roman": "p",
-   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）"
+   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）",
+   "gloss_en": "The sixteenth letter of the Zulu alphabet, written in the Latin script."
   },
   {
    "text": "q",
    "roman": "q",
-   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）"
+   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）",
+   "gloss_en": "The seventeenth letter of the Zulu alphabet, written in the Latin script."
   },
   {
    "text": "t",
    "roman": "t",
-   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）"
+   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）",
+   "gloss_en": "The twentieth letter of the Zulu alphabet, written in the Latin script."
   },
   {
    "text": "u",
    "roman": "u",
-   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）"
+   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）",
+   "gloss_en": "The twenty-first letter of the Zulu alphabet, written in the Latin script."
   },
   {
    "text": "v",
    "roman": "v",
-   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）"
+   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）",
+   "gloss_en": "The twenty-second letter of the Zulu alphabet, written in the Latin script."
   },
   {
    "text": "w",
    "roman": "w",
-   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）"
+   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）",
+   "gloss_en": "The twenty-third letter of the Zulu alphabet, written in the Latin script."
   },
   {
    "text": "x",
    "roman": "x",
-   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）"
+   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）",
+   "gloss_en": "The twenty-fourth letter of the Zulu alphabet, written in the Latin script."
   },
   {
    "text": "y",
    "roman": "y",
-   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）"
+   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）",
+   "gloss_en": "The twenty-fifth letter of the Zulu alphabet, written in the Latin script."
   },
   {
    "text": "z",
    "roman": "z",
-   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）"
+   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）",
+   "gloss_en": "The twenty-sixth letter of the Zulu alphabet, written in the Latin script."
   },
   {
    "text": "umlungu",
@@ -1652,7 +1677,7 @@
    "text": "kanti",
    "roman": "kanti",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss_en": "whereas"
+   "gloss_en": "after all, however, nevertheless, notwithstanding"
   },
   {
    "text": "lele",
