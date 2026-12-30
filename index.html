@@ -79,6 +79,11 @@ body::after{background:radial-gradient(36% 30% at 78% 82%,rgba(124,58,237,.15),t
 /* statcaps-20261230 大数字下只留两胶囊:语言数+更新日期,单字/覆盖不占首屏 */
 .statcaps{display:flex;justify-content:center;gap:8px;margin:12px 0 22px;flex-wrap:nowrap}
 .statcap{white-space:nowrap;color:#c7c7cc;font-size:12.5px;border:1px solid rgba(255,255,255,.12);background:rgba(255,255,255,.055);border-radius:999px;padding:5px 13px;backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);font-variant-numeric:tabular-nums}
+/* glass-v2-20261230 无边框无高光:只靠半透明底色与背景区分,干净 */
+.glass{background:linear-gradient(160deg,rgba(255,255,255,.08),rgba(255,255,255,.03) 55%,rgba(255,255,255,.05));border:0;box-shadow:0 16px 38px rgba(0,0,0,.28);backdrop-filter:blur(14px) saturate(160%);-webkit-backdrop-filter:blur(14px) saturate(160%)}
+.scopebtn,.chip,footer a,.statcap{background:rgba(255,255,255,.07);border:0;box-shadow:none}
+.scopebtn .chev,.drawer .chev{border:0;background:rgba(255,255,255,.09)}
+.chip.on{background:#fa2d48}
 </style><!-- lexicon-design-20261230 深色毛玻璃精简版 --><!-- lexicon-page-auto:2026-12-30 word=126261 char=60078 covered=46/46 --></head><body><div class="wrap">
 <header><a href="https://rock-ttml.github.io/ttml-lexicon/"><img src="assets/logo-rounded.svg" alt="TTML Lexicon"></a>
 <h1>TTML Lexicon</h1><div class="sub">AI 注音词库 · 中国方言与国际语言</div></header>

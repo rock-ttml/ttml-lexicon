@@ -200,6 +200,15 @@ def optimize_index_html(index, check=False):
             "background:rgba(255,255,255,.055);border-radius:999px;padding:5px 13px;"
             "backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);font-variant-numeric:tabular-nums}\n"
             "</style>", 1)
+    # 毛玻璃v2自愈(2026-12-30):无边框无高光,只靠半透明底色区分
+    if "glass-v2-20261230" not in s:
+        s = s.replace("</style>",
+            "/* glass-v2-20261230 无边框无高光:只靠半透明底色与背景区分,干净 */\n"
+            ".glass{background:linear-gradient(160deg,rgba(255,255,255,.08),rgba(255,255,255,.03) 55%,rgba(255,255,255,.05));border:0;box-shadow:0 16px 38px rgba(0,0,0,.28);backdrop-filter:blur(14px) saturate(160%);-webkit-backdrop-filter:blur(14px) saturate(160% ) }\n"
+            ".scopebtn,.chip,footer a,.statcap{background:rgba(255,255,255,.07);border:0;box-shadow:none}\n"
+            ".scopebtn .chev,.drawer .chev{border:0;background:rgba(255,255,255,.09 ) }\n"
+            ".chip.on{background:#fa2d48}\n"
+            "</style>", 1)
     # 展示页定版自愈(2026-12-30):列表默认折叠(details.sec 默认收起,点展开才看),标题不用 emoji
     for _e in ("🆕 ","✨ ","🔍 ","🌐 ","📚 "):
         s = s.replace(_e, "")
