@@ -367,6 +367,8 @@ def optimize_index_html(index, check=False):
         s = s.replace("</style>", '/* no-blue-tap-20261230 去安卓蓝色块,关于我们胶囊毛玻璃 */\n*{-webkit-tap-highlight-color:transparent}\n::selection{background:transparent}\nfooter a{display:inline-block;padding:9px 22px;border-radius:999px;background:rgba(127,127,140,.16);backdrop-filter:blur(18px) saturate(160%);-webkit-backdrop-filter:blur(18px) saturate(160%);color:inherit;text-decoration:none}\nfooter a:active{background:rgba(127,127,140,.28)}\n' + "</style>", 1)
     if "hide-scrollbar-20261230" not in s:
         s = s.replace("</style>", '/* hide-scrollbar-20261230 隐藏滚动条仍可滚动 */\nhtml{scrollbar-width:none;-ms-overflow-style:none}\n::-webkit-scrollbar{display:none;width:0;height:0}\n' + "</style>", 1)
+    if "glass-num-20261230" not in s:
+        s = s.replace("</style>", '/* glass-num-20261230 透明玻璃字厚边缘折射高光,深色白字白天深字 */\n.total b{background:linear-gradient(165deg,rgba(255,255,255,.98),rgba(255,255,255,.62) 48%,rgba(255,255,255,.92));-webkit-background-clip:text;background-clip:text;color:transparent;-webkit-text-stroke:1.5px rgba(255,255,255,.55);filter:drop-shadow(0 2px 1px rgba(255,255,255,.35)) drop-shadow(0 12px 28px rgba(0,0,0,.45))}\n@media(prefers-color-scheme:light){.total b{background:linear-gradient(165deg,rgba(20,20,28,.96),rgba(20,20,28,.55) 48%,rgba(20,20,28,.88));-webkit-background-clip:text;background-clip:text;-webkit-text-stroke:1.5px rgba(20,20,28,.35);filter:drop-shadow(0 2px 1px rgba(255,255,255,.7)) drop-shadow(0 12px 26px rgba(60,40,80,.25))}}\n' + "</style>", 1)
     return s != orig
 
 def main():
