@@ -1,0 +1,834 @@
+{
+ "lang": "ee",
+ "name": "埃维语",
+ "count": 123,
+ "entries": [
+  {
+   "text": "April",
+   "roman": "april",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "七月",
+   "gloss_en": "April"
+  },
+  {
+   "text": "September",
+   "roman": "september",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "9月",
+   "gloss_en": "September"
+  },
+  {
+   "text": "nu",
+   "roman": "nu",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "嘴",
+   "gloss_en": "mouth"
+  },
+  {
+   "text": "te",
+   "roman": "te",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "父亲的",
+   "gloss_en": "paternal aunt"
+  },
+  {
+   "text": "Dezember",
+   "roman": "dezember",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "12月",
+   "gloss_en": "December"
+  },
+  {
+   "text": "mi",
+   "roman": "mi",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "你 (多元)",
+   "gloss_en": "you (plural)"
+  },
+  {
+   "text": "vi",
+   "roman": "vi",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "很小",
+   "gloss_en": "little"
+  },
+  {
+   "text": "to",
+   "roman": "to",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "鱼",
+   "gloss_en": "antelope"
+  },
+  {
+   "text": "mama",
+   "roman": "mama",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "祖母",
+   "gloss_en": "grandmother"
+  },
+  {
+   "text": "go",
+   "roman": "go",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "shore, seashore, beach, coast"
+  },
+  {
+   "text": "aha",
+   "roman": "aha",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "alcoholic beverage, liquor"
+  },
+  {
+   "text": "ha",
+   "roman": "ha",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "酒精",
+   "gloss_en": "alcohol"
+  },
+  {
+   "text": "eve",
+   "roman": "eve",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "两人",
+   "gloss_en": "two"
+  },
+  {
+   "text": "ta",
+   "roman": "ta",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "章节",
+   "gloss_en": "chapter"
+  },
+  {
+   "text": "si",
+   "roman": "si",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "逃离",
+   "gloss_en": "to escape"
+  },
+  {
+   "text": "ga",
+   "roman": "ga",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "金属",
+   "gloss_en": "metal"
+  },
+  {
+   "text": "se",
+   "roman": "se",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "法律",
+   "gloss_en": "law"
+  },
+  {
+   "text": "tu",
+   "roman": "tu",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "枪",
+   "gloss_en": "gun"
+  },
+  {
+   "text": "baba",
+   "roman": "baba",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "termite, white ant"
+  },
+  {
+   "text": "papa",
+   "roman": "papa",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "爸爸",
+   "gloss_en": "dad"
+  },
+  {
+   "text": "da",
+   "roman": "da",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "下弓",
+   "gloss_en": "bow"
+  },
+  {
+   "text": "fo",
+   "roman": "fo",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "brother (older brother)"
+  },
+  {
+   "text": "nya",
+   "roman": "nya",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "字",
+   "gloss_en": "word"
+  },
+  {
+   "text": "di",
+   "roman": "di",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "寻找",
+   "gloss_en": "to search, to seek, to look for"
+  },
+  {
+   "text": "ako",
+   "roman": "ako",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "子",
+   "gloss_en": "parrot"
+  },
+  {
+   "text": "ko",
+   "roman": "ko",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "笑起来",
+   "gloss_en": "to laugh"
+  },
+  {
+   "text": "sue",
+   "roman": "sue",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "较小",
+   "gloss_en": "small"
+  },
+  {
+   "text": "dzo",
+   "roman": "dzo",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "燃烧",
+   "gloss_en": "fire"
+  },
+  {
+   "text": "Biblia",
+   "roman": "biblia",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "圣经",
+   "gloss_en": "Bible"
+  },
+  {
+   "text": "ku",
+   "roman": "ku",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "死亡",
+   "gloss_en": "to die"
+  },
+  {
+   "text": "ya",
+   "roman": "ya",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "风",
+   "gloss_en": "wind"
+  },
+  {
+   "text": "wo",
+   "roman": "wo",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "them"
+  },
+  {
+   "text": "afa",
+   "roman": "afa",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "oracle, divination"
+  },
+  {
+   "text": "ka",
+   "roman": "ka",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "电线",
+   "gloss_en": "cord"
+  },
+  {
+   "text": "awu",
+   "roman": "awu",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "cloth, garment"
+  },
+  {
+   "text": "avu",
+   "roman": "avu",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "dog (mammal)"
+  },
+  {
+   "text": "tsi",
+   "roman": "tsi",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "extinguish"
+  },
+  {
+   "text": "ati",
+   "roman": "ati",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "树木",
+   "gloss_en": "tree"
+  },
+  {
+   "text": "asi",
+   "roman": "asi",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "手",
+   "gloss_en": "hand"
+  },
+  {
+   "text": "pepi",
+   "roman": "pepi",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "harmattan"
+  },
+  {
+   "text": "kpe",
+   "roman": "kpe",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "为了见面",
+   "gloss_en": "to meet"
+  },
+  {
+   "text": "agbe",
+   "roman": "agbe",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "long live!, viva!"
+  },
+  {
+   "text": "agama",
+   "roman": "agama",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "chameleon"
+  },
+  {
+   "text": "egbe",
+   "roman": "egbe",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "today."
+  },
+  {
+   "text": "August",
+   "roman": "august",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "八月 (月)",
+   "gloss_en": "August (month)"
+  },
+  {
+   "text": "Du",
+   "roman": "du",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "element in some personal names"
+  },
+  {
+   "text": "Februar",
+   "roman": "februar",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "2月",
+   "gloss_en": "February"
+  },
+  {
+   "text": "Mai",
+   "roman": "mai",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "五月 (月)",
+   "gloss_en": "May (month)"
+  },
+  {
+   "text": "Mars",
+   "roman": "mars",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "3月 (月)",
+   "gloss_en": "March (month)"
+  },
+  {
+   "text": "Set",
+   "roman": "set",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "Seth"
+  },
+  {
+   "text": "xe",
+   "roman": "xe",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "的",
+   "gloss_en": "hoarse"
+  },
+  {
+   "text": "ame",
+   "roman": "ame",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "某人",
+   "gloss_en": "somebody, someone"
+  },
+  {
+   "text": "suku",
+   "roman": "suku",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "校园",
+   "gloss_en": "school"
+  },
+  {
+   "text": "wein",
+   "roman": "wein",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "葡萄酒",
+   "gloss_en": "wine"
+  },
+  {
+   "text": "mí",
+   "roman": "mi",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "we, us"
+  },
+  {
+   "text": "fofo",
+   "roman": "fofo",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "父亲",
+   "gloss_en": "father"
+  },
+  {
+   "text": "susu",
+   "roman": "susu",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "想法",
+   "gloss_en": "idea"
+  },
+  {
+   "text": "fia",
+   "roman": "fia",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "国王",
+   "gloss_en": "king"
+  },
+  {
+   "text": "zi",
+   "roman": "zi",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "鹿",
+   "gloss_en": "deer"
+  },
+  {
+   "text": "Esau",
+   "roman": "esau",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "Esau (biblical character)"
+  },
+  {
+   "text": "aya",
+   "roman": "aya",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "comb (for hair)"
+  },
+  {
+   "text": "Sara",
+   "roman": "sara",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "女性名字",
+   "gloss_en": "a female given name"
+  },
+  {
+   "text": "eya",
+   "roman": "eya",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "他",
+   "gloss_en": "he"
+  },
+  {
+   "text": "didi",
+   "roman": "didi",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "far away, distant"
+  },
+  {
+   "text": "no",
+   "roman": "no",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "乳腺",
+   "gloss_en": "breast"
+  },
+  {
+   "text": "wò",
+   "roman": "wo",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "你 (单一)",
+   "gloss_en": "you (singular)"
+  },
+  {
+   "text": "daa",
+   "roman": "daa",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "older female cousin"
+  },
+  {
+   "text": "Sarai",
+   "roman": "sarai",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "Sarai"
+  },
+  {
+   "text": "Ismael",
+   "roman": "ismael",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "Ishmael (biblical character)."
+  },
+  {
+   "text": "abati",
+   "roman": "abati",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "bedstead, bedframe"
+  },
+  {
+   "text": "fofowo",
+   "roman": "fofowo",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "fofo 的复数",
+   "gloss_en": "plural of fofo"
+  },
+  {
+   "text": "ewo",
+   "roman": "ewo",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "十个",
+   "gloss_en": "ten"
+  },
+  {
+   "text": "ade",
+   "roman": "ade",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "六个",
+   "gloss_en": "six"
+  },
+  {
+   "text": "dzinu",
+   "roman": "dzinu",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "月",
+   "gloss_en": "month"
+  },
+  {
+   "text": "akutu",
+   "roman": "akutu",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "色 (水果)",
+   "gloss_en": "orange (fruit)"
+  },
+  {
+   "text": "bladzo",
+   "roman": "bladzo",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "植物",
+   "gloss_en": "plantain"
+  },
+  {
+   "text": "Blugbe",
+   "roman": "blugbe",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "Akan, Twi (language)"
+  },
+  {
+   "text": "Mawu",
+   "roman": "mawu",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "神啊!",
+   "gloss_en": "God"
+  },
+  {
+   "text": "dzata",
+   "roman": "dzata",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "狮子",
+   "gloss_en": "lion"
+  },
+  {
+   "text": "dadi",
+   "roman": "dadi",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "猫",
+   "gloss_en": "cat"
+  },
+  {
+   "text": "ene",
+   "roman": "ene",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "其他",
+   "gloss_en": "four"
+  },
+  {
+   "text": "asieke",
+   "roman": "asieke",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "九个",
+   "gloss_en": "nine"
+  },
+  {
+   "text": "enyi",
+   "roman": "enyi",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "牛",
+   "gloss_en": "cow"
+  },
+  {
+   "text": "zã",
+   "roman": "za",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "晚上",
+   "gloss_en": "night"
+  },
+  {
+   "text": "afã",
+   "roman": "afa",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "half, part"
+  },
+  {
+   "text": "evelia",
+   "roman": "evelia",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "第二",
+   "gloss_en": "second"
+  },
+  {
+   "text": "fiawo",
+   "roman": "fiawo",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "fia 的复数",
+   "gloss_en": "plural of fia"
+  },
+  {
+   "text": "enelia",
+   "roman": "enelia",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "第四",
+   "gloss_en": "fourth"
+  },
+  {
+   "text": "adelia",
+   "roman": "adelia",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "第六",
+   "gloss_en": "sixth"
+  },
+  {
+   "text": "adrelia",
+   "roman": "adrelia",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "第七",
+   "gloss_en": "seventh"
+  },
+  {
+   "text": "enyilia",
+   "roman": "enyilia",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "第八章",
+   "gloss_en": "eighth"
+  },
+  {
+   "text": "asiekelia",
+   "roman": "asiekelia",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "第九",
+   "gloss_en": "ninth"
+  },
+  {
+   "text": "ewolia",
+   "roman": "ewolia",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "第十",
+   "gloss_en": "tenth"
+  },
+  {
+   "text": "xevi",
+   "roman": "xevi",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "鸟",
+   "gloss_en": "bird"
+  },
+  {
+   "text": "akowo",
+   "roman": "akowo",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "ako 的复数",
+   "gloss_en": "plural of ako"
+  },
+  {
+   "text": "kekeli",
+   "roman": "kekeli",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "灯光",
+   "gloss_en": "light"
+  },
+  {
+   "text": "viviti",
+   "roman": "viviti",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "黑暗",
+   "gloss_en": "darkness"
+  },
+  {
+   "text": "gã",
+   "roman": "ga",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "很大",
+   "gloss_en": "big"
+  },
+  {
+   "text": "míawo",
+   "roman": "miawo",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "我们",
+   "gloss_en": "we"
+  },
+  {
+   "text": "miawo",
+   "roman": "miawo",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "你 (多元)",
+   "gloss_en": "you (plural)"
+  },
+  {
+   "text": "tasi",
+   "roman": "tasi",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "父亲的 (父亲的姐姐)",
+   "gloss_en": "paternal aunt (father's sister)"
+  },
+  {
+   "text": "fukpekpe",
+   "roman": "fukpekpe",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "suffering"
+  },
+  {
+   "text": "fukpekpewo",
+   "roman": "fukpekpewo",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "fukpekpe 的复数",
+   "gloss_en": "plural of fukpekpe"
+  },
+  {
+   "text": "dzesi",
+   "roman": "dzesi",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "sign, symbol, mark"
+  },
+  {
+   "text": "lala",
+   "roman": "lala",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "待待",
+   "gloss_en": "to wait"
+  },
+  {
+   "text": "Anyigba",
+   "roman": "anyigba",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "地球",
+   "gloss_en": "Earth"
+  },
+  {
+   "text": "alilikpo",
+   "roman": "alilikpo",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "cloud (in the sky)"
+  },
+  {
+   "text": "titina",
+   "roman": "titina",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "中央",
+   "gloss_en": "center"
+  },
+  {
+   "text": "amenuveve",
+   "roman": "amenuveve",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "mercy, grace, compassion"
+  },
+  {
+   "text": "tso",
+   "roman": "tso",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "since (from the time that)"
+  },
+  {
+   "text": "blibo",
+   "roman": "blibo",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "entire"
+  },
+  {
+   "text": "xexeme",
+   "roman": "xexeme",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "世界",
+   "gloss_en": "world"
+  },
+  {
+   "text": "alakpadada",
+   "roman": "alakpadada",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "lie, falsehood, untruth"
+  },
+  {
+   "text": "fli",
+   "roman": "fli",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "asp (water snake)"
+  },
+  {
+   "text": "sewo",
+   "roman": "sewo",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "se 的复数",
+   "gloss_en": "plural of se"
+  },
+  {
+   "text": "avulenu",
+   "roman": "avulenu",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "atonement, propitiation"
+  },
+  {
+   "text": "sidzedze",
+   "roman": "sidzedze",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "知识",
+   "gloss_en": "knowledge"
+  },
+  {
+   "text": "vovototo",
+   "roman": "vovototo",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "差异",
+   "gloss_en": "difference"
+  },
+  {
+   "text": "nutata",
+   "roman": "nutata",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "绘画",
+   "gloss_en": "drawing"
+  },
+  {
+   "text": "kuvia",
+   "roman": "kuvia",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "惰",
+   "gloss_en": "lazy"
+  },
+  {
+   "text": "anyidi",
+   "roman": "anyidi",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "虫",
+   "gloss_en": "ant (insect)"
+  },
+  {
+   "text": "atiwo",
+   "roman": "atiwo",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "ati 的复数",
+   "gloss_en": "plural of ati"
+  },
+  {
+   "text": "notsi",
+   "roman": "notsi",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "牛奶",
+   "gloss_en": "milk"
+  }
+ ]
+}

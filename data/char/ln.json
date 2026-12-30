@@ -1,0 +1,152 @@
+{
+ "lang": "ln",
+ "name": "林加拉语",
+ "count": 24,
+ "source": "词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）",
+ "entries": [
+  {
+   "text": "a",
+   "roman": [
+    "a"
+   ]
+  },
+  {
+   "text": "b",
+   "roman": [
+    "b"
+   ]
+  },
+  {
+   "text": "d",
+   "roman": [
+    "d"
+   ]
+  },
+  {
+   "text": "e",
+   "roman": [
+    "e"
+   ]
+  },
+  {
+   "text": "f",
+   "roman": [
+    "f"
+   ]
+  },
+  {
+   "text": "g",
+   "roman": [
+    "g"
+   ]
+  },
+  {
+   "text": "i",
+   "roman": [
+    "i"
+   ]
+  },
+  {
+   "text": "k",
+   "roman": [
+    "k"
+   ]
+  },
+  {
+   "text": "l",
+   "roman": [
+    "l"
+   ]
+  },
+  {
+   "text": "m",
+   "roman": [
+    "m"
+   ]
+  },
+  {
+   "text": "n",
+   "roman": [
+    "n"
+   ]
+  },
+  {
+   "text": "o",
+   "roman": [
+    "o"
+   ]
+  },
+  {
+   "text": "p",
+   "roman": [
+    "p"
+   ]
+  },
+  {
+   "text": "r",
+   "roman": [
+    "r"
+   ]
+  },
+  {
+   "text": "s",
+   "roman": [
+    "s"
+   ]
+  },
+  {
+   "text": "t",
+   "roman": [
+    "t"
+   ]
+  },
+  {
+   "text": "u",
+   "roman": [
+    "u"
+   ]
+  },
+  {
+   "text": "v",
+   "roman": [
+    "v"
+   ]
+  },
+  {
+   "text": "w",
+   "roman": [
+    "w"
+   ]
+  },
+  {
+   "text": "y",
+   "roman": [
+    "y"
+   ]
+  },
+  {
+   "text": "z",
+   "roman": [
+    "z"
+   ]
+  },
+  {
+   "text": "á",
+   "roman": [
+    "a"
+   ]
+  },
+  {
+   "text": "é",
+   "roman": [
+    "e"
+   ]
+  },
+  {
+   "text": "ó",
+   "roman": [
+    "o"
+   ]
+  }
+ ]
+}

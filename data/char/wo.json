@@ -1,0 +1,164 @@
+{
+ "lang": "wo",
+ "name": "沃洛夫语",
+ "count": 26,
+ "source": "词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）",
+ "entries": [
+  {
+   "text": "A",
+   "roman": [
+    "a"
+   ]
+  },
+  {
+   "text": "M",
+   "roman": [
+    "m"
+   ]
+  },
+  {
+   "text": "P",
+   "roman": [
+    "p"
+   ]
+  },
+  {
+   "text": "W",
+   "roman": [
+    "w"
+   ]
+  },
+  {
+   "text": "b",
+   "roman": [
+    "b"
+   ]
+  },
+  {
+   "text": "c",
+   "roman": [
+    "c"
+   ]
+  },
+  {
+   "text": "d",
+   "roman": [
+    "d"
+   ]
+  },
+  {
+   "text": "e",
+   "roman": [
+    "e"
+   ]
+  },
+  {
+   "text": "f",
+   "roman": [
+    "f"
+   ]
+  },
+  {
+   "text": "g",
+   "roman": [
+    "g"
+   ]
+  },
+  {
+   "text": "h",
+   "roman": [
+    "h"
+   ]
+  },
+  {
+   "text": "i",
+   "roman": [
+    "i"
+   ]
+  },
+  {
+   "text": "j",
+   "roman": [
+    "j"
+   ]
+  },
+  {
+   "text": "k",
+   "roman": [
+    "k"
+   ]
+  },
+  {
+   "text": "l",
+   "roman": [
+    "l"
+   ]
+  },
+  {
+   "text": "n",
+   "roman": [
+    "n"
+   ]
+  },
+  {
+   "text": "o",
+   "roman": [
+    "o"
+   ]
+  },
+  {
+   "text": "r",
+   "roman": [
+    "r"
+   ]
+  },
+  {
+   "text": "s",
+   "roman": [
+    "s"
+   ]
+  },
+  {
+   "text": "t",
+   "roman": [
+    "t"
+   ]
+  },
+  {
+   "text": "u",
+   "roman": [
+    "u"
+   ]
+  },
+  {
+   "text": "x",
+   "roman": [
+    "x"
+   ]
+  },
+  {
+   "text": "y",
+   "roman": [
+    "y"
+   ]
+  },
+  {
+   "text": "à",
+   "roman": [
+    "a"
+   ]
+  },
+  {
+   "text": "é",
+   "roman": [
+    "e"
+   ]
+  },
+  {
+   "text": "ñ",
+   "roman": [
+    "n"
+   ]
+  }
+ ]
+}

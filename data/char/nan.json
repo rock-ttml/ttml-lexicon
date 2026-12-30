@@ -1,7 +1,7 @@
 {
  "lang": "nan",
  "name": "闽南语",
- "count": 210,
+ "count": 220,
  "source": "词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）",
  "entries": [
   {
@@ -1262,6 +1262,66 @@
    "text": "的",
    "roman": [
     "ê"
+   ]
+  },
+  {
+   "text": "不",
+   "roman": [
+    "m̄"
+   ]
+  },
+  {
+   "text": "也",
+   "roman": [
+    "iā"
+   ]
+  },
+  {
+   "text": "再",
+   "roman": [
+    "tsài"
+   ]
+  },
+  {
+   "text": "和",
+   "roman": [
+    "kap"
+   ]
+  },
+  {
+   "text": "太",
+   "roman": [
+    "siunn"
+   ]
+  },
+  {
+   "text": "很",
+   "roman": [
+    "tsin"
+   ]
+  },
+  {
+   "text": "更",
+   "roman": [
+    "koh"
+   ]
+  },
+  {
+   "text": "最",
+   "roman": [
+    "siōng"
+   ]
+  },
+  {
+   "text": "还",
+   "roman": [
+    "iáu"
+   ]
+  },
+  {
+   "text": "都",
+   "roman": [
+    "lóng"
    ]
   }
  ]

@@ -1,0 +1,938 @@
+{
+ "lang": "sn",
+ "name": "绍纳语",
+ "count": 140,
+ "entries": [
+  {
+   "text": "mhata",
+   "roman": "mhata",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "anus, asshole"
+  },
+  {
+   "text": "nyenga",
+   "roman": "nyenga",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "woo, court"
+  },
+  {
+   "text": "fa",
+   "roman": "fa",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "死亡",
+   "gloss_en": "to die"
+  },
+  {
+   "text": "China",
+   "roman": "china",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "星期四",
+   "gloss_en": "Thursday"
+  },
+  {
+   "text": "Zimbabwe",
+   "roman": "zimbabwe",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "Zimbabwe (a country in Southern Africa)"
+  },
+  {
+   "text": "ba",
+   "roman": "ba",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "偷窃",
+   "gloss_en": "to steal"
+  },
+  {
+   "text": "simba",
+   "roman": "simba",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "be strong"
+  },
+  {
+   "text": "hanzi",
+   "roman": "hanzi",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "子",
+   "gloss_en": "goose"
+  },
+  {
+   "text": "kopa",
+   "roman": "kopa",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "铜 (金属)",
+   "gloss_en": "copper (metal)"
+  },
+  {
+   "text": "na",
+   "roman": "na",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "其他",
+   "gloss_en": "four"
+  },
+  {
+   "text": "pa",
+   "roman": "pa",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "给出",
+   "gloss_en": "to give"
+  },
+  {
+   "text": "baba",
+   "roman": "baba",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "父亲",
+   "gloss_en": "father"
+  },
+  {
+   "text": "mate",
+   "roman": "mate",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "saliva (liquid secreted into the mouth)"
+  },
+  {
+   "text": "kamu",
+   "roman": "kamu",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "梳梳",
+   "gloss_en": "comb"
+  },
+  {
+   "text": "tema",
+   "roman": "tema",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "黑色",
+   "gloss_en": "black"
+  },
+  {
+   "text": "ona",
+   "roman": "ona",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "看到",
+   "gloss_en": "to see"
+  },
+  {
+   "text": "ani",
+   "roman": "ani",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "谁",
+   "gloss_en": "who"
+  },
+  {
+   "text": "kuba",
+   "roman": "kuba",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "-ba 的不定式",
+   "gloss_en": "infinitive of -ba."
+  },
+  {
+   "text": "toki",
+   "roman": "toki",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "鱼",
+   "gloss_en": "turkey"
+  },
+  {
+   "text": "kama",
+   "roman": "kama",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "牛奶",
+   "gloss_en": "to milk"
+  },
+  {
+   "text": "hope",
+   "roman": "hope",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "睡觉",
+   "gloss_en": "sleep"
+  },
+  {
+   "text": "funda",
+   "roman": "funda",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "study"
+  },
+  {
+   "text": "zizi",
+   "roman": "zizi",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "猫头鹰",
+   "gloss_en": "owl"
+  },
+  {
+   "text": "gore",
+   "roman": "gore",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "年",
+   "gloss_en": "year"
+  },
+  {
+   "text": "roto",
+   "roman": "roto",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "梦想",
+   "gloss_en": "dream"
+  },
+  {
+   "text": "ropa",
+   "roman": "ropa",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "血",
+   "gloss_en": "blood"
+  },
+  {
+   "text": "mari",
+   "roman": "mari",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "钱",
+   "gloss_en": "money"
+  },
+  {
+   "text": "rota",
+   "roman": "rota",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "梦想",
+   "gloss_en": "dream"
+  },
+  {
+   "text": "bara",
+   "roman": "bara",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "弹子",
+   "gloss_en": "bullet"
+  },
+  {
+   "text": "svo",
+   "roman": "svo",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "Karanga form of itsvo"
+  },
+  {
+   "text": "pasi",
+   "roman": "pasi",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "on the ground"
+  },
+  {
+   "text": "joki",
+   "roman": "joki",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "子",
+   "gloss_en": "yoke"
+  },
+  {
+   "text": "dacha",
+   "roman": "dacha",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "青",
+   "gloss_en": "frog"
+  },
+  {
+   "text": "doko",
+   "roman": "doko",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "Karanga and Manyika form of -diki"
+  },
+  {
+   "text": "gumi",
+   "roman": "gumi",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "十个",
+   "gloss_en": "ten"
+  },
+  {
+   "text": "mwaka",
+   "roman": "mwaka",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "季节",
+   "gloss_en": "season"
+  },
+  {
+   "text": "unga",
+   "roman": "unga",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "枪支粉",
+   "gloss_en": "gunpowder"
+  },
+  {
+   "text": "dana",
+   "roman": "dana",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "call, summon"
+  },
+  {
+   "text": "moto",
+   "roman": "moto",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "燃烧",
+   "gloss_en": "fire"
+  },
+  {
+   "text": "hondo",
+   "roman": "hondo",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "战争",
+   "gloss_en": "war"
+  },
+  {
+   "text": "onde",
+   "roman": "onde",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "果树",
+   "gloss_en": "fig"
+  },
+  {
+   "text": "fofo",
+   "roman": "fofo",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "match (device to make fire)"
+  },
+  {
+   "text": "kuru",
+   "roman": "kuru",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "很大",
+   "gloss_en": "big, large"
+  },
+  {
+   "text": "rima",
+   "roman": "rima",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "cultivate"
+  },
+  {
+   "text": "tatu",
+   "roman": "tatu",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "其他",
+   "gloss_en": "three"
+  },
+  {
+   "text": "tenda",
+   "roman": "tenda",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "to believe."
+  },
+  {
+   "text": "hanga",
+   "roman": "hanga",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "helmeted guineafowl"
+  },
+  {
+   "text": "sere",
+   "roman": "sere",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "八个",
+   "gloss_en": "eight"
+  },
+  {
+   "text": "ngoma",
+   "roman": "ngoma",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "鼓 (音乐乐器)",
+   "gloss_en": "drum (musical instrument)"
+  },
+  {
+   "text": "ota",
+   "roman": "ota",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "to take warmth from a fire."
+  },
+  {
+   "text": "godo",
+   "roman": "godo",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "骨头",
+   "gloss_en": "bone"
+  },
+  {
+   "text": "muti",
+   "roman": "muti",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "树木",
+   "gloss_en": "tree"
+  },
+  {
+   "text": "bika",
+   "roman": "bika",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "要煮饭",
+   "gloss_en": "to cook"
+  },
+  {
+   "text": "gomo",
+   "roman": "gomo",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "山，山丘",
+   "gloss_en": "mountain, hill"
+  },
+  {
+   "text": "hana",
+   "roman": "hana",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "良心",
+   "gloss_en": "conscience"
+  },
+  {
+   "text": "guyu",
+   "roman": "guyu",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "果树",
+   "gloss_en": "fig"
+  },
+  {
+   "text": "tete",
+   "roman": "tete",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "薄",
+   "gloss_en": "thin"
+  },
+  {
+   "text": "bata",
+   "roman": "bata",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "hold, grasp"
+  },
+  {
+   "text": "sondo",
+   "roman": "sondo",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "svondo 的异体",
+   "gloss_en": "alternative form of svondo"
+  },
+  {
+   "text": "vira",
+   "roman": "vira",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "煮",
+   "gloss_en": "to boil"
+  },
+  {
+   "text": "viri",
+   "roman": "viri",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "两人",
+   "gloss_en": "two"
+  },
+  {
+   "text": "gara",
+   "roman": "gara",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "sit, be seated"
+  },
+  {
+   "text": "seka",
+   "roman": "seka",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "laugh (at)"
+  },
+  {
+   "text": "ruoko",
+   "roman": "ruoko",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "子",
+   "gloss_en": "arm"
+  },
+  {
+   "text": "zhou",
+   "roman": "zhou",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "Karanga form of nzou"
+  },
+  {
+   "text": "chiShona",
+   "roman": "chishona",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "Shona language"
+  },
+  {
+   "text": "zai",
+   "roman": "zai",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "蛋",
+   "gloss_en": "egg"
+  },
+  {
+   "text": "Harare",
+   "roman": "harare",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "Harare (the capital city of Zimbabwe)"
+  },
+  {
+   "text": "rara",
+   "roman": "rara",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "睡觉",
+   "gloss_en": "to sleep"
+  },
+  {
+   "text": "chuma",
+   "roman": "chuma",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "bead(s)"
+  },
+  {
+   "text": "kufa",
+   "roman": "kufa",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "-fa (“to die”) 的不定式",
+   "gloss_en": "infinitive of -fa (“to die”)."
+  },
+  {
+   "text": "usiku",
+   "roman": "usiku",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "晚上",
+   "gloss_en": "night"
+  },
+  {
+   "text": "nyama",
+   "roman": "nyama",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "肉类",
+   "gloss_en": "meat"
+  },
+  {
+   "text": "chura",
+   "roman": "chura",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "青",
+   "gloss_en": "frog"
+  },
+  {
+   "text": "mbwa",
+   "roman": "mbwa",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "Karanga form of imbwa"
+  },
+  {
+   "text": "handa",
+   "roman": "handa",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "狗狗",
+   "gloss_en": "puppy"
+  },
+  {
+   "text": "huku",
+   "roman": "huku",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "鸡鸡鸡",
+   "gloss_en": "chicken"
+  },
+  {
+   "text": "mbira",
+   "roman": "mbira",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "rock hyrax"
+  },
+  {
+   "text": "hure",
+   "roman": "hure",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "妓女",
+   "gloss_en": "prostitute, whore"
+  },
+  {
+   "text": "zino",
+   "roman": "zino",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "牙",
+   "gloss_en": "tooth"
+  },
+  {
+   "text": "chena",
+   "roman": "chena",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "白色",
+   "gloss_en": "white"
+  },
+  {
+   "text": "u-",
+   "roman": "u",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "Class 14 noun prefix."
+  },
+  {
+   "text": "ku-",
+   "roman": "ku",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "Class 15 noun prefix."
+  },
+  {
+   "text": "kanga",
+   "roman": "kanga",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "烤",
+   "gloss_en": "to fry"
+  },
+  {
+   "text": "pa-",
+   "roman": "pa",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "Class 16 noun prefix."
+  },
+  {
+   "text": "chitina",
+   "roman": "chitina",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "chidhina 的异体",
+   "gloss_en": "alternative form of chidhina"
+  },
+  {
+   "text": "ndoto",
+   "roman": "ndoto",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "梦想",
+   "gloss_en": "dream"
+  },
+  {
+   "text": "ruva",
+   "roman": "ruva",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "花",
+   "gloss_en": "flower"
+  },
+  {
+   "text": "chipa",
+   "roman": "chipa",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "be cheap, be inexpensive"
+  },
+  {
+   "text": "nyoka",
+   "roman": "nyoka",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "蛇",
+   "gloss_en": "snake"
+  },
+  {
+   "text": "mafuta",
+   "roman": "mafuta",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "fat, oil, grease"
+  },
+  {
+   "text": "zana",
+   "roman": "zana",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "一百个",
+   "gloss_en": "hundred"
+  },
+  {
+   "text": "ndimu",
+   "roman": "ndimu",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "柠檬",
+   "gloss_en": "lemon"
+  },
+  {
+   "text": "uraya",
+   "roman": "uraya",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "杀人",
+   "gloss_en": "to kill"
+  },
+  {
+   "text": "nyundo",
+   "roman": "nyundo",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "子",
+   "gloss_en": "hammer"
+  },
+  {
+   "text": "kamba",
+   "roman": "kamba",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "synonym of ingwe: leopard"
+  },
+  {
+   "text": "windo",
+   "roman": "windo",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "窗户",
+   "gloss_en": "window"
+  },
+  {
+   "text": "chizi",
+   "roman": "chizi",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "奶酪",
+   "gloss_en": "cheese"
+  },
+  {
+   "text": "-mu-",
+   "roman": "mu",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "3rd person singular object concord."
+  },
+  {
+   "text": "ndege",
+   "roman": "ndege",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "aeroplane, airplane, aircraft"
+  },
+  {
+   "text": "mwa",
+   "roman": "mwa",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "Karanga and Manyika form of -nwa"
+  },
+  {
+   "text": "manje",
+   "roman": "manje",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "现在",
+   "gloss_en": "now, at present"
+  },
+  {
+   "text": "mwana",
+   "roman": "mwana",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "儿童",
+   "gloss_en": "child"
+  },
+  {
+   "text": "nwa",
+   "roman": "nwa",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "喝酒",
+   "gloss_en": "to drink"
+  },
+  {
+   "text": "gejo",
+   "roman": "gejo",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "犁",
+   "gloss_en": "plough"
+  },
+  {
+   "text": "ingwe",
+   "roman": "ingwe",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "鱼",
+   "gloss_en": "leopard"
+  },
+  {
+   "text": "imbwa",
+   "roman": "imbwa",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "狗",
+   "gloss_en": "dog"
+  },
+  {
+   "text": "ka-",
+   "roman": "ka",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "Class 12 noun prefix."
+  },
+  {
+   "text": "jazi",
+   "roman": "jazi",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "jasi 的异体",
+   "gloss_en": "alternative form of jasi"
+  },
+  {
+   "text": "bundo",
+   "roman": "bundo",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "growing grass; grassland"
+  },
+  {
+   "text": "rize",
+   "roman": "rize",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "鱼",
+   "gloss_en": "scorpion"
+  },
+  {
+   "text": "refu",
+   "roman": "refu",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "long, tall"
+  },
+  {
+   "text": "gwa",
+   "roman": "gwa",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "Karanga form of igwa"
+  },
+  {
+   "text": "imba",
+   "roman": "imba",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "房子",
+   "gloss_en": "house"
+  },
+  {
+   "text": "bwe",
+   "roman": "bwe",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "Karanga form of ibwe"
+  },
+  {
+   "text": "gazi",
+   "roman": "gazi",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "血",
+   "gloss_en": "blood"
+  },
+  {
+   "text": "mu-",
+   "roman": "mu",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "Class 1 noun prefix."
+  },
+  {
+   "text": "mi-",
+   "roman": "mi",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "Class 4 noun prefix."
+  },
+  {
+   "text": "ma-",
+   "roman": "ma",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "Class 6 noun prefix."
+  },
+  {
+   "text": "bundu",
+   "roman": "bundu",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "lump"
+  },
+  {
+   "text": "matako",
+   "roman": "matako",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "dako (“buttock”) 的复数",
+   "gloss_en": "plural of dako (“buttock”)."
+  },
+  {
+   "text": "chanza",
+   "roman": "chanza",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "palm of hand"
+  },
+  {
+   "text": "hachi",
+   "roman": "hachi",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "马",
+   "gloss_en": "horse"
+  },
+  {
+   "text": "marata",
+   "roman": "marata",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "corrugated iron"
+  },
+  {
+   "text": "ngano",
+   "roman": "ngano",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "folklore, fable, fantasy"
+  },
+  {
+   "text": "nyuchi",
+   "roman": "nyuchi",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "蜂",
+   "gloss_en": "bee"
+  },
+  {
+   "text": "shwa",
+   "roman": "shwa",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "Karanga form of ishwa"
+  },
+  {
+   "text": "ru-",
+   "roman": "ru",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "Class 11 noun prefix."
+  },
+  {
+   "text": "zamu",
+   "roman": "zamu",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "breast (mammary organ)"
+  },
+  {
+   "text": "dako",
+   "roman": "dako",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "子",
+   "gloss_en": "buttock"
+  },
+  {
+   "text": "munhu",
+   "roman": "munhu",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "person, human"
+  },
+  {
+   "text": "kunyenga",
+   "roman": "kunyenga",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "-nyenga 的不定式",
+   "gloss_en": "infinitive of -nyenga."
+  },
+  {
+   "text": "Muvhuro",
+   "roman": "muvhuro",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "星期一",
+   "gloss_en": "Monday"
+  },
+  {
+   "text": "Chipiri",
+   "roman": "chipiri",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "星期二",
+   "gloss_en": "Tuesday"
+  },
+  {
+   "text": "Chitatu",
+   "roman": "chitatu",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "星期三",
+   "gloss_en": "Wednesday"
+  },
+  {
+   "text": "Chishanu",
+   "roman": "chishanu",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "星期五",
+   "gloss_en": "Friday"
+  },
+  {
+   "text": "Mugovera",
+   "roman": "mugovera",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "星期六",
+   "gloss_en": "Saturday"
+  },
+  {
+   "text": "svondo",
+   "roman": "svondo",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "周",
+   "gloss_en": "week"
+  },
+  {
+   "text": "nyanza",
+   "roman": "nyanza",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "湖泊",
+   "gloss_en": "lake"
+  },
+  {
+   "text": "mukaka",
+   "roman": "mukaka",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "牛奶",
+   "gloss_en": "milk"
+  }
+ ]
+}

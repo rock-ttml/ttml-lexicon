@@ -1,0 +1,736 @@
+{
+ "lang": "bm",
+ "name": "班巴拉语",
+ "count": 110,
+ "entries": [
+  {
+   "text": "kuma",
+   "roman": "kuma",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "word, that which is spoken"
+  },
+  {
+   "text": "abada",
+   "roman": "abada",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "always, forever"
+  },
+  {
+   "text": "sun",
+   "roman": "sun",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "trunk (of tree)"
+  },
+  {
+   "text": "ci",
+   "roman": "ci",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "commission, errand"
+  },
+  {
+   "text": "an",
+   "roman": "an",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "我们",
+   "gloss_en": "we"
+  },
+  {
+   "text": "to",
+   "roman": "to",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "stiff porridge"
+  },
+  {
+   "text": "gun",
+   "roman": "gun",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "岛屿",
+   "gloss_en": "island"
+  },
+  {
+   "text": "ba",
+   "roman": "ba",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "母亲",
+   "gloss_en": "mother"
+  },
+  {
+   "text": "ban",
+   "roman": "ban",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "完成",
+   "gloss_en": "to finish"
+  },
+  {
+   "text": "so",
+   "roman": "so",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "马",
+   "gloss_en": "horse"
+  },
+  {
+   "text": "do",
+   "roman": "do",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "集团",
+   "gloss_en": "group"
+  },
+  {
+   "text": "saya",
+   "roman": "saya",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "死亡",
+   "gloss_en": "death"
+  },
+  {
+   "text": "tiga",
+   "roman": "tiga",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "子",
+   "gloss_en": "peanut"
+  },
+  {
+   "text": "sama",
+   "roman": "sama",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "礼物",
+   "gloss_en": "gift"
+  },
+  {
+   "text": "ye",
+   "roman": "ye",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "at, towards"
+  },
+  {
+   "text": "bi",
+   "roman": "bi",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "今天",
+   "gloss_en": "today"
+  },
+  {
+   "text": "du",
+   "roman": "du",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "家庭",
+   "gloss_en": "household"
+  },
+  {
+   "text": "n",
+   "roman": "n",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "我",
+   "gloss_en": "I"
+  },
+  {
+   "text": "u",
+   "roman": "u",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "他们",
+   "gloss_en": "they"
+  },
+  {
+   "text": "ni",
+   "roman": "ni",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "soul, life, spirit"
+  },
+  {
+   "text": "na",
+   "roman": "na",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "炖",
+   "gloss_en": "stew"
+  },
+  {
+   "text": "si",
+   "roman": "si",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "shea."
+  },
+  {
+   "text": "la",
+   "roman": "la",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "postposition marking location"
+  },
+  {
+   "text": "tu",
+   "roman": "tu",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "forest; thicket"
+  },
+  {
+   "text": "tile",
+   "roman": "tile",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "太阳",
+   "gloss_en": "sun"
+  },
+  {
+   "text": "fan",
+   "roman": "fan",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "蛋",
+   "gloss_en": "egg"
+  },
+  {
+   "text": "don",
+   "roman": "don",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "日",
+   "gloss_en": "day"
+  },
+  {
+   "text": "da",
+   "roman": "da",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "mouth, orifice"
+  },
+  {
+   "text": "den",
+   "roman": "den",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "儿童",
+   "gloss_en": "child"
+  },
+  {
+   "text": "nun",
+   "roman": "nun",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "鼻子",
+   "gloss_en": "nose"
+  },
+  {
+   "text": "ale",
+   "roman": "ale",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "him"
+  },
+  {
+   "text": "nya",
+   "roman": "nya",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "眼睛",
+   "gloss_en": "eye"
+  },
+  {
+   "text": "dan",
+   "roman": "dan",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "计数",
+   "gloss_en": "to count"
+  },
+  {
+   "text": "gele",
+   "roman": "gele",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "African mesquite (Prosopis africana)"
+  },
+  {
+   "text": "di",
+   "roman": "di",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "给出",
+   "gloss_en": "to give"
+  },
+  {
+   "text": "kura",
+   "roman": "kura",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "新的",
+   "gloss_en": "new"
+  },
+  {
+   "text": "sebe",
+   "roman": "sebe",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "African fan palm, Borassus aethiopum"
+  },
+  {
+   "text": "fin",
+   "roman": "fin",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "黑色",
+   "gloss_en": "black"
+  },
+  {
+   "text": "gato",
+   "roman": "gato",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "蛋糕",
+   "gloss_en": "cake"
+  },
+  {
+   "text": "bere",
+   "roman": "bere",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "a stick"
+  },
+  {
+   "text": "ko",
+   "roman": "ko",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "为了说",
+   "gloss_en": "to say"
+  },
+  {
+   "text": "bana",
+   "roman": "bana",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "疾病",
+   "gloss_en": "disease"
+  },
+  {
+   "text": "ma",
+   "roman": "ma",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "sea cow"
+  },
+  {
+   "text": "tun",
+   "roman": "tun",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "再一次",
+   "gloss_en": "again"
+  },
+  {
+   "text": "nana",
+   "roman": "nana",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "past of na"
+  },
+  {
+   "text": "yen",
+   "roman": "yen",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "在那里",
+   "gloss_en": "there"
+  },
+  {
+   "text": "waraba",
+   "roman": "waraba",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "狮子",
+   "gloss_en": "lion"
+  },
+  {
+   "text": "bolo",
+   "roman": "bolo",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "arm, hand"
+  },
+  {
+   "text": "dun",
+   "roman": "dun",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "吃饭",
+   "gloss_en": "to eat"
+  },
+  {
+   "text": "gala",
+   "roman": "gala",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "染料",
+   "gloss_en": "dye"
+  },
+  {
+   "text": "aw",
+   "roman": "aw",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "your (plural)"
+  },
+  {
+   "text": "ku",
+   "roman": "ku",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "尾巴",
+   "gloss_en": "tail"
+  },
+  {
+   "text": "babili",
+   "roman": "babili",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "bridge (over a river)"
+  },
+  {
+   "text": "ka",
+   "roman": "ka",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "possessive marker"
+  },
+  {
+   "text": "kan",
+   "roman": "kan",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "子",
+   "gloss_en": "neck"
+  },
+  {
+   "text": "Fula",
+   "roman": "fula",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "Fula (West African people)"
+  },
+  {
+   "text": "a",
+   "roman": "a",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "the (definite article)."
+  },
+  {
+   "text": "Ala",
+   "roman": "ala",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "神啊!",
+   "gloss_en": "God"
+  },
+  {
+   "text": "jan",
+   "roman": "jan",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "trap (device to catch animals)"
+  },
+  {
+   "text": "bananku",
+   "roman": "bananku",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "cassava, manioc"
+  },
+  {
+   "text": "dee",
+   "roman": "dee",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "儿童",
+   "gloss_en": "child"
+  },
+  {
+   "text": "sira",
+   "roman": "sira",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "baobab"
+  },
+  {
+   "text": "nka",
+   "roman": "nka",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "没有",
+   "gloss_en": "but"
+  },
+  {
+   "text": "gan",
+   "roman": "gan",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "跳起来",
+   "gloss_en": "to jump"
+  },
+  {
+   "text": "fali",
+   "roman": "fali",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "子",
+   "gloss_en": "donkey, ass"
+  },
+  {
+   "text": "kolo",
+   "roman": "kolo",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "骨头",
+   "gloss_en": "bone"
+  },
+  {
+   "text": "bala",
+   "roman": "bala",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "音机",
+   "gloss_en": "xylophone"
+  },
+  {
+   "text": "masa",
+   "roman": "masa",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "国王",
+   "gloss_en": "king"
+  },
+  {
+   "text": "foro",
+   "roman": "foro",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "领域",
+   "gloss_en": "field"
+  },
+  {
+   "text": "dama",
+   "roman": "dama",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "数量",
+   "gloss_en": "number, quantity"
+  },
+  {
+   "text": "fogonfogon",
+   "roman": "fogonfogon",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "肺部",
+   "gloss_en": "lung"
+  },
+  {
+   "text": "mago",
+   "roman": "mago",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "需要",
+   "gloss_en": "need"
+  },
+  {
+   "text": "ji",
+   "roman": "ji",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "水",
+   "gloss_en": "water"
+  },
+  {
+   "text": "soso",
+   "roman": "soso",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "蚊子",
+   "gloss_en": "mosquito"
+  },
+  {
+   "text": "muso",
+   "roman": "muso",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "女人",
+   "gloss_en": "woman"
+  },
+  {
+   "text": "fura",
+   "roman": "fura",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "叶子",
+   "gloss_en": "leaf"
+  },
+  {
+   "text": "kari",
+   "roman": "kari",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "星期日",
+   "gloss_en": "Sunday"
+  },
+  {
+   "text": "jala",
+   "roman": "jala",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "African mahogany (Khaya senegalensis)"
+  },
+  {
+   "text": "dalasi",
+   "roman": "dalasi",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "胡须",
+   "gloss_en": "moustache"
+  },
+  {
+   "text": "buru",
+   "roman": "buru",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "角",
+   "gloss_en": "horn"
+  },
+  {
+   "text": "yiri",
+   "roman": "yiri",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "jiri (“tree”) 的异体",
+   "gloss_en": "alternative form of jiri (“tree”)"
+  },
+  {
+   "text": "wula",
+   "roman": "wula",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "afternoon, between 2pm and sunset"
+  },
+  {
+   "text": "mara",
+   "roman": "mara",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "guard"
+  },
+  {
+   "text": "kalo",
+   "roman": "kalo",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "月亮",
+   "gloss_en": "moon"
+  },
+  {
+   "text": "sini",
+   "roman": "sini",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "明天",
+   "gloss_en": "tomorrow"
+  },
+  {
+   "text": "faso",
+   "roman": "faso",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "state, homeland"
+  },
+  {
+   "text": "fana",
+   "roman": "fana",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "食物",
+   "gloss_en": "meal"
+  },
+  {
+   "text": "dolen",
+   "roman": "dolen",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "鱼",
+   "gloss_en": "fishhook"
+  },
+  {
+   "text": "olu",
+   "roman": "olu",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "他们",
+   "gloss_en": "they, them"
+  },
+  {
+   "text": "jiri",
+   "roman": "jiri",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "树木",
+   "gloss_en": "tree"
+  },
+  {
+   "text": "wulu",
+   "roman": "wulu",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "狗",
+   "gloss_en": "dog"
+  },
+  {
+   "text": "misi",
+   "roman": "misi",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "牛",
+   "gloss_en": "cow"
+  },
+  {
+   "text": "tùn",
+   "roman": "tun",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "Forms the imperfect tense"
+  },
+  {
+   "text": "pan",
+   "roman": "pan",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "飞行",
+   "gloss_en": "to fly"
+  },
+  {
+   "text": "mìn",
+   "roman": "min",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "to drink, absorb"
+  },
+  {
+   "text": "banan",
+   "roman": "banan",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "kapok tree (Ceiba pentandra)"
+  },
+  {
+   "text": "yan",
+   "roman": "yan",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "在这里",
+   "gloss_en": "here"
+  },
+  {
+   "text": "denso",
+   "roman": "denso",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "宫，子宫",
+   "gloss_en": "womb, uterus"
+  },
+  {
+   "text": "munna",
+   "roman": "munna",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "why?"
+  },
+  {
+   "text": "cogo",
+   "roman": "cogo",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "方式",
+   "gloss_en": "manner, way"
+  },
+  {
+   "text": "kulu",
+   "roman": "kulu",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "hill, mountain, cliff"
+  },
+  {
+   "text": "lala",
+   "roman": "lala",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "也许",
+   "gloss_en": "maybe, perhaps"
+  },
+  {
+   "text": "kalan",
+   "roman": "kalan",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "study"
+  },
+  {
+   "text": "kurun",
+   "roman": "kurun",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "stool"
+  },
+  {
+   "text": "ayi",
+   "roman": "ayi",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "没有",
+   "gloss_en": "no"
+  },
+  {
+   "text": "maana",
+   "roman": "maana",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "story, explanation"
+  },
+  {
+   "text": "laadi",
+   "roman": "laadi",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "to advise, counsel"
+  },
+  {
+   "text": "kelen",
+   "roman": "kelen",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "一个",
+   "gloss_en": "one"
+  },
+  {
+   "text": "gasi",
+   "roman": "gasi",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "wrong, offense"
+  },
+  {
+   "text": "sara",
+   "roman": "sara",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "charm (object with magic powers)"
+  }
+ ]
+}

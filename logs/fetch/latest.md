@@ -1,22 +1,24 @@
-# 最新抓包日志（2026-12-29）
+# 最新抓包日志（2026-12-30）
 
-[← 全部抓包日志](README.md) · [当日归档](2026-12-29.md) · [巡查日志](../self-check/latest.md) · [Actions 运行页](https://github.com/rock-ttml/ttml-lexicon/actions/workflows/sync.yml)
+[← 全部抓包日志](README.md) · [当日归档](2026-12-30.md) · [巡查日志](../self-check/latest.md) · [Actions 运行页](https://github.com/rock-ttml/ttml-lexicon/actions/workflows/sync.yml)
 
-## 12-29 17:20 · 新增 137 条 · [Actions](https://github.com/rock-ttml/ttml-lexicon/actions/runs/52489714087)
+## 12-30 14:59 · 新增 9000 条 · [Actions](https://github.com/rock-ttml/ttml-lexicon/actions/runs/52698970661)
 
 | 语言 | 新增 |
 | --- | ---: |
-| 挪威语 | 134 |
-| 古苗语 | 0 |
-| 汤加语 | 0 |
-| 因纽特语 | 0 |
-| 俾路支语 | 3 |
-| 萨摩亚语 | 0 |
+| 巴斯克语 | 2405 |
+| 斯洛文尼亚语 | 3000 |
+| 阿尔巴尼亚语 | 3000 |
+| 祖鲁语 | 595 |
 
-挪威语样例：A = a、B = b、C = c、I = i、S = s、T = t、V = v、W = w
+巴斯克语样例：E = e、J = j、a = a、b = b、d = d、f = f、g = g、h = h
 
-俾路支语样例：ئ = y、ه = h、ٹ = t
+斯洛文尼亚语样例：A = a、B = b、D = d、F = f、G = g、K = k、M = m、U = u
 
-## 2026-12-29 · 翻译进化：新翻 1449 · 模板 260 · 样式优化 1 · 低质重翻 0 · 套用 2461
+阿尔巴尼亚语样例：A = a、F = f、H = h、J = j、K = k、M = m、N = n、O = o
 
-翻译覆盖最低：拉脱维亚语 2/146、立陶宛语 4/150、爱尔兰语 17/135、加利西亚语 20/147、闽南语 250/1627、威尔士语 62/144、约鲁巴语 58/134、巴斯克语 61/116
+祖鲁语样例：R = r、S = s、a = a、b = b、c = c、d = d、e = e、f = f
+
+## 2026-12-30 · 翻译进化：新翻 3000 · 模板 549 · 样式优化 0 · 低质重翻 0 · 套用 11317
+
+翻译覆盖最低：拉脱维亚语 2/146、立陶宛语 4/150、爱尔兰语 17/135、加利西亚语 20/147、闽南语 367/1797、威尔士语 62/144、约鲁巴语 58/134、阿尔巴尼亚语 1565/3150

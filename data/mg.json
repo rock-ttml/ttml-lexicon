@@ -1,0 +1,861 @@
+{
+ "lang": "mg",
+ "name": "马达加斯加语",
+ "count": 130,
+ "entries": [
+  {
+   "text": "andro",
+   "roman": "andro",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "日",
+   "gloss_en": "day"
+  },
+  {
+   "text": "itenenana",
+   "roman": "itenenana",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "spoken"
+  },
+  {
+   "text": "be",
+   "roman": "be",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "big; great"
+  },
+  {
+   "text": "tao",
+   "roman": "tao",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "act, action"
+  },
+  {
+   "text": "sela",
+   "roman": "sela",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "cell (unit of life)"
+  },
+  {
+   "text": "India",
+   "roman": "india",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "印度 (南亚的一个国家)",
+   "gloss_en": "India (a country in South Asia)"
+  },
+  {
+   "text": "marina",
+   "roman": "marina",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "水平",
+   "gloss_en": "level"
+  },
+  {
+   "text": "ba",
+   "roman": "ba",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "bar; measure"
+  },
+  {
+   "text": "beso",
+   "roman": "beso",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "bass (voice)"
+  },
+  {
+   "text": "hay",
+   "roman": "hay",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "truly!, indeed!"
+  },
+  {
+   "text": "dia",
+   "roman": "dia",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "野生",
+   "gloss_en": "wild"
+  },
+  {
+   "text": "dada",
+   "roman": "dada",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "爸爸",
+   "gloss_en": "father, dad"
+  },
+  {
+   "text": "na",
+   "roman": "na",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "or, either … or"
+  },
+  {
+   "text": "ra",
+   "roman": "ra",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "血",
+   "gloss_en": "blood"
+  },
+  {
+   "text": "toro",
+   "roman": "toro",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "展示",
+   "gloss_en": "to show"
+  },
+  {
+   "text": "fo",
+   "roman": "fo",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "灵魂",
+   "gloss_en": "heart"
+  },
+  {
+   "text": "vita",
+   "roman": "vita",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "finished, complete, completed"
+  },
+  {
+   "text": "volo",
+   "roman": "volo",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "bamboo (wood)"
+  },
+  {
+   "text": "ny",
+   "roman": "ny",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "the (definite article)"
+  },
+  {
+   "text": "vy",
+   "roman": "vy",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "铁 (元素)",
+   "gloss_en": "iron (element)"
+  },
+  {
+   "text": "simia",
+   "roman": "simia",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "chemistry (the science)"
+  },
+  {
+   "text": "vary",
+   "roman": "vary",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "rice (raw seeds used as food)"
+  },
+  {
+   "text": "ony",
+   "roman": "ony",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "河流",
+   "gloss_en": "river"
+  },
+  {
+   "text": "nono",
+   "roman": "nono",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "乳腺",
+   "gloss_en": "breast"
+  },
+  {
+   "text": "an-",
+   "roman": "an",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "prefix element of an- -ana"
+  },
+  {
+   "text": "diera",
+   "roman": "diera",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "鹿",
+   "gloss_en": "deer"
+  },
+  {
+   "text": "malina",
+   "roman": "malina",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "prudent, circumspect"
+  },
+  {
+   "text": "lo",
+   "roman": "lo",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "腐烂",
+   "gloss_en": "rotten, spoiled"
+  },
+  {
+   "text": "ala",
+   "roman": "ala",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "森林",
+   "gloss_en": "forest"
+  },
+  {
+   "text": "aba",
+   "roman": "aba",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "父亲",
+   "gloss_en": "father"
+  },
+  {
+   "text": "loa",
+   "roman": "loa",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "吐出",
+   "gloss_en": "to vomit"
+  },
+  {
+   "text": "nio",
+   "roman": "nio",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "子",
+   "gloss_en": "coconut"
+  },
+  {
+   "text": "vanga",
+   "roman": "vanga",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "hook-billed vanga (Vanga curvirostris)"
+  },
+  {
+   "text": "pila",
+   "roman": "pila",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "电池",
+   "gloss_en": "battery"
+  },
+  {
+   "text": "bingo",
+   "roman": "bingo",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "crooked, bent"
+  },
+  {
+   "text": "valo",
+   "roman": "valo",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "八个",
+   "gloss_en": "eight"
+  },
+  {
+   "text": "isa",
+   "roman": "isa",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "一个",
+   "gloss_en": "one"
+  },
+  {
+   "text": "solo",
+   "roman": "solo",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "替代",
+   "gloss_en": "substitute, replacement"
+  },
+  {
+   "text": "afero",
+   "roman": "afero",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "gall, bile"
+  },
+  {
+   "text": "avo",
+   "roman": "avo",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "高度",
+   "gloss_en": "high"
+  },
+  {
+   "text": "italiana",
+   "roman": "italiana",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "the Italian language"
+  },
+  {
+   "text": "tady",
+   "roman": "tady",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "绳子",
+   "gloss_en": "rope, string"
+  },
+  {
+   "text": "rosy",
+   "roman": "rosy",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "The Russian language."
+  },
+  {
+   "text": "jamba",
+   "roman": "jamba",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "盲人 (看不见)",
+   "gloss_en": "blind (unable to see)"
+  },
+  {
+   "text": "tonga",
+   "roman": "tonga",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "arrived"
+  },
+  {
+   "text": "gina",
+   "roman": "gina",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "沉默",
+   "gloss_en": "silent"
+  },
+  {
+   "text": "aro",
+   "roman": "aro",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "defense; protection"
+  },
+  {
+   "text": "Borneo",
+   "roman": "borneo",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "Borneo"
+  },
+  {
+   "text": "aza",
+   "roman": "aza",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "don't"
+  },
+  {
+   "text": "bala",
+   "roman": "bala",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "弹子",
+   "gloss_en": "bullet"
+  },
+  {
+   "text": "manta",
+   "roman": "manta",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "(未)",
+   "gloss_en": "raw (uncooked)"
+  },
+  {
+   "text": "tono",
+   "roman": "tono",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "the act of broiling"
+  },
+  {
+   "text": "zaza",
+   "roman": "zaza",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "儿童",
+   "gloss_en": "child"
+  },
+  {
+   "text": "ety",
+   "roman": "ety",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "狭窄",
+   "gloss_en": "narrow"
+  },
+  {
+   "text": "fatiantoka",
+   "roman": "fatiantoka",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "financial loss"
+  },
+  {
+   "text": "biriky",
+   "roman": "biriky",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "砖砖砖",
+   "gloss_en": "brick"
+  },
+  {
+   "text": "bibilava",
+   "roman": "bibilava",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "蛇",
+   "gloss_en": "snake"
+  },
+  {
+   "text": "bonetra",
+   "roman": "bonetra",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "羊毛",
+   "gloss_en": "wool"
+  },
+  {
+   "text": "dadafara",
+   "roman": "dadafara",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "a younger brother of either parent"
+  },
+  {
+   "text": "andian'olona",
+   "roman": "andian'olona",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "帮派",
+   "gloss_en": "gang"
+  },
+  {
+   "text": "fitsoahana",
+   "roman": "fitsoahana",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "An escape"
+  },
+  {
+   "text": "fomban-drazana",
+   "roman": "fomban-drazana",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "Habit, tradition"
+  },
+  {
+   "text": "kisendrasendra",
+   "roman": "kisendrasendra",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "偶然",
+   "gloss_en": "chance"
+  },
+  {
+   "text": "fotsy",
+   "roman": "fotsy",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "白色",
+   "gloss_en": "white"
+  },
+  {
+   "text": "foza",
+   "roman": "foza",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "螃蟹蟹",
+   "gloss_en": "crab"
+  },
+  {
+   "text": "fakan-tsary",
+   "roman": "fakan-tsary",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "A camera"
+  },
+  {
+   "text": "famadihana",
+   "roman": "famadihana",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "the act of turning something over"
+  },
+  {
+   "text": "famafana",
+   "roman": "famafana",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "A towel."
+  },
+  {
+   "text": "fahavaratra",
+   "roman": "fahavaratra",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "夏季",
+   "gloss_en": "summer"
+  },
+  {
+   "text": "osa",
+   "roman": "osa",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "feeble; weak"
+  },
+  {
+   "text": "ets",
+   "roman": "ets",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "etsetra 的缩写",
+   "gloss_en": "abbreviation of etsetra"
+  },
+  {
+   "text": "vata",
+   "roman": "vata",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "盒子",
+   "gloss_en": "box"
+  },
+  {
+   "text": "vampira",
+   "roman": "vampira",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "吸血鬼",
+   "gloss_en": "vampire"
+  },
+  {
+   "text": "tenda",
+   "roman": "tenda",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "喉",
+   "gloss_en": "throat"
+  },
+  {
+   "text": "ariary",
+   "roman": "ariary",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "ariary"
+  },
+  {
+   "text": "aho",
+   "roman": "aho",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "个人代名词",
+   "gloss_en": "I (personal pronoun)"
+  },
+  {
+   "text": "i-",
+   "roman": "i",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "prefix element of i- -ana"
+  },
+  {
+   "text": "fala",
+   "roman": "fala",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "vagina, vulva"
+  },
+  {
+   "text": "telo",
+   "roman": "telo",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "其他",
+   "gloss_en": "three"
+  },
+  {
+   "text": "masina",
+   "roman": "masina",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "盐 (盐的味道)",
+   "gloss_en": "salty (tasting of salt)"
+  },
+  {
+   "text": "roa",
+   "roman": "roa",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "两人",
+   "gloss_en": "two"
+  },
+  {
+   "text": "rano",
+   "roman": "rano",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "水",
+   "gloss_en": "water"
+  },
+  {
+   "text": "fia",
+   "roman": "fia",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "to squeeze, to press"
+  },
+  {
+   "text": "vorona",
+   "roman": "vorona",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "鸟",
+   "gloss_en": "bird"
+  },
+  {
+   "text": "feno",
+   "roman": "feno",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "full (not empty)"
+  },
+  {
+   "text": "rongo",
+   "roman": "rongo",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "A kind of braid"
+  },
+  {
+   "text": "ota",
+   "roman": "ota",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "罪恶",
+   "gloss_en": "sin"
+  },
+  {
+   "text": "aty",
+   "roman": "aty",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "肝脏 (身体器官)",
+   "gloss_en": "liver (organ of the body)"
+  },
+  {
+   "text": "salama",
+   "roman": "salama",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "well, healthy"
+  },
+  {
+   "text": "saka",
+   "roman": "saka",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "cat, Felis silvestris catus"
+  },
+  {
+   "text": "fano",
+   "roman": "fano",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "sea turtle"
+  },
+  {
+   "text": "fana",
+   "roman": "fana",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "热量",
+   "gloss_en": "heat"
+  },
+  {
+   "text": "folo",
+   "roman": "folo",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "十个",
+   "gloss_en": "ten"
+  },
+  {
+   "text": "lolo",
+   "roman": "lolo",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "蝶",
+   "gloss_en": "butterfly"
+  },
+  {
+   "text": "armonia",
+   "roman": "armonia",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "harmonium (musical instrument)"
+  },
+  {
+   "text": "avana",
+   "roman": "avana",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "彩虹",
+   "gloss_en": "rainbow"
+  },
+  {
+   "text": "lambo",
+   "roman": "lambo",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "野生猪",
+   "gloss_en": "wild boar"
+  },
+  {
+   "text": "piso",
+   "roman": "piso",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "猫",
+   "gloss_en": "cat"
+  },
+  {
+   "text": "tany",
+   "roman": "tany",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "土地，土壤",
+   "gloss_en": "earth, soil, land"
+  },
+  {
+   "text": "trepo",
+   "roman": "trepo",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "象",
+   "gloss_en": "elephant"
+  },
+  {
+   "text": "elefanta",
+   "roman": "elefanta",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "象",
+   "gloss_en": "elephant"
+  },
+  {
+   "text": "maso",
+   "roman": "maso",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "眼睛",
+   "gloss_en": "eye"
+  },
+  {
+   "text": "dite",
+   "roman": "dite",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "茶",
+   "gloss_en": "tea"
+  },
+  {
+   "text": "manjaka",
+   "roman": "manjaka",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "The title of \"queen\" (monarch)."
+  },
+  {
+   "text": "ladina",
+   "roman": "ladina",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "the shoot or tendril of a climbing plant"
+  },
+  {
+   "text": "maina",
+   "roman": "maina",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "dry (not wet)"
+  },
+  {
+   "text": "aretina",
+   "roman": "aretina",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "disease; illness"
+  },
+  {
+   "text": "erona",
+   "roman": "erona",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "a growl; a roar"
+  },
+  {
+   "text": "mena",
+   "roman": "mena",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "红色",
+   "gloss_en": "red"
+  },
+  {
+   "text": "lena",
+   "roman": "lena",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "wet; moist"
+  },
+  {
+   "text": "manana",
+   "roman": "manana",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "to possess, to own"
+  },
+  {
+   "text": "arina",
+   "roman": "arina",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "charcoal"
+  },
+  {
+   "text": "paoma",
+   "roman": "paoma",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "果",
+   "gloss_en": "apple"
+  },
+  {
+   "text": "litera",
+   "roman": "litera",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "字母 (字母)",
+   "gloss_en": "letter (of the alphabet)"
+  },
+  {
+   "text": "zato",
+   "roman": "zato",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "一百个",
+   "gloss_en": "hundred"
+  },
+  {
+   "text": "tava",
+   "roman": "tava",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "面部",
+   "gloss_en": "face"
+  },
+  {
+   "text": "sambo",
+   "roman": "sambo",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "船舶",
+   "gloss_en": "boat"
+  },
+  {
+   "text": "vato",
+   "roman": "vato",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "rock, stone, cobble"
+  },
+  {
+   "text": "orana",
+   "roman": "orana",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "雨",
+   "gloss_en": "rain"
+  },
+  {
+   "text": "tokana",
+   "roman": "tokana",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "独处",
+   "gloss_en": "alone"
+  },
+  {
+   "text": "eto",
+   "roman": "eto",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "在这里",
+   "gloss_en": "here"
+  },
+  {
+   "text": "ravina",
+   "roman": "ravina",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "叶子",
+   "gloss_en": "leaf"
+  },
+  {
+   "text": "olona",
+   "roman": "olona",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "person, human, someone"
+  },
+  {
+   "text": "sisa",
+   "roman": "sisa",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "residue, leftover, remains"
+  },
+  {
+   "text": "mili-",
+   "roman": "mili",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "千万",
+   "gloss_en": "milli-"
+  },
+  {
+   "text": "fosa",
+   "roman": "fosa",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "fossa (Cryptoprocta ferox)"
+  },
+  {
+   "text": "fito",
+   "roman": "fito",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "七个",
+   "gloss_en": "seven"
+  },
+  {
+   "text": "trano",
+   "roman": "trano",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "房子",
+   "gloss_en": "house"
+  },
+  {
+   "text": "gisa",
+   "roman": "gisa",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "子",
+   "gloss_en": "goose"
+  },
+  {
+   "text": "anatsoy",
+   "roman": "anatsoy",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "Souimanga sunbird"
+  }
+ ]
+}

@@ -1,0 +1,752 @@
+{
+ "lang": "ak",
+ "name": "阿坎语",
+ "count": 111,
+ "entries": [
+  {
+   "text": "husby",
+   "roman": "husby",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "丈夫",
+   "gloss_en": "husband"
+  },
+  {
+   "text": "Twi",
+   "roman": "twi",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "Twi (the Akan language, spoken in Ghana)"
+  },
+  {
+   "text": "a-",
+   "roman": "a",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "Marks perfect aspect."
+  },
+  {
+   "text": "de",
+   "roman": "de",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "to be named, called"
+  },
+  {
+   "text": "te",
+   "roman": "te",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "to understand, perceive"
+  },
+  {
+   "text": "bio",
+   "roman": "bio",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "再一次",
+   "gloss_en": "again"
+  },
+  {
+   "text": "to",
+   "roman": "to",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "buttock, ass"
+  },
+  {
+   "text": "tan",
+   "roman": "tan",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "恨恶",
+   "gloss_en": "to hate"
+  },
+  {
+   "text": "hi",
+   "roman": "hi",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "to erode"
+  },
+  {
+   "text": "wei",
+   "roman": "wei",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "这",
+   "gloss_en": "this"
+  },
+  {
+   "text": "ba",
+   "roman": "ba",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "child, offspring"
+  },
+  {
+   "text": "bam",
+   "roman": "bam",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "拥抱",
+   "gloss_en": "to embrace"
+  },
+  {
+   "text": "ban",
+   "roman": "ban",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "曲子",
+   "gloss_en": "song"
+  },
+  {
+   "text": "so",
+   "roman": "so",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "在",
+   "gloss_en": "on"
+  },
+  {
+   "text": "we",
+   "roman": "we",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "咀嚼",
+   "gloss_en": "to chew"
+  },
+  {
+   "text": "he",
+   "roman": "he",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "在哪里",
+   "gloss_en": "where"
+  },
+  {
+   "text": "me",
+   "roman": "me",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "我",
+   "gloss_en": "I"
+  },
+  {
+   "text": "pata",
+   "roman": "pata",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "为了安抚",
+   "gloss_en": "to pacify"
+  },
+  {
+   "text": "dua",
+   "roman": "dua",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "尾巴",
+   "gloss_en": "tail"
+  },
+  {
+   "text": "dodo",
+   "roman": "dodo",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "too, too much, excessively"
+  },
+  {
+   "text": "pam",
+   "roman": "pam",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "缝缝",
+   "gloss_en": "to sew, stitch"
+  },
+  {
+   "text": "ber",
+   "roman": "ber",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "季节",
+   "gloss_en": "season"
+  },
+  {
+   "text": "bra",
+   "roman": "bra",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "menstrual period"
+  },
+  {
+   "text": "bi",
+   "roman": "bi",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "一些",
+   "gloss_en": "some"
+  },
+  {
+   "text": "hare",
+   "roman": "hare",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "lightweight, flimsy"
+  },
+  {
+   "text": "du",
+   "roman": "du",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "十个",
+   "gloss_en": "ten"
+  },
+  {
+   "text": "bo",
+   "roman": "bo",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "打败",
+   "gloss_en": "to beat"
+  },
+  {
+   "text": "o-",
+   "roman": "o",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "a nominalizer"
+  },
+  {
+   "text": "ano",
+   "roman": "ano",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "嘴",
+   "gloss_en": "mouth"
+  },
+  {
+   "text": "kata",
+   "roman": "kata",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "关闭",
+   "gloss_en": "to close"
+  },
+  {
+   "text": "ha",
+   "roman": "ha",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "在这里",
+   "gloss_en": "here"
+  },
+  {
+   "text": "ni",
+   "roman": "ni",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "this is..."
+  },
+  {
+   "text": "obi",
+   "roman": "obi",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "某人",
+   "gloss_en": "someone, somebody"
+  },
+  {
+   "text": "ta",
+   "roman": "ta",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "皮",
+   "gloss_en": "to fart"
+  },
+  {
+   "text": "mu",
+   "roman": "mu",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "内部",
+   "gloss_en": "interior"
+  },
+  {
+   "text": "fe",
+   "roman": "fe",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "to vomit, disgorge"
+  },
+  {
+   "text": "ne",
+   "roman": "ne",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "to defecate"
+  },
+  {
+   "text": "na",
+   "roman": "na",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "Focus marker."
+  },
+  {
+   "text": "si",
+   "roman": "si",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "降落",
+   "gloss_en": "to descend"
+  },
+  {
+   "text": "ti",
+   "roman": "ti",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "头部 (身体部)",
+   "gloss_en": "head (body part)"
+  },
+  {
+   "text": "se",
+   "roman": "se",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "为了说",
+   "gloss_en": "to say"
+  },
+  {
+   "text": "ho",
+   "roman": "ho",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "自己的",
+   "gloss_en": "self, oneself"
+  },
+  {
+   "text": "po",
+   "roman": "po",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "to bully"
+  },
+  {
+   "text": "pa",
+   "roman": "pa",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "色",
+   "gloss_en": "to fade"
+  },
+  {
+   "text": "pu",
+   "roman": "pu",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "to spew"
+  },
+  {
+   "text": "tu",
+   "roman": "tu",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "to fly, soar"
+  },
+  {
+   "text": "pe",
+   "roman": "pe",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "排泄",
+   "gloss_en": "to ejaculate"
+  },
+  {
+   "text": "tie",
+   "roman": "tie",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "听取",
+   "gloss_en": "to listen"
+  },
+  {
+   "text": "tire",
+   "roman": "tire",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "头",
+   "gloss_en": "head"
+  },
+  {
+   "text": "papa",
+   "roman": "papa",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "父亲",
+   "gloss_en": "father"
+  },
+  {
+   "text": "da",
+   "roman": "da",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "睡觉",
+   "gloss_en": "to sleep"
+  },
+  {
+   "text": "yam",
+   "roman": "yam",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "胃",
+   "gloss_en": "stomach"
+  },
+  {
+   "text": "sum",
+   "roman": "sum",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "黑暗",
+   "gloss_en": "darkness"
+  },
+  {
+   "text": "yi",
+   "roman": "yi",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "删除",
+   "gloss_en": "to remove"
+  },
+  {
+   "text": "pea",
+   "roman": "pea",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "子",
+   "gloss_en": "harpoon"
+  },
+  {
+   "text": "den",
+   "roman": "den",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "硬的",
+   "gloss_en": "hard"
+  },
+  {
+   "text": "som",
+   "roman": "som",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "崇拜",
+   "gloss_en": "to worship"
+  },
+  {
+   "text": "abu",
+   "roman": "abu",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "子",
+   "gloss_en": "trite"
+  },
+  {
+   "text": "nya",
+   "roman": "nya",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "to get, acquire"
+  },
+  {
+   "text": "dan",
+   "roman": "dan",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "房子",
+   "gloss_en": "house"
+  },
+  {
+   "text": "maa",
+   "roman": "maa",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "transitive past tense of ma"
+  },
+  {
+   "text": "fee",
+   "roman": "fee",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "transitive past tense of fe"
+  },
+  {
+   "text": "di",
+   "roman": "di",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "吃饭",
+   "gloss_en": "to eat"
+  },
+  {
+   "text": "sa",
+   "roman": "sa",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "跳舞",
+   "gloss_en": "to dance"
+  },
+  {
+   "text": "re-",
+   "roman": "re",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "Marks the progressive aspect."
+  },
+  {
+   "text": "ani",
+   "roman": "ani",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "eye, eyes"
+  },
+  {
+   "text": "bue",
+   "roman": "bue",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "开放",
+   "gloss_en": "to open"
+  },
+  {
+   "text": "wie",
+   "roman": "wie",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "to finish, complete"
+  },
+  {
+   "text": "bere",
+   "roman": "bere",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "季节",
+   "gloss_en": "season"
+  },
+  {
+   "text": "din",
+   "roman": "din",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "名称",
+   "gloss_en": "name"
+  },
+  {
+   "text": "aba",
+   "roman": "aba",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "seed(s)"
+  },
+  {
+   "text": "ako",
+   "roman": "ako",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "子",
+   "gloss_en": "parrot"
+  },
+  {
+   "text": "ko",
+   "roman": "ko",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "to brawl, fight"
+  },
+  {
+   "text": "bu",
+   "roman": "bu",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "打破",
+   "gloss_en": "to break"
+  },
+  {
+   "text": "su",
+   "roman": "su",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "nature; character"
+  },
+  {
+   "text": "ma",
+   "roman": "ma",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "给出",
+   "gloss_en": "to give"
+  },
+  {
+   "text": "kama",
+   "roman": "kama",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "很好，很愉快",
+   "gloss_en": "nice, pleasant"
+  },
+  {
+   "text": "tia",
+   "roman": "tia",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "短暂",
+   "gloss_en": "short"
+  },
+  {
+   "text": "paya",
+   "roman": "paya",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "子",
+   "gloss_en": "pear"
+  },
+  {
+   "text": "-ni",
+   "roman": "ni",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "-er, agentive suffix"
+  },
+  {
+   "text": "bea",
+   "roman": "bea",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "区域",
+   "gloss_en": "zone"
+  },
+  {
+   "text": "anim",
+   "roman": "anim",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "面部",
+   "gloss_en": "face"
+  },
+  {
+   "text": "hire",
+   "roman": "hire",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "white clay"
+  },
+  {
+   "text": "team",
+   "roman": "team",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "tea mu 的异体",
+   "gloss_en": "alternative form of tea mu"
+  },
+  {
+   "text": "boa",
+   "roman": "boa",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "帮助",
+   "gloss_en": "to help"
+  },
+  {
+   "text": "fete",
+   "roman": "fete",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "顶点",
+   "gloss_en": "to knead"
+  },
+  {
+   "text": "nan",
+   "roman": "nan",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "腿",
+   "gloss_en": "leg"
+  },
+  {
+   "text": "soma",
+   "roman": "soma",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "发送",
+   "gloss_en": "to send"
+  },
+  {
+   "text": "twa",
+   "roman": "twa",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "切割",
+   "gloss_en": "to cut"
+  },
+  {
+   "text": "ku",
+   "roman": "ku",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "杀人",
+   "gloss_en": "to kill"
+  },
+  {
+   "text": "aboa",
+   "roman": "aboa",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "动物",
+   "gloss_en": "animal"
+  },
+  {
+   "text": "fi",
+   "roman": "fi",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "离开",
+   "gloss_en": "to leave"
+  },
+  {
+   "text": "tii",
+   "roman": "tii",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "茶",
+   "gloss_en": "tea"
+  },
+  {
+   "text": "afon",
+   "roman": "afon",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "脸",
+   "gloss_en": "cheek"
+  },
+  {
+   "text": "taa",
+   "roman": "taa",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "经常",
+   "gloss_en": "often, frequently"
+  },
+  {
+   "text": "mia",
+   "roman": "mia",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "压缩",
+   "gloss_en": "to squeeze"
+  },
+  {
+   "text": "aso",
+   "roman": "aso",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "耳朵",
+   "gloss_en": "ear"
+  },
+  {
+   "text": "boto",
+   "roman": "boto",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "疲劳",
+   "gloss_en": "lassitude"
+  },
+  {
+   "text": "ya",
+   "roman": "ya",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "疼痛",
+   "gloss_en": "pain"
+  },
+  {
+   "text": "sika",
+   "roman": "sika",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "money, gold"
+  },
+  {
+   "text": "wo",
+   "roman": "wo",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "thou, you (singular)"
+  },
+  {
+   "text": "nua",
+   "roman": "nua",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "兄弟姐妹",
+   "gloss_en": "sibling"
+  },
+  {
+   "text": "ware",
+   "roman": "ware",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "结婚",
+   "gloss_en": "to marry"
+  },
+  {
+   "text": "nika",
+   "roman": "nika",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "短",
+   "gloss_en": "shorts"
+  },
+  {
+   "text": "boro",
+   "roman": "boro",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "游泳",
+   "gloss_en": "to swim"
+  },
+  {
+   "text": "ka",
+   "roman": "ka",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "为了说",
+   "gloss_en": "to say"
+  },
+  {
+   "text": "nom",
+   "roman": "nom",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "喝酒",
+   "gloss_en": "to drink"
+  },
+  {
+   "text": "ama",
+   "roman": "ama",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "对于",
+   "gloss_en": "for"
+  },
+  {
+   "text": "kan",
+   "roman": "kan",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "计数",
+   "gloss_en": "to count"
+  },
+  {
+   "text": "hane",
+   "roman": "hane",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "to open widely"
+  },
+  {
+   "text": "tenten",
+   "roman": "tenten",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "长",
+   "gloss_en": "tall"
+  }
+ ]
+}

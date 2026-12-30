@@ -1,0 +1,991 @@
+{
+ "lang": "ti",
+ "name": "提格里尼亚语",
+ "count": 143,
+ "entries": [
+  {
+   "text": "ጡብ",
+   "roman": "tub",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "砖砖砖",
+   "gloss_en": "brick"
+  },
+  {
+   "text": "መርሓባ",
+   "roman": "marhaba",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "你好",
+   "gloss_en": "hello, hi"
+  },
+  {
+   "text": "ሶኒ",
+   "roman": "soni",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "ሰኑይ (sänuy，“Monday”) 的异体",
+   "gloss_en": "alternative form of ሰኑይ (sänuy, “Monday”)"
+  },
+  {
+   "text": "ሰዋሂሊኛ",
+   "roman": "sawahilina",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "Swahili (language)"
+  },
+  {
+   "text": "ቤት",
+   "roman": "bet",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "房子",
+   "gloss_en": "house"
+  },
+  {
+   "text": "ሓደ",
+   "roman": "hada",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "一个",
+   "gloss_en": "one"
+  },
+  {
+   "text": "ሸሞንተ",
+   "roman": "sammonta",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "八个",
+   "gloss_en": "eight"
+  },
+  {
+   "text": "ሰማንያ",
+   "roman": "samanya",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "八十",
+   "gloss_en": "eighty"
+  },
+  {
+   "text": "ሰኑይ",
+   "roman": "sanuy",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "星期一",
+   "gloss_en": "Monday"
+  },
+  {
+   "text": "ሰሉስ",
+   "roman": "salus",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "星期二",
+   "gloss_en": "Tuesday"
+  },
+  {
+   "text": "ኃሙስ",
+   "roman": "hamus",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "星期四",
+   "gloss_en": "Thursday"
+  },
+  {
+   "text": "ቀዳም",
+   "roman": "kadam",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "星期六",
+   "gloss_en": "Saturday"
+  },
+  {
+   "text": "ሰንበት",
+   "roman": "sanbat",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "星期日",
+   "gloss_en": "Sunday"
+  },
+  {
+   "text": "ለካቲት",
+   "roman": "lakkatit",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "2月",
+   "gloss_en": "February"
+  },
+  {
+   "text": "መጋቢት",
+   "roman": "maggabit",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "时间:",
+   "gloss_en": "March"
+  },
+  {
+   "text": "ሓምለ",
+   "roman": "hamla",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "七月",
+   "gloss_en": "July"
+  },
+  {
+   "text": "ነሓሰ",
+   "roman": "nahasa",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "八月",
+   "gloss_en": "August"
+  },
+  {
+   "text": "መስከረም",
+   "roman": "maskaram",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "9月",
+   "gloss_en": "September"
+  },
+  {
+   "text": "ታኅሣሥ",
+   "roman": "tahsas",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "12月",
+   "gloss_en": "December"
+  },
+  {
+   "text": "ወላዲ",
+   "roman": "waladi",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "亲子",
+   "gloss_en": "parent"
+  },
+  {
+   "text": "ወረ",
+   "roman": "wara",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "新闻",
+   "gloss_en": "news"
+  },
+  {
+   "text": "ወረቐት",
+   "roman": "waraxat",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "纸",
+   "gloss_en": "paper"
+  },
+  {
+   "text": "ወዲ",
+   "roman": "waddi",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "儿子",
+   "gloss_en": "son"
+  },
+  {
+   "text": "ደርሆ",
+   "roman": "darho",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "鸡鸡鸡",
+   "gloss_en": "chicken"
+  },
+  {
+   "text": "ዲን",
+   "roman": "din",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "硫",
+   "gloss_en": "sulphur"
+  },
+  {
+   "text": "ዳሉ",
+   "roman": "dalu",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "pail"
+  },
+  {
+   "text": "ዳስ",
+   "roman": "das",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "ceremonial tent"
+  },
+  {
+   "text": "ዶብ",
+   "roman": "dob",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "边境",
+   "gloss_en": "border"
+  },
+  {
+   "text": "ጃዲ",
+   "roman": "gadi",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "孩子",
+   "gloss_en": "kid"
+  },
+  {
+   "text": "ገመል",
+   "roman": "gamal",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "驼",
+   "gloss_en": "camel"
+  },
+  {
+   "text": "ገንዘብ",
+   "roman": "ganzab",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "钱",
+   "gloss_en": "money"
+  },
+  {
+   "text": "ገዛ",
+   "roman": "gaza",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "房子",
+   "gloss_en": "house"
+  },
+  {
+   "text": "ገጽ",
+   "roman": "gas",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "面部",
+   "gloss_en": "face"
+  },
+  {
+   "text": "ጊፍ",
+   "roman": "gif",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "树",
+   "gloss_en": "bush"
+  },
+  {
+   "text": "ጋን",
+   "roman": "gan",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "猫头鹰",
+   "gloss_en": "owl"
+  },
+  {
+   "text": "ጋንታ",
+   "roman": "ganta",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "团队",
+   "gloss_en": "team"
+  },
+  {
+   "text": "ጋው",
+   "roman": "gaw",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "水池",
+   "gloss_en": "cistern"
+  },
+  {
+   "text": "ጋውና",
+   "roman": "gawna",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "male baboon"
+  },
+  {
+   "text": "ጌጽ",
+   "roman": "ges",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "礼物",
+   "gloss_en": "gift"
+  },
+  {
+   "text": "ጐልማሳ",
+   "roman": "gwalmasa",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "robust"
+  },
+  {
+   "text": "ጐይታ",
+   "roman": "gwayta",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "师父",
+   "gloss_en": "master"
+  },
+  {
+   "text": "ጓል",
+   "roman": "gwal",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "女孩",
+   "gloss_en": "girl"
+  },
+  {
+   "text": "ጡጥ",
+   "roman": "tut",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "cotton, cotton wool"
+  },
+  {
+   "text": "ጤል",
+   "roman": "tel",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "羊",
+   "gloss_en": "goat"
+  },
+  {
+   "text": "ጨርቃማ",
+   "roman": "carkamma",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "a poor beggar"
+  },
+  {
+   "text": "ጨርቃም",
+   "roman": "carkam",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "乞",
+   "gloss_en": "beggar"
+  },
+  {
+   "text": "ጨው",
+   "roman": "caw",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "盐",
+   "gloss_en": "salt"
+  },
+  {
+   "text": "ጫጩት",
+   "roman": "cacut",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "子",
+   "gloss_en": "chick"
+  },
+  {
+   "text": "ጬፍ",
+   "roman": "cef",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "峰会",
+   "gloss_en": "summit"
+  },
+  {
+   "text": "ሃቦብላ",
+   "roman": "habobla",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "whirlwind, violent wind, tempest"
+  },
+  {
+   "text": "ሃካይ",
+   "roman": "hakkay",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "lazy person, loafer, lazybones"
+  },
+  {
+   "text": "ለምጺ",
+   "roman": "lamsi",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "麻疹",
+   "gloss_en": "leprosy"
+  },
+  {
+   "text": "ለምጻም",
+   "roman": "lamsam",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "病",
+   "gloss_en": "leprous"
+  },
+  {
+   "text": "ለፍላፋ",
+   "roman": "laflafa",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "talkative, gossipy"
+  },
+  {
+   "text": "ሉል",
+   "roman": "lul",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "珍珠",
+   "gloss_en": "pearl"
+  },
+  {
+   "text": "ሉሕ",
+   "roman": "luh",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "plank of wood, board"
+  },
+  {
+   "text": "ሊን",
+   "roman": "lin",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "子",
+   "gloss_en": "slime"
+  },
+  {
+   "text": "ሊፍ",
+   "roman": "lif",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "filter"
+  },
+  {
+   "text": "ላምባ",
+   "roman": "lamba",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "油",
+   "gloss_en": "kerosene"
+  },
+  {
+   "text": "ሎሚ",
+   "roman": "lomi",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "今天",
+   "gloss_en": "today"
+  },
+  {
+   "text": "ሑጻ",
+   "roman": "husa",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "沙子",
+   "gloss_en": "sand"
+  },
+  {
+   "text": "ሒነ",
+   "roman": "hina",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "报复",
+   "gloss_en": "revenge, vengeance"
+  },
+  {
+   "text": "ሓረስታይ",
+   "roman": "harastay",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "农民",
+   "gloss_en": "farmer"
+  },
+  {
+   "text": "ሓርማዝ",
+   "roman": "harmaz",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "象",
+   "gloss_en": "elephant"
+  },
+  {
+   "text": "ሓርገጽ",
+   "roman": "hargas",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "鱼",
+   "gloss_en": "crocodile"
+  },
+  {
+   "text": "ሓው",
+   "roman": "haw",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "兄弟",
+   "gloss_en": "brother"
+  },
+  {
+   "text": "ሓውቲ",
+   "roman": "hawti",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "姐姐",
+   "gloss_en": "sister"
+  },
+  {
+   "text": "መርዚ",
+   "roman": "marzi",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "毒药",
+   "gloss_en": "poison"
+  },
+  {
+   "text": "መርዛም",
+   "roman": "marzam",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "毒性",
+   "gloss_en": "poisonous"
+  },
+  {
+   "text": "መቕጠፊ",
+   "roman": "maxtafi",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "刀具",
+   "gloss_en": "scissors"
+  },
+  {
+   "text": "መን",
+   "roman": "man",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "谁",
+   "gloss_en": "who"
+  },
+  {
+   "text": "መንበር",
+   "roman": "manbar",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "椅子",
+   "gloss_en": "chair"
+  },
+  {
+   "text": "መንከስ",
+   "roman": "mankas",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "子",
+   "gloss_en": "chin"
+  },
+  {
+   "text": "መንገዲ",
+   "roman": "mangadi",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "道路",
+   "gloss_en": "road"
+  },
+  {
+   "text": "መኽደኒ",
+   "roman": "maxdani",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "覆盖",
+   "gloss_en": "cover"
+  },
+  {
+   "text": "መዘወር",
+   "roman": "mazawar",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "车轮",
+   "gloss_en": "wheel"
+  },
+  {
+   "text": "መዲድ",
+   "roman": "madid",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "磨石",
+   "gloss_en": "grindstone"
+  },
+  {
+   "text": "መፍለስ",
+   "roman": "maflas",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "鱼",
+   "gloss_en": "warthog"
+  },
+  {
+   "text": "ሙዝ",
+   "roman": "muz",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "香",
+   "gloss_en": "banana"
+  },
+  {
+   "text": "ማል",
+   "roman": "mal",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "牛，牲畜",
+   "gloss_en": "cattle, livestock"
+  },
+  {
+   "text": "ማይ",
+   "roman": "may",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "水",
+   "gloss_en": "water"
+  },
+  {
+   "text": "ሩባ",
+   "roman": "ruba",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "流量",
+   "gloss_en": "stream"
+  },
+  {
+   "text": "ሩዝ",
+   "roman": "ruz",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "子",
+   "gloss_en": "rice"
+  },
+  {
+   "text": "ሬሳ",
+   "roman": "resa",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "尸体",
+   "gloss_en": "corpse"
+  },
+  {
+   "text": "ሱር",
+   "roman": "sur",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "根",
+   "gloss_en": "root"
+  },
+  {
+   "text": "ሱቕታ",
+   "roman": "suxta",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "沉默",
+   "gloss_en": "silence"
+  },
+  {
+   "text": "ሱፍ",
+   "roman": "suf",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "服装",
+   "gloss_en": "suit"
+  },
+  {
+   "text": "ሳጓ",
+   "roman": "sagwa",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "称",
+   "gloss_en": "nickname"
+  },
+  {
+   "text": "ሴፍ",
+   "roman": "sef",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "剑",
+   "gloss_en": "sword"
+  },
+  {
+   "text": "ሶል",
+   "roman": "sol",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "子",
+   "gloss_en": "pad"
+  },
+  {
+   "text": "ሻሂ",
+   "roman": "sahi",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "茶",
+   "gloss_en": "tea"
+  },
+  {
+   "text": "ቀርነብ",
+   "roman": "karnab",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "子",
+   "gloss_en": "eyelash"
+  },
+  {
+   "text": "ቃል",
+   "roman": "kal",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "字",
+   "gloss_en": "word"
+  },
+  {
+   "text": "ቃንዛ",
+   "roman": "kanza",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "疼痛",
+   "gloss_en": "pain"
+  },
+  {
+   "text": "ቃፍላይ",
+   "roman": "kaflay",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "商人",
+   "gloss_en": "merchant"
+  },
+  {
+   "text": "ቆር",
+   "roman": "kor",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "强度",
+   "gloss_en": "strength"
+  },
+  {
+   "text": "ቈለ",
+   "roman": "kwala",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "malicious spirit"
+  },
+  {
+   "text": "ቈርባቦ",
+   "roman": "kwarbabo",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "包",
+   "gloss_en": "bag"
+  },
+  {
+   "text": "ቋንቋ",
+   "roman": "kwankwa",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "语言",
+   "gloss_en": "language"
+  },
+  {
+   "text": "በሮክቶ",
+   "roman": "barokto",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "spotted"
+  },
+  {
+   "text": "ቡን",
+   "roman": "bun",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "咖啡",
+   "gloss_en": "coffee"
+  },
+  {
+   "text": "ባሊቃ",
+   "roman": "baliqa",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "软木",
+   "gloss_en": "cork"
+  },
+  {
+   "text": "ባልደንጓ",
+   "roman": "baldangwa",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "豆子",
+   "gloss_en": "bean"
+  },
+  {
+   "text": "ባርያ",
+   "roman": "barya",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "奴隶",
+   "gloss_en": "slave"
+  },
+  {
+   "text": "ቦታ",
+   "roman": "bota",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "地方",
+   "gloss_en": "place"
+  },
+  {
+   "text": "ተመን",
+   "roman": "taman",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "蛇",
+   "gloss_en": "snake"
+  },
+  {
+   "text": "ተሰሓቢ",
+   "roman": "tasahabi",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "标题",
+   "gloss_en": "object"
+  },
+  {
+   "text": "ታሕታዋይ",
+   "roman": "tahtaway",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "低级",
+   "gloss_en": "inferior"
+  },
+  {
+   "text": "ታሪኽ",
+   "roman": "tarix",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "历史",
+   "gloss_en": "history"
+  },
+  {
+   "text": "ቶክላ",
+   "roman": "tokla",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "狼",
+   "gloss_en": "wolf"
+  },
+  {
+   "text": "ነቢይ",
+   "roman": "nabiy",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "先知",
+   "gloss_en": "prophet"
+  },
+  {
+   "text": "ነዊሕ",
+   "roman": "nawwih",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "长时间",
+   "gloss_en": "long"
+  },
+  {
+   "text": "ከልቢ",
+   "roman": "kalbi",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "狗",
+   "gloss_en": "dog"
+  },
+  {
+   "text": "ከንፈር",
+   "roman": "kanfar",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "嘴唇",
+   "gloss_en": "lip"
+  },
+  {
+   "text": "ኩክ",
+   "roman": "kuk",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "桃子",
+   "gloss_en": "peach"
+  },
+  {
+   "text": "ኬር",
+   "roman": "ker",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "merciful"
+  },
+  {
+   "text": "ኳትራ",
+   "roman": "kwatra",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "wild dove"
+  },
+  {
+   "text": "ኳክ",
+   "roman": "kwak",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "乌",
+   "gloss_en": "crow"
+  },
+  {
+   "text": "ጻጸ",
+   "roman": "sasa",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "蚂",
+   "gloss_en": "ant"
+  },
+  {
+   "text": "ፋስ",
+   "roman": "fas",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "斧头",
+   "gloss_en": "axe"
+  },
+  {
+   "text": "ፈረስ",
+   "roman": "faras",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "马",
+   "gloss_en": "horse"
+  },
+  {
+   "text": "ፀሊም",
+   "roman": "sallim",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "ጸሊ፟ም (ṣällim) 的另一种拼写",
+   "gloss_en": "alternative spelling of ጸሊ፟ም (ṣällim)"
+  },
+  {
+   "text": "ሰላም",
+   "roman": "salam",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "和平",
+   "gloss_en": "peace"
+  },
+  {
+   "text": "ሓወ",
+   "roman": "hawa",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "ሓው (ḥaw) 的异体",
+   "gloss_en": "alternative form of ሓው (ḥaw)"
+  },
+  {
+   "text": "ወርሒ",
+   "roman": "warhi",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "月",
+   "gloss_en": "month"
+  },
+  {
+   "text": "ደም",
+   "roman": "dam",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "血",
+   "gloss_en": "blood"
+  },
+  {
+   "text": "ላም",
+   "roman": "lam",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "牛",
+   "gloss_en": "cow"
+  },
+  {
+   "text": "ሶር",
+   "roman": "sor",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "castrated goat"
+  },
+  {
+   "text": "ተኹላ",
+   "roman": "taxula",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "一只狼",
+   "gloss_en": "a wolf"
+  },
+  {
+   "text": "ለይቲ",
+   "roman": "layti",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "晚上",
+   "gloss_en": "night"
+  },
+  {
+   "text": "ዘመን",
+   "roman": "zaman",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "年龄，时代",
+   "gloss_en": "age, epoch"
+  },
+  {
+   "text": "መስጊድ",
+   "roman": "masgid",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "清真寺",
+   "gloss_en": "mosque"
+  },
+  {
+   "text": "ቢጫ",
+   "roman": "bica",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "黄色",
+   "gloss_en": "yellow"
+  },
+  {
+   "text": "ሰማያዊ",
+   "roman": "samayawi",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "蓝色",
+   "gloss_en": "blue"
+  },
+  {
+   "text": "ሰማይ",
+   "roman": "samay",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "天堂",
+   "gloss_en": "heaven"
+  },
+  {
+   "text": "ሰበይቲ",
+   "roman": "sabayti",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "女人",
+   "gloss_en": "woman"
+  },
+  {
+   "text": "ካርታ",
+   "roman": "karta",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "图",
+   "gloss_en": "map"
+  },
+  {
+   "text": "መጽሓፍ",
+   "roman": "mashaf",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "书籍",
+   "gloss_en": "book"
+  },
+  {
+   "text": "ሰለስተ",
+   "roman": "salasta",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "其他",
+   "gloss_en": "three"
+  },
+  {
+   "text": "ሓሙሽተ",
+   "roman": "hammusta",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "五个",
+   "gloss_en": "five"
+  },
+  {
+   "text": "ቀዳማይ",
+   "roman": "kaddamay",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "首先",
+   "gloss_en": "first"
+  },
+  {
+   "text": "ከተማ",
+   "roman": "katama",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "城市",
+   "gloss_en": "city, town"
+  },
+  {
+   "text": "ጠረጴዛ",
+   "roman": "tarapeza",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "桌子",
+   "gloss_en": "table"
+  }
+ ]
+}

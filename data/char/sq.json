@@ -1,7 +1,7 @@
 {
  "lang": "sq",
  "name": "阿尔巴尼亚语",
- "count": 26,
+ "count": 30,
  "source": "词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）",
  "entries": [
   {
@@ -158,6 +158,30 @@
    "text": "ë",
    "roman": [
     "e"
+   ]
+  },
+  {
+   "text": "â",
+   "roman": [
+    "a"
+   ]
+  },
+  {
+   "text": "x",
+   "roman": [
+    "x"
+   ]
+  },
+  {
+   "text": "ê",
+   "roman": [
+    "e"
+   ]
+  },
+  {
+   "text": "ô",
+   "roman": [
+    "o"
    ]
   }
  ]

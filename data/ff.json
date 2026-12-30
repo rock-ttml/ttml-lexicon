@@ -1,0 +1,915 @@
+{
+ "lang": "ff",
+ "name": "富拉语",
+ "count": 139,
+ "entries": [
+  {
+   "text": "deppuru",
+   "roman": "deppuru",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "子",
+   "gloss_en": "hyena"
+  },
+  {
+   "text": "abada",
+   "roman": "abada",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "没有",
+   "gloss_en": "never"
+  },
+  {
+   "text": "o",
+   "roman": "o",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "the (when it follows the noun)"
+  },
+  {
+   "text": "Mali",
+   "roman": "mali",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "马里 (西非的一个国家)",
+   "gloss_en": "Mali (a country in West Africa)"
+  },
+  {
+   "text": "an",
+   "roman": "an",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "am (my) 的异体",
+   "gloss_en": "alternative form of am (my)"
+  },
+  {
+   "text": "to",
+   "roman": "to",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "in, at, to"
+  },
+  {
+   "text": "bee",
+   "roman": "bee",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "it must, it is necessary that"
+  },
+  {
+   "text": "tan",
+   "roman": "tan",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "只有",
+   "gloss_en": "only"
+  },
+  {
+   "text": "hello",
+   "roman": "hello",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "a page"
+  },
+  {
+   "text": "ba",
+   "roman": "ba",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "问答粒子",
+   "gloss_en": "interrogative particle"
+  },
+  {
+   "text": "suka",
+   "roman": "suka",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "young man, young person"
+  },
+  {
+   "text": "tiga",
+   "roman": "tiga",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "子",
+   "gloss_en": "peanut"
+  },
+  {
+   "text": "law",
+   "roman": "law",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "早期",
+   "gloss_en": "early"
+  },
+  {
+   "text": "ye",
+   "roman": "ye",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "因此",
+   "gloss_en": "so, therefore"
+  },
+  {
+   "text": "e",
+   "roman": "e",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "其他",
+   "gloss_en": "and"
+  },
+  {
+   "text": "am",
+   "roman": "am",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "我的",
+   "gloss_en": "my"
+  },
+  {
+   "text": "ton",
+   "roman": "ton",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "there, over there"
+  },
+  {
+   "text": "arma",
+   "roman": "arma",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "forms the future tense"
+  },
+  {
+   "text": "jam",
+   "roman": "jam",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "和平",
+   "gloss_en": "peace"
+  },
+  {
+   "text": "geese",
+   "roman": "geese",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "yeeso 的复数",
+   "gloss_en": "plural of yeeso"
+  },
+  {
+   "text": "kala",
+   "roman": "kala",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "each, every, all"
+  },
+  {
+   "text": "nano",
+   "roman": "nano",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "左边",
+   "gloss_en": "left"
+  },
+  {
+   "text": "dental",
+   "roman": "dental",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "union, confederation, rally"
+  },
+  {
+   "text": "ut",
+   "roman": "ut",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "八月",
+   "gloss_en": "August"
+  },
+  {
+   "text": "ko",
+   "roman": "ko",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "the (when it follows the noun)"
+  },
+  {
+   "text": "le",
+   "roman": "le",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "as for, truly"
+  },
+  {
+   "text": "kine",
+   "roman": "kine",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "鼻子",
+   "gloss_en": "nose"
+  },
+  {
+   "text": "tata",
+   "roman": "tata",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "tata (a defensive city wall)"
+  },
+  {
+   "text": "tun",
+   "roman": "tun",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "只有",
+   "gloss_en": "only"
+  },
+  {
+   "text": "-id",
+   "roman": "id",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "makes verbs associative"
+  },
+  {
+   "text": "-in",
+   "roman": "in",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "makes verbs causative"
+  },
+  {
+   "text": "keso",
+   "roman": "keso",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "新的",
+   "gloss_en": "new"
+  },
+  {
+   "text": "puro",
+   "roman": "puro",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "灰色",
+   "gloss_en": "grey"
+  },
+  {
+   "text": "amo",
+   "roman": "amo",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "洪水",
+   "gloss_en": "flood"
+  },
+  {
+   "text": "dow",
+   "roman": "dow",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "上面",
+   "gloss_en": "above, over"
+  },
+  {
+   "text": "nan",
+   "roman": "nan",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "marks the preterite tense"
+  },
+  {
+   "text": "horde",
+   "roman": "horde",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "鱼",
+   "gloss_en": "calabash"
+  },
+  {
+   "text": "wane",
+   "roman": "wane",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "a cow with a brown hide"
+  },
+  {
+   "text": "-t",
+   "roman": "t",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "indicates that the verb is repeated"
+  },
+  {
+   "text": "ki",
+   "roman": "ki",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "the (when it follows the noun)"
+  },
+  {
+   "text": "ley",
+   "roman": "ley",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "在",
+   "gloss_en": "in"
+  },
+  {
+   "text": "woo",
+   "roman": "woo",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "it is said that, it seems that"
+  },
+  {
+   "text": "cardi",
+   "roman": "cardi",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "银",
+   "gloss_en": "silver"
+  },
+  {
+   "text": "ka",
+   "roman": "ka",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "to, in, at"
+  },
+  {
+   "text": "baka",
+   "roman": "baka",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "tunic, boubou, agbada"
+  },
+  {
+   "text": "ndiyam",
+   "roman": "ndiyam",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "水",
+   "gloss_en": "water"
+  },
+  {
+   "text": "Fulfulde",
+   "roman": "fulfulde",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "Fula language"
+  },
+  {
+   "text": "Pullo",
+   "roman": "pullo",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "a member of the Fula people"
+  },
+  {
+   "text": "mande",
+   "roman": "mande",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "什么时候?",
+   "gloss_en": "when?"
+  },
+  {
+   "text": "ballal",
+   "roman": "ballal",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "help, aid"
+  },
+  {
+   "text": "foto",
+   "roman": "foto",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "how many people"
+  },
+  {
+   "text": "tasa",
+   "roman": "tasa",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "黄铜",
+   "gloss_en": "brass"
+  },
+  {
+   "text": "sababu",
+   "roman": "sababu",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "reason, cause, motive"
+  },
+  {
+   "text": "riba",
+   "roman": "riba",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "benefit, profit"
+  },
+  {
+   "text": "beccal",
+   "roman": "beccal",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "肋骨",
+   "gloss_en": "rib"
+  },
+  {
+   "text": "maayo",
+   "roman": "maayo",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "河流",
+   "gloss_en": "river"
+  },
+  {
+   "text": "fundu",
+   "roman": "fundu",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "尘埃",
+   "gloss_en": "dust"
+  },
+  {
+   "text": "tato",
+   "roman": "tato",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "其他",
+   "gloss_en": "three"
+  },
+  {
+   "text": "hari",
+   "roman": "hari",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "particle marking the preterite"
+  },
+  {
+   "text": "kono",
+   "roman": "kono",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "但，然而",
+   "gloss_en": "but, however"
+  },
+  {
+   "text": "marga",
+   "roman": "marga",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "store, shop, depot"
+  },
+  {
+   "text": "alati",
+   "roman": "alati",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "星期日",
+   "gloss_en": "Sunday"
+  },
+  {
+   "text": "himo",
+   "roman": "himo",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "third person singular;long form he/she"
+  },
+  {
+   "text": "baaru",
+   "roman": "baaru",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "quiver (for arrows)"
+  },
+  {
+   "text": "teko",
+   "roman": "teko",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "咳",
+   "gloss_en": "whooping cough"
+  },
+  {
+   "text": "muk",
+   "roman": "muk",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "没有",
+   "gloss_en": "never"
+  },
+  {
+   "text": "irin",
+   "roman": "irin",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "genus, species, sort"
+  },
+  {
+   "text": "ngulu",
+   "roman": "ngulu",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "燃烧",
+   "gloss_en": "fire"
+  },
+  {
+   "text": "Bamako",
+   "roman": "bamako",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "Bamako (the capital city of Mali)"
+  },
+  {
+   "text": "yila",
+   "roman": "yila",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "wit, intelligence, conscience"
+  },
+  {
+   "text": "fajo",
+   "roman": "fajo",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "possibility, chance"
+  },
+  {
+   "text": "jalo",
+   "roman": "jalo",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "hoe, hoe blade"
+  },
+  {
+   "text": "sorbo",
+   "roman": "sorbo",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "courtship"
+  },
+  {
+   "text": "no",
+   "roman": "no",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "怎么办?",
+   "gloss_en": "how?"
+  },
+  {
+   "text": "labbo",
+   "roman": "labbo",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "woodworker"
+  },
+  {
+   "text": "ella",
+   "roman": "ella",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "flaw, blemish, vice, defect"
+  },
+  {
+   "text": "sondu",
+   "roman": "sondu",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "鸟",
+   "gloss_en": "bird"
+  },
+  {
+   "text": "mee",
+   "roman": "mee",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "五月",
+   "gloss_en": "May"
+  },
+  {
+   "text": "laana",
+   "roman": "laana",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "船舶，船只",
+   "gloss_en": "boat, ship, vessel"
+  },
+  {
+   "text": "tuma",
+   "roman": "tuma",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "when, at the time that"
+  },
+  {
+   "text": "jonta",
+   "roman": "jonta",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "现在",
+   "gloss_en": "now"
+  },
+  {
+   "text": "nagge",
+   "roman": "nagge",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "牛",
+   "gloss_en": "cow"
+  },
+  {
+   "text": "balli",
+   "roman": "balli",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "ballal 的复数",
+   "gloss_en": "plural of ballal"
+  },
+  {
+   "text": "gite",
+   "roman": "gite",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "yitere 的复数",
+   "gloss_en": "plural of yitere"
+  },
+  {
+   "text": "golle",
+   "roman": "golle",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "work, occupation, job, task"
+  },
+  {
+   "text": "colte",
+   "roman": "colte",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "2月",
+   "gloss_en": "February"
+  },
+  {
+   "text": "alaa",
+   "roman": "alaa",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "there is not, there is no"
+  },
+  {
+   "text": "jukka",
+   "roman": "jukka",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "To poke, to pierce"
+  },
+  {
+   "text": "juma",
+   "roman": "juma",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "星期五",
+   "gloss_en": "Friday"
+  },
+  {
+   "text": "salli",
+   "roman": "salli",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "cantor, muezzin"
+  },
+  {
+   "text": "saan",
+   "roman": "saan",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "tapeworm"
+  },
+  {
+   "text": "noone",
+   "roman": "noone",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "sort, type, kind"
+  },
+  {
+   "text": "laadi",
+   "roman": "laadi",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "tomb, grave"
+  },
+  {
+   "text": "hinaa",
+   "roman": "hinaa",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "it is not, is not"
+  },
+  {
+   "text": "nge",
+   "roman": "nge",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "the (when it follows the noun)"
+  },
+  {
+   "text": "morso",
+   "roman": "morso",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "七月",
+   "gloss_en": "July"
+  },
+  {
+   "text": "kurus",
+   "roman": "kurus",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "祈祷珠",
+   "gloss_en": "prayer beads"
+  },
+  {
+   "text": "kahi",
+   "roman": "kahi",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "African mahogany (Khaya senegalensis)"
+  },
+  {
+   "text": "konu",
+   "roman": "konu",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "hoard, throng, mob"
+  },
+  {
+   "text": "malfa",
+   "roman": "malfa",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "gun, firearm"
+  },
+  {
+   "text": "arano",
+   "roman": "arano",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "eldest"
+  },
+  {
+   "text": "simo",
+   "roman": "simo",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "泥",
+   "gloss_en": "cement"
+  },
+  {
+   "text": "arsi",
+   "roman": "arsi",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "the divine throne, sky, heavens"
+  },
+  {
+   "text": "-it",
+   "roman": "it",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "give repetitive meaning to verbs"
+  },
+  {
+   "text": "soko",
+   "roman": "soko",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "如果",
+   "gloss_en": "if"
+  },
+  {
+   "text": "gorko",
+   "roman": "gorko",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "男",
+   "gloss_en": "man, male"
+  },
+  {
+   "text": "debbo",
+   "roman": "debbo",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "女",
+   "gloss_en": "woman, female"
+  },
+  {
+   "text": "nguurndam",
+   "roman": "nguurndam",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "生命",
+   "gloss_en": "life"
+  },
+  {
+   "text": "deftere",
+   "roman": "deftere",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "book (collection of sheets of paper)"
+  },
+  {
+   "text": "defte",
+   "roman": "defte",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "deftere 的复数",
+   "gloss_en": "plural of deftere"
+  },
+  {
+   "text": "tati",
+   "roman": "tati",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "其他",
+   "gloss_en": "three"
+  },
+  {
+   "text": "nayi",
+   "roman": "nayi",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "其他",
+   "gloss_en": "four"
+  },
+  {
+   "text": "joyi",
+   "roman": "joyi",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "五个",
+   "gloss_en": "five"
+  },
+  {
+   "text": "njoyo",
+   "roman": "njoyo",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "五个",
+   "gloss_en": "five"
+  },
+  {
+   "text": "nayo",
+   "roman": "nayo",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "其他",
+   "gloss_en": "four"
+  },
+  {
+   "text": "Haalpulaar",
+   "roman": "haalpulaar",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "a person who speaks Pulaar or Pular"
+  },
+  {
+   "text": "Haalpulaar'en",
+   "roman": "haalpulaar'en",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "Haalpulaar 的复数",
+   "gloss_en": "plural of Haalpulaar"
+  },
+  {
+   "text": "nofuru",
+   "roman": "nofuru",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "耳朵",
+   "gloss_en": "ear"
+  },
+  {
+   "text": "noppi",
+   "roman": "noppi",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "nofuru 的复数",
+   "gloss_en": "plural of nofuru"
+  },
+  {
+   "text": "yitere",
+   "roman": "yitere",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "eye (organ used for seeing)"
+  },
+  {
+   "text": "wolde",
+   "roman": "wolde",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "army, war"
+  },
+  {
+   "text": "aadi",
+   "roman": "aadi",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "covenant, pact"
+  },
+  {
+   "text": "aadiiji",
+   "roman": "aadiiji",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "aadi 的复数",
+   "gloss_en": "plural of aadi"
+  },
+  {
+   "text": "feccere",
+   "roman": "feccere",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "part (fraction of a whole)"
+  },
+  {
+   "text": "pecce",
+   "roman": "pecce",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "feccere 的复数",
+   "gloss_en": "plural of feccere"
+  },
+  {
+   "text": "maleyka",
+   "roman": "maleyka",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "angel (messenger from a deity)"
+  },
+  {
+   "text": "maleykaaji",
+   "roman": "maleykaaji",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "maleyka 的复数",
+   "gloss_en": "plural of maleyka"
+  },
+  {
+   "text": "yamiroore",
+   "roman": "yamiroore",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "命令",
+   "gloss_en": "command, order"
+  },
+  {
+   "text": "jamirooje",
+   "roman": "jamirooje",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "yamiroore 的复数",
+   "gloss_en": "plural of yamiroore"
+  },
+  {
+   "text": "ruuhu",
+   "roman": "ruuhu",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "spirit (supernatural being)"
+  },
+  {
+   "text": "ruuhuuji",
+   "roman": "ruuhuuji",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "ruuhu 的复数",
+   "gloss_en": "plural of ruuhu"
+  },
+  {
+   "text": "lekki",
+   "roman": "lekki",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "树木",
+   "gloss_en": "tree"
+  },
+  {
+   "text": "kisan",
+   "roman": "kisan",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "立即",
+   "gloss_en": "immediately"
+  },
+  {
+   "text": "marke",
+   "roman": "marke",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "疫苗接种",
+   "gloss_en": "vaccination"
+  },
+  {
+   "text": "siilo",
+   "roman": "siilo",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "十一月",
+   "gloss_en": "January"
+  },
+  {
+   "text": "haa",
+   "roman": "haa",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "until"
+  },
+  {
+   "text": "jetti",
+   "roman": "jetti",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "jeetati (eight) 的异体",
+   "gloss_en": "alternative form of jeetati (eight)"
+  },
+  {
+   "text": "kersa",
+   "roman": "kersa",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "disgrace, scandal"
+  },
+  {
+   "text": "tenen",
+   "roman": "tenen",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "星期一",
+   "gloss_en": "Monday"
+  }
+ ]
+}

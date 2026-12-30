@@ -1,7 +1,7 @@
 {
  "lang": "eu",
  "name": "巴斯克语",
- "count": 22,
+ "count": 28,
  "source": "词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）",
  "entries": [
   {
@@ -134,6 +134,42 @@
    "text": "z",
    "roman": [
     "z"
+   ]
+  },
+  {
+   "text": "c",
+   "roman": [
+    "c"
+   ]
+  },
+  {
+   "text": "q",
+   "roman": [
+    "q"
+   ]
+  },
+  {
+   "text": "w",
+   "roman": [
+    "w"
+   ]
+  },
+  {
+   "text": "y",
+   "roman": [
+    "y"
+   ]
+  },
+  {
+   "text": "ñ",
+   "roman": [
+    "n"
+   ]
+  },
+  {
+   "text": "ü",
+   "roman": [
+    "u"
    ]
   }
  ]
