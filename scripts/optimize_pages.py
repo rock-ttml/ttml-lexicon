@@ -23,7 +23,6 @@ NAV_BUTTONS = [
     ("工具站", "https://rock-ttml.github.io/ttml-editor/", "nav-tool.svg", "#fa2d48"),
     ("歌词库", "https://github.com/rock-ttml/ttml-lyrics", "nav-lyrics.svg", "#7dd3fc"),
     ("词库网页", "https://rock-ttml.github.io/ttml-lexicon/", "nav-lexicon.svg", "#fa2d48"),
-    ("大陆镜像", "https://modelscope.cn/studios/rockdev2003/ttml-lexicon", "nav-mirror.svg", "#4ade80"),
     ("统计", "STATS.md", "nav-stats.svg", "#a1a1aa"),
     ("抓包日志", "logs/fetch/latest.md", "nav-fetch-log.svg", "#facc15"),
     ("巡查日志", "logs/self-check/latest.md", "nav-self-check.svg", "#4ade80"),
@@ -80,8 +79,6 @@ README_SECTIONS_20261229 = {
 | 闽南语 | 250 / 1,627，最低：罗马字条目源里无匹配释义，如实留空显示「—」，每日回填继续试 |
 
 没有真释义就不显示，绝不拿原文或英文冒充翻译。
-
-**大陆镜像（魔搭）**：词库展示页 [ModelScope 创空间](https://modelscope.cn/studios/rockdev2003/ttml-lexicon)，中国大陆免 VPN 直连（手动上传版，可能晚于本仓库，同步需手动更新或工作流推送）；工具页大陆镜像 [魔搭 TTML Editor](https://modelscope.cn/studios/rockdev2003/ttml-editor)。
 
 **加速镜像**：工具拉词表走大陆免 VPN 镜像链 jsDelivr → gcore → fastly → gh-proxy → raw 兜底，任一超时自动切下一个；新词条进镜像可能延迟数小时，索引 sha 校验防旧数据覆盖本机学习。
 
@@ -155,6 +152,9 @@ def optimize_index_html(index, check=False):
         s = re.sub(r"<!-- lexicon-page-auto:[^>]*-->", marker, s, count=1)
     else:
         s = s.replace("</head>", marker + "</head>", 1)
+    # 展示页定版自愈(2026-12-30):列表默认折叠(details.sec 默认收起,点展开才看),标题不用 emoji
+    for _e in ("🆕 ","✨ ","🔍 ","🌐 ","📚 "):
+        s = s.replace(_e, "")
     # 四列表格定版自愈：原文|翻译|音译|语言，每日工作流跑到这里自动保持，不回退旧三列
     for old_h, new_h in [
         ("<th>日期</th><th>语言</th><th>词</th><th>读音</th><th>来源</th>",

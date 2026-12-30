@@ -1,5 +1,5 @@
 <!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
-<meta name="description" content="TTML Lexicon AI 注音词库：中国方言与国际语言，126,674 条词表（去重）、60,229 字单字表（去重），覆盖 46/46 种注音语言，每天自动抓包与自我升级。更新 2026-12-30。"><title>TTML Lexicon · AI 注音词库</title><link rel="icon" href="assets/logo-rounded.svg">
+<meta name="description" content="TTML Lexicon AI 注音词库：中国方言与国际语言，126,261 条词表（去重）、60,078 字单字表（去重），覆盖 46/46 种注音语言，每天自动抓包与自我升级。更新 2026-12-30。"><title>TTML Lexicon · AI 注音词库</title><link rel="icon" href="assets/logo-rounded.svg">
 <style>
 *{box-sizing:border-box}body{margin:0;font-family:-apple-system,"PingFang SC","Microsoft YaHei",sans-serif;background:#0b0b10;color:#f5f5f7}
 .wrap{max-width:980px;margin:auto;padding:20px 16px 60px}header{text-align:center;padding:18px 0 8px}
@@ -7,7 +7,7 @@ header img{width:84px;height:84px;border-radius:20px}h1{margin:10px 0 4px;font-s
 .stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:10px;margin:18px 0}
 .card{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.1);border-radius:16px;padding:14px;backdrop-filter:blur(14px)}
 .card b{font-size:22px;display:block}.card span{color:#a1a1aa;font-size:13px}
-h2{margin:26px 0 10px;font-size:19px}.badge{display:inline-block;background:#fa2d48;color:#fff;border-radius:999px;padding:1px 9px;font-size:12px;vertical-align:2px}
+h2{margin:26px 0 10px;font-size:19px}details.sec{margin:18px 0}details.sec>summary{cursor:pointer;list-style:none;display:flex;align-items:center;gap:10px;font-size:19px;font-weight:700;padding:14px 16px;border:1px solid rgba(255,255,255,.1);border-radius:16px;background:rgba(255,255,255,.06)}details.sec>summary::-webkit-details-marker{display:none}details.sec>summary:after{content:"展开";margin-left:auto;font-size:13px;font-weight:500;color:#a1a1aa;border:1px solid rgba(255,255,255,.16);border-radius:999px;padding:3px 12px}details.sec[open]>summary:after{content:"收起"}details.sec>.secbody{margin-top:12px}.badge{display:inline-block;background:#fa2d48;color:#fff;border-radius:999px;padding:1px 9px;font-size:12px;vertical-align:2px}
 input,select{width:100%;padding:12px 14px;border-radius:999px;border:1px solid rgba(255,255,255,.16);background:rgba(255,255,255,.07);color:#fff;font-size:16px;outline:none}
 .row{display:flex;gap:10px}.row select{width:38%}.chips{display:flex;flex-wrap:wrap;gap:8px}
 .chip{border:1px solid rgba(255,255,255,.16);background:rgba(255,255,255,.06);color:#fff;border-radius:999px;padding:7px 12px;cursor:pointer;font-size:14px}
@@ -17,7 +17,7 @@ th{color:#a1a1aa;font-weight:500}.roman{color:#7dd3fc}.muted{color:#a1a1aa;font-
 a{color:#fa2d48;text-decoration:none}.links{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
 .links a{border:1px solid rgba(255,255,255,.16);padding:7px 13px;border-radius:999px;color:#fff;background:rgba(255,255,255,.06);font-size:14px}
 .empty{color:#a1a1aa;padding:14px 0}@media(max-width:560px){.row{flex-direction:column}.row select{width:100%}table{font-size:13px}td,th{padding:7px 4px}td:last-child,th:last-child{white-space:nowrap}td:last-child .muted{font-size:11px}}
-</style><!-- lexicon-page-auto:2026-12-30 word=126674 char=60229 covered=46/46 --></head><body><div class="wrap">
+</style><!-- lexicon-page-auto:2026-12-30 word=126261 char=60078 covered=46/46 --></head><body><div class="wrap">
 <header><a href="https://rock-ttml.github.io/ttml-lexicon/"><img src="assets/logo-rounded.svg" alt="TTML Lexicon"></a>
 <h1>TTML Lexicon · AI 注音词库</h1><div class="sub">中国方言 + 国际语言 · 每天自动抓包、自我升级 · 点语言浏览，表格按原文 · 翻译 · 音译 · 语言四列展示</div>
 <div class="links" style="justify-content:center">
@@ -27,24 +27,22 @@ a{color:#fa2d48;text-decoration:none}.links{display:flex;flex-wrap:wrap;gap:8px;
 
 <div class="stats" id="stats"></div>
 
-<h2>🆕 最近新增 <span class="badge" id="recentCount"></span></h2>
-<div class="card"><table><thead><tr><th>原文</th><th>翻译</th><th>音译</th><th>语言</th></tr></thead><tbody id="recent"></tbody></table>
-<div class="muted" id="recentNote"></div></div>
+<details class="sec"><summary>最近新增 <span class="badge" id="recentCount"></span></summary><div class="secbody"><div class="card"><table><thead><tr><th>原文</th><th>翻译</th><th>音译</th><th>语言</th></tr></thead><tbody id="recent"></tbody></table>
+<div class="muted" id="recentNote"></div></div></div></details>
 
-<h2>✨ 优化变化（择优 / 淘汰）</h2>
-<div class="card" id="changes">加载中…</div>
+<details class="sec"><summary>优化变化（择优 / 淘汰）</summary><div class="secbody"><div class="card" id="changes">加载中…</div></div></details>
 
-<h2>🔍 搜索词库</h2>
+<h2>搜索词库</h2>
 <div class="row"><input id="q" placeholder="搜原文、翻译或音译，如 蝴蝶 / mais / hedonist" autocomplete="off">
 <select id="scope"><option value="all">全部词表</option></select></div>
 <div id="result" class="muted" style="margin-top:10px">输入关键词搜索；或点下方语言浏览样例。</div>
 
-<h2>🌐 各语言词表</h2><div class="chips" id="langs"></div>
+<details class="sec"><summary>各语言词表</summary><div class="secbody"><div class="chips" id="langs"></div>
 <div class="card" style="margin-top:12px"><div id="langTitle" style="font-weight:600;margin-bottom:6px">选一种语言</div>
 <table><thead><tr><th>原文</th><th>翻译</th><th>音译</th><th>语言</th></tr></thead><tbody id="samples"></tbody></table>
-<div class="muted" id="langNote"></div></div>
+<div class="muted" id="langNote"></div></div></div></details>
 
-<h2>📚 单字读音表</h2><div class="chips" id="chars"></div>
+<details class="sec"><summary>单字读音表</summary><div class="secbody"><div class="chips" id="chars"></div></div></details>
 <p class="muted">数据来源：维基词典 kaikki（CC BY-SA 4.0）、汉字音典 MCPDict（MIT）、小学堂吴语资料库（PDM）、工具内置表与用户贡献。每天北京时间 08:30 自动抓包新增、自我升级择优淘汰，本页随仓库数据实时更新。</p>
 </div>
 <script>
