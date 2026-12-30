@@ -156,6 +156,19 @@ def optimize_index_html(index, check=False):
     # optimize 只更新 meta/标记,不覆盖页面结构;旧统计卡片网格与顶部链接行不得回流
     # 折叠区为自制抽屉(.drawer),不用原生 details;每日链不得回退
     s = s.replace('class="drawer glass open"', 'class="drawer glass"')
+    # 下拉菜单层叠自愈(2026-12-30):抽屉毛玻璃(backdrop-filter)自成层叠上下文,
+    # 后写的抽屉会盖住搜索区里的菜单;搜索区抬到最高层,菜单实色深底不透,
+    # 「全部」箭头 22px 圆形底 chevron 与抽屉同款
+    if "scope-menu-fix-20261230" not in s:
+        s = s.replace("</style>",
+            "/* scope-menu-fix-20261230 下拉最高层+实色底+圆圈箭头同抽屉 */\n"
+            ".search{position:relative;z-index:60}\n"
+            "#result,.drawer{position:relative;z-index:1}\n"
+            ".scopewrap{z-index:61}\n"
+            ".scopemenu{z-index:999;background:#1c1c24;backdrop-filter:none;-webkit-backdrop-filter:none}\n"
+            ".scopebtn .chev{width:22px;height:22px;background:rgba(255,255,255,.1);"
+            "border:1px solid rgba(255,255,255,.28);border-radius:50%}\n"
+            "</style>", 1)
     # 统计行对齐自愈(2026-12-30):拆两行均衡、日期 nowrap 不被拆行,卡片左右边距一致
     s = s.replace(".statline{text-align:center;color:#8e8e96;font-size:13px;margin:8px 0 22px}",
                   ".statline{text-align:center;color:#8e8e96;font-size:13px;line-height:1.75;margin:10px 0 22px}.statline span{white-space:nowrap}")
