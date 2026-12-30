@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-29",
+ "generated": "2026-12-30",
  "tool": "https://rock-ttml.github.io/ttml-editor/",
  "stats": {
   "word_langs": 86,
@@ -702,8 +702,8 @@
    "name": "普通话",
    "count": 3000,
    "file": "data/zh.json",
-   "sha256": "c80036a705d3c292",
-   "bytes": 495795
+   "sha256": "3c1c7556b3681130",
+   "bytes": 495867
   },
   {
    "lang": "zu",
