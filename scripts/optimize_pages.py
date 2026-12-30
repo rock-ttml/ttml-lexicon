@@ -24,6 +24,7 @@ NAV_BUTTONS = [
     ("歌词库", "https://github.com/rock-ttml/ttml-lyrics", "nav-lyrics.svg", "#7dd3fc"),
     ("词库网页", "https://rock-ttml.github.io/ttml-lexicon/", "nav-lexicon.svg", "#fa2d48"),
     ("大陆镜像", "https://modelscope.cn/studios/rockdev2003/ttml-lexicon", "nav-mirror.svg", "#4ade80"),
+    ("Cloudflare", "https://ttml-lexicon.pages.dev", "nav-cloudflare.svg", "#f6821f"),
     ("统计", "STATS.md", "nav-stats.svg", "#a1a1aa"),
     ("抓包日志", "logs/fetch/latest.md", "nav-fetch-log.svg", "#facc15"),
     ("巡查日志", "logs/self-check/latest.md", "nav-self-check.svg", "#4ade80"),
@@ -80,6 +81,8 @@ README_SECTIONS_20261229 = {
 | 闽南语 | 250 / 1,627，最低：罗马字条目源里无匹配释义，如实留空显示「—」，每日回填继续试 |
 
 没有真释义就不显示，绝不拿原文或英文冒充翻译。
+
+**Cloudflare 入口**：[词库页](https://ttml-lexicon.pages.dev) · [工具页](https://ttml-editor-e07.pages.dev)，海外入口、大陆直连不保证，关联仓库自动部署。
 
 **加速镜像**：工具拉词表走大陆免 VPN 镜像链 jsDelivr → gcore → fastly → gh-proxy → raw 兜底，任一超时自动切下一个；新词条进镜像可能延迟数小时，索引 sha 校验防旧数据覆盖本机学习。
 
