@@ -156,6 +156,13 @@ def optimize_index_html(index, check=False):
     # optimize 只更新 meta/标记,不覆盖页面结构;旧统计卡片网格与顶部链接行不得回流
     # 折叠区为自制抽屉(.drawer),不用原生 details;每日链不得回退
     s = s.replace('class="drawer glass open"', 'class="drawer glass"')
+    # 统计行对齐自愈(2026-12-30):拆两行均衡、日期 nowrap 不被拆行,卡片左右边距一致
+    s = s.replace(".statline{text-align:center;color:#8e8e96;font-size:13px;margin:8px 0 22px}",
+                  ".statline{text-align:center;color:#8e8e96;font-size:13px;line-height:1.75;margin:10px 0 22px}.statline span{white-space:nowrap}")
+    s = s.replace("种语言 · 单字", "种语言</span> · <span>单字")
+    s = s.replace("字 · 注音覆盖", "字</span><br><span>注音覆盖")
+    s = s.replace(" · 更新 ${esc(idx.generated)}</div>", "</span> · <span>更新 ${esc(idx.generated)}</span></div>")
+    s = s.replace('<div class="statline">${tables', '<div class="statline"><span>${tables')
     # 展示页定版自愈(2026-12-30):列表默认折叠(details.sec 默认收起,点展开才看),标题不用 emoji
     for _e in ("🆕 ","✨ ","🔍 ","🌐 ","📚 "):
         s = s.replace(_e, "")
