@@ -266,6 +266,132 @@
    "date": "2026-12-30",
    "lang": "ru",
    "name": "俄语",
+   "text": "в",
+   "roman": "v",
+   "source": "contrib:zjbenjamin",
+   "type": "贡献新增"
+  },
+  {
+   "date": "2026-12-30",
+   "lang": "ru",
+   "name": "俄语",
+   "text": "г",
+   "roman": "g",
+   "source": "contrib:zjbenjamin",
+   "type": "贡献新增"
+  },
+  {
+   "date": "2026-12-30",
+   "lang": "ru",
+   "name": "俄语",
+   "text": "е",
+   "roman": "e",
+   "source": "contrib:zjbenjamin",
+   "type": "贡献新增"
+  },
+  {
+   "date": "2026-12-30",
+   "lang": "ru",
+   "name": "俄语",
+   "text": "з",
+   "roman": "z",
+   "source": "contrib:zjbenjamin",
+   "type": "贡献新增"
+  },
+  {
+   "date": "2026-12-30",
+   "lang": "ru",
+   "name": "俄语",
+   "text": "к",
+   "roman": "k",
+   "source": "contrib:zjbenjamin",
+   "type": "贡献新增"
+  },
+  {
+   "date": "2026-12-30",
+   "lang": "ru",
+   "name": "俄语",
+   "text": "н",
+   "roman": "n",
+   "source": "contrib:zjbenjamin",
+   "type": "贡献新增"
+  },
+  {
+   "date": "2026-12-30",
+   "lang": "ru",
+   "name": "俄语",
+   "text": "о",
+   "roman": "o",
+   "source": "contrib:zjbenjamin",
+   "type": "贡献新增"
+  },
+  {
+   "date": "2026-12-30",
+   "lang": "ru",
+   "name": "俄语",
+   "text": "п",
+   "roman": "p",
+   "source": "contrib:zjbenjamin",
+   "type": "贡献新增"
+  },
+  {
+   "date": "2026-12-30",
+   "lang": "ru",
+   "name": "俄语",
+   "text": "р",
+   "roman": "r",
+   "source": "contrib:zjbenjamin",
+   "type": "贡献新增"
+  },
+  {
+   "date": "2026-12-30",
+   "lang": "ru",
+   "name": "俄语",
+   "text": "т",
+   "roman": "t",
+   "source": "contrib:zjbenjamin",
+   "type": "贡献新增"
+  },
+  {
+   "date": "2026-12-30",
+   "lang": "ru",
+   "name": "俄语",
+   "text": "у",
+   "roman": "u",
+   "source": "contrib:zjbenjamin",
+   "type": "贡献新增"
+  },
+  {
+   "date": "2026-12-30",
+   "lang": "ru",
+   "name": "俄语",
+   "text": "я",
+   "roman": "ya",
+   "source": "contrib:zjbenjamin",
+   "type": "贡献新增"
+  },
+  {
+   "date": "2026-12-30",
+   "lang": "sv",
+   "name": "瑞典语",
+   "text": "O",
+   "roman": "o",
+   "source": "contrib:zjbenjamin",
+   "type": "贡献新增"
+  },
+  {
+   "date": "2026-12-30",
+   "lang": "fr",
+   "name": "法语",
+   "text": "Y",
+   "roman": "y",
+   "source": "contrib:zjbenjamin",
+   "type": "贡献新增"
+  },
+  {
+   "date": "2026-12-30",
+   "lang": "ru",
+   "name": "俄语",
    "text": "В",
    "roman": "v",
    "source": "contrib:zjbenjamin",
@@ -4627,149 +4753,6 @@
    "source": "wiktionary-kaikki-cc-by-sa",
    "type": "新增",
    "gloss_en": "thirty-eight"
-  },
-  {
-   "date": "2026-12-29",
-   "lang": "yo",
-   "name": "约鲁巴语",
-   "text": "ogoji",
-   "roman": "ogoji",
-   "gloss": "十四",
-   "source": "wiktionary-kaikki-cc-by-sa",
-   "type": "新增",
-   "gloss_en": "forty"
-  },
-  {
-   "date": "2026-12-29",
-   "lang": "yo",
-   "name": "约鲁巴语",
-   "text": "ifo",
-   "roman": "ifo",
-   "gloss": "eczema",
-   "source": "wiktionary-kaikki-cc-by-sa",
-   "type": "新增"
-  },
-  {
-   "date": "2026-12-29",
-   "lang": "yo",
-   "name": "约鲁巴语",
-   "text": "ifo",
-   "roman": "ifo",
-   "gloss": "Cassia sieberiana, drumstick tree",
-   "source": "wiktionary-kaikki-cc-by-sa",
-   "type": "新增"
-  },
-  {
-   "date": "2026-12-29",
-   "lang": "yo",
-   "name": "约鲁巴语",
-   "text": "ifo",
-   "roman": "ifo",
-   "gloss": "a jump, flight",
-   "source": "wiktionary-kaikki-cc-by-sa",
-   "type": "新增"
-  },
-  {
-   "date": "2026-12-29",
-   "lang": "yo",
-   "name": "约鲁巴语",
-   "text": "warapa",
-   "roman": "warapa",
-   "gloss": "疹",
-   "source": "wiktionary-kaikki-cc-by-sa",
-   "type": "新增",
-   "gloss_en": "epilepsy"
-  },
-  {
-   "date": "2026-12-29",
-   "lang": "yo",
-   "name": "约鲁巴语",
-   "text": "waapa",
-   "roman": "waapa",
-   "gloss": "wárápá 的异体",
-   "source": "wiktionary-kaikki-cc-by-sa",
-   "type": "新增",
-   "gloss_en": "alternative form of wárápá"
-  },
-  {
-   "date": "2026-12-29",
-   "lang": "yo",
-   "name": "约鲁巴语",
-   "text": "keferi",
-   "roman": "keferi",
-   "gloss": "disbeliever, infidel",
-   "source": "wiktionary-kaikki-cc-by-sa",
-   "type": "新增"
-  },
-  {
-   "date": "2026-12-29",
-   "lang": "yo",
-   "name": "约鲁巴语",
-   "text": "eekan",
-   "roman": "eekan",
-   "gloss": "peg",
-   "source": "wiktionary-kaikki-cc-by-sa",
-   "type": "新增"
-  },
-  {
-   "date": "2026-12-29",
-   "lang": "yo",
-   "name": "约鲁巴语",
-   "text": "eekan",
-   "roman": "eekan",
-   "gloss": "seedling, shoot",
-   "source": "wiktionary-kaikki-cc-by-sa",
-   "type": "新增"
-  },
-  {
-   "date": "2026-12-29",
-   "lang": "yo",
-   "name": "约鲁巴语",
-   "text": "onidiri",
-   "roman": "onidiri",
-   "gloss": "hairdresser",
-   "source": "wiktionary-kaikki-cc-by-sa",
-   "type": "新增"
-  },
-  {
-   "date": "2026-12-29",
-   "lang": "yo",
-   "name": "约鲁巴语",
-   "text": "olukondo",
-   "roman": "olukondo",
-   "gloss": "pocketknife",
-   "source": "wiktionary-kaikki-cc-by-sa",
-   "type": "新增"
-  },
-  {
-   "date": "2026-12-29",
-   "lang": "yo",
-   "name": "约鲁巴语",
-   "text": "olugbongbo",
-   "roman": "olugbongbo",
-   "gloss": "club, baton, bludgeon",
-   "source": "wiktionary-kaikki-cc-by-sa",
-   "type": "新增"
-  },
-  {
-   "date": "2026-12-29",
-   "lang": "yo",
-   "name": "约鲁巴语",
-   "text": "labirikanna",
-   "roman": "labirikanna",
-   "gloss": "cassava, manioc",
-   "source": "wiktionary-kaikki-cc-by-sa",
-   "type": "新增"
-  },
-  {
-   "date": "2026-12-29",
-   "lang": "yo",
-   "name": "约鲁巴语",
-   "text": "ifohunpeniyan",
-   "roman": "ifohunpeniyan",
-   "gloss": "personification",
-   "source": "wiktionary-kaikki-cc-by-sa",
-   "type": "新增"
   }
  ]
 }
