@@ -156,6 +156,19 @@ def optimize_index_html(index, check=False):
     # optimize 只更新 meta/标记,不覆盖页面结构;旧统计卡片网格与顶部链接行不得回流
     # 折叠区为自制抽屉(.drawer),不用原生 details;每日链不得回退
     s = s.replace('class="drawer glass open"', 'class="drawer glass"')
+    # 动态模糊背景自愈(2026-12-30):预模糊渐变色块+transform缓慢漂移,
+    # 不用大面积 backdrop-filter 实时模糊防掉帧;reduced-motion 关闭
+    if "lexicon-bg-drift-20261230" not in s:
+        s = s.replace("</style>",
+            "/* lexicon-bg-drift-20261230 动态模糊背景:预模糊渐变色块+transform缓慢漂移,无实时backdrop大面积模糊 */\n"
+            "body::before,body::after{content:'';position:fixed;inset:-25%;z-index:0;pointer-events:none;will-change:transform}\n"
+            "body::before{background:radial-gradient(38% 30% at 22% 18%,rgba(250,45,72,.20),transparent 70%),radial-gradient(34% 28% at 82% 12%,rgba(59,91,219,.18),transparent 70%);animation:bgDrift1 26s ease-in-out infinite alternate}\n"
+            "body::after{background:radial-gradient(36% 30% at 78% 82%,rgba(124,58,237,.15),transparent 70%),radial-gradient(30% 26% at 15% 88%,rgba(250,45,72,.10),transparent 70%);animation:bgDrift2 32s ease-in-out infinite alternate}\n"
+            "@keyframes bgDrift1{from{transform:translate3d(-2%,-1%,0) scale(1)}to{transform:translate3d(3%,2.5%,0) scale(1.08)}}\n"
+            "@keyframes bgDrift2{from{transform:translate3d(2%,1.5%,0) scale(1.06)}to{transform:translate3d(-3%,-2%,0) scale(1)}}\n"
+            ".wrap{position:relative;z-index:1}\n"
+            "@media(prefers-reduced-motion:reduce){body::before,body::after{animation:none}}\n"
+            "</style>", 1)
     # 下拉菜单层叠自愈(2026-12-30):抽屉毛玻璃(backdrop-filter)自成层叠上下文,
     # 后写的抽屉会盖住搜索区里的菜单;搜索区抬到最高层,菜单实色深底不透,
     # 「全部」箭头 22px 圆形底 chevron 与抽屉同款

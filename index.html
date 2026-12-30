@@ -68,6 +68,14 @@ header,.total,.search,.drawer,footer{animation:fadeUp .55s cubic-bezier(.32,.72,
 .scopewrap{z-index:61}
 .scopemenu{z-index:999;background:#1c1c24;backdrop-filter:none;-webkit-backdrop-filter:none}
 .scopebtn .chev{width:22px;height:22px;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.28);border-radius:50%}
+/* lexicon-bg-drift-20261230 动态模糊背景:预模糊渐变色块+transform缓慢漂移,无实时backdrop大面积模糊 */
+body::before,body::after{content:'';position:fixed;inset:-25%;z-index:0;pointer-events:none;will-change:transform}
+body::before{background:radial-gradient(38% 30% at 22% 18%,rgba(250,45,72,.20),transparent 70%),radial-gradient(34% 28% at 82% 12%,rgba(59,91,219,.18),transparent 70%);animation:bgDrift1 26s ease-in-out infinite alternate}
+body::after{background:radial-gradient(36% 30% at 78% 82%,rgba(124,58,237,.15),transparent 70%),radial-gradient(30% 26% at 15% 88%,rgba(250,45,72,.10),transparent 70%);animation:bgDrift2 32s ease-in-out infinite alternate}
+@keyframes bgDrift1{from{transform:translate3d(-2%,-1%,0) scale(1)}to{transform:translate3d(3%,2.5%,0) scale(1.08)}}
+@keyframes bgDrift2{from{transform:translate3d(2%,1.5%,0) scale(1.06)}to{transform:translate3d(-3%,-2%,0) scale(1)}}
+.wrap{position:relative;z-index:1}
+@media(prefers-reduced-motion:reduce){body::before,body::after{animation:none}}
 </style><!-- lexicon-design-20261230 深色毛玻璃精简版 --><!-- lexicon-page-auto:2026-12-30 word=126261 char=60078 covered=46/46 --></head><body><div class="wrap">
 <header><a href="https://rock-ttml.github.io/ttml-lexicon/"><img src="assets/logo-rounded.svg" alt="TTML Lexicon"></a>
 <h1>TTML Lexicon</h1><div class="sub">AI 注音词库 · 中国方言与国际语言</div></header>
