@@ -3,7 +3,7 @@
 <h1 align="center">TTML Lexicon</h1>
 
 <p align="center">AI 注音词库 · 中国方言与国际语言<br>
-<a href="https://rock-ttml.github.io/ttml-editor/"><img src="assets/nav-tool.svg" alt="工具站" height="30"></a> <a href="https://github.com/rock-ttml/ttml-lyrics"><img src="assets/nav-lyrics.svg" alt="歌词库" height="30"></a> <a href="https://rock-ttml.github.io/ttml-lexicon/"><img src="assets/nav-lexicon.svg" alt="词库网页" height="30"></a> <a href="https://modelscope.cn/studios/rockdev2003/ttml-lexicon"><img src="assets/nav-mirror.svg" alt="大陆镜像" height="30"></a> <a href="STATS.md"><img src="assets/nav-stats.svg" alt="统计" height="30"></a> <a href="logs/fetch/latest.md"><img src="assets/nav-fetch-log.svg" alt="抓包日志" height="30"></a> <a href="logs/self-check/latest.md"><img src="assets/nav-self-check.svg" alt="巡查日志" height="30"></a> <a href="https://github.com/rock-ttml/ttml-lexicon/actions/workflows/sync.yml"><img src="assets/nav-actions.svg" alt="Actions" height="30"></a></p>
+<a href="https://rock-ttml.github.io/ttml-editor/"><img src="assets/nav-tool.svg" alt="工具站" height="30"></a> <a href="https://github.com/rock-ttml/ttml-lyrics"><img src="assets/nav-lyrics.svg" alt="歌词库" height="30"></a> <a href="https://rock-ttml.github.io/ttml-lexicon/"><img src="assets/nav-lexicon.svg" alt="词库网页" height="30"></a> <a href="STATS.md"><img src="assets/nav-stats.svg" alt="统计" height="30"></a> <a href="logs/fetch/latest.md"><img src="assets/nav-fetch-log.svg" alt="抓包日志" height="30"></a> <a href="logs/self-check/latest.md"><img src="assets/nav-self-check.svg" alt="巡查日志" height="30"></a> <a href="https://github.com/rock-ttml/ttml-lexicon/actions/workflows/sync.yml"><img src="assets/nav-actions.svg" alt="Actions" height="30"></a></p>
 
 [TTML Editor](https://rock-ttml.github.io/ttml-editor/) 的注音词库：方言与国际语言的词表、单字读音表。工具生成注音/翻译时自动拉取合并，本地命中不调大模型、省额度；大模型补读与手动修正存本机学习词库，一键贡献歌词时注音词条自动同步到本仓库。
 
@@ -185,8 +185,6 @@ scripts/               校验、索引、抓包、自我升级
 | 闽南语 | 250 / 1,627，最低：罗马字条目源里无匹配释义，如实留空显示「—」，每日回填继续试 |
 
 没有真释义就不显示，绝不拿原文或英文冒充翻译。
-
-**大陆镜像（魔搭）**：词库展示页 [ModelScope 创空间](https://modelscope.cn/studios/rockdev2003/ttml-lexicon)，中国大陆免 VPN 直连（手动上传版，可能晚于本仓库，同步需手动更新或工作流推送）；工具页大陆镜像 [魔搭 TTML Editor](https://modelscope.cn/studios/rockdev2003/ttml-editor)。
 
 **加速镜像**：工具拉词表走大陆免 VPN 镜像链 jsDelivr → gcore → fastly → gh-proxy → raw 兜底，任一超时自动切下一个；新词条进镜像可能延迟数小时，索引 sha 校验防旧数据覆盖本机学习。
 
