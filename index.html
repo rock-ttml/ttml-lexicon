@@ -1,5 +1,5 @@
 <!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
-<meta name="description" content="TTML Lexicon AI 注音词库：中国方言与国际语言，126,674 条词表（去重）、60,229 字单字表（去重），覆盖 46/46 种注音语言，每天自动抓包与自我升级。更新 2026-12-30。"><title>TTML Lexicon · AI 注音词库</title><link rel="icon" href="assets/logo-rounded.svg">
+<meta name="description" content="TTML Lexicon AI 注音词库：中国方言与国际语言，126,674 条词表（去重）、60,229 字单字表（去重），覆盖 46/46 种注音语言，每天自动抓包与自我升级。更新 2026-12-30。"><meta name="theme-color" media="(prefers-color-scheme: light)" content="#f2f2f7"><meta name="theme-color" media="(prefers-color-scheme: dark)" content="#0b0b10"><title>TTML Lexicon · AI 注音词库</title><link rel="icon" href="assets/logo-rounded.svg">
 <style>
 *{box-sizing:border-box}body{margin:0;font-family:MiSans,-apple-system,"PingFang SC","Microsoft YaHei",sans-serif;background:radial-gradient(120% 60% at 50% -10%,#2a1420 0%,#0b0b10 55%);color:#f5f5f7;min-height:100vh}
 .wrap{max-width:720px;margin:auto;padding:28px 18px 48px}
@@ -104,6 +104,24 @@ header .sub{transform:translate3d(calc(var(--gx)*2px),calc(var(--gy)*1.5px),0)}
 @media(prefers-reduced-motion:reduce){header img,header h1,header .sub,.totalnum{transform:none}}
 /* gravity-balls-20261230 多色模糊球物理背景:预模糊精灵+重力/碰撞,低透明保可读,不卡 */
 #bgBalls{position:fixed;inset:0;z-index:0;pointer-events:none}
+/* glass-frost-20261230 真毛玻璃:backdrop只用卡片透多色球,无描边无高光,文字清晰; scheme-auto-20261230 白天黑夜自动适配 */
+body,.glass,.drawer>button,.search input,.scopebtn,.chip,footer a,.statcap,.scopemenu{transition:background-color .5s ease,color .5s ease}
+.glass{background:linear-gradient(160deg,rgba(255,255,255,.10),rgba(255,255,255,.04) 55%,rgba(255,255,255,.06));border:0;box-shadow:0 16px 38px rgba(0,0,0,.28);backdrop-filter:blur(18px) saturate(170%);-webkit-backdrop-filter:blur(18px) saturate(170%);content-visibility:visible}
+@media(prefers-color-scheme:light){
+ body{background:radial-gradient(120% 60% at 50% -10%,#ffe4ea 0%,#f2f2f7 55%);color:#1c1c1e}
+ .sub,.total>span,.muted,th,footer{color:#636366}
+ .glass{background:linear-gradient(160deg,rgba(255,255,255,.55),rgba(255,255,255,.32) 55%,rgba(255,255,255,.42));box-shadow:0 16px 38px rgba(60,40,80,.14)}
+ .drawer>button,.search input,.scopebtn,.chip,footer a{color:#1c1c1e}
+ .search input::placeholder{color:#8e8e93}
+ .scopebtn,.chip,footer a,.statcap{background:rgba(255,255,255,.5);color:#3a3a3c}
+ .scopebtn .chev,.drawer .chev{background:rgba(0,0,0,.06)}
+ .scopemenu{background:#ffffff;color:#1c1c1e;box-shadow:0 18px 44px rgba(60,40,80,.2)}
+ .scopemenu button{color:#1c1c1e}.scopemenu button small{color:#8e8e93}
+ .scopemenu button.on{background:rgba(250,45,72,.12);color:#1c1c1e}
+ td,th{border-bottom-color:rgba(0,0,0,.07)}
+ .roman{color:#0369a1}
+ .empty{color:#636366}
+}
 </style><!-- lexicon-design-20261230 深色毛玻璃精简版 --><!-- lexicon-page-auto:2026-12-30 word=126674 char=60229 covered=46/46 --></head><body><canvas id="bgBalls" aria-hidden="true"></canvas><div class="wrap">
 <header><a href="https://rock-ttml.github.io/ttml-lexicon/"><img src="assets/logo-rounded.svg" alt="TTML Lexicon"></a>
 <h1>TTML Lexicon</h1><div class="sub">AI 注音词库 · 中国方言与国际语言</div></header>
@@ -240,7 +258,7 @@ function init(){const n=Math.max(10,Math.min(16,Math.round(innerWidth*innerHeigh
  for(let i=0;i<n;i++){const r=34+Math.random()*62;balls.push({x:r+Math.random()*Math.max(1,innerWidth-2*r),
   y:r+Math.random()*Math.max(1,innerHeight*.7),vx:(Math.random()-.5)*60,vy:(Math.random()-.5)*40,r,
   s:sprites[i%sprites.length]})}}
-function draw(){ctx.clearRect(0,0,W,H);ctx.globalCompositeOperation='lighter';
+function draw(){ctx.clearRect(0,0,W,H);ctx.globalCompositeOperation=matchMedia('(prefers-color-scheme: light)').matches?'source-over':'lighter';
  for(const b of balls){const d=b.r*2.6;ctx.drawImage(b.s,b.x-d/2,b.y-d/2,d,d)}
  ctx.globalCompositeOperation='source-over'}
 function step(t){raf=0;if(document.hidden)return;const dt=Math.min(.033,last?(t-last)/1000:.016);last=t;
@@ -266,6 +284,7 @@ function on(e){if(e.gamma==null||e.beta==null)return;hasSensor=true;const G=340,
  gx=G*Math.sin(e.gamma*rad);gy=G*Math.sin(Math.max(-90,Math.min(90,e.beta))*rad);wake()}
 function start(){addEventListener('deviceorientation',on,{passive:true})}
 init();resize();addEventListener('resize',()=>{resize();wake()},{passive:true});
+matchMedia('(prefers-color-scheme: light)').addEventListener?.('change',()=>{draw();wake()});
 document.addEventListener('visibilitychange',()=>{if(document.hidden){if(raf)cancelAnimationFrame(raf);raf=0;last=0}else wake()});
 if(reduced){draw();return}
 wake();
