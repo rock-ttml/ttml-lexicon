@@ -134,7 +134,7 @@ def main():
  for x in words:
   d=json.loads((ROOT/x["file"]).read_text(encoding="utf-8"))
   gloss_entries+=sum(1 for e in d.get("entries",[]) if str(e.get("gloss") or e.get("translation") or "").strip())
- try: _rd=json.loads((ROOT/"data"/"meta"/"recent.json").read_text(encoding="utf-8")); recent_count=int(_rd.get("today_added") or len(_rd.get("entries",[]))) if _rd.get("updated")==today_cst() else len(_rd.get("entries",[]))
+ try: _rd=json.loads((ROOT/"data"/"meta"/"recent.json").read_text(encoding="utf-8")); recent_count=int(_rd.get("today_added") or 0) if _rd.get("updated")==today_cst() else 0  # badge-live:entries是500上限示例,非今日新增=0
  except Exception: recent_count=0
  try: expr_entries=len(json.loads((ROOT/"data"/"expressions"/"zh.json").read_text(encoding="utf-8")).get("entries",[]))
  except Exception: expr_entries=0

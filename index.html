@@ -286,7 +286,7 @@ let charTablesCache=[],recentPromise=null,changesPromise=null,langsShown=false;
 const idle=fn=>('requestIdleCallback'in window?requestIdleCallback(fn,{timeout:1200}):setTimeout(fn,60));
 function ensureRecent(){if(!recentPromise)recentPromise=j('data/meta/recent.json').catch(()=>({entries:[]}));return recentPromise}
 async function lazyRecent(){const rec=await ensureRecent();
- $('recentCount').textContent='今日新增 '+fmt(rec.today_added??rec.entries.length)+' 条';
+ /* badge-live-20261230 气泡只认index.recent_count轮询更新,recent列表不覆盖 */
  $('recent').innerHTML=[...new Map(rec.entries.map(e=>[dispLang(e.lang)+'|'+e.text+'|'+e.roman,e])).values()].slice(0,50).map(e=>`<tr><td>${esc(e.text)}</td><td>${esc(transOf(e,e.lang))}</td><td class="roman">${esc(e.roman)}</td><td>${esc(dispName(e.lang,e.name))}<div class="muted">${esc(e.date||'')}</div></td></tr>`).join('')||'<tr><td colspan="4" class="empty">暂无新增记录</td></tr>';
  $('recentNote').textContent=rec.entries.length>50?`只显示最近 50 条，今日新增 ${fmt(rec.today_added??rec.entries.length)} 条，最近记录保留 ${fmt(rec.entries.length)} 条见 data/meta/recent.json`:'每天抓包新增自动出现在这里（原文 · 翻译 · 音译 · 语言）。';}
 async function lazyChanges(){if(!changesPromise)changesPromise=j('data/meta/changes.json').catch(()=>null);
@@ -378,12 +378,12 @@ init();resize();addEventListener('resize',resize,{passive:true});
 document.addEventListener('visibilitychange',()=>{if(document.hidden){if(raf)cancelAnimationFrame(raf);raf=0}else if(!reduced&&!raf)raf=requestAnimationFrame(loop)});
 if(!reduced)raf=requestAnimationFrame(loop);
 })();
-</script><script>/* live-poll-20261230 60秒轮询索引实时增加,断网停统计显示已暂停,恢复续 */
+</script><script>/* live-poll-20261230 30秒轮询索引实时增加,断网停统计显示已暂停,恢复续 */
 (()=>{let timer=0,cur=null;const fmt=n=>Number(n||0).toLocaleString('zh-CN');
 function roll(to){const el=document.getElementById('totalNum');if(!el)return;const from=(cur??parseInt(el.textContent.replace(/[^0-9]/g,'')))||0;cur=to;if(from===to){el.textContent=fmt(to);return}const t0=performance.now(),dur=1200;const tick=t=>{const k=Math.min(1,(t-t0)/dur),e=1-Math.pow(1-k,3);el.textContent=fmt(Math.round(from+(to-from)*e));if(k<1&&navigator.onLine)requestAnimationFrame(tick)};requestAnimationFrame(tick)}
 function paused(on){const c=document.getElementById('updateCap');if(!c)return;if(on&&!c.textContent.includes('已暂停'))c.dataset.prev=c.textContent,c.textContent=c.textContent+' · 已暂停';if(!on&&c.dataset.prev)c.textContent=c.dataset.prev,delete c.dataset.prev}
 async function poll(){if(!navigator.onLine||document.hidden)return;try{const r=await fetch('data/index.json',{cache:'no-store'});if(!r.ok)throw 0;const idx=await r.json(),st=idx.stats,to=st.word_entries_dedup??st.word_entries;paused(false);if(to)roll(to);const c=document.getElementById('updateCap');if(c&&st.recent_count!=null)c.textContent='更新于'+(()=>{const d=new Date(idx.generated_at||idx.generated);return isNaN(d)?String(idx.generated):d.getFullYear()+'年'+(d.getMonth()+1)+'月'+d.getDate()+'日'+String(d.getHours()).padStart(2,'0')+'时'+String(d.getMinutes()).padStart(2,'0')+'分'})();const b=document.getElementById('recentCount');if(b&&st.recent_count!=null)b.textContent='今日新增 '+fmt(st.recent_count)+' 条'}catch(e){paused(true)}}
-function start(){if(timer||!navigator.onLine)return;timer=setInterval(poll,60000)}function stop(){clearInterval(timer);timer=0;paused(true)}
+function start(){if(timer||!navigator.onLine)return;timer=setInterval(poll,30000)}function stop(){clearInterval(timer);timer=0;paused(true)}
 addEventListener('offline',stop);addEventListener('online',()=>{paused(false);poll();start()});
 document.addEventListener('visibilitychange',()=>{if(document.hidden){clearInterval(timer);timer=0}else{poll();start()}});
 if(navigator.onLine)start();else paused(true)})();

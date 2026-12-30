@@ -137,6 +137,27 @@ def main():
             d = json.loads(fp.read_text(encoding="utf-8"))
             if t.get("count") != len(d.get("entries", [])):
                 errors.append(f"{t['file']}: count 与 index 不一致")
+    # badge-live-20261230 气泡实际数值一致性硬拦:两网页同源main,数据口径必须唯一
+    try:
+        idx = json.loads((ROOT / "data" / "index.json").read_text(encoding="utf-8"))
+        rec = json.loads((ROOT / "data" / "meta" / "recent.json").read_text(encoding="utf-8"))
+        page = (ROOT / "index.html").read_text(encoding="utf-8")
+        tmpl = (ROOT / "scripts" / "optimize_pages.py").read_text(encoding="utf-8")
+        rc = idx.get("stats", {}).get("recent_count")
+        expect = int(rec.get("today_added") or 0) if rec.get("updated") == idx.get("generated") else 0
+        if rc != expect:
+            errors.append(f"recent_count={rc} 与 today_added口径 {expect} 不一致(updated={rec.get('updated')} generated={idx.get('generated')})")
+        if not str(idx.get("generated_at", "")).startswith(str(idx.get("generated", ""))):
+            errors.append(f"generated_at={idx.get('generated_at')} 与 generated={idx.get('generated')} 日期不一致")
+        for name, text in (("index.html", page), ("scripts/optimize_pages.py", tmpl)):
+            if "fmt(rec.entries.length)+' 条'" in text and "today_added??rec.entries.length" not in text:
+                errors.append(f"{name}: 气泡仍用recent列表长度(500上限)冒充今日新增")
+        if "badge-live-20261230" not in page or "badge-live-20261230" not in tmpl:
+            errors.append("badge-live-20261230 标记缺失:页面/模板气泡单一数据源规则被回退")
+        if "setInterval(poll,30000)" not in page:
+            errors.append("index.html: 气泡30秒轮询实时更新缺失")
+    except Exception as e:
+        errors.append(f"badge口径校验失败: {e}")
     if errors:
         print("\n".join(errors))
         print(f"校验失败：{len(errors)} 处")
