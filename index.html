@@ -76,6 +76,9 @@ body::after{background:radial-gradient(36% 30% at 78% 82%,rgba(124,58,237,.15),t
 @keyframes bgDrift2{from{transform:translate3d(2%,1.5%,0) scale(1.06)}to{transform:translate3d(-3%,-2%,0) scale(1)}}
 .wrap{position:relative;z-index:1}
 @media(prefers-reduced-motion:reduce){body::before,body::after{animation:none}}
+/* statcaps-20261230 大数字下只留两胶囊:语言数+更新日期,单字/覆盖不占首屏 */
+.statcaps{display:flex;justify-content:center;gap:8px;margin:12px 0 22px;flex-wrap:nowrap}
+.statcap{white-space:nowrap;color:#c7c7cc;font-size:12.5px;border:1px solid rgba(255,255,255,.12);background:rgba(255,255,255,.055);border-radius:999px;padding:5px 13px;backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);font-variant-numeric:tabular-nums}
 </style><!-- lexicon-design-20261230 深色毛玻璃精简版 --><!-- lexicon-page-auto:2026-12-30 word=126261 char=60078 covered=46/46 --></head><body><div class="wrap">
 <header><a href="https://rock-ttml.github.io/ttml-lexicon/"><img src="assets/logo-rounded.svg" alt="TTML Lexicon"></a>
 <h1>TTML Lexicon</h1><div class="sub">AI 注音词库 · 中国方言与国际语言</div></header>
@@ -122,7 +125,7 @@ async function j(u){const bases=['','https://cdn.jsdelivr.net/gh/rock-ttml/ttml-
 (async()=>{
  try{
   const idx=await j('data/index.json');rawTables=idx.word_tables;const st=idx.stats;displayStats=st;tables=aggregate(rawTables,'word',st);const charTables=aggregate(idx.char_tables,'char',st);
-  $('stats').innerHTML=`<b>${fmt(st.word_entries_dedup??st.word_entries)}</b><span>词表条数（去重）</span><div class="statline"><span>${tables.filter(t=>t.count>0).length} 种语言</span> · <span>单字 ${fmt(st.char_entries_dedup??st.char_entries)} 字</span><br><span>注音覆盖 ${st.covered_langs}/${st.expected_langs}</span> · <span>更新 ${esc(idx.generated)}</span></div>`;
+  $('stats').innerHTML=`<b>${fmt(st.word_entries_dedup??st.word_entries)}</b><span>词表条数（去重）</span><div class="statcaps"><span class="statcap">${tables.filter(t=>t.count>0).length} 种语言</span><span class="statcap">更新 ${esc(String(idx.generated).slice(5))}</span></div>`;
   $('langs').innerHTML=tables.filter(t=>t.count>0).slice().sort((a,b)=>b.count-a.count).map(t=>`<button class="chip" data-lang="${t.lang}">${esc(t.name)} <small>词表 ${fmt(t.count)}</small></button>`).join('');
   $('chars').innerHTML=charTables.slice().sort((a,b)=>b.count-a.count).map(t=>`<span class="chip">${esc(t.name)} <small>单字 ${fmt(t.count)} 字</small></span>`).join('');
   buildScope(tables.filter(t=>t.count>0).slice().sort((a,b)=>b.count-a.count));

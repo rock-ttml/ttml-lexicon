@@ -189,6 +189,17 @@ def optimize_index_html(index, check=False):
     s = s.replace("字 · 注音覆盖", "字</span><br><span>注音覆盖")
     s = s.replace(" · 更新 ${esc(idx.generated)}</div>", "</span> · <span>更新 ${esc(idx.generated)}</span></div>")
     s = s.replace('<div class="statline">${tables', '<div class="statline"><span>${tables')
+    # 大数字描述简化自愈(2026-12-30):首屏只留「N 种语言」「更新 MM-DD」两胶囊,
+    # 单字/注音覆盖不占首屏(抽屉与统计页仍有),旧两行灰字不得回流
+    s = re.sub(r'<div class="statline">.*?</div>`;', lambda m: '<div class="statcaps"><span class="statcap">${tables.filter(t=>t.count>0).length} 种语言</span><span class="statcap">更新 ${esc(String(idx.generated).slice(5))}</span></div>`;', s, count=1)
+    if "statcaps-20261230" not in s:
+        s = s.replace("</style>",
+            "/* statcaps-20261230 大数字下只留两胶囊:语言数+更新日期,单字/覆盖不占首屏 */\n"
+            ".statcaps{display:flex;justify-content:center;gap:8px;margin:12px 0 22px;flex-wrap:nowrap}\n"
+            ".statcap{white-space:nowrap;color:#c7c7cc;font-size:12.5px;border:1px solid rgba(255,255,255,.12);"
+            "background:rgba(255,255,255,.055);border-radius:999px;padding:5px 13px;"
+            "backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);font-variant-numeric:tabular-nums}\n"
+            "</style>", 1)
     # 展示页定版自愈(2026-12-30):列表默认折叠(details.sec 默认收起,点展开才看),标题不用 emoji
     for _e in ("🆕 ","✨ ","🔍 ","🌐 ","📚 "):
         s = s.replace(_e, "")
