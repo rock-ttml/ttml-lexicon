@@ -139,6 +139,7 @@ body,.glass,.drawer>button,.search input,.scopebtn,.chip,footer a,.statcap,.scop
 .totalnum .badge{top:6px;right:0}
 .statcaps{justify-content:center;align-items:center}
 @media(max-width:420px){.totalnum:has(.badge:not(:empty)){padding-right:42px}}
+/* daily-roll-20261230 每天从昨日总数滚动累加到今日,离线停 */
 /* total-unit-roll-20261230 已收录小字+大数字滚动+条 */
 .total .unit{font-size:15px;color:#a1a1aa;font-weight:500;margin:0 8px;vertical-align:14px}
 @media(prefers-color-scheme:light){.total .unit{color:#636366}}
@@ -189,7 +190,7 @@ async function j(u){const bases=['','https://cdn.jsdelivr.net/gh/rock-ttml/ttml-
   const idx=await j('data/index.json');rawTables=idx.word_tables;const st=idx.stats;displayStats=st;tables=aggregate(rawTables,'word',st);charTablesCache=aggregate(idx.char_tables,'char',st);
   const upd=esc(String(idx.generated).slice(5));
   const capRecent=n=>n!=null?`更新 ${upd} · 新增 ${fmt(n)} 条`:`更新 ${upd}`;
-  $('stats').innerHTML=`<span class="totalnum"><span class="unit">已收录</span><b id="totalNum">0</b><span class="unit">条</span><span class="badge" id="recentCount"></span></span><div class="statcaps"><span class="statcap">${tables.filter(t=>t.count>0).length} 种语言</span><span class="statcap" id="updateCap">${capRecent(st.recent_count)}</span></div>`;;(()=>{const el=$('totalNum'),target=st.word_entries_dedup??st.word_entries;if(!el||!target)return;if(matchMedia('(prefers-reduced-motion: reduce)').matches){el.textContent=fmt(target);return}const t0=performance.now(),dur=1500;const tick=t=>{const k=Math.min(1,(t-t0)/dur),e=1-Math.pow(1-k,3);el.textContent=fmt(Math.round(target*e));if(k<1)requestAnimationFrame(tick)};requestAnimationFrame(tick)})()
+  $('stats').innerHTML=`<span class="totalnum"><span class="unit">已收录</span><b id="totalNum">0</b><span class="unit">条</span><span class="badge" id="recentCount"></span></span><div class="statcaps"><span class="statcap">${tables.filter(t=>t.count>0).length} 种语言</span><span class="statcap" id="updateCap">${capRecent(st.recent_count)}</span></div>`;;(()=>{const el=$('totalNum'),target=st.word_entries_dedup??st.word_entries;if(!el||!target)return;if(matchMedia('(prefers-reduced-motion: reduce)').matches){el.textContent=fmt(target);return}const t0=performance.now(),dur=1500;const tick=t=>{const k=Math.min(1,(t-t0)/dur),e=1-Math.pow(1-k,3);el.textContent=fmt(Math.round((target-(st.recent_count||0))+(st.recent_count||0)*e));if(k<1)requestAnimationFrame(tick)};requestAnimationFrame(tick)})()
   if(st.recent_count!=null)$('recentCount').textContent=fmt(st.recent_count)+' 条';
   else idle(()=>ensureRecent().then(rec=>{const c=$('updateCap');if(c)c.textContent=capRecent(rec.entries.length);$('recentCount').textContent=fmt(rec.entries.length)+' 条'}).catch(()=>{}));
   idle(()=>{ // 抽屉芯片与搜索范围:首屏画完再建,不挡大数字
@@ -315,7 +316,7 @@ if('DeviceOrientationEvent'in window){
 })();
 </script><script>/* live-poll-20261230 60秒轮询索引实时增加,断网停统计显示已暂停,恢复续 */
 (()=>{let timer=0,cur=null;const fmt=n=>Number(n||0).toLocaleString('zh-CN');
-function roll(to){const el=document.getElementById('totalNum');if(!el)return;const from=cur??parseInt(el.textContent.replace(/[^0-9]/g,''))||0;cur=to;if(from===to){el.textContent=fmt(to);return}const t0=performance.now(),dur=1200;const tick=t=>{const k=Math.min(1,(t-t0)/dur),e=1-Math.pow(1-k,3);el.textContent=fmt(Math.round(from+(to-from)*e));if(k<1&&navigator.onLine)requestAnimationFrame(tick)};requestAnimationFrame(tick)}
+function roll(to){const el=document.getElementById('totalNum');if(!el)return;const from=(cur??parseInt(el.textContent.replace(/[^0-9]/g,'')))||0;cur=to;if(from===to){el.textContent=fmt(to);return}const t0=performance.now(),dur=1200;const tick=t=>{const k=Math.min(1,(t-t0)/dur),e=1-Math.pow(1-k,3);el.textContent=fmt(Math.round(from+(to-from)*e));if(k<1&&navigator.onLine)requestAnimationFrame(tick)};requestAnimationFrame(tick)}
 function paused(on){const c=document.getElementById('updateCap');if(!c)return;if(on&&!c.textContent.includes('已暂停'))c.dataset.prev=c.textContent,c.textContent=c.textContent+' · 已暂停';if(!on&&c.dataset.prev)c.textContent=c.dataset.prev,delete c.dataset.prev}
 async function poll(){if(!navigator.onLine||document.hidden)return;try{const r=await fetch('data/index.json',{cache:'no-store'});if(!r.ok)throw 0;const idx=await r.json(),st=idx.stats,to=st.word_entries_dedup??st.word_entries;paused(false);if(to)roll(to);const c=document.getElementById('updateCap');if(c&&st.recent_count!=null)c.textContent='更新 '+String(idx.generated).slice(5)+' · 新增 '+fmt(st.recent_count)+' 条';const b=document.getElementById('recentCount');if(b&&st.recent_count!=null)b.textContent=fmt(st.recent_count)+' 条'}catch(e){paused(true)}}
 function start(){if(timer||!navigator.onLine)return;timer=setInterval(poll,60000)}function stop(){clearInterval(timer);timer=0;paused(true)}
