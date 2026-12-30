@@ -277,6 +277,10 @@ def optimize_index_html(index, check=False):
         s = s.replace('const drag=Math.pow(.35,dt);', 'const drag=Math.pow(.55,dt);')
         s = s.replace('if(settled<50)raf=requestAnimationFrame(step);', 'if(settled<25)raf=requestAnimationFrame(step);')
         s = s.replace("</style>", '/* bright-balls-20261230 高明度鲜亮球+高灵敏度重力:轻倾明显滚动,低通平滑不抖 */\n' + "</style>", 1)
+    # 数字玻璃自愈(2026-12-30):数字加大半透明渐变字,去掉词表条数描述行
+    if "numglass-20261230" not in s:
+        s = s.replace("<span>词表条数（去重）</span>", "")
+        s = s.replace("</style>", '/* numglass-20261230 数字加大+玻璃质感:半透明渐变字彩球透出,去掉词表条数描述行 */\n.total{margin-top:30px}\n.total b{font-size:72px;background:linear-gradient(165deg,rgba(255,255,255,.97),rgba(255,255,255,.52) 55%,rgba(255,255,255,.8));-webkit-background-clip:text;background-clip:text;color:transparent;filter:drop-shadow(0 10px 26px rgba(0,0,0,.35))}\n.totalnum .badge{top:8px}\n@media(max-width:560px){.total b{font-size:60px}}\n@media(prefers-color-scheme:light){.total b{background:linear-gradient(165deg,rgba(28,28,30,.94),rgba(28,28,30,.48) 55%,rgba(28,28,30,.75));-webkit-background-clip:text;background-clip:text;filter:drop-shadow(0 10px 24px rgba(60,40,80,.18))}}\n' + "</style>", 1)
     # 展示页定版自愈(2026-12-30):列表默认折叠(details.sec 默认收起,点展开才看),标题不用 emoji
     for _e in ("🆕 ","✨ ","🔍 ","🌐 ","📚 "):
         s = s.replace(_e, "")
