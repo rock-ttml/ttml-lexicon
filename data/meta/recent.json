@@ -896,6 +896,132 @@
    "date": "2026-12-30",
    "lang": "ru",
    "name": "俄语",
+   "text": "в",
+   "roman": "v",
+   "source": "contrib:zjbenjamin",
+   "type": "贡献新增"
+  },
+  {
+   "date": "2026-12-30",
+   "lang": "ru",
+   "name": "俄语",
+   "text": "г",
+   "roman": "g",
+   "source": "contrib:zjbenjamin",
+   "type": "贡献新增"
+  },
+  {
+   "date": "2026-12-30",
+   "lang": "ru",
+   "name": "俄语",
+   "text": "е",
+   "roman": "e",
+   "source": "contrib:zjbenjamin",
+   "type": "贡献新增"
+  },
+  {
+   "date": "2026-12-30",
+   "lang": "ru",
+   "name": "俄语",
+   "text": "з",
+   "roman": "z",
+   "source": "contrib:zjbenjamin",
+   "type": "贡献新增"
+  },
+  {
+   "date": "2026-12-30",
+   "lang": "ru",
+   "name": "俄语",
+   "text": "к",
+   "roman": "k",
+   "source": "contrib:zjbenjamin",
+   "type": "贡献新增"
+  },
+  {
+   "date": "2026-12-30",
+   "lang": "ru",
+   "name": "俄语",
+   "text": "н",
+   "roman": "n",
+   "source": "contrib:zjbenjamin",
+   "type": "贡献新增"
+  },
+  {
+   "date": "2026-12-30",
+   "lang": "ru",
+   "name": "俄语",
+   "text": "о",
+   "roman": "o",
+   "source": "contrib:zjbenjamin",
+   "type": "贡献新增"
+  },
+  {
+   "date": "2026-12-30",
+   "lang": "ru",
+   "name": "俄语",
+   "text": "п",
+   "roman": "p",
+   "source": "contrib:zjbenjamin",
+   "type": "贡献新增"
+  },
+  {
+   "date": "2026-12-30",
+   "lang": "ru",
+   "name": "俄语",
+   "text": "р",
+   "roman": "r",
+   "source": "contrib:zjbenjamin",
+   "type": "贡献新增"
+  },
+  {
+   "date": "2026-12-30",
+   "lang": "ru",
+   "name": "俄语",
+   "text": "т",
+   "roman": "t",
+   "source": "contrib:zjbenjamin",
+   "type": "贡献新增"
+  },
+  {
+   "date": "2026-12-30",
+   "lang": "ru",
+   "name": "俄语",
+   "text": "у",
+   "roman": "u",
+   "source": "contrib:zjbenjamin",
+   "type": "贡献新增"
+  },
+  {
+   "date": "2026-12-30",
+   "lang": "ru",
+   "name": "俄语",
+   "text": "я",
+   "roman": "ya",
+   "source": "contrib:zjbenjamin",
+   "type": "贡献新增"
+  },
+  {
+   "date": "2026-12-30",
+   "lang": "sv",
+   "name": "瑞典语",
+   "text": "O",
+   "roman": "o",
+   "source": "contrib:zjbenjamin",
+   "type": "贡献新增"
+  },
+  {
+   "date": "2026-12-30",
+   "lang": "fr",
+   "name": "法语",
+   "text": "Y",
+   "roman": "y",
+   "source": "contrib:zjbenjamin",
+   "type": "贡献新增"
+  },
+  {
+   "date": "2026-12-30",
+   "lang": "ru",
+   "name": "俄语",
    "text": "В",
    "roman": "v",
    "source": "contrib:zjbenjamin",
@@ -1403,7 +1529,8 @@
    "text": "a",
    "roman": "a",
    "source": "contrib:zjbenjamin",
-   "type": "贡献新增"
+   "type": "贡献新增",
+   "gloss": "The first letter of the French alphabet, written in the Latin script."
   },
   {
    "date": "2026-12-30",
@@ -4557,149 +4684,6 @@
    "roman": "nā mài siūnn heh tse lán senn ua̍h khah chū tsāi",
    "source": "contrib:zjbenjamin",
    "type": "贡献新增"
-  },
-  {
-   "date": "2026-12-30",
-   "lang": "nan",
-   "name": "闽南语",
-   "text": "菜",
-   "roman": "tshài",
-   "source": "contrib:zjbenjamin",
-   "type": "贡献新增",
-   "gloss": "vegetable; greens"
-  },
-  {
-   "date": "2026-12-30",
-   "lang": "nan",
-   "name": "闽南语",
-   "text": "血",
-   "roman": "huih",
-   "source": "contrib:zjbenjamin",
-   "type": "贡献新增",
-   "gloss": "血",
-   "gloss_en": "blood"
-  },
-  {
-   "date": "2026-12-30",
-   "lang": "nan",
-   "name": "闽南语",
-   "text": "要",
-   "roman": "ài",
-   "source": "contrib:zjbenjamin",
-   "type": "贡献新增",
-   "gloss": "要求；强制",
-   "gloss_en": "(bound form) to demand; to coerce"
-  },
-  {
-   "date": "2026-12-30",
-   "lang": "nan",
-   "name": "闽南语",
-   "text": "解",
-   "roman": "kái",
-   "source": "contrib:zjbenjamin",
-   "type": "贡献新增",
-   "gloss": "姓氏: 谢",
-   "gloss_en": "surname Xie"
-  },
-  {
-   "date": "2026-12-30",
-   "lang": "nan",
-   "name": "闽南语",
-   "text": "讲",
-   "roman": "kóng",
-   "source": "contrib:zjbenjamin",
-   "type": "贡献新增",
-   "gloss": "说"
-  },
-  {
-   "date": "2026-12-30",
-   "lang": "nan",
-   "name": "闽南语",
-   "text": "车",
-   "roman": "tshia",
-   "source": "contrib:zjbenjamin",
-   "type": "贡献新增",
-   "gloss": "surname Che"
-  },
-  {
-   "date": "2026-12-30",
-   "lang": "nan",
-   "name": "闽南语",
-   "text": "轻",
-   "roman": "khing",
-   "source": "contrib:zjbenjamin",
-   "type": "贡献新增",
-   "gloss": "灯光",
-   "gloss_en": "light"
-  },
-  {
-   "date": "2026-12-30",
-   "lang": "nan",
-   "name": "闽南语",
-   "text": "逃",
-   "roman": "thâu",
-   "source": "contrib:zjbenjamin",
-   "type": "贡献新增",
-   "gloss": "逃离",
-   "gloss_en": "to escape"
-  },
-  {
-   "date": "2026-12-30",
-   "lang": "nan",
-   "name": "闽南语",
-   "text": "问",
-   "roman": "bān",
-   "source": "contrib:zjbenjamin",
-   "type": "贡献新增",
-   "gloss": "to ask; to inquire"
-  },
-  {
-   "date": "2026-12-30",
-   "lang": "nan",
-   "name": "闽南语",
-   "text": "问我到底腹内有啥法宝",
-   "roman": "bān guá kàu-té kàu-té pak-lāi pak-lāi ū siánn-mih hoat-pó hoat-pó",
-   "source": "contrib:zjbenjamin",
-   "type": "贡献新增"
-  },
-  {
-   "date": "2026-12-30",
-   "lang": "nan",
-   "name": "闽南语",
-   "text": "需",
-   "roman": "su",
-   "source": "contrib:zjbenjamin",
-   "type": "贡献新增",
-   "gloss": "to require"
-  },
-  {
-   "date": "2026-12-30",
-   "lang": "nan",
-   "name": "闽南语",
-   "text": "驶",
-   "roman": "sái",
-   "source": "contrib:zjbenjamin",
-   "type": "贡献新增",
-   "gloss": "(of a vehicle, horse etc) to go fast; to speed"
-  },
-  {
-   "date": "2026-12-30",
-   "lang": "nan",
-   "name": "闽南语",
-   "text": "驶到好车惊人偷大厝歹拼扫",
-   "roman": "sái kàu-té hó tshia kiann lâng thau tuā tsù pháinn piànn sò",
-   "source": "contrib:zjbenjamin",
-   "type": "贡献新增"
-  },
-  {
-   "date": "2026-12-30",
-   "lang": "nan",
-   "name": "闽南语",
-   "text": "高",
-   "roman": "ko",
-   "source": "contrib:zjbenjamin",
-   "type": "贡献新增",
-   "gloss": "surname Gao"
   }
  ]
 }

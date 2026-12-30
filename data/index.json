@@ -16,7 +16,7 @@
    "char": 9668,
    "char_raw_sum": 29548
   },
-  "gloss_entries": 117477,
+  "gloss_entries": 117478,
   "recent_count": 500,
   "expression_entries": 1544,
   "contrib_files": 1,
@@ -191,8 +191,8 @@
    "name": "法语",
    "count": 1517,
    "file": "data/fr.json",
-   "sha256": "d23d7224800dbdfd",
-   "bytes": 240312
+   "sha256": "2d0acf1a5dcde7c1",
+   "bytes": 240400
   },
   {
    "lang": "ga",
@@ -703,8 +703,8 @@
    "name": "普通话",
    "count": 3000,
    "file": "data/zh.json",
-   "sha256": "8cf8d19326af0f02",
-   "bytes": 496489
+   "sha256": "cecaba8e890a13c8",
+   "bytes": 496642
   },
   {
    "lang": "zu",
