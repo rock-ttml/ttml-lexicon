@@ -129,6 +129,132 @@
   },
   {
    "date": "2026-12-30",
+   "lang": "fr",
+   "name": "法语",
+   "text": "Y",
+   "roman": "y",
+   "source": "contrib:zjbenjamin",
+   "type": "贡献新增"
+  },
+  {
+   "date": "2026-12-30",
+   "lang": "ru",
+   "name": "俄语",
+   "text": "в",
+   "roman": "v",
+   "source": "contrib:zjbenjamin",
+   "type": "贡献新增"
+  },
+  {
+   "date": "2026-12-30",
+   "lang": "ru",
+   "name": "俄语",
+   "text": "г",
+   "roman": "g",
+   "source": "contrib:zjbenjamin",
+   "type": "贡献新增"
+  },
+  {
+   "date": "2026-12-30",
+   "lang": "ru",
+   "name": "俄语",
+   "text": "е",
+   "roman": "e",
+   "source": "contrib:zjbenjamin",
+   "type": "贡献新增"
+  },
+  {
+   "date": "2026-12-30",
+   "lang": "ru",
+   "name": "俄语",
+   "text": "з",
+   "roman": "z",
+   "source": "contrib:zjbenjamin",
+   "type": "贡献新增"
+  },
+  {
+   "date": "2026-12-30",
+   "lang": "ru",
+   "name": "俄语",
+   "text": "к",
+   "roman": "k",
+   "source": "contrib:zjbenjamin",
+   "type": "贡献新增"
+  },
+  {
+   "date": "2026-12-30",
+   "lang": "ru",
+   "name": "俄语",
+   "text": "н",
+   "roman": "n",
+   "source": "contrib:zjbenjamin",
+   "type": "贡献新增"
+  },
+  {
+   "date": "2026-12-30",
+   "lang": "ru",
+   "name": "俄语",
+   "text": "о",
+   "roman": "o",
+   "source": "contrib:zjbenjamin",
+   "type": "贡献新增"
+  },
+  {
+   "date": "2026-12-30",
+   "lang": "ru",
+   "name": "俄语",
+   "text": "п",
+   "roman": "p",
+   "source": "contrib:zjbenjamin",
+   "type": "贡献新增"
+  },
+  {
+   "date": "2026-12-30",
+   "lang": "ru",
+   "name": "俄语",
+   "text": "р",
+   "roman": "r",
+   "source": "contrib:zjbenjamin",
+   "type": "贡献新增"
+  },
+  {
+   "date": "2026-12-30",
+   "lang": "ru",
+   "name": "俄语",
+   "text": "т",
+   "roman": "t",
+   "source": "contrib:zjbenjamin",
+   "type": "贡献新增"
+  },
+  {
+   "date": "2026-12-30",
+   "lang": "ru",
+   "name": "俄语",
+   "text": "у",
+   "roman": "u",
+   "source": "contrib:zjbenjamin",
+   "type": "贡献新增"
+  },
+  {
+   "date": "2026-12-30",
+   "lang": "ru",
+   "name": "俄语",
+   "text": "я",
+   "roman": "ya",
+   "source": "contrib:zjbenjamin",
+   "type": "贡献新增"
+  },
+  {
+   "date": "2026-12-30",
+   "lang": "sv",
+   "name": "瑞典语",
+   "text": "O",
+   "roman": "o",
+   "source": "contrib:zjbenjamin",
+   "type": "贡献新增"
+  },
+  {
+   "date": "2026-12-30",
    "lang": "eu",
    "name": "巴斯克语",
    "text": "E",
@@ -333,7 +459,8 @@
    "text": "A",
    "roman": "a",
    "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）",
-   "type": "新增"
+   "type": "新增",
+   "gloss": "The name of the Latin script letter A/a."
   },
   {
    "date": "2026-12-30",
@@ -342,7 +469,8 @@
    "text": "B",
    "roman": "b",
    "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）",
-   "type": "新增"
+   "type": "新增",
+   "gloss": "The second letter of the Slovene alphabet, written in the Latin script."
   },
   {
    "date": "2026-12-30",
@@ -351,7 +479,8 @@
    "text": "D",
    "roman": "d",
    "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）",
-   "type": "新增"
+   "type": "新增",
+   "gloss": "The fifth letter of the Slovene alphabet, written in the Latin script."
   },
   {
    "date": "2026-12-30",
@@ -360,7 +489,8 @@
    "text": "F",
    "roman": "f",
    "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）",
-   "type": "新增"
+   "type": "新增",
+   "gloss": "The seventh letter of the Slovene alphabet, written in the Latin script."
   },
   {
    "date": "2026-12-30",
@@ -369,7 +499,8 @@
    "text": "G",
    "roman": "g",
    "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）",
-   "type": "新增"
+   "type": "新增",
+   "gloss": "The eighth letter of the Slovene alphabet, written in the Latin script."
   },
   {
    "date": "2026-12-30",
@@ -378,7 +509,8 @@
    "text": "K",
    "roman": "k",
    "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）",
-   "type": "新增"
+   "type": "新增",
+   "gloss": "The twelfth letter of the Slovene alphabet, written in the Latin script."
   },
   {
    "date": "2026-12-30",
@@ -387,7 +519,8 @@
    "text": "M",
    "roman": "m",
    "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）",
-   "type": "新增"
+   "type": "新增",
+   "gloss": "The fourteenth letter of the Slovene alphabet, written in the Latin script."
   },
   {
    "date": "2026-12-30",
@@ -396,7 +529,8 @@
    "text": "U",
    "roman": "u",
    "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）",
-   "type": "新增"
+   "type": "新增",
+   "gloss": "The twenty-second letter of the Slovene alphabet, written in the Latin script."
   },
   {
    "date": "2026-12-30",
@@ -405,7 +539,8 @@
    "text": "Z",
    "roman": "z",
    "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）",
-   "type": "新增"
+   "type": "新增",
+   "gloss": "The twenty-fourth letter of the Slovene alphabet, written in the Latin script."
   },
   {
    "date": "2026-12-30",
@@ -414,7 +549,8 @@
    "text": "c",
    "roman": "c",
    "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）",
-   "type": "新增"
+   "type": "新增",
+   "gloss": "The third letter of the Slovene alphabet, written in the Latin script."
   },
   {
    "date": "2026-12-30",
@@ -423,7 +559,8 @@
    "text": "e",
    "roman": "e",
    "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）",
-   "type": "新增"
+   "type": "新增",
+   "gloss": "The sixth letter of the Slovene alphabet, written in the Latin script."
   },
   {
    "date": "2026-12-30",
@@ -432,7 +569,8 @@
    "text": "h",
    "roman": "h",
    "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）",
-   "type": "新增"
+   "type": "新增",
+   "gloss": "The ninth letter of the Slovene alphabet, written in the Latin script."
   },
   {
    "date": "2026-12-30",
@@ -477,7 +615,9 @@
    "text": "o",
    "roman": "o",
    "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）",
-   "type": "新增"
+   "type": "新增",
+   "gloss": "关于",
+   "gloss_en": "about, concerning"
   },
   {
    "date": "2026-12-30",
@@ -504,7 +644,8 @@
    "text": "s",
    "roman": "s",
    "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）",
-   "type": "新增"
+   "type": "新增",
+   "gloss": "The nineteenth letter of the Slovene alphabet, written in the Latin script."
   },
   {
    "date": "2026-12-30",
@@ -630,7 +771,8 @@
    "text": "c",
    "roman": "c",
    "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）",
-   "type": "新增"
+   "type": "新增",
+   "gloss": "The third letter of the Albanian alphabet, written in the Latin script."
   },
   {
    "date": "2026-12-30",
@@ -639,7 +781,8 @@
    "text": "d",
    "roman": "d",
    "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）",
-   "type": "新增"
+   "type": "新增",
+   "gloss": "The fifth letter of the Standard Albanian alphabet, written in the Latin script."
   },
   {
    "date": "2026-12-30",
@@ -648,7 +791,9 @@
    "text": "e",
    "roman": "e",
    "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）",
-   "type": "新增"
+   "type": "新增",
+   "gloss": "其他",
+   "gloss_en": "and"
   },
   {
    "date": "2026-12-30",
@@ -684,7 +829,8 @@
    "text": "q",
    "roman": "q",
    "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）",
-   "type": "新增"
+   "type": "新增",
+   "gloss": "The twenty-third letter of the Albanian alphabet, written in the Latin script."
   },
   {
    "date": "2026-12-30",
@@ -5087,157 +5233,6 @@
    "source": "wiktionary-kaikki-cc-by-sa",
    "type": "新增",
    "gloss_en": "louse"
-  },
-  {
-   "date": "2026-12-30",
-   "lang": "ln",
-   "name": "林加拉语",
-   "text": "tanga",
-   "roman": "tanga",
-   "gloss": "滴滴",
-   "source": "wiktionary-kaikki-cc-by-sa",
-   "type": "新增",
-   "gloss_en": "to drip"
-  },
-  {
-   "date": "2026-12-30",
-   "lang": "ln",
-   "name": "林加拉语",
-   "text": "tanga",
-   "roman": "tanga",
-   "gloss": "滴滴",
-   "source": "wiktionary-kaikki-cc-by-sa",
-   "type": "新增",
-   "gloss_en": "to count"
-  },
-  {
-   "date": "2026-12-30",
-   "lang": "ln",
-   "name": "林加拉语",
-   "text": "tanga",
-   "roman": "tanga",
-   "gloss": "滴滴",
-   "source": "wiktionary-kaikki-cc-by-sa",
-   "type": "新增",
-   "gloss_en": "to be disgusted"
-  },
-  {
-   "date": "2026-12-30",
-   "lang": "ln",
-   "name": "林加拉语",
-   "text": "kila",
-   "roman": "kila",
-   "gloss": "to abstain from, to pass up",
-   "source": "wiktionary-kaikki-cc-by-sa",
-   "type": "新增"
-  },
-  {
-   "date": "2026-12-30",
-   "lang": "ln",
-   "name": "林加拉语",
-   "text": "soda",
-   "roman": "soda",
-   "gloss": "军人",
-   "source": "wiktionary-kaikki-cc-by-sa",
-   "type": "新增",
-   "gloss_en": "soldier"
-  },
-  {
-   "date": "2026-12-30",
-   "lang": "ln",
-   "name": "林加拉语",
-   "text": "mali",
-   "roman": "mali",
-   "gloss": "脂肪",
-   "source": "wiktionary-kaikki-cc-by-sa",
-   "type": "新增",
-   "gloss_en": "fat, grease"
-  },
-  {
-   "date": "2026-12-30",
-   "lang": "ln",
-   "name": "林加拉语",
-   "text": "tonga",
-   "roman": "tonga",
-   "gloss": "to sew, to mend",
-   "source": "wiktionary-kaikki-cc-by-sa",
-   "type": "新增"
-  },
-  {
-   "date": "2026-12-30",
-   "lang": "ln",
-   "name": "林加拉语",
-   "text": "nene",
-   "roman": "nene",
-   "gloss": "很大",
-   "source": "wiktionary-kaikki-cc-by-sa",
-   "type": "新增",
-   "gloss_en": "big, large"
-  },
-  {
-   "date": "2026-12-30",
-   "lang": "ln",
-   "name": "林加拉语",
-   "text": "koma",
-   "roman": "koma",
-   "gloss": "写作",
-   "source": "wiktionary-kaikki-cc-by-sa",
-   "type": "新增",
-   "gloss_en": "to write"
-  },
-  {
-   "date": "2026-12-30",
-   "lang": "ln",
-   "name": "林加拉语",
-   "text": "suku",
-   "roman": "suku",
-   "gloss": "房间",
-   "source": "wiktionary-kaikki-cc-by-sa",
-   "type": "新增",
-   "gloss_en": "room"
-  },
-  {
-   "date": "2026-12-30",
-   "lang": "ln",
-   "name": "林加拉语",
-   "text": "áwa",
-   "roman": "awa",
-   "gloss": "在这里",
-   "source": "wiktionary-kaikki-cc-by-sa",
-   "type": "新增",
-   "gloss_en": "here"
-  },
-  {
-   "date": "2026-12-30",
-   "lang": "ln",
-   "name": "林加拉语",
-   "text": "áwa",
-   "roman": "awa",
-   "gloss": "在这里",
-   "source": "wiktionary-kaikki-cc-by-sa",
-   "type": "新增",
-   "gloss_en": "now, currently"
-  },
-  {
-   "date": "2026-12-30",
-   "lang": "ln",
-   "name": "林加拉语",
-   "text": "teme",
-   "roman": "teme",
-   "gloss": "to stop, to stand",
-   "source": "wiktionary-kaikki-cc-by-sa",
-   "type": "新增"
-  },
-  {
-   "date": "2026-12-30",
-   "lang": "ln",
-   "name": "林加拉语",
-   "text": "velo",
-   "roman": "velo",
-   "gloss": "车辆",
-   "source": "wiktionary-kaikki-cc-by-sa",
-   "type": "新增",
-   "gloss_en": "bicycle"
   }
  ],
  "today_added": 11064

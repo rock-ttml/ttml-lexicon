@@ -1,5 +1,6 @@
 {
  "generated": "2026-12-30",
+ "generated_at": "2026-12-30T20:29+08:00",
  "tool": "https://rock-ttml.github.io/ttml-editor/",
  "stats": {
   "word_langs": 98,
@@ -16,7 +17,7 @@
    "char": 9668,
    "char_raw_sum": 29548
   },
-  "gloss_entries": 124685,
+  "gloss_entries": 123243,
   "recent_count": 11064,
   "expression_entries": 1784,
   "contrib_files": 1,
@@ -615,8 +616,8 @@
    "name": "斯洛文尼亚语",
    "count": 3150,
    "file": "data/sl.json",
-   "sha256": "957a054a32446e94",
-   "bytes": 464888
+   "sha256": "34ed3cdeb28115ee",
+   "bytes": 466776
   },
   {
    "lang": "sm",
@@ -639,8 +640,8 @@
    "name": "阿尔巴尼亚语",
    "count": 3150,
    "file": "data/sq.json",
-   "sha256": "78b452e31d18585a",
-   "bytes": 439354
+   "sha256": "3acbd04d1844867d",
+   "bytes": 443946
   },
   {
    "lang": "sr",
@@ -687,8 +688,8 @@
    "name": "提格里尼亚语",
    "count": 143,
    "file": "data/ti.json",
-   "sha256": "ffd932576efd84d5",
-   "bytes": 20332
+   "sha256": "76ffd168347a3558",
+   "bytes": 20383
   },
   {
    "lang": "tk",
@@ -751,8 +752,8 @@
    "name": "沃洛夫语",
    "count": 138,
    "file": "data/wo.json",
-   "sha256": "865ffd74c5735c84",
-   "bytes": 18381
+   "sha256": "20bcd10f7dc970a7",
+   "bytes": 18519
   },
   {
    "lang": "wuu",
@@ -767,8 +768,8 @@
    "name": "科萨语",
    "count": 141,
    "file": "data/xh.json",
-   "sha256": "06f44beabe9f42cf",
-   "bytes": 19571
+   "sha256": "c0d71e75a42700c7",
+   "bytes": 19727
   },
   {
    "lang": "yo",
@@ -807,8 +808,8 @@
    "name": "祖鲁语",
    "count": 745,
    "file": "data/zu.json",
-   "sha256": "89cfcc4736e58514",
-   "bytes": 107501
+   "sha256": "2c60fb4287b6e0d9",
+   "bytes": 108134
   }
  ],
  "char_tables": [
@@ -1596,6 +1597,5 @@
    "sha256": "5e27630c4421300c",
    "bytes": 1531
   }
- ],
- "generated_at": "2026-12-30T15:10+08:00"
+ ]
 }

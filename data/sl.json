@@ -1054,62 +1054,74 @@
   {
    "text": "A",
    "roman": "a",
-   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）"
+   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）",
+   "gloss_en": "The name of the Latin script letter A/a."
   },
   {
    "text": "B",
    "roman": "b",
-   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）"
+   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）",
+   "gloss_en": "The second letter of the Slovene alphabet, written in the Latin script."
   },
   {
    "text": "D",
    "roman": "d",
-   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）"
+   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）",
+   "gloss_en": "The fifth letter of the Slovene alphabet, written in the Latin script."
   },
   {
    "text": "F",
    "roman": "f",
-   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）"
+   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）",
+   "gloss_en": "The seventh letter of the Slovene alphabet, written in the Latin script."
   },
   {
    "text": "G",
    "roman": "g",
-   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）"
+   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）",
+   "gloss_en": "The eighth letter of the Slovene alphabet, written in the Latin script."
   },
   {
    "text": "K",
    "roman": "k",
-   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）"
+   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）",
+   "gloss_en": "The twelfth letter of the Slovene alphabet, written in the Latin script."
   },
   {
    "text": "M",
    "roman": "m",
-   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）"
+   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）",
+   "gloss_en": "The fourteenth letter of the Slovene alphabet, written in the Latin script."
   },
   {
    "text": "U",
    "roman": "u",
-   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）"
+   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）",
+   "gloss_en": "The twenty-second letter of the Slovene alphabet, written in the Latin script."
   },
   {
    "text": "Z",
    "roman": "z",
-   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）"
+   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）",
+   "gloss_en": "The twenty-fourth letter of the Slovene alphabet, written in the Latin script."
   },
   {
    "text": "c",
    "roman": "c",
-   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）"
+   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）",
+   "gloss_en": "The third letter of the Slovene alphabet, written in the Latin script."
   },
   {
    "text": "e",
    "roman": "e",
-   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）"
+   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）",
+   "gloss_en": "The sixth letter of the Slovene alphabet, written in the Latin script."
   },
   {
    "text": "h",
    "roman": "h",
-   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）"
+   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）",
+   "gloss_en": "The ninth letter of the Slovene alphabet, written in the Latin script."
   },
   {
    "text": "i",
@@ -1134,7 +1146,9 @@
   {
    "text": "o",
    "roman": "o",
-   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）"
+   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）",
+   "gloss": "关于",
+   "gloss_en": "about, concerning"
   },
   {
    "text": "p",
@@ -1149,7 +1163,8 @@
   {
    "text": "s",
    "roman": "s",
-   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）"
+   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）",
+   "gloss_en": "The nineteenth letter of the Slovene alphabet, written in the Latin script."
   },
   {
    "text": "t",
@@ -1159,13 +1174,15 @@
   {
    "text": "v",
    "roman": "v",
-   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）"
+   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）",
+   "gloss_en": "The twenty-third letter of the Slovene alphabet, called ve and written in the Latin script."
   },
   {
    "text": "en",
    "roman": "en",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss_en": "a"
+   "gloss_en": "one",
+   "gloss": "一个"
   },
   {
    "text": "ja",
@@ -1192,7 +1209,8 @@
    "text": "dva",
    "roman": "dva",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss_en": "number two"
+   "gloss_en": "two",
+   "gloss": "两人"
   },
   {
    "text": "pizda",
@@ -1252,7 +1270,8 @@
    "text": "metulj",
    "roman": "metulj",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss_en": "banknote for one hundred Yugoslav dinars"
+   "gloss_en": "butterfly",
+   "gloss": "蝶"
   },
   {
    "text": "kri",
@@ -1265,7 +1284,7 @@
    "text": "DZ",
    "roman": "dz",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss_en": "workbook"
+   "gloss_en": "A digraph of Slovene letters D and Z."
   },
   {
    "text": "jajce",
@@ -1511,7 +1530,7 @@
    "text": "lama",
    "roman": "lama",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss_en": "lama (master of Tibetan Buddhism)"
+   "gloss_en": "llama (South Americal mammal of the camel family, Llama glama)"
   },
   {
    "text": "to",
@@ -1595,7 +1614,8 @@
    "text": "led",
    "roman": "led",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss_en": "LED, light emitting diode"
+   "gloss_en": "ice",
+   "gloss": "冰"
   },
   {
    "text": "let",
@@ -1888,7 +1908,7 @@
    "text": "à",
    "roman": "a",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss_en": "Phonetic transcription of sound [a]."
+   "gloss_en": "Additional letter, used in some words to denote the short stress on a."
   },
   {
    "text": "bar",
@@ -1973,7 +1993,7 @@
    "text": "ser",
    "roman": "ser",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss_en": "vulture of the genus Gypaetus"
+   "gloss_en": "grey, gray (color/colour)"
   },
   {
    "text": "da",
@@ -2487,7 +2507,7 @@
    "text": "è",
    "roman": "e",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss_en": "Phonetic transcription of sound [ɛ]."
+   "gloss_en": "Additional letter, used in some words to denote the short stress on e."
   },
   {
    "text": "le",
@@ -2622,7 +2642,7 @@
    "text": "vojna",
    "roman": "vojna",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss_en": "inflection of vōjen:"
+   "gloss_en": "war (military conflict, usually between countries)"
   },
   {
    "text": "matematika",
@@ -2675,7 +2695,7 @@
    "text": "za",
    "roman": "za",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss_en": "[with genitive]"
+   "gloss_en": "behind (stationary)"
   },
   {
    "text": "buldog",
@@ -2836,7 +2856,7 @@
    "text": "kola",
    "roman": "kola",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss_en": "cola plant"
+   "gloss_en": "farmer's cart"
   },
   {
    "text": "mir",
@@ -3174,7 +3194,8 @@
    "text": "grad",
    "roman": "grad",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss_en": "gradian"
+   "gloss_en": "castle",
+   "gloss": "城堡"
   },
   {
    "text": "kalij",
@@ -3207,7 +3228,7 @@
    "text": "vas",
    "roman": "vas",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss_en": "accusative/genitive/locative of vi"
+   "gloss_en": "village (a rural settlement that is smaller than a mesto (a town/city))"
   },
   {
    "text": "vol",
@@ -3781,7 +3802,7 @@
    "text": "á",
    "roman": "a",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss_en": "Phonetic transcription of sound [aː]."
+   "gloss_en": "Additional letter, used in some words to denote the long stress on a."
   },
   {
    "text": "slonica",
@@ -3834,7 +3855,7 @@
    "text": "í",
    "roman": "i",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss_en": "Phonetic transcription of sound [iː]."
+   "gloss_en": "Additional letter, used to denote the long stress on i."
   },
   {
    "text": "trava",
@@ -4144,7 +4165,7 @@
    "text": "é",
    "roman": "e",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss_en": "Phonetic transcription of sound [eː]."
+   "gloss_en": "Additional letter, used to denote the long stress on close-mid e."
   },
   {
    "text": "pav",
@@ -4964,7 +4985,7 @@
    "text": "pust",
    "roman": "pust",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss_en": "lent"
+   "gloss_en": "desolate, bare (without vegetation or uninhabited)"
   },
   {
    "text": "beseda",
@@ -7280,7 +7301,8 @@
    "text": "mah",
    "roman": "mah",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss_en": "Mach (ratio of the speed)"
+   "gloss_en": "moss (plants of the division Bryophyta)",
+   "gloss": "(类植物)"
   },
   {
    "text": "tona",
@@ -16238,7 +16260,8 @@
    "text": "dobe",
    "roman": "dobe",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss_en": "inflection of dóba:"
+   "gloss_en": "accusative plural of dọ̑b",
+   "gloss": "dọ̑b 的宾格复数形式"
   },
   {
    "text": "ginekologija",
@@ -16288,7 +16311,7 @@
    "text": "brek",
    "roman": "brek",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss_en": "hunting dog"
+   "gloss_en": "wild service tree, chequer tree (Sorbus torminalis)"
   },
   {
    "text": "sneti",
@@ -16425,7 +16448,8 @@
    "text": "krvi",
    "roman": "krvi",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss_en": "dative/locative singular of kri"
+   "gloss_en": "genitive singular of kri",
+   "gloss": "kri 的属格单数形式"
   },
   {
    "text": "zjutraj",
@@ -16912,7 +16936,8 @@
    "text": "reke",
    "roman": "reke",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss_en": "inflection of reka:"
+   "gloss_en": "accusative plural of rek",
+   "gloss": "rek 的宾格复数形式"
   },
   {
    "text": "hidrolog",
@@ -17029,7 +17054,7 @@
    "text": "klen",
    "roman": "klen",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss_en": "European chub (Leuciscus cephalus)"
+   "gloss_en": "field maple (Acer campestre) (now: maklèn)"
   },
   {
    "text": "hektoliter",
@@ -17503,13 +17528,13 @@
    "text": "å",
    "roman": "a",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss_en": "Phonetic transcription of dialectal sound [ɒ̝]."
+   "gloss_en": "Phonetic transcription of dialectal sound ."
   },
   {
    "text": "ä",
    "roman": "a",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss_en": "The name of the Latin script letter Ä / ä."
+   "gloss_en": "Additional letter in Slovene common mostly in loanwords from German."
   },
   {
    "text": "plug",
@@ -17533,7 +17558,7 @@
    "text": "pil",
    "roman": "pil",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss_en": "a monument often in pillar shape standing apart from other buildings"
+   "gloss_en": "masculine singular l-participle of píti"
   },
   {
    "text": "lahko",
@@ -18564,7 +18589,7 @@
    "text": "oklepaj",
    "roman": "oklepaj",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss_en": "bracket (generically any of \"(\", \")\", \"[\", \"]\", \"{\", \"}\", \"<\" and \">\")"
+   "gloss_en": "bracket (generically any of \"(\", \")\", \"\", \"{\", \"}\", \"<\" and \">\")"
   },
   {
    "text": "pozavna",
@@ -19025,7 +19050,7 @@
    "text": "ã",
    "roman": "a",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss_en": "Phonetic transcription of dialectal sound [ã]."
+   "gloss_en": "Phonetic transcription of dialectal sound ."
   },
   {
    "text": "zanimiv",
