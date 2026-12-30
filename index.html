@@ -1,7 +1,7 @@
 <!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
 <meta name="description" content="TTML Lexicon AI 注音词库：中国方言与国际语言，126,261 条词表（去重）、60,078 字单字表（去重），覆盖 46/46 种注音语言，每天自动抓包与自我升级。更新 2026-12-30。"><title>TTML Lexicon · AI 注音词库</title><link rel="icon" href="assets/logo-rounded.svg">
 <style>
-*{box-sizing:border-box}body{margin:0;font-family:-apple-system,"PingFang SC","Microsoft YaHei",sans-serif;background:radial-gradient(120% 60% at 50% -10%,#2a1420 0%,#0b0b10 55%);color:#f5f5f7;min-height:100vh}
+*{box-sizing:border-box}body{margin:0;font-family:MiSans,-apple-system,"PingFang SC","Microsoft YaHei",sans-serif;background:radial-gradient(120% 60% at 50% -10%,#2a1420 0%,#0b0b10 55%);color:#f5f5f7;min-height:100vh}
 .wrap{max-width:720px;margin:auto;padding:28px 18px 48px}
 header{text-align:center;padding:10px 0 4px}
 header img{width:76px;height:76px;border-radius:22px;box-shadow:0 12px 32px rgba(0,0,0,.45)}
@@ -37,7 +37,8 @@ td:last-child,th:last-child{white-space:nowrap;width:1%}td:last-child .muted{dis
 th{color:#a1a1aa;font-weight:500}.roman{color:#7dd3fc}.muted{color:#a1a1aa;font-size:13px}
 a{color:#fa2d48;text-decoration:none}
 footer{text-align:center;margin-top:28px;color:#8e8e96;font-size:13px;line-height:1.9}
-footer a{color:#c7c7cc;margin:0 8px}
+footer a{color:#c7c7cc;margin:0 4px;border:1px solid rgba(255,255,255,.14);background:rgba(255,255,255,.05);border-radius:999px;padding:5px 13px;display:inline-block}
+footer a:active{transform:scale(.97)}
 .empty{color:#a1a1aa;padding:14px 0}
 @media(max-width:560px){.wrap{padding:22px 14px 40px}h1{font-size:27px}.total b{font-size:46px}table{font-size:13px}td,th{padding:7px 4px}.search select{max-width:34%}}
 
@@ -66,6 +67,13 @@ header,.total,.search,.drawer,footer{animation:fadeUp .55s cubic-bezier(.32,.72,
 <div class="muted" id="langNote"></div></div></div></div></div>
 <div class="drawer glass"><button type="button" aria-expanded="false">单字读音表<span class="chev"><svg viewBox="0 0 12 12" fill="none"><path d="M2.5 4.5 6 8l3.5-3.5" stroke="#a1a1aa" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span></button><div class="bodywrap"><div class="bodyinner"><div class="secbody"><div class="chips" id="chars"></div></div></div></div></div>
 <div class="drawer glass"><button type="button" aria-expanded="false">优化变化<span class="chev"><svg viewBox="0 0 12 12" fill="none"><path d="M2.5 4.5 6 8l3.5-3.5" stroke="#a1a1aa" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span></button><div class="bodywrap"><div class="bodyinner"><div class="secbody" id="changes">加载中…</div></div></div></div>
+<div class="drawer glass"><button type="button" aria-expanded="false">关于我们<span class="chev"><svg viewBox="0 0 12 12" fill="none"><path d="M2.5 4.5 6 8l3.5-3.5" stroke="#a1a1aa" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span></button><div class="bodywrap"><div class="bodyinner"><div class="secbody muted" style="line-height:1.9">
+TTML Editor 组织 · 运营者 Rock<br>
+<a href="https://github.com/rock-ttml/ttml-editor">TTML Editor 工具</a> ·
+<a href="https://github.com/rock-ttml/ttml-lyrics">歌词库</a> ·
+<a href="https://github.com/rock-ttml/ttml-lexicon">AI 词库</a> ·
+<a href="https://github.com/rock-ttml">组织主页</a>
+</div></div></div></div>
 <footer><a href="https://github.com/rock-ttml/ttml-lexicon">GitHub 仓库</a><a href="https://rock-ttml.github.io/ttml-editor/">TTML Editor</a><a href="https://github.com/rock-ttml/ttml-lexicon/blob/main/STATS.md">统计</a><a href="https://github.com/rock-ttml/ttml-lexicon/blob/main/logs/fetch/latest.md">抓包日志</a>
 <div>每天 08:30 自动抓包与自我升级 · 来源见仓库授权说明</div></footer>
 </div>
