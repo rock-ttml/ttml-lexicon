@@ -153,6 +153,14 @@ body,.glass,.drawer>button,.search input,.scopebtn,.chip,footer a,.statcap,.scop
 /* menu-opaque-20261230 菜单底色加深,毛玻璃保留不透下方文字 */
 .scopemenu{background:rgba(22,22,30,.88)!important;backdrop-filter:blur(24px) saturate(160%);-webkit-backdrop-filter:blur(24px) saturate(160%)}
 @media(prefers-color-scheme:light){.scopemenu{background:rgba(255,255,255,.88)!important}}
+/* changes-grid-20261230 优化变化指标网格整齐 */
+.chgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin:2px 0 10px}
+.chgrid div{background:rgba(127,127,140,.14);border-radius:12px;padding:10px 6px;text-align:center}
+.chgrid b{display:block;font-size:17px;line-height:1.2}
+.chgrid span{font-size:11px;color:#a1a1aa}
+@media(prefers-color-scheme:light){.chgrid span{color:#636366}}
+#changes h3{font-size:13px;margin:12px 0 6px}
+#changes table{font-size:13px}
 </style><!-- lexicon-design-20261230 深色毛玻璃精简版 --><!-- lexicon-page-auto:2026-12-30 word=126674 char=60229 covered=46/46 --></head><body><canvas id="bgBalls" aria-hidden="true"></canvas><div class="wrap">
 <header><a href="https://rock-ttml.github.io/ttml-lexicon/"><img src="assets/logo-rounded.svg" alt="TTML Lexicon"></a>
 <h1>TTML Lexicon</h1><div class="sub">AI 注音词库 · 中国方言与国际语言</div></header>
@@ -220,7 +228,7 @@ async function lazyRecent(){const rec=await ensureRecent();
 async function lazyChanges(){if(!changesPromise)changesPromise=j('data/meta/changes.json').catch(()=>null);
  const ch=await changesPromise;
  if(ch){const s=ch.summary||{};
-  $('changes').innerHTML=`<div>更新 ${esc(ch.updated||'')} · 已评分 ${esc(s.entries_scored??'-')} 条 · 均分 ${esc(s.avg_score??'-')} · <b>淘汰低质 ${esc(s.pruned_low_quality??0)} 条</b> · <b>冲突择优 ${esc(s.conflicts_resolved_high_freq??0)} 条</b> · 词表/单字表冲突 ${esc(s.word_char_conflicts??'-')} 处（词表读音优先）</div>`
+  $('changes').innerHTML=`<div class="chgrid"><div><b>${esc(s.avg_score??'-')}</b><span>均分</span></div><div><b>${esc(s.entries_scored??'-')}</b><span>已评分</span></div><div><b>${esc(ch.updated||'-')}</b><span>更新</span></div><div><b>${esc(s.pruned_low_quality??0)}</b><span>淘汰低质</span></div><div><b>${esc(s.conflicts_resolved_high_freq??0)}</b><span>冲突择优</span></div><div><b>${esc(s.word_char_conflicts??'-')}</b><span>同字异读</span></div></div>`
   +((ch.resolved||[]).length?`<h3>择优保留</h3><table><tr><th>原文</th><th>翻译</th><th>音译</th><th>语言</th></tr>${ch.resolved.slice(0,30).map(e=>`<tr><td>${esc(e.text)}</td><td>${esc(transOf(e,e.lang))}</td><td class="roman">${esc(e.kept)}<div class="muted">淘汰 ${esc(e.dropped)}</div></td><td>${esc(dispName(e.lang,e.name))}</td></tr>`).join('')}</table>`:'')
   +((ch.pruned||[]).length?`<h3>淘汰低质</h3><table><tr><th>原文</th><th>翻译</th><th>音译</th><th>语言</th></tr>${ch.pruned.slice(0,30).map(e=>`<tr><td>${esc(e.text)}</td><td>${esc(transOf(e,e.lang))}</td><td class="roman">${esc(e.roman)}</td><td>${esc(dispName(e.lang,e.name))}<div class="muted">${esc(e.source)} · ${esc(e.score)}</div></td></tr>`).join('')}</table>`:'')
   +`<div class="muted" style="margin-top:8px">${esc(ch.note||'')}</div>`;
