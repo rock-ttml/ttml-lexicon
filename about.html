@@ -22,6 +22,13 @@ footer a:active{background:rgba(127,127,140,.28)}
 /* hide-scrollbar-20261230 隐藏滚动条仍可滚动 */
 html{scrollbar-width:none;-ms-overflow-style:none}
 ::-webkit-scrollbar{display:none;width:0;height:0}
+/* spring-anim-20261230 展开非线性弹簧缓动先快后慢轻微过冲 */
+.drawer .bodywrap{transition:grid-template-rows .52s cubic-bezier(.22,1.18,.32,1)!important;will-change:grid-template-rows}
+.drawer .chev{transition:transform .48s cubic-bezier(.22,1.25,.32,1)!important}
+.drawer .bodyinner{opacity:0;transform:translateY(-6px);transition:opacity .38s ease,transform .52s cubic-bezier(.22,1.12,.32,1)}
+.drawer.open .bodyinner{opacity:1;transform:none}
+.scopemenu{transition:opacity .28s ease,transform .42s cubic-bezier(.22,1.2,.32,1)!important}
+@media(prefers-reduced-motion:reduce){.drawer .bodywrap,.drawer .bodyinner,.scopemenu{transition:none!important}}
 </style></head><body><div class="wrap">
 <a href="./"><img src="assets/logo-rounded.svg" alt="TTML Lexicon"></a>
 <h1>关于我们</h1><div class="muted">TTML Editor 组织 · 运营者 Rock</div>

@@ -175,6 +175,13 @@ html{scrollbar-width:none;-ms-overflow-style:none}
 /* glass-num-20261230 透明玻璃字厚边缘折射高光,深色白字白天深字 */
 .total b{background:linear-gradient(165deg,rgba(255,255,255,.98),rgba(255,255,255,.62) 48%,rgba(255,255,255,.92));-webkit-background-clip:text;background-clip:text;color:transparent;-webkit-text-stroke:1.5px rgba(255,255,255,.55);filter:drop-shadow(0 2px 1px rgba(255,255,255,.35)) drop-shadow(0 12px 28px rgba(0,0,0,.45))}
 @media(prefers-color-scheme:light){.total b{background:linear-gradient(165deg,rgba(20,20,28,.96),rgba(20,20,28,.55) 48%,rgba(20,20,28,.88));-webkit-background-clip:text;background-clip:text;-webkit-text-stroke:1.5px rgba(20,20,28,.35);filter:drop-shadow(0 2px 1px rgba(255,255,255,.7)) drop-shadow(0 12px 26px rgba(60,40,80,.25))}}
+/* spring-anim-20261230 展开非线性弹簧缓动先快后慢轻微过冲 */
+.drawer .bodywrap{transition:grid-template-rows .52s cubic-bezier(.22,1.18,.32,1)!important;will-change:grid-template-rows}
+.drawer .chev{transition:transform .48s cubic-bezier(.22,1.25,.32,1)!important}
+.drawer .bodyinner{opacity:0;transform:translateY(-6px);transition:opacity .38s ease,transform .52s cubic-bezier(.22,1.12,.32,1)}
+.drawer.open .bodyinner{opacity:1;transform:none}
+.scopemenu{transition:opacity .28s ease,transform .42s cubic-bezier(.22,1.2,.32,1)!important}
+@media(prefers-reduced-motion:reduce){.drawer .bodywrap,.drawer .bodyinner,.scopemenu{transition:none!important}}
 </style><!-- lexicon-design-20261230 深色毛玻璃精简版 --><!-- lexicon-page-auto:2026-12-30 word=126674 char=60229 covered=46/46 --></head><body><canvas id="bgBalls" aria-hidden="true"></canvas><div class="wrap">
 <header><a href="https://rock-ttml.github.io/ttml-lexicon/"><img src="assets/logo-rounded.svg" alt="TTML Lexicon"></a>
 <h1>TTML Lexicon</h1><div class="sub">AI 注音词库 · 中国方言与国际语言</div></header>
