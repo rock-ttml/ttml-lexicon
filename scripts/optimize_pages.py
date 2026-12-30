@@ -5,7 +5,7 @@
 1. build_index 重建 data/index.json、STATS.md、README「词库一览」
    （最近新增去重、空表只列「已建表待积累」、数字千分位、吴语旧表合并展示）。
 2. README 排版整理：导航补齐词库网页/统计入口、压缩多余空行、去行尾空格。
-3. index.html 展示页：更新 meta description 与生成标记（统计随数据走），
+3. index.html/about.html 展示页(about 以模板为准自愈)：更新 meta description 与生成标记（统计随数据走），
    数据请求 no-store 防缓存旧统计；页面本身实时读 data/*.json。
 幂等：同一天数据不变时重复运行不产生新改动。--check 只报告不写文件。
 """
@@ -23,6 +23,7 @@ NAV_BUTTONS = [
     ("工具站", "https://rock-ttml.github.io/ttml-editor/", "nav-tool.svg", "#fa2d48"),
     ("歌词库", "https://github.com/rock-ttml/ttml-lyrics", "nav-lyrics.svg", "#7dd3fc"),
     ("词库网页", "https://rock-ttml.github.io/ttml-lexicon/", "nav-lexicon.svg", "#fa2d48"),
+    ("大陆镜像", "https://modelscope.cn/studios/rockdev2003/ttml-lexicon", "nav-mirror.svg", "#4ade80"),
     ("统计", "STATS.md", "nav-stats.svg", "#a1a1aa"),
     ("抓包日志", "logs/fetch/latest.md", "nav-fetch-log.svg", "#facc15"),
     ("巡查日志", "logs/self-check/latest.md", "nav-self-check.svg", "#4ade80"),
@@ -346,8 +347,6 @@ def optimize_index_html(index, check=False):
             "async function j(u){const bases=['','https://cdn.jsdelivr.net/gh/rock-ttml/ttml-lexicon@main/','https://gcore.jsdelivr.net/gh/rock-ttml/ttml-lexicon@main/','https://gh-proxy.com/https://raw.githubusercontent.com/rock-ttml/ttml-lexicon/main/','https://raw.githubusercontent.com/rock-ttml/ttml-lexicon/main/'];let err;for(const b of bases){try{const ctl=new AbortController();const to=setTimeout(()=>ctl.abort(),b?15000:8000);const r=await fetch(b+u,{cache:'no-store',signal:ctl.signal});clearTimeout(to);if(!r.ok)throw new Error(u);return await r.json()}catch(e){err=e}}throw err}")
     # 数据请求防缓存：每日更新后打开页面即是新统计，不吃旧缓存
     s = s.replace("const r=await fetch(u);", "const r=await fetch(u,{cache:'no-store'});")
-    if not s.endswith("\n"): s += "\n"
-    if s != orig and not check: p.write_text(s, encoding="utf-8")
     if "total-inline-20261230" not in s:
         s = s.replace("</style>", '/* total-inline-20261230 已收录+大数字+条同行基线,角标贴右上窄屏不换行 */\n.totalnum{display:inline-flex!important;align-items:baseline;flex-wrap:nowrap;white-space:nowrap;justify-content:center}\n.totalnum b{display:inline-block!important}\n.total .unit{flex:none;margin:0 6px;vertical-align:baseline}\n.totalnum:has(.badge:not(:empty)){padding-right:48px}\n.totalnum .badge{top:2px;right:0}\n@media(max-width:420px){.total b{font-size:52px}.total .unit{font-size:13px;margin:0 4px}.totalnum:has(.badge:not(:empty)){padding-right:44px}}\n' + "</style>", 1)
     if "menu-opaque-20261230" not in s:
@@ -375,16 +374,30 @@ def optimize_index_html(index, check=False):
         s = s.replace("</style>", '/* jelly-anim-20261230 展开隐藏Q弹果冻非线性 */\n.drawer .bodywrap{transition:grid-template-rows .58s cubic-bezier(.2,1.35,.3,1)!important}\n.drawer:not(.open) .bodywrap{transition:grid-template-rows .48s cubic-bezier(.55,-.18,.32,1)!important}\n.drawer .bodyinner{transform-origin:top center}\n.drawer.open .bodyinner{animation:jellyIn .58s cubic-bezier(.2,1.3,.32,1)}\n@keyframes jellyIn{0%{transform:scaleY(.92);opacity:0}55%{transform:scaleY(1.025);opacity:1}78%{transform:scaleY(.992)}100%{transform:scaleY(1)}}\n.scopemenu{transition:opacity .26s ease,transform .46s cubic-bezier(.2,1.35,.32,1)!important}\n@media(prefers-reduced-motion:reduce){.drawer.open .bodyinner{animation:none}}\n' + "</style>", 1)
     if "glass-fill-20261230" not in s:
         s = s.replace("</style>", '/* glass-fill-20261230 玻璃字半透明填充透背景非空心描边 */\n.total b{-webkit-text-stroke:0!important;background:linear-gradient(165deg,rgba(255,255,255,.96),rgba(255,255,255,.72) 50%,rgba(255,255,255,.94));-webkit-background-clip:text;background-clip:text;color:transparent;filter:drop-shadow(0 1px 0 rgba(255,255,255,.45)) drop-shadow(0 10px 24px rgba(0,0,0,.4))}\n@media(prefers-color-scheme:light){.total b{background:linear-gradient(165deg,rgba(24,24,32,.94),rgba(24,24,32,.68) 50%,rgba(24,24,32,.9));-webkit-background-clip:text;background-clip:text;filter:drop-shadow(0 1px 0 rgba(255,255,255,.8)) drop-shadow(0 10px 22px rgba(60,40,80,.22))}}\n' + "</style>", 1)
+    if not s.endswith("\n"): s += "\n"
+    if s != orig and not check: p.write_text(s, encoding="utf-8")
     return s != orig
+
+
+# about.html 定版模板(2026-12-30):关于我们独立页,优化变化平铺+词库来源,
+# 每日工作流以此模板为准自愈,冲突/回退/误删都恢复,不被旧版覆盖
+ABOUT_HTML = '<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">\n<!-- about-template-20261230 优化变化平铺/来源/禁长按/去蓝块/隐藏滚动条,模板为准每日自愈 --><title>关于我们 · TTML Lexicon</title><meta name="theme-color" media="(prefers-color-scheme:dark)" content="#0b0b10"><meta name="theme-color" media="(prefers-color-scheme:light)" content="#f4f4f8">\n<style>body{margin:0;font-family:MiSans,system-ui,sans-serif;background:#0b0b10;color:#f5f5f7;min-height:100vh;overflow-x:clip}\nbody::before,body::after{content:\'\';position:fixed;border-radius:50%;filter:blur(70px);opacity:.55;pointer-events:none}\nbody::before{width:55vw;height:55vw;background:#fa2d48;top:-18vw;left:-14vw}\nbody::after{width:50vw;height:50vw;background:#0a84ff;bottom:-16vw;right:-12vw}\n.wrap{position:relative;z-index:1;max-width:640px;margin:auto;padding:36px 18px 48px;text-align:center}\nimg{width:84px;border-radius:22%}\n.card{background:rgba(28,28,36,.55);backdrop-filter:blur(22px) saturate(170%);-webkit-backdrop-filter:blur(22px) saturate(170%);border-radius:24px;padding:22px;margin-top:18px;line-height:1.9;text-align:left}\n.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}\n.chip{background:rgba(127,127,140,.18);color:inherit;text-decoration:none;padding:8px 16px;border-radius:999px}\na{color:#fa2d48}.muted{color:#a1a1aa}\n@media(prefers-color-scheme:light){body{background:#f4f4f8;color:#1c1c1e}.card{background:rgba(255,255,255,.5)}.muted{color:#636366}}\n/* no-longpress-20261230 全页禁长按,输入框除外 */\n*{user-select:none;-webkit-user-select:none;-webkit-touch-callout:none}\ninput,textarea{user-select:text;-webkit-user-select:text;-webkit-touch-callout:default}\n/* no-blue-tap-20261230 去安卓蓝色块,关于我们胶囊毛玻璃 */\n*{-webkit-tap-highlight-color:transparent}\n::selection{background:transparent}\nfooter a{display:inline-block;padding:9px 22px;border-radius:999px;background:rgba(127,127,140,.16);backdrop-filter:blur(18px) saturate(160%);-webkit-backdrop-filter:blur(18px) saturate(160%);color:inherit;text-decoration:none}\nfooter a:active{background:rgba(127,127,140,.28)}\n/* hide-scrollbar-20261230 隐藏滚动条仍可滚动 */\nhtml{scrollbar-width:none;-ms-overflow-style:none}\n::-webkit-scrollbar{display:none;width:0;height:0}\n/* spring-anim-20261230 展开非线性弹簧缓动先快后慢轻微过冲 */\n.drawer .bodywrap{transition:grid-template-rows .52s cubic-bezier(.22,1.18,.32,1)!important;will-change:grid-template-rows}\n.drawer .chev{transition:transform .48s cubic-bezier(.22,1.25,.32,1)!important}\n.drawer .bodyinner{opacity:0;transform:translateY(-6px);transition:opacity .38s ease,transform .52s cubic-bezier(.22,1.12,.32,1)}\n.drawer.open .bodyinner{opacity:1;transform:none}\n.scopemenu{transition:opacity .28s ease,transform .42s cubic-bezier(.22,1.2,.32,1)!important}\n@media(prefers-reduced-motion:reduce){.drawer .bodywrap,.drawer .bodyinner,.scopemenu{transition:none!important}}\n/* jelly-anim-20261230 展开隐藏Q弹果冻非线性 */\n.drawer .bodywrap{transition:grid-template-rows .58s cubic-bezier(.2,1.35,.3,1)!important}\n.drawer:not(.open) .bodywrap{transition:grid-template-rows .48s cubic-bezier(.55,-.18,.32,1)!important}\n.drawer .bodyinner{transform-origin:top center}\n.drawer.open .bodyinner{animation:jellyIn .58s cubic-bezier(.2,1.3,.32,1)}\n@keyframes jellyIn{0%{transform:scaleY(.92);opacity:0}55%{transform:scaleY(1.025);opacity:1}78%{transform:scaleY(.992)}100%{transform:scaleY(1)}}\n.scopemenu{transition:opacity .26s ease,transform .46s cubic-bezier(.2,1.35,.32,1)!important}\n@media(prefers-reduced-motion:reduce){.drawer.open .bodyinner{animation:none}}\n</style></head><body><div class="wrap">\n<a href="./"><img src="assets/logo-rounded.svg" alt="TTML Lexicon"></a>\n<h1>关于我们</h1><div class="muted">TTML Editor 组织 · 运营者 Rock</div>\n<div class="card">AI 注音词库 · 中国方言与国际语言<br>\n<a href="https://github.com/rock-ttml/ttml-editor">TTML Editor 工具</a> ·\n<a href="https://github.com/rock-ttml/ttml-lyrics">歌词库</a> ·\n<a href="https://github.com/rock-ttml/ttml-lexicon">AI 词库</a> ·\n<a href="https://github.com/rock-ttml">组织主页</a>\n<div class="chips"><a class="chip" href="https://github.com/rock-ttml/ttml-lexicon">GitHub 仓库</a><a class="chip" href="https://rock-ttml.github.io/ttml-editor/">TTML Editor</a><a class="chip" href="https://github.com/rock-ttml/ttml-lexicon/blob/main/STATS.md">统计</a><a class="chip" href="https://github.com/rock-ttml/ttml-lexicon/blob/main/logs/fetch/latest.md">抓包日志</a><a class="chip" href="./">返回词库</a></div>\n<div class="muted" style="margin-top:12px">每天 08:30 自动抓包与自我升级 · 来源见仓库授权说明</div></div>\n<script>/* no-longpress-20261230 */document.addEventListener(\'contextmenu\',e=>{if(!e.target.closest(\'input,textarea\'))e.preventDefault()});</script><div class="card"><h2>优化变化</h2><div id="ch">加载中…</div><div class="muted">每天 08:30，词库会自动抓新词、给条目评分，低质的淘汰，同字异读择优保留，翻译列统一成简体中文。数字每天都在变，这里放的是最新一轮的结果。</div></div>\n<div class="card"><h2>词库从哪来</h2><div class="muted">国际语言和方言读音主要来自维基词典（kaikki）、CC-CEDICT、CC-Canto、汉字音典和小学堂，都是授权明确的公开来源；不抓音乐软件的歌词。贡献歌词时带上的注音也会并进词表，只增不覆盖。</div></div>\n<script>fetch(\'data/meta/changes.json\').then(r=>r.json()).then(ch=>{const s=ch.summary||{};document.getElementById(\'ch\').innerHTML=\'<div style="display:grid;grid-template-columns:repeat(3,1fr);gap:8px;text-align:center">\'+[[s.avg_score,\'均分\'],[s.entries_scored,\'已评分\'],[ch.updated,\'更新\'],[s.pruned_low_quality,\'淘汰低质\'],[s.conflicts_resolved_high_freq,\'冲突择优\'],[s.word_char_conflicts,\'同字异读\']].map(x=>\'<div style="background:rgba(127,127,140,.14);border-radius:12px;padding:10px 6px"><b style="display:block;font-size:17px">\'+(x[0]??\'-\')+\'</b><span style="font-size:11px;opacity:.65">\'+x[1]+\'</span></div>\').join(\'\')+\'</div>\'}).catch(()=>document.getElementById(\'ch\').textContent=\'暂时读不到，稍后再看。\')</script>\n</div></body></html>\n'
+
+def optimize_about_html(check=False):
+    p = ROOT / "about.html"
+    cur = p.read_text(encoding="utf-8") if p.exists() else ""
+    if cur != ABOUT_HTML and not check:
+        p.write_text(ABOUT_HTML, encoding="utf-8")
+    return cur != ABOUT_HTML
 
 def main():
     check = "--check" in sys.argv
-    if not check:
+    if not check and "--pages-only" not in sys.argv:
         import optimize_lexicon; optimize_lexicon.main()
         import build_char_tables; build_char_tables.main()
         import build_index; build_index.main()
     index = json.loads((ROOT / "data" / "index.json").read_text(encoding="utf-8"))
-    changed = {"README.md": optimize_readme(check), "index.html": optimize_index_html(index, check)}
+    changed = {"README.md": optimize_readme(check), "index.html": optimize_index_html(index, check), "about.html": optimize_about_html(check)}
     # STATS.md 由 build_index 生成，这里只做排版整理
     sp = ROOT / "STATS.md"
     if sp.exists():

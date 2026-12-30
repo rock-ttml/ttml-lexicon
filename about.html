@@ -1,5 +1,5 @@
 <!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>关于我们 · TTML Lexicon</title><meta name="theme-color" media="(prefers-color-scheme:dark)" content="#0b0b10"><meta name="theme-color" media="(prefers-color-scheme:light)" content="#f4f4f8">
+<!-- about-template-20261230 优化变化平铺/来源/禁长按/去蓝块/隐藏滚动条,模板为准每日自愈 --><title>关于我们 · TTML Lexicon</title><meta name="theme-color" media="(prefers-color-scheme:dark)" content="#0b0b10"><meta name="theme-color" media="(prefers-color-scheme:light)" content="#f4f4f8">
 <style>body{margin:0;font-family:MiSans,system-ui,sans-serif;background:#0b0b10;color:#f5f5f7;min-height:100vh;overflow-x:clip}
 body::before,body::after{content:'';position:fixed;border-radius:50%;filter:blur(70px);opacity:.55;pointer-events:none}
 body::before{width:55vw;height:55vw;background:#fa2d48;top:-18vw;left:-14vw}
@@ -47,7 +47,7 @@ html{scrollbar-width:none;-ms-overflow-style:none}
 <a href="https://github.com/rock-ttml">组织主页</a>
 <div class="chips"><a class="chip" href="https://github.com/rock-ttml/ttml-lexicon">GitHub 仓库</a><a class="chip" href="https://rock-ttml.github.io/ttml-editor/">TTML Editor</a><a class="chip" href="https://github.com/rock-ttml/ttml-lexicon/blob/main/STATS.md">统计</a><a class="chip" href="https://github.com/rock-ttml/ttml-lexicon/blob/main/logs/fetch/latest.md">抓包日志</a><a class="chip" href="./">返回词库</a></div>
 <div class="muted" style="margin-top:12px">每天 08:30 自动抓包与自我升级 · 来源见仓库授权说明</div></div>
-</div><script>/* no-longpress-20261230 */document.addEventListener('contextmenu',e=>{if(!e.target.closest('input,textarea'))e.preventDefault()});</script><div class="card"><h2>优化变化</h2><div id="ch">加载中…</div><div class="muted">每天 08:30，词库会自动抓新词、给条目评分，低质的淘汰，同字异读择优保留，翻译列统一成简体中文。数字每天都在变，这里放的是最新一轮的结果。</div></div>
+<script>/* no-longpress-20261230 */document.addEventListener('contextmenu',e=>{if(!e.target.closest('input,textarea'))e.preventDefault()});</script><div class="card"><h2>优化变化</h2><div id="ch">加载中…</div><div class="muted">每天 08:30，词库会自动抓新词、给条目评分，低质的淘汰，同字异读择优保留，翻译列统一成简体中文。数字每天都在变，这里放的是最新一轮的结果。</div></div>
 <div class="card"><h2>词库从哪来</h2><div class="muted">国际语言和方言读音主要来自维基词典（kaikki）、CC-CEDICT、CC-Canto、汉字音典和小学堂，都是授权明确的公开来源；不抓音乐软件的歌词。贡献歌词时带上的注音也会并进词表，只增不覆盖。</div></div>
 <script>fetch('data/meta/changes.json').then(r=>r.json()).then(ch=>{const s=ch.summary||{};document.getElementById('ch').innerHTML='<div style="display:grid;grid-template-columns:repeat(3,1fr);gap:8px;text-align:center">'+[[s.avg_score,'均分'],[s.entries_scored,'已评分'],[ch.updated,'更新'],[s.pruned_low_quality,'淘汰低质'],[s.conflicts_resolved_high_freq,'冲突择优'],[s.word_char_conflicts,'同字异读']].map(x=>'<div style="background:rgba(127,127,140,.14);border-radius:12px;padding:10px 6px"><b style="display:block;font-size:17px">'+(x[0]??'-')+'</b><span style="font-size:11px;opacity:.65">'+x[1]+'</span></div>').join('')+'</div>'}).catch(()=>document.getElementById('ch').textContent='暂时读不到，稍后再看。')</script>
-</body></html>
+</div></body></html>
