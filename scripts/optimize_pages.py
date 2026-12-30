@@ -23,7 +23,6 @@ NAV_BUTTONS = [
     ("工具站", "https://rock-ttml.github.io/ttml-editor/", "nav-tool.svg", "#fa2d48"),
     ("歌词库", "https://github.com/rock-ttml/ttml-lyrics", "nav-lyrics.svg", "#7dd3fc"),
     ("词库网页", "https://rock-ttml.github.io/ttml-lexicon/", "nav-lexicon.svg", "#fa2d48"),
-    ("大陆镜像", "https://modelscope.cn/studios/rockdev2003/ttml-lexicon", "nav-mirror.svg", "#4ade80"),
     ("统计", "STATS.md", "nav-stats.svg", "#a1a1aa"),
     ("抓包日志", "logs/fetch/latest.md", "nav-fetch-log.svg", "#facc15"),
     ("巡查日志", "logs/self-check/latest.md", "nav-self-check.svg", "#4ade80"),
@@ -221,8 +220,28 @@ def optimize_index_html(index, check=False):
             ".drawer{content-visibility:auto;contain-intrinsic-size:auto 64px}\n"
             "body.bgpause::before,body.bgpause::after{animation-play-state:paused}\n"
             "</style>", 1)
+    # 红标签角标自愈(2026-12-30):500条红标签在总条数右上角,抽屉标题旁不重复
+    s = s.replace('最近新增 <span class="badge" id="recentCount"></span>', '最近新增')
+    s = s.replace('`<b>${fmt(st.word_entries_dedup??st.word_entries)}</b>',
+                  '`<span class="totalnum"><b>${fmt(st.word_entries_dedup??st.word_entries)}</b><span class="badge" id="recentCount"></span></span>')
+    if "badge-corner-20261230" not in s:
+        s = s.replace("</style>",
+            "/* badge-corner-20261230 红标签移总条数右上角小角标,抽屉标题旁不重复 */\n"
+            ".totalnum{position:relative;display:inline-block}\n"
+            ".totalnum .badge{position:absolute;top:4px;left:100%;margin-left:8px;white-space:nowrap}\n"
+            ".totalnum .badge:empty{display:none}\n"
+            "@media(max-width:420px){.totalnum .badge{margin-left:5px;padding:1px 7px;font-size:11px}}\n"
+            "</style>", 1)
+    # 重力感应自愈(2026-12-30):logo到总条数小幅视差,权限点击授权,reduced-motion静止
+    if "gravity-20261230" not in s:
+        s = s.replace("</style>", '/* gravity-20261230 重力感应视差:logo/标题/大数字/背景小幅跟随,不晕不卡 */\n:root{--gx:0;--gy:0}\nheader img{transform:translate3d(calc(var(--gx)*6px),calc(var(--gy)*4px),0)}\nheader h1{transform:translate3d(calc(var(--gx)*3px),calc(var(--gy)*2px),0)}\nheader .sub{transform:translate3d(calc(var(--gx)*2px),calc(var(--gy)*1.5px),0)}\n.totalnum{transform:translate3d(calc(var(--gx)*4px),calc(var(--gy)*2.5px),0)}\n@media(prefers-reduced-motion:reduce){header img,header h1,header .sub,.totalnum{transform:none}}\n' + "</style>", 1)
+        s = s.replace("translate3d(-2%,-1%,0)", "translate3d(calc(-2% + var(--gx)*14px),calc(-1% + var(--gy)*10px),0)")
+        s = s.replace("translate3d(3%,2.5%,0)", "translate3d(calc(3% + var(--gx)*14px),calc(2.5% + var(--gy)*10px),0)")
+        s = s.replace("translate3d(2%,1.5%,0)", "translate3d(calc(2% - var(--gx)*10px),calc(1.5% - var(--gy)*8px),0)")
+        s = s.replace("translate3d(-3%,-2%,0)", "translate3d(calc(-3% - var(--gx)*10px),calc(-2% - var(--gy)*8px),0)")
+        s = s.replace("</body>", "<script>/* gravity-20261230 */\n(()=>{if(matchMedia('(prefers-reduced-motion: reduce)').matches||!('DeviceOrientationEvent'in window))return;\nlet bx=null,by=null,tx=0,ty=0,cx=0,cy=0,raf=0;\nconst clamp=v=>Math.max(-1,Math.min(1,v));\nfunction loop(){cx+=(tx-cx)*.06;cy+=(ty-cy)*.06;document.documentElement.style.setProperty('--gx',cx.toFixed(3));document.documentElement.style.setProperty('--gy',cy.toFixed(3));if(Math.abs(tx-cx)>.001||Math.abs(ty-cy)>.001)raf=requestAnimationFrame(loop);else raf=0}\nfunction on(e){if(e.gamma==null||e.beta==null)return;if(bx===null){bx=e.gamma;by=e.beta}tx=clamp((e.gamma-bx)/18);ty=clamp((e.beta-by)/18);if(!raf&&!document.hidden)raf=requestAnimationFrame(loop)}\nfunction start(){addEventListener('deviceorientation',on,{passive:true})}\nif(typeof DeviceOrientationEvent.requestPermission==='function'){const ask=()=>{DeviceOrientationEvent.requestPermission().then(r=>{if(r==='granted')start()}).catch(()=>{})};addEventListener('click',ask,{once:true})}else start();\n})();\n</script>" + "</body>", 1)
     # 展示页定版自愈(2026-12-30):列表默认折叠(details.sec 默认收起,点展开才看),标题不用 emoji
-    for _e in ("","","🔍 ","","📚 "):
+    for _e in ("🆕 ","✨ ","🔍 ","🌐 ","📚 "):
         s = s.replace(_e, "")
     # 四列表格定版自愈：原文|翻译|音译|语言，每日工作流跑到这里自动保持，不回退旧三列
     for old_h, new_h in [

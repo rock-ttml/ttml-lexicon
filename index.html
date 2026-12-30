@@ -72,8 +72,8 @@ header,.total,.search,.drawer,footer{animation:fadeUp .55s cubic-bezier(.32,.72,
 body::before,body::after{content:'';position:fixed;inset:-25%;z-index:0;pointer-events:none;will-change:transform}
 body::before{background:radial-gradient(38% 30% at 22% 18%,rgba(250,45,72,.20),transparent 70%),radial-gradient(34% 28% at 82% 12%,rgba(59,91,219,.18),transparent 70%);animation:bgDrift1 26s ease-in-out infinite alternate}
 body::after{background:radial-gradient(36% 30% at 78% 82%,rgba(124,58,237,.15),transparent 70%),radial-gradient(30% 26% at 15% 88%,rgba(250,45,72,.10),transparent 70%);animation:bgDrift2 32s ease-in-out infinite alternate}
-@keyframes bgDrift1{from{transform:translate3d(-2%,-1%,0) scale(1)}to{transform:translate3d(3%,2.5%,0) scale(1.08)}}
-@keyframes bgDrift2{from{transform:translate3d(2%,1.5%,0) scale(1.06)}to{transform:translate3d(-3%,-2%,0) scale(1)}}
+@keyframes bgDrift1{from{transform:translate3d(calc(-2% + var(--gx)*14px),calc(-1% + var(--gy)*10px),0) scale(1)}to{transform:translate3d(calc(3% + var(--gx)*14px),calc(2.5% + var(--gy)*10px),0) scale(1.08)}}
+@keyframes bgDrift2{from{transform:translate3d(calc(2% - var(--gx)*10px),calc(1.5% - var(--gy)*8px),0) scale(1.06)}to{transform:translate3d(calc(-3% - var(--gx)*10px),calc(-2% - var(--gy)*8px),0) scale(1)}}
 .wrap{position:relative;z-index:1}
 @media(prefers-reduced-motion:reduce){body::before,body::after{animation:none}}
 /* statcaps-20261230 大数字下只留两胶囊:语言数+更新日期,单字/覆盖不占首屏 */
@@ -87,6 +87,18 @@ body::after{background:radial-gradient(36% 30% at 78% 82%,rgba(124,58,237,.15),t
 /* lexicon-perf-20261230 性能:无backdrop实时模糊,抽屉离屏跳过渲染,背景切后台暂停 */
 .drawer{content-visibility:auto;contain-intrinsic-size:auto 64px}
 body.bgpause::before,body.bgpause::after{animation-play-state:paused}
+/* badge-corner-20261230 红标签移总条数右上角小角标,抽屉标题旁不重复 */
+.totalnum{position:relative;display:inline-block}
+.totalnum .badge{position:absolute;top:4px;left:100%;margin-left:8px;white-space:nowrap}
+.totalnum .badge:empty{display:none}
+@media(max-width:420px){.totalnum .badge{margin-left:5px;padding:1px 7px;font-size:11px}}
+/* gravity-20261230 重力感应视差:logo/标题/大数字/背景小幅跟随,不晕不卡 */
+:root{--gx:0;--gy:0}
+header img{transform:translate3d(calc(var(--gx)*6px),calc(var(--gy)*4px),0)}
+header h1{transform:translate3d(calc(var(--gx)*3px),calc(var(--gy)*2px),0)}
+header .sub{transform:translate3d(calc(var(--gx)*2px),calc(var(--gy)*1.5px),0)}
+.totalnum{transform:translate3d(calc(var(--gx)*4px),calc(var(--gy)*2.5px),0)}
+@media(prefers-reduced-motion:reduce){header img,header h1,header .sub,.totalnum{transform:none}}
 </style><!-- lexicon-design-20261230 深色毛玻璃精简版 --><!-- lexicon-page-auto:2026-12-30 word=126674 char=60229 covered=46/46 --></head><body><div class="wrap">
 <header><a href="https://rock-ttml.github.io/ttml-lexicon/"><img src="assets/logo-rounded.svg" alt="TTML Lexicon"></a>
 <h1>TTML Lexicon</h1><div class="sub">AI 注音词库 · 中国方言与国际语言</div></header>
@@ -94,7 +106,7 @@ body.bgpause::before,body.bgpause::after{animation-play-state:paused}
 <div class="search glass"><input id="q" placeholder="搜原文、翻译或音译" autocomplete="off">
 <div class="scopewrap" id="scopeWrap"><button type="button" class="scopebtn" id="scopeBtn" aria-haspopup="listbox" aria-expanded="false"><span id="scopeLabel">全部</span><span class="chev"><svg viewBox="0 0 12 12" fill="none"><path d="M2.5 4.5 6 8l3.5-3.5" stroke="#a1a1aa" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span></button><div class="scopemenu" id="scopeMenu" role="listbox"></div></div></div>
 <div id="result" class="muted"></div>
-<div class="drawer glass" data-lazy="recent"><button type="button" aria-expanded="false">最近新增 <span class="badge" id="recentCount"></span><span class="chev"><svg viewBox="0 0 12 12" fill="none"><path d="M2.5 4.5 6 8l3.5-3.5" stroke="#a1a1aa" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span></button><div class="bodywrap"><div class="bodyinner"><div class="secbody"><table><thead><tr><th>原文</th><th>翻译</th><th>音译</th><th>语言</th></tr></thead><tbody id="recent"></tbody></table>
+<div class="drawer glass" data-lazy="recent"><button type="button" aria-expanded="false">最近新增<span class="chev"><svg viewBox="0 0 12 12" fill="none"><path d="M2.5 4.5 6 8l3.5-3.5" stroke="#a1a1aa" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span></button><div class="bodywrap"><div class="bodyinner"><div class="secbody"><table><thead><tr><th>原文</th><th>翻译</th><th>音译</th><th>语言</th></tr></thead><tbody id="recent"></tbody></table>
 <div class="muted" id="recentNote"></div></div></div></div></div>
 <div class="drawer glass" data-lazy="langs"><button type="button" aria-expanded="false">各语言词表<span class="chev"><svg viewBox="0 0 12 12" fill="none"><path d="M2.5 4.5 6 8l3.5-3.5" stroke="#a1a1aa" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span></button><div class="bodywrap"><div class="bodyinner"><div class="secbody"><div class="chips" id="langs"></div>
 <div id="langTitle" style="font-weight:600;margin:14px 0 6px">选一种语言</div>
@@ -135,7 +147,7 @@ async function j(u){const bases=['','https://cdn.jsdelivr.net/gh/rock-ttml/ttml-
   const idx=await j('data/index.json');rawTables=idx.word_tables;const st=idx.stats;displayStats=st;tables=aggregate(rawTables,'word',st);charTablesCache=aggregate(idx.char_tables,'char',st);
   const upd=esc(String(idx.generated).slice(5));
   const capRecent=n=>n!=null?`更新 ${upd} · 新增 ${fmt(n)} 条`:`更新 ${upd}`;
-  $('stats').innerHTML=`<b>${fmt(st.word_entries_dedup??st.word_entries)}</b><span>词表条数（去重）</span><div class="statcaps"><span class="statcap">${tables.filter(t=>t.count>0).length} 种语言</span><span class="statcap" id="updateCap">${capRecent(st.recent_count)}</span></div>`;
+  $('stats').innerHTML=`<span class="totalnum"><b>${fmt(st.word_entries_dedup??st.word_entries)}</b><span class="badge" id="recentCount"></span></span><span>词表条数（去重）</span><div class="statcaps"><span class="statcap">${tables.filter(t=>t.count>0).length} 种语言</span><span class="statcap" id="updateCap">${capRecent(st.recent_count)}</span></div>`;
   if(st.recent_count!=null)$('recentCount').textContent=fmt(st.recent_count)+' 条';
   else idle(()=>ensureRecent().then(rec=>{const c=$('updateCap');if(c)c.textContent=capRecent(rec.entries.length);$('recentCount').textContent=fmt(rec.entries.length)+' 条'}).catch(()=>{}));
   idle(()=>{ // 抽屉芯片与搜索范围:首屏画完再建,不挡大数字
@@ -197,4 +209,13 @@ async function search(){const seq=++searchSeq;const q=$('q').value.trim().toLowe
  $('result').innerHTML=hits.length?`<div class="card"><table><tr><th>原文</th><th>翻译</th><th>音译</th><th>语言</th></tr>${hits.map(e=>`<tr><td>${esc(e.text)}</td><td>${esc(transOf(e,e.lang))}</td><td class="roman">${esc(e.roman)}</td><td>${esc(e.name)}</td></tr>`).join('')}</table><div class="muted">命中 ${hits.length} 条${hits.length>=100?'（只显示前 100）':''}</div></div>`:'没找到，换个词试试。';}
 document.querySelectorAll('.drawer>button').forEach(b=>b.onclick=()=>{const d=b.parentElement,o=d.classList.toggle('open');b.setAttribute('aria-expanded',o);if(o&&d.dataset.lazy)lazyDrawer(d.dataset.lazy)});
 document.addEventListener('visibilitychange',()=>document.body.classList.toggle('bgpause',document.hidden));
+</script><script>/* gravity-20261230 */
+(()=>{if(matchMedia('(prefers-reduced-motion: reduce)').matches||!('DeviceOrientationEvent'in window))return;
+let bx=null,by=null,tx=0,ty=0,cx=0,cy=0,raf=0;
+const clamp=v=>Math.max(-1,Math.min(1,v));
+function loop(){cx+=(tx-cx)*.06;cy+=(ty-cy)*.06;document.documentElement.style.setProperty('--gx',cx.toFixed(3));document.documentElement.style.setProperty('--gy',cy.toFixed(3));if(Math.abs(tx-cx)>.001||Math.abs(ty-cy)>.001)raf=requestAnimationFrame(loop);else raf=0}
+function on(e){if(e.gamma==null||e.beta==null)return;if(bx===null){bx=e.gamma;by=e.beta}tx=clamp((e.gamma-bx)/18);ty=clamp((e.beta-by)/18);if(!raf&&!document.hidden)raf=requestAnimationFrame(loop)}
+function start(){addEventListener('deviceorientation',on,{passive:true})}
+if(typeof DeviceOrientationEvent.requestPermission==='function'){const ask=()=>{DeviceOrientationEvent.requestPermission().then(r=>{if(r==='granted')start()}).catch(()=>{})};addEventListener('click',ask,{once:true})}else start();
+})();
 </script></body></html>
