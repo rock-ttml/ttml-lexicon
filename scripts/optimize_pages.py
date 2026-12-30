@@ -355,6 +355,9 @@ def optimize_index_html(index, check=False):
     if "changes-grid-20261230" not in s:
         s = s.replace("</style>", '/* changes-grid-20261230 优化变化指标网格整齐 */\n.chgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin:2px 0 10px}\n.chgrid div{background:rgba(127,127,140,.14);border-radius:12px;padding:10px 6px;text-align:center}\n.chgrid b{display:block;font-size:17px;line-height:1.2}\n.chgrid span{font-size:11px;color:#a1a1aa}\n@media(prefers-color-scheme:light){.chgrid span{color:#636366}}\n#changes h3{font-size:13px;margin:12px 0 6px}\n#changes table{font-size:13px}\n' + "</style>", 1)
         s = s.replace("$('changes').innerHTML=`<div>更新 ${esc(ch.updated||'')} · 已评分 ${esc(s.entries_scored??'-')} 条 · 均分 ${esc(s.avg_score??'-')} · <b>淘汰低质 ${esc(s.pruned_low_quality??0)} 条</b> · <b>冲突择优 ${esc(s.conflicts_resolved_high_freq??0)} 条</b> · 词表/单字表冲突 ${esc(s.word_char_conflicts??'-')} 处（词表读音优先）</div>`", '$(\'changes\').innerHTML=`<div class="chgrid"><div><b>${esc(s.avg_score??\'-\')}</b><span>均分</span></div><div><b>${esc(s.entries_scored??\'-\')}</b><span>已评分</span></div><div><b>${esc(ch.updated||\'-\')}</b><span>更新</span></div><div><b>${esc(s.pruned_low_quality??0)}</b><span>淘汰低质</span></div><div><b>${esc(s.conflicts_resolved_high_freq??0)}</b><span>冲突择优</span></div><div><b>${esc(s.word_char_conflicts??\'-\')}</b><span>同字异读</span></div></div>`', 1)
+    if "about-page-20261230" not in s:
+        import re as _re
+        s = _re.sub(r'<div class="drawer glass"><button[^>]*>关于我们.*?</div></div></div></div>\n</div>', '<footer style="text-align:center;padding:18px"><a href="about.html">关于我们</a></footer>\n</div><!-- about-page-20261230 -->', s, flags=_re.S)
     return s != orig
 
 def main():
