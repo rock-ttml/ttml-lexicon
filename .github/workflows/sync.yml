@@ -13,7 +13,7 @@ permissions:
 
 concurrency:
   group: lexicon-sync
-  cancel-in-progress: ${{ github.event_name == 'push' }}
+  cancel-in-progress: false
 
 jobs:
   sync:
@@ -68,12 +68,12 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data logs/ README.md STATS.md index.html about.html assets/
+          git add data logs/ README.md STATS.md index.html about.html check.html assets/
           if git diff --cached --quiet; then echo "无变更"; exit 0; fi
           git commit -m "chore(sync): 每日词库同步与统计更新"
           for i in 1 2 3; do
             if git push origin HEAD:main; then exit 0; fi
             echo "push 被拒（第 $i 次），rebase 后重试"
-            echo "禁止用 theirs 策略以本次旧生成页覆盖最新 main；生成页取最新 main 后 --pages-only 重生成（rebase 时 --ours 为上游最新 main，--theirs 为本次旧提交）"; git fetch origin main; if git rebase origin/main; then python3 scripts/optimize_pages.py --pages-only; git add index.html about.html assets/; git diff --cached --quiet || git commit --amend --no-edit; else conflicted=$(git diff --name-only --diff-filter=U); for f in $conflicted; do case "$f" in index.html|about.html|assets/*) git checkout --ours -- "$f" ;; *) echo "::error::非生成页冲突：$f，放弃本次提交，下次同步重试"; git rebase --abort; exit 1 ;; esac; done; [ -n "$conflicted" ] || { git rebase --abort; echo "::error::rebase 失败，放弃本次提交，下次同步重试"; exit 1; }; python3 scripts/optimize_pages.py --pages-only; git add index.html about.html assets/; GIT_EDITOR=true git rebase --continue || { git rebase --abort; echo "::error::rebase 未能完成，放弃本次提交，下次同步重试"; exit 1; }; fi || { git rebase --abort; echo "::warning::rebase 冲突，放弃本次提交，下次同步自动补"; exit 0; }
+            echo "禁止用 theirs 策略以本次旧生成页覆盖最新 main；生成页取最新 main 后 --pages-only 重生成（rebase 时 --ours 为上游最新 main，--theirs 为本次旧提交）"; git fetch origin main; if git rebase origin/main; then python3 scripts/optimize_pages.py --pages-only; git add index.html about.html check.html assets/; git diff --cached --quiet || git commit --amend --no-edit; else conflicted=$(git diff --name-only --diff-filter=U); for f in $conflicted; do case "$f" in index.html|about.html|assets/*) git checkout --ours -- "$f" ;; *) echo "::error::非生成页冲突：$f，放弃本次提交，下次同步重试"; git rebase --abort; exit 1 ;; esac; done; [ -n "$conflicted" ] || { git rebase --abort; echo "::error::rebase 失败，放弃本次提交，下次同步重试"; exit 1; }; python3 scripts/optimize_pages.py --pages-only; git add index.html about.html check.html assets/; GIT_EDITOR=true git rebase --continue || { git rebase --abort; echo "::error::rebase 未能完成，放弃本次提交，下次同步重试"; exit 1; }; fi || { git rebase --abort; echo "::warning::rebase 冲突，放弃本次提交，下次同步自动补"; exit 0; }
           done
           git push origin HEAD:main
