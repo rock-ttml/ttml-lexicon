@@ -161,6 +161,9 @@ body,.glass,.drawer>button,.search input,.scopebtn,.chip,footer a,.statcap,.scop
 @media(prefers-color-scheme:light){.chgrid span{color:#636366}}
 #changes h3{font-size:13px;margin:12px 0 6px}
 #changes table{font-size:13px}
+/* no-longpress-20261230 全页禁长按,输入框除外 */
+*{user-select:none;-webkit-user-select:none;-webkit-touch-callout:none}
+input,textarea{user-select:text;-webkit-user-select:text;-webkit-touch-callout:default}
 </style><!-- lexicon-design-20261230 深色毛玻璃精简版 --><!-- lexicon-page-auto:2026-12-30 word=126674 char=60229 covered=46/46 --></head><body><canvas id="bgBalls" aria-hidden="true"></canvas><div class="wrap">
 <header><a href="https://rock-ttml.github.io/ttml-lexicon/"><img src="assets/logo-rounded.svg" alt="TTML Lexicon"></a>
 <h1>TTML Lexicon</h1><div class="sub">AI 注音词库 · 中国方言与国际语言</div></header>
@@ -311,4 +314,4 @@ function start(){if(timer||!navigator.onLine)return;timer=setInterval(poll,60000
 addEventListener('offline',stop);addEventListener('online',()=>{paused(false);poll();start()});
 document.addEventListener('visibilitychange',()=>{if(document.hidden){clearInterval(timer);timer=0}else{poll();start()}});
 if(navigator.onLine)start();else paused(true)})();
-</script></body></html>
+</script><script>/* no-longpress-20261230 */document.addEventListener('contextmenu',e=>{if(!e.target.closest('input,textarea'))e.preventDefault()});</script></body></html>
