@@ -143,6 +143,13 @@ body,.glass,.drawer>button,.search input,.scopebtn,.chip,footer a,.statcap,.scop
 /* total-unit-roll-20261230 已收录小字+大数字滚动+条 */
 .total .unit{font-size:15px;color:#a1a1aa;font-weight:500;margin:0 8px;vertical-align:14px}
 @media(prefers-color-scheme:light){.total .unit{color:#636366}}
+/* total-inline-20261230 已收录+大数字+条同行基线,角标贴右上窄屏不换行 */
+.totalnum{display:inline-flex!important;align-items:baseline;flex-wrap:nowrap;white-space:nowrap;justify-content:center}
+.totalnum b{display:inline-block!important}
+.total .unit{flex:none;margin:0 6px;vertical-align:baseline}
+.totalnum:has(.badge:not(:empty)){padding-right:48px}
+.totalnum .badge{top:2px;right:0}
+@media(max-width:420px){.total b{font-size:52px}.total .unit{font-size:13px;margin:0 4px}.totalnum:has(.badge:not(:empty)){padding-right:44px}}
 </style><!-- lexicon-design-20261230 深色毛玻璃精简版 --><!-- lexicon-page-auto:2026-12-30 word=126674 char=60229 covered=46/46 --></head><body><canvas id="bgBalls" aria-hidden="true"></canvas><div class="wrap">
 <header><a href="https://rock-ttml.github.io/ttml-lexicon/"><img src="assets/logo-rounded.svg" alt="TTML Lexicon"></a>
 <h1>TTML Lexicon</h1><div class="sub">AI 注音词库 · 中国方言与国际语言</div></header>
