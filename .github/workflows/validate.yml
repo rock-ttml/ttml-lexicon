@@ -26,7 +26,7 @@ jobs:
           python-version: "3.12"
       - name: 校验词库结构
         run: python3 scripts/validate.py
-      - name: 索引统计与数据一致（about 与模板不一致硬拦）
+      - name: 索引统计与数据一致（about/index 与模板不一致硬拦）
         run: |
-          python3 scripts/optimize_pages.py; git diff --exit-code -- about.html || { echo "::error::about.html 与模板不一致，硬拦：请本地跑 python3 scripts/optimize_pages.py --pages-only 后一并提交 about.html"; exit 1; }
-          git diff --exit-code data/index.json || echo "::warning::data/index.json 与数据不一致，请本地跑 python3 scripts/optimize_pages.py 后提交"
+          python3 scripts/optimize_pages.py; git diff --exit-code -- about.html || { echo "::error::about.html 与模板不一致，硬拦：请本地跑 python3 scripts/optimize_pages.py 后提交"; exit 1; }
+          git diff --exit-code data/index.json || { echo "::error::data/index.json 与数据不一致，硬拦：请本地跑 python3 scripts/optimize_pages.py 后提交"; exit 1; }
