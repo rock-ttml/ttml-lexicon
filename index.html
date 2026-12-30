@@ -40,6 +40,17 @@ footer{text-align:center;margin-top:28px;color:#8e8e96;font-size:13px;line-heigh
 footer a{color:#c7c7cc;margin:0 8px}
 .empty{color:#a1a1aa;padding:14px 0}
 @media(max-width:560px){.wrap{padding:22px 14px 40px}h1{font-size:27px}.total b{font-size:46px}table{font-size:13px}td,th{padding:7px 4px}.search select{max-width:34%}}
+
+.drawer,.search{transition:border-color .3s ease,background .3s ease}
+.drawer>button,.chip,footer a{transition:transform .18s ease,background .25s ease,color .25s ease,border-color .25s ease}
+.drawer>button:active,.chip:active{transform:scale(.985)}
+.chip.on{transition:background .25s ease,border-color .25s ease,transform .18s ease}
+@keyframes fadeUp{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+header,.total,.search,.drawer,footer{animation:fadeUp .55s cubic-bezier(.32,.72,.24,1) both}
+.search{animation-delay:.06s}.drawer:nth-of-type(1){animation-delay:.1s}
+#result .glass,#result table{animation:fadeUp .35s cubic-bezier(.32,.72,.24,1) both}
+.secbody table,.secbody .chips{animation:fadeUp .3s ease both}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
 </style><!-- lexicon-design-20261230 深色毛玻璃精简版 --><!-- lexicon-page-auto:2026-12-30 word=126261 char=60078 covered=46/46 --></head><body><div class="wrap">
 <header><a href="https://rock-ttml.github.io/ttml-lexicon/"><img src="assets/logo-rounded.svg" alt="TTML Lexicon"></a>
 <h1>TTML Lexicon</h1><div class="sub">AI 注音词库 · 中国方言与国际语言</div></header>
