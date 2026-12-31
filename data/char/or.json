@@ -1,0 +1,44 @@
+{
+ "lang": "or",
+ "name": "奥里亚语",
+ "count": 6,
+ "source": "词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）",
+ "entries": [
+  {
+   "text": "ଐ",
+   "roman": [
+    "ai"
+   ]
+  },
+  {
+   "text": "ଊ",
+   "roman": [
+    "u"
+   ]
+  },
+  {
+   "text": "ଇ",
+   "roman": [
+    "i"
+   ]
+  },
+  {
+   "text": "ଅ",
+   "roman": [
+    "a"
+   ]
+  },
+  {
+   "text": "ଉ",
+   "roman": [
+    "u"
+   ]
+  },
+  {
+   "text": "ଏ",
+   "roman": [
+    "e"
+   ]
+  }
+ ]
+}

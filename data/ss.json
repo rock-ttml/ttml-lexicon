@@ -1,0 +1,921 @@
+{
+ "lang": "ss",
+ "name": "斯威士语",
+ "count": 140,
+ "entries": [
+  {
+   "text": "a-",
+   "roman": "a",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "they; class 6 subject concord."
+  },
+  {
+   "text": "impala",
+   "roman": "impala",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "impala"
+  },
+  {
+   "text": "ba",
+   "roman": "ba",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "成为",
+   "gloss_en": "to be"
+  },
+  {
+   "text": "suka",
+   "roman": "suka",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "离开",
+   "gloss_en": "to move away"
+  },
+  {
+   "text": "make",
+   "roman": "make",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "我母亲",
+   "gloss_en": "my mother"
+  },
+  {
+   "text": "bi",
+   "roman": "bi",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "坏",
+   "gloss_en": "bad"
+  },
+  {
+   "text": "live",
+   "roman": "live",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "各国",
+   "gloss_en": "country"
+  },
+  {
+   "text": "ta",
+   "roman": "ta",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "为了来",
+   "gloss_en": "to come"
+  },
+  {
+   "text": "ne",
+   "roman": "ne",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "其他",
+   "gloss_en": "four"
+  },
+  {
+   "text": "baba",
+   "roman": "baba",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "to taste bitter"
+  },
+  {
+   "text": "in-",
+   "roman": "in",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "Class 9 noun prefix."
+  },
+  {
+   "text": "hola",
+   "roman": "hola",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "to get paid"
+  },
+  {
+   "text": "lobo",
+   "roman": "lobo",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "that; class 14 distal demonstrative."
+  },
+  {
+   "text": "vela",
+   "roman": "vela",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "to come, to originate"
+  },
+  {
+   "text": "hamba",
+   "roman": "hamba",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "to go, to walk, to move"
+  },
+  {
+   "text": "sa",
+   "roman": "sa",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "to dawn"
+  },
+  {
+   "text": "deka",
+   "roman": "deka",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "to set (the table)"
+  },
+  {
+   "text": "babe",
+   "roman": "babe",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "我父亲",
+   "gloss_en": "my father"
+  },
+  {
+   "text": "ala",
+   "roman": "ala",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "to refuse"
+  },
+  {
+   "text": "nama",
+   "roman": "nama",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "to tease (for fun)"
+  },
+  {
+   "text": "incola",
+   "roman": "incola",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "车",
+   "gloss_en": "wagon"
+  },
+  {
+   "text": "aba",
+   "roman": "aba",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "为了分享",
+   "gloss_en": "to share"
+  },
+  {
+   "text": "lufu",
+   "roman": "lufu",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "疾病",
+   "gloss_en": "disease"
+  },
+  {
+   "text": "ma",
+   "roman": "ma",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "站立",
+   "gloss_en": "to stand"
+  },
+  {
+   "text": "va",
+   "roman": "va",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "了解",
+   "gloss_en": "to understand"
+  },
+  {
+   "text": "silo",
+   "roman": "silo",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "狮子",
+   "gloss_en": "lion"
+  },
+  {
+   "text": "lima",
+   "roman": "lima",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "耕",
+   "gloss_en": "to plough"
+  },
+  {
+   "text": "misa",
+   "roman": "misa",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "to cause to stop"
+  },
+  {
+   "text": "tala",
+   "roman": "tala",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "承担",
+   "gloss_en": "to bear"
+  },
+  {
+   "text": "pela",
+   "roman": "pela",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "拼写",
+   "gloss_en": "to spell"
+  },
+  {
+   "text": "mamba",
+   "roman": "mamba",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "mamba snake"
+  },
+  {
+   "text": "coca",
+   "roman": "coca",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "to chat"
+  },
+  {
+   "text": "soma",
+   "roman": "soma",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "to court, to flirt, to date"
+  },
+  {
+   "text": "sala",
+   "roman": "sala",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "to stay behind, to remain"
+  },
+  {
+   "text": "inki",
+   "roman": "inki",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "墨水",
+   "gloss_en": "ink"
+  },
+  {
+   "text": "gula",
+   "roman": "gula",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "to be sick/ill"
+  },
+  {
+   "text": "puma",
+   "roman": "puma",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "起",
+   "gloss_en": "to burst"
+  },
+  {
+   "text": "bo-",
+   "roman": "bo",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "Class 2a noun prefix."
+  },
+  {
+   "text": "bela",
+   "roman": "bela",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "为了偷窃",
+   "gloss_en": "to steal from"
+  },
+  {
+   "text": "bona",
+   "roman": "bona",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "they, them; class 2 absolute pronoun."
+  },
+  {
+   "text": "sisu",
+   "roman": "sisu",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "胃",
+   "gloss_en": "stomach"
+  },
+  {
+   "text": "tiki",
+   "roman": "tiki",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "tickey"
+  },
+  {
+   "text": "goba",
+   "roman": "goba",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "曲",
+   "gloss_en": "to bend"
+  },
+  {
+   "text": "basa",
+   "roman": "basa",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "to light, to kindle"
+  },
+  {
+   "text": "poka",
+   "roman": "poka",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "追踪",
+   "gloss_en": "to haunt"
+  },
+  {
+   "text": "loko",
+   "roman": "loko",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "that; class 15 distal demonstrative."
+  },
+  {
+   "text": "nika",
+   "roman": "nika",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "给出",
+   "gloss_en": "to give"
+  },
+  {
+   "text": "tsi",
+   "roman": "tsi",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "为了说",
+   "gloss_en": "to say"
+  },
+  {
+   "text": "ati",
+   "roman": "ati",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "了解",
+   "gloss_en": "to know"
+  },
+  {
+   "text": "leto",
+   "roman": "leto",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "those; class 8 distal demonstrative."
+  },
+  {
+   "text": "nase",
+   "roman": "nase",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "当",
+   "gloss_en": "when"
+  },
+  {
+   "text": "oma",
+   "roman": "oma",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "变得干燥",
+   "gloss_en": "to become dry"
+  },
+  {
+   "text": "vala",
+   "roman": "vala",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "关闭",
+   "gloss_en": "to close, to shut"
+  },
+  {
+   "text": "cela",
+   "roman": "cela",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "要求",
+   "gloss_en": "to ask for"
+  },
+  {
+   "text": "kona",
+   "roman": "kona",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "it; class 15 absolute pronoun."
+  },
+  {
+   "text": "lifa",
+   "roman": "lifa",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "遗产",
+   "gloss_en": "inheritance"
+  },
+  {
+   "text": "sitja",
+   "roman": "sitja",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "dish"
+  },
+  {
+   "text": "bita",
+   "roman": "bita",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "打电话",
+   "gloss_en": "to call"
+  },
+  {
+   "text": "ganga",
+   "roman": "ganga",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "to be naughty, to be mischievous"
+  },
+  {
+   "text": "incwala",
+   "roman": "incwala",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "incwala"
+  },
+  {
+   "text": "tinta",
+   "roman": "tinta",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "阴茎毛",
+   "gloss_en": "pubic hair"
+  },
+  {
+   "text": "soni",
+   "roman": "soni",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "罪人",
+   "gloss_en": "sinner"
+  },
+  {
+   "text": "sati",
+   "roman": "sati",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "聪明的人",
+   "gloss_en": "wise man"
+  },
+  {
+   "text": "nona",
+   "roman": "nona",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "to be fat"
+  },
+  {
+   "text": "siSwati",
+   "roman": "siswati",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "Swazi language"
+  },
+  {
+   "text": "bala",
+   "roman": "bala",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "计数",
+   "gloss_en": "to count"
+  },
+  {
+   "text": "tama",
+   "roman": "tama",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "to strive, to try"
+  },
+  {
+   "text": "uma",
+   "roman": "uma",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "当",
+   "gloss_en": "when"
+  },
+  {
+   "text": "cha",
+   "roman": "cha",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "没有",
+   "gloss_en": "no"
+  },
+  {
+   "text": "osa",
+   "roman": "osa",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "to grill, to roast, to toast"
+  },
+  {
+   "text": "tsamba",
+   "roman": "tsamba",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "to dance (by woman)"
+  },
+  {
+   "text": "-ana",
+   "roman": "ana",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "each other; forms reciprocal verbs."
+  },
+  {
+   "text": "gogo",
+   "roman": "gogo",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "祖母",
+   "gloss_en": "grandmother"
+  },
+  {
+   "text": "pana",
+   "roman": "pana",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "to tie up a cow"
+  },
+  {
+   "text": "buta",
+   "roman": "buta",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "问问",
+   "gloss_en": "to ask"
+  },
+  {
+   "text": "bila",
+   "roman": "bila",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "煮",
+   "gloss_en": "to boil"
+  },
+  {
+   "text": "sula",
+   "roman": "sula",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "to clean, to wipe"
+  },
+  {
+   "text": "busa",
+   "roman": "busa",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "to rule"
+  },
+  {
+   "text": "ti-",
+   "roman": "ti",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "Class 8 noun prefix."
+  },
+  {
+   "text": "i-",
+   "roman": "i",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "they; class 4 subject concord."
+  },
+  {
+   "text": "buka",
+   "roman": "buka",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "to look at, to watch"
+  },
+  {
+   "text": "bili",
+   "roman": "bili",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "两人",
+   "gloss_en": "two"
+  },
+  {
+   "text": "buna",
+   "roman": "buna",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "烂",
+   "gloss_en": "to wither"
+  },
+  {
+   "text": "cala",
+   "roman": "cala",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "开始",
+   "gloss_en": "to begin"
+  },
+  {
+   "text": "laba",
+   "roman": "laba",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "these; class 2 proximal demonstrative."
+  },
+  {
+   "text": "sangoma",
+   "roman": "sangoma",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "sangoma, witch doctor"
+  },
+  {
+   "text": "le-",
+   "roman": "le",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "Class 4 relative concord."
+  },
+  {
+   "text": "vula",
+   "roman": "vula",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "开放",
+   "gloss_en": "to open"
+  },
+  {
+   "text": "sive",
+   "roman": "sive",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "民族",
+   "gloss_en": "nation"
+  },
+  {
+   "text": "cima",
+   "roman": "cima",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "to put out, to turn off the light"
+  },
+  {
+   "text": "wela",
+   "roman": "wela",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "to cross (path, road, river)"
+  },
+  {
+   "text": "hona",
+   "roman": "hona",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "to snore"
+  },
+  {
+   "text": "bika",
+   "roman": "bika",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "报告",
+   "gloss_en": "to report"
+  },
+  {
+   "text": "lowo",
+   "roman": "lowo",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "that; class 1 distal demonstrative."
+  },
+  {
+   "text": "labo",
+   "roman": "labo",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "these; class 2 distal demonstrative."
+  },
+  {
+   "text": "leyo",
+   "roman": "leyo",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "those; class 4 distal demonstrative."
+  },
+  {
+   "text": "sita",
+   "roman": "sita",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "帮助",
+   "gloss_en": "to help"
+  },
+  {
+   "text": "timo",
+   "roman": "timo",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "sîmó 的复数",
+   "gloss_en": "plural of sîmó"
+  },
+  {
+   "text": "tibi",
+   "roman": "tibi",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "trash, sweepings"
+  },
+  {
+   "text": "liso",
+   "roman": "liso",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "眼睛",
+   "gloss_en": "eye"
+  },
+  {
+   "text": "lolo",
+   "roman": "lolo",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "that; class 11 distal demonstrative."
+  },
+  {
+   "text": "lamba",
+   "roman": "lamba",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "to become hungry"
+  },
+  {
+   "text": "bola",
+   "roman": "bola",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "to rot, to decay"
+  },
+  {
+   "text": "enta",
+   "roman": "enta",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "为了做",
+   "gloss_en": "to do, to make"
+  },
+  {
+   "text": "lila",
+   "roman": "lila",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "哭泣",
+   "gloss_en": "to cry, to weep"
+  },
+  {
+   "text": "posa",
+   "roman": "posa",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "to post"
+  },
+  {
+   "text": "calata",
+   "roman": "calata",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "to look everywhere"
+  },
+  {
+   "text": "kaka",
+   "roman": "kaka",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "to defecate"
+  },
+  {
+   "text": "ceba",
+   "roman": "ceba",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "成为富人",
+   "gloss_en": "to be rich"
+  },
+  {
+   "text": "emana",
+   "roman": "emana",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "to be stingy"
+  },
+  {
+   "text": "lita",
+   "roman": "lita",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "为了开玩笑",
+   "gloss_en": "to joke"
+  },
+  {
+   "text": "inja",
+   "roman": "inja",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "狗",
+   "gloss_en": "dog"
+  },
+  {
+   "text": "luma",
+   "roman": "luma",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "咬人",
+   "gloss_en": "to bite"
+  },
+  {
+   "text": "imbuti",
+   "roman": "imbuti",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "羊",
+   "gloss_en": "goat"
+  },
+  {
+   "text": "sha",
+   "roman": "sha",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "新的",
+   "gloss_en": "new"
+  },
+  {
+   "text": "sho",
+   "roman": "sho",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "为了说",
+   "gloss_en": "to say"
+  },
+  {
+   "text": "sakata",
+   "roman": "sakata",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "to scatter"
+  },
+  {
+   "text": "sukuma",
+   "roman": "sukuma",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "站起来",
+   "gloss_en": "to stand up"
+  },
+  {
+   "text": "banga",
+   "roman": "banga",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "to quarrel, to fight over"
+  },
+  {
+   "text": "lunga",
+   "roman": "lunga",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "to be right"
+  },
+  {
+   "text": "sende",
+   "roman": "sende",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "香水",
+   "gloss_en": "perfume"
+  },
+  {
+   "text": "lesi",
+   "roman": "lesi",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "this; class 7 proximal demonstrative."
+  },
+  {
+   "text": "leso",
+   "roman": "leso",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "that; class 7 distal demonstrative."
+  },
+  {
+   "text": "popola",
+   "roman": "popola",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "to examine a patient"
+  },
+  {
+   "text": "inala",
+   "roman": "inala",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "丰富",
+   "gloss_en": "abundance"
+  },
+  {
+   "text": "lala",
+   "roman": "lala",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "睡觉",
+   "gloss_en": "to sleep"
+  },
+  {
+   "text": "tona",
+   "roman": "tona",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "they, them; class 8 absolute pronoun."
+  },
+  {
+   "text": "nye",
+   "roman": "nye",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "一个",
+   "gloss_en": "one"
+  },
+  {
+   "text": "elusa",
+   "roman": "elusa",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "群群",
+   "gloss_en": "to herd"
+  },
+  {
+   "text": "manti",
+   "roman": "manti",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "湿",
+   "gloss_en": "wet"
+  },
+  {
+   "text": "tilo",
+   "roman": "tilo",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "sílo 的复数",
+   "gloss_en": "plural of sílo"
+  },
+  {
+   "text": "fika",
+   "roman": "fika",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "抵达",
+   "gloss_en": "to arrive"
+  },
+  {
+   "text": "kahle",
+   "roman": "kahle",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "现在",
+   "gloss_en": "well"
+  },
+  {
+   "text": "simo",
+   "roman": "simo",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "state, condition, status"
+  },
+  {
+   "text": "dla",
+   "roman": "dla",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "吃饭",
+   "gloss_en": "to eat"
+  },
+  {
+   "text": "noma",
+   "roman": "noma",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "或",
+   "gloss_en": "or"
+  },
+  {
+   "text": "mnyama",
+   "roman": "mnyama",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "黑色",
+   "gloss_en": "black"
+  },
+  {
+   "text": "buso",
+   "roman": "buso",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "面部",
+   "gloss_en": "face"
+  },
+  {
+   "text": "teka",
+   "roman": "teka",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "to marry (of a man)"
+  },
+  {
+   "text": "kufa",
+   "roman": "kufa",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "-fa 的不定式",
+   "gloss_en": "infinitive of -fa"
+  }
+ ]
+}

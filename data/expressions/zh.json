@@ -3,8 +3,8 @@
  "kind": "zh-expressions",
  "name": "普通话翻译表达式（现代诗·鸡汤金句·小说经典词·影视剧台词）",
  "purpose": "本地翻译唯美表达检索：按 themes 意象取句式，AI 只做适配不生造",
- "count": 1784,
- "generated": "2026-12-30",
+ "count": 1970,
+ "generated": "2026-12-31",
  "entries": [
   {
    "text": "「自是人生長恨水長東②」",
@@ -79,6 +79,18 @@
    "license": "public-domain"
   },
   {
+   "text": "人生求樂",
+   "text_traditional": "人生求樂",
+   "themes": [
+    "励志"
+   ],
+   "kind": "chicken-soup",
+   "author": "李大釗",
+   "work": "青春 (李大釗)",
+   "source": "wikisource-public-domain",
+   "license": "public-domain"
+  },
+  {
    "text": "人生茲世",
    "text_traditional": "人生茲世",
    "themes": [
@@ -139,6 +151,18 @@
    "license": "public-domain"
   },
   {
+   "text": "可謂豪傑之士奮乎百世之下者矣",
+   "text_traditional": "可謂豪傑之士奮乎百世之下者矣",
+   "themes": [
+    "励志"
+   ],
+   "kind": "chicken-soup",
+   "author": "王國維",
+   "work": "人間詞話",
+   "source": "wikisource-public-domain",
+   "license": "public-domain"
+  },
+  {
    "text": "吾人奮其悲壯之精神",
    "text_traditional": "吾人奮其悲壯之精神",
    "themes": [
@@ -183,6 +207,18 @@
    "kind": "novel",
    "author": "羅貫中",
    "work": "三國演義/第002回",
+   "source": "wikisource-public-domain",
+   "license": "public-domain"
+  },
+  {
+   "text": "奮其铁腕",
+   "text_traditional": "奮其鐵腕",
+   "themes": [
+    "励志"
+   ],
+   "kind": "chicken-soup",
+   "author": "李大釗",
+   "work": "青春 (李大釗)",
    "source": "wikisource-public-domain",
    "license": "public-domain"
   },
@@ -379,6 +415,19 @@
    "license": "public-domain"
   },
   {
+   "text": "余以爲不若「片帆烟際閃孤光」尤有境界也",
+   "text_traditional": "余以爲不若「片帆煙際閃孤光」尤有境界也",
+   "themes": [
+    "孤独",
+    "希望"
+   ],
+   "kind": "poetry",
+   "author": "王國維",
+   "work": "人間詞話",
+   "source": "wikisource-public-domain",
+   "license": "public-domain"
+  },
+  {
    "text": "只孤单单地压在时光之下",
    "text_traditional": "只孤单单地压在时光之下",
    "themes": [
@@ -388,6 +437,30 @@
    "kind": "poetry",
    "author": "邵洵美",
    "work": "天堂與五月",
+   "source": "wikisource-public-domain",
+   "license": "public-domain"
+  },
+  {
+   "text": "她又沉默了一會",
+   "text_traditional": "她又沉默了一會",
+   "themes": [
+    "孤独"
+   ],
+   "kind": "poetry",
+   "author": "郁達夫",
+   "work": "春風沉醉的晚上",
+   "source": "wikisource-public-domain",
+   "license": "public-domain"
+  },
+  {
+   "text": "她沉默了數秒钟",
+   "text_traditional": "她沉默了數秒鐘",
+   "themes": [
+    "孤独"
+   ],
+   "kind": "poetry",
+   "author": "郁達夫",
+   "work": "春風沉醉的晚上",
    "source": "wikisource-public-domain",
    "license": "public-domain"
   },
@@ -412,6 +485,18 @@
    "kind": "poetry",
    "author": "戴望舒",
    "work": "雨巷",
+   "source": "wikisource-public-domain",
+   "license": "public-domain"
+  },
+  {
+   "text": "她默默的坐在我的半高的由书疊成的桌上",
+   "text_traditional": "她默默的坐在我的半高的由書疊成的桌上",
+   "themes": [
+    "孤独"
+   ],
+   "kind": "poetry",
+   "author": "郁達夫",
+   "work": "春風沉醉的晚上",
    "source": "wikisource-public-domain",
    "license": "public-domain"
   },
@@ -524,6 +609,19 @@
    "license": "public-domain"
   },
   {
+   "text": "默默的走回家來",
+   "text_traditional": "默默的走回家來",
+   "themes": [
+    "孤独",
+    "温暖"
+   ],
+   "kind": "poetry",
+   "author": "郁達夫",
+   "work": "春風沉醉的晚上",
+   "source": "wikisource-public-domain",
+   "license": "public-domain"
+  },
+  {
    "text": ":天產仙猴道行隆",
    "text_traditional": ":天產仙猴道行隆",
    "themes": [
@@ -572,6 +670,18 @@
    "license": "public-domain"
   },
   {
+   "text": "’天生我才",
+   "text_traditional": "’天生我才",
+   "themes": [
+    "希望"
+   ],
+   "kind": "chicken-soup",
+   "author": "李大釗",
+   "work": "青春 (李大釗)",
+   "source": "wikisource-public-domain",
+   "license": "public-domain"
+  },
+  {
    "text": "③」「天似穹廬",
    "text_traditional": "③」「天似穹廬",
    "themes": [
@@ -586,6 +696,18 @@
   {
    "text": "「一天作幾個钟頭工",
    "text_traditional": "「一天作幾個鐘頭工",
+   "themes": [
+    "希望"
+   ],
+   "kind": "poetry",
+   "author": "郁達夫",
+   "work": "春風沉醉的晚上",
+   "source": "wikisource-public-domain",
+   "license": "public-domain"
+  },
+  {
+   "text": "「你何以今天回來得這樣遲",
+   "text_traditional": "「你何以今天回來得這樣遲",
    "themes": [
     "希望"
    ],
@@ -640,6 +762,18 @@
    "kind": "novel",
    "author": "羅貫中",
    "work": "三國演義/第001回",
+   "source": "wikisource-public-domain",
+   "license": "public-domain"
+  },
+  {
+   "text": "「天下清景",
+   "text_traditional": "「天下清景",
+   "themes": [
+    "希望"
+   ],
+   "kind": "poetry",
+   "author": "王國維",
+   "work": "人間詞話",
    "source": "wikisource-public-domain",
    "license": "public-domain"
   },
@@ -1100,6 +1234,18 @@
    "license": "public-domain"
   },
   {
+   "text": "二妹回來的響動把我驚醒的時候",
+   "text_traditional": "二妹回來的響動把我驚醒的時候",
+   "themes": [
+    "希望"
+   ],
+   "kind": "poetry",
+   "author": "郁達夫",
+   "work": "春風沉醉的晚上",
+   "source": "wikisource-public-domain",
+   "license": "public-domain"
+  },
+  {
    "text": "云荷只生在天池中",
    "text_traditional": "云荷只生在天池中",
    "themes": [
@@ -1304,6 +1450,18 @@
    "license": "public-domain"
   },
   {
+   "text": "俾不足以御明日之禍而與之抗也",
+   "text_traditional": "俾不足以御明日之禍而與之抗也",
+   "themes": [
+    "希望"
+   ],
+   "kind": "chicken-soup",
+   "author": "李大釗",
+   "work": "青春 (李大釗)",
+   "source": "wikisource-public-domain",
+   "license": "public-domain"
+  },
+  {
    "text": "俾其靈魂得優游於永生之天國",
    "text_traditional": "俾其靈魂得優游於永生之天國",
    "themes": [
@@ -1312,6 +1470,18 @@
    "kind": "chicken-soup",
    "author": "李大釗",
    "work": "青春 (李大釗)",
+   "source": "wikisource-public-domain",
+   "license": "public-domain"
+  },
+  {
+   "text": "傳了我與天同壽的真功果",
+   "text_traditional": "傳了我與天同壽的真功果",
+   "themes": [
+    "希望"
+   ],
+   "kind": "novel",
+   "author": "吳承恩",
+   "work": "西遊記/第002回",
    "source": "wikisource-public-domain",
    "license": "public-domain"
   },
@@ -2159,6 +2329,18 @@
    "license": "public-domain"
   },
   {
+   "text": "她好像在疑我天天晚上在外面與小竊惡棍混在一塊",
+   "text_traditional": "她好像在疑我天天晚上在外面與小竊惡棍混在一塊",
+   "themes": [
+    "希望"
+   ],
+   "kind": "poetry",
+   "author": "郁達夫",
+   "work": "春風沉醉的晚上",
+   "source": "wikisource-public-domain",
+   "license": "public-domain"
+  },
+  {
    "text": "她是一個天姿玉質的美人",
    "text_traditional": "她是一個天姿玉質的美人",
    "themes": [
@@ -2227,6 +2409,18 @@
    "kind": "poetry",
    "author": "郁達夫",
    "work": "春風沉醉的晚上",
+   "source": "wikisource-public-domain",
+   "license": "public-domain"
+  },
+  {
+   "text": "如《甲稿》『浣溪沙』之『天末同云』",
+   "text_traditional": "如《甲稿》『浣溪沙』之『天末同雲』",
+   "themes": [
+    "希望"
+   ],
+   "kind": "chicken-soup",
+   "author": "王國維",
+   "work": "人間詞話",
    "source": "wikisource-public-domain",
    "license": "public-domain"
   },
@@ -2509,6 +2703,18 @@
    "license": "public-domain"
   },
   {
+   "text": "抑觀我觀物之事自有天在",
+   "text_traditional": "抑觀我觀物之事自有天在",
+   "themes": [
+    "希望"
+   ],
+   "kind": "chicken-soup",
+   "author": "王國維",
+   "work": "人間詞話",
+   "source": "wikisource-public-domain",
+   "license": "public-domain"
+  },
+  {
    "text": "按周天三百六十五度",
    "text_traditional": "按周天三百六十五度",
    "themes": [
@@ -2653,6 +2859,18 @@
    "license": "public-domain"
   },
   {
+   "text": "明及國初諸老",
+   "text_traditional": "明及國初諸老",
+   "themes": [
+    "希望"
+   ],
+   "kind": "chicken-soup",
+   "author": "王國維",
+   "work": "人間詞話",
+   "source": "wikisource-public-domain",
+   "license": "public-domain"
+  },
+  {
    "text": "明嘉禾顧梧芳編次",
    "text_traditional": "明嘉禾顧梧芳編次",
    "themes": [
@@ -2677,6 +2895,30 @@
    "license": "public-domain"
   },
   {
+   "text": "明季國初諸老之論词",
+   "text_traditional": "明季國初諸老之論詞",
+   "themes": [
+    "希望"
+   ],
+   "kind": "poetry",
+   "author": "王國維",
+   "work": "人間詞話",
+   "source": "wikisource-public-domain",
+   "license": "public-domain"
+  },
+  {
+   "text": "明日之禍萬不能因是而減其豪末",
+   "text_traditional": "明日之禍萬不能因是而減其豪末",
+   "themes": [
+    "希望"
+   ],
+   "kind": "chicken-soup",
+   "author": "李大釗",
+   "work": "青春 (李大釗)",
+   "source": "wikisource-public-domain",
+   "license": "public-domain"
+  },
+  {
    "text": "明日割十城",
    "text_traditional": "明日割十城",
    "themes": [
@@ -2685,6 +2927,18 @@
    "kind": "chicken-soup",
    "author": "梁啟超",
    "work": "少年中國說",
+   "source": "wikisource-public-domain",
+   "license": "public-domain"
+  },
+  {
+   "text": "明日尚未確實",
+   "text_traditional": "明日尚未確實",
+   "themes": [
+    "希望"
+   ],
+   "kind": "chicken-soup",
+   "author": "李大釗",
+   "work": "青春 (李大釗)",
    "source": "wikisource-public-domain",
    "license": "public-domain"
   },
@@ -2809,6 +3063,18 @@
    "license": "public-domain"
   },
   {
+   "text": "有明一代",
+   "text_traditional": "有明一代",
+   "themes": [
+    "希望"
+   ],
+   "kind": "chicken-soup",
+   "author": "王國維",
+   "work": "人間詞話",
+   "source": "wikisource-public-domain",
+   "license": "public-domain"
+  },
+  {
    "text": "李重光之词",
    "text_traditional": "李重光之詞",
    "themes": [
@@ -2867,6 +3133,30 @@
    "kind": "novel",
    "author": "吳承恩",
    "work": "西遊記/第001回",
+   "source": "wikisource-public-domain",
+   "license": "public-domain"
+  },
+  {
+   "text": "此固君所得於天者独深",
+   "text_traditional": "此固君所得於天者獨深",
+   "themes": [
+    "希望"
+   ],
+   "kind": "chicken-soup",
+   "author": "王國維",
+   "work": "人間詞話",
+   "source": "wikisource-public-domain",
+   "license": "public-domain"
+  },
+  {
+   "text": "此天才與人力之别業",
+   "text_traditional": "此天才與人力之別業",
+   "themes": [
+    "希望"
+   ],
+   "kind": "chicken-soup",
+   "author": "王國維",
+   "work": "人間詞話",
    "source": "wikisource-public-domain",
    "license": "public-domain"
   },
@@ -2968,6 +3258,18 @@
    "license": "public-domain"
   },
   {
+   "text": "每天若戒絕了不吸",
+   "text_traditional": "每天若戒絕了不吸",
+   "themes": [
+    "希望"
+   ],
+   "kind": "poetry",
+   "author": "郁達夫",
+   "work": "春風沉醉的晚上",
+   "source": "wikisource-public-domain",
+   "license": "public-domain"
+  },
+  {
    "text": "水光浮動着你梦期待中白莲",
    "text_traditional": "水光浮動着你夢期待中白蓮",
    "themes": [
@@ -3012,6 +3314,18 @@
    "kind": "poetry",
    "author": "邵洵美",
    "work": "天堂與五月",
+   "source": "wikisource-public-domain",
+   "license": "public-domain"
+  },
+  {
+   "text": "渾然天成",
+   "text_traditional": "渾然天成",
+   "themes": [
+    "希望"
+   ],
+   "kind": "poetry",
+   "author": "王國維",
+   "work": "人間詞話",
    "source": "wikisource-public-domain",
    "license": "public-domain"
   },
@@ -3293,6 +3607,18 @@
    "license": "public-domain"
   },
   {
+   "text": "耆卿似樂天",
+   "text_traditional": "耆卿似樂天",
+   "themes": [
+    "希望"
+   ],
+   "kind": "poetry",
+   "author": "王國維",
+   "work": "人間詞話",
+   "source": "wikisource-public-domain",
+   "license": "public-domain"
+  },
+  {
    "text": "而復逐漸開明",
    "text_traditional": "而復逐漸開明",
    "themes": [
@@ -3301,6 +3627,30 @@
    "kind": "novel",
    "author": "吳承恩",
    "work": "西遊記/第001回",
+   "source": "wikisource-public-domain",
+   "license": "public-domain"
+  },
+  {
+   "text": "而納兰侍衞以天賦之才",
+   "text_traditional": "而納蘭侍衞以天賦之才",
+   "themes": [
+    "希望"
+   ],
+   "kind": "chicken-soup",
+   "author": "王國維",
+   "work": "人間詞話",
+   "source": "wikisource-public-domain",
+   "license": "public-domain"
+  },
+  {
+   "text": "自元迄明",
+   "text_traditional": "自元迄明",
+   "themes": [
+    "希望"
+   ],
+   "kind": "chicken-soup",
+   "author": "王國維",
+   "work": "人間詞話",
    "source": "wikisource-public-domain",
    "license": "public-domain"
   },
@@ -3433,6 +3783,18 @@
    "kind": "poetry",
    "author": "梁啟超",
    "work": "少年中國說",
+   "source": "wikisource-public-domain",
+   "license": "public-domain"
+  },
+  {
+   "text": "苟其明日將有大禍臨於吾躬",
+   "text_traditional": "苟其明日將有大禍臨於吾躬",
+   "themes": [
+    "希望"
+   ],
+   "kind": "chicken-soup",
+   "author": "李大釗",
+   "work": "青春 (李大釗)",
    "source": "wikisource-public-domain",
    "license": "public-domain"
   },
@@ -3679,6 +4041,18 @@
    "license": "public-domain"
   },
   {
+   "text": "這幾天晚上",
+   "text_traditional": "這幾天晚上",
+   "themes": [
+    "希望"
+   ],
+   "kind": "poetry",
+   "author": "郁達夫",
+   "work": "春風沉醉的晚上",
+   "source": "wikisource-public-domain",
+   "license": "public-domain"
+  },
+  {
    "text": "這火不是天火",
    "text_traditional": "這火不是天火",
    "themes": [
@@ -3747,6 +4121,18 @@
    "kind": "novel",
    "author": "羅貫中",
    "work": "三國演義/第002回",
+   "source": "wikisource-public-domain",
+   "license": "public-domain"
+  },
+  {
+   "text": "適當明晨之二日",
+   "text_traditional": "適當明晨之二日",
+   "themes": [
+    "希望"
+   ],
+   "kind": "chicken-soup",
+   "author": "李大釗",
+   "work": "青春 (李大釗)",
    "source": "wikisource-public-domain",
    "license": "public-domain"
   },
@@ -3979,6 +4365,18 @@
    "license": "public-domain"
   },
   {
+   "text": "（《云謡集雜曲子》）《天仙子》词",
+   "text_traditional": "（《雲謡集雜曲子》）《天仙子》詞",
+   "themes": [
+    "希望"
+   ],
+   "kind": "poetry",
+   "author": "王國維",
+   "work": "人間詞話",
+   "source": "wikisource-public-domain",
+   "license": "public-domain"
+  },
+  {
    "text": "{{另|那麼一溝絕望的|絕望的一溝}}死水",
    "text_traditional": "{{另|那麼一溝絕望的|絕望的一溝}}死水",
    "themes": [
@@ -4031,6 +4429,19 @@
    "text_traditional": "④」此等詞求之古今人詞中",
    "themes": [
     "思念"
+   ],
+   "kind": "chicken-soup",
+   "author": "王國維",
+   "work": "人間詞話",
+   "source": "wikisource-public-domain",
+   "license": "public-domain"
+  },
+  {
+   "text": "《乙稿》『蝶戀花』之『百尺朱楼』等闕",
+   "text_traditional": "《乙稿》『蝶戀花』之『百尺朱樓』等闕",
+   "themes": [
+    "思念",
+    "春光"
    ],
    "kind": "chicken-soup",
    "author": "王國維",
@@ -4137,6 +4548,18 @@
    "license": "public-domain"
   },
   {
+   "text": "「我當年别汝等",
+   "text_traditional": "「我當年別汝等",
+   "themes": [
+    "思念"
+   ],
+   "kind": "novel",
+   "author": "吳承恩",
+   "work": "西遊記/第002回",
+   "source": "wikisource-public-domain",
+   "license": "public-domain"
+  },
+  {
    "text": "「我等皆婦人也",
    "text_traditional": "「我等皆婦人也",
    "themes": [
@@ -4206,6 +4629,18 @@
    "kind": "novel",
    "author": "羅貫中",
    "work": "三國演義/第002回",
+   "source": "wikisource-public-domain",
+   "license": "public-domain"
+  },
+  {
+   "text": "「汝等何為到此",
+   "text_traditional": "「汝等何為到此",
+   "themes": [
+    "思念"
+   ],
+   "kind": "novel",
+   "author": "吳承恩",
+   "work": "西遊記/第002回",
    "source": "wikisource-public-domain",
    "license": "public-domain"
   },
@@ -4280,6 +4715,19 @@
    "kind": "novel",
    "author": "吳承恩",
    "work": "西遊記/第001回",
+   "source": "wikisource-public-domain",
+   "license": "public-domain"
+  },
+  {
+   "text": "」同時我又想起了那天二妹送我的麵包香蕉等物",
+   "text_traditional": "」同時我又想起了那天二妹送我的麵包香蕉等物",
+   "themes": [
+    "思念",
+    "希望"
+   ],
+   "kind": "poetry",
+   "author": "郁達夫",
+   "work": "春風沉醉的晚上",
    "source": "wikisource-public-domain",
    "license": "public-domain"
   },
@@ -4364,6 +4812,19 @@
    "kind": "novel",
    "author": "羅貫中",
    "work": "三國演義/第002回",
+   "source": "wikisource-public-domain",
+   "license": "public-domain"
+  },
+  {
+   "text": "不等第二次的回想我就尋著了一家賣糖食的店",
+   "text_traditional": "不等第二次的回想我就尋著了一家賣糖食的店",
+   "themes": [
+    "思念",
+    "温暖"
+   ],
+   "kind": "poetry",
+   "author": "郁達夫",
+   "work": "春風沉醉的晚上",
    "source": "wikisource-public-domain",
    "license": "public-domain"
   },
@@ -4513,6 +4974,42 @@
    "kind": "chicken-soup",
    "author": "許地山",
    "work": "落花生 (許地山)",
+   "source": "wikisource-public-domain",
+   "license": "public-domain"
+  },
+  {
+   "text": "令人回想徐陵《玉台新咏》",
+   "text_traditional": "令人回想徐陵《玉台新詠》",
+   "themes": [
+    "思念"
+   ],
+   "kind": "poetry",
+   "author": "王國維",
+   "work": "人間詞話",
+   "source": "wikisource-public-domain",
+   "license": "public-domain"
+  },
+  {
+   "text": "令人回想沈德潛三朝诗别裁集",
+   "text_traditional": "令人回想沈德潛三朝詩別裁集",
+   "themes": [
+    "思念"
+   ],
+   "kind": "poetry",
+   "author": "王國維",
+   "work": "人間詞話",
+   "source": "wikisource-public-domain",
+   "license": "public-domain"
+  },
+  {
+   "text": "令人回想袁谷《才調集》",
+   "text_traditional": "令人回想袁谷《才調集》",
+   "themes": [
+    "思念"
+   ],
+   "kind": "poetry",
+   "author": "王國維",
+   "work": "人間詞話",
    "source": "wikisource-public-domain",
    "license": "public-domain"
   },
@@ -4691,6 +5188,18 @@
    "license": "public-domain"
   },
   {
+   "text": "又無差等",
+   "text_traditional": "又無差等",
+   "themes": [
+    "思念"
+   ],
+   "kind": "chicken-soup",
+   "author": "李大釗",
+   "work": "青春 (李大釗)",
+   "source": "wikisource-public-domain",
+   "license": "public-domain"
+  },
+  {
    "text": "只有格外努力訓練自己可以希望得著工作",
    "text_traditional": "只有格外努力訓練自己可以希望得著工作",
    "themes": [
@@ -4700,6 +5209,30 @@
    "kind": "chicken-soup",
    "author": "胡適",
    "work": "贈與今年的大學畢業生",
+   "source": "wikisource-public-domain",
+   "license": "public-domain"
+  },
+  {
+   "text": "因為她的思想太奇怪了",
+   "text_traditional": "因為她的思想太奇怪了",
+   "themes": [
+    "思念"
+   ],
+   "kind": "poetry",
+   "author": "郁達夫",
+   "work": "春風沉醉的晚上",
+   "source": "wikisource-public-domain",
+   "license": "public-domain"
+  },
+  {
+   "text": "因為我想等二妹回來同她一道吃",
+   "text_traditional": "因為我想等二妹回來同她一道吃",
+   "themes": [
+    "思念"
+   ],
+   "kind": "poetry",
+   "author": "郁達夫",
+   "work": "春風沉醉的晚上",
    "source": "wikisource-public-domain",
    "license": "public-domain"
   },
@@ -4950,6 +5483,18 @@
    "license": "public-domain"
   },
   {
+   "text": "念声咒语",
+   "text_traditional": "念聲咒語",
+   "themes": [
+    "思念"
+   ],
+   "kind": "novel",
+   "author": "吳承恩",
+   "work": "西遊記/第002回",
+   "source": "wikisource-public-domain",
+   "license": "public-domain"
+  },
+  {
    "text": "念子之任重而道远也",
    "text_traditional": "念子之任重而道遠也",
    "themes": [
@@ -4970,6 +5515,18 @@
    "kind": "chicken-soup",
    "author": "王國維",
    "work": "人間詞話",
+   "source": "wikisource-public-domain",
+   "license": "public-domain"
+  },
+  {
+   "text": "怎麼也不許我這樣的想",
+   "text_traditional": "怎麼也不許我這樣的想",
+   "themes": [
+    "思念"
+   ],
+   "kind": "poetry",
+   "author": "郁達夫",
+   "work": "春風沉醉的晚上",
    "source": "wikisource-public-domain",
    "license": "public-domain"
   },
@@ -5271,6 +5828,18 @@
    "license": "public-domain"
   },
   {
+   "text": "我静静兒的想了一回",
+   "text_traditional": "我靜靜兒的想了一回",
+   "themes": [
+    "思念"
+   ],
+   "kind": "poetry",
+   "author": "郁達夫",
+   "work": "春風沉醉的晚上",
+   "source": "wikisource-public-domain",
+   "license": "public-domain"
+  },
+  {
    "text": "所以就想了一個另外的問題問她说",
    "text_traditional": "所以就想了一個另外的問題問她說",
    "themes": [
@@ -5359,6 +5928,18 @@
    "license": "public-domain"
   },
   {
+   "text": "早想問你了",
+   "text_traditional": "早想問你了",
+   "themes": [
+    "思念"
+   ],
+   "kind": "poetry",
+   "author": "郁達夫",
+   "work": "春風沉醉的晚上",
+   "source": "wikisource-public-domain",
+   "license": "public-domain"
+  },
+  {
    "text": "是想錯了",
    "text_traditional": "是想錯了",
    "themes": [
@@ -5415,6 +5996,19 @@
    "kind": "novel",
    "author": "羅貫中",
    "work": "三國演義/第001回",
+   "source": "wikisource-public-domain",
+   "license": "public-domain"
+  },
+  {
+   "text": "更胡為乎念天地之悠悠",
+   "text_traditional": "更胡為乎念天地之悠悠",
+   "themes": [
+    "思念",
+    "希望"
+   ],
+   "kind": "chicken-soup",
+   "author": "李大釗",
+   "work": "青春 (李大釗)",
    "source": "wikisource-public-domain",
    "license": "public-domain"
   },
@@ -5497,6 +6091,18 @@
    "themes": [
     "思念",
     "温暖"
+   ],
+   "kind": "novel",
+   "author": "吳承恩",
+   "work": "西遊記/第002回",
+   "source": "wikisource-public-domain",
+   "license": "public-domain"
+  },
+  {
+   "text": "望悟空劈頭就砍",
+   "text_traditional": "望悟空劈頭就砍",
+   "themes": [
+    "思念"
    ],
    "kind": "novel",
    "author": "吳承恩",
@@ -5801,6 +6407,18 @@
    "license": "public-domain"
   },
   {
+   "text": "等了許多時候",
+   "text_traditional": "等了許多時候",
+   "themes": [
+    "思念"
+   ],
+   "kind": "poetry",
+   "author": "郁達夫",
+   "work": "春風沉醉的晚上",
+   "source": "wikisource-public-domain",
+   "license": "public-domain"
+  },
+  {
    "text": "等他們確知在我身上搜不出什麼的時候",
    "text_traditional": "等他們確知在我身上搜不出什麼的時候",
    "themes": [
@@ -5827,6 +6445,30 @@
   {
    "text": "等她走上了梯子",
    "text_traditional": "等她走上了梯子",
+   "themes": [
+    "思念"
+   ],
+   "kind": "poetry",
+   "author": "郁達夫",
+   "work": "春風沉醉的晚上",
+   "source": "wikisource-public-domain",
+   "license": "public-domain"
+  },
+  {
+   "text": "等店員在那裏替我包好來的時候",
+   "text_traditional": "等店員在那裏替我包好來的時候",
+   "themes": [
+    "思念"
+   ],
+   "kind": "poetry",
+   "author": "郁達夫",
+   "work": "春風沉醉的晚上",
+   "source": "wikisource-public-domain",
+   "license": "public-domain"
+  },
+  {
+   "text": "等得四面的人注視我的時候",
+   "text_traditional": "等得四面的人注視我的時候",
    "themes": [
     "思念"
    ],
@@ -6300,6 +6942,30 @@
    "license": "public-domain"
   },
   {
+   "text": "“彼若说‘我所吹本是铁笛",
+   "text_traditional": "“彼若說‘我所吹本是鐵笛",
+   "themes": [
+    "抒情"
+   ],
+   "kind": "chicken-soup",
+   "author": "李大釗",
+   "work": "青春 (李大釗)",
+   "source": "wikisource-public-domain",
+   "license": "public-domain"
+  },
+  {
+   "text": "“爾若爱千古",
+   "text_traditional": "“爾若愛千古",
+   "themes": [
+    "抒情"
+   ],
+   "kind": "chicken-soup",
+   "author": "李大釗",
+   "work": "青春 (李大釗)",
+   "source": "wikisource-public-domain",
+   "license": "public-domain"
+  },
+  {
    "text": "②」写情如此",
    "text_traditional": "②」寫情如此",
    "themes": [
@@ -6564,6 +7230,18 @@
    "license": "public-domain"
   },
   {
+   "text": "『知我词者莫如子",
+   "text_traditional": "『知我詞者莫如子",
+   "themes": [
+    "抒情"
+   ],
+   "kind": "chicken-soup",
+   "author": "王國維",
+   "work": "人間詞話",
+   "source": "wikisource-public-domain",
+   "license": "public-domain"
+  },
+  {
    "text": "一灯如穗",
    "text_traditional": "一燈如穗",
    "themes": [
@@ -6608,6 +7286,18 @@
    "kind": "poetry",
    "author": "聞一多",
    "work": "死水",
+   "source": "wikisource-public-domain",
+   "license": "public-domain"
+  },
+  {
+   "text": "不如強煥云",
+   "text_traditional": "不如強煥云",
+   "themes": [
+    "抒情"
+   ],
+   "kind": "poetry",
+   "author": "王國維",
+   "work": "人間詞話",
    "source": "wikisource-public-domain",
    "license": "public-domain"
   },
@@ -7068,6 +7758,18 @@
    "license": "public-domain"
   },
   {
+   "text": "其持論如此",
+   "text_traditional": "其持論如此",
+   "themes": [
+    "抒情"
+   ],
+   "kind": "chicken-soup",
+   "author": "王國維",
+   "work": "人間詞話",
+   "source": "wikisource-public-domain",
+   "license": "public-domain"
+  },
+  {
    "text": "其词如歷下",
    "text_traditional": "其詞如歷下",
    "themes": [
@@ -7320,6 +8022,18 @@
    "license": "public-domain"
   },
   {
+   "text": "好像是有话说不出來的樣子",
+   "text_traditional": "好像是有話說不出來的樣子",
+   "themes": [
+    "抒情"
+   ],
+   "kind": "poetry",
+   "author": "郁達夫",
+   "work": "春風沉醉的晚上",
+   "source": "wikisource-public-domain",
+   "license": "public-domain"
+  },
+  {
    "text": "如「二十四桥仍在",
    "text_traditional": "如「二十四橋仍在",
    "themes": [
@@ -7548,6 +8262,18 @@
    "license": "public-domain"
   },
   {
+   "text": "如和虞彥恭寄錢遜昇《驀山溪》一闋①",
+   "text_traditional": "如和虞彥恭寄錢遜昇《驀山溪》一闋①",
+   "themes": [
+    "抒情"
+   ],
+   "kind": "poetry",
+   "author": "王國維",
+   "work": "人間詞話",
+   "source": "wikisource-public-domain",
+   "license": "public-domain"
+  },
+  {
    "text": "如啖官廚飯者",
    "text_traditional": "如啖官廚飯者",
    "themes": [
@@ -7632,6 +8358,18 @@
    "license": "public-domain"
   },
   {
+   "text": "如蟻之就膻",
+   "text_traditional": "如蟻之就膻",
+   "themes": [
+    "抒情"
+   ],
+   "kind": "chicken-soup",
+   "author": "李大釗",
+   "work": "青春 (李大釗)",
+   "source": "wikisource-public-domain",
+   "license": "public-domain"
+  },
+  {
    "text": "如觀一幅佳山水",
    "text_traditional": "如觀一幅佳山水",
    "themes": [
@@ -7652,6 +8390,18 @@
    "kind": "novel",
    "author": "羅貫中",
    "work": "三國演義/第002回",
+   "source": "wikisource-public-domain",
+   "license": "public-domain"
+  },
+  {
+   "text": "學成人像",
+   "text_traditional": "學成人像",
+   "themes": [
+    "抒情"
+   ],
+   "kind": "novel",
+   "author": "吳承恩",
+   "work": "西遊記/第002回",
    "source": "wikisource-public-domain",
    "license": "public-domain"
   },
@@ -7740,6 +8490,30 @@
    "license": "public-domain"
   },
   {
+   "text": "居此界終始如何",
+   "text_traditional": "居此界終始如何",
+   "themes": [
+    "抒情"
+   ],
+   "kind": "novel",
+   "author": "吳承恩",
+   "work": "西遊記/第002回",
+   "source": "wikisource-public-domain",
+   "license": "public-domain"
+  },
+  {
+   "text": "希文小词何如耶",
+   "text_traditional": "希文小詞何如耶",
+   "themes": [
+    "抒情"
+   ],
+   "kind": "poetry",
+   "author": "王國維",
+   "work": "人間詞話",
+   "source": "wikisource-public-domain",
+   "license": "public-domain"
+  },
+  {
    "text": "彷徨在悠長",
    "text_traditional": "彷徨在悠長",
    "themes": [
@@ -7772,6 +8546,18 @@
    "kind": "poetry",
    "author": "邵洵美",
    "work": "天堂與五月",
+   "source": "wikisource-public-domain",
+   "license": "public-domain"
+  },
+  {
+   "text": "我如今一竅通",
+   "text_traditional": "我如今一竅通",
+   "themes": [
+    "抒情"
+   ],
+   "kind": "novel",
+   "author": "吳承恩",
+   "work": "西遊記/第002回",
    "source": "wikisource-public-domain",
    "license": "public-domain"
   },
@@ -7814,6 +8600,18 @@
   {
    "text": "故謂文學後不如前",
    "text_traditional": "故謂文學後不如前",
+   "themes": [
+    "抒情"
+   ],
+   "kind": "chicken-soup",
+   "author": "王國維",
+   "work": "人間詞話",
+   "source": "wikisource-public-domain",
+   "license": "public-domain"
+  },
+  {
+   "text": "敍之亦莫如子宜",
+   "text_traditional": "敍之亦莫如子宜",
    "themes": [
     "抒情"
    ],
@@ -7908,6 +8706,18 @@
    "license": "public-domain"
   },
   {
+   "text": "殆未有工如君者也",
+   "text_traditional": "殆未有工如君者也",
+   "themes": [
+    "抒情"
+   ],
+   "kind": "chicken-soup",
+   "author": "王國維",
+   "work": "人間詞話",
+   "source": "wikisource-public-domain",
+   "license": "public-domain"
+  },
+  {
    "text": "每日如此",
    "text_traditional": "每日如此",
    "themes": [
@@ -7916,6 +8726,18 @@
    "kind": "novel",
    "author": "吳承恩",
    "work": "西遊記/第002回",
+   "source": "wikisource-public-domain",
+   "license": "public-domain"
+  },
+  {
+   "text": "洵如卡萊爾所云",
+   "text_traditional": "洵如卡萊爾所雲",
+   "themes": [
+    "抒情"
+   ],
+   "kind": "chicken-soup",
+   "author": "李大釗",
+   "work": "青春 (李大釗)",
    "source": "wikisource-public-domain",
    "license": "public-domain"
   },
@@ -7932,12 +8754,36 @@
    "license": "public-domain"
   },
   {
+   "text": "温韋之精艷所以不如正中者",
+   "text_traditional": "温韋之精艷所以不如正中者",
+   "themes": [
+    "抒情"
+   ],
+   "kind": "chicken-soup",
+   "author": "王國維",
+   "work": "人間詞話",
+   "source": "wikisource-public-domain",
+   "license": "public-domain"
+  },
+  {
    "text": "濃睡朝朝如中酒",
    "text_traditional": "濃睡朝朝如中酒",
    "themes": [
     "抒情"
    ],
    "kind": "chicken-soup",
+   "author": "王國維",
+   "work": "人間詞話",
+   "source": "wikisource-public-domain",
+   "license": "public-domain"
+  },
+  {
+   "text": "烏能如是耶",
+   "text_traditional": "烏能如是耶",
+   "themes": [
+    "抒情"
+   ],
+   "kind": "poetry",
    "author": "王國維",
    "work": "人間詞話",
    "source": "wikisource-public-domain",
@@ -7956,6 +8802,18 @@
    "license": "public-domain"
   },
   {
+   "text": "無如而不自得",
+   "text_traditional": "無如而不自得",
+   "themes": [
+    "抒情"
+   ],
+   "kind": "chicken-soup",
+   "author": "李大釗",
+   "work": "青春 (李大釗)",
+   "source": "wikisource-public-domain",
+   "license": "public-domain"
+  },
+  {
    "text": "無論如何",
    "text_traditional": "無論如何",
    "themes": [
@@ -7964,6 +8822,54 @@
    "kind": "chicken-soup",
    "author": "方志敏",
    "work": "可愛的中國",
+   "source": "wikisource-public-domain",
+   "license": "public-domain"
+  },
+  {
+   "text": "無論如何恐怖",
+   "text_traditional": "無論如何恐怖",
+   "themes": [
+    "抒情"
+   ],
+   "kind": "chicken-soup",
+   "author": "李大釗",
+   "work": "青春 (李大釗)",
+   "source": "wikisource-public-domain",
+   "license": "public-domain"
+  },
+  {
+   "text": "然亦若不欲以意境勝",
+   "text_traditional": "然亦若不欲以意境勝",
+   "themes": [
+    "抒情"
+   ],
+   "kind": "chicken-soup",
+   "author": "王國維",
+   "work": "人間詞話",
+   "source": "wikisource-public-domain",
+   "license": "public-domain"
+  },
+  {
+   "text": "然北宋人如歐",
+   "text_traditional": "然北宋人如歐",
+   "themes": [
+    "抒情"
+   ],
+   "kind": "poetry",
+   "author": "王國維",
+   "work": "人間詞話",
+   "source": "wikisource-public-domain",
+   "license": "public-domain"
+  },
+  {
+   "text": "然皆不如王衍",
+   "text_traditional": "然皆不如王衍",
+   "themes": [
+    "抒情"
+   ],
+   "kind": "poetry",
+   "author": "王國維",
+   "work": "人間詞話",
    "source": "wikisource-public-domain",
    "license": "public-domain"
   },
@@ -8000,6 +8906,18 @@
    "kind": "novel",
    "author": "羅貫中",
    "work": "三國演義/第001回",
+   "source": "wikisource-public-domain",
+   "license": "public-domain"
+  },
+  {
+   "text": "白石如王衍口不言阿堵物",
+   "text_traditional": "白石如王衍口不言阿堵物",
+   "themes": [
+    "抒情"
+   ],
+   "kind": "poetry",
+   "author": "王國維",
+   "work": "人間詞話",
    "source": "wikisource-public-domain",
    "license": "public-domain"
   },
@@ -8292,6 +9210,18 @@
    "license": "public-domain"
   },
   {
+   "text": "若以其體裁故",
+   "text_traditional": "若以其體裁故",
+   "themes": [
+    "抒情"
+   ],
+   "kind": "chicken-soup",
+   "author": "王國維",
+   "work": "人間詞話",
+   "source": "wikisource-public-domain",
+   "license": "public-domain"
+  },
+  {
    "text": "若以警告地球之終有死期也者",
    "text_traditional": "若以警告地球之終有死期也者",
    "themes": [
@@ -8396,6 +9326,30 @@
    "kind": "novel",
    "author": "吳承恩",
    "work": "西遊記/第002回",
+   "source": "wikisource-public-domain",
+   "license": "public-domain"
+  },
+  {
+   "text": "若夫悲欢离合",
+   "text_traditional": "若夫悲歡離合",
+   "themes": [
+    "抒情"
+   ],
+   "kind": "poetry",
+   "author": "王國維",
+   "work": "人間詞話",
+   "source": "wikisource-public-domain",
+   "license": "public-domain"
+  },
+  {
+   "text": "若夫觀物之微",
+   "text_traditional": "若夫觀物之微",
+   "themes": [
+    "抒情"
+   ],
+   "kind": "chicken-soup",
+   "author": "王國維",
+   "work": "人間詞話",
    "source": "wikisource-public-domain",
    "license": "public-domain"
   },
@@ -8646,6 +9600,42 @@
     "抒情"
    ],
    "kind": "chicken-soup",
+   "author": "王國維",
+   "work": "人間詞話",
+   "source": "wikisource-public-domain",
+   "license": "public-domain"
+  },
+  {
+   "text": "莫若歐阳公",
+   "text_traditional": "莫若歐陽公",
+   "themes": [
+    "抒情"
+   ],
+   "kind": "chicken-soup",
+   "author": "王國維",
+   "work": "人間詞話",
+   "source": "wikisource-public-domain",
+   "license": "public-domain"
+  },
+  {
+   "text": "莫若秦少-{游}-",
+   "text_traditional": "莫若秦少-{游}-",
+   "themes": [
+    "抒情"
+   ],
+   "kind": "chicken-soup",
+   "author": "王國維",
+   "work": "人間詞話",
+   "source": "wikisource-public-domain",
+   "license": "public-domain"
+  },
+  {
+   "text": "視毛蔑如也",
+   "text_traditional": "視毛蔑如也",
+   "themes": [
+    "抒情"
+   ],
+   "kind": "poetry",
    "author": "王國維",
    "work": "人間詞話",
    "source": "wikisource-public-domain",
@@ -8925,6 +9915,18 @@
     "春光"
    ],
    "kind": "chicken-soup",
+   "author": "王國維",
+   "work": "人間詞話",
+   "source": "wikisource-public-domain",
+   "license": "public-domain"
+  },
+  {
+   "text": "《浣溪沙》「春色迷人」一闋",
+   "text_traditional": "《浣溪沙》「春色迷人」一闋",
+   "themes": [
+    "春光"
+   ],
+   "kind": "poetry",
    "author": "王國維",
    "work": "人間詞話",
    "source": "wikisource-public-domain",
@@ -9258,6 +10260,18 @@
    "license": "public-domain"
   },
   {
+   "text": "「面旋落花」云云",
+   "text_traditional": "「面旋落花」云云",
+   "themes": [
+    "春光"
+   ],
+   "kind": "chicken-soup",
+   "author": "王國維",
+   "work": "人間詞話",
+   "source": "wikisource-public-domain",
+   "license": "public-domain"
+  },
+  {
    "text": "「风蕩春云羅衫薄",
    "text_traditional": "「風蕩春雲羅衫薄",
    "themes": [
@@ -9479,6 +10493,18 @@
    "license": "public-domain"
   },
   {
+   "text": "亦見《阳春録》",
+   "text_traditional": "亦見《陽春録》",
+   "themes": [
+    "春光"
+   ],
+   "kind": "poetry",
+   "author": "王國維",
+   "work": "人間詞話",
+   "source": "wikisource-public-domain",
+   "license": "public-domain"
+  },
+  {
    "text": "以吾人之青春",
    "text_traditional": "以吾人之青春",
    "themes": [
@@ -9518,8 +10544,33 @@
    "license": "public-domain"
   },
   {
+   "text": "何處買青春",
+   "text_traditional": "何處買青春",
+   "themes": [
+    "春光",
+    "励志"
+   ],
+   "kind": "chicken-soup",
+   "author": "李大釗",
+   "work": "青春 (李大釗)",
+   "source": "wikisource-public-domain",
+   "license": "public-domain"
+  },
+  {
    "text": "余友沈昕伯自巴黎寄余蝶戀花一闋云",
    "text_traditional": "余友沈昕伯自巴黎寄余蝶戀花一闋云",
+   "themes": [
+    "春光"
+   ],
+   "kind": "poetry",
+   "author": "王國維",
+   "work": "人間詞話",
+   "source": "wikisource-public-domain",
+   "license": "public-domain"
+  },
+  {
+   "text": "余尤爱其《後庭花》",
+   "text_traditional": "余尤愛其《後庭花》",
    "themes": [
     "春光"
    ],
@@ -9613,6 +10664,31 @@
    "kind": "chicken-soup",
    "author": "李大釗",
    "work": "青春 (李大釗)",
+   "source": "wikisource-public-domain",
+   "license": "public-domain"
+  },
+  {
+   "text": "來世有來世之青春",
+   "text_traditional": "來世有來世之青春",
+   "themes": [
+    "春光",
+    "励志"
+   ],
+   "kind": "chicken-soup",
+   "author": "李大釗",
+   "work": "青春 (李大釗)",
+   "source": "wikisource-public-domain",
+   "license": "public-domain"
+  },
+  {
+   "text": "便説尋春",
+   "text_traditional": "便説尋春",
+   "themes": [
+    "春光"
+   ],
+   "kind": "poetry",
+   "author": "王國維",
+   "work": "人間詞話",
    "source": "wikisource-public-domain",
    "license": "public-domain"
   },
@@ -10555,6 +11631,19 @@
    "license": "public-domain"
   },
   {
+   "text": "愈有以障青春之路俾無由達於其境也",
+   "text_traditional": "愈有以障青春之路俾無由達於其境也",
+   "themes": [
+    "春光",
+    "励志"
+   ],
+   "kind": "chicken-soup",
+   "author": "李大釗",
+   "work": "青春 (李大釗)",
+   "source": "wikisource-public-domain",
+   "license": "public-domain"
+  },
+  {
    "text": "我乃正南方花果山水帘洞洞主",
    "text_traditional": "我乃正南方花果山水簾洞洞主",
    "themes": [
@@ -10640,6 +11729,19 @@
    "kind": "poetry",
    "author": "郁達夫",
    "work": "春風沉醉的晚上",
+   "source": "wikisource-public-domain",
+   "license": "public-domain"
+  },
+  {
+   "text": "或不得常享青春之樂者",
+   "text_traditional": "或不得常享青春之樂者",
+   "themes": [
+    "春光",
+    "励志"
+   ],
+   "kind": "chicken-soup",
+   "author": "李大釗",
+   "work": "青春 (李大釗)",
    "source": "wikisource-public-domain",
    "license": "public-domain"
   },
@@ -10775,6 +11877,18 @@
    "kind": "chicken-soup",
    "author": "方志敏",
    "work": "可愛的中國",
+   "source": "wikisource-public-domain",
+   "license": "public-domain"
+  },
+  {
+   "text": "昔沈文愨深賞（張）泌「緑杨花撲一溪烟①」爲晩唐名句",
+   "text_traditional": "昔沈文愨深賞（張）泌「緑楊花撲一溪煙①」爲晩唐名句",
+   "themes": [
+    "春光"
+   ],
+   "kind": "poetry",
+   "author": "王國維",
+   "work": "人間詞話",
    "source": "wikisource-public-domain",
    "license": "public-domain"
   },
@@ -10943,6 +12057,30 @@
    "license": "public-domain"
   },
   {
+   "text": "杏花零落燕泥香",
+   "text_traditional": "杏花零落燕泥香",
+   "themes": [
+    "春光"
+   ],
+   "kind": "chicken-soup",
+   "author": "王國維",
+   "work": "人間詞話",
+   "source": "wikisource-public-domain",
+   "license": "public-domain"
+  },
+  {
+   "text": "杏花零落香",
+   "text_traditional": "杏花零落香",
+   "themes": [
+    "春光"
+   ],
+   "kind": "chicken-soup",
+   "author": "王國維",
+   "work": "人間詞話",
+   "source": "wikisource-public-domain",
+   "license": "public-domain"
+  },
+  {
    "text": "杨柳那堪折",
    "text_traditional": "楊柳那堪折",
    "themes": [
@@ -11034,6 +12172,18 @@
     "春光"
    ],
    "kind": "poetry",
+   "author": "王國維",
+   "work": "人間詞話",
+   "source": "wikisource-public-domain",
+   "license": "public-domain"
+  },
+  {
+   "text": "歐公《蝶戀花》",
+   "text_traditional": "歐公《蝶戀花》",
+   "themes": [
+    "春光"
+   ],
+   "kind": "chicken-soup",
    "author": "王國維",
    "work": "人間詞話",
    "source": "wikisource-public-domain",
@@ -11177,6 +12327,58 @@
    "license": "public-domain"
   },
   {
+   "text": "為其居無盡青春之一部",
+   "text_traditional": "為其居無盡青春之一部",
+   "themes": [
+    "春光",
+    "励志"
+   ],
+   "kind": "chicken-soup",
+   "author": "李大釗",
+   "work": "青春 (李大釗)",
+   "source": "wikisource-public-domain",
+   "license": "public-domain"
+  },
+  {
+   "text": "為無盡青春之過程也",
+   "text_traditional": "為無盡青春之過程也",
+   "themes": [
+    "春光",
+    "励志"
+   ],
+   "kind": "chicken-soup",
+   "author": "李大釗",
+   "work": "青春 (李大釗)",
+   "source": "wikisource-public-domain",
+   "license": "public-domain"
+  },
+  {
+   "text": "為貪來世之樂與青春",
+   "text_traditional": "為貪來世之樂與青春",
+   "themes": [
+    "春光",
+    "励志"
+   ],
+   "kind": "chicken-soup",
+   "author": "李大釗",
+   "work": "青春 (李大釗)",
+   "source": "wikisource-public-domain",
+   "license": "public-domain"
+  },
+  {
+   "text": "為青春之累耳",
+   "text_traditional": "為青春之累耳",
+   "themes": [
+    "春光",
+    "励志"
+   ],
+   "kind": "chicken-soup",
+   "author": "李大釗",
+   "work": "青春 (李大釗)",
+   "source": "wikisource-public-domain",
+   "license": "public-domain"
+  },
+  {
    "text": "無據杨花",
    "text_traditional": "無據楊花",
    "themes": [
@@ -11210,6 +12412,18 @@
    "kind": "chicken-soup",
    "author": "李大釗",
    "work": "青春 (李大釗)",
+   "source": "wikisource-public-domain",
+   "license": "public-domain"
+  },
+  {
+   "text": "然其词如「露濃香泛小庭花②」",
+   "text_traditional": "然其詞如「露濃香泛小庭花②」",
+   "themes": [
+    "春光"
+   ],
+   "kind": "poetry",
+   "author": "王國維",
+   "work": "人間詞話",
    "source": "wikisource-public-domain",
    "license": "public-domain"
   },
@@ -11295,6 +12509,19 @@
    "kind": "poetry",
    "author": "邵洵美",
    "work": "天堂與五月",
+   "source": "wikisource-public-domain",
+   "license": "public-domain"
+  },
+  {
+   "text": "現世有現世之青春",
+   "text_traditional": "現世有現世之青春",
+   "themes": [
+    "春光",
+    "励志"
+   ],
+   "kind": "chicken-soup",
+   "author": "李大釗",
+   "work": "青春 (李大釗)",
    "source": "wikisource-public-domain",
    "license": "public-domain"
   },
@@ -11525,6 +12752,19 @@
    "license": "public-domain"
   },
   {
+   "text": "而以四十年之青春",
+   "text_traditional": "而以四十年之青春",
+   "themes": [
+    "春光",
+    "励志"
+   ],
+   "kind": "chicken-soup",
+   "author": "李大釗",
+   "work": "青春 (李大釗)",
+   "source": "wikisource-public-domain",
+   "license": "public-domain"
+  },
+  {
    "text": "而别以紀人類民族國家之更生回春為其中心之的也",
    "text_traditional": "而別以紀人類民族國家之更生回春為其中心之的也",
    "themes": [
@@ -11578,6 +12818,31 @@
    "license": "public-domain"
   },
   {
+   "text": "而為貪現世之樂與青春",
+   "text_traditional": "而為貪現世之樂與青春",
+   "themes": [
+    "春光",
+    "励志"
+   ],
+   "kind": "chicken-soup",
+   "author": "李大釗",
+   "work": "青春 (李大釗)",
+   "source": "wikisource-public-domain",
+   "license": "public-domain"
+  },
+  {
+   "text": "而爲隋唐以來之燕樂",
+   "text_traditional": "而爲隋唐以來之燕樂",
+   "themes": [
+    "春光"
+   ],
+   "kind": "poetry",
+   "author": "王國維",
+   "work": "人間詞話",
+   "source": "wikisource-public-domain",
+   "license": "public-domain"
+  },
+  {
    "text": "而賞其『柳暗花暝』",
    "text_traditional": "而賞其『柳暗花暝』",
    "themes": [
@@ -11586,6 +12851,19 @@
    "kind": "poetry",
    "author": "王國維",
    "work": "人間詞話",
+   "source": "wikisource-public-domain",
+   "license": "public-domain"
+  },
+  {
+   "text": "而遲吾現世之樂與青春",
+   "text_traditional": "而遲吾現世之樂與青春",
+   "themes": [
+    "春光",
+    "励志"
+   ],
+   "kind": "chicken-soup",
+   "author": "李大釗",
+   "work": "青春 (李大釗)",
    "source": "wikisource-public-domain",
    "license": "public-domain"
   },
@@ -11752,6 +13030,32 @@
    "license": "public-domain"
   },
   {
+   "text": "蓋其優於權富即其短於青春者也",
+   "text_traditional": "蓋其優於權富即其短於青春者也",
+   "themes": [
+    "春光",
+    "励志"
+   ],
+   "kind": "chicken-soup",
+   "author": "李大釗",
+   "work": "青春 (李大釗)",
+   "source": "wikisource-public-domain",
+   "license": "public-domain"
+  },
+  {
+   "text": "蓋現在者吾人青春中之青春也",
+   "text_traditional": "蓋現在者吾人青春中之青春也",
+   "themes": [
+    "春光",
+    "励志"
+   ],
+   "kind": "chicken-soup",
+   "author": "李大釗",
+   "work": "青春 (李大釗)",
+   "source": "wikisource-public-domain",
+   "license": "public-domain"
+  },
+  {
    "text": "蟪蛄不知春秋",
    "text_traditional": "蟪蛄不知春秋",
    "themes": [
@@ -11793,6 +13097,18 @@
   {
    "text": "許多春色",
    "text_traditional": "許多春色",
+   "themes": [
+    "春光"
+   ],
+   "kind": "poetry",
+   "author": "王國維",
+   "work": "人間詞話",
+   "source": "wikisource-public-domain",
+   "license": "public-domain"
+  },
+  {
+   "text": "读《花間》《尊前》集",
+   "text_traditional": "讀《花間》《尊前》集",
    "themes": [
     "春光"
    ],
@@ -11872,6 +13188,19 @@
    "kind": "chicken-soup",
    "author": "方志敏",
    "work": "可愛的中國",
+   "source": "wikisource-public-domain",
+   "license": "public-domain"
+  },
+  {
+   "text": "遽棄吾來世之樂與青春",
+   "text_traditional": "遽棄吾來世之樂與青春",
+   "themes": [
+    "春光",
+    "励志"
+   ],
+   "kind": "chicken-soup",
+   "author": "李大釗",
+   "work": "青春 (李大釗)",
    "source": "wikisource-public-domain",
    "license": "public-domain"
   },
@@ -12064,6 +13393,19 @@
    "license": "public-domain"
   },
   {
+   "text": "青春作伴以還於大漠之鄉",
+   "text_traditional": "青春作伴以還於大漠之鄉",
+   "themes": [
+    "春光",
+    "励志"
+   ],
+   "kind": "chicken-soup",
+   "author": "李大釗",
+   "work": "青春 (李大釗)",
+   "source": "wikisource-public-domain",
+   "license": "public-domain"
+  },
+  {
    "text": "青春常在於華也",
    "text_traditional": "青春常在於華也",
    "themes": [
@@ -12188,6 +13530,19 @@
    "license": "public-domain"
   },
   {
+   "text": "）昔黄玉林賞其「一庭花雨似春愁」爲古今佳句",
+   "text_traditional": "）昔黃玉林賞其「一庭花雨似春愁」爲古今佳句",
+   "themes": [
+    "春光",
+    "雨雪"
+   ],
+   "kind": "poetry",
+   "author": "王國維",
+   "work": "人間詞話",
+   "source": "wikisource-public-domain",
+   "license": "public-domain"
+  },
+  {
    "text": ":月明清露冷",
    "text_traditional": ":月明清露冷",
    "themes": [
@@ -12284,6 +13639,18 @@
    "kind": "poetry",
    "author": "王國維",
    "work": "人間詞話",
+   "source": "wikisource-public-domain",
+   "license": "public-domain"
+  },
+  {
+   "text": "「初作夜工的時候不慣",
+   "text_traditional": "「初作夜工的時候不慣",
+   "themes": [
+    "月夜"
+   ],
+   "kind": "poetry",
+   "author": "郁達夫",
+   "work": "春風沉醉的晚上",
    "source": "wikisource-public-domain",
    "license": "public-domain"
   },
@@ -12412,6 +13779,19 @@
    "license": "public-domain"
   },
   {
+   "text": "「良夜灯光簇如豆」一首",
+   "text_traditional": "「良夜燈光簇如豆」一首",
+   "themes": [
+    "月夜",
+    "希望"
+   ],
+   "kind": "chicken-soup",
+   "author": "王國維",
+   "work": "人間詞話",
+   "source": "wikisource-public-domain",
+   "license": "public-domain"
+  },
+  {
    "text": "」於是三人連夜引軍來投朱儁",
    "text_traditional": "」於是三人連夜引軍來投朱儁",
    "themes": [
@@ -12420,6 +13800,19 @@
    "kind": "novel",
    "author": "羅貫中",
    "work": "三國演義/第002回",
+   "source": "wikisource-public-domain",
+   "license": "public-domain"
+  },
+  {
+   "text": "『蝶戀花』之『昨夜梦中』",
+   "text_traditional": "『蝶戀花』之『昨夜夢中』",
+   "themes": [
+    "月夜",
+    "春光"
+   ],
+   "kind": "chicken-soup",
+   "author": "王國維",
+   "work": "人間詞話",
    "source": "wikisource-public-domain",
    "license": "public-domain"
   },
@@ -12702,6 +14095,32 @@
    "kind": "novel",
    "author": "吳承恩",
    "work": "西遊記/第002回",
+   "source": "wikisource-public-domain",
+   "license": "public-domain"
+  },
+  {
+   "text": "光緒三十三年十月",
+   "text_traditional": "光緒三十三年十月",
+   "themes": [
+    "月夜",
+    "希望"
+   ],
+   "kind": "chicken-soup",
+   "author": "王國維",
+   "work": "人間詞話",
+   "source": "wikisource-public-domain",
+   "license": "public-domain"
+  },
+  {
+   "text": "光緒丙午三月",
+   "text_traditional": "光緒丙午三月",
+   "themes": [
+    "月夜",
+    "希望"
+   ],
+   "kind": "chicken-soup",
+   "author": "王國維",
+   "work": "人間詞話",
    "source": "wikisource-public-domain",
    "license": "public-domain"
   },
@@ -13149,6 +14568,19 @@
    "license": "public-domain"
   },
   {
+   "text": "我忽而想起我有一月多不洗澡了",
+   "text_traditional": "我忽而想起我有一月多不洗澡了",
+   "themes": [
+    "月夜",
+    "思念"
+   ],
+   "kind": "poetry",
+   "author": "郁達夫",
+   "work": "春風沉醉的晚上",
+   "source": "wikisource-public-domain",
+   "license": "public-domain"
+  },
+  {
    "text": "我昨夜又梦见",
    "text_traditional": "我昨夜又梦见",
    "themes": [
@@ -13583,6 +15015,18 @@
    "license": "public-domain"
   },
   {
+   "text": "毎夜漏始下",
+   "text_traditional": "毎夜漏始下",
+   "themes": [
+    "月夜"
+   ],
+   "kind": "chicken-soup",
+   "author": "王國維",
+   "work": "人間詞話",
+   "source": "wikisource-public-domain",
+   "license": "public-domain"
+  },
+  {
    "text": "每月一個钟點也不休息",
    "text_traditional": "每月一個鐘點也不休息",
    "themes": [
@@ -13906,6 +15350,18 @@
    "license": "public-domain"
   },
   {
+   "text": "要我們作夜工",
+   "text_traditional": "要我們作夜工",
+   "themes": [
+    "月夜"
+   ],
+   "kind": "poetry",
+   "author": "郁達夫",
+   "work": "春風沉醉的晚上",
+   "source": "wikisource-public-domain",
+   "license": "public-domain"
+  },
+  {
    "text": "追想洛阳尘中春花秋月之佳趣",
    "text_traditional": "追想洛陽塵中春花秋月之佳趣",
    "themes": [
@@ -14029,6 +15485,30 @@
    "license": "public-domain"
   },
   {
+   "text": "《小山》所以愧《淮海》者",
+   "text_traditional": "《小山》所以愧《淮海》者",
+   "themes": [
+    "江海"
+   ],
+   "kind": "chicken-soup",
+   "author": "王國維",
+   "work": "人間詞話",
+   "source": "wikisource-public-domain",
+   "license": "public-domain"
+  },
+  {
+   "text": "《滄浪》①《凤兮》②二歌",
+   "text_traditional": "《滄浪》①《鳳兮》②二歌",
+   "themes": [
+    "江海"
+   ],
+   "kind": "poetry",
+   "author": "王國維",
+   "work": "人間詞話",
+   "source": "wikisource-public-domain",
+   "license": "public-domain"
+  },
+  {
    "text": "「多蒙師父海恩",
    "text_traditional": "「多蒙師父海恩",
    "themes": [
@@ -14062,6 +15542,18 @@
    "kind": "novel",
    "author": "吳承恩",
    "work": "西遊記/第002回",
+   "source": "wikisource-public-domain",
+   "license": "public-domain"
+  },
+  {
+   "text": "「江南某氏者",
+   "text_traditional": "「江南某氏者",
+   "themes": [
+    "江海"
+   ],
+   "kind": "poetry",
+   "author": "王國維",
+   "work": "人間詞話",
    "source": "wikisource-public-domain",
    "license": "public-domain"
   },
@@ -14122,6 +15614,18 @@
    "kind": "novel",
    "author": "吳承恩",
    "work": "西遊記/第002回",
+   "source": "wikisource-public-domain",
+   "license": "public-domain"
+  },
+  {
+   "text": "一陣從黄浦江上吹來的日暮的涼风",
+   "text_traditional": "一陣從黃浦江上吹來的日暮的涼風",
+   "themes": [
+    "江海"
+   ],
+   "kind": "poetry",
+   "author": "郁達夫",
+   "work": "春風沉醉的晚上",
    "source": "wikisource-public-domain",
    "license": "public-domain"
   },
@@ -14236,6 +15740,18 @@
    "license": "public-domain"
   },
   {
+   "text": "余謂不若《忆江南》二闕②",
+   "text_traditional": "余謂不若《憶江南》二闕②",
+   "themes": [
+    "江海"
+   ],
+   "kind": "poetry",
+   "author": "王國維",
+   "work": "人間詞話",
+   "source": "wikisource-public-domain",
+   "license": "public-domain"
+  },
+  {
    "text": "像是云浪暂时寄居在天海",
    "text_traditional": "像是云浪暂时寄居在天海",
    "themes": [
@@ -14293,6 +15809,18 @@
    "kind": "novel",
    "author": "羅貫中",
    "work": "三國演義/第001回",
+   "source": "wikisource-public-domain",
+   "license": "public-domain"
+  },
+  {
+   "text": "又渡西洋大海",
+   "text_traditional": "又渡西洋大海",
+   "themes": [
+    "江海"
+   ],
+   "kind": "novel",
+   "author": "吳承恩",
+   "work": "西遊記/第002回",
    "source": "wikisource-public-domain",
    "license": "public-domain"
   },
@@ -14429,6 +15957,18 @@
    "license": "public-domain"
   },
   {
+   "text": "富有四海",
+   "text_traditional": "富有四海",
+   "themes": [
+    "江海"
+   ],
+   "kind": "chicken-soup",
+   "author": "李大釗",
+   "work": "青春 (李大釗)",
+   "source": "wikisource-public-domain",
+   "license": "public-domain"
+  },
+  {
    "text": "将汹涌的浪滔唱得都睡眠",
    "text_traditional": "将汹涌的浪滔唱得都睡眠",
    "themes": [
@@ -14537,6 +16077,18 @@
    "license": "public-domain"
   },
   {
+   "text": "恕宋江之橫暴",
+   "text_traditional": "恕宋江之橫暴",
+   "themes": [
+    "江海"
+   ],
+   "kind": "poetry",
+   "author": "王國維",
+   "work": "人間詞話",
+   "source": "wikisource-public-domain",
+   "license": "public-domain"
+  },
+  {
    "text": "我看她的眼圈上有些潮红起來",
    "text_traditional": "我看她的眼圈上有些潮紅起來",
    "themes": [
@@ -14605,6 +16157,18 @@
    "kind": "poetry",
    "author": "梁啟超",
    "work": "少年中國說",
+   "source": "wikisource-public-domain",
+   "license": "public-domain"
+  },
+  {
+   "text": "放浪不羈",
+   "text_traditional": "放浪不羈",
+   "themes": [
+    "江海"
+   ],
+   "kind": "chicken-soup",
+   "author": "李大釗",
+   "work": "青春 (李大釗)",
    "source": "wikisource-public-domain",
    "license": "public-domain"
   },
@@ -14984,6 +16548,30 @@
    "license": "public-domain"
   },
   {
+   "text": "與《河傳》",
+   "text_traditional": "與《河傳》",
+   "themes": [
+    "江海"
+   ],
+   "kind": "poetry",
+   "author": "王國維",
+   "work": "人間詞話",
+   "source": "wikisource-public-domain",
+   "license": "public-domain"
+  },
+  {
+   "text": "艤舟洪江步下《浣溪沙》一闋③",
+   "text_traditional": "艤舟洪江步下《浣溪沙》一闋③",
+   "themes": [
+    "江海"
+   ],
+   "kind": "chicken-soup",
+   "author": "王國維",
+   "work": "人間詞話",
+   "source": "wikisource-public-domain",
+   "license": "public-domain"
+  },
+  {
    "text": "若決江河",
    "text_traditional": "若決江河",
    "themes": [
@@ -15068,6 +16656,18 @@
    "license": "public-domain"
   },
   {
+   "text": "飄過東洋大海",
+   "text_traditional": "飄過東洋大海",
+   "themes": [
+    "江海"
+   ],
+   "kind": "novel",
+   "author": "吳承恩",
+   "work": "西遊記/第002回",
+   "source": "wikisource-public-domain",
+   "license": "public-domain"
+  },
+  {
    "text": "黄金似的散佈在扶桑的海上",
    "text_traditional": "黃金似的散佈在扶桑的海上",
    "themes": [
@@ -15076,6 +16676,18 @@
    "kind": "poetry",
    "author": "徐志摩",
    "work": "沙揚娜拉",
+   "source": "wikisource-public-domain",
+   "license": "public-domain"
+  },
+  {
+   "text": "（閻選）词唯《臨江仙》第二首有轩翥之意",
+   "text_traditional": "（閻選）詞唯《臨江仙》第二首有軒翥之意",
+   "themes": [
+    "江海"
+   ],
+   "kind": "poetry",
+   "author": "王國維",
+   "work": "人間詞話",
    "source": "wikisource-public-domain",
    "license": "public-domain"
   },
@@ -15320,6 +16932,18 @@
    "license": "public-domain"
   },
   {
+   "text": "「既是我們的家火",
+   "text_traditional": "「既是我們的家火",
+   "themes": [
+    "温暖"
+   ],
+   "kind": "novel",
+   "author": "吳承恩",
+   "work": "西遊記/第002回",
+   "source": "wikisource-public-domain",
+   "license": "public-domain"
+  },
+  {
    "text": "「既無父母",
    "text_traditional": "「既無父母",
    "themes": [
@@ -15460,6 +17084,18 @@
    "kind": "novel",
    "author": "羅貫中",
    "work": "三國演義/第001回",
+   "source": "wikisource-public-domain",
+   "license": "public-domain"
+  },
+  {
+   "text": "」悟空又笑道",
+   "text_traditional": "」悟空又笑道",
+   "themes": [
+    "温暖"
+   ],
+   "kind": "novel",
+   "author": "吳承恩",
+   "work": "西遊記/第002回",
    "source": "wikisource-public-domain",
    "license": "public-domain"
   },
@@ -15620,6 +17256,18 @@
    "license": "public-domain"
   },
   {
+   "text": "一直問到五马路邊上的一家小舖子裏",
+   "text_traditional": "一直問到五馬路邊上的一家小舖子裏",
+   "themes": [
+    "温暖"
+   ],
+   "kind": "poetry",
+   "author": "郁達夫",
+   "work": "春風沉醉的晚上",
+   "source": "wikisource-public-domain",
+   "license": "public-domain"
+  },
+  {
    "text": "三家配合本如然",
    "text_traditional": "三家配合本如然",
    "themes": [
@@ -15682,6 +17330,18 @@
   {
    "text": "乃是儒家",
    "text_traditional": "乃是儒家",
+   "themes": [
+    "温暖"
+   ],
+   "kind": "novel",
+   "author": "吳承恩",
+   "work": "西遊記/第002回",
+   "source": "wikisource-public-domain",
+   "license": "public-domain"
+  },
+  {
+   "text": "也吃人笑",
+   "text_traditional": "也吃人笑",
    "themes": [
     "温暖"
    ],
@@ -16000,6 +17660,18 @@
    "kind": "novel",
    "author": "吳承恩",
    "work": "西遊記/第002回",
+   "source": "wikisource-public-domain",
+   "license": "public-domain"
+  },
+  {
+   "text": "又和者三家",
+   "text_traditional": "又和者三家",
+   "themes": [
+    "温暖"
+   ],
+   "kind": "poetry",
+   "author": "王國維",
+   "work": "人間詞話",
    "source": "wikisource-public-domain",
    "license": "public-domain"
   },
@@ -16400,6 +18072,18 @@
    "license": "public-domain"
   },
   {
+   "text": "好像是一個師父教出的樣子",
+   "text_traditional": "好像是一個師父教出的樣子",
+   "themes": [
+    "温暖"
+   ],
+   "kind": "poetry",
+   "author": "郁達夫",
+   "work": "春風沉醉的晚上",
+   "source": "wikisource-public-domain",
+   "license": "public-domain"
+  },
+  {
    "text": "如《南史·羊元保傳》之「官家恨狹",
    "text_traditional": "如《南史·羊元保傳》之「官家恨狹",
    "themes": [
@@ -16520,6 +18204,18 @@
    "license": "public-domain"
   },
   {
+   "text": "張玉田謂其善於融化诗句",
+   "text_traditional": "張玉田謂其善於融化詩句",
+   "themes": [
+    "温暖"
+   ],
+   "kind": "poetry",
+   "author": "王國維",
+   "work": "人間詞話",
+   "source": "wikisource-public-domain",
+   "license": "public-domain"
+  },
+  {
    "text": "待亡之國家也",
    "text_traditional": "待亡之國家也",
    "themes": [
@@ -16630,6 +18326,18 @@
   {
    "text": "我只見了一個自家的擴大的投射影子",
    "text_traditional": "我只見了一個自家的擴大的投射影子",
+   "themes": [
+    "温暖"
+   ],
+   "kind": "poetry",
+   "author": "郁達夫",
+   "work": "春風沉醉的晚上",
+   "source": "wikisource-public-domain",
+   "license": "public-domain"
+  },
+  {
+   "text": "我在幾家估衣舖裏",
+   "text_traditional": "我在幾家估衣舖裏",
    "themes": [
     "温暖"
    ],
@@ -16762,6 +18470,18 @@
   {
    "text": "政治家之眼",
    "text_traditional": "政治家之眼",
+   "themes": [
+    "温暖"
+   ],
+   "kind": "chicken-soup",
+   "author": "王國維",
+   "work": "人間詞話",
+   "source": "wikisource-public-domain",
+   "license": "public-domain"
+  },
+  {
+   "text": "故不是大家氣象",
+   "text_traditional": "故不是大家氣象",
    "themes": [
     "温暖"
    ],
@@ -17024,6 +18744,18 @@
    "license": "public-domain"
   },
   {
+   "text": "注者三家",
+   "text_traditional": "注者三家",
+   "themes": [
+    "温暖"
+   ],
+   "kind": "poetry",
+   "author": "王國維",
+   "work": "人間詞話",
+   "source": "wikisource-public-domain",
+   "license": "public-domain"
+  },
+  {
    "text": "渾然像個人家",
    "text_traditional": "渾然像個人家",
    "themes": [
@@ -17096,6 +18828,18 @@
    "license": "public-domain"
   },
   {
+   "text": "玉田之徒專事摹擬者同類而笑之也",
+   "text_traditional": "玉田之徒專事摹擬者同類而笑之也",
+   "themes": [
+    "温暖"
+   ],
+   "kind": "chicken-soup",
+   "author": "王國維",
+   "work": "人間詞話",
+   "source": "wikisource-public-domain",
+   "license": "public-domain"
+  },
+  {
    "text": "留匿在家不題",
    "text_traditional": "留匿在家不題",
    "themes": [
@@ -17158,6 +18902,18 @@
   {
    "text": "看守家業",
    "text_traditional": "看守家業",
+   "themes": [
+    "温暖"
+   ],
+   "kind": "novel",
+   "author": "吳承恩",
+   "work": "西遊記/第002回",
+   "source": "wikisource-public-domain",
+   "license": "public-domain"
+  },
+  {
+   "text": "真個是合家欢樂",
+   "text_traditional": "真個是合家歡樂",
    "themes": [
     "温暖"
    ],
@@ -17272,6 +19028,18 @@
    "kind": "novel",
    "author": "吳承恩",
    "work": "西遊記/第001回",
+   "source": "wikisource-public-domain",
+   "license": "public-domain"
+  },
+  {
+   "text": "而一笑百媚生矣",
+   "text_traditional": "而一笑百媚生矣",
+   "themes": [
+    "温暖"
+   ],
+   "kind": "chicken-soup",
+   "author": "王國維",
+   "work": "人間詞話",
    "source": "wikisource-public-domain",
    "license": "public-domain"
   },
@@ -17432,6 +19200,18 @@
    "license": "public-domain"
   },
   {
+   "text": "認得是家鄉",
+   "text_traditional": "認得是家鄉",
+   "themes": [
+    "温暖"
+   ],
+   "kind": "novel",
+   "author": "吳承恩",
+   "work": "西遊記/第002回",
+   "source": "wikisource-public-domain",
+   "license": "public-domain"
+  },
+  {
    "text": "词家多以景寓情",
    "text_traditional": "詞家多以景寓情",
    "themes": [
@@ -17588,6 +19368,18 @@
    "license": "public-domain"
   },
   {
+   "text": "那不是我們洞中的家火",
+   "text_traditional": "那不是我們洞中的家火",
+   "themes": [
+    "温暖"
+   ],
+   "kind": "novel",
+   "author": "吳承恩",
+   "work": "西遊記/第002回",
+   "source": "wikisource-public-domain",
+   "license": "public-domain"
+  },
+  {
    "text": "那何進起身屠家",
    "text_traditional": "那何進起身屠家",
    "themes": [
@@ -17596,6 +19388,18 @@
    "kind": "novel",
    "author": "羅貫中",
    "work": "三國演義/第002回",
+   "source": "wikisource-public-domain",
+   "license": "public-domain"
+  },
+  {
+   "text": "郭家金穴",
+   "text_traditional": "郭家金穴",
+   "themes": [
+    "温暖"
+   ],
+   "kind": "chicken-soup",
+   "author": "李大釗",
+   "work": "青春 (李大釗)",
    "source": "wikisource-public-domain",
    "license": "public-domain"
   },
@@ -17684,6 +19488,30 @@
    "license": "public-domain"
   },
   {
+   "text": "马路兩旁的店家",
+   "text_traditional": "馬路兩旁的店家",
+   "themes": [
+    "温暖"
+   ],
+   "kind": "poetry",
+   "author": "郁達夫",
+   "work": "春風沉醉的晚上",
+   "source": "wikisource-public-domain",
+   "license": "public-domain"
+  },
+  {
+   "text": "「儂（你）尋薩咯（什麼）凱（開心）",
+   "text_traditional": "「儂（你）尋薩咯（什麼）凱（開心）",
+   "themes": [
+    "爱意"
+   ],
+   "kind": "poetry",
+   "author": "郁達夫",
+   "work": "春風沉醉的晚上",
+   "source": "wikisource-public-domain",
+   "license": "public-domain"
+  },
+  {
    "text": "「弟子誠心听講",
    "text_traditional": "「弟子誠心聽講",
    "themes": [
@@ -17752,6 +19580,30 @@
    "kind": "novel",
    "author": "吳承恩",
    "work": "西遊記/第001回",
+   "source": "wikisource-public-domain",
+   "license": "public-domain"
+  },
+  {
+   "text": "一邊心裏雖在可憐她",
+   "text_traditional": "一邊心裏雖在可憐她",
+   "themes": [
+    "爱意"
+   ],
+   "kind": "poetry",
+   "author": "郁達夫",
+   "work": "春風沉醉的晚上",
+   "source": "wikisource-public-domain",
+   "license": "public-domain"
+  },
+  {
+   "text": "一邊我心裏卻在打算",
+   "text_traditional": "一邊我心裏卻在打算",
+   "themes": [
+    "爱意"
+   ],
+   "kind": "poetry",
+   "author": "郁達夫",
+   "work": "春風沉醉的晚上",
    "source": "wikisource-public-domain",
    "license": "public-domain"
   },
@@ -17837,6 +19689,18 @@
    "kind": "novel",
    "author": "羅貫中",
    "work": "三國演義/第001回",
+   "source": "wikisource-public-domain",
+   "license": "public-domain"
+  },
+  {
+   "text": "但我的心裏",
+   "text_traditional": "但我的心裏",
+   "themes": [
+    "爱意"
+   ],
+   "kind": "poetry",
+   "author": "郁達夫",
+   "work": "春風沉醉的晚上",
    "source": "wikisource-public-domain",
    "license": "public-domain"
   },
@@ -17997,6 +19861,18 @@
    "license": "public-domain"
   },
   {
+   "text": "則以熱心爲之",
+   "text_traditional": "則以熱心爲之",
+   "themes": [
+    "爱意"
+   ],
+   "kind": "poetry",
+   "author": "王國維",
+   "work": "人間詞話",
+   "source": "wikisource-public-domain",
+   "license": "public-domain"
+  },
+  {
    "text": "則同心協力",
    "text_traditional": "則同心協力",
    "themes": [
@@ -18005,6 +19881,18 @@
    "kind": "novel",
    "author": "羅貫中",
    "work": "三國演義/第001回",
+   "source": "wikisource-public-domain",
+   "license": "public-domain"
+  },
+  {
+   "text": "動搖人心",
+   "text_traditional": "動搖人心",
+   "themes": [
+    "爱意"
+   ],
+   "kind": "chicken-soup",
+   "author": "王國維",
+   "work": "人間詞話",
    "source": "wikisource-public-domain",
    "license": "public-domain"
   },
@@ -18041,6 +19929,18 @@
    "kind": "novel",
    "author": "吳承恩",
    "work": "西遊記/第002回",
+   "source": "wikisource-public-domain",
+   "license": "public-domain"
+  },
+  {
+   "text": "只能道「奶奶兰心蕙性②」耳",
+   "text_traditional": "只能道「奶奶蘭心蕙性②」耳",
+   "themes": [
+    "爱意"
+   ],
+   "kind": "poetry",
+   "author": "王國維",
+   "work": "人間詞話",
    "source": "wikisource-public-domain",
    "license": "public-domain"
   },
@@ -18155,6 +20055,30 @@
    "license": "public-domain"
   },
   {
+   "text": "夫境界之呈於吾心而見於外物者",
+   "text_traditional": "夫境界之呈於吾心而見於外物者",
+   "themes": [
+    "爱意"
+   ],
+   "kind": "poetry",
+   "author": "王國維",
+   "work": "人間詞話",
+   "source": "wikisource-public-domain",
+   "license": "public-domain"
+  },
+  {
+   "text": "夫青年安心立命之所",
+   "text_traditional": "夫青年安心立命之所",
+   "themes": [
+    "爱意"
+   ],
+   "kind": "chicken-soup",
+   "author": "李大釗",
+   "work": "青春 (李大釗)",
+   "source": "wikisource-public-domain",
+   "license": "public-domain"
+  },
+  {
    "text": "如何能有信心",
    "text_traditional": "如何能有信心",
    "themes": [
@@ -18163,6 +20087,30 @@
    "kind": "chicken-soup",
    "author": "胡適",
    "work": "贈與今年的大學畢業生",
+   "source": "wikisource-public-domain",
+   "license": "public-domain"
+  },
+  {
+   "text": "娛心不過三日",
+   "text_traditional": "娛心不過三日",
+   "themes": [
+    "爱意"
+   ],
+   "kind": "chicken-soup",
+   "author": "李大釗",
+   "work": "青春 (李大釗)",
+   "source": "wikisource-public-domain",
+   "license": "public-domain"
+  },
+  {
+   "text": "字字爲我心中所欲言",
+   "text_traditional": "字字爲我心中所欲言",
+   "themes": [
+    "爱意"
+   ],
+   "kind": "poetry",
+   "author": "王國維",
+   "work": "人間詞話",
    "source": "wikisource-public-domain",
    "license": "public-domain"
   },
@@ -18335,6 +20283,18 @@
    "license": "public-domain"
   },
   {
+   "text": "悼心悔憾",
+   "text_traditional": "悼心悔憾",
+   "themes": [
+    "爱意"
+   ],
+   "kind": "chicken-soup",
+   "author": "李大釗",
+   "work": "青春 (李大釗)",
+   "source": "wikisource-public-domain",
+   "license": "public-domain"
+  },
+  {
    "text": "惟多憂也故灰心",
    "text_traditional": "惟多憂也故灰心",
    "themes": [
@@ -18391,6 +20351,18 @@
    "kind": "novel",
    "author": "羅貫中",
    "work": "三國演義/第001回",
+   "source": "wikisource-public-domain",
+   "license": "public-domain"
+  },
+  {
+   "text": "應物隨心",
+   "text_traditional": "應物隨心",
+   "themes": [
+    "爱意"
+   ],
+   "kind": "novel",
+   "author": "吳承恩",
+   "work": "西遊記/第002回",
    "source": "wikisource-public-domain",
    "license": "public-domain"
   },
@@ -19064,6 +21036,43 @@
    "license": "public-domain"
   },
   {
+   "text": "「去歳夏",
+   "text_traditional": "「去歳夏",
+   "themes": [
+    "离别"
+   ],
+   "kind": "chicken-soup",
+   "author": "王國維",
+   "work": "人間詞話",
+   "source": "wikisource-public-domain",
+   "license": "public-domain"
+  },
+  {
+   "text": "「大王去到那方",
+   "text_traditional": "「大王去到那方",
+   "themes": [
+    "离别"
+   ],
+   "kind": "novel",
+   "author": "吳承恩",
+   "work": "西遊記/第002回",
+   "source": "wikisource-public-domain",
+   "license": "public-domain"
+  },
+  {
+   "text": "「我等因大王修仙去後",
+   "text_traditional": "「我等因大王修仙去後",
+   "themes": [
+    "离别",
+    "思念"
+   ],
+   "kind": "novel",
+   "author": "吳承恩",
+   "work": "西遊記/第002回",
+   "source": "wikisource-public-domain",
+   "license": "public-domain"
+  },
+  {
    "text": "「我進去",
    "text_traditional": "「我進去",
    "themes": [
@@ -19072,6 +21081,19 @@
    "kind": "novel",
    "author": "吳承恩",
    "work": "西遊記/第001回",
+   "source": "wikisource-public-domain",
+   "license": "public-domain"
+  },
+  {
+   "text": "「汝等跟我回去",
+   "text_traditional": "「汝等跟我回去",
+   "themes": [
+    "离别",
+    "思念"
+   ],
+   "kind": "novel",
+   "author": "吳承恩",
+   "work": "西遊記/第002回",
    "source": "wikisource-public-domain",
    "license": "public-domain"
   },
@@ -19114,6 +21136,18 @@
    "license": "public-domain"
   },
   {
+   "text": "「那你可以不去做的",
+   "text_traditional": "「那你可以不去做的",
+   "themes": [
+    "离别"
+   ],
+   "kind": "poetry",
+   "author": "郁達夫",
+   "work": "春風沉醉的晚上",
+   "source": "wikisource-public-domain",
+   "license": "public-domain"
+  },
+  {
    "text": "」玄德忙去觀之",
    "text_traditional": "」玄德忙去觀之",
    "themes": [
@@ -19146,6 +21180,18 @@
    "kind": "poetry",
    "author": "邵洵美",
    "work": "天堂與五月",
+   "source": "wikisource-public-domain",
+   "license": "public-domain"
+  },
+  {
+   "text": "一邊口裏盡在咽唾液下去",
+   "text_traditional": "一邊口裏盡在咽唾液下去",
+   "themes": [
+    "离别"
+   ],
+   "kind": "poetry",
+   "author": "郁達夫",
+   "work": "春風沉醉的晚上",
    "source": "wikisource-public-domain",
    "license": "public-domain"
   },
@@ -19344,6 +21390,19 @@
    "license": "public-domain"
   },
   {
+   "text": "今天不如順便也去洗一個澡罷",
+   "text_traditional": "今天不如順便也去洗一個澡罷",
+   "themes": [
+    "离别",
+    "希望"
+   ],
+   "kind": "poetry",
+   "author": "郁達夫",
+   "work": "春風沉醉的晚上",
+   "source": "wikisource-public-domain",
+   "license": "public-domain"
+  },
+  {
    "text": "今日國家民族的失敗都由於過去的不努力",
    "text_traditional": "今日國家民族的失敗都由於過去的不努力",
    "themes": [
@@ -19465,6 +21524,18 @@
    "kind": "poetry",
    "author": "邵洵美",
    "work": "天堂與五月",
+   "source": "wikisource-public-domain",
+   "license": "public-domain"
+  },
+  {
+   "text": "你們都搬出外去",
+   "text_traditional": "你們都搬出外去",
+   "themes": [
+    "离别"
+   ],
+   "kind": "novel",
+   "author": "吳承恩",
+   "work": "西遊記/第002回",
    "source": "wikisource-public-domain",
    "license": "public-domain"
   },
@@ -19651,6 +21722,18 @@
    "license": "public-domain"
   },
   {
+   "text": "則去北宋人远甚",
+   "text_traditional": "則去北宋人遠甚",
+   "themes": [
+    "离别"
+   ],
+   "kind": "chicken-soup",
+   "author": "王國維",
+   "work": "人間詞話",
+   "source": "wikisource-public-domain",
+   "license": "public-domain"
+  },
+  {
    "text": "則吾中國爲過去之國",
    "text_traditional": "則吾中國爲過去之國",
    "themes": [
@@ -19743,6 +21826,18 @@
    "kind": "novel",
    "author": "吳承恩",
    "work": "西遊記/第001回",
+   "source": "wikisource-public-domain",
+   "license": "public-domain"
+  },
+  {
+   "text": "卻是那魔王在水帘洞擒去的小猴",
+   "text_traditional": "卻是那魔王在水簾洞擒去的小猴",
+   "themes": [
+    "离别"
+   ],
+   "kind": "novel",
+   "author": "吳承恩",
+   "work": "西遊記/第002回",
    "source": "wikisource-public-domain",
    "license": "public-domain"
   },
@@ -20371,6 +22466,18 @@
    "license": "public-domain"
   },
   {
+   "text": "我才红了臉慢慢的走向了閘路里去",
+   "text_traditional": "我才紅了臉慢慢的走向了閘路里去",
+   "themes": [
+    "离别"
+   ],
+   "kind": "poetry",
+   "author": "郁達夫",
+   "work": "春風沉醉的晚上",
+   "source": "wikisource-public-domain",
+   "license": "public-domain"
+  },
+  {
    "text": "我才見你去",
    "text_traditional": "我才見你去",
    "themes": [
@@ -20404,6 +22511,18 @@
    "kind": "novel",
    "author": "羅貫中",
    "work": "三國演義/第002回",
+   "source": "wikisource-public-domain",
+   "license": "public-domain"
+  },
+  {
+   "text": "我見我面前的一枝十二盎司一包的洋蠟燭已經點去了二寸的樣子",
+   "text_traditional": "我見我面前的一枝十二盎司一包的洋蠟燭已經點去了二寸的樣子",
+   "themes": [
+    "离别"
+   ],
+   "kind": "poetry",
+   "author": "郁達夫",
+   "work": "春風沉醉的晚上",
    "source": "wikisource-public-domain",
    "license": "public-domain"
   },
@@ -20506,6 +22625,19 @@
    "license": "public-domain"
   },
   {
+   "text": "望空噴去",
+   "text_traditional": "望空噴去",
+   "themes": [
+    "离别",
+    "思念"
+   ],
+   "kind": "novel",
+   "author": "吳承恩",
+   "work": "西遊記/第002回",
+   "source": "wikisource-public-domain",
+   "license": "public-domain"
+  },
+  {
    "text": "朝廷正人皆去",
    "text_traditional": "朝廷正人皆去",
    "themes": [
@@ -20514,6 +22646,18 @@
    "kind": "novel",
    "author": "羅貫中",
    "work": "三國演義/第002回",
+   "source": "wikisource-public-domain",
+   "license": "public-domain"
+  },
+  {
+   "text": "槍去不能傷",
+   "text_traditional": "槍去不能傷",
+   "themes": [
+    "离别"
+   ],
+   "kind": "novel",
+   "author": "吳承恩",
+   "work": "西遊記/第002回",
    "source": "wikisource-public-domain",
    "license": "public-domain"
   },
@@ -20727,10 +22871,35 @@
    "license": "public-domain"
   },
   {
+   "text": "與過去歷史之積尘",
+   "text_traditional": "與過去歷史之積塵",
+   "themes": [
+    "离别"
+   ],
+   "kind": "chicken-soup",
+   "author": "李大釗",
+   "work": "青春 (李大釗)",
+   "source": "wikisource-public-domain",
+   "license": "public-domain"
+  },
+  {
    "text": "若说我完全什麼事情也不去找什麼事情也不曾幹",
    "text_traditional": "若說我完全什麼事情也不去找什麼事情也不曾幹",
    "themes": [
     "离别"
+   ],
+   "kind": "poetry",
+   "author": "郁達夫",
+   "work": "春風沉醉的晚上",
+   "source": "wikisource-public-domain",
+   "license": "public-domain"
+  },
+  {
+   "text": "萬一被人家捉了去",
+   "text_traditional": "萬一被人家捉了去",
+   "themes": [
+    "离别",
+    "温暖"
    ],
    "kind": "poetry",
    "author": "郁達夫",
@@ -20837,8 +23006,57 @@
    "license": "public-domain"
   },
   {
+   "text": "這悟空才去奪得他的刀來",
+   "text_traditional": "這悟空才去奪得他的刀來",
+   "themes": [
+    "离别"
+   ],
+   "kind": "novel",
+   "author": "吳承恩",
+   "work": "西遊記/第002回",
+   "source": "wikisource-public-domain",
+   "license": "public-domain"
+  },
+  {
+   "text": "這悟空鑽進去相撞相迎",
+   "text_traditional": "這悟空鑽進去相撞相迎",
+   "themes": [
+    "离别"
+   ],
+   "kind": "novel",
+   "author": "吳承恩",
+   "work": "西遊記/第002回",
+   "source": "wikisource-public-domain",
+   "license": "public-domain"
+  },
+  {
+   "text": "進去買了一塊錢巧格力香蕉糖雞蛋糕等雜食",
+   "text_traditional": "進去買了一塊錢巧格力香蕉糖雞蛋糕等雜食",
+   "themes": [
+    "离别",
+    "思念"
+   ],
+   "kind": "poetry",
+   "author": "郁達夫",
+   "work": "春風沉醉的晚上",
+   "source": "wikisource-public-domain",
+   "license": "public-domain"
+  },
+  {
    "text": "進房去了",
    "text_traditional": "進房去了",
+   "themes": [
+    "离别"
+   ],
+   "kind": "poetry",
+   "author": "郁達夫",
+   "work": "春風沉醉的晚上",
+   "source": "wikisource-public-domain",
+   "license": "public-domain"
+  },
+  {
+   "text": "過去的事情不必去说它",
+   "text_traditional": "過去的事情不必去說它",
    "themes": [
     "离别"
    ],
@@ -20918,6 +23136,18 @@
    "kind": "novel",
    "author": "羅貫中",
    "work": "三國演義/第002回",
+   "source": "wikisource-public-domain",
+   "license": "public-domain"
+  },
+  {
+   "text": "非為過去與將來也",
+   "text_traditional": "非為過去與將來也",
+   "themes": [
+    "离别"
+   ],
+   "kind": "chicken-soup",
+   "author": "李大釗",
+   "work": "青春 (李大釗)",
    "source": "wikisource-public-domain",
    "license": "public-domain"
   },
@@ -21116,6 +23346,19 @@
    "license": "public-domain"
   },
   {
+   "text": "而抗心乎千秋之間",
+   "text_traditional": "而抗心乎千秋之間",
+   "themes": [
+    "秋意",
+    "爱意"
+   ],
+   "kind": "chicken-soup",
+   "author": "王國維",
+   "work": "人間詞話",
+   "source": "wikisource-public-domain",
+   "license": "public-domain"
+  },
+  {
    "text": "胡以至今徒有萬木秋声",
    "text_traditional": "胡以至今徒有萬木秋聲",
    "themes": [
@@ -21224,8 +23467,32 @@
    "license": "public-domain"
   },
   {
+   "text": "「雨後卻斜阳",
+   "text_traditional": "「雨後卻斜陽",
+   "themes": [
+    "雨雪"
+   ],
+   "kind": "chicken-soup",
+   "author": "王國維",
+   "work": "人間詞話",
+   "source": "wikisource-public-domain",
+   "license": "public-domain"
+  },
+  {
    "text": "「风雨如晦",
    "text_traditional": "「風雨如晦",
+   "themes": [
+    "雨雪"
+   ],
+   "kind": "chicken-soup",
+   "author": "王國維",
+   "work": "人間詞話",
+   "source": "wikisource-public-domain",
+   "license": "public-domain"
+  },
+  {
+   "text": "」少-{游}-之「雨餘芳草斜阳",
+   "text_traditional": "」少-{游}-之「雨餘芳草斜陽",
    "themes": [
     "雨雪"
    ],

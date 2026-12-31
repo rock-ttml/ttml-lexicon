@@ -1,7 +1,7 @@
 {
  "lang": "tg",
  "name": "塔吉克语",
- "count": 33,
+ "count": 35,
  "source": "词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）",
  "entries": [
   {
@@ -200,6 +200,18 @@
    "text": "қ",
    "roman": [
     "q"
+   ]
+  },
+  {
+   "text": "щ",
+   "roman": [
+    "shch"
+   ]
+  },
+  {
+   "text": "ю",
+   "roman": [
+    "yu"
    ]
   }
  ]

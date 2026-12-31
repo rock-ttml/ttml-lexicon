@@ -1,0 +1,206 @@
+{
+ "lang": "sa",
+ "name": "梵语",
+ "count": 33,
+ "source": "词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）",
+ "entries": [
+  {
+   "text": "अ",
+   "roman": [
+    "a"
+   ]
+  },
+  {
+   "text": "आ",
+   "roman": [
+    "aa"
+   ]
+  },
+  {
+   "text": "इ",
+   "roman": [
+    "i"
+   ]
+  },
+  {
+   "text": "ई",
+   "roman": [
+    "ee"
+   ]
+  },
+  {
+   "text": "उ",
+   "roman": [
+    "u"
+   ]
+  },
+  {
+   "text": "ऋ",
+   "roman": [
+    "ri"
+   ]
+  },
+  {
+   "text": "क",
+   "roman": [
+    "ka"
+   ]
+  },
+  {
+   "text": "ख",
+   "roman": [
+    "kha"
+   ]
+  },
+  {
+   "text": "ग",
+   "roman": [
+    "ga"
+   ]
+  },
+  {
+   "text": "घ",
+   "roman": [
+    "gha"
+   ]
+  },
+  {
+   "text": "ङ",
+   "roman": [
+    "nga"
+   ]
+  },
+  {
+   "text": "च",
+   "roman": [
+    "cha"
+   ]
+  },
+  {
+   "text": "ज",
+   "roman": [
+    "ja"
+   ]
+  },
+  {
+   "text": "ञ",
+   "roman": [
+    "nya"
+   ]
+  },
+  {
+   "text": "ड",
+   "roman": [
+    "da"
+   ]
+  },
+  {
+   "text": "ण",
+   "roman": [
+    "na"
+   ]
+  },
+  {
+   "text": "त",
+   "roman": [
+    "ta"
+   ]
+  },
+  {
+   "text": "थ",
+   "roman": [
+    "tha"
+   ]
+  },
+  {
+   "text": "द",
+   "roman": [
+    "da"
+   ]
+  },
+  {
+   "text": "ध",
+   "roman": [
+    "dha"
+   ]
+  },
+  {
+   "text": "न",
+   "roman": [
+    "na"
+   ]
+  },
+  {
+   "text": "प",
+   "roman": [
+    "pa"
+   ]
+  },
+  {
+   "text": "ब",
+   "roman": [
+    "ba"
+   ]
+  },
+  {
+   "text": "भ",
+   "roman": [
+    "bha"
+   ]
+  },
+  {
+   "text": "म",
+   "roman": [
+    "ma"
+   ]
+  },
+  {
+   "text": "य",
+   "roman": [
+    "ya"
+   ]
+  },
+  {
+   "text": "र",
+   "roman": [
+    "ra"
+   ]
+  },
+  {
+   "text": "ल",
+   "roman": [
+    "la"
+   ]
+  },
+  {
+   "text": "व",
+   "roman": [
+    "va"
+   ]
+  },
+  {
+   "text": "श",
+   "roman": [
+    "sha"
+   ]
+  },
+  {
+   "text": "ष",
+   "roman": [
+    "sha"
+   ]
+  },
+  {
+   "text": "स",
+   "roman": [
+    "sa"
+   ]
+  },
+  {
+   "text": "ह",
+   "roman": [
+    "ha"
+   ]
+  }
+ ]
+}

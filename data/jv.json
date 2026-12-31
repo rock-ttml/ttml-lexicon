@@ -1,0 +1,983 @@
+{
+ "lang": "jv",
+ "name": "爪哇语",
+ "count": 146,
+ "entries": [
+  {
+   "text": "ꦲꦗꦶ",
+   "roman": "aji",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "amulet, magic formula."
+  },
+  {
+   "text": "ꦝꦸꦮꦶꦠ꧀",
+   "roman": "dhuwit",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "货币",
+   "gloss_en": "coin"
+  },
+  {
+   "text": "ꦊꦩꦃ",
+   "roman": "lemah",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "土地",
+   "gloss_en": "earth"
+  },
+  {
+   "text": "ꦲꦸꦭꦸ",
+   "roman": "ulu",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "ꦮꦸꦭꦸ (wulu) 的另一种拼写",
+   "gloss_en": "alternative spelling of ꦮꦸꦭꦸ (wulu)"
+  },
+  {
+   "text": "ꦢꦸꦮꦺ",
+   "roman": "kagungngan",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "具有",
+   "gloss_en": "to have"
+  },
+  {
+   "text": "ꦮꦪꦃ",
+   "roman": "wayah",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "时间",
+   "gloss_en": "time"
+  },
+  {
+   "text": "ꦧꦼꦔꦮꦤ꧀",
+   "roman": "bengawan",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "large river"
+  },
+  {
+   "text": "ꦱꦏ",
+   "roman": "saka",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "根据",
+   "gloss_en": "from"
+  },
+  {
+   "text": "ꦫꦤ",
+   "roman": "rana",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "在那里",
+   "gloss_en": "there"
+  },
+  {
+   "text": "ꦢꦺꦱ",
+   "roman": "desa",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "村庄",
+   "gloss_en": "village"
+  },
+  {
+   "text": "ꦠꦸꦁꦒꦸꦏ꧀",
+   "roman": "tungguk",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "to serve, to guard"
+  },
+  {
+   "text": "ꦲꦸꦤ꧀ꦢꦁ",
+   "roman": "undang",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "打电话",
+   "gloss_en": "to call"
+  },
+  {
+   "text": "ꦏꦤ꧀ꦝ",
+   "roman": "kandha",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "to tell, to say"
+  },
+  {
+   "text": "ꦩꦭꦶꦁ",
+   "roman": "maling",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "盗窃者",
+   "gloss_en": "thief"
+  },
+  {
+   "text": "ꦏꦺꦴꦮꦺ",
+   "roman": "panyjenengan",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "second person pronoun"
+  },
+  {
+   "text": "ꦱꦩ꧀ꦥꦺꦪꦤ꧀",
+   "roman": "panyjenengan",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "Krama of ꦏꦺꦴꦮꦺ (kowé)."
+  },
+  {
+   "text": "ꦏ꧀ꦭꦮꦸ",
+   "roman": "klawu",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "gray, grey"
+  },
+  {
+   "text": "ꦗꦒꦺꦴ",
+   "roman": "jago",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "cock, rooster."
+  },
+  {
+   "text": "ꦠꦼꦩ꧀ꦧꦏꦺꦴ",
+   "roman": "tembako",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "烟草",
+   "gloss_en": "tobacco"
+  },
+  {
+   "text": "ꦭꦶꦪ",
+   "roman": "liya",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "different, distinct"
+  },
+  {
+   "text": "ꦢꦸꦢꦸ",
+   "roman": "dede",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "没有",
+   "gloss_en": "not"
+  },
+  {
+   "text": "ꦲꦫꦤ꧀",
+   "roman": "aran",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "名称",
+   "gloss_en": "name"
+  },
+  {
+   "text": "ꦏꦼꦤ",
+   "roman": "kena",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "hit, struck"
+  },
+  {
+   "text": "ꦥꦸꦠꦿ",
+   "roman": "putra",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "Krama inggil of ꦲꦤꦏ꧀ (anak)."
+  },
+  {
+   "text": "ꦧꦶꦱ",
+   "roman": "bisa",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "can, able"
+  },
+  {
+   "text": "ꦊꦩꦸ",
+   "roman": "lemu",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "fat, fleshy"
+  },
+  {
+   "text": "ꦠꦩ꧀ꦧ",
+   "roman": "tamba",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "药物",
+   "gloss_en": "medicine"
+  },
+  {
+   "text": "ꦲꦠꦺꦴꦱ꧀",
+   "roman": "atos",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "hard, rigid"
+  },
+  {
+   "text": "ꦗꦪ",
+   "roman": "jaya",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "胜利",
+   "gloss_en": "victory"
+  },
+  {
+   "text": "ꦝꦸꦮꦸꦂ",
+   "roman": "dhuwur",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "高度",
+   "gloss_en": "high"
+  },
+  {
+   "text": "ꦫꦶꦁꦒꦶꦠ꧀",
+   "roman": "ringgit",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "Krama of ꦮꦪꦁ (wayang)."
+  },
+  {
+   "text": "ꦱ꧀ꦭꦩꦼꦠ꧀",
+   "roman": "slamet",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "现在",
+   "gloss_en": "well"
+  },
+  {
+   "text": "ꦒꦸꦫꦸ",
+   "roman": "guru",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "spiritual teacher"
+  },
+  {
+   "text": "ꦒꦸꦭ",
+   "roman": "gula",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "糖",
+   "gloss_en": "sugar"
+  },
+  {
+   "text": "ꦤꦒꦫ",
+   "roman": "nagara",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "首都",
+   "gloss_en": "capital city"
+  },
+  {
+   "text": "ꦲꦭꦺꦴꦠ꧀",
+   "roman": "alot",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "tough, hard to pierce"
+  },
+  {
+   "text": "ꦧꦭꦶ",
+   "roman": "wangsul",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "返回",
+   "gloss_en": "to return"
+  },
+  {
+   "text": "ꦭꦤꦁ",
+   "roman": "kakung",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "雄性",
+   "gloss_en": "male"
+  },
+  {
+   "text": "ꦠꦏꦺꦴꦤ꧀",
+   "roman": "takon",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "to ask, to question"
+  },
+  {
+   "text": "ꦒꦩꦼꦭꦤ꧀",
+   "roman": "gamelan",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "音乐类型:",
+   "gloss_en": "gamelan (genre of music)"
+  },
+  {
+   "text": "ꦒꦸꦤ",
+   "roman": "guna",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "使用",
+   "gloss_en": "use"
+  },
+  {
+   "text": "ꦧꦸꦏꦸ",
+   "roman": "buku",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "书籍",
+   "gloss_en": "book"
+  },
+  {
+   "text": "ꦭꦶꦤ꧀ꦝꦸ",
+   "roman": "lindhu",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "地震",
+   "gloss_en": "earthquake"
+  },
+  {
+   "text": "ꦮꦗ",
+   "roman": "waja",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "钢铁",
+   "gloss_en": "steel"
+  },
+  {
+   "text": "ꦲꦭ",
+   "roman": "awon",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "坏",
+   "gloss_en": "bad"
+  },
+  {
+   "text": "ꦲꦝꦼꦩ꧀",
+   "roman": "adhem",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "寒冷",
+   "gloss_en": "cold"
+  },
+  {
+   "text": "ꦲꦝꦶ",
+   "roman": "adhi",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "younger sibling (sister or brother)"
+  },
+  {
+   "text": "ꦲꦢꦺꦴꦃ",
+   "roman": "adoh",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "远",
+   "gloss_en": "distant, far"
+  },
+  {
+   "text": "ꦲꦏꦺꦃ",
+   "roman": "akeh",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "许多",
+   "gloss_en": "many"
+  },
+  {
+   "text": "ꦕꦼꦝꦏ꧀",
+   "roman": "cedhak",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "附近",
+   "gloss_en": "near"
+  },
+  {
+   "text": "ꦭꦤ꧀",
+   "roman": "lan",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "土地",
+   "gloss_en": "land"
+  },
+  {
+   "text": "ꦠꦲꦶ",
+   "roman": "tai",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "排便",
+   "gloss_en": "excrement, feces"
+  },
+  {
+   "text": "ꦲꦢꦸꦱ꧀",
+   "roman": "adus",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "洗",
+   "gloss_en": "to bathe"
+  },
+  {
+   "text": "ꦫꦃ",
+   "roman": "rah",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "ꦭꦸꦫꦃ (lurah) 的另一种拼写",
+   "gloss_en": "alternative spelling of ꦭꦸꦫꦃ (lurah)"
+  },
+  {
+   "text": "ꦠꦶꦠꦶꦃ",
+   "roman": "titih",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "hard, dense (about keris)"
+  },
+  {
+   "text": "ꦮꦂꦤ",
+   "roman": "warna",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "appearance, form."
+  },
+  {
+   "text": "ꦥꦿꦤꦏꦤ꧀",
+   "roman": "pranakan",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "宫",
+   "gloss_en": "womb"
+  },
+  {
+   "text": "ꦲꦸꦥꦪ",
+   "roman": "upaya",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "means, way"
+  },
+  {
+   "text": "ꦫꦸꦥ",
+   "roman": "rupa",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "表面",
+   "gloss_en": "appearance"
+  },
+  {
+   "text": "ꦗꦸꦁꦏꦠ꧀",
+   "roman": "jungkat",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "梳梳",
+   "gloss_en": "comb"
+  },
+  {
+   "text": "ꦊꦩꦫꦶ",
+   "roman": "lemari",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "柜子",
+   "gloss_en": "cupboard"
+  },
+  {
+   "text": "ꦱꦸꦥꦠ",
+   "roman": "supata",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "oath, vow"
+  },
+  {
+   "text": "ꦱꦢꦪ",
+   "roman": "sadaya",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "所有的",
+   "gloss_en": "all"
+  },
+  {
+   "text": "ꦧꦺꦴꦗꦺꦴ",
+   "roman": "garwa",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "配偶",
+   "gloss_en": "spouse"
+  },
+  {
+   "text": "ꦮꦲꦺ",
+   "roman": "kemawon",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "只是",
+   "gloss_en": "just, only."
+  },
+  {
+   "text": "ꦩꦸꦁ",
+   "roman": "mung",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "只是",
+   "gloss_en": "just, only."
+  },
+  {
+   "text": "ꦢꦮ",
+   "roman": "dawa",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "长时间",
+   "gloss_en": "long"
+  },
+  {
+   "text": "ꦝꦲꦂ",
+   "roman": "dhahar",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "吃饭",
+   "gloss_en": "to eat"
+  },
+  {
+   "text": "ꦫꦺꦴ",
+   "roman": "ro",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "两人",
+   "gloss_en": "two"
+  },
+  {
+   "text": "ꦢꦺꦢꦺ",
+   "roman": "dede",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "没有",
+   "gloss_en": "not"
+  },
+  {
+   "text": "ꦱꦤꦺꦱ꧀",
+   "roman": "dede",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "没有",
+   "gloss_en": "not"
+  },
+  {
+   "text": "ꦭꦶꦩ",
+   "roman": "lima",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "五个",
+   "gloss_en": "five"
+  },
+  {
+   "text": "ꦱꦔ",
+   "roman": "sanga",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "九个",
+   "gloss_en": "nine"
+  },
+  {
+   "text": "ꦒꦺꦴꦝꦺꦴꦁ",
+   "roman": "godhong",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "叶子 (植物的一部分)",
+   "gloss_en": "leaf (part of a plant)"
+  },
+  {
+   "text": "ꦏꦸꦤ",
+   "roman": "kina",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "旧的",
+   "gloss_en": "old"
+  },
+  {
+   "text": "ꦊꦧꦸ",
+   "roman": "lebu",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "进入",
+   "gloss_en": "to enter"
+  },
+  {
+   "text": "ꦮꦠꦁ",
+   "roman": "watang",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "long pole"
+  },
+  {
+   "text": "ꦧꦶꦫꦸ",
+   "roman": "biru",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "蓝色",
+   "gloss_en": "blue"
+  },
+  {
+   "text": "ꦥꦕꦭꦁ",
+   "roman": "pacalang",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "a soldier who leads the march."
+  },
+  {
+   "text": "ꦮꦸꦢ",
+   "roman": "wuda",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "naked, bare."
+  },
+  {
+   "text": "ꦱꦼꦢ",
+   "roman": "seda",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "word, speech"
+  },
+  {
+   "text": "ꦠꦤ꧀ꦠꦸ",
+   "roman": "tantu",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "当然",
+   "gloss_en": "of course"
+  },
+  {
+   "text": "ꦥꦸꦠꦶꦃ",
+   "roman": "putih",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "白色",
+   "gloss_en": "white"
+  },
+  {
+   "text": "ꦲꦧꦺꦴꦠ꧀",
+   "roman": "abot",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "沉重",
+   "gloss_en": "heavy"
+  },
+  {
+   "text": "ꦱꦭꦶꦤ꧀",
+   "roman": "salin",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "to change, to replace"
+  },
+  {
+   "text": "ꦠꦼꦭꦸ",
+   "roman": "telu",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "其他",
+   "gloss_en": "three"
+  },
+  {
+   "text": "ꦱꦶꦗꦶ",
+   "roman": "kawi",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "一个",
+   "gloss_en": "one"
+  },
+  {
+   "text": "ꦥꦶꦠꦸ",
+   "roman": "pitu",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "七个",
+   "gloss_en": "seven"
+  },
+  {
+   "text": "ꦱꦼꦥꦸꦭꦸꦃ",
+   "roman": "sepuluh",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "十个",
+   "gloss_en": "ten"
+  },
+  {
+   "text": "ꦱꦼꦮꦼꦭꦱ꧀",
+   "roman": "sewelas",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "十一个",
+   "gloss_en": "eleven"
+  },
+  {
+   "text": "ꦫꦺꦴꦭꦱ꧀",
+   "roman": "rolas",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "十二个",
+   "gloss_en": "twelve"
+  },
+  {
+   "text": "ꦱꦺꦏꦼꦠ꧀",
+   "roman": "seket",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "五十个",
+   "gloss_en": "fifty"
+  },
+  {
+   "text": "ꦱꦼꦮꦶꦢꦏ꧀",
+   "roman": "sewidak",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "六十",
+   "gloss_en": "sixty"
+  },
+  {
+   "text": "ꦥꦶꦠꦸꦁ",
+   "roman": "pitung",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "七十",
+   "gloss_en": "seventy"
+  },
+  {
+   "text": "ꦮꦺꦴꦭꦸꦁ",
+   "roman": "wolung",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "八十",
+   "gloss_en": "eighty"
+  },
+  {
+   "text": "ꦱꦔꦁ",
+   "roman": "sangang",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "ninty"
+  },
+  {
+   "text": "ꦱꦠꦸꦱ꧀",
+   "roman": "satus",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "一百个",
+   "gloss_en": "hundred"
+  },
+  {
+   "text": "ꦕꦼꦏꦥ꧀",
+   "roman": "cekap",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "足够的",
+   "gloss_en": "sufficient"
+  },
+  {
+   "text": "ꦥꦼꦤ꧀ꦛꦶꦭ꧀",
+   "roman": "penthil",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "子",
+   "gloss_en": "nipple"
+  },
+  {
+   "text": "ꦥꦼꦤ꧀ꦠꦶꦭ꧀",
+   "roman": "pentil",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "fruit bud"
+  },
+  {
+   "text": "ꦭꦸꦮꦶꦃ",
+   "roman": "luwih",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "更多",
+   "gloss_en": "more"
+  },
+  {
+   "text": "ꦝꦶꦪꦼꦩ꧀",
+   "roman": "dhiyem",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "静静的",
+   "gloss_en": "silent, quiet"
+  },
+  {
+   "text": "ꦱꦸꦏꦸ",
+   "roman": "suku",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "脚",
+   "gloss_en": "foot"
+  },
+  {
+   "text": "ꦉꦠꦶ",
+   "roman": "reti",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "意思",
+   "gloss_en": "meaning"
+  },
+  {
+   "text": "ꦥꦼꦗꦸ",
+   "roman": "peju",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "精子",
+   "gloss_en": "semen"
+  },
+  {
+   "text": "ꦲꦮꦶꦠ꧀",
+   "roman": "awit",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "由于",
+   "gloss_en": "since"
+  },
+  {
+   "text": "ꦮꦃ",
+   "roman": "wah",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "wah: a cry of fright, distress, etc."
+  },
+  {
+   "text": "ꦏꦸꦢꦸ",
+   "roman": "kudu",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "必须",
+   "gloss_en": "must"
+  },
+  {
+   "text": "ꦒꦼꦊꦩ꧀",
+   "roman": "gelem",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "to be willing to; would like to"
+  },
+  {
+   "text": "ꦲꦶꦱꦶꦃ",
+   "roman": "isih",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "现在",
+   "gloss_en": "still, yet"
+  },
+  {
+   "text": "ꦮꦼꦂꦤ",
+   "roman": "werna",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "颜色",
+   "gloss_en": "color"
+  },
+  {
+   "text": "ꦱꦼꦢꦸꦭꦸꦂ",
+   "roman": "saderek",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "兄弟姐妹",
+   "gloss_en": "sibling"
+  },
+  {
+   "text": "ꦝꦼꦁꦏꦸꦭ꧀",
+   "roman": "dhengkul",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "膝盖",
+   "gloss_en": "knee"
+  },
+  {
+   "text": "ꦲꦲꦺꦴꦱ꧀",
+   "roman": "aos",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "filled, valued"
+  },
+  {
+   "text": "ꦲꦪꦺꦴ",
+   "roman": "ayo",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "come on, let's"
+  },
+  {
+   "text": "ꦧꦏꦭ꧀",
+   "roman": "bakal",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "现在",
+   "gloss_en": "will"
+  },
+  {
+   "text": "ꦧꦉꦁ",
+   "roman": "sareng",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "共同",
+   "gloss_en": "together"
+  },
+  {
+   "text": "ꦱꦸꦫꦸꦃ",
+   "roman": "suruh",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "betel; betel pepper"
+  },
+  {
+   "text": "ꦥꦔꦤ꧀",
+   "roman": "pangan",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "食物",
+   "gloss_en": "food"
+  },
+  {
+   "text": "ꦱꦼꦭꦮꦺ",
+   "roman": "selawe",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "十五个",
+   "gloss_en": "twenty-five"
+  },
+  {
+   "text": "ꦲꦺꦴꦛꦏ꧀",
+   "roman": "othak",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "to strip off, to put off, to remove"
+  },
+  {
+   "text": "othak",
+   "roman": "othak",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "to strip off, to put off, to remove"
+  },
+  {
+   "text": "ꦠꦼꦧꦸ",
+   "roman": "tebu",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "糖",
+   "gloss_en": "sugar cane"
+  },
+  {
+   "text": "kagungan",
+   "roman": "kagungan",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "具有",
+   "gloss_en": "to have"
+  },
+  {
+   "text": "ꦩꦺꦴꦏꦺꦭ꧀",
+   "roman": "mokel",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "to stop fasting before the time"
+  },
+  {
+   "text": "rusuh",
+   "roman": "rusuh",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "disturbed"
+  },
+  {
+   "text": "énjing",
+   "roman": "enjing",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "清晨",
+   "gloss_en": "morning"
+  },
+  {
+   "text": "ꦥꦔꦤꦤ꧀",
+   "roman": "panganan",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "食物",
+   "gloss_en": "food"
+  },
+  {
+   "text": "ꦧꦠꦸꦂ",
+   "roman": "batur",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "helper, servant"
+  },
+  {
+   "text": "ꦏꦺꦩꦮꦺꦴꦤ꧀",
+   "roman": "kemawon",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "只是",
+   "gloss_en": "just, only"
+  },
+  {
+   "text": "kémawon",
+   "roman": "kemawon",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "只是",
+   "gloss_en": "just, only"
+  },
+  {
+   "text": "bénjing",
+   "roman": "benjing",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "未来",
+   "gloss_en": "future"
+  },
+  {
+   "text": "nganti",
+   "roman": "nganti",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "until, to"
+  },
+  {
+   "text": "ngantos",
+   "roman": "ngantos",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "until, to"
+  },
+  {
+   "text": "inggih",
+   "roman": "inggih",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "yes, OK, all right"
+  },
+  {
+   "text": "ꦲꦶꦪ",
+   "roman": "inggih",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "yes, OK"
+  },
+  {
+   "text": "sanget",
+   "roman": "sanget",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "Krama of banget."
+  },
+  {
+   "text": "ngatos-atos",
+   "roman": "ngatos-atos",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "要小心",
+   "gloss_en": "to be careful"
+  },
+  {
+   "text": "ngati-ati",
+   "roman": "ngati-ati",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "要小心",
+   "gloss_en": "to be careful"
+  },
+  {
+   "text": "piyambak",
+   "roman": "piyambak",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "自己的",
+   "gloss_en": "oneself"
+  },
+  {
+   "text": "kakung",
+   "roman": "kakung",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "雄性",
+   "gloss_en": "male"
+  },
+  {
+   "text": "jaler",
+   "roman": "jaler",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "雄性",
+   "gloss_en": "male"
+  },
+  {
+   "text": "ngrika",
+   "roman": "ngrika",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "在那里",
+   "gloss_en": "over there"
+  },
+  {
+   "text": "linggih",
+   "roman": "linggih",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "坐下来",
+   "gloss_en": "to sit"
+  },
+  {
+   "text": "lenggah",
+   "roman": "lenggah",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "坐下来",
+   "gloss_en": "to sit"
+  },
+  {
+   "text": "mriki",
+   "roman": "mriki",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "to come to this place"
+  }
+ ]
+}

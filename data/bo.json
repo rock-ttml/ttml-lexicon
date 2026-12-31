@@ -1,0 +1,805 @@
+{
+ "lang": "bo",
+ "name": "藏语",
+ "count": 125,
+ "entries": [
+  {
+   "text": "ད",
+   "roman": "da",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "it is true, to be sure, indeed"
+  },
+  {
+   "text": "མར",
+   "roman": "mar",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "黄油",
+   "gloss_en": "butter"
+  },
+  {
+   "text": "ཐུག",
+   "roman": "thug",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "to touch, to hit, to strike"
+  },
+  {
+   "text": "དབྱིངས",
+   "roman": "dbyings",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "stylish, cool"
+  },
+  {
+   "text": "རང",
+   "roman": "rang",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "非常",
+   "gloss_en": "very; quite"
+  },
+  {
+   "text": "ཀྲུམས",
+   "roman": "krums",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "肉类",
+   "gloss_en": "meat, flesh"
+  },
+  {
+   "text": "ལ",
+   "roman": "la",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "hillside, mountain pass"
+  },
+  {
+   "text": "ཁེ",
+   "roman": "khe",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "profit, gain, wealth"
+  },
+  {
+   "text": "ཐོ",
+   "roman": "tho",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "list, note"
+  },
+  {
+   "text": "སོ",
+   "roman": "so",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "牙",
+   "gloss_en": "tooth"
+  },
+  {
+   "text": "རླབས",
+   "roman": "rlabs",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "wave, billow"
+  },
+  {
+   "text": "གཞས",
+   "roman": "gzhas",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "曲子",
+   "gloss_en": "song"
+  },
+  {
+   "text": "སེངྒེ",
+   "roman": "sengge",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "狮子",
+   "gloss_en": "lion"
+  },
+  {
+   "text": "ཤེས",
+   "roman": "shes",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "to know, understand, realise, cognise"
+  },
+  {
+   "text": "རིགས",
+   "roman": "rigs",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "类型",
+   "gloss_en": "kind, type, sort"
+  },
+  {
+   "text": "སྐད",
+   "roman": "skad",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "语言",
+   "gloss_en": "language"
+  },
+  {
+   "text": "སྨྲ",
+   "roman": "smra",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "to say, to utter, to express, to expound"
+  },
+  {
+   "text": "ལང",
+   "roman": "lang",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "to rise, to get up"
+  },
+  {
+   "text": "སྡོད",
+   "roman": "sdod",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "坐下来",
+   "gloss_en": "to sit"
+  },
+  {
+   "text": "རྗེ",
+   "roman": "rje",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "master, lord, king"
+  },
+  {
+   "text": "ཁྱིམ",
+   "roman": "khyim",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "house, residence, home, household"
+  },
+  {
+   "text": "སྦྱར",
+   "roman": "sbyar",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "past of སྦྱོར (sbyor)"
+  },
+  {
+   "text": "རྣ",
+   "roman": "rna",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "耳朵",
+   "gloss_en": "ear"
+  },
+  {
+   "text": "བརྩིགས",
+   "roman": "brtsigs",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "past of རྩིག (rtsig)"
+  },
+  {
+   "text": "རྩིག",
+   "roman": "rtsig",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "to build, to erect, to construct"
+  },
+  {
+   "text": "ག",
+   "roman": "ga",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "Tibetan letter ga"
+  },
+  {
+   "text": "མ",
+   "roman": "ma",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "母亲",
+   "gloss_en": "mother"
+  },
+  {
+   "text": "བལྟམས",
+   "roman": "bltams",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "ལྟམ (ltam) 的异体",
+   "gloss_en": "alternative form of ལྟམ (ltam)"
+  },
+  {
+   "text": "འཇའ",
+   "roman": "'ja'",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "彩虹",
+   "gloss_en": "rainbow"
+  },
+  {
+   "text": "ཀར",
+   "roman": "kar",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "糖",
+   "gloss_en": "sugar"
+  },
+  {
+   "text": "ཁར",
+   "roman": "khar",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "糖",
+   "gloss_en": "sugar"
+  },
+  {
+   "text": "ཆུ",
+   "roman": "chu",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "水",
+   "gloss_en": "water"
+  },
+  {
+   "text": "གཟའ",
+   "roman": "gza'",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "行星",
+   "gloss_en": "planet"
+  },
+  {
+   "text": "ཡུལ",
+   "roman": "yul",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "地方，区域",
+   "gloss_en": "place, area"
+  },
+  {
+   "text": "གདུགས",
+   "roman": "gdugs",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "雨",
+   "gloss_en": "umbrella"
+  },
+  {
+   "text": "ནད",
+   "roman": "nad",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "disease, illness, sickness"
+  },
+  {
+   "text": "སྨན",
+   "roman": "sman",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "drug, medicine, medication"
+  },
+  {
+   "text": "ཀློག",
+   "roman": "klog",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "to read, to recite, to chant"
+  },
+  {
+   "text": "ཁ",
+   "roman": "kha",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "嘴",
+   "gloss_en": "mouth"
+  },
+  {
+   "text": "ཅ",
+   "roman": "ca",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "Tibetan letter ca"
+  },
+  {
+   "text": "ཆ",
+   "roman": "cha",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "The sixth letter of the Tibetan alphabet"
+  },
+  {
+   "text": "ཡ",
+   "roman": "ya",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "Tibetan letter ya"
+  },
+  {
+   "text": "ཏ",
+   "roman": "ta",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "Tibetan letter ta"
+  },
+  {
+   "text": "ཐ",
+   "roman": "tha",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "Tibetan letter tha"
+  },
+  {
+   "text": "ན",
+   "roman": "na",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "age, year of age"
+  },
+  {
+   "text": "ཕ",
+   "roman": "pha",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "Tibetan letter pha"
+  },
+  {
+   "text": "བ",
+   "roman": "ba",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "male personifying/agent particle"
+  },
+  {
+   "text": "ཙ",
+   "roman": "tsa",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "Tibetan letter tsa"
+  },
+  {
+   "text": "ཚ",
+   "roman": "tsha",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "Tibetan letter tsha"
+  },
+  {
+   "text": "ཛ",
+   "roman": "dza",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "Tibetan letter dza"
+  },
+  {
+   "text": "ཝ",
+   "roman": "wa",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "Tibetan letter wa"
+  },
+  {
+   "text": "ཞ",
+   "roman": "zha",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "Tibetan letter zha"
+  },
+  {
+   "text": "ཧ",
+   "roman": "ha",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "Tibetan letter ha"
+  },
+  {
+   "text": "ཨ",
+   "roman": "a",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "Tibetan letter a"
+  },
+  {
+   "text": "བྲན",
+   "roman": "bran",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "serf"
+  },
+  {
+   "text": "རིག",
+   "roman": "rig",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "了解，理解",
+   "gloss_en": "to know, to understand"
+  },
+  {
+   "text": "མཛོ",
+   "roman": "mdzo",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "A hybrid between yak and cattle."
+  },
+  {
+   "text": "འབུམ",
+   "roman": "'bum",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "一百万",
+   "gloss_en": "hundred thousand"
+  },
+  {
+   "text": "ཚིག",
+   "roman": "tshig",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "word, phrase"
+  },
+  {
+   "text": "རྐུ",
+   "roman": "rku",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "偷窃，抢劫",
+   "gloss_en": "to steal, to rob"
+  },
+  {
+   "text": "ཤར",
+   "roman": "shar",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "东部",
+   "gloss_en": "east"
+  },
+  {
+   "text": "ཁམས",
+   "roman": "khams",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "constituent, element"
+  },
+  {
+   "text": "ནགས",
+   "roman": "nags",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "森林",
+   "gloss_en": "forest"
+  },
+  {
+   "text": "སྲོག",
+   "roman": "srog",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "生命",
+   "gloss_en": "life"
+  },
+  {
+   "text": "དབུས",
+   "roman": "dbus",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "中部，中心",
+   "gloss_en": "middle, centre"
+  },
+  {
+   "text": "བལྟས",
+   "roman": "bltas",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "past of ལྟ (lta)"
+  },
+  {
+   "text": "བལྟ",
+   "roman": "blta",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "future of ལྟ (lta)"
+  },
+  {
+   "text": "གཟི",
+   "roman": "gzi",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "shine, brightness, splendor"
+  },
+  {
+   "text": "ཆོས",
+   "roman": "chos",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "宗教",
+   "gloss_en": "religion"
+  },
+  {
+   "text": "རྒྱལ",
+   "roman": "rgyal",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "conquest, victory"
+  },
+  {
+   "text": "བལ",
+   "roman": "bal",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "羊毛",
+   "gloss_en": "wool"
+  },
+  {
+   "text": "ཤད",
+   "roman": "shad",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "A brush stroke."
+  },
+  {
+   "text": "བློ",
+   "roman": "blo",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "mind, awareness, intellect, knowledge"
+  },
+  {
+   "text": "རྩི",
+   "roman": "rtsi",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "grass, plants, thickets"
+  },
+  {
+   "text": "ཆང",
+   "roman": "chang",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "barley beer"
+  },
+  {
+   "text": "མདའ",
+   "roman": "mda'",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "箭头",
+   "gloss_en": "arrow"
+  },
+  {
+   "text": "འབྲོག",
+   "roman": "'brog",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "highland pasture, where nomads live"
+  },
+  {
+   "text": "ཅིག",
+   "roman": "cig",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "a/an, some (indefinite determiner)"
+  },
+  {
+   "text": "གྲུ",
+   "roman": "gru",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "船舶，船",
+   "gloss_en": "boat, ship"
+  },
+  {
+   "text": "ཡོང",
+   "roman": "yong",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "为了到达",
+   "gloss_en": "to come, to arrive"
+  },
+  {
+   "text": "ཟས",
+   "roman": "zas",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "食物，养生",
+   "gloss_en": "food, sustenance"
+  },
+  {
+   "text": "བུ",
+   "roman": "bu",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "son, child (by default male)"
+  },
+  {
+   "text": "སྒོ",
+   "roman": "sgo",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "门",
+   "gloss_en": "door"
+  },
+  {
+   "text": "སྒམ",
+   "roman": "sgam",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "box, chest, trunk, suitcase"
+  },
+  {
+   "text": "དེབ",
+   "roman": "deb",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "书籍",
+   "gloss_en": "book"
+  },
+  {
+   "text": "དབུ",
+   "roman": "dbu",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "头",
+   "gloss_en": "head"
+  },
+  {
+   "text": "ལྟོ",
+   "roman": "lto",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "食物",
+   "gloss_en": "food"
+  },
+  {
+   "text": "ཞལ",
+   "roman": "zhal",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "嘴",
+   "gloss_en": "mouth"
+  },
+  {
+   "text": "མཚན",
+   "roman": "mtshan",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "名称",
+   "gloss_en": "name"
+  },
+  {
+   "text": "སྙན",
+   "roman": "snyan",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "耳朵",
+   "gloss_en": "ear"
+  },
+  {
+   "text": "མགུལ",
+   "roman": "mgul",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "子，喉",
+   "gloss_en": "neck, throat"
+  },
+  {
+   "text": "བསྡུ",
+   "roman": "bsdu",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "future of སྡུད (sdud)"
+  },
+  {
+   "text": "སྡུད",
+   "roman": "sdud",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "to collect, to gather, to assemble"
+  },
+  {
+   "text": "ཡང",
+   "roman": "yang",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "另外，也",
+   "gloss_en": "also, too"
+  },
+  {
+   "text": "སུ",
+   "roman": "su",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "谁",
+   "gloss_en": "who"
+  },
+  {
+   "text": "སེར",
+   "roman": "ser",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "See སེར་པོ (ser po, “yellow”)."
+  },
+  {
+   "text": "ཕྲུག",
+   "roman": "phrug",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "See ཕྲུ་གུ (phru gu, “child”)."
+  },
+  {
+   "text": "འཁོར",
+   "roman": "'khor",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "circle, sphere, disc, wheel, cycle"
+  },
+  {
+   "text": "སྐུ",
+   "roman": "sku",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "身体",
+   "gloss_en": "body"
+  },
+  {
+   "text": "པད",
+   "roman": "pad",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "See པད་མ (pad ma)."
+  },
+  {
+   "text": "དར",
+   "roman": "dar",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "丝",
+   "gloss_en": "silk"
+  },
+  {
+   "text": "ཐིང",
+   "roman": "thing",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "imperative of འདིང ('ding)"
+  },
+  {
+   "text": "རྡུལ",
+   "roman": "rdul",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "dust (as particles floating in the air)"
+  },
+  {
+   "text": "འདིང",
+   "roman": "'ding",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "to spread on the ground"
+  },
+  {
+   "text": "བྲིས",
+   "roman": "bris",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "past of འབྲི ('bri)"
+  },
+  {
+   "text": "འབྲི",
+   "roman": "'bri",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "to write, to draw, to note down"
+  },
+  {
+   "text": "པིར",
+   "roman": "pir",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "brush, paintbrush"
+  },
+  {
+   "text": "ཡོད",
+   "roman": "yod",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "to be, to exist, to have"
+  },
+  {
+   "text": "ཟླ",
+   "roman": "zla",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "See ཟླ་བ (zla ba, “month, moon”)."
+  },
+  {
+   "text": "བླ",
+   "roman": "bla",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "soul, spirit, life force"
+  },
+  {
+   "text": "རྒྱམ",
+   "roman": "rgyam",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "See རྒྱ་མཚོ (rgya mtsho, “ocean”)."
+  },
+  {
+   "text": "ལྟ",
+   "roman": "lta",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "to look at, to see, to observe"
+  },
+  {
+   "text": "བདེ",
+   "roman": "bde",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "See བདེ་བ (bde ba, “bliss, pleasure”)."
+  },
+  {
+   "text": "འོངས",
+   "roman": "'ongs",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "future of འོང ('ong)"
+  },
+  {
+   "text": "ཀླད",
+   "roman": "klad",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "See ཀླད་པ (klad pa, “brain”)."
+  },
+  {
+   "text": "སྐྱོང",
+   "roman": "skyong",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "to keep, to maintain, to sustain"
+  },
+  {
+   "text": "བརྒྱུད",
+   "roman": "brgyud",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "to pass many stages"
+  },
+  {
+   "text": "གཅོད",
+   "roman": "gcod",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "to sever, to cut"
+  },
+  {
+   "text": "ལེགས",
+   "roman": "legs",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "good, beautiful, proper"
+  },
+  {
+   "text": "ཏིལ",
+   "roman": "til",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "sesame, sesame seed"
+  },
+  {
+   "text": "བཀའ",
+   "roman": "bka'",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "precept, word, order, command"
+  },
+  {
+   "text": "རྐྱང",
+   "roman": "rkyang",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "kiang, Tibetan wild ass (Equus kiang)"
+  },
+  {
+   "text": "གཏུམ",
+   "roman": "gtum",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "འཐུམ ('thum) 的异体",
+   "gloss_en": "alternative form of འཐུམ ('thum)"
+  },
+  {
+   "text": "དཀྲོལ",
+   "roman": "dkrol",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "འཁྲོལ ('khrol) 的异体",
+   "gloss_en": "alternative form of འཁྲོལ ('khrol)"
+  },
+  {
+   "text": "ལྟམ",
+   "roman": "ltam",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "为了生",
+   "gloss_en": "to be born"
+  }
+ ]
+}

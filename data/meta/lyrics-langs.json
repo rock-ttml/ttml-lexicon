@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30",
+ "updated": "2026-12-31",
  "lyrics_total": 56,
  "source": "https://raw.githubusercontent.com/rock-ttml/ttml-lyrics/main/metadata/lyrics-index.jsonl",
  "langs": {
@@ -9,7 +9,7 @@
    "roman_songs": 0,
    "entries": 1870,
    "first_seen": "2026-12-29",
-   "last_seen": "2026-12-30"
+   "last_seen": "2026-12-31"
   },
   "es": {
    "name": "西班牙语",
@@ -17,7 +17,7 @@
    "roman_songs": 0,
    "entries": 1500,
    "first_seen": "2026-12-29",
-   "last_seen": "2026-12-30"
+   "last_seen": "2026-12-31"
   },
   "hmn": {
    "name": "苗语",
@@ -25,15 +25,15 @@
    "roman_songs": 1,
    "entries": 631,
    "first_seen": "2026-12-29",
-   "last_seen": "2026-12-30"
+   "last_seen": "2026-12-31"
   },
   "ja": {
    "name": "日语",
    "songs": 30,
    "roman_songs": 30,
-   "entries": 2688,
+   "entries": 2694,
    "first_seen": "2026-12-29",
-   "last_seen": "2026-12-30"
+   "last_seen": "2026-12-31"
   },
   "ko": {
    "name": "韩语",
@@ -41,7 +41,7 @@
    "roman_songs": 1,
    "entries": 1643,
    "first_seen": "2026-12-29",
-   "last_seen": "2026-12-30"
+   "last_seen": "2026-12-31"
   },
   "manjiang": {
    "name": "蛮讲话（温州泰顺）",
@@ -49,7 +49,7 @@
    "roman_songs": 1,
    "entries": 3000,
    "first_seen": "2026-12-29",
-   "last_seen": "2026-12-30"
+   "last_seen": "2026-12-31"
   },
   "yue": {
    "name": "粤语",
@@ -57,7 +57,7 @@
    "roman_songs": 2,
    "entries": 12071,
    "first_seen": "2026-12-29",
-   "last_seen": "2026-12-30"
+   "last_seen": "2026-12-31"
   },
   "zh": {
    "name": "普通话",
@@ -65,7 +65,7 @@
    "roman_songs": 0,
    "entries": 3000,
    "first_seen": "2026-12-29",
-   "last_seen": "2026-12-30"
+   "last_seen": "2026-12-31"
   }
  },
  "new_langs": []

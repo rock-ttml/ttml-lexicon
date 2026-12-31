@@ -1,0 +1,932 @@
+{
+ "lang": "or",
+ "name": "奥里亚语",
+ "count": 143,
+ "entries": [
+  {
+   "text": "ତୁ",
+   "roman": "tu",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "你的",
+   "gloss_en": "you"
+  },
+  {
+   "text": "ଉଚ୍ଚାରିତ",
+   "roman": "uccarita",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "said; spoken"
+  },
+  {
+   "text": "ଗୀତ",
+   "roman": "gita",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "sung"
+  },
+  {
+   "text": "କଳାହାଣ୍ଡି",
+   "roman": "kalahandi",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "Kalahandi (a district of Odisha, India)"
+  },
+  {
+   "text": "ଫଳ",
+   "roman": "phala",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "果实",
+   "gloss_en": "fruit"
+  },
+  {
+   "text": "ଆକାଶ",
+   "roman": "akasa",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "天空",
+   "gloss_en": "sky"
+  },
+  {
+   "text": "ଚକ",
+   "roman": "caka",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "车轮",
+   "gloss_en": "wheel"
+  },
+  {
+   "text": "ଆଈ",
+   "roman": "ai",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "祖母",
+   "gloss_en": "grandmother"
+  },
+  {
+   "text": "ଗଛ",
+   "roman": "gacha",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "树木",
+   "gloss_en": "tree"
+  },
+  {
+   "text": "ଉଇକିପିଡ଼ିଆ",
+   "roman": "uikipiria",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "维基百科",
+   "gloss_en": "Wikipedia"
+  },
+  {
+   "text": "ଆଳୁ",
+   "roman": "alu",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "子",
+   "gloss_en": "potato"
+  },
+  {
+   "text": "ଦାନ୍ତ",
+   "roman": "danta",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "牙",
+   "gloss_en": "tooth"
+  },
+  {
+   "text": "ଅଟା",
+   "roman": "ata",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "面粉",
+   "gloss_en": "flour"
+  },
+  {
+   "text": "ଚାମଚ",
+   "roman": "camaca",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "子",
+   "gloss_en": "spoon"
+  },
+  {
+   "text": "ଚାବି",
+   "roman": "cabi",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "关键",
+   "gloss_en": "key"
+  },
+  {
+   "text": "ଖାଇବା",
+   "roman": "khaiba",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "吃饭",
+   "gloss_en": "to eat"
+  },
+  {
+   "text": "ହିନ୍ଦୀ",
+   "roman": "hindi",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "印度人",
+   "gloss_en": "Indian"
+  },
+  {
+   "text": "ପାଣି",
+   "roman": "pani",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "水",
+   "gloss_en": "water"
+  },
+  {
+   "text": "ଐ",
+   "roman": "ai",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "The tenth character in the Odia abugida."
+  },
+  {
+   "text": "ଊ",
+   "roman": "u",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "The sixth character in the Odia abugida."
+  },
+  {
+   "text": "ଇ",
+   "roman": "i",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "The third character in the Odia abugida."
+  },
+  {
+   "text": "ଅ",
+   "roman": "a",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "The first character in the Odia abugida."
+  },
+  {
+   "text": "ଉ",
+   "roman": "u",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "The fifth character in the Odia abugida."
+  },
+  {
+   "text": "ଏ",
+   "roman": "e",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "The ninth character in the Odia abugida."
+  },
+  {
+   "text": "ଜ୍ୱାଇଁ",
+   "roman": "jwai",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "子",
+   "gloss_en": "son-in-law"
+  },
+  {
+   "text": "ଆଉ",
+   "roman": "au",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "其他",
+   "gloss_en": "and"
+  },
+  {
+   "text": "ନମସ୍ତେ",
+   "roman": "namaste",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "namaste; hello, goodbye"
+  },
+  {
+   "text": "ଧନ୍ୟବାଦ",
+   "roman": "dhanyabada",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "谢谢你",
+   "gloss_en": "thank you"
+  },
+  {
+   "text": "ପତ୍ର",
+   "roman": "patra",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "叶子 (植物)",
+   "gloss_en": "leaf (of a plant)"
+  },
+  {
+   "text": "ମାଛ",
+   "roman": "macha",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "鱼",
+   "gloss_en": "fish"
+  },
+  {
+   "text": "ଜଳଚର",
+   "roman": "jalacara",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "aquatic"
+  },
+  {
+   "text": "ଜୀବ",
+   "roman": "jiba",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "生命",
+   "gloss_en": "life"
+  },
+  {
+   "text": "ଚିଙ୍ଗୁଡ଼ି",
+   "roman": "cinguri",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "prawn"
+  },
+  {
+   "text": "ଚଟିଆ",
+   "roman": "catia",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "子",
+   "gloss_en": "sparrow"
+  },
+  {
+   "text": "ବା",
+   "roman": "ba",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "或",
+   "gloss_en": "or"
+  },
+  {
+   "text": "ଅମୃତଭଣ୍ଡା",
+   "roman": "amrutabhanda",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "豆",
+   "gloss_en": "papaya"
+  },
+  {
+   "text": "ସମୁଦ୍ର",
+   "roman": "samudra",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "海洋",
+   "gloss_en": "sea"
+  },
+  {
+   "text": "ଜଳ",
+   "roman": "jala",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "水",
+   "gloss_en": "water"
+  },
+  {
+   "text": "ଅଫିମ",
+   "roman": "aphima",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "片",
+   "gloss_en": "opium"
+  },
+  {
+   "text": "କଦଳୀ",
+   "roman": "kadali",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "香",
+   "gloss_en": "banana"
+  },
+  {
+   "text": "ପୃଥିବୀ",
+   "roman": "pruthibi",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "地球",
+   "gloss_en": "Earth"
+  },
+  {
+   "text": "ସିଂହ",
+   "roman": "simha",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "狮子",
+   "gloss_en": "lion"
+  },
+  {
+   "text": "ବାଘ",
+   "roman": "bagha",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "虎",
+   "gloss_en": "tiger"
+  },
+  {
+   "text": "ହାତୀ",
+   "roman": "hati",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "象",
+   "gloss_en": "elephant"
+  },
+  {
+   "text": "ପକ୍ଷୀ",
+   "roman": "paksi",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "鸟",
+   "gloss_en": "bird"
+  },
+  {
+   "text": "ଗାଈ",
+   "roman": "gai",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "牛",
+   "gloss_en": "cow"
+  },
+  {
+   "text": "ସୂର୍ଯ୍ୟ",
+   "roman": "surjya",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "太阳",
+   "gloss_en": "sun"
+  },
+  {
+   "text": "ବିଜୁଳି",
+   "roman": "bijuli",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "闪电",
+   "gloss_en": "lightning"
+  },
+  {
+   "text": "ଭୂମିକମ୍ପ",
+   "roman": "bhumikampa",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "地震",
+   "gloss_en": "earthquake"
+  },
+  {
+   "text": "ନଦୀ",
+   "roman": "nadi",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "河流",
+   "gloss_en": "river"
+  },
+  {
+   "text": "କଙ୍କାଳ",
+   "roman": "kankala",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "骨架",
+   "gloss_en": "skeleton"
+  },
+  {
+   "text": "ଅଦା",
+   "roman": "ada",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "子",
+   "gloss_en": "ginger"
+  },
+  {
+   "text": "ଆଖୁ",
+   "roman": "akhu",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "甘",
+   "gloss_en": "sugarcane"
+  },
+  {
+   "text": "ଆଣ୍ଠୁ",
+   "roman": "anthu",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "膝盖",
+   "gloss_en": "knee"
+  },
+  {
+   "text": "ଛକୋଣି",
+   "roman": "chakoni",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "六角形",
+   "gloss_en": "hexagon"
+  },
+  {
+   "text": "ସୁନା",
+   "roman": "suna",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "黄金",
+   "gloss_en": "gold"
+  },
+  {
+   "text": "ବରଫ",
+   "roman": "barapha",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "冰",
+   "gloss_en": "ice"
+  },
+  {
+   "text": "ଉପଦେଶ",
+   "roman": "upadesa",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "建议",
+   "gloss_en": "advice"
+  },
+  {
+   "text": "ଶାର୍ଟ",
+   "roman": "sarta",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "衫",
+   "gloss_en": "shirt"
+  },
+  {
+   "text": "କେତେବେଲେ",
+   "roman": "ketebele",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "当",
+   "gloss_en": "when"
+  },
+  {
+   "text": "ଶୂନ୍ୟ",
+   "roman": "sunya",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "零",
+   "gloss_en": "zero"
+  },
+  {
+   "text": "ଆରବୀ",
+   "roman": "arabi",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "Arab; Arabic."
+  },
+  {
+   "text": "ପ୍ରାଣଦଣ୍ଡାଜ୍ଞା",
+   "roman": "pranadandajna",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "death sentence."
+  },
+  {
+   "text": "ଦଣ୍ଡାଜ୍ଞା",
+   "roman": "dandajna",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "judicial sentence; conviction"
+  },
+  {
+   "text": "ବିଷ୍ଣୁ",
+   "roman": "bisnu",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "Vishnu"
+  },
+  {
+   "text": "ଇନ୍ଦ୍ର",
+   "roman": "indra",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "Indra"
+  },
+  {
+   "text": "ପ୍ରାଣ",
+   "roman": "prana",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "breath; respiration"
+  },
+  {
+   "text": "କିବୋର୍ଡ଼",
+   "roman": "kiborra",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "keyboard (of computer or mobile phone)."
+  },
+  {
+   "text": "ଗଞ୍ଜା",
+   "roman": "ganja",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "cannabis."
+  },
+  {
+   "text": "ଗଞ୍ଜାଇ",
+   "roman": "ganjai",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "ଗଞ୍ଜା (gañjā) 的异体",
+   "gloss_en": "alternative form of ଗଞ୍ଜା (gañjā)"
+  },
+  {
+   "text": "ଇଣ୍ଟରନେଟ",
+   "roman": "intaraneta",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "Internet."
+  },
+  {
+   "text": "ଶିବ",
+   "roman": "siba",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "Shiva."
+  },
+  {
+   "text": "କମ୍ପ୍ୟୁଟର",
+   "roman": "kampyutara",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "computer."
+  },
+  {
+   "text": "ମାଉସ",
+   "roman": "mausa",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "mouse (computer device)."
+  },
+  {
+   "text": "ଦେବ",
+   "roman": "deba",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "圣灵，神",
+   "gloss_en": "deity; god."
+  },
+  {
+   "text": "ସ୍ୱର୍ଗ",
+   "roman": "swarga",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "天堂",
+   "gloss_en": "heaven"
+  },
+  {
+   "text": "ଅଣ୍ଡା",
+   "roman": "anda",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "蛋",
+   "gloss_en": "egg"
+  },
+  {
+   "text": "ଶବ୍ଦାର୍ଥ",
+   "roman": "sabdartha",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "meaning (of a word)."
+  },
+  {
+   "text": "ପୌତ୍ର",
+   "roman": "pautra",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "grandson (son's son)."
+  },
+  {
+   "text": "ପ୍ରପୁତ୍ର",
+   "roman": "praputra",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "grandson (son's son)."
+  },
+  {
+   "text": "ପୌତ୍ରୀ",
+   "roman": "pautri",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "granddaughter (son's daughter)."
+  },
+  {
+   "text": "ଦୌହିତ୍ର",
+   "roman": "dauhitra",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "grandson (daughter's son)."
+  },
+  {
+   "text": "ଦୌହତ୍ରୀ",
+   "roman": "dauhatri",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "granddaughter (daughter's daughter)."
+  },
+  {
+   "text": "ମାଁମାଁ",
+   "roman": "mama",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "mother."
+  },
+  {
+   "text": "ଜନନୀ",
+   "roman": "janani",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "mother."
+  },
+  {
+   "text": "ମା",
+   "roman": "ma",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "mother."
+  },
+  {
+   "text": "ମାତା",
+   "roman": "mata",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "mother."
+  },
+  {
+   "text": "ଆରମ୍ଭ",
+   "roman": "arambha",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "beginning."
+  },
+  {
+   "text": "ଇଟା",
+   "roman": "ita",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "brick; block"
+  },
+  {
+   "text": "କୁମ୍ଭାର",
+   "roman": "kumbhara",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "器",
+   "gloss_en": "potter"
+  },
+  {
+   "text": "କୁମ୍ଭାରୁଣି",
+   "roman": "kumbharuni",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "female potter."
+  },
+  {
+   "text": "କୃଷ୍ଣ",
+   "roman": "krusna",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "Krishna, an avatar of Vishnu"
+  },
+  {
+   "text": "ଚନ୍ଦ୍ର",
+   "roman": "candra",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "月亮",
+   "gloss_en": "moon"
+  },
+  {
+   "text": "ଚନ୍ଦ୍ରବିନ୍ଦୁ",
+   "roman": "candrabindu",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "candrabindu."
+  },
+  {
+   "text": "ନାରୀ",
+   "roman": "nari",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "female."
+  },
+  {
+   "text": "ମହିଳା",
+   "roman": "mahila",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "woman."
+  },
+  {
+   "text": "ସ୍ତ୍ରୀ",
+   "roman": "stri",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "woman."
+  },
+  {
+   "text": "ବ୍ରାହ୍ମଣ",
+   "roman": "brahmana",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "male brahmin."
+  },
+  {
+   "text": "ବ୍ରାହ୍ମଣୀ",
+   "roman": "brahmani",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "female brahmin."
+  },
+  {
+   "text": "ରାଣୀ",
+   "roman": "rani",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "皇后",
+   "gloss_en": "queen"
+  },
+  {
+   "text": "ରାଜ୍ଞୀ",
+   "roman": "rajni",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "queen."
+  },
+  {
+   "text": "ରାଜପତ୍ନୀ",
+   "roman": "rajapatni",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "queen."
+  },
+  {
+   "text": "ରାଜମହିଷୀ",
+   "roman": "rajamahisi",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "queen."
+  },
+  {
+   "text": "ପ୍ରଶ୍ନ",
+   "roman": "prasna",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "question."
+  },
+  {
+   "text": "ଆଙ୍ଗୁଳି",
+   "roman": "anguli",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "finger; toe."
+  },
+  {
+   "text": "ଆଙ୍ଗୁଠି",
+   "roman": "anguthi",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "finger; toe."
+  },
+  {
+   "text": "ହଁ",
+   "roman": "ha",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "没有",
+   "gloss_en": "yes"
+  },
+  {
+   "text": "ଭିତର୍",
+   "roman": "bhitar",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "inside, in"
+  },
+  {
+   "text": "ବଡ଼",
+   "roman": "bara",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "很大",
+   "gloss_en": "big, large"
+  },
+  {
+   "text": "ହଂଗ୍",
+   "roman": "hang",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "asafoetida"
+  },
+  {
+   "text": "ଦୀର୍ଘ",
+   "roman": "dirgha",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "long (in time)"
+  },
+  {
+   "text": "ଅଧିକାର",
+   "roman": "adhikara",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "dominion, mastery"
+  },
+  {
+   "text": "ପଥିକ",
+   "roman": "pathika",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "wayfaring, traveling"
+  },
+  {
+   "text": "ଖୋଡା",
+   "roman": "khoda",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "torch, firebrand"
+  },
+  {
+   "text": "ଖୋଇ",
+   "roman": "khoi",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "习惯",
+   "gloss_en": "habit"
+  },
+  {
+   "text": "ଅଖାତ",
+   "roman": "akhata",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "a natural tank, a lake"
+  },
+  {
+   "text": "ପୂଜନ",
+   "roman": "pujana",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "worshipping"
+  },
+  {
+   "text": "ପୂଜା",
+   "roman": "puja",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "worship, homage, adoration"
+  },
+  {
+   "text": "ମଣ୍ଡପ",
+   "roman": "mandapa",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "寺",
+   "gloss_en": "temple"
+  },
+  {
+   "text": "ପ୍ରଣୟ",
+   "roman": "pranaya",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "friendly regard, friendship"
+  },
+  {
+   "text": "ପ୍ରଣତି",
+   "roman": "pranati",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "obeisance, bow, salutation"
+  },
+  {
+   "text": "ବର୍ଗ",
+   "roman": "barga",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "relinquishment"
+  },
+  {
+   "text": "ହିରୁଆଁ",
+   "roman": "hirua",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "horse gram"
+  },
+  {
+   "text": "ହିଙ୍ଗୁ",
+   "roman": "hingu",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "asafoetida"
+  },
+  {
+   "text": "କୋଷାତକ",
+   "roman": "kosataka",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "sponge gourd, Luffa acutangula"
+  },
+  {
+   "text": "ଜମ୍ବୁ",
+   "roman": "jambu",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "rose apple, Syzygium jambos"
+  },
+  {
+   "text": "ଚିତା",
+   "roman": "cita",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "烤箱",
+   "gloss_en": "oven"
+  },
+  {
+   "text": "ରଞ୍ଜ୍",
+   "roman": "ranj",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "愤怒",
+   "gloss_en": "anger, rage"
+  },
+  {
+   "text": "ମାରି",
+   "roman": "mari",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "plague, pestilence, a mortal epidemic"
+  },
+  {
+   "text": "ଏପିଡେମିକ୍",
+   "roman": "epidemik",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "epidemic"
+  },
+  {
+   "text": "ବିଭ୍ରାଟ",
+   "roman": "bibhrata",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "混",
+   "gloss_en": "confusion"
+  },
+  {
+   "text": "ଅଲାବୁ",
+   "roman": "alabu",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "bottle gourd"
+  },
+  {
+   "text": "ତୁମଡ଼ୀ",
+   "roman": "tumari",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "a bagpipe made of the bitter gourd"
+  },
+  {
+   "text": "ଅବଟ",
+   "roman": "abata",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "a pit in the ground"
+  },
+  {
+   "text": "ବଲ୍ଲରି",
+   "roman": "ballari",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "sprout, shoot"
+  },
+  {
+   "text": "ଉପଯନ୍ତା",
+   "roman": "upajanta",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "bridegroom, husband"
+  },
+  {
+   "text": "ବାରୁ",
+   "roman": "baru",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "马",
+   "gloss_en": "horse"
+  },
+  {
+   "text": "ଉଟ",
+   "roman": "uta",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "驼",
+   "gloss_en": "camel"
+  },
+  {
+   "text": "ଉଟଜ",
+   "roman": "utaja",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "hut made of leaves"
+  },
+  {
+   "text": "କାଠିପୋକ",
+   "roman": "kathipoka",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "stick insect"
+  },
+  {
+   "text": "ହୋଲ",
+   "roman": "hola",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "丸",
+   "gloss_en": "testicle"
+  },
+  {
+   "text": "ପ୍ରାଚୀନ",
+   "roman": "pracina",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "东部",
+   "gloss_en": "eastern"
+  },
+  {
+   "text": "ପ୍ରସିଦ୍ଧି",
+   "roman": "prasiddhi",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "fame, renown"
+  }
+ ]
+}

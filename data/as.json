@@ -1,0 +1,906 @@
+{
+ "lang": "as",
+ "name": "阿萨姆语",
+ "count": 136,
+ "entries": [
+  {
+   "text": "ৰাতি",
+   "roman": "rati",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "在夜间",
+   "gloss_en": "at night"
+  },
+  {
+   "text": "-টো",
+   "roman": "tu",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "The generic measure word, particularly in informal and colloquial usage."
+  },
+  {
+   "text": "খোজা",
+   "roman": "khuza",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "to ask (make a request)"
+  },
+  {
+   "text": "পেট",
+   "roman": "pet",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "腹部，胃",
+   "gloss_en": "belly, stomach, abdomen"
+  },
+  {
+   "text": "সিন্ধু",
+   "roman": "xindhu",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "海洋",
+   "gloss_en": "sea"
+  },
+  {
+   "text": "অন্ধ",
+   "roman": "ondho",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "盲人",
+   "gloss_en": "blind"
+  },
+  {
+   "text": "অন্ধবিশ্বাস",
+   "roman": "ondhobissax",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "blind faith"
+  },
+  {
+   "text": "গেলা",
+   "roman": "gela",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "rotten, decayed"
+  },
+  {
+   "text": "যা",
+   "roman": "za",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "to go, depart"
+  },
+  {
+   "text": "কানাডা",
+   "roman": "kanada",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "加拿大 (北美国家)",
+   "gloss_en": "Canada (a country in North America)"
+  },
+  {
+   "text": "আকাশ",
+   "roman": "akax",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "天空",
+   "gloss_en": "sky"
+  },
+  {
+   "text": "উপত্যকা",
+   "roman": "upoittoka",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "谷",
+   "gloss_en": "valley"
+  },
+  {
+   "text": "এই",
+   "roman": "ei",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "这",
+   "gloss_en": "this"
+  },
+  {
+   "text": "বস্তু",
+   "roman": "bostu",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "thing; object; item"
+  },
+  {
+   "text": "কৃষ্ণ",
+   "roman": "krisno",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "Krishna"
+  },
+  {
+   "text": "কাবুল",
+   "roman": "kabul",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "Kabul (the capital city of Afghanistan)"
+  },
+  {
+   "text": "আঙুল",
+   "roman": "anul",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "A finger's width in measure."
+  },
+  {
+   "text": "সফল",
+   "roman": "xophol",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "successful"
+  },
+  {
+   "text": "চিন্তা",
+   "roman": "sinta",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "想到",
+   "gloss_en": "thought"
+  },
+  {
+   "text": "এটা",
+   "roman": "eta",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "一个",
+   "gloss_en": "one"
+  },
+  {
+   "text": "উজবেকিস্তান",
+   "roman": "uzbekistan",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "乌兹别克斯坦 (中亚的一个国家)",
+   "gloss_en": "Uzbekistan (a country in Central Asia)"
+  },
+  {
+   "text": "কম্বোডিয়া",
+   "roman": "kombudia",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "Cambodia (a country in Southeast Asia)"
+  },
+  {
+   "text": "কলম্বিয়া",
+   "roman": "kolombia",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "哥伦比亚 (南美洲的一个国家)",
+   "gloss_en": "Colombia (a country in South America)"
+  },
+  {
+   "text": "গায়ানা",
+   "roman": "gayana",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "圭亚那 (南美洲的一个国家)",
+   "gloss_en": "Guyana (a country in South America)"
+  },
+  {
+   "text": "ঘানা",
+   "roman": "ghana",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "加纳 (西非的一个国家)",
+   "gloss_en": "Ghana (a country in West Africa)"
+  },
+  {
+   "text": "চিলি",
+   "roman": "sili",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "智利 (南美洲的一个国家)",
+   "gloss_en": "Chile (a country in South America)"
+  },
+  {
+   "text": "তাজিকিস্তান",
+   "roman": "tazikistan",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "塔吉克斯坦 (中亚的一个国家)",
+   "gloss_en": "Tajikistan (a country in Central Asia)"
+  },
+  {
+   "text": "বলিভিয়া",
+   "roman": "bolibhia",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "玻利维亚 (南美洲的一个国家)",
+   "gloss_en": "Bolivia (a country in South America)"
+  },
+  {
+   "text": "মেক্সিকো",
+   "roman": "meksiku",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "墨西哥 (北美国家)",
+   "gloss_en": "Mexico (a country in North America)"
+  },
+  {
+   "text": "কাঁচ",
+   "roman": "kas",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "玻璃",
+   "gloss_en": "glass"
+  },
+  {
+   "text": "টাকা",
+   "roman": "taka",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "Kamrupi form of টকা (toka)"
+  },
+  {
+   "text": "ডুবা",
+   "roman": "duba",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "淹没",
+   "gloss_en": "to drown"
+  },
+  {
+   "text": "কফি",
+   "roman": "kophi",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "咖啡",
+   "gloss_en": "coffee"
+  },
+  {
+   "text": "জাহাজ",
+   "roman": "zahaz",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "船舶",
+   "gloss_en": "ship"
+  },
+  {
+   "text": "সিংহ",
+   "roman": "xinho",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "狮子",
+   "gloss_en": "lion"
+  },
+  {
+   "text": "জ্ঞান",
+   "roman": "gyan",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "知识",
+   "gloss_en": "knowledge"
+  },
+  {
+   "text": "শূন্য",
+   "roman": "xuinno",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "零",
+   "gloss_en": "zero"
+  },
+  {
+   "text": "পাতা",
+   "roman": "pata",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "appointed, employed, hired"
+  },
+  {
+   "text": "চলচ্চিত্ৰ",
+   "roman": "solossitro",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "电影",
+   "gloss_en": "movie"
+  },
+  {
+   "text": "অয়স্কান্ত",
+   "roman": "oyoskanto",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "磁铁",
+   "gloss_en": "magnet"
+  },
+  {
+   "text": "মধুকৰ",
+   "roman": "modhukor",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "synonym of মৌমাখি (moumakhi)"
+  },
+  {
+   "text": "কুকুৰ",
+   "roman": "kukur",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "狗",
+   "gloss_en": "dog"
+  },
+  {
+   "text": "আৰু",
+   "roman": "aru",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "更多",
+   "gloss_en": "more"
+  },
+  {
+   "text": "ফুট",
+   "roman": "phut",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "点",
+   "gloss_en": "dot, point"
+  },
+  {
+   "text": "দুৱাৰ",
+   "roman": "duar",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "门",
+   "gloss_en": "door"
+  },
+  {
+   "text": "চেনি",
+   "roman": "seni",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "糖",
+   "gloss_en": "sugar"
+  },
+  {
+   "text": "চুৰা",
+   "roman": "sura",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "糖",
+   "gloss_en": "sugar"
+  },
+  {
+   "text": "চিঠি",
+   "roman": "sithi",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "函 (书面消息)",
+   "gloss_en": "letter (written message)"
+  },
+  {
+   "text": "বাল্টি",
+   "roman": "balti",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "桶",
+   "gloss_en": "bucket"
+  },
+  {
+   "text": "দাড়ি",
+   "roman": "dari",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "胡须",
+   "gloss_en": "beard"
+  },
+  {
+   "text": "নিগনি",
+   "roman": "nigoni",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "鼠标",
+   "gloss_en": "mouse"
+  },
+  {
+   "text": "ডালিম",
+   "roman": "dalim",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "石榴",
+   "gloss_en": "pomegranate"
+  },
+  {
+   "text": "নখ",
+   "roman": "nokh",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "nail (of a hand or toe)"
+  },
+  {
+   "text": "থাম",
+   "roman": "tham",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "post, pillar, column, pole"
+  },
+  {
+   "text": "গম",
+   "roman": "gom",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "inkling, indication"
+  },
+  {
+   "text": "মানচিত্ৰ",
+   "roman": "mansitro",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "图",
+   "gloss_en": "map"
+  },
+  {
+   "text": "তবলা",
+   "roman": "tobola",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "tabla"
+  },
+  {
+   "text": "স্বামী",
+   "roman": "sami",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "丈夫",
+   "gloss_en": "husband"
+  },
+  {
+   "text": "চামুচ",
+   "roman": "samus",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "子",
+   "gloss_en": "spoon"
+  },
+  {
+   "text": "যুদ্ধ",
+   "roman": "zuddho",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "war, battle, combat"
+  },
+  {
+   "text": "ঘড়ী",
+   "roman": "ghori",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "时间",
+   "gloss_en": "clock"
+  },
+  {
+   "text": "বিষ",
+   "roman": "bix",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "疼痛",
+   "gloss_en": "pain, ache"
+  },
+  {
+   "text": "পানী",
+   "roman": "pani",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "water, H₂O"
+  },
+  {
+   "text": "কবি",
+   "roman": "kobi",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "cabbage, cauliflower"
+  },
+  {
+   "text": "শাক",
+   "roman": "xak",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "leaf vegetable"
+  },
+  {
+   "text": "অসম",
+   "roman": "oxom",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "Assam (a state in northeastern India)"
+  },
+  {
+   "text": "ভাৰতীয়-আৰ্য",
+   "roman": "bharotiyo-arjo",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "Indo-Aryan"
+  },
+  {
+   "text": "পূৰ্বীয়",
+   "roman": "purbiyo",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "东部",
+   "gloss_en": "eastern"
+  },
+  {
+   "text": "অসমীয়াভাষী",
+   "roman": "oxomiyabhaxi",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "Assamese-speaking"
+  },
+  {
+   "text": "লোক",
+   "roman": "luk",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "个人",
+   "gloss_en": "person"
+  },
+  {
+   "text": "বৰ্তমান",
+   "roman": "bortoman",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "current, present; present-day"
+  },
+  {
+   "text": "কোটি",
+   "roman": "kuti",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "crore"
+  },
+  {
+   "text": "প্ৰথম",
+   "roman": "prothom",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "首先",
+   "gloss_en": "first"
+  },
+  {
+   "text": "ঋষি",
+   "roman": "rixi",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "rishi"
+  },
+  {
+   "text": "আপোনাৰ",
+   "roman": "apunar",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "genitive of আপুনি (apuni), your"
+  },
+  {
+   "text": "তোমাৰ",
+   "roman": "tumar",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "genitive of তুমি (tumi)"
+  },
+  {
+   "text": "ভালে",
+   "roman": "bhale",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "现在",
+   "gloss_en": "well"
+  },
+  {
+   "text": "মোৰ",
+   "roman": "mur",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "genitive of মই (moi)"
+  },
+  {
+   "text": "কণ্ঠশিল্পী",
+   "roman": "konthoxilpi",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "歌手",
+   "gloss_en": "singer"
+  },
+  {
+   "text": "প্ৰসিদ্ধ",
+   "roman": "proxiddho",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "famous, renowned, well-known"
+  },
+  {
+   "text": "শৌচালয়",
+   "roman": "xousaloy",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "toilet, latrine, privy, lavatory"
+  },
+  {
+   "text": "পইচা",
+   "roman": "poisa",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "钱",
+   "gloss_en": "money"
+  },
+  {
+   "text": "ভৌগোলিক",
+   "roman": "bhougulik",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "geographical"
+  },
+  {
+   "text": "ৰাজ্য",
+   "roman": "raizzo",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "state (division of a country)"
+  },
+  {
+   "text": "স্বতন্ত্ৰ",
+   "roman": "sbotontro",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "independent, self-governing"
+  },
+  {
+   "text": "ৰাষ্ট্ৰ",
+   "roman": "rastro",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "各国",
+   "gloss_en": "country"
+  },
+  {
+   "text": "চৰকাৰী",
+   "roman": "sorkari",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "governmental, official"
+  },
+  {
+   "text": "সোমবাৰ",
+   "roman": "xumbar",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "星期一",
+   "gloss_en": "Monday"
+  },
+  {
+   "text": "পৃথিৱী",
+   "roman": "prithiwi",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "地球",
+   "gloss_en": "Earth"
+  },
+  {
+   "text": "জীৱন",
+   "roman": "ziwon",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "生命",
+   "gloss_en": "life"
+  },
+  {
+   "text": "তাম",
+   "roman": "tam",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "铜",
+   "gloss_en": "copper"
+  },
+  {
+   "text": "দাস",
+   "roman": "dax",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "奴隶",
+   "gloss_en": "slave"
+  },
+  {
+   "text": "ডাক",
+   "roman": "dak",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "post"
+  },
+  {
+   "text": "আটা",
+   "roman": "ata",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "面粉",
+   "gloss_en": "flour"
+  },
+  {
+   "text": "চিকা",
+   "roman": "sika",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "Asian house shrew (Suncus murinus)"
+  },
+  {
+   "text": "তই",
+   "roman": "toi",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "you (singular; very familiar, inferior)"
+  },
+  {
+   "text": "তাত",
+   "roman": "tat",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "在那里",
+   "gloss_en": "there"
+  },
+  {
+   "text": "চান",
+   "roman": "san",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "月亮",
+   "gloss_en": "moon"
+  },
+  {
+   "text": "-নি",
+   "roman": "ni",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "a suffix meaning plantation"
+  },
+  {
+   "text": "হাজাৰ",
+   "roman": "hazar",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "千万",
+   "gloss_en": "thousand"
+  },
+  {
+   "text": "কাই",
+   "roman": "kai",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "谁",
+   "gloss_en": "who"
+  },
+  {
+   "text": "কেনে",
+   "roman": "kene",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "如何",
+   "gloss_en": "how"
+  },
+  {
+   "text": "বছৰ",
+   "roman": "bosor",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "年",
+   "gloss_en": "year"
+  },
+  {
+   "text": "তেৰ",
+   "roman": "tero",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "十三个",
+   "gloss_en": "thirteen"
+  },
+  {
+   "text": "তলা",
+   "roman": "tola",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "锁",
+   "gloss_en": "lock"
+  },
+  {
+   "text": "মহানগৰ",
+   "roman": "mohanogor",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "城市",
+   "gloss_en": "metropolis"
+  },
+  {
+   "text": "লোকপিয়ল",
+   "roman": "lukopiyol",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "人口普查",
+   "gloss_en": "census"
+  },
+  {
+   "text": "জনসংখ্যা",
+   "roman": "zonoxonkhya",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "人口",
+   "gloss_en": "population"
+  },
+  {
+   "text": "সংগীত",
+   "roman": "xonggit",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "音乐",
+   "gloss_en": "music"
+  },
+  {
+   "text": "অন্তৰ্জাল",
+   "roman": "ontorzal",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "internet"
+  },
+  {
+   "text": "বেতাঁৰ",
+   "roman": "betar",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "wireless"
+  },
+  {
+   "text": "ফলন",
+   "roman": "pholon",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "功能",
+   "gloss_en": "function"
+  },
+  {
+   "text": "কুৰুং",
+   "roman": "kurung",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "a gorge"
+  },
+  {
+   "text": "টেবিল",
+   "roman": "tebil",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "table (furniture)"
+  },
+  {
+   "text": "চাৰি",
+   "roman": "sari",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "其他",
+   "gloss_en": "four"
+  },
+  {
+   "text": "দোস্ত",
+   "roman": "dust",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "朋友",
+   "gloss_en": "friend"
+  },
+  {
+   "text": "দাঁতোন",
+   "roman": "datun",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "牙刷",
+   "gloss_en": "toothbrush"
+  },
+  {
+   "text": "গৰু",
+   "roman": "goru",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "cattle, cow"
+  },
+  {
+   "text": "গাহৰি",
+   "roman": "gahori",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "pig, boar, hog"
+  },
+  {
+   "text": "জীৱবিজ্ঞান",
+   "roman": "ziwobiggan",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "生物学",
+   "gloss_en": "biology"
+  },
+  {
+   "text": "প্ৰাণী",
+   "roman": "prani",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "living being"
+  },
+  {
+   "text": "কোষ",
+   "roman": "kux",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "细胞",
+   "gloss_en": "cell"
+  },
+  {
+   "text": "বিষাণু",
+   "roman": "bixanu",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "病毒",
+   "gloss_en": "virus"
+  },
+  {
+   "text": "ঘোঁৰা",
+   "roman": "ghura",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "马",
+   "gloss_en": "horse"
+  },
+  {
+   "text": "মেকুৰী",
+   "roman": "mekuri",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "猫",
+   "gloss_en": "cat"
+  },
+  {
+   "text": "বাদুলি",
+   "roman": "baduli",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "蝙蝠",
+   "gloss_en": "bat"
+  },
+  {
+   "text": "বন-ৰৌ",
+   "roman": "bon-rou",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "pangolin"
+  },
+  {
+   "text": "হিন্দুস্তান",
+   "roman": "hindustan",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "印度",
+   "gloss_en": "India"
+  },
+  {
+   "text": "হাঁওফাঁও",
+   "roman": "hauphau",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "肺部",
+   "gloss_en": "lung"
+  },
+  {
+   "text": "জিভা",
+   "roman": "zibha",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "语言",
+   "gloss_en": "tongue"
+  },
+  {
+   "text": "স্বাদকলি",
+   "roman": "sadkoli",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "tastebud"
+  },
+  {
+   "text": "চকু",
+   "roman": "soku",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "眼睛",
+   "gloss_en": "eye"
+  },
+  {
+   "text": "তেজ",
+   "roman": "tez",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "血",
+   "gloss_en": "blood"
+  },
+  {
+   "text": "ধান",
+   "roman": "dhan",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "paddy, rice (unhusked)"
+  },
+  {
+   "text": "সোনালী",
+   "roman": "xunali",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "golden, gilded"
+  },
+  {
+   "text": "তিল",
+   "roman": "til",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "Very small quantity."
+  }
+ ]
+}

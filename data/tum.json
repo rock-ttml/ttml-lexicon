@@ -1,0 +1,890 @@
+{
+ "lang": "tum",
+ "name": "通布卡语",
+ "count": 134,
+ "entries": [
+  {
+   "text": "u-",
+   "roman": "u",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "2nd person singular subject concord. Translates as thou or you (singular or informal)."
+  },
+  {
+   "text": "mama",
+   "roman": "mama",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "mother, mom"
+  },
+  {
+   "text": "li",
+   "roman": "li",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "成为",
+   "gloss_en": "to be"
+  },
+  {
+   "text": "baba",
+   "roman": "baba",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "给孩子生孩子",
+   "gloss_en": "to give birth"
+  },
+  {
+   "text": "oca",
+   "roman": "oca",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "to burn, to roast"
+  },
+  {
+   "text": "kuya",
+   "roman": "kuya",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "-ya 的不定式",
+   "gloss_en": "infinitive of -ya."
+  },
+  {
+   "text": "kura",
+   "roman": "kura",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "增长",
+   "gloss_en": "to grow"
+  },
+  {
+   "text": "suru",
+   "roman": "suru",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "牛奶",
+   "gloss_en": "milk"
+  },
+  {
+   "text": "bana",
+   "roman": "bana",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "ŵana 的另一种拼写",
+   "gloss_en": "alternative spelling of ŵana."
+  },
+  {
+   "text": "kama",
+   "roman": "kama",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "压缩",
+   "gloss_en": "to squeeze"
+  },
+  {
+   "text": "bira",
+   "roman": "bira",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "to sink (in water)"
+  },
+  {
+   "text": "gula",
+   "roman": "gula",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "购买",
+   "gloss_en": "to buy"
+  },
+  {
+   "text": "-i",
+   "roman": "i",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "Forms agent nouns from verbs"
+  },
+  {
+   "text": "ya",
+   "roman": "ya",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "走了",
+   "gloss_en": "to go"
+  },
+  {
+   "text": "lota",
+   "roman": "lota",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "梦见",
+   "gloss_en": "to dream"
+  },
+  {
+   "text": "jira",
+   "roman": "jira",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "无知",
+   "gloss_en": "ignorant"
+  },
+  {
+   "text": "lipa",
+   "roman": "lipa",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "支付",
+   "gloss_en": "to pay"
+  },
+  {
+   "text": "ruta",
+   "roman": "ruta",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "走了",
+   "gloss_en": "to go"
+  },
+  {
+   "text": "Mande",
+   "roman": "mande",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "星期一",
+   "gloss_en": "Monday"
+  },
+  {
+   "text": "Juni",
+   "roman": "juni",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "六月",
+   "gloss_en": "June"
+  },
+  {
+   "text": "Luka",
+   "roman": "luka",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "Luke"
+  },
+  {
+   "text": "koma",
+   "roman": "koma",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "杀人",
+   "gloss_en": "to kill"
+  },
+  {
+   "text": "uta",
+   "roman": "uta",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "bow (for arrows)"
+  },
+  {
+   "text": "teta",
+   "roman": "teta",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "撒谎",
+   "gloss_en": "to lie"
+  },
+  {
+   "text": "mwaka",
+   "roman": "mwaka",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "很久以前",
+   "gloss_en": "long ago"
+  },
+  {
+   "text": "ata",
+   "roman": "ata",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "创造",
+   "gloss_en": "to create"
+  },
+  {
+   "text": "moto",
+   "roman": "moto",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "燃烧",
+   "gloss_en": "fire"
+  },
+  {
+   "text": "tako",
+   "roman": "tako",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "子",
+   "gloss_en": "buttock"
+  },
+  {
+   "text": "wa",
+   "roman": "wa",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "Class 1 inflected form of -a."
+  },
+  {
+   "text": "kansa",
+   "roman": "kansa",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "癌症",
+   "gloss_en": "cancer"
+  },
+  {
+   "text": "-ana",
+   "roman": "ana",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "reciprocal suffix, each other"
+  },
+  {
+   "text": "kuru",
+   "roman": "kuru",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "很大",
+   "gloss_en": "big"
+  },
+  {
+   "text": "yeni",
+   "roman": "yeni",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "奇怪的",
+   "gloss_en": "strange"
+  },
+  {
+   "text": "tatu",
+   "roman": "tatu",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "其他",
+   "gloss_en": "three"
+  },
+  {
+   "text": "ti-",
+   "roman": "ti",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "1st person plural subject concord, we."
+  },
+  {
+   "text": "ose",
+   "roman": "ose",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "所有的",
+   "gloss_en": "all"
+  },
+  {
+   "text": "Rute",
+   "roman": "rute",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "Ruth"
+  },
+  {
+   "text": "bulu",
+   "roman": "bulu",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "驴子",
+   "gloss_en": "donkey"
+  },
+  {
+   "text": "ngoma",
+   "roman": "ngoma",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "玉米",
+   "gloss_en": "maize, corn"
+  },
+  {
+   "text": "mutu",
+   "roman": "mutu",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "头",
+   "gloss_en": "head"
+  },
+  {
+   "text": "katundu",
+   "roman": "katundu",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "possessions"
+  },
+  {
+   "text": "ota",
+   "roman": "ota",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "to warm oneself at a fire"
+  },
+  {
+   "text": "bele",
+   "roman": "bele",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "乳腺",
+   "gloss_en": "breast"
+  },
+  {
+   "text": "boma",
+   "roman": "boma",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "a walled enclosure"
+  },
+  {
+   "text": "mbuzi",
+   "roman": "mbuzi",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "羊",
+   "gloss_en": "goat"
+  },
+  {
+   "text": "mitu",
+   "roman": "mitu",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "mutu 的复数",
+   "gloss_en": "plural of mutu."
+  },
+  {
+   "text": "cimasa",
+   "roman": "cimasa",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "eczema"
+  },
+  {
+   "text": "Lilongwe",
+   "roman": "lilongwe",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "the capital city of Malawi."
+  },
+  {
+   "text": "anula",
+   "roman": "anula",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "reversive of -anika"
+  },
+  {
+   "text": "mino",
+   "roman": "mino",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "jino 的复数",
+   "gloss_en": "plural of jino"
+  },
+  {
+   "text": "sumu",
+   "roman": "sumu",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "曲子",
+   "gloss_en": "song"
+  },
+  {
+   "text": "tondo",
+   "roman": "tondo",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "small edible bush rat"
+  },
+  {
+   "text": "maso",
+   "roman": "maso",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "jiso 的复数",
+   "gloss_en": "plural of jiso."
+  },
+  {
+   "text": "seka",
+   "roman": "seka",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "笑",
+   "gloss_en": "laugh"
+  },
+  {
+   "text": "nkhukutemwa",
+   "roman": "nkhukutemwa",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "我爱你",
+   "gloss_en": "I love you"
+  },
+  {
+   "text": "Israele",
+   "roman": "israele",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "男性名字",
+   "gloss_en": "a male given name from Hebrew"
+  },
+  {
+   "text": "enda",
+   "roman": "enda",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "走路",
+   "gloss_en": "to walk"
+  },
+  {
+   "text": "tanta",
+   "roman": "tanta",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "to cross a stream using stepping stones."
+  },
+  {
+   "text": "lenga",
+   "roman": "lenga",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "创造",
+   "gloss_en": "to create"
+  },
+  {
+   "text": "dazi",
+   "roman": "dazi",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "太阳",
+   "gloss_en": "sun"
+  },
+  {
+   "text": "tulo",
+   "roman": "tulo",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "睡觉",
+   "gloss_en": "sleep"
+  },
+  {
+   "text": "gona",
+   "roman": "gona",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "躺下",
+   "gloss_en": "to lie down"
+  },
+  {
+   "text": "pya",
+   "roman": "pya",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "新的",
+   "gloss_en": "new"
+  },
+  {
+   "text": "vina",
+   "roman": "vina",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "舞蹈",
+   "gloss_en": "dance"
+  },
+  {
+   "text": "Mika",
+   "roman": "mika",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "Micah"
+  },
+  {
+   "text": "kuvina",
+   "roman": "kuvina",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "-vina 的不定式",
+   "gloss_en": "infinitive of -vina."
+  },
+  {
+   "text": "-ve",
+   "roman": "ve",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "Suffix that negates the verb."
+  },
+  {
+   "text": "maji",
+   "roman": "maji",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "水",
+   "gloss_en": "water"
+  },
+  {
+   "text": "usiku",
+   "roman": "usiku",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "晚上",
+   "gloss_en": "night"
+  },
+  {
+   "text": "iba",
+   "roman": "iba",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "偷窃",
+   "gloss_en": "to steal"
+  },
+  {
+   "text": "nyumba",
+   "roman": "nyumba",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "房子",
+   "gloss_en": "house"
+  },
+  {
+   "text": "n-",
+   "roman": "n",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "Class 9 noun prefix."
+  },
+  {
+   "text": "nayi",
+   "roman": "nayi",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "其他",
+   "gloss_en": "four"
+  },
+  {
+   "text": "woko",
+   "roman": "woko",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "手",
+   "gloss_en": "hand"
+  },
+  {
+   "text": "panga",
+   "roman": "panga",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "制造",
+   "gloss_en": "to make"
+  },
+  {
+   "text": "moza",
+   "roman": "moza",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "一个",
+   "gloss_en": "one"
+  },
+  {
+   "text": "Efeso",
+   "roman": "efeso",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "Ephesus"
+  },
+  {
+   "text": "amba",
+   "roman": "amba",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "to begin, to commence"
+  },
+  {
+   "text": "towa",
+   "roman": "towa",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "为了美丽",
+   "gloss_en": "to be beautiful"
+  },
+  {
+   "text": "zina",
+   "roman": "zina",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "名称",
+   "gloss_en": "name"
+  },
+  {
+   "text": "ku-",
+   "roman": "ku",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "Class 15 noun prefix."
+  },
+  {
+   "text": "makutu",
+   "roman": "makutu",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "khutu (“ear”) 的复数",
+   "gloss_en": "plural of khutu (“ear”)."
+  },
+  {
+   "text": "pa-",
+   "roman": "pa",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "Class 16 noun prefix."
+  },
+  {
+   "text": "njala",
+   "roman": "njala",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "饥荒",
+   "gloss_en": "famine"
+  },
+  {
+   "text": "mwezi",
+   "roman": "mwezi",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "月亮",
+   "gloss_en": "moon"
+  },
+  {
+   "text": "Kanani",
+   "roman": "kanani",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "Canaan"
+  },
+  {
+   "text": "ng'ombe",
+   "roman": "ng'ombe",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "cow, ox"
+  },
+  {
+   "text": "anika",
+   "roman": "anika",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "to spread out to dry (clothes, flour)"
+  },
+  {
+   "text": "lingana",
+   "roman": "lingana",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "to be like"
+  },
+  {
+   "text": "jembe",
+   "roman": "jembe",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "如何",
+   "gloss_en": "hoe"
+  },
+  {
+   "text": "mboni",
+   "roman": "mboni",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "the pupil of the eye."
+  },
+  {
+   "text": "nyonga",
+   "roman": "nyonga",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "pelvis, hip bone"
+  },
+  {
+   "text": "-a-",
+   "roman": "a",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "Forms the recent past tense."
+  },
+  {
+   "text": "-mu-",
+   "roman": "mu",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "Class 1 object concord."
+  },
+  {
+   "text": "ndege",
+   "roman": "ndege",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "aeroplane, airplane, aircraft"
+  },
+  {
+   "text": "jino",
+   "roman": "jino",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "牙",
+   "gloss_en": "tooth"
+  },
+  {
+   "text": "Malaki",
+   "roman": "malaki",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "Malachi"
+  },
+  {
+   "text": "mwa",
+   "roman": "mwa",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "喝酒",
+   "gloss_en": "to drink"
+  },
+  {
+   "text": "phiri",
+   "roman": "phiri",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "山",
+   "gloss_en": "hill"
+  },
+  {
+   "text": "mwana",
+   "roman": "mwana",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "儿童",
+   "gloss_en": "child"
+  },
+  {
+   "text": "ka-",
+   "roman": "ka",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "Class 12 subject concord."
+  },
+  {
+   "text": "muzungu",
+   "roman": "muzungu",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "European, white man"
+  },
+  {
+   "text": "-wa",
+   "roman": "wa",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "Forms passive verbs."
+  },
+  {
+   "text": "fumu",
+   "roman": "fumu",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "总裁",
+   "gloss_en": "chief"
+  },
+  {
+   "text": "ng'amba",
+   "roman": "ng'amba",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "break in the rains of dry weather."
+  },
+  {
+   "text": "imba",
+   "roman": "imba",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "唱歌",
+   "gloss_en": "to sing"
+  },
+  {
+   "text": "yayi",
+   "roman": "yayi",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "没有",
+   "gloss_en": "no"
+  },
+  {
+   "text": "mu-",
+   "roman": "mu",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "2nd person plural subject concord."
+  },
+  {
+   "text": "ni-",
+   "roman": "ni",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "1st person singular subject concord, I"
+  },
+  {
+   "text": "zovu",
+   "roman": "zovu",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "象",
+   "gloss_en": "elephant"
+  },
+  {
+   "text": "uyu",
+   "roman": "uyu",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "Class 1 demonstrative, this"
+  },
+  {
+   "text": "li-",
+   "roman": "li",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "Class 5 subject concord."
+  },
+  {
+   "text": "lu-",
+   "roman": "lu",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "Class 11 noun prefix."
+  },
+  {
+   "text": "ba-",
+   "roman": "ba",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "ŵa- 的另一种拼写",
+   "gloss_en": "alternative spelling of ŵa-"
+  },
+  {
+   "text": "zi-",
+   "roman": "zi",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "Class 10 subject concord."
+  },
+  {
+   "text": "wu-",
+   "roman": "wu",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "Class 3 subject concord."
+  },
+  {
+   "text": "yi-",
+   "roman": "yi",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "Class 4 subject concord."
+  },
+  {
+   "text": "wa-",
+   "roman": "wa",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "Class 1 subject concord."
+  },
+  {
+   "text": "ya-",
+   "roman": "ya",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "Class 4 possessive concord."
+  },
+  {
+   "text": "la-",
+   "roman": "la",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "Class 5 possessive concords."
+  },
+  {
+   "text": "mi-",
+   "roman": "mi",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "Class 4 noun prefix."
+  },
+  {
+   "text": "ma-",
+   "roman": "ma",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "Class 6 noun prefix."
+  },
+  {
+   "text": "fwa",
+   "roman": "fwa",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "为了死",
+   "gloss_en": "to die."
+  },
+  {
+   "text": "mazina",
+   "roman": "mazina",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "zina 的复数",
+   "gloss_en": "plural of zina."
+  },
+  {
+   "text": "lya",
+   "roman": "lya",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "吃饭",
+   "gloss_en": "to eat"
+  },
+  {
+   "text": "caka",
+   "roman": "caka",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "年",
+   "gloss_en": "year"
+  },
+  {
+   "text": "Yohane",
+   "roman": "yohane",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "约翰",
+   "gloss_en": "John"
+  },
+  {
+   "text": "vi-",
+   "roman": "vi",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "Class 8 noun prefix."
+  },
+  {
+   "text": "nyimbo",
+   "roman": "nyimbo",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "蚊子",
+   "gloss_en": "mosquito"
+  },
+  {
+   "text": "matako",
+   "roman": "matako",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "tako (“buttock”) 的复数",
+   "gloss_en": "plural of tako (“buttock”)."
+  },
+  {
+   "text": "bazungu",
+   "roman": "bazungu",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "ŵazungu 的另一种拼写",
+   "gloss_en": "alternative spelling of ŵazungu."
+  },
+  {
+   "text": "ulendo",
+   "roman": "ulendo",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "旅行",
+   "gloss_en": "journey"
+  },
+  {
+   "text": "jima",
+   "roman": "jima",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "挖掘",
+   "gloss_en": "to dig"
+  },
+  {
+   "text": "Mariko",
+   "roman": "mariko",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "Mark"
+  }
+ ]
+}

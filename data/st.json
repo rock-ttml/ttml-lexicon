@@ -1,0 +1,996 @@
+{
+ "lang": "st",
+ "name": "塞索托语",
+ "count": 147,
+ "entries": [
+  {
+   "text": "be",
+   "roman": "be",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "坏",
+   "gloss_en": "bad"
+  },
+  {
+   "text": "hole",
+   "roman": "hole",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "远远",
+   "gloss_en": "far away"
+  },
+  {
+   "text": "re",
+   "roman": "re",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "为了说",
+   "gloss_en": "to say"
+  },
+  {
+   "text": "rata",
+   "roman": "rata",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "爱上",
+   "gloss_en": "to love"
+  },
+  {
+   "text": "pula",
+   "roman": "pula",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "雨",
+   "gloss_en": "rain"
+  },
+  {
+   "text": "aha",
+   "roman": "aha",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "建造",
+   "gloss_en": "to build"
+  },
+  {
+   "text": "ha",
+   "roman": "ha",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "如果",
+   "gloss_en": "if"
+  },
+  {
+   "text": "kopa",
+   "roman": "kopa",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "问问",
+   "gloss_en": "to ask"
+  },
+  {
+   "text": "moo",
+   "roman": "moo",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "there; distal demonstrative adverb."
+  },
+  {
+   "text": "eta",
+   "roman": "eta",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "走路",
+   "gloss_en": "to walk"
+  },
+  {
+   "text": "tau",
+   "roman": "tau",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "狮子",
+   "gloss_en": "lion"
+  },
+  {
+   "text": "ja",
+   "roman": "ja",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "吃饭",
+   "gloss_en": "to eat"
+  },
+  {
+   "text": "ela",
+   "roman": "ela",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "流动",
+   "gloss_en": "to flow"
+  },
+  {
+   "text": "hola",
+   "roman": "hola",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "增长",
+   "gloss_en": "to grow"
+  },
+  {
+   "text": "nya",
+   "roman": "nya",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "to excrete, to defecate"
+  },
+  {
+   "text": "raha",
+   "roman": "raha",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "球",
+   "gloss_en": "to kick"
+  },
+  {
+   "text": "loma",
+   "roman": "loma",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "咬人",
+   "gloss_en": "to bite"
+  },
+  {
+   "text": "di-",
+   "roman": "di",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "Class 8 noun prefix."
+  },
+  {
+   "text": "nama",
+   "roman": "nama",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "肉类",
+   "gloss_en": "meat, flesh"
+  },
+  {
+   "text": "pelo",
+   "roman": "pelo",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "灵魂",
+   "gloss_en": "heart"
+  },
+  {
+   "text": "mona",
+   "roman": "mona",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "here; proximal demonstrative adverb."
+  },
+  {
+   "text": "kula",
+   "roman": "kula",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "to be sick/ill"
+  },
+  {
+   "text": "noha",
+   "roman": "noha",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "蛇",
+   "gloss_en": "snake"
+  },
+  {
+   "text": "pere",
+   "roman": "pere",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "马",
+   "gloss_en": "horse"
+  },
+  {
+   "text": "bina",
+   "roman": "bina",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "唱歌",
+   "gloss_en": "to sing"
+  },
+  {
+   "text": "nyala",
+   "roman": "nyala",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "结婚",
+   "gloss_en": "to marry"
+  },
+  {
+   "text": "tala",
+   "roman": "tala",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "绿色",
+   "gloss_en": "green"
+  },
+  {
+   "text": "araba",
+   "roman": "araba",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "to answer"
+  },
+  {
+   "text": "pela",
+   "roman": "pela",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "hyrax"
+  },
+  {
+   "text": "sia",
+   "roman": "sia",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "离开",
+   "gloss_en": "to leave"
+  },
+  {
+   "text": "bo-",
+   "roman": "bo",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "Class 14 noun prefix."
+  },
+  {
+   "text": "bela",
+   "roman": "bela",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "to boil (something)"
+  },
+  {
+   "text": "bona",
+   "roman": "bona",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "看到",
+   "gloss_en": "to see"
+  },
+  {
+   "text": "ya",
+   "roman": "ya",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "走了",
+   "gloss_en": "to go"
+  },
+  {
+   "text": "rua",
+   "roman": "rua",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "成为富人",
+   "gloss_en": "to be rich"
+  },
+  {
+   "text": "bula",
+   "roman": "bula",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "开放",
+   "gloss_en": "to open"
+  },
+  {
+   "text": "morena",
+   "roman": "morena",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "lord, chief, master, king"
+  },
+  {
+   "text": "ruta",
+   "roman": "ruta",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "学习",
+   "gloss_en": "to learn"
+  },
+  {
+   "text": "hebe",
+   "roman": "hebe",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "Signifies silence."
+  },
+  {
+   "text": "reka",
+   "roman": "reka",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "购买",
+   "gloss_en": "to buy"
+  },
+  {
+   "text": "oma",
+   "roman": "oma",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "to be dry"
+  },
+  {
+   "text": "nka",
+   "roman": "nka",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "接收",
+   "gloss_en": "to take"
+  },
+  {
+   "text": "sera",
+   "roman": "sera",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "敌人",
+   "gloss_en": "enemy"
+  },
+  {
+   "text": "nare",
+   "roman": "nare",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "牛牛",
+   "gloss_en": "buffalo"
+  },
+  {
+   "text": "pitsa",
+   "roman": "pitsa",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "的",
+   "gloss_en": "cooking pot"
+  },
+  {
+   "text": "falla",
+   "roman": "falla",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "to emigrate"
+  },
+  {
+   "text": "mathe",
+   "roman": "mathe",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "唾液",
+   "gloss_en": "saliva"
+  },
+  {
+   "text": "bala",
+   "roman": "bala",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "阅读",
+   "gloss_en": "to read"
+  },
+  {
+   "text": "lata",
+   "roman": "lata",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "to fetch"
+  },
+  {
+   "text": "ata",
+   "roman": "ata",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "增加，乘以",
+   "gloss_en": "to increase, to multiply"
+  },
+  {
+   "text": "ema",
+   "roman": "ema",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "站立",
+   "gloss_en": "to stand"
+  },
+  {
+   "text": "motsu",
+   "roman": "motsu",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "箭头",
+   "gloss_en": "arrow"
+  },
+  {
+   "text": "hapa",
+   "roman": "hapa",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "为了赢得",
+   "gloss_en": "to win"
+  },
+  {
+   "text": "wa",
+   "roman": "wa",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "跌倒",
+   "gloss_en": "to fall"
+  },
+  {
+   "text": "pina",
+   "roman": "pina",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "曲子",
+   "gloss_en": "song"
+  },
+  {
+   "text": "loka",
+   "roman": "loka",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "to be right"
+  },
+  {
+   "text": "fofa",
+   "roman": "fofa",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "飞行",
+   "gloss_en": "to fly"
+  },
+  {
+   "text": "busa",
+   "roman": "busa",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "to govern"
+  },
+  {
+   "text": "seno",
+   "roman": "seno",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "饮料",
+   "gloss_en": "beverage"
+  },
+  {
+   "text": "hata",
+   "roman": "hata",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "走进",
+   "gloss_en": "to step on"
+  },
+  {
+   "text": "jala",
+   "roman": "jala",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "to plant, to sow"
+  },
+  {
+   "text": "buka",
+   "roman": "buka",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "书籍",
+   "gloss_en": "book"
+  },
+  {
+   "text": "roka",
+   "roman": "roka",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "接",
+   "gloss_en": "to sew"
+  },
+  {
+   "text": "le-",
+   "roman": "le",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "Class 5 noun prefix."
+  },
+  {
+   "text": "ngoma",
+   "roman": "ngoma",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "to clasp, to buckle"
+  },
+  {
+   "text": "dijo",
+   "roman": "dijo",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "食物",
+   "gloss_en": "food"
+  },
+  {
+   "text": "lapa",
+   "roman": "lapa",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "饿着",
+   "gloss_en": "to be hungry"
+  },
+  {
+   "text": "hama",
+   "roman": "hama",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "牛奶",
+   "gloss_en": "to milk"
+  },
+  {
+   "text": "leka",
+   "roman": "leka",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "to attempt"
+  },
+  {
+   "text": "kaka",
+   "roman": "kaka",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "to excrete, to defecate"
+  },
+  {
+   "text": "lema",
+   "roman": "lema",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "to farm, to cultivate"
+  },
+  {
+   "text": "fela",
+   "roman": "fela",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "只有",
+   "gloss_en": "only"
+  },
+  {
+   "text": "lona",
+   "roman": "lona",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "you all"
+  },
+  {
+   "text": "bata",
+   "roman": "bata",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "寒冷",
+   "gloss_en": "to be cold"
+  },
+  {
+   "text": "besa",
+   "roman": "besa",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "to roast"
+  },
+  {
+   "text": "modula",
+   "roman": "modula",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "粉末",
+   "gloss_en": "pollen"
+  },
+  {
+   "text": "temo",
+   "roman": "temo",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "农业",
+   "gloss_en": "agriculture"
+  },
+  {
+   "text": "ella",
+   "roman": "ella",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "to move towards"
+  },
+  {
+   "text": "boya",
+   "roman": "boya",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "返回",
+   "gloss_en": "to return"
+  },
+  {
+   "text": "alosa",
+   "roman": "alosa",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "群群",
+   "gloss_en": "to herd"
+  },
+  {
+   "text": "rara",
+   "roman": "rara",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "to be entwined"
+  },
+  {
+   "text": "kobo",
+   "roman": "kobo",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "毯子",
+   "gloss_en": "blanket"
+  },
+  {
+   "text": "thebe",
+   "roman": "thebe",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "盾牌",
+   "gloss_en": "shield"
+  },
+  {
+   "text": "mena",
+   "roman": "mena",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "折叠",
+   "gloss_en": "to fold"
+  },
+  {
+   "text": "hoa",
+   "roman": "hoa",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "喊",
+   "gloss_en": "to shout"
+  },
+  {
+   "text": "tswa",
+   "roman": "tswa",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "起",
+   "gloss_en": "to emerge"
+  },
+  {
+   "text": "mollo",
+   "roman": "mollo",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "燃烧",
+   "gloss_en": "fire"
+  },
+  {
+   "text": "bua",
+   "roman": "bua",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "讲话",
+   "gloss_en": "to speak"
+  },
+  {
+   "text": "bongata",
+   "roman": "bongata",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "量",
+   "gloss_en": "quantity"
+  },
+  {
+   "text": "monna",
+   "roman": "monna",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "man (human male)"
+  },
+  {
+   "text": "lekana",
+   "roman": "lekana",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "to be equal"
+  },
+  {
+   "text": "rona",
+   "roman": "rona",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "we, us"
+  },
+  {
+   "text": "koloi",
+   "roman": "koloi",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "wagon; vehicle"
+  },
+  {
+   "text": "tla",
+   "roman": "tla",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "为了来",
+   "gloss_en": "to come"
+  },
+  {
+   "text": "menolla",
+   "roman": "menolla",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "to unroll"
+  },
+  {
+   "text": "podi",
+   "roman": "podi",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "羊",
+   "gloss_en": "goat"
+  },
+  {
+   "text": "holo",
+   "roman": "holo",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "很大",
+   "gloss_en": "big"
+  },
+  {
+   "text": "pitsi",
+   "roman": "pitsi",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "鱼",
+   "gloss_en": "zebra"
+  },
+  {
+   "text": "supa",
+   "roman": "supa",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "七个",
+   "gloss_en": "seven"
+  },
+  {
+   "text": "lero",
+   "roman": "lero",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "云",
+   "gloss_en": "cloud"
+  },
+  {
+   "text": "palesa",
+   "roman": "palesa",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "花",
+   "gloss_en": "flower"
+  },
+  {
+   "text": "dula",
+   "roman": "dula",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "坐下来",
+   "gloss_en": "to sit"
+  },
+  {
+   "text": "epa",
+   "roman": "epa",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "挖掘",
+   "gloss_en": "to dig"
+  },
+  {
+   "text": "molata",
+   "roman": "molata",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "外国人",
+   "gloss_en": "foreigner"
+  },
+  {
+   "text": "naha",
+   "roman": "naha",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "land, country"
+  },
+  {
+   "text": "thusa",
+   "roman": "thusa",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "帮助",
+   "gloss_en": "to help"
+  },
+  {
+   "text": "mamola",
+   "roman": "mamola",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "to tear violently"
+  },
+  {
+   "text": "se-",
+   "roman": "se",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "Class 7 noun prefix."
+  },
+  {
+   "text": "tle",
+   "roman": "tle",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "漂亮的",
+   "gloss_en": "beautiful"
+  },
+  {
+   "text": "sesa",
+   "roman": "sesa",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "游泳",
+   "gloss_en": "to swim"
+  },
+  {
+   "text": "mose",
+   "roman": "mose",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "overseas"
+  },
+  {
+   "text": "roma",
+   "roman": "roma",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "发送",
+   "gloss_en": "to send"
+  },
+  {
+   "text": "Mosotho",
+   "roman": "mosotho",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "Sotho person"
+  },
+  {
+   "text": "molemi",
+   "roman": "molemi",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "农民",
+   "gloss_en": "farmer"
+  },
+  {
+   "text": "thuhlo",
+   "roman": "thuhlo",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "鱼",
+   "gloss_en": "giraffe"
+  },
+  {
+   "text": "kubu",
+   "roman": "kubu",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "鱼",
+   "gloss_en": "hippopotamus"
+  },
+  {
+   "text": "ntja",
+   "roman": "ntja",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "狗",
+   "gloss_en": "dog"
+  },
+  {
+   "text": "makala",
+   "roman": "makala",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "to wonder"
+  },
+  {
+   "text": "nawa",
+   "roman": "nawa",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "豆子",
+   "gloss_en": "bean"
+  },
+  {
+   "text": "mosela",
+   "roman": "mosela",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "尾巴",
+   "gloss_en": "tail"
+  },
+  {
+   "text": "lehe",
+   "roman": "lehe",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "蛋",
+   "gloss_en": "egg"
+  },
+  {
+   "text": "noka",
+   "roman": "noka",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "河流",
+   "gloss_en": "river"
+  },
+  {
+   "text": "mokoro",
+   "roman": "mokoro",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "帆船，船只",
+   "gloss_en": "canoe, boat"
+  },
+  {
+   "text": "motho",
+   "roman": "motho",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "个人",
+   "gloss_en": "person"
+  },
+  {
+   "text": "metsi",
+   "roman": "metsi",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "水",
+   "gloss_en": "water"
+  },
+  {
+   "text": "kgosi",
+   "roman": "kgosi",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "chief, chieftain; king"
+  },
+  {
+   "text": "moriri",
+   "roman": "moriri",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "头发",
+   "gloss_en": "hair"
+  },
+  {
+   "text": "dumela",
+   "roman": "dumela",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "您好",
+   "gloss_en": "hello"
+  },
+  {
+   "text": "nku",
+   "roman": "nku",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "羊",
+   "gloss_en": "sheep"
+  },
+  {
+   "text": "ntlo",
+   "roman": "ntlo",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "房子",
+   "gloss_en": "house"
+  },
+  {
+   "text": "mpho",
+   "roman": "mpho",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "礼物",
+   "gloss_en": "gift"
+  },
+  {
+   "text": "tlou",
+   "roman": "tlou",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "象",
+   "gloss_en": "elephant"
+  },
+  {
+   "text": "tsebe",
+   "roman": "tsebe",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "耳朵",
+   "gloss_en": "ear"
+  },
+  {
+   "text": "tlhapi",
+   "roman": "tlhapi",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "鱼",
+   "gloss_en": "fish"
+  },
+  {
+   "text": "tsie",
+   "roman": "tsie",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "虫",
+   "gloss_en": "locust"
+  },
+  {
+   "text": "kgomo",
+   "roman": "kgomo",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "牛",
+   "gloss_en": "cow"
+  },
+  {
+   "text": "kwena",
+   "roman": "kwena",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "鱼",
+   "gloss_en": "crocodile"
+  },
+  {
+   "text": "tshwene",
+   "roman": "tshwene",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "子",
+   "gloss_en": "baboon"
+  },
+  {
+   "text": "mmutla",
+   "roman": "mmutla",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "子",
+   "gloss_en": "hare, rabbit"
+  },
+  {
+   "text": "phala",
+   "roman": "phala",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "impala"
+  },
+  {
+   "text": "kolobe",
+   "roman": "kolobe",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "鱼",
+   "gloss_en": "warthog"
+  },
+  {
+   "text": "ntshi",
+   "roman": "ntshi",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "eyebrow, eyelash"
+  },
+  {
+   "text": "sebete",
+   "roman": "sebete",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "肝脏",
+   "gloss_en": "liver"
+  },
+  {
+   "text": "notshi",
+   "roman": "notshi",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "蜂",
+   "gloss_en": "bee"
+  },
+  {
+   "text": "ngaka",
+   "roman": "ngaka",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "医生",
+   "gloss_en": "doctor, physician"
+  },
+  {
+   "text": "mosadi",
+   "roman": "mosadi",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "女人",
+   "gloss_en": "woman"
+  },
+  {
+   "text": "serurubele",
+   "roman": "serurubele",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "蝶",
+   "gloss_en": "butterfly"
+  }
+ ]
+}

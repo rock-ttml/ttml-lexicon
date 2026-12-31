@@ -1,0 +1,290 @@
+{
+ "lang": "pi",
+ "name": "巴利语",
+ "count": 47,
+ "source": "词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）",
+ "entries": [
+  {
+   "text": "a",
+   "roman": [
+    "a"
+   ]
+  },
+  {
+   "text": "b",
+   "roman": [
+    "b"
+   ]
+  },
+  {
+   "text": "c",
+   "roman": [
+    "c"
+   ]
+  },
+  {
+   "text": "d",
+   "roman": [
+    "d"
+   ]
+  },
+  {
+   "text": "e",
+   "roman": [
+    "e"
+   ]
+  },
+  {
+   "text": "g",
+   "roman": [
+    "g"
+   ]
+  },
+  {
+   "text": "h",
+   "roman": [
+    "h"
+   ]
+  },
+  {
+   "text": "i",
+   "roman": [
+    "i"
+   ]
+  },
+  {
+   "text": "j",
+   "roman": [
+    "j"
+   ]
+  },
+  {
+   "text": "k",
+   "roman": [
+    "k"
+   ]
+  },
+  {
+   "text": "l",
+   "roman": [
+    "l"
+   ]
+  },
+  {
+   "text": "m",
+   "roman": [
+    "m"
+   ]
+  },
+  {
+   "text": "n",
+   "roman": [
+    "n"
+   ]
+  },
+  {
+   "text": "o",
+   "roman": [
+    "o"
+   ]
+  },
+  {
+   "text": "p",
+   "roman": [
+    "p"
+   ]
+  },
+  {
+   "text": "r",
+   "roman": [
+    "r"
+   ]
+  },
+  {
+   "text": "s",
+   "roman": [
+    "s"
+   ]
+  },
+  {
+   "text": "t",
+   "roman": [
+    "t"
+   ]
+  },
+  {
+   "text": "u",
+   "roman": [
+    "u"
+   ]
+  },
+  {
+   "text": "v",
+   "roman": [
+    "v"
+   ]
+  },
+  {
+   "text": "y",
+   "roman": [
+    "y"
+   ]
+  },
+  {
+   "text": "ñ",
+   "roman": [
+    "n"
+   ]
+  },
+  {
+   "text": "इ",
+   "roman": [
+    "i"
+   ]
+  },
+  {
+   "text": "ए",
+   "roman": [
+    "e"
+   ]
+  },
+  {
+   "text": "त",
+   "roman": [
+    "ta"
+   ]
+  },
+  {
+   "text": "थ",
+   "roman": [
+    "tha"
+   ]
+  },
+  {
+   "text": "म",
+   "roman": [
+    "ma"
+   ]
+  },
+  {
+   "text": "य",
+   "roman": [
+    "ya"
+   ]
+  },
+  {
+   "text": "ก",
+   "roman": [
+    "k"
+   ]
+  },
+  {
+   "text": "ข",
+   "roman": [
+    "kh"
+   ]
+  },
+  {
+   "text": "ง",
+   "roman": [
+    "ng"
+   ]
+  },
+  {
+   "text": "จ",
+   "roman": [
+    "ch"
+   ]
+  },
+  {
+   "text": "ช",
+   "roman": [
+    "ch"
+   ]
+  },
+  {
+   "text": "ฌ",
+   "roman": [
+    "ch"
+   ]
+  },
+  {
+   "text": "ต",
+   "roman": [
+    "t"
+   ]
+  },
+  {
+   "text": "ท",
+   "roman": [
+    "th"
+   ]
+  },
+  {
+   "text": "ป",
+   "roman": [
+    "p"
+   ]
+  },
+  {
+   "text": "พ",
+   "roman": [
+    "ph"
+   ]
+  },
+  {
+   "text": "ม",
+   "roman": [
+    "m"
+   ]
+  },
+  {
+   "text": "ร",
+   "roman": [
+    "r"
+   ]
+  },
+  {
+   "text": "ว",
+   "roman": [
+    "w"
+   ]
+  },
+  {
+   "text": "ส",
+   "roman": [
+    "s"
+   ]
+  },
+  {
+   "text": "ห",
+   "roman": [
+    "h"
+   ]
+  },
+  {
+   "text": "อ",
+   "roman": [
+    "o"
+   ]
+  },
+  {
+   "text": "า",
+   "roman": [
+    "aa"
+   ]
+  },
+  {
+   "text": "เ",
+   "roman": [
+    "e"
+   ]
+  },
+  {
+   "text": "โ",
+   "roman": [
+    "o"
+   ]
+  }
+ ]
+}

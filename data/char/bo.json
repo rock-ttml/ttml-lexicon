@@ -1,0 +1,128 @@
+{
+ "lang": "bo",
+ "name": "藏语",
+ "count": 20,
+ "source": "词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）",
+ "entries": [
+  {
+   "text": "ད",
+   "roman": [
+    "da"
+   ]
+  },
+  {
+   "text": "ལ",
+   "roman": [
+    "la"
+   ]
+  },
+  {
+   "text": "ག",
+   "roman": [
+    "ga"
+   ]
+  },
+  {
+   "text": "མ",
+   "roman": [
+    "ma"
+   ]
+  },
+  {
+   "text": "ཁ",
+   "roman": [
+    "kha"
+   ]
+  },
+  {
+   "text": "ཅ",
+   "roman": [
+    "ca"
+   ]
+  },
+  {
+   "text": "ཆ",
+   "roman": [
+    "cha"
+   ]
+  },
+  {
+   "text": "ཡ",
+   "roman": [
+    "ya"
+   ]
+  },
+  {
+   "text": "ཏ",
+   "roman": [
+    "ta"
+   ]
+  },
+  {
+   "text": "ཐ",
+   "roman": [
+    "tha"
+   ]
+  },
+  {
+   "text": "ན",
+   "roman": [
+    "na"
+   ]
+  },
+  {
+   "text": "ཕ",
+   "roman": [
+    "pha"
+   ]
+  },
+  {
+   "text": "བ",
+   "roman": [
+    "ba"
+   ]
+  },
+  {
+   "text": "ཙ",
+   "roman": [
+    "tsa"
+   ]
+  },
+  {
+   "text": "ཚ",
+   "roman": [
+    "tsha"
+   ]
+  },
+  {
+   "text": "ཛ",
+   "roman": [
+    "dza"
+   ]
+  },
+  {
+   "text": "ཝ",
+   "roman": [
+    "wa"
+   ]
+  },
+  {
+   "text": "ཞ",
+   "roman": [
+    "zha"
+   ]
+  },
+  {
+   "text": "ཧ",
+   "roman": [
+    "ha"
+   ]
+  },
+  {
+   "text": "ཨ",
+   "roman": [
+    "a"
+   ]
+  }
+ ]
+}
