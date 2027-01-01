@@ -8804,7 +8804,8 @@
   {
    "text": "患者",
    "roman": "kanja",
-   "source": "tool-ja-word"
+   "source": "tool-ja-word",
+   "gloss_en": "sufferer, patient"
   },
   {
    "text": "患者達",
@@ -18628,7 +18629,8 @@
   {
    "text": "ァ",
    "roman": "a",
-   "source": "contrib:zjbenjamin"
+   "source": "contrib:zjbenjamin",
+   "gloss_en": "Small combining form of katakana ア (a) used to explicitly specify the vowel part of the previous katakana character, or"
   },
   {
    "text": "エ",
@@ -18713,7 +18715,8 @@
   {
    "text": "ョ",
    "roman": "o",
-   "source": "contrib:zjbenjamin"
+   "source": "contrib:zjbenjamin",
+   "gloss": "Small combining form of katakana ヨ (yo) used in 拗音 (yōon) morae that end in o, such as ショ (sho), チョ (cho), and キョ (kyo)."
   },
   {
    "text": "ラ",

@@ -139,6 +139,132 @@
   },
   {
    "date": "2027-01-01",
+   "lang": "ru",
+   "name": "俄语",
+   "text": "в",
+   "roman": "v",
+   "source": "contrib:zjbenjamin",
+   "type": "贡献新增"
+  },
+  {
+   "date": "2027-01-01",
+   "lang": "ru",
+   "name": "俄语",
+   "text": "г",
+   "roman": "g",
+   "source": "contrib:zjbenjamin",
+   "type": "贡献新增"
+  },
+  {
+   "date": "2027-01-01",
+   "lang": "ru",
+   "name": "俄语",
+   "text": "е",
+   "roman": "e",
+   "source": "contrib:zjbenjamin",
+   "type": "贡献新增"
+  },
+  {
+   "date": "2027-01-01",
+   "lang": "ru",
+   "name": "俄语",
+   "text": "з",
+   "roman": "z",
+   "source": "contrib:zjbenjamin",
+   "type": "贡献新增"
+  },
+  {
+   "date": "2027-01-01",
+   "lang": "ru",
+   "name": "俄语",
+   "text": "к",
+   "roman": "k",
+   "source": "contrib:zjbenjamin",
+   "type": "贡献新增"
+  },
+  {
+   "date": "2027-01-01",
+   "lang": "ru",
+   "name": "俄语",
+   "text": "н",
+   "roman": "n",
+   "source": "contrib:zjbenjamin",
+   "type": "贡献新增"
+  },
+  {
+   "date": "2027-01-01",
+   "lang": "ru",
+   "name": "俄语",
+   "text": "о",
+   "roman": "o",
+   "source": "contrib:zjbenjamin",
+   "type": "贡献新增"
+  },
+  {
+   "date": "2027-01-01",
+   "lang": "ru",
+   "name": "俄语",
+   "text": "п",
+   "roman": "p",
+   "source": "contrib:zjbenjamin",
+   "type": "贡献新增"
+  },
+  {
+   "date": "2027-01-01",
+   "lang": "ru",
+   "name": "俄语",
+   "text": "р",
+   "roman": "r",
+   "source": "contrib:zjbenjamin",
+   "type": "贡献新增"
+  },
+  {
+   "date": "2027-01-01",
+   "lang": "ru",
+   "name": "俄语",
+   "text": "т",
+   "roman": "t",
+   "source": "contrib:zjbenjamin",
+   "type": "贡献新增"
+  },
+  {
+   "date": "2027-01-01",
+   "lang": "ru",
+   "name": "俄语",
+   "text": "у",
+   "roman": "u",
+   "source": "contrib:zjbenjamin",
+   "type": "贡献新增"
+  },
+  {
+   "date": "2027-01-01",
+   "lang": "ru",
+   "name": "俄语",
+   "text": "я",
+   "roman": "ya",
+   "source": "contrib:zjbenjamin",
+   "type": "贡献新增"
+  },
+  {
+   "date": "2027-01-01",
+   "lang": "sv",
+   "name": "瑞典语",
+   "text": "O",
+   "roman": "o",
+   "source": "contrib:zjbenjamin",
+   "type": "贡献新增"
+  },
+  {
+   "date": "2027-01-01",
+   "lang": "fr",
+   "name": "法语",
+   "text": "Y",
+   "roman": "y",
+   "source": "contrib:zjbenjamin",
+   "type": "贡献新增"
+  },
+  {
+   "date": "2027-01-01",
    "lang": "ja",
    "name": "日语",
    "text": "あとどれだけ歩けばいい",
@@ -558,7 +684,8 @@
    "text": "ァ",
    "roman": "a",
    "source": "contrib:zjbenjamin",
-   "type": "贡献新增"
+   "type": "贡献新增",
+   "gloss": "Small combining form of katakana ア (a) used to explicitly specify the vowel part of the previous katakana character, or"
   },
   {
    "date": "2027-01-01",
@@ -703,7 +830,8 @@
    "text": "ョ",
    "roman": "o",
    "source": "contrib:zjbenjamin",
-   "type": "贡献新增"
+   "type": "贡献新增",
+   "gloss": "Small combining form of katakana ヨ (yo) used in 拗音 (yōon) morae that end in o, such as ショ (sho), チョ (cho), and キョ (kyo)."
   },
   {
    "date": "2027-01-01",
@@ -4575,158 +4703,6 @@
    "source": "wiktionary-kaikki-cc-by-sa",
    "type": "新增",
    "gloss_en": "plural of jiso."
-  },
-  {
-   "date": "2026-12-31",
-   "lang": "tum",
-   "name": "通布卡语",
-   "text": "seka",
-   "roman": "seka",
-   "gloss": "笑",
-   "source": "wiktionary-kaikki-cc-by-sa",
-   "type": "新增",
-   "gloss_en": "laugh"
-  },
-  {
-   "date": "2026-12-31",
-   "lang": "tum",
-   "name": "通布卡语",
-   "text": "nkhukutemwa",
-   "roman": "nkhukutemwa",
-   "gloss": "我爱你",
-   "source": "wiktionary-kaikki-cc-by-sa",
-   "type": "新增",
-   "gloss_en": "I love you"
-  },
-  {
-   "date": "2026-12-31",
-   "lang": "tum",
-   "name": "通布卡语",
-   "text": "Israele",
-   "roman": "israele",
-   "gloss": "男性名字",
-   "source": "wiktionary-kaikki-cc-by-sa",
-   "type": "新增",
-   "gloss_en": "a male given name from Hebrew"
-  },
-  {
-   "date": "2026-12-31",
-   "lang": "tum",
-   "name": "通布卡语",
-   "text": "enda",
-   "roman": "enda",
-   "gloss": "走路",
-   "source": "wiktionary-kaikki-cc-by-sa",
-   "type": "新增",
-   "gloss_en": "to walk"
-  },
-  {
-   "date": "2026-12-31",
-   "lang": "tum",
-   "name": "通布卡语",
-   "text": "tanta",
-   "roman": "tanta",
-   "gloss": "to cross a stream using stepping stones.",
-   "source": "wiktionary-kaikki-cc-by-sa",
-   "type": "新增"
-  },
-  {
-   "date": "2026-12-31",
-   "lang": "tum",
-   "name": "通布卡语",
-   "text": "lenga",
-   "roman": "lenga",
-   "gloss": "创造",
-   "source": "wiktionary-kaikki-cc-by-sa",
-   "type": "新增",
-   "gloss_en": "to create"
-  },
-  {
-   "date": "2026-12-31",
-   "lang": "tum",
-   "name": "通布卡语",
-   "text": "dazi",
-   "roman": "dazi",
-   "gloss": "太阳",
-   "source": "wiktionary-kaikki-cc-by-sa",
-   "type": "新增",
-   "gloss_en": "sun"
-  },
-  {
-   "date": "2026-12-31",
-   "lang": "tum",
-   "name": "通布卡语",
-   "text": "tulo",
-   "roman": "tulo",
-   "gloss": "睡觉",
-   "source": "wiktionary-kaikki-cc-by-sa",
-   "type": "新增",
-   "gloss_en": "sleep"
-  },
-  {
-   "date": "2026-12-31",
-   "lang": "tum",
-   "name": "通布卡语",
-   "text": "gona",
-   "roman": "gona",
-   "gloss": "躺下",
-   "source": "wiktionary-kaikki-cc-by-sa",
-   "type": "新增",
-   "gloss_en": "to lie down"
-  },
-  {
-   "date": "2026-12-31",
-   "lang": "tum",
-   "name": "通布卡语",
-   "text": "pya",
-   "roman": "pya",
-   "gloss": "新的",
-   "source": "wiktionary-kaikki-cc-by-sa",
-   "type": "新增",
-   "gloss_en": "new"
-  },
-  {
-   "date": "2026-12-31",
-   "lang": "tum",
-   "name": "通布卡语",
-   "text": "pya",
-   "roman": "pya",
-   "gloss": "新的",
-   "source": "wiktionary-kaikki-cc-by-sa",
-   "type": "新增",
-   "gloss_en": "to burn"
-  },
-  {
-   "date": "2026-12-31",
-   "lang": "tum",
-   "name": "通布卡语",
-   "text": "vina",
-   "roman": "vina",
-   "gloss": "舞蹈",
-   "source": "wiktionary-kaikki-cc-by-sa",
-   "type": "新增",
-   "gloss_en": "dance"
-  },
-  {
-   "date": "2026-12-31",
-   "lang": "tum",
-   "name": "通布卡语",
-   "text": "Mika",
-   "roman": "mika",
-   "gloss": "Micah",
-   "source": "wiktionary-kaikki-cc-by-sa",
-   "type": "新增"
-  },
-  {
-   "date": "2026-12-31",
-   "lang": "tum",
-   "name": "通布卡语",
-   "text": "kuvina",
-   "roman": "kuvina",
-   "gloss": "-vina 的不定式",
-   "source": "wiktionary-kaikki-cc-by-sa",
-   "type": "新增",
-   "gloss_en": "infinitive of -vina."
   }
  ]
 }

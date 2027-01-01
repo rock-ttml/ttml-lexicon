@@ -1,6 +1,6 @@
 {
  "generated": "2027-01-01",
- "generated_at": "2027-01-01T12:47+08:00",
+ "generated_at": "2027-01-01T12:57+08:00",
  "tool": "https://rock-ttml.github.io/ttml-editor/",
  "stats": {
   "word_langs": 110,
@@ -17,15 +17,14 @@
    "char": 9668,
    "char_raw_sum": 29548
   },
-  "gloss_entries": 128829,
+  "gloss_entries": 128830,
   "recent_count": 294,
   "expression_entries": 1970,
   "contrib_files": 1,
   "expected_langs": 46,
   "covered_langs": 46,
   "missing_langs": [],
-  "word_char_conflicts": 874,
-  "today_added": 294
+  "word_char_conflicts": 874
  },
  "word_tables": [
   {
@@ -377,8 +376,8 @@
    "name": "日语",
    "count": 2988,
    "file": "data/ja.json",
-   "sha256": "5d8b6afc98fcd2f3",
-   "bytes": 479461
+   "sha256": "9678587e05912f4a",
+   "bytes": 479792
   },
   {
    "lang": "jv",
