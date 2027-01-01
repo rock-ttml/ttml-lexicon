@@ -2,6 +2,34 @@
  "conflicts": [
   {
    "lang": "ja",
+   "text": "SとMが求め合うのは",
+   "keep": "to ga moto me go u no wa",
+   "contrib": "to  ga moto me go u no wa",
+   "from": "zjbenjamin.json"
+  },
+  {
+   "lang": "ja",
+   "text": "こっち好き",
+   "keep": "ko chi su ki",
+   "contrib": "ko  chi su ki",
+   "from": "zjbenjamin.json"
+  },
+  {
+   "lang": "ja",
+   "text": "ずっと好き",
+   "keep": "zu to su ki",
+   "contrib": "zu  to su ki",
+   "from": "zjbenjamin.json"
+  },
+  {
+   "lang": "ja",
+   "text": "どっち好き",
+   "keep": "do chi su ki",
+   "contrib": "do  chi su ki",
+   "from": "zjbenjamin.json"
+  },
+  {
+   "lang": "ja",
    "text": "は",
    "keep": "ha",
    "contrib": "wa",
@@ -9,9 +37,100 @@
   },
   {
    "lang": "ja",
+   "text": "へ",
+   "keep": "he",
+   "contrib": "e",
+   "from": "zjbenjamin.json"
+  },
+  {
+   "lang": "ja",
    "text": "ょ",
    "keep": "yo",
    "contrib": "o",
+   "from": "zjbenjamin.json"
+  },
+  {
+   "lang": "ja",
+   "text": "オキシトシンドーパミン",
+   "keep": "o ki shi to shi n do pa mi n",
+   "contrib": "o ki shi to shi n do  pa mi n",
+   "from": "zjbenjamin.json"
+  },
+  {
+   "lang": "ja",
+   "text": "キュンが増殖",
+   "keep": "ki n ga zo shoku",
+   "contrib": "ki  n ga zo shoku",
+   "from": "zjbenjamin.json"
+  },
+  {
+   "lang": "ja",
+   "text": "キュンは踊って",
+   "keep": "ki n wa t te",
+   "contrib": "ki  n wa t  te",
+   "from": "zjbenjamin.json"
+  },
+  {
+   "lang": "ja",
+   "text": "キュンを伝达",
+   "keep": "ki n o tsu ta",
+   "contrib": "ki  n o tsu ta",
+   "from": "zjbenjamin.json"
+  },
+  {
+   "lang": "ja",
+   "text": "キュンを受信中",
+   "keep": "ki n o ju shi nchuu",
+   "contrib": "ki  n o ju shi nchuu",
+   "from": "zjbenjamin.json"
+  },
+  {
+   "lang": "ja",
+   "text": "デート＋実験が必要",
+   "keep": "de to ji kken ga hitsu you",
+   "contrib": "de  to  ji kken ga hitsu you",
+   "from": "zjbenjamin.json"
+  },
+  {
+   "lang": "ja",
+   "text": "ドキッとするこんな私に",
+   "keep": "do ki to su ru ko n na watashi ni",
+   "contrib": "do ki  to su ru  ko n na watashi ni",
+   "from": "zjbenjamin.json"
+  },
+  {
+   "lang": "ja",
+   "text": "ビビっとラブ",
+   "keep": "bi bi tto ra bu",
+   "contrib": "bi bi  tto ra bu",
+   "from": "zjbenjamin.json"
+  },
+  {
+   "lang": "ja",
+   "text": "ビビっとラブキュンを受信中",
+   "keep": "bi bi tto ra bu ki n o ju shi nchuu",
+   "contrib": "bi bi  tto ra bu ki  n o ju shi nchuu",
+   "from": "zjbenjamin.json"
+  },
+  {
+   "lang": "ja",
+   "text": "ペアルックありえない",
+   "keep": "pe a ru ku a ri e na i",
+   "contrib": "pe a ru  ku a ri e na i",
+   "from": "zjbenjamin.json"
+  },
+  {
+   "lang": "ja",
+   "text": "ポジティブたまにはいいじゃん",
+   "keep": "po ji t i bu ta ma ni ha i i ja n",
+   "contrib": "po ji t i bu ta ma ni ha i i ja  n",
+   "from": "zjbenjamin.json"
+  },
+  {
+   "lang": "ja",
+   "text": "ヤキモチ＝好きならば",
+   "keep": "ya ki mo chi hao ki na ra ba",
+   "contrib": "ya ki mo chi  hao ki na ra ba",
    "from": "zjbenjamin.json"
   },
   {
@@ -58,6 +177,13 @@
   },
   {
    "lang": "ja",
+   "text": "仆の方こそ见つけた",
+   "keep": "boku no kata ko so mi tsu ke ta",
+   "contrib": "boku no kata ko so  mi tsu ke ta",
+   "from": "zjbenjamin.json"
+  },
+  {
+   "lang": "ja",
    "text": "他",
    "keep": "hoka",
    "contrib": "h",
@@ -100,6 +226,13 @@
   },
   {
    "lang": "ja",
+   "text": "内",
+   "keep": "uchi",
+   "contrib": "chi",
+   "from": "zjbenjamin.json"
+  },
+  {
+   "lang": "ja",
    "text": "出",
    "keep": "da",
    "contrib": "de",
@@ -121,9 +254,30 @@
   },
   {
    "lang": "ja",
+   "text": "刹",
+   "keep": "satsu",
+   "contrib": "se",
+   "from": "zjbenjamin.json"
+  },
+  {
+   "lang": "ja",
+   "text": "千",
+   "keep": "sen",
+   "contrib": "se",
+   "from": "zjbenjamin.json"
+  },
+  {
+   "lang": "ja",
    "text": "口",
    "keep": "kuchi",
    "contrib": "ku",
+   "from": "zjbenjamin.json"
+  },
+  {
+   "lang": "ja",
+   "text": "口先じゃ何とでも言えるじゃん",
+   "keep": "kuchi saki ja nani to de mo i e ru ja n",
+   "contrib": "kuchi saki ja  nani to de mo i e ru ja  n",
    "from": "zjbenjamin.json"
   },
   {
@@ -163,6 +317,27 @@
   },
   {
    "lang": "ja",
+   "text": "太",
+   "keep": "tai",
+   "contrib": "ta",
+   "from": "zjbenjamin.json"
+  },
+  {
+   "lang": "ja",
+   "text": "头じゃ解けない好きは",
+   "keep": "a ta ma ja to ke na i haowa",
+   "contrib": "a ta  ma ja to ke  na i  haowa",
+   "from": "zjbenjamin.json"
+  },
+  {
+   "lang": "ja",
+   "text": "奥",
+   "keep": "oku",
+   "contrib": "o",
+   "from": "zjbenjamin.json"
+  },
+  {
+   "lang": "ja",
    "text": "嬉",
    "keep": "ure",
    "contrib": "ureshii",
@@ -191,6 +366,13 @@
   },
   {
    "lang": "ja",
+   "text": "常",
+   "keep": "jo",
+   "contrib": "to",
+   "from": "zjbenjamin.json"
+  },
+  {
+   "lang": "ja",
    "text": "平",
    "keep": "hira",
    "contrib": "he",
@@ -208,6 +390,27 @@
    "text": "延",
    "keep": "en",
    "contrib": "e",
+   "from": "zjbenjamin.json"
+  },
+  {
+   "lang": "ja",
+   "text": "态度＋解答が必要",
+   "keep": "ta ido ko ta ga hitsu you",
+   "contrib": "ta ido  ko ta ga hitsu you",
+   "from": "zjbenjamin.json"
+  },
+  {
+   "lang": "ja",
+   "text": "恋爱耐性持ってない",
+   "keep": "koi ai ta sho mo te na i",
+   "contrib": "koi ai ta sho mo  te na i",
+   "from": "zjbenjamin.json"
+  },
+  {
+   "lang": "ja",
+   "text": "恋知ってる爱知ってる",
+   "keep": "koi shi te ru ai chi te ru",
+   "contrib": "koi shi  te ru ai chi  te ru",
    "from": "zjbenjamin.json"
   },
   {
@@ -236,6 +439,13 @@
    "text": "所",
    "keep": "tokoro",
    "contrib": "yue",
+   "from": "zjbenjamin.json"
+  },
+  {
+   "lang": "ja",
+   "text": "招",
+   "keep": "sho",
+   "contrib": "aneki",
    "from": "zjbenjamin.json"
   },
   {
@@ -275,6 +485,13 @@
   },
   {
    "lang": "ja",
+   "text": "望",
+   "keep": "bou",
+   "contrib": "nozo",
+   "from": "zjbenjamin.json"
+  },
+  {
+   "lang": "ja",
    "text": "机",
    "keep": "tsukue",
    "contrib": "ei",
@@ -285,6 +502,13 @@
    "text": "束",
    "keep": "soku",
    "contrib": "so",
+   "from": "zjbenjamin.json"
+  },
+  {
+   "lang": "ja",
+   "text": "束缚＝好きならば",
+   "keep": "so ku hao ki na ra ba",
+   "contrib": "so ku  hao ki na ra ba",
    "from": "zjbenjamin.json"
   },
   {
@@ -359,6 +583,13 @@
   },
   {
    "lang": "ja",
+   "text": "缓んだら好きが冷めたってこと",
+   "keep": "kan n da ra su ki ga tsume me ta te ko to",
+   "contrib": "kan n da ra su ki ga tsume me ta  te ko to",
+   "from": "zjbenjamin.json"
+  },
+  {
+   "lang": "ja",
    "text": "者",
    "keep": "mono",
    "contrib": "ja",
@@ -380,9 +611,30 @@
   },
   {
    "lang": "ja",
+   "text": "运命とか笑える",
+   "keep": "u nmei to ka wara e ru",
+   "contrib": "u nmei to ka  wara e ru",
+   "from": "zjbenjamin.json"
+  },
+  {
+   "lang": "ja",
    "text": "通",
    "keep": "too",
    "contrib": "utsuu",
+   "from": "zjbenjamin.json"
+  },
+  {
+   "lang": "ja",
+   "text": "遗伝子もハッピー",
+   "keep": "i k o mo ha pi",
+   "contrib": "i k o mo ha  pi",
+   "from": "zjbenjamin.json"
+  },
+  {
+   "lang": "ja",
+   "text": "遗伝子もビックリ",
+   "keep": "i k o mo bi ku ri",
+   "contrib": "i k o mo bi  ku ri",
    "from": "zjbenjamin.json"
   },
   {
@@ -397,6 +649,20 @@
    "text": "酔",
    "keep": "yo",
    "contrib": "sui",
+   "from": "zjbenjamin.json"
+  },
+  {
+   "lang": "ja",
+   "text": "阳キャのコミュ力学びたい",
+   "keep": "you kya no ko mi chikara gaku bi ta i",
+   "contrib": "you kya  no ko mi  chikara gaku bi ta i",
+   "from": "zjbenjamin.json"
+  },
+  {
+   "lang": "ja",
+   "text": "阴キャが悪いと思ってない",
+   "keep": "in kya ga waru i to omo te na i",
+   "contrib": "in kya  ga waru i to omo  te na i",
    "from": "zjbenjamin.json"
   },
   {

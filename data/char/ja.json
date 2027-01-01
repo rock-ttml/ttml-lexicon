@@ -1,7 +1,7 @@
 {
  "lang": "ja",
  "name": "日语",
- "count": 2041,
+ "count": 2072,
  "source": "工具内置假名表+汉字读音兜底表",
  "entries": [
   {
@@ -12248,6 +12248,192 @@
    "text": "非",
    "roman": [
     "hi"
+   ]
+  },
+  {
+   "text": "为",
+   "roman": [
+    "tame"
+   ]
+  },
+  {
+   "text": "几",
+   "roman": [
+    "ma"
+   ]
+  },
+  {
+   "text": "园",
+   "roman": [
+    "sono"
+   ]
+  },
+  {
+   "text": "导",
+   "roman": [
+    "shirube"
+   ]
+  },
+  {
+   "text": "帐",
+   "roman": [
+    "tobari"
+   ]
+  },
+  {
+   "text": "提",
+   "roman": [
+    "t"
+   ]
+  },
+  {
+   "text": "泣",
+   "roman": [
+    "na"
+   ]
+  },
+  {
+   "text": "瀬",
+   "roman": [
+    "se"
+   ]
+  },
+  {
+   "text": "烂",
+   "roman": [
+    "tada"
+   ]
+  },
+  {
+   "text": "现",
+   "roman": [
+    "utsu"
+   ]
+  },
+  {
+   "text": "疎",
+   "roman": [
+    "so"
+   ]
+  },
+  {
+   "text": "祭",
+   "roman": [
+    "matsuri"
+   ]
+  },
+  {
+   "text": "笼",
+   "roman": [
+    "to"
+   ]
+  },
+  {
+   "text": "约",
+   "roman": [
+    "yaku"
+   ]
+  },
+  {
+   "text": "耽",
+   "roman": [
+    "ta"
+   ]
+  },
+  {
+   "text": "脚",
+   "roman": [
+    "i"
+   ]
+  },
+  {
+   "text": "节",
+   "roman": [
+    "fushi"
+   ]
+  },
+  {
+   "text": "赈",
+   "roman": [
+    "nigiwae"
+   ]
+  },
+  {
+   "text": "軽",
+   "roman": [
+    "ukei"
+   ]
+  },
+  {
+   "text": "轮",
+   "roman": [
+    "rin"
+   ]
+  },
+  {
+   "text": "迷",
+   "roman": [
+    "mayo"
+   ]
+  },
+  {
+   "text": "那",
+   "roman": [
+    "tsuna"
+   ]
+  },
+  {
+   "text": "里",
+   "roman": [
+    "nri"
+   ]
+  },
+  {
+   "text": "钲",
+   "roman": [
+    "no"
+   ]
+  },
+  {
+   "text": "隙",
+   "roman": [
+    "a"
+   ]
+  },
+  {
+   "text": "隠",
+   "roman": [
+    "kaku"
+   ]
+  },
+  {
+   "text": "颜",
+   "roman": [
+    "ogao"
+   ]
+  },
+  {
+   "text": "风",
+   "roman": [
+    "kaze"
+   ]
+  },
+  {
+   "text": "鬼",
+   "roman": [
+    "on"
+   ]
+  },
+  {
+   "text": "鸟",
+   "roman": [
+    "tori"
+   ]
+  },
+  {
+   "text": "鼓",
+   "roman": [
+    "iko"
    ]
   }
  ]

@@ -1,14 +1,14 @@
 {
  "generated": "2027-01-01",
- "generated_at": "2027-01-01T14:24+08:00",
+ "generated_at": "2027-01-01T15:07+08:00",
  "tool": "https://rock-ttml.github.io/ttml-editor/",
  "stats": {
   "word_langs": 110,
-  "word_entries": 148952,
-  "word_entries_dedup": 148420,
+  "word_entries": 149121,
+  "word_entries_dedup": 148589,
   "char_langs": 110,
-  "char_entries": 80868,
-  "char_entries_dedup": 60988,
+  "char_entries": 80903,
+  "char_entries_dedup": 61023,
   "wuu_display": {
    "word": 3077,
    "word_multi": 87,
@@ -17,14 +17,14 @@
    "char": 9668,
    "char_raw_sum": 29548
   },
-  "gloss_entries": 128912,
-  "recent_count": 478,
+  "gloss_entries": 128971,
+  "recent_count": 647,
   "expression_entries": 1970,
   "contrib_files": 1,
   "expected_langs": 46,
   "covered_langs": 46,
   "missing_langs": [],
-  "word_char_conflicts": 874
+  "word_char_conflicts": 940
  },
  "word_tables": [
   {
@@ -374,10 +374,10 @@
   {
    "lang": "ja",
    "name": "日语",
-   "count": 3070,
+   "count": 3151,
    "file": "data/ja.json",
-   "sha256": "2479438123fa8145",
-   "bytes": 489207
+   "sha256": "ce43712672e4081b",
+   "bytes": 498232
   },
   {
    "lang": "jv",
@@ -894,10 +894,10 @@
   {
    "lang": "zh",
    "name": "普通话",
-   "count": 3000,
+   "count": 3088,
    "file": "data/zh.json",
-   "sha256": "cecaba8e890a13c8",
-   "bytes": 496642
+   "sha256": "fa173fa51a4f5fc3",
+   "bytes": 508626
   },
   {
    "lang": "zu",
@@ -1256,10 +1256,10 @@
   {
    "lang": "ja",
    "name": "日语",
-   "count": 2041,
+   "count": 2072,
    "file": "data/char/ja.json",
-   "sha256": "75a7b85cd4b4b96c",
-   "bytes": 115578
+   "sha256": "0a72f05d41f53016",
+   "bytes": 117330
   },
   {
    "lang": "jv",
@@ -1776,10 +1776,10 @@
   {
    "lang": "zh",
    "name": "普通话",
-   "count": 5998,
+   "count": 6002,
    "file": "data/char/zh.json",
-   "sha256": "b6ea451f04d24c6b",
-   "bytes": 342526
+   "sha256": "41835df42d12bbc4",
+   "bytes": 342744
   },
   {
    "lang": "zu",

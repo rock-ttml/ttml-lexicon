@@ -1,7 +1,7 @@
 {
  "lang": "zh",
  "name": "普通话",
- "count": 3000,
+ "count": 3088,
  "entries": [
   {
    "text": "一一",
@@ -20428,6 +20428,575 @@
    "source": "cc-cedict-cc-by-sa-4.0",
    "gloss": "狭窄的路径",
    "gloss_en": "narrow path"
+  },
+  {
+   "text": "一",
+   "roman": "yi",
+   "source": "contrib:zjbenjamin",
+   "gloss": "一个",
+   "gloss_en": "one"
+  },
+  {
+   "text": "不",
+   "roman": "bu",
+   "source": "contrib:zjbenjamin",
+   "gloss": "不是这样的",
+   "gloss_en": "no; not so"
+  },
+  {
+   "text": "个",
+   "roman": "ge",
+   "source": "contrib:zjbenjamin",
+   "gloss": "used in 自個兒|自个儿"
+  },
+  {
+   "text": "为",
+   "roman": "wei",
+   "source": "contrib:zjbenjamin",
+   "gloss_en": "as (in the capacity of)"
+  },
+  {
+   "text": "么",
+   "roman": "me",
+   "source": "contrib:zjbenjamin",
+   "gloss": "姓名",
+   "gloss_en": "surname Yao"
+  },
+  {
+   "text": "了",
+   "roman": "le",
+   "source": "contrib:zjbenjamin",
+   "gloss": "(完成的行动标志)",
+   "gloss_en": "(completed action marker)"
+  },
+  {
+   "text": "人",
+   "roman": "ren",
+   "source": "contrib:zjbenjamin",
+   "gloss": "人",
+   "gloss_en": "person; people"
+  },
+  {
+   "text": "人来人往",
+   "roman": "ren lai ren wang",
+   "source": "contrib:zjbenjamin",
+   "gloss_en": "(idiom) people coming and going; bustling with activity"
+  },
+  {
+   "text": "以",
+   "roman": "yi",
+   "source": "contrib:zjbenjamin",
+   "gloss": "用",
+   "gloss_en": "to use"
+  },
+  {
+   "text": "们",
+   "roman": "men",
+   "source": "contrib:zjbenjamin",
+   "gloss": "代名词的多数标记，以及指个人的名词",
+   "gloss_en": "plural marker for pronouns, and nouns referring to individuals"
+  },
+  {
+   "text": "会",
+   "roman": "hui",
+   "source": "contrib:zjbenjamin",
+   "gloss": "能；能有技能；能知道如何",
+   "gloss_en": "can; to have the skill; to know how to"
+  },
+  {
+   "text": "伤",
+   "roman": "shang",
+   "source": "contrib:zjbenjamin",
+   "gloss": "伤害",
+   "gloss_en": "to injure"
+  },
+  {
+   "text": "你",
+   "roman": "ni",
+   "source": "contrib:zjbenjamin",
+   "gloss": "you (informal, as opposed to courteous 您)"
+  },
+  {
+   "text": "依",
+   "roman": "yi",
+   "source": "contrib:zjbenjamin",
+   "gloss": "依赖于",
+   "gloss_en": "to depend on"
+  },
+  {
+   "text": "依然还有人在那里游荡",
+   "roman": "yi ran hai you ren zai na li you dang",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "依然随时可以为你疯狂",
+   "roman": "yi ran sui shi ke yi wei ni feng kuang",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "再",
+   "roman": "zai",
+   "source": "contrib:zjbenjamin",
+   "gloss": "再一次",
+   "gloss_en": "again; once more; re-"
+  },
+  {
+   "text": "再唱不出那样的歌曲",
+   "roman": "zai chang bu chu na yang de ge qu",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "出",
+   "roman": "chu",
+   "source": "contrib:zjbenjamin",
+   "gloss_en": "to go out; to come out"
+  },
+  {
+   "text": "切",
+   "roman": "qie",
+   "source": "contrib:zjbenjamin",
+   "gloss_en": "to cut; to slice; to carve"
+  },
+  {
+   "text": "到",
+   "roman": "dao",
+   "source": "contrib:zjbenjamin",
+   "gloss_en": "to reach; to arrive"
+  },
+  {
+   "text": "单",
+   "roman": "dan",
+   "source": "contrib:zjbenjamin",
+   "gloss": "姓名 珊",
+   "gloss_en": "surname Shan"
+  },
+  {
+   "text": "可",
+   "roman": "ke",
+   "source": "contrib:zjbenjamin",
+   "gloss": "(前) 可以；可能；能；-能",
+   "gloss_en": "(prefix) can; may; able to; -able"
+  },
+  {
+   "text": "听",
+   "roman": "ting",
+   "source": "contrib:zjbenjamin",
+   "gloss": "微笑 (古老)",
+   "gloss_en": "smile (archaic)"
+  },
+  {
+   "text": "听到都会红着脸躲避",
+   "roman": "ting dao du hui hong zhe lian duo bi",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "听听那时我们的爱情",
+   "roman": "ting ting na shi wo men de ai qing",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "唱",
+   "roman": "chang",
+   "source": "contrib:zjbenjamin",
+   "gloss": "唱歌",
+   "gloss_en": "to sing"
+  },
+  {
+   "text": "因",
+   "roman": "yin",
+   "source": "contrib:zjbenjamin",
+   "gloss": "原因",
+   "gloss_en": "cause"
+  },
+  {
+   "text": "因为爱情不会轻易悲伤",
+   "roman": "yin wei ai qing bu hui qing yi bei shang",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "因为爱情在那个地方",
+   "roman": "yin wei ai qing zai na ge di fang",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "因为爱情怎么会有沧桑",
+   "roman": "yin wei ai qing zen me hui you cang sang",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "因为爱情简单的生长",
+   "roman": "yin wei ai qing jian dan de sheng zhang",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "在",
+   "roman": "zai",
+   "source": "contrib:zjbenjamin",
+   "gloss_en": "to exist; to be alive"
+  },
+  {
+   "text": "地",
+   "roman": "di",
+   "source": "contrib:zjbenjamin",
+   "gloss_en": "-ly"
+  },
+  {
+   "text": "常",
+   "roman": "chang",
+   "source": "contrib:zjbenjamin",
+   "gloss": "姓名 张",
+   "gloss_en": "surname Chang"
+  },
+  {
+   "text": "年",
+   "roman": "nian",
+   "source": "contrib:zjbenjamin",
+   "gloss": "姓名 尼安",
+   "gloss_en": "surname Nian"
+  },
+  {
+   "text": "幸",
+   "roman": "xing",
+   "source": "contrib:zjbenjamin",
+   "gloss": "值得信赖",
+   "gloss_en": "trusted"
+  },
+  {
+   "text": "往",
+   "roman": "wang",
+   "source": "contrib:zjbenjamin",
+   "gloss": "走 (向一个方向)",
+   "gloss_en": "to go (in a direction)"
+  },
+  {
+   "text": "忘",
+   "roman": "wang",
+   "source": "contrib:zjbenjamin",
+   "gloss": "忘记",
+   "gloss_en": "to forget"
+  },
+  {
+   "text": "怎",
+   "roman": "zen",
+   "source": "contrib:zjbenjamin",
+   "gloss": "如何",
+   "gloss_en": "how"
+  },
+  {
+   "text": "悲",
+   "roman": "bei",
+   "source": "contrib:zjbenjamin",
+   "gloss": "悲伤",
+   "gloss_en": "sad"
+  },
+  {
+   "text": "情",
+   "roman": "qing",
+   "source": "contrib:zjbenjamin",
+   "gloss_en": "(bound form) feelings; emotion; sentiment; passion"
+  },
+  {
+   "text": "我",
+   "roman": "wo",
+   "source": "contrib:zjbenjamin",
+   "gloss": "我，我的",
+   "gloss_en": "I; me; my"
+  },
+  {
+   "text": "我依然爱着你",
+   "roman": "wo yi ran ai zhe ni",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "我还在爱着你",
+   "roman": "wo hai zai ai zhe ni",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "所",
+   "roman": "suo",
+   "source": "contrib:zjbenjamin",
+   "gloss": "实际上",
+   "gloss_en": "actually"
+  },
+  {
+   "text": "所以一切都是幸福的模样",
+   "roman": "suo yi yi qie dou shi xing fu de mu yang",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "所以我们还是年轻的模样",
+   "roman": "suo yi wo men hai shi nian qing de mu yang",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "方",
+   "roman": "fang",
+   "source": "contrib:zjbenjamin",
+   "gloss": "姓氏",
+   "gloss_en": "surname Fang"
+  },
+  {
+   "text": "时",
+   "roman": "shi",
+   "source": "contrib:zjbenjamin",
+   "gloss": "姓名 希",
+   "gloss_en": "surname Shi"
+  },
+  {
+   "text": "易",
+   "roman": "yi",
+   "source": "contrib:zjbenjamin",
+   "gloss": "姓氏 易",
+   "gloss_en": "surname Yi"
+  },
+  {
+   "text": "是",
+   "roman": "shi",
+   "source": "contrib:zjbenjamin",
+   "gloss": "应 (仅仅由实体字母接下来)",
+   "gloss_en": "to be (followed by substantives only)"
+  },
+  {
+   "text": "曲",
+   "roman": "qu",
+   "source": "contrib:zjbenjamin",
+   "gloss": "姓名 Qu",
+   "gloss_en": "surname Qu"
+  },
+  {
+   "text": "有",
+   "roman": "you",
+   "source": "contrib:zjbenjamin",
+   "gloss": "必须有",
+   "gloss_en": "to have; there is"
+  },
+  {
+   "text": "有时会突然忘了",
+   "roman": "you shi hui tu ran wang le",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "来",
+   "roman": "lai",
+   "source": "contrib:zjbenjamin",
+   "gloss": "为了来",
+   "gloss_en": "to come"
+  },
+  {
+   "text": "样",
+   "roman": "yang",
+   "source": "contrib:zjbenjamin",
+   "gloss": "方式",
+   "gloss_en": "manner"
+  },
+  {
+   "text": "桑",
+   "roman": "sang",
+   "source": "contrib:zjbenjamin",
+   "gloss_en": "surname Sang"
+  },
+  {
+   "text": "模",
+   "roman": "mu",
+   "source": "contrib:zjbenjamin",
+   "gloss": "模仿",
+   "gloss_en": "to imitate"
+  },
+  {
+   "text": "歌",
+   "roman": "ge",
+   "source": "contrib:zjbenjamin",
+   "gloss": "曲子",
+   "gloss_en": "song"
+  },
+  {
+   "text": "沧",
+   "roman": "cang",
+   "source": "contrib:zjbenjamin",
+   "gloss": "色，蓝色，绿色",
+   "gloss_en": "(bound form) (of water, esp. the ocean) deep blue-green"
+  },
+  {
+   "text": "游",
+   "roman": "you",
+   "source": "contrib:zjbenjamin",
+   "gloss": "姓名你",
+   "gloss_en": "surname You"
+  },
+  {
+   "text": "然",
+   "roman": "ran",
+   "source": "contrib:zjbenjamin",
+   "gloss": "正确的",
+   "gloss_en": "correct"
+  },
+  {
+   "text": "爱",
+   "roman": "ai",
+   "source": "contrib:zjbenjamin",
+   "gloss_en": "to love; to be fond of; to like"
+  },
+  {
+   "text": "狂",
+   "roman": "kuang",
+   "source": "contrib:zjbenjamin",
+   "gloss": "疯狂",
+   "gloss_en": "mad"
+  },
+  {
+   "text": "生",
+   "roman": "sheng",
+   "source": "contrib:zjbenjamin",
+   "gloss": "长大，生育",
+   "gloss_en": "to grow; to give birth; to produce; to be born"
+  },
+  {
+   "text": "疯",
+   "roman": "feng",
+   "source": "contrib:zjbenjamin",
+   "gloss": "疯狂",
+   "gloss_en": "insane"
+  },
+  {
+   "text": "的",
+   "roman": "de",
+   "source": "contrib:zjbenjamin",
+   "gloss_en": "of; ~'s (possessive particle)"
+  },
+  {
+   "text": "着",
+   "roman": "zhe",
+   "source": "contrib:zjbenjamin",
+   "gloss_en": "a move in chess (Taiwan pr. )"
+  },
+  {
+   "text": "福",
+   "roman": "fu",
+   "source": "contrib:zjbenjamin",
+   "gloss": "姓氏: 福",
+   "gloss_en": "surname Fu"
+  },
+  {
+   "text": "突",
+   "roman": "tu",
+   "source": "contrib:zjbenjamin",
+   "gloss": "顺线",
+   "gloss_en": "to dash"
+  },
+  {
+   "text": "简",
+   "roman": "jian",
+   "source": "contrib:zjbenjamin",
+   "gloss": "简单",
+   "gloss_en": "simple"
+  },
+  {
+   "text": "红",
+   "roman": "hong",
+   "source": "contrib:zjbenjamin",
+   "gloss_en": "surname Hong"
+  },
+  {
+   "text": "经",
+   "roman": "jing",
+   "source": "contrib:zjbenjamin",
+   "gloss": "姓氏 吉",
+   "gloss_en": "surname Jing"
+  },
+  {
+   "text": "给你一张过去的CD",
+   "roman": "gei ni yi zhang guo qu de",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "脸",
+   "roman": "lian",
+   "source": "contrib:zjbenjamin",
+   "gloss": "面部",
+   "gloss_en": "face"
+  },
+  {
+   "text": "荡",
+   "roman": "dang",
+   "source": "contrib:zjbenjamin",
+   "gloss": "洗衣",
+   "gloss_en": "to wash"
+  },
+  {
+   "text": "虽",
+   "roman": "sui",
+   "source": "contrib:zjbenjamin",
+   "gloss": "虽然",
+   "gloss_en": "although"
+  },
+  {
+   "text": "虽然会经常忘了",
+   "roman": "sui ran hui jing chang wang le",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "躲",
+   "roman": "duo",
+   "source": "contrib:zjbenjamin",
+   "gloss": "隐藏",
+   "gloss_en": "to hide"
+  },
+  {
+   "text": "轻",
+   "roman": "qing",
+   "source": "contrib:zjbenjamin",
+   "gloss": "灯光",
+   "gloss_en": "light"
+  },
+  {
+   "text": "还",
+   "roman": "hai",
+   "source": "contrib:zjbenjamin",
+   "gloss": "姓名 胡安",
+   "gloss_en": "surname Huan"
+  },
+  {
+   "text": "避",
+   "roman": "bi",
+   "source": "contrib:zjbenjamin",
+   "gloss": "避免",
+   "gloss_en": "to avoid"
+  },
+  {
+   "text": "那",
+   "roman": "na",
+   "source": "contrib:zjbenjamin",
+   "gloss": "姓名Na",
+   "gloss_en": "surname Na"
+  },
+  {
+   "text": "都",
+   "roman": "du",
+   "source": "contrib:zjbenjamin",
+   "gloss": "姓名 杜",
+   "gloss_en": "surname Du"
+  },
+  {
+   "text": "里",
+   "roman": "li",
+   "source": "contrib:zjbenjamin",
+   "gloss": "包装",
+   "gloss_en": "lining"
+  },
+  {
+   "text": "长",
+   "roman": "zhang",
+   "source": "contrib:zjbenjamin",
+   "gloss": "长时间",
+   "gloss_en": "long"
+  },
+  {
+   "text": "随",
+   "roman": "sui",
+   "source": "contrib:zjbenjamin",
+   "gloss": "姓氏:苏伊",
+   "gloss_en": "surname Sui"
   }
  ]
 }

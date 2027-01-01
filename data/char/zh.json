@@ -1,7 +1,7 @@
 {
  "lang": "zh",
  "name": "普通话",
- "count": 5998,
+ "count": 6002,
  "source": "CC-CEDICT 单字拼音（CC BY-SA 4.0）+ 词表单字转入",
  "entries": [
   {
@@ -35990,6 +35990,30 @@
    "text": "铝",
    "roman": [
     "lǚ"
+   ]
+  },
+  {
+   "text": "长",
+   "roman": [
+    "zhang"
+   ]
+  },
+  {
+   "text": "随",
+   "roman": [
+    "sui"
+   ]
+  },
+  {
+   "text": "C",
+   "roman": [
+    "c"
+   ]
+  },
+  {
+   "text": "D",
+   "roman": [
+    "d"
    ]
   }
  ]

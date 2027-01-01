@@ -12,7 +12,7 @@
 <!-- lexicon-auto:start -->
 ## 词库一览
 
-**148,420** 条词表（去重） · **60,988** 字单字表（去重） · 覆盖 **46/46** 种语言 · 更新 2027-01-01
+**148,589** 条词表（去重） · **61,023** 字单字表（去重） · 覆盖 **46/46** 种语言 · 更新 2027-01-01
 
 ### 最近新增
 
@@ -21,19 +21,19 @@
 | 原文 | 翻译 | 音译 | 语言 |
 | --- | --- | --- | --- |
 | Y | — | y | 法⁠语 |
-| SとMが求め合うのは | — | to  ga moto me go u no wa | 日⁠语 |
-| いつもドキドキしてる | — | i tsu mo do ki do ki shi te ru | 日⁠语 |
-| うん美味しい | — | u n bim i shi i | 日⁠语 |
-| けどどうして会话が続かない | — | ke do do u shi te ka iwa ga tsuzu ka na i | 日⁠语 |
-| こっち好き | — | ko  chi su ki | 日⁠语 |
-| これ美味しい | — | ko re bim i shi i | 日⁠语 |
-| ずっと好き | — | zu  to su ki | 日⁠语 |
-| でもどうして惹かれるのかしら | — | de mo do u shi te hika ka re ru no ka shi ra | 日⁠语 |
-| でも本当はちょっとしてみたい | — | de mo hontou wa chotto shite mitai | 日⁠语 |
+| いついつ出やる | — | i tsu i tsu da ya ru | 日⁠语 |
+| うらめしいことひとつすらないさ | — | u ra me shi i ko to hi to tsu su ra na i sa | 日⁠语 |
+| かごめかごめ笼の中の鸟は | — | ka go me ka go me kago no naka no tori wa | 日⁠语 |
+| その刹那に手招く迷ひ処まで | — | so no se tsuna ni tem aneki ku mayo hi tokoro ma de | 日⁠语 |
+| どろりどろろり | — | do ro ri do ro ro ri | 日⁠语 |
+| ねえどうして | — | ne e do u shi te | 日⁠语 |
+| もう何ももうどこにも | — | mo u nani mo mo u do ko ni mo | 日⁠语 |
+| ボクらなんかを导くのは | — | bo ku ra na n ka o shirube ku no wa | 日⁠语 |
+| 世人に疎まれても | — | se jin ni so ma re te mo | 日⁠语 |
 
 ### 优化变化
 
-均分 74.8 · 淘汰 0 · 择优 14 · 同字异读 874 处（合法异读 679 · 疑似普通话混入待核 195）（[明细](data/meta/conflicts.json)）
+均分 74.7 · 淘汰 0 · 择优 14 · 同字异读 940 处（合法异读 686 · 疑似普通话混入待核 254）（[明细](data/meta/conflicts.json)）
 
 <details>
 <summary><b>各语言条数（106 种，点开看）</b></summary>
@@ -42,7 +42,7 @@
 | --- | ---: | ---: |
 | [粤语](data/yue.json) | 12,071 | 8,666 |
 | [吴语](data/wuu.json) | 3,077 条（多字词 87 · 单字条目 2,990） | 9,668 字 |
-| [普通话](data/zh.json) | 3,000 | 5,998 |
+| [普通话](data/zh.json) | 3,088 | 6,002 |
 | [晋语](data/cjy.json) | 3,000 | 5,037 |
 | [湘语](data/hsn.json) | 3,000 | 4,982 |
 | [东北话](data/dongbei.json) | 3,000 | 4,922 |
@@ -50,7 +50,7 @@
 | [四川话](data/sichuan.json) | 3,000 | 4,151 |
 | [赣语](data/gan.json) | 3,000 | 3,867 |
 | [蛮讲话（温州泰顺）](data/manjiang.json) | 3,000 | 3,565 |
-| [日语](data/ja.json) | 3,070 | 2,041 |
+| [日语](data/ja.json) | 3,151 | 2,072 |
 | [塔吉克语](data/tg.json) | 3,149 | 35 |
 | [斯洛文尼亚语](data/sl.json) | 3,150 | 32 |
 | [阿尔巴尼亚语](data/sq.json) | 3,150 | 30 |

@@ -2,25 +2,26 @@
 
 更新：2027-01-01 · [← 返回 README](README.md) · [最新抓包日志](logs/fetch/latest.md) · [Actions](https://github.com/rock-ttml/ttml-lexicon/actions/workflows/sync.yml)
 
-- 词表：106 种语言 · 148,420 条（去重）
-- 单字表：106 种语言 · 60,988 字（去重）
+- 词表：106 种语言 · 148,589 条（去重）
+- 单字表：106 种语言 · 61,023 字（去重）
 - 吴语：词表 3,077 条（多字词 87 · 单字条目 2,990）、单字表 9,668 字，五张分表合并去重（五表相加为 3,609 / 29,548，重复计数不作展示）
 - 覆盖：46/46 种注音语言，缺口 0 种（无）
-- 词表/单字表冲突：874 处（以词表为准，逐步核对）
+- 词表/单字表冲突：940 处（以词表为准，逐步核对）
 
 ## 词表
 
 | 语言 | 代码 | 条数（去重） | 文件 |
 | --- | --- | ---: | --- |
 | 粤语 | `yue` | 12,071 | [data/yue.json](data/yue.json) |
+| 日语 | `ja` | 3,151 | [data/ja.json](data/ja.json) |
 | 爱沙尼亚语 | `et` | 3,150 | [data/et.json](data/et.json) |
 | 斯洛文尼亚语 | `sl` | 3,150 | [data/sl.json](data/sl.json) |
 | 阿尔巴尼亚语 | `sq` | 3,150 | [data/sq.json](data/sq.json) |
 | 塔吉克语 | `tg` | 3,149 | [data/tg.json](data/tg.json) |
+| 普通话 | `zh` | 3,088 | [data/zh.json](data/zh.json) |
 | 泰语 | `th` | 3,085 | [data/th.json](data/th.json) |
 | 吴语 | `wuu` | 3,077 条（多字词 87 · 单字条目 2,990） | [data/wuu.json](data/wuu.json) |
 | 希腊语 | `el` | 3,076 | [data/el.json](data/el.json) |
-| 日语 | `ja` | 3,070 | [data/ja.json](data/ja.json) |
 | 希伯来语 | `he` | 3,063 | [data/he.json](data/he.json) |
 | 晋语 | `cjy` | 3,000 | [data/cjy.json](data/cjy.json) |
 | 东北话 | `dongbei` | 3,000 | [data/dongbei.json](data/dongbei.json) |
@@ -29,7 +30,6 @@
 | 湘语 | `hsn` | 3,000 | [data/hsn.json](data/hsn.json) |
 | 蛮讲话（温州泰顺） | `manjiang` | 3,000 | [data/manjiang.json](data/manjiang.json) |
 | 四川话 | `sichuan` | 3,000 | [data/sichuan.json](data/sichuan.json) |
-| 普通话 | `zh` | 3,000 | [data/zh.json](data/zh.json) |
 | 白俄罗斯语 | `be` | 2,999 | [data/be.json](data/be.json) |
 | 马其顿语 | `mk` | 2,999 | [data/mk.json](data/mk.json) |
 | 印地语 | `hi` | 2,876 | [data/hi.json](data/hi.json) |
@@ -125,7 +125,7 @@
 | --- | --- | ---: | --- |
 | 吴语 | `wuu` | 9,668 字 | [data/char/wuu.json](data/char/wuu.json) |
 | 粤语 | `yue` | 8,666 | [data/char/yue.json](data/char/yue.json) |
-| 普通话 | `zh` | 5,998 | [data/char/zh.json](data/char/zh.json) |
+| 普通话 | `zh` | 6,002 | [data/char/zh.json](data/char/zh.json) |
 | 晋语 | `cjy` | 5,037 | [data/char/cjy.json](data/char/cjy.json) |
 | 湘语 | `hsn` | 4,982 | [data/char/hsn.json](data/char/hsn.json) |
 | 东北话 | `dongbei` | 4,922 | [data/char/dongbei.json](data/char/dongbei.json) |
@@ -133,7 +133,7 @@
 | 四川话 | `sichuan` | 4,151 | [data/char/sichuan.json](data/char/sichuan.json) |
 | 赣语 | `gan` | 3,867 | [data/char/gan.json](data/char/gan.json) |
 | 蛮讲话（温州泰顺） | `manjiang` | 3,565 | [data/char/manjiang.json](data/char/manjiang.json) |
-| 日语 | `ja` | 2,041 | [data/char/ja.json](data/char/ja.json) |
+| 日语 | `ja` | 2,072 | [data/char/ja.json](data/char/ja.json) |
 | 韩语 | `ko` | 303 | [data/char/ko.json](data/char/ko.json) |
 | 闽南语 | `nan` | 220 | [data/char/nan.json](data/char/nan.json) |
 | 越南语 | `vi` | 160 | [data/char/vi.json](data/char/vi.json) |
