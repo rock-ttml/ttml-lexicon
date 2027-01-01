@@ -1,7 +1,187 @@
 {
  "updated": "2027-01-01",
- "today_added": 11126,
+ "today_added": 11130,
  "entries": [
+  {
+   "date": "2027-01-01",
+   "lang": "es",
+   "name": "西班牙语",
+   "text": "M",
+   "roman": "m",
+   "source": "contrib:zjbenjamin",
+   "type": "贡献新增"
+  },
+  {
+   "date": "2027-01-01",
+   "lang": "es",
+   "name": "西班牙语",
+   "text": "a",
+   "roman": "a",
+   "source": "contrib:zjbenjamin",
+   "type": "贡献新增"
+  },
+  {
+   "date": "2027-01-01",
+   "lang": "fr",
+   "name": "法语",
+   "text": "Y",
+   "roman": "y",
+   "source": "contrib:zjbenjamin",
+   "type": "贡献新增"
+  },
+  {
+   "date": "2027-01-01",
+   "lang": "ja",
+   "name": "日语",
+   "text": "この寂しさ",
+   "roman": "ko no sabi shi sa",
+   "source": "contrib:zjbenjamin",
+   "type": "贡献新增"
+  },
+  {
+   "date": "2027-01-01",
+   "lang": "ja",
+   "name": "日语",
+   "text": "どこにもない",
+   "roman": "do ko ni mo na i",
+   "source": "contrib:zjbenjamin",
+   "type": "贡献新增"
+  },
+  {
+   "date": "2027-01-01",
+   "lang": "ja",
+   "name": "日语",
+   "text": "春日和かかってらしゃい",
+   "roman": "haru hi wa ka ka te ra sha i",
+   "source": "contrib:zjbenjamin",
+   "type": "贡献新增"
+  },
+  {
+   "date": "2027-01-01",
+   "lang": "ja",
+   "name": "日语",
+   "text": "风の如く思う様",
+   "roman": "kaze no nyo ku omo u sama",
+   "source": "contrib:zjbenjamin",
+   "type": "贡献新增"
+  },
+  {
+   "date": "2027-01-01",
+   "lang": "ru",
+   "name": "俄语",
+   "text": "в",
+   "roman": "v",
+   "source": "contrib:zjbenjamin",
+   "type": "贡献新增"
+  },
+  {
+   "date": "2027-01-01",
+   "lang": "ru",
+   "name": "俄语",
+   "text": "г",
+   "roman": "g",
+   "source": "contrib:zjbenjamin",
+   "type": "贡献新增"
+  },
+  {
+   "date": "2027-01-01",
+   "lang": "ru",
+   "name": "俄语",
+   "text": "е",
+   "roman": "e",
+   "source": "contrib:zjbenjamin",
+   "type": "贡献新增"
+  },
+  {
+   "date": "2027-01-01",
+   "lang": "ru",
+   "name": "俄语",
+   "text": "з",
+   "roman": "z",
+   "source": "contrib:zjbenjamin",
+   "type": "贡献新增"
+  },
+  {
+   "date": "2027-01-01",
+   "lang": "ru",
+   "name": "俄语",
+   "text": "к",
+   "roman": "k",
+   "source": "contrib:zjbenjamin",
+   "type": "贡献新增"
+  },
+  {
+   "date": "2027-01-01",
+   "lang": "ru",
+   "name": "俄语",
+   "text": "н",
+   "roman": "n",
+   "source": "contrib:zjbenjamin",
+   "type": "贡献新增"
+  },
+  {
+   "date": "2027-01-01",
+   "lang": "ru",
+   "name": "俄语",
+   "text": "о",
+   "roman": "o",
+   "source": "contrib:zjbenjamin",
+   "type": "贡献新增"
+  },
+  {
+   "date": "2027-01-01",
+   "lang": "ru",
+   "name": "俄语",
+   "text": "п",
+   "roman": "p",
+   "source": "contrib:zjbenjamin",
+   "type": "贡献新增"
+  },
+  {
+   "date": "2027-01-01",
+   "lang": "ru",
+   "name": "俄语",
+   "text": "р",
+   "roman": "r",
+   "source": "contrib:zjbenjamin",
+   "type": "贡献新增"
+  },
+  {
+   "date": "2027-01-01",
+   "lang": "ru",
+   "name": "俄语",
+   "text": "т",
+   "roman": "t",
+   "source": "contrib:zjbenjamin",
+   "type": "贡献新增"
+  },
+  {
+   "date": "2027-01-01",
+   "lang": "ru",
+   "name": "俄语",
+   "text": "у",
+   "roman": "u",
+   "source": "contrib:zjbenjamin",
+   "type": "贡献新增"
+  },
+  {
+   "date": "2027-01-01",
+   "lang": "ru",
+   "name": "俄语",
+   "text": "я",
+   "roman": "ya",
+   "source": "contrib:zjbenjamin",
+   "type": "贡献新增"
+  },
+  {
+   "date": "2027-01-01",
+   "lang": "sv",
+   "name": "瑞典语",
+   "text": "O",
+   "roman": "o",
+   "source": "contrib:zjbenjamin",
+   "type": "贡献新增"
+  },
   {
    "date": "2027-01-01",
    "lang": "es",
@@ -531,7 +711,8 @@
    "text": "अ",
    "roman": "a",
    "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）",
-   "type": "新增"
+   "type": "新增",
+   "gloss": "A letter of the Sanskrit alphabet, written in the Devanagari script; the first vowel, inherent after consonants."
   },
   {
    "date": "2027-01-01",
@@ -540,7 +721,8 @@
    "text": "आ",
    "roman": "aa",
    "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）",
-   "type": "新增"
+   "type": "新增",
+   "gloss": "separated form of आ- (ā-)"
   },
   {
    "date": "2027-01-01",
@@ -549,7 +731,9 @@
    "text": "इ",
    "roman": "i",
    "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）",
-   "type": "新增"
+   "type": "新增",
+   "gloss": "走了",
+   "gloss_en": "to go"
   },
   {
    "date": "2027-01-01",
@@ -558,7 +742,9 @@
    "text": "ई",
    "roman": "ee",
    "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）",
-   "type": "新增"
+   "type": "新增",
+   "gloss": "इ (i，“to go”) 的异体",
+   "gloss_en": "alternative form of इ (i, “to go”)"
   },
   {
    "date": "2027-01-01",
@@ -576,7 +762,8 @@
    "text": "ऋ",
    "roman": "ri",
    "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）",
-   "type": "新增"
+   "type": "新增",
+   "gloss": "to go, move"
   },
   {
    "date": "2027-01-01",
@@ -585,7 +772,8 @@
    "text": "क",
    "roman": "ka",
    "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）",
-   "type": "新增"
+   "type": "新增",
+   "gloss": "interrogative pronoun; who, what, which"
   },
   {
    "date": "2027-01-01",
@@ -594,7 +782,8 @@
    "text": "ख",
    "roman": "kha",
    "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）",
-   "type": "新增"
+   "type": "新增",
+   "gloss": "hole, aperture, cavity, wound"
   },
   {
    "date": "2027-01-01",
@@ -612,7 +801,8 @@
    "text": "घ",
    "roman": "gha",
    "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）",
-   "type": "新增"
+   "type": "新增",
+   "gloss": "at least, surely, only, at any rate"
   },
   {
    "date": "2027-01-01",
@@ -621,7 +811,8 @@
    "text": "ङ",
    "roman": "nga",
    "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）",
-   "type": "新增"
+   "type": "新增",
+   "gloss": "an object of sense (L.)"
   },
   {
    "date": "2027-01-01",
@@ -630,7 +821,8 @@
    "text": "च",
    "roman": "cha",
    "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）",
-   "type": "新增"
+   "type": "新增",
+   "gloss": "and, both, also, moreover, as well as"
   },
   {
    "date": "2027-01-01",
@@ -639,7 +831,8 @@
    "text": "ज",
    "roman": "ja",
    "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）",
-   "type": "新增"
+   "type": "新增",
+   "gloss": "born, begotten, gotten from; produced or caused by; born or produced in or at or upon; growing in; living at"
   },
   {
    "date": "2027-01-01",
@@ -648,7 +841,9 @@
    "text": "ञ",
    "roman": "nya",
    "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）",
-   "type": "新增"
+   "type": "新增",
+   "gloss": "歌手",
+   "gloss_en": "singer"
   },
   {
    "date": "2027-01-01",
@@ -657,7 +852,8 @@
    "text": "ड",
    "roman": "da",
    "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）",
-   "type": "新增"
+   "type": "新增",
+   "gloss": "A sound"
   },
   {
    "date": "2027-01-01",
@@ -666,7 +862,8 @@
    "text": "ण",
    "roman": "na",
    "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）",
-   "type": "新增"
+   "type": "新增",
+   "gloss": "knowledge (L.)"
   },
   {
    "date": "2027-01-01",
@@ -675,7 +872,8 @@
    "text": "त",
    "roman": "ta",
    "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）",
-   "type": "新增"
+   "type": "新增",
+   "gloss": "combining form of ते (te) (before vowels other than अ (a))"
   },
   {
    "date": "2027-01-01",
@@ -684,7 +882,8 @@
    "text": "थ",
    "roman": "tha",
    "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）",
-   "type": "新增"
+   "type": "新增",
+   "gloss": "a mountain (L.)"
   },
   {
    "date": "2027-01-01",
@@ -693,7 +892,8 @@
    "text": "द",
    "roman": "da",
    "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）",
-   "type": "新增"
+   "type": "新增",
+   "gloss": "giving, granting, effecting (used in compounds)"
   },
   {
    "date": "2027-01-01",
@@ -4798,214 +4998,6 @@
    "text": "Hinaraya",
    "roman": "hinaraya",
    "gloss": "Karay-a (language, usually perceived as a dialect of Hiligaynon spoken in the mountain regions of Iloilo province)",
-   "source": "wiktionary-kaikki-cc-by-sa",
-   "type": "新增"
-  },
-  {
-   "date": "2027-01-01",
-   "lang": "hil",
-   "name": "希利盖农语",
-   "text": "abut",
-   "roman": "abut",
-   "gloss": "to arrive at a place",
-   "source": "wiktionary-kaikki-cc-by-sa",
-   "type": "新增"
-  },
-  {
-   "date": "2027-01-01",
-   "lang": "hil",
-   "name": "希利盖农语",
-   "text": "abut",
-   "roman": "abut",
-   "gloss": "to catch up with or overtake",
-   "source": "wiktionary-kaikki-cc-by-sa",
-   "type": "新增"
-  },
-  {
-   "date": "2027-01-01",
-   "lang": "hil",
-   "name": "希利盖农语",
-   "text": "libre",
-   "roman": "libre",
-   "gloss": "free; without charge; gratis",
-   "source": "wiktionary-kaikki-cc-by-sa",
-   "type": "新增"
-  },
-  {
-   "date": "2027-01-01",
-   "lang": "hil",
-   "name": "希利盖农语",
-   "text": "tao",
-   "roman": "tao",
-   "gloss": "man; person",
-   "source": "wiktionary-kaikki-cc-by-sa",
-   "type": "新增"
-  },
-  {
-   "date": "2027-01-01",
-   "lang": "hil",
-   "name": "希利盖农语",
-   "text": "tao",
-   "roman": "tao",
-   "gloss": "为了生",
-   "source": "wiktionary-kaikki-cc-by-sa",
-   "type": "新增",
-   "gloss_en": "to be born"
-  },
-  {
-   "date": "2027-01-01",
-   "lang": "hil",
-   "name": "希利盖农语",
-   "text": "tao",
-   "roman": "tao",
-   "gloss": "to look after or guard the house",
-   "source": "wiktionary-kaikki-cc-by-sa",
-   "type": "新增"
-  },
-  {
-   "date": "2027-01-01",
-   "lang": "hil",
-   "name": "希利盖农语",
-   "text": "tao",
-   "roman": "tao",
-   "gloss": "to give; to donate; to make a present of",
-   "source": "wiktionary-kaikki-cc-by-sa",
-   "type": "新增"
-  },
-  {
-   "date": "2027-01-01",
-   "lang": "hil",
-   "name": "希利盖农语",
-   "text": "ami",
-   "roman": "ami",
-   "gloss": "second harvest",
-   "source": "wiktionary-kaikki-cc-by-sa",
-   "type": "新增"
-  },
-  {
-   "date": "2027-01-01",
-   "lang": "hil",
-   "name": "希利盖农语",
-   "text": "too",
-   "roman": "too",
-   "gloss": "dexter, right",
-   "source": "wiktionary-kaikki-cc-by-sa",
-   "type": "新增"
-  },
-  {
-   "date": "2027-01-01",
-   "lang": "hil",
-   "name": "希利盖农语",
-   "text": "bakud",
-   "roman": "bakud",
-   "gloss": "强度",
-   "source": "wiktionary-kaikki-cc-by-sa",
-   "type": "新增",
-   "gloss_en": "strength"
-  },
-  {
-   "date": "2027-01-01",
-   "lang": "hil",
-   "name": "希利盖农语",
-   "text": "abuela",
-   "roman": "abuela",
-   "gloss": "祖母",
-   "source": "wiktionary-kaikki-cc-by-sa",
-   "type": "新增",
-   "gloss_en": "grandmother"
-  },
-  {
-   "date": "2027-01-01",
-   "lang": "hil",
-   "name": "希利盖农语",
-   "text": "barato",
-   "roman": "barato",
-   "gloss": "廉价",
-   "source": "wiktionary-kaikki-cc-by-sa",
-   "type": "新增",
-   "gloss_en": "cheap; inexpensive"
-  },
-  {
-   "date": "2027-01-01",
-   "lang": "hil",
-   "name": "希利盖农语",
-   "text": "basin",
-   "roman": "basin",
-   "gloss": "卫生间",
-   "source": "wiktionary-kaikki-cc-by-sa",
-   "type": "新增",
-   "gloss_en": "toilet"
-  },
-  {
-   "date": "2027-01-01",
-   "lang": "hil",
-   "name": "希利盖农语",
-   "text": "bayad",
-   "roman": "bayad",
-   "gloss": "charge; payment; fee; toll",
-   "source": "wiktionary-kaikki-cc-by-sa",
-   "type": "新增"
-  },
-  {
-   "date": "2027-01-01",
-   "lang": "hil",
-   "name": "希利盖农语",
-   "text": "kawa",
-   "roman": "kawa",
-   "gloss": "炉",
-   "source": "wiktionary-kaikki-cc-by-sa",
-   "type": "新增",
-   "gloss_en": "boiler"
-  },
-  {
-   "date": "2027-01-01",
-   "lang": "hil",
-   "name": "希利盖农语",
-   "text": "kita",
-   "roman": "kita",
-   "gloss": "我们 (包括)",
-   "source": "wiktionary-kaikki-cc-by-sa",
-   "type": "新增",
-   "gloss_en": "we (inclusive)"
-  },
-  {
-   "date": "2027-01-01",
-   "lang": "hil",
-   "name": "希利盖农语",
-   "text": "kita",
-   "roman": "kita",
-   "gloss": "我们 (包括)",
-   "source": "wiktionary-kaikki-cc-by-sa",
-   "type": "新增",
-   "gloss_en": "to see, behold"
-  },
-  {
-   "date": "2027-01-01",
-   "lang": "hil",
-   "name": "希利盖农语",
-   "text": "kami",
-   "roman": "kami",
-   "gloss": "we (exclusive)",
-   "source": "wiktionary-kaikki-cc-by-sa",
-   "type": "新增"
-  },
-  {
-   "date": "2027-01-01",
-   "lang": "hil",
-   "name": "希利盖农语",
-   "text": "human",
-   "roman": "human",
-   "gloss": "completed; finished; accomplished",
-   "source": "wiktionary-kaikki-cc-by-sa",
-   "type": "新增"
-  },
-  {
-   "date": "2027-01-01",
-   "lang": "hil",
-   "name": "希利盖农语",
-   "text": "human",
-   "roman": "human",
-   "gloss": "to complete; to finish; to accomplish",
    "source": "wiktionary-kaikki-cc-by-sa",
    "type": "新增"
   }

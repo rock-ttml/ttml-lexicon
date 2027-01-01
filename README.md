@@ -12,7 +12,7 @@
 <!-- lexicon-auto:start -->
 ## 词库一览
 
-**159,068** 条词表（去重） · **61,343** 字单字表（去重） · 覆盖 **46/46** 种语言 · 更新 2027-01-01
+**159,072** 条词表（去重） · **61,343** 字单字表（去重） · 覆盖 **46/46** 种语言 · 更新 2027-01-01
 
 ### 最近新增
 
@@ -20,16 +20,16 @@
 
 | 原文 | 翻译 | 音译 | 语言 |
 | --- | --- | --- | --- |
-| Ajá | — | a j a | 西⁠班⁠牙⁠语 |
-| Asíquevamosaromper | — | a si q u e v a m os r o m pe r | 西⁠班⁠牙⁠语 |
-| Botellasparaarribaasí | — | b o tell as p a r a a r r i ba as i | 西⁠班⁠牙⁠语 |
-| Esotropaloy¡blam | — | e s o t r o p al o y b la m | 西⁠班⁠牙⁠语 |
-| Estafiestanotienefin | — | e s ta f i es ta n o ti en e f i n | 西⁠班⁠牙⁠语 |
-| FranciaColombia | — | f r a n c i a c o l o m bi a | 西⁠班⁠牙⁠语 |
-| Hagomúsicaqueentretiene | — | h ago musica q u e en t re ti en e | 西⁠班⁠牙⁠语 |
-| JBalvinWillyWilliam | — | j b al vi n w i l l y w i l l i a m | 西⁠班⁠牙⁠语 |
-| Lalalalala | — | l a - la - la la - la | 西⁠班⁠牙⁠语 |
 | M | — | m | 西⁠班⁠牙⁠语 |
+| a | — | a | 西⁠班⁠牙⁠语 |
+| Y | — | y | 法⁠语 |
+| この寂しさ | — | ko no sabi shi sa | 日⁠语 |
+| どこにもない | — | do ko ni mo na i | 日⁠语 |
+| 春日和かかってらしゃい | — | haru hi wa ka ka te ra sha i | 日⁠语 |
+| 风の如く思う様 | — | kaze no nyo ku omo u sama | 日⁠语 |
+| в | — | v | 俄⁠语 |
+| г | — | g | 俄⁠语 |
+| е | — | e | 俄⁠语 |
 
 ### 优化变化
 
@@ -50,7 +50,7 @@
 | [四川话](data/sichuan.json) | 3,000 | 4,151 |
 | [赣语](data/gan.json) | 3,000 | 3,867 |
 | [蛮讲话（温州泰顺）](data/manjiang.json) | 3,000 | 3,565 |
-| [日语](data/ja.json) | 3,151 | 2,072 |
+| [日语](data/ja.json) | 3,155 | 2,072 |
 | [加利西亚语](data/gl.json) | 3,147 | 38 |
 | [塔吉克语](data/tg.json) | 3,149 | 35 |
 | [斯洛文尼亚语](data/sl.json) | 3,150 | 32 |

@@ -607,22 +607,28 @@
   {
    "text": "अ",
    "roman": "a",
-   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）"
+   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）",
+   "gloss_en": "A letter of the Sanskrit alphabet, written in the Devanagari script; the first vowel, inherent after consonants."
   },
   {
    "text": "आ",
    "roman": "aa",
-   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）"
+   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）",
+   "gloss_en": "separated form of आ- (ā-)"
   },
   {
    "text": "इ",
    "roman": "i",
-   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）"
+   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）",
+   "gloss": "走了",
+   "gloss_en": "to go"
   },
   {
    "text": "ई",
    "roman": "ee",
-   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）"
+   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）",
+   "gloss": "इ (i，“to go”) 的异体",
+   "gloss_en": "alternative form of इ (i, “to go”)"
   },
   {
    "text": "उ",
@@ -632,17 +638,20 @@
   {
    "text": "ऋ",
    "roman": "ri",
-   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）"
+   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）",
+   "gloss_en": "to go, move"
   },
   {
    "text": "क",
    "roman": "ka",
-   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）"
+   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）",
+   "gloss_en": "interrogative pronoun; who, what, which"
   },
   {
    "text": "ख",
    "roman": "kha",
-   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）"
+   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）",
+   "gloss_en": "hole, aperture, cavity, wound"
   },
   {
    "text": "ग",
@@ -652,52 +661,63 @@
   {
    "text": "घ",
    "roman": "gha",
-   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）"
+   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）",
+   "gloss_en": "at least, surely, only, at any rate"
   },
   {
    "text": "ङ",
    "roman": "nga",
-   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）"
+   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）",
+   "gloss_en": "an object of sense (L.)"
   },
   {
    "text": "च",
    "roman": "cha",
-   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）"
+   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）",
+   "gloss_en": "and, both, also, moreover, as well as"
   },
   {
    "text": "ज",
    "roman": "ja",
-   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）"
+   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）",
+   "gloss_en": "born, begotten, gotten from; produced or caused by; born or produced in or at or upon; growing in; living at"
   },
   {
    "text": "ञ",
    "roman": "nya",
-   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）"
+   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）",
+   "gloss": "歌手",
+   "gloss_en": "singer"
   },
   {
    "text": "ड",
    "roman": "da",
-   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）"
+   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）",
+   "gloss_en": "A sound"
   },
   {
    "text": "ण",
    "roman": "na",
-   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）"
+   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）",
+   "gloss_en": "knowledge (L.)"
   },
   {
    "text": "त",
    "roman": "ta",
-   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）"
+   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）",
+   "gloss_en": "combining form of ते (te) (before vowels other than अ (a))"
   },
   {
    "text": "थ",
    "roman": "tha",
-   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）"
+   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）",
+   "gloss_en": "a mountain (L.)"
   },
   {
    "text": "द",
    "roman": "da",
-   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）"
+   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）",
+   "gloss_en": "giving, granting, effecting (used in compounds)"
   },
   {
    "text": "ध",
@@ -707,7 +727,9 @@
   {
    "text": "न",
    "roman": "na",
-   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）"
+   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）",
+   "gloss": "没有",
+   "gloss_en": "no; not"
   },
   {
    "text": "प",
@@ -727,12 +749,14 @@
   {
    "text": "म",
    "roman": "ma",
-   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）"
+   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）",
+   "gloss_en": "the twenty-fifth consonant in Sanskrit"
   },
   {
    "text": "य",
    "roman": "ya",
-   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）"
+   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）",
+   "gloss_en": "the twenty-fourth consonant in Sanskrit"
   },
   {
    "text": "र",
@@ -742,12 +766,15 @@
   {
    "text": "ल",
    "roman": "la",
-   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）"
+   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）",
+   "gloss_en": "the twenty-eighth consonant in Sanskrit"
   },
   {
    "text": "व",
    "roman": "va",
-   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）"
+   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）",
+   "gloss": "इव (iva，“like”) 的异体",
+   "gloss_en": "alternative form of इव (iva, “like”)"
   },
   {
    "text": "श",
@@ -762,12 +789,14 @@
   {
    "text": "स",
    "roman": "sa",
-   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）"
+   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）",
+   "gloss_en": "the thirty-second consonant in Sanskrit"
   },
   {
    "text": "ह",
    "roman": "ha",
-   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）"
+   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）",
+   "gloss_en": "emphasizes the preceding word; surely, of course, certainly"
   },
   {
    "text": "विश्व",
@@ -798,7 +827,7 @@
    "text": "कमल",
    "roman": "kamala",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss_en": "pale red, rose-colored"
+   "gloss_en": "a lotus, lotus flower (especially the species Nelumbo nucifera)"
   },
   {
    "text": "बुद्ध",
@@ -818,7 +847,7 @@
    "text": "स्निह्",
    "roman": "snih",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss_en": "wetness; moisture"
+   "gloss_en": "to be adhesive or sticky or glutinous or viscid or moist, to be adherent, to cling"
   },
   {
    "text": "तन्तुवाय",
@@ -952,13 +981,13 @@
    "text": "स्वस्तिक",
    "roman": "svastika",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss_en": "a mansion or temple of a particular form"
+   "gloss_en": "a kind of bard (who utters words of welcome or eulogy)"
   },
   {
    "text": "त्विष्",
    "roman": "tvis",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss_en": "to be violently agitated"
+   "gloss_en": "violent agitation, vehemence, violence, fury, perplexity"
   },
   {
    "text": "शब्दकोश",
@@ -1152,7 +1181,8 @@
    "text": "बीज",
    "roman": "bija",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss_en": "seed"
+   "gloss_en": "semen",
+   "gloss": "精子"
   },
   {
    "text": "अस्मद्",
@@ -1227,7 +1257,7 @@
    "text": "काव्य",
    "roman": "kavya",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss_en": "a poem"
+   "gloss_en": "endowed with the qualities of a sage or poet, descended or coming from a sage, prophetic, inspired, poetical"
   },
   {
    "text": "अश्व",
@@ -1306,7 +1336,7 @@
    "text": "अमृत",
    "roman": "amrta",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss_en": "immortal, god"
+   "gloss_en": "immortal, undying; imperishable, deathless, indestructible"
   },
   {
    "text": "हर्ष",
@@ -1318,7 +1348,7 @@
    "text": "हस्तिन्",
    "roman": "hastin",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss_en": "an elephant"
+   "gloss_en": "having hands; clever with the hands (RV., AV.)"
   },
   {
    "text": "द्वार",
@@ -1362,7 +1392,7 @@
    "text": "सुख",
    "roman": "sukha",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss_en": "name of a man"
+   "gloss_en": "running swiftly or easily (only applied to cars or chariots, superlative सुखतम (sukhá-tama)), easy"
   },
   {
    "text": "सूर्य",
@@ -1412,7 +1442,8 @@
    "text": "धृत",
    "roman": "dhrta",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss_en": "held"
+   "gloss_en": "past participle of धृ (dhṛ); held",
+   "gloss": "धृ (dhṛ)；held 的过去分词"
   },
   {
    "text": "दोष",
@@ -1424,7 +1455,7 @@
    "text": "कार्य",
    "roman": "karya",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss_en": "fit to be done, proper, right"
+   "gloss_en": "future passive participle of कृ (kṛ); to be made or done, to be prepared"
   },
   {
    "text": "क्षेत्र",
@@ -1710,7 +1741,7 @@
    "text": "मनुष्य",
    "roman": "manusya",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss_en": "human (human being)"
+   "gloss_en": "human (useful, befitting, or friendly to humans)"
   },
   {
    "text": "मस्तिष्क",
@@ -1755,7 +1786,8 @@
    "text": "माता",
    "roman": "mata",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss_en": "periphrastic future of मा (mā)"
+   "gloss_en": "nominative singular of मा॒तृ (mātṛ́, “mother”)",
+   "gloss": "मा॒तृ (mātṛ́，“mother”) 的主格单数形式"
   },
   {
    "text": "पति",
@@ -1781,7 +1813,7 @@
    "text": "खाद्य",
    "roman": "khadya",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss_en": "eatable, edible"
+   "gloss_en": "food, victuals (MBh. ii., 98 Pañcat., Bhartṛ.)"
   },
   {
    "text": "नदी",
@@ -1793,7 +1825,7 @@
    "text": "पर्वत",
    "roman": "parvata",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss_en": "knotty, rugged (said of mountains)"
+   "gloss_en": "mountain, mountain range, height, hill, rock"
   },
   {
    "text": "युग",
@@ -1921,7 +1953,7 @@
    "text": "कला",
    "roman": "kala",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss_en": "a boat"
+   "gloss_en": "a small part of anything, any single part or portion of a whole, especially a sixteenth part"
   },
   {
    "text": "संगीत",
@@ -1995,7 +2027,8 @@
    "text": "बुध",
    "roman": "budha",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss_en": "a wise or learned man, sage"
+   "gloss_en": "Mercury (planet)",
+   "gloss": "水星 (行星)"
   },
   {
    "text": "शुक्र",
@@ -2116,7 +2149,7 @@
    "text": "संख्या",
    "roman": "samkhya",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss_en": "a number, sum, total"
+   "gloss_en": "to reckon or count up, sum up, enumerate, calculate"
   },
   {
    "text": "चल",
@@ -2293,7 +2326,7 @@
    "text": "अधिक",
    "roman": "adhika",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss_en": "excess, surplus"
+   "gloss_en": "additional, subsequent, supernumerary, redundant, intercalated"
   },
   {
    "text": "आशा",
@@ -2414,7 +2447,7 @@
    "text": "कष्ट",
    "roman": "kasta",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss_en": "bad, evil, ill, wrong"
+   "gloss_en": "evil, difficulty, trouble, misery, suffering, hardship"
   },
   {
    "text": "स्वप्न",
@@ -2453,7 +2486,7 @@
    "text": "जगत्",
    "roman": "jagat",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss_en": "wind, air (L.)"
+   "gloss_en": "that which moves or is alive, men and animals, animals as opposed to men, men"
   },
   {
    "text": "नाथ",
@@ -2465,7 +2498,7 @@
    "text": "चन्द्र",
    "roman": "candra",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss_en": "the moon (also personified as a deity)"
+   "gloss_en": "glittering, shining (as gold), having the brilliancy or hue of light (said of gods, of water and of soma)"
   },
   {
    "text": "मठ",
@@ -2646,7 +2679,7 @@
    "text": "वलय",
    "roman": "valaya",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss_en": "name of certain round bones"
+   "gloss_en": "a bracelet, armlet, ring (worn by men and women on the wrist)"
   },
   {
    "text": "उमा",
@@ -2683,7 +2716,7 @@
    "text": "इन्द्र",
    "roman": "indra",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss_en": "the supreme being"
+   "gloss_en": "Indra"
   },
   {
    "text": "गौर",
@@ -2765,7 +2798,7 @@
    "text": "मानस",
    "roman": "manasa",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss_en": "the mental powers, mind, spirit"
+   "gloss_en": "belonging to the mind or spirit, mental, spiritual"
   },
   {
    "text": "गुल",
@@ -2784,7 +2817,7 @@
    "text": "प्रभात",
    "roman": "prabhata",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss_en": "daybreak, dawn, morning"
+   "gloss_en": "shone forth, begun to become clear or light"
   },
   {
    "text": "उत्तम",
@@ -2803,13 +2836,13 @@
    "text": "नारायण",
    "roman": "narayana",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss_en": "of or pertaining to Narayana or Krishna"
+   "gloss_en": "the son of the original Man; an epithet of Vishnu or Krishna - Narayana"
   },
   {
    "text": "काम्बोज",
    "roman": "kamboja",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss_en": "a native of Kamboja"
+   "gloss_en": "born in or coming from Kamboja (especially of horses)"
   },
   {
    "text": "पलाण्डु",
@@ -3133,7 +3166,7 @@
    "text": "दातृ",
    "roman": "datr",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss_en": "mowing, mower"
+   "gloss_en": "giver, donor, liberal"
   },
   {
    "text": "जनि",
@@ -3355,7 +3388,7 @@
    "text": "घोर",
    "roman": "ghora",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss_en": "\"the terrible\", Śiva"
+   "gloss_en": "terrific, frightful, terrible, dreadful, violent, vehement"
   },
   {
    "text": "घृण",
@@ -3413,7 +3446,7 @@
    "text": "सवितृ",
    "roman": "savitr",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss_en": "impeller, vivifier (epithet of Tvashtar)"
+   "gloss_en": "\"The Vivifier\"; the name of a Vedic solar deity described as the personification of the divine, vivifying influence of t"
   },
   {
    "text": "असृज्",
@@ -3475,7 +3508,7 @@
    "text": "लघु",
    "roman": "laghu",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss_en": "lightly; quickly; easily"
+   "gloss_en": "light; quick; swift; active; prompt; nimble etc. also said of a particular mode of flying peculiar to birds; applied to"
   },
   {
    "text": "लषति",
@@ -3558,7 +3591,7 @@
    "text": "यातृ",
    "roman": "yatr",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss_en": "going; travelling"
+   "gloss_en": "co-sister-in-law (husband's brother's wife)"
   },
   {
    "text": "यकृत्",
@@ -3584,7 +3617,7 @@
    "text": "वाज",
    "roman": "vaja",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss_en": "ghee or clarified butter"
+   "gloss_en": "strength, vigour, energy, spirit, speed (especially of a horse)"
   },
   {
    "text": "वस्ते",
@@ -3615,7 +3648,7 @@
    "text": "बोधन",
    "roman": "bodhana",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss_en": "waking, being awake"
+   "gloss_en": "causing to awake or expand (a flower), arousing, exciting"
   },
   {
    "text": "पठन",
@@ -3666,7 +3699,7 @@
    "text": "जय",
    "roman": "jaya",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss_en": "conquering, winning"
+   "gloss_en": "conquest, victory, triumph, winning, being victorious (in battle or in playing with dice or in a lawsuit)"
   },
   {
    "text": "यात्रा",
@@ -3718,7 +3751,7 @@
    "text": "जनन",
    "roman": "janana",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss_en": "progenitor, creator"
+   "gloss_en": "generating, begetting, producing, causing"
   },
   {
    "text": "नवनीत",
@@ -3787,7 +3820,7 @@
    "text": "वाट",
    "roman": "vata",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss_en": "Panicum spicatum"
+   "gloss_en": "enclosure, (either) a fence, wall, (or) a piece of enclosed ground, garden, park, plantation"
   },
   {
    "text": "मधुलिह्",
@@ -3892,7 +3925,7 @@
    "text": "मारुत",
    "roman": "maruta",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss_en": "wind, air, the god of wind"
+   "gloss_en": "relating or belonging to the Maruts; proceeding from or consisting of the Maruts"
   },
   {
    "text": "वात",
@@ -3937,7 +3970,7 @@
    "text": "मह",
    "roman": "maha",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss_en": "feast; festival (MBh.)"
+   "gloss_en": "great; large; big; mighty; strong; abundant"
   },
   {
    "text": "बृहत्",
@@ -3956,7 +3989,7 @@
    "text": "शिशु",
    "roman": "sisu",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss_en": "young, infantine (L.)"
+   "gloss_en": "a child, infant, the young of any animal (as a calf, puppy, etc.); also applied to young plants, and to the recently ris"
   },
   {
    "text": "श्वन्",
@@ -4065,7 +4098,7 @@
    "text": "अकनिष्ठ",
    "roman": "akanistha",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss_en": "a class of Buddhist deities"
+   "gloss_en": "of whom none is the youngest (i.e. younger than the others)"
   },
   {
    "text": "अकम्प्य",
@@ -4126,7 +4159,8 @@
    "text": "सत्",
    "roman": "sat",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss_en": "entity or existence, essence"
+   "gloss_en": "present participle of अस्ति (asti); being, existing, occurring, happening, being present",
+   "gloss": "अस्ति (asti)；being，existing，occurring，happening，being present 的现在分词"
   },
   {
    "text": "मन्त्र",
@@ -4188,7 +4222,7 @@
    "text": "अक्त",
    "roman": "akta",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss_en": "oil, ointment"
+   "gloss_en": "smeared over, diffused, bedaubed, tinged, characterized"
   },
   {
    "text": "अक्तु",
@@ -4399,7 +4433,7 @@
    "text": "अगुण",
    "roman": "aguna",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss_en": "fault, wickedness"
+   "gloss_en": "destitute of qualities or attributes (said of the supreme Being)"
   },
   {
    "text": "अगुरु",
@@ -4464,7 +4498,7 @@
    "text": "पाप",
    "roman": "papa",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss_en": "a wicked man, wretch, villain"
+   "gloss_en": "bad, vicious, wicked, evil, wretched, vile, low"
   },
   {
    "text": "ननान्दृ",
@@ -4557,7 +4591,7 @@
    "text": "वेद",
    "roman": "veda",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss_en": "finding, obtaining, acquisition"
+   "gloss_en": "knowledge, true or sacred knowledge or lore, knowledge of ritual"
   },
   {
    "text": "अङ्गार",
@@ -4589,7 +4623,7 @@
    "text": "अर्भ",
    "roman": "arbha",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss_en": "child, boy (BhP.)"
+   "gloss_en": "little, small, unimportant"
   },
   {
    "text": "अंहु",
@@ -4641,13 +4675,13 @@
    "text": "कच्छ",
    "roman": "kaccha",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss_en": "Cedrela tuna"
+   "gloss_en": "a bank or any ground bordering on water, shore"
   },
   {
    "text": "श्री",
    "roman": "sri",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss_en": "to make perfect, to make shine"
+   "gloss_en": "light, lustre, radiance, splendour, glory, beauty, grace, loveliness"
   },
   {
    "text": "बहुव्रीहि",
@@ -4724,7 +4758,7 @@
    "text": "पुराण",
    "roman": "purana",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss_en": "a कर्ष (karṣa) or measure of silver"
+   "gloss_en": "belonging to ancient or olden times, ancient, old"
   },
   {
    "text": "भाल",
@@ -4736,7 +4770,7 @@
    "text": "गभस्ति",
    "roman": "gabhasti",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss_en": "fork (?)"
+   "gloss_en": "shining (\"fork-like\", double-edged or sharp-edged, pointed?)"
   },
   {
    "text": "सीदति",
@@ -4909,7 +4943,7 @@
    "text": "प्रश्न",
    "roman": "prasna",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss_en": "basket-work, a plaited basket"
+   "gloss_en": "question, demand, interrogation, query, inquiry; also in compounds"
   },
   {
    "text": "क्लोमन्",
@@ -4969,7 +5003,7 @@
    "text": "ब्राह्मण",
    "roman": "brahmana",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss_en": "that which is divine, the divine"
+   "gloss_en": "relating to or given by a Brahmin, befitting or becoming a Brahmin"
   },
   {
    "text": "पायु",
@@ -4995,7 +5029,7 @@
    "text": "वृत्र",
    "roman": "vrtra",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss_en": "a thunder-cloud"
+   "gloss_en": "\"coverer, investor, restrainer\", an enemy, foe, hostile host"
   },
   {
    "text": "दिशति",
@@ -5046,7 +5080,7 @@
    "text": "तनु",
    "roman": "tanu",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss_en": "body, person, self"
+   "gloss_en": "thin, slender, attenuated, emaciated, small, little, minute, delicate, fine"
   },
   {
    "text": "तपस्",
@@ -5225,7 +5259,7 @@
    "text": "अनुदात्त",
    "roman": "anudatta",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss_en": "anudātta"
+   "gloss_en": "not raised, not elevated, not pronounced with the उदात्त (udātta) accent, grave"
   },
   {
    "text": "स्वरित",
@@ -5281,13 +5315,13 @@
    "text": "मन्दार",
    "roman": "mandara",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss_en": "a flower of the coral tree"
+   "gloss_en": "the coral tree, Erythrina indica (also regarded as one of the 5 trees of paradise or स्वर्ग (svarga))"
   },
   {
    "text": "मन्दर",
    "roman": "mandara",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss_en": "heaven (compare मेरु (meru)) (L.)"
+   "gloss_en": "name of a sacred mountain (the residence of various deities; it served the gods and Asuras for a churning-stick at the c"
   },
   {
    "text": "छन्दस्",
@@ -5311,7 +5345,7 @@
    "text": "जाङ्गल",
    "roman": "jangala",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss_en": "the francoline partridge"
+   "gloss_en": "arid, sparingly grown with trees and plants (though not unfertile; covered with jungle)"
   },
   {
    "text": "नासा",
@@ -5324,19 +5358,19 @@
    "text": "उषस्",
    "roman": "usas",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss_en": "the outer passage of the ear (L.)"
+   "gloss_en": "morning light; dawn; morning (personified as the daughter of heaven and sister of the Ādityas and the night)"
   },
   {
    "text": "ऊर्ध्व",
    "roman": "urdhva",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss_en": "height, elevation"
+   "gloss_en": "rising or tending upwards, raised, elevated, erected, erect, upright, high, above"
   },
   {
    "text": "अपर",
    "roman": "apara",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss_en": "the hind foot of an elephant (Śiś.)"
+   "gloss_en": "posterior, later, latter (as opposed to पूर्व (pū́rva); often in compounds)"
   },
   {
    "text": "पृदाकु",
@@ -5393,13 +5427,13 @@
    "text": "सरस्वती",
    "roman": "sarasvati",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss_en": "any river"
+   "gloss_en": "Saraswati, the goddess of eloquence and learning"
   },
   {
    "text": "राम",
    "roman": "rama",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss_en": "darkness, night"
+   "gloss_en": "dark, dark-coloured, black (compare रात्रि (rātri))"
   },
   {
    "text": "शिव",
@@ -5423,7 +5457,7 @@
    "text": "राज्य",
    "roman": "rajya",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss_en": "kingly; princely; royal"
+   "gloss_en": "kingdom; country; realm"
   },
   {
    "text": "ภูมิ",
@@ -5497,7 +5531,7 @@
    "text": "वैश्य",
    "roman": "vaisya",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss_en": "vassalage, dependence"
+   "gloss_en": "a peasant or \"working man\", agriculturist"
   },
   {
    "text": "सकृत्",
@@ -5617,7 +5651,7 @@
    "text": "फणिन्",
    "roman": "phanin",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss_en": "tin or lead"
+   "gloss_en": "\"hooded\", a serpent (Naja naja, syn. Coluber naja)"
   },
   {
    "text": "राहु",
@@ -5703,13 +5737,13 @@
    "text": "साध्य",
    "roman": "sadhya",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss_en": "accomplishment, perfection"
+   "gloss_en": "to be subdued or mastered or won or managed, conquerable, amenable"
   },
   {
    "text": "सहित",
    "roman": "sahita",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss_en": "a bow weighing 300 palas (L.)"
+   "gloss_en": "joined; conjoined; united (in dual: \"both together\"; plural : \"all together\")"
   },
   {
    "text": "विपक्ष",
@@ -5765,7 +5799,7 @@
    "text": "सार",
    "roman": "sara",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss_en": "hard, firm, solid, strong"
+   "gloss_en": "the core or pith or solid interior of anything"
   },
   {
    "text": "आहार",
@@ -5834,7 +5868,7 @@
    "text": "हर",
    "roman": "hara",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss_en": "a divisor"
+   "gloss_en": "bearing, wearing, taking, conveying, bringing (» कवच-, वार्त्ता-ह्°), taking away, carrying off, removing, destroying (»"
   },
   {
    "text": "मिथुन",
@@ -5852,7 +5886,8 @@
    "text": "वृषभ",
    "roman": "vrsabha",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss_en": "manly, mighty, vigorous, strong"
+   "gloss_en": "a bull (used as an epithet of various gods in the Vedas)",
+   "gloss": "一头牛 (在维达中被用作各种神灵的称)"
   },
   {
    "text": "सृगाल",
@@ -5911,7 +5946,7 @@
    "text": "प्रान्त",
    "roman": "pranta",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss_en": "dwelling near the boundaries (Divyāv.)"
+   "gloss_en": "edge, border, margin, verge, extremity, end"
   },
   {
    "text": "मस्त",
@@ -5937,7 +5972,7 @@
    "text": "वसति",
    "roman": "vasati",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss_en": "staying, dwelling, abiding, sojourn"
+   "gloss_en": "to dwell, live, reside, stop (at a place), stay"
   },
   {
    "text": "गोल",
@@ -6045,7 +6080,7 @@
    "text": "कलम",
    "roman": "kalama",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss_en": "writing reed"
+   "gloss_en": "a sort of rice (sown in May and June and ripening in December or January)"
   },
   {
    "text": "सूत",
@@ -6064,7 +6099,7 @@
    "text": "विद्युत्",
    "roman": "vidyut",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss_en": "flashing, shining, glittering"
+   "gloss_en": "to flash forth, lighten, shine forth (as the rising sun)"
   },
   {
    "text": "गाथ",
@@ -6095,7 +6130,7 @@
    "text": "शस्त्र",
    "roman": "sastra",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss_en": "sword (L.)"
+   "gloss_en": "invocation, praise (applied to any hymn recited either audibly or inaudibly, as opposed to स्तोम (stoma), which is sung,"
   },
   {
    "text": "अध्वर्यु",
@@ -6153,7 +6188,7 @@
    "text": "पवमान",
    "roman": "pavamana",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss_en": "wind or the god of wind"
+   "gloss_en": "being purified or strained, flowing clear"
   },
   {
    "text": "लभते",
@@ -6165,13 +6200,13 @@
    "text": "काल",
    "roman": "kala",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss_en": "black, dark blue"
+   "gloss_en": "a fixed or right point of time, a space of time, time (in general)"
   },
   {
    "text": "वैश्वानर",
    "roman": "vaisvanara",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss_en": "men collectively, mankind"
+   "gloss_en": "relating or belonging to all men, omnipresent, known or worshipped everywhere, universal, general, common"
   },
   {
    "text": "तूलि",
@@ -6189,7 +6224,7 @@
    "text": "साति",
    "roman": "sati",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss_en": "end, destruction (L.)"
+   "gloss_en": "gaining, obtaining, acquisition, winning of spoil or property"
   },
   {
    "text": "त्रिंशत्",
@@ -6247,7 +6282,7 @@
    "text": "सा",
    "roman": "sa",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss_en": "name of Lakshmi or Gauri"
+   "gloss_en": "feminine nominative singular of तद् (tad); she"
   },
   {
    "text": "दुर्जन",
@@ -6285,7 +6320,7 @@
    "text": "जुष्ट",
    "roman": "justa",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss_en": "the remnants of a meal (L.)"
+   "gloss_en": "pleased, propitious"
   },
   {
    "text": "ದೇವ",
@@ -6327,7 +6362,7 @@
    "text": "मृदु",
    "roman": "mrdu",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss_en": "the planet Saturn (VarBṛS.)"
+   "gloss_en": "soft; delicate; tender; pliant; mild; gentle (VS. etc.)"
   },
   {
    "text": "द्वीप",
@@ -6390,7 +6425,7 @@
    "text": "मैथुन",
    "roman": "maithuna",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss_en": "sex, sexual intercourse; copulation"
+   "gloss_en": "paired, coupled, forming a pair or one of each sex"
   },
   {
    "text": "हस्तमैथुन",
@@ -6415,7 +6450,7 @@
    "text": "सुन्दर",
    "roman": "sundara",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss_en": "Clerodendrum phlomidis (L.)"
+   "gloss_en": "beautiful, handsome, lovely, charming (MBh., Kāv. etc.)"
   },
   {
    "text": "छवि",
@@ -6554,13 +6589,13 @@
    "text": "ज्ञ",
    "roman": "jna",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss_en": "A wise and learned man"
+   "gloss_en": "In Sanskrit, an irregular ligature of ज (ja) and ञ (ña)"
   },
   {
    "text": "मार्ग",
    "roman": "marga",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss_en": "way, road, route, path"
+   "gloss_en": "belonging to, or coming from, wild game (such as deer)"
   },
   {
    "text": "निरोध",
@@ -6572,7 +6607,7 @@
    "text": "सुलभ",
    "roman": "sulabha",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss_en": "the fire at a domestic sacrifice (L.)"
+   "gloss_en": "easy to be obtained or effected, easily accessible or attainable, feasible, easy, common, trivial"
   },
   {
    "text": "सम",
@@ -6632,7 +6667,7 @@
    "text": "संस्कृत",
    "roman": "samskrta",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss_en": "a man of one of the three classes who has been sanctified by the purificatory rites"
+   "gloss_en": "put together; constructed; well or completely formed; perfected"
   },
   {
    "text": "समुद्र",
@@ -6687,7 +6722,7 @@
    "text": "अग्नि",
    "roman": "agni",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss_en": "fire, sacrificial fire (of three kinds, गार्हपत्य (gārhapatya), आहवनीय (āhavanīya), and दक्षिण (dakṣiṇa))"
+   "gloss_en": "Agni, god of fire"
   },
   {
    "text": "रयि",
@@ -6990,7 +7025,7 @@
    "text": "दैव",
    "roman": "daiva",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss_en": "divine power or will, destiny, fate, chance"
+   "gloss_en": "belonging to or coming from the gods, divine, celestial"
   },
   {
    "text": "इव",
@@ -7412,7 +7447,7 @@
    "text": "ब्रह्मन्",
    "roman": "brahman",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss_en": "pious effusion or utterance, outpouring of the heart in worshipping the gods, prayer"
+   "gloss_en": "Brahman or the one self-existent impersonal Spirit, the one universal Soul, the Self-existent, the Absolute, the Eternal"
   },
   {
    "text": "तिष्ठति",
@@ -7695,7 +7730,7 @@
    "text": "सिद्धार्थ",
    "roman": "siddhartha",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss_en": "reached a goal, accomplished an aim; successful"
+   "gloss_en": "Siddhārtha Gautama, the founder of Buddhism"
   },
   {
    "text": "वास्तु",
@@ -7901,7 +7936,7 @@
    "text": "दृष्टि",
    "roman": "drsti",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss_en": "seeing, viewing, beholding (also with the mental eye)"
+   "gloss_en": "the faculty of seeing, sight, eyesight, vision"
   },
   {
    "text": "श्रद्दधाति",

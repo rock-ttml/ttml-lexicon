@@ -1,7 +1,7 @@
 {
  "lang": "ja",
  "name": "日语",
- "count": 3151,
+ "count": 3155,
  "entries": [
   {
    "text": "-chan",
@@ -20400,6 +20400,26 @@
   {
    "text": "鼓",
    "roman": "iko",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "この寂しさ",
+   "roman": "ko no sabi shi sa",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "どこにもない",
+   "roman": "do ko ni mo na i",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "春日和かかってらしゃい",
+   "roman": "haru hi wa ka ka te ra sha i",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "风の如く思う様",
+   "roman": "kaze no nyo ku omo u sama",
    "source": "contrib:zjbenjamin"
   }
  ]

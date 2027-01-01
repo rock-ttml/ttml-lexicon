@@ -2,7 +2,7 @@
 
 更新：2027-01-01 · [← 返回 README](README.md) · [最新抓包日志](logs/fetch/latest.md) · [Actions](https://github.com/rock-ttml/ttml-lexicon/actions/workflows/sync.yml)
 
-- 词表：117 种语言 · 159,068 条（去重）
+- 词表：117 种语言 · 159,072 条（去重）
 - 单字表：117 种语言 · 61,343 字（去重）
 - 吴语：词表 3,077 条（多字词 87 · 单字条目 2,990）、单字表 9,668 字，五张分表合并去重（五表相加为 3,609 / 29,548，重复计数不作展示）
 - 覆盖：46/46 种注音语言，缺口 0 种（无）
@@ -13,7 +13,7 @@
 | 语言 | 代码 | 条数（去重） | 文件 |
 | --- | --- | ---: | --- |
 | 粤语 | `yue` | 12,071 | [data/yue.json](data/yue.json) |
-| 日语 | `ja` | 3,151 | [data/ja.json](data/ja.json) |
+| 日语 | `ja` | 3,155 | [data/ja.json](data/ja.json) |
 | 爱沙尼亚语 | `et` | 3,150 | [data/et.json](data/et.json) |
 | 斯洛文尼亚语 | `sl` | 3,150 | [data/sl.json](data/sl.json) |
 | 阿尔巴尼亚语 | `sq` | 3,150 | [data/sq.json](data/sq.json) |

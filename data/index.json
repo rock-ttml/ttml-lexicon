@@ -1,11 +1,11 @@
 {
  "generated": "2027-01-01",
- "generated_at": "2027-01-01T15:46+08:00",
+ "generated_at": "2027-01-01T19:25+08:00",
  "tool": "https://rock-ttml.github.io/ttml-editor/",
  "stats": {
   "word_langs": 121,
-  "word_entries": 159600,
-  "word_entries_dedup": 159068,
+  "word_entries": 159604,
+  "word_entries_dedup": 159072,
   "char_langs": 121,
   "char_entries": 81223,
   "char_entries_dedup": 61343,
@@ -17,8 +17,8 @@
    "char": 9668,
    "char_raw_sum": 29548
   },
-  "gloss_entries": 133161,
-  "recent_count": 11126,
+  "gloss_entries": 133295,
+  "recent_count": 11130,
   "expression_entries": 2053,
   "contrib_files": 1,
   "expected_langs": 46,
@@ -56,8 +56,8 @@
    "name": "阿拉伯语",
    "count": 1499,
    "file": "data/ar.json",
-   "sha256": "07b74cba0802d21c",
-   "bytes": 231060
+   "sha256": "8e1607de9a531f49",
+   "bytes": 251225
   },
   {
    "lang": "as",
@@ -304,8 +304,8 @@
    "name": "加利西亚语",
    "count": 3147,
    "file": "data/gl.json",
-   "sha256": "c00cefacfbadf4d1",
-   "bytes": 441210
+   "sha256": "338601fa5a0f551b",
+   "bytes": 441215
   },
   {
    "lang": "gumiao",
@@ -430,10 +430,10 @@
   {
    "lang": "ja",
    "name": "日语",
-   "count": 3151,
+   "count": 3155,
    "file": "data/ja.json",
-   "sha256": "948e8d48ebc66644",
-   "bytes": 498293
+   "sha256": "a18fd8bb2a601ed8",
+   "bytes": 498762
   },
   {
    "lang": "jv",
@@ -576,8 +576,8 @@
    "name": "闽南语",
    "count": 1818,
    "file": "data/nan.json",
-   "sha256": "1178c8575dc21f18",
-   "bytes": 195609
+   "sha256": "f532d18e7f210a91",
+   "bytes": 195536
   },
   {
    "lang": "nl",
@@ -720,8 +720,8 @@
    "name": "梵语",
    "count": 1310,
    "file": "data/sa.json",
-   "sha256": "18cd430046a91b19",
-   "bytes": 206646
+   "sha256": "4fb7ff9ace65f61c",
+   "bytes": 212258
   },
   {
    "lang": "sd",
