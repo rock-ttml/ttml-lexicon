@@ -1,7 +1,7 @@
 {
  "lang": "ja",
  "name": "日语",
- "count": 2018,
+ "count": 2041,
  "source": "工具内置假名表+汉字读音兜底表",
  "entries": [
   {
@@ -12110,6 +12110,144 @@
    "text": "鹿",
    "roman": [
     "a"
+   ]
+  },
+  {
+   "text": "キ",
+   "roman": [
+    "ki"
+   ]
+  },
+  {
+   "text": "コ",
+   "roman": [
+    "ko"
+   ]
+  },
+  {
+   "text": "ダ",
+   "roman": [
+    "da"
+   ]
+  },
+  {
+   "text": "テ",
+   "roman": [
+    "t"
+   ]
+  },
+  {
+   "text": "ブ",
+   "roman": [
+    "bu"
+   ]
+  },
+  {
+   "text": "ベ",
+   "roman": [
+    "be"
+   ]
+  },
+  {
+   "text": "ル",
+   "roman": [
+    "ru"
+   ]
+  },
+  {
+   "text": "史",
+   "roman": [
+    "shi"
+   ]
+  },
+  {
+   "text": "惹",
+   "roman": [
+    "hika"
+   ]
+  },
+  {
+   "text": "类",
+   "roman": [
+    "rui"
+   ]
+  },
+  {
+   "text": "绪",
+   "roman": [
+    "ssho"
+   ]
+  },
+  {
+   "text": "缚",
+   "roman": [
+    "ku"
+   ]
+  },
+  {
+   "text": "耻",
+   "roman": [
+    "haji"
+   ]
+  },
+  {
+   "text": "补",
+   "roman": [
+    "ogina"
+   ]
+  },
+  {
+   "text": "话",
+   "roman": [
+    "iwa"
+   ]
+  },
+  {
+   "text": "败",
+   "roman": [
+    "ppai"
+   ]
+  },
+  {
+   "text": "运",
+   "roman": [
+    "u"
+   ]
+  },
+  {
+   "text": "遗",
+   "roman": [
+    "i"
+   ]
+  },
+  {
+   "text": "都",
+   "roman": [
+    "tsu"
+   ]
+  },
+  {
+   "text": "釈",
+   "roman": [
+    "o"
+   ]
+  },
+  {
+   "text": "问",
+   "roman": [
+    "mon"
+   ]
+  },
+  {
+   "text": "难",
+   "roman": [
+    "muzuka"
+   ]
+  },
+  {
+   "text": "非",
+   "roman": [
+    "hi"
    ]
   }
  ]

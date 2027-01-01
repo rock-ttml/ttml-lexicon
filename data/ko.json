@@ -1,7 +1,7 @@
 {
  "lang": "ko",
  "name": "韩语",
- "count": 1643,
+ "count": 1745,
  "entries": [
   {
    "text": "감사합니다",
@@ -11283,6 +11283,516 @@
   {
    "text": "했",
    "roman": "haet",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "강",
+   "roman": "gang",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "같",
+   "roman": "ga",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "걸",
+   "roman": "geo",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "겠",
+   "roman": "ge",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "겨",
+   "roman": "gyeo",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "격",
+   "roman": "gyeok",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "교",
+   "roman": "gyo",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "그냥뭐평범한정도",
+   "roman": "geu nyang mwo pyeong beom han jeong do",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "그런남자가좋더라",
+   "roman": "geu reon nam ja ga jo teo ra",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "그애는너무성격좋아여자가많을것같아",
+   "roman": "geu ae neun neo mu seong gyeok jo a yeo ja ga ma neul geot ga ta",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "그애는너무키가작고얼굴이너무너무커",
+   "roman": "geu ae neun neo mu ki ga jak go eol gu ri neo mu neo mu keo",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "그애는너무하루종일잘난척만해요",
+   "roman": "geu ae neun neo mu ha ru jong il jal nan cheok man hae yo",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "금",
+   "roman": "geum",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "껴",
+   "roman": "kkyeo",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "나를송혜교보다예쁘다할남자",
+   "roman": "na reul song hye gyo bo da ye ppeu da hal nam ja",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "나를아껴줄그런너면돼",
+   "roman": "na reul a kkyeo jul geu reon neo myeon dwae",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "나만바라봐줄나만사랑해줄",
+   "roman": "na man ba ra bwa jul na man sa rang hae jul",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "나혼자만솔로인이유",
+   "roman": "na hon ja man sol ro in i yu",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "나혼자모임에나가는이유",
+   "roman": "na hon ja mo i me na ga neun i yu",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "내가사랑못하는이유",
+   "roman": "nae ga sa rang mot ha neun i yu",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "내가연애못하는이유",
+   "roman": "nae ga yeo nae mot ha neun i yu",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "내성격받아줄남자",
+   "roman": "nae seong gyeok ba da jul nam ja",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "냥",
+   "roman": "nyang",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "니",
+   "roman": "ni",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "다있는거야Hey",
+   "roman": "da it neun geo ya",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "다있는거야다있을거야",
+   "roman": "da it neun geo ya da i sseul geo ya",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "닮",
+   "roman": "dam",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "돈조금많고큰이벤트는말고",
+   "roman": "don jo geum man ko keun i ben teu neun mal go",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "돼",
+   "roman": "dwae",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "디",
+   "roman": "di",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "딜",
+   "roman": "dil",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "라",
+   "roman": "ra",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "람",
+   "roman": "ram",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "런",
+   "roman": "reon",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "루",
+   "roman": "ru",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "르",
+   "roman": "reu",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "를",
+   "roman": "reul",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "많",
+   "roman": "ma",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "맘",
+   "roman": "ma",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "머",
+   "roman": "meo",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "면",
+   "roman": "myeon",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "문",
+   "roman": "mun",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "뭐",
+   "roman": "mwo",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "뭘",
+   "roman": "mwol",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "미",
+   "roman": "mi",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "바",
+   "roman": "ba",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "밖",
+   "roman": "ba",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "반",
+   "roman": "ban",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "받",
+   "roman": "ba",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "백",
+   "roman": "baek",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "벤",
+   "roman": "ben",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "벼",
+   "roman": "byeo",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "보",
+   "roman": "bo",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "빠",
+   "roman": "ppa",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "쁘",
+   "roman": "ppeu",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "사랑에뭐가중요하겠어",
+   "roman": "sa rang e mwo ga jung yo ha ge sseo",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "살",
+   "roman": "sal",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "솔",
+   "roman": "sol",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "솔직히내가뭘많이바라디",
+   "roman": "sol jik hi nae ga mwol ma ni ba ra di",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "솔직히뭐가필요있겠어",
+   "roman": "sol jik hi mwo ga pi ryo it ge sseo",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "송",
+   "roman": "song",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "애",
+   "roman": "ae",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "야",
+   "roman": "ya",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "어",
+   "roman": "seo",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "어딜가도안빠질정도",
+   "roman": "eo dil ga do an ppa jil jeong do",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "어머웃겨내가문제라니",
+   "roman": "eo meo ut gyeo nae ga mun je ra ni",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "얼",
+   "roman": "eol",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "없",
+   "roman": "eop",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "에",
+   "roman": "me",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "여자맘을조금만이해해주는그런사람",
+   "roman": "yeo ja ma meul jo geum man i hae hae ju neun geu reon sa ram",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "여잔나밖에모르는난",
+   "roman": "yeo jan na ba kke mo reu neun nan",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "웃",
+   "roman": "ut",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "원",
+   "roman": "won",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "임",
+   "roman": "i",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "있",
+   "roman": "it",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "자",
+   "roman": "ja",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "작",
+   "roman": "jak",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "잔",
+   "roman": "jan",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "장미백송이다이아목걸이나반지",
+   "roman": "jang mi baek song i da i a mok geo ri na ban ji",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "저바라는거없어요벼별로바라는거없어요",
+   "roman": "jeo ba ra neun geo eop seo yo byeo byeol ro ba ra neun geo eop seo yo",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "저별로바라는거없어요",
+   "roman": "jeo byeol ro ba ra neun geo eop seo yo",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "저저저정말바라는거없어요",
+   "roman": "jeo -jeo -jeo jeong mal ba ra neun geo eop seo yo",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "저정말바라는거없어요",
+   "roman": "jeo jeong mal ba ra neun geo eop seo yo",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "조",
+   "roman": "jo",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "종",
+   "roman": "jong",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "좋",
+   "roman": "jo",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "직",
+   "roman": "jik",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "질",
+   "roman": "jil",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "짝",
+   "roman": "jjak",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "척",
+   "roman": "cheok",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "커",
+   "roman": "keo",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "크",
+   "roman": "keu",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "큰",
+   "roman": "keun",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "키",
+   "roman": "ki",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "키조금크고강동원살짝닮고",
+   "roman": "ki jo geum keu go gang dong won sal jjak dam go",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "트",
+   "roman": "teu",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "필",
+   "roman": "pi",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "하",
+   "roman": "ha",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "할",
+   "roman": "hal",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "혜",
+   "roman": "hye",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "혼",
+   "roman": "hon",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "히",
+   "roman": "hi",
    "source": "contrib:zjbenjamin"
   }
  ]

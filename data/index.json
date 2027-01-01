@@ -1,14 +1,14 @@
 {
  "generated": "2027-01-01",
- "generated_at": "2027-01-01T13:16+08:00",
+ "generated_at": "2027-01-01T14:24+08:00",
  "tool": "https://rock-ttml.github.io/ttml-editor/",
  "stats": {
   "word_langs": 110,
-  "word_entries": 148768,
-  "word_entries_dedup": 148236,
+  "word_entries": 148952,
+  "word_entries_dedup": 148420,
   "char_langs": 110,
-  "char_entries": 80772,
-  "char_entries_dedup": 60892,
+  "char_entries": 80868,
+  "char_entries_dedup": 60988,
   "wuu_display": {
    "word": 3077,
    "word_multi": 87,
@@ -17,8 +17,8 @@
    "char": 9668,
    "char_raw_sum": 29548
   },
-  "gloss_entries": 128830,
-  "recent_count": 294,
+  "gloss_entries": 128912,
+  "recent_count": 478,
   "expression_entries": 1970,
   "contrib_files": 1,
   "expected_langs": 46,
@@ -360,8 +360,8 @@
    "name": "意大利语",
    "count": 1500,
    "file": "data/it.json",
-   "sha256": "c01441a5af96442f",
-   "bytes": 232472
+   "sha256": "50b6f7ec211551e7",
+   "bytes": 243042
   },
   {
    "lang": "iu",
@@ -374,10 +374,10 @@
   {
    "lang": "ja",
    "name": "日语",
-   "count": 2988,
+   "count": 3070,
    "file": "data/ja.json",
-   "sha256": "9678587e05912f4a",
-   "bytes": 479792
+   "sha256": "2479438123fa8145",
+   "bytes": 489207
   },
   {
    "lang": "jv",
@@ -406,10 +406,10 @@
   {
    "lang": "ko",
    "name": "韩语",
-   "count": 1643,
+   "count": 1745,
    "file": "data/ko.json",
-   "sha256": "d6f3da7ab46fd6a1",
-   "bytes": 294497
+   "sha256": "608f28d235c7206f",
+   "bytes": 304642
   },
   {
    "lang": "ky",
@@ -1256,10 +1256,10 @@
   {
    "lang": "ja",
    "name": "日语",
-   "count": 2018,
+   "count": 2041,
    "file": "data/char/ja.json",
-   "sha256": "74fbbb4149aa73fa",
-   "bytes": 114297
+   "sha256": "75a7b85cd4b4b96c",
+   "bytes": 115578
   },
   {
    "lang": "jv",
@@ -1288,10 +1288,10 @@
   {
    "lang": "ko",
    "name": "韩语",
-   "count": 230,
+   "count": 303,
    "file": "data/char/ko.json",
-   "sha256": "a881837e1035acc6",
-   "bytes": 13022
+   "sha256": "b732210460ac8df0",
+   "bytes": 17107
   },
   {
    "lang": "ky",

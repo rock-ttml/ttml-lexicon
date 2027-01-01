@@ -1,7 +1,7 @@
 {
  "lang": "ja",
  "name": "日语",
- "count": 2988,
+ "count": 3070,
  "entries": [
   {
    "text": "-chan",
@@ -19584,6 +19584,416 @@
    "source": "contrib:zjbenjamin",
    "gloss": "鹿",
    "gloss_en": "deer"
+  },
+  {
+   "text": "SとMが求め合うのは",
+   "roman": "to ga moto me go u no wa",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "いつもドキドキしてる",
+   "roman": "i tsu mo do ki do ki shi te ru",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "うん美味しい",
+   "roman": "u n bim i shi i",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "けどどうして会话が続かない",
+   "roman": "ke do do u shi te ka iwa ga tsuzu ka na i",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "こっち好き",
+   "roman": "ko chi su ki",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "これ美味しい",
+   "roman": "ko re bim i shi i",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "ずっと好き",
+   "roman": "zu to su ki",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "でもどうして惹かれるのかしら",
+   "roman": "de mo do u shi te hika ka re ru no ka shi ra",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "でも本当はちょっとしてみたい",
+   "roman": "de mo hontou wa chotto shite mitai",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "どっち好き",
+   "roman": "do chi su ki",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "オキシトシンドーパミン",
+   "roman": "o ki shi to shi n do pa mi n",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "キ",
+   "roman": "ki",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "キュンが増殖",
+   "roman": "ki n ga zo shoku",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "キュンは踊って",
+   "roman": "ki n wa t te",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "キュンを伝达",
+   "roman": "ki n o tsu ta",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "キュンを受信中",
+   "roman": "ki n o ju shi nchuu",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "コ",
+   "roman": "ko",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "ダ",
+   "roman": "da",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "ダイレクトコネクト",
+   "roman": "da i re ku to ko ne ku to",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "テ",
+   "roman": "t",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "デート＋実験が必要",
+   "roman": "de to ji kken ga hitsu you",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "トラブルも失败も続くのです",
+   "roman": "to ra bu ru mo shi ppai mo tsuzu ku no de su",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "ドキッとするこんな私に",
+   "roman": "do ki to su ru ko n na watashi ni",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "ネガティブ恋の前では",
+   "roman": "ne ga t i bu koi no mae de wa",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "ビビっとラブ",
+   "roman": "bi bi tto ra bu",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "ビビっとラブキュンを受信中",
+   "roman": "bi bi tto ra bu ki n o ju shi nchuu",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "ブ",
+   "roman": "bu",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "ベ",
+   "roman": "be",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "ペアルックありえない",
+   "roman": "pe a ru ku a ri e na i",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "ポジティブたまにはいいじゃん",
+   "roman": "po ji t i bu ta ma ni ha i i ja n",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "ヤキモチ＝好きならば",
+   "roman": "ya ki mo chi hao ki na ra ba",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "ラブコメじゃ恋は语れない",
+   "roman": "ra bu ko me ja koi ha go re na i",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "ララララララララ",
+   "roman": "ra ra ra ra ra ra ra ra",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "ル",
+   "roman": "ru",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "二人のクエスト挑みましょう",
+   "roman": "fu tari no ku e su to idomi mi ma sho u",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "人生のクエスト挑みましょう",
+   "roman": "jin sei no ku e su to idomi mi ma sho u",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "人类史上かつてない",
+   "roman": "jin rui shi jou ka tsu te na i",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "仆の方こそ见つけた",
+   "roman": "boku no kata ko so mi tsu ke ta",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "伤ついた数が好きの大きさ",
+   "roman": "kizu tsu i ta kazu ga su ki no oo ki sa",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "共通点嬉しいのはなぜ",
+   "roman": "kyo utsuu ten ureshii shi i no wa na ze",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "口先じゃ何とでも言えるじゃん",
+   "roman": "kuchi saki ja nani to de mo i e ru ja n",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "口実にすれば一绪にいれる",
+   "roman": "ku chimi ni su re ba i ssho ni i re ru",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "史",
+   "roman": "shi",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "合いましたね",
+   "roman": "go i ma shi ta ne",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "合いませんね",
+   "roman": "go i ma se n ne",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "头じゃ解けない好きは",
+   "roman": "a ta ma ja to ke na i haowa",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "态度＋解答が必要",
+   "roman": "ta ido ko ta ga hitsu you",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "恋が解けるまで",
+   "roman": "koi ga to ke ru ma de",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "恋してる爱してる",
+   "roman": "koi shi te ru ai shi te ru",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "恋爱耐性持ってない",
+   "roman": "koi ai ta sho mo te na i",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "恋知ってる爱知ってる",
+   "roman": "koi shi te ru ai chi te ru",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "惹",
+   "roman": "hika",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "懐疑心嫉妬心忘れましょう",
+   "roman": "futo koro gishin shi tto shinwa su re ma sho u",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "束缚のラインも难しい",
+   "roman": "so ku no ra i n mo muzuka shi i",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "束缚＝好きならば",
+   "roman": "so ku hao ki na ra ba",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "类",
+   "roman": "rui",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "绪",
+   "roman": "ssho",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "缓んだら好きが冷めたってこと",
+   "roman": "kan n da ra su ki ga tsume me ta te ko to",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "缚",
+   "roman": "ku",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "耻",
+   "roman": "haji",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "耻ずかしいし",
+   "roman": "haji zu ka shi i shi",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "补",
+   "roman": "ogina",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "话",
+   "roman": "iwa",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "败",
+   "roman": "ppai",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "足りないものとか补えるから",
+   "roman": "ashi ri na i mo no to ka ogina e ru ka ra",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "运",
+   "roman": "u",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "运命とか笑える",
+   "roman": "u nmei to ka wara e ru",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "遗",
+   "roman": "i",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "遗伝子もハッピー",
+   "roman": "i k o mo ha pi",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "遗伝子もビックリ",
+   "roman": "i k o mo bi ku ri",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "遗伝子レベルでも",
+   "roman": "i k o re be ru de mo",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "遗伝子レベルなら",
+   "roman": "i k o re be ru na ra",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "都",
+   "roman": "tsu",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "都合のいい解釈ばかりで",
+   "roman": "tsu gou no i i t o ba ka ri de",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "釈",
+   "roman": "o",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "问",
+   "roman": "mon",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "阳キャのコミュ力学びたい",
+   "roman": "you kya no ko mi chikara gaku bi ta i",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "阴キャが悪いと思ってない",
+   "roman": "in kya ga waru i to omo te na i",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "难",
+   "roman": "muzuka",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "难问です",
+   "roman": "nan mon de su",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "非",
+   "roman": "hi",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "非科学的",
+   "roman": "hi ka gaku teki",
+   "source": "contrib:zjbenjamin"
   }
  ]
 }

@@ -1,7 +1,7 @@
 {
  "lang": "ko",
  "name": "韩语",
- "count": 230,
+ "count": 303,
  "source": "词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）",
  "entries": [
   {
@@ -1382,6 +1382,444 @@
    "text": "했",
    "roman": [
     "haet"
+   ]
+  },
+  {
+   "text": "강",
+   "roman": [
+    "gang"
+   ]
+  },
+  {
+   "text": "같",
+   "roman": [
+    "ga"
+   ]
+  },
+  {
+   "text": "걸",
+   "roman": [
+    "geo"
+   ]
+  },
+  {
+   "text": "겠",
+   "roman": [
+    "ge"
+   ]
+  },
+  {
+   "text": "겨",
+   "roman": [
+    "gyeo"
+   ]
+  },
+  {
+   "text": "격",
+   "roman": [
+    "gyeok"
+   ]
+  },
+  {
+   "text": "교",
+   "roman": [
+    "gyo"
+   ]
+  },
+  {
+   "text": "금",
+   "roman": [
+    "geum"
+   ]
+  },
+  {
+   "text": "껴",
+   "roman": [
+    "kkyeo"
+   ]
+  },
+  {
+   "text": "냥",
+   "roman": [
+    "nyang"
+   ]
+  },
+  {
+   "text": "니",
+   "roman": [
+    "ni"
+   ]
+  },
+  {
+   "text": "닮",
+   "roman": [
+    "dam"
+   ]
+  },
+  {
+   "text": "돼",
+   "roman": [
+    "dwae"
+   ]
+  },
+  {
+   "text": "디",
+   "roman": [
+    "di"
+   ]
+  },
+  {
+   "text": "딜",
+   "roman": [
+    "dil"
+   ]
+  },
+  {
+   "text": "라",
+   "roman": [
+    "ra"
+   ]
+  },
+  {
+   "text": "람",
+   "roman": [
+    "ram"
+   ]
+  },
+  {
+   "text": "런",
+   "roman": [
+    "reon"
+   ]
+  },
+  {
+   "text": "루",
+   "roman": [
+    "ru"
+   ]
+  },
+  {
+   "text": "르",
+   "roman": [
+    "reu"
+   ]
+  },
+  {
+   "text": "를",
+   "roman": [
+    "reul"
+   ]
+  },
+  {
+   "text": "많",
+   "roman": [
+    "ma"
+   ]
+  },
+  {
+   "text": "맘",
+   "roman": [
+    "ma"
+   ]
+  },
+  {
+   "text": "머",
+   "roman": [
+    "meo"
+   ]
+  },
+  {
+   "text": "면",
+   "roman": [
+    "myeon"
+   ]
+  },
+  {
+   "text": "문",
+   "roman": [
+    "mun"
+   ]
+  },
+  {
+   "text": "뭐",
+   "roman": [
+    "mwo"
+   ]
+  },
+  {
+   "text": "뭘",
+   "roman": [
+    "mwol"
+   ]
+  },
+  {
+   "text": "미",
+   "roman": [
+    "mi"
+   ]
+  },
+  {
+   "text": "바",
+   "roman": [
+    "ba"
+   ]
+  },
+  {
+   "text": "밖",
+   "roman": [
+    "ba"
+   ]
+  },
+  {
+   "text": "반",
+   "roman": [
+    "ban"
+   ]
+  },
+  {
+   "text": "받",
+   "roman": [
+    "ba"
+   ]
+  },
+  {
+   "text": "백",
+   "roman": [
+    "baek"
+   ]
+  },
+  {
+   "text": "벤",
+   "roman": [
+    "ben"
+   ]
+  },
+  {
+   "text": "벼",
+   "roman": [
+    "byeo"
+   ]
+  },
+  {
+   "text": "보",
+   "roman": [
+    "bo"
+   ]
+  },
+  {
+   "text": "빠",
+   "roman": [
+    "ppa"
+   ]
+  },
+  {
+   "text": "쁘",
+   "roman": [
+    "ppeu"
+   ]
+  },
+  {
+   "text": "살",
+   "roman": [
+    "sal"
+   ]
+  },
+  {
+   "text": "솔",
+   "roman": [
+    "sol"
+   ]
+  },
+  {
+   "text": "송",
+   "roman": [
+    "song"
+   ]
+  },
+  {
+   "text": "애",
+   "roman": [
+    "ae"
+   ]
+  },
+  {
+   "text": "야",
+   "roman": [
+    "ya"
+   ]
+  },
+  {
+   "text": "어",
+   "roman": [
+    "seo"
+   ]
+  },
+  {
+   "text": "얼",
+   "roman": [
+    "eol"
+   ]
+  },
+  {
+   "text": "없",
+   "roman": [
+    "eop"
+   ]
+  },
+  {
+   "text": "에",
+   "roman": [
+    "me"
+   ]
+  },
+  {
+   "text": "웃",
+   "roman": [
+    "ut"
+   ]
+  },
+  {
+   "text": "원",
+   "roman": [
+    "won"
+   ]
+  },
+  {
+   "text": "임",
+   "roman": [
+    "i"
+   ]
+  },
+  {
+   "text": "있",
+   "roman": [
+    "it"
+   ]
+  },
+  {
+   "text": "자",
+   "roman": [
+    "ja"
+   ]
+  },
+  {
+   "text": "작",
+   "roman": [
+    "jak"
+   ]
+  },
+  {
+   "text": "잔",
+   "roman": [
+    "jan"
+   ]
+  },
+  {
+   "text": "조",
+   "roman": [
+    "jo"
+   ]
+  },
+  {
+   "text": "종",
+   "roman": [
+    "jong"
+   ]
+  },
+  {
+   "text": "좋",
+   "roman": [
+    "jo"
+   ]
+  },
+  {
+   "text": "직",
+   "roman": [
+    "jik"
+   ]
+  },
+  {
+   "text": "질",
+   "roman": [
+    "jil"
+   ]
+  },
+  {
+   "text": "짝",
+   "roman": [
+    "jjak"
+   ]
+  },
+  {
+   "text": "척",
+   "roman": [
+    "cheok"
+   ]
+  },
+  {
+   "text": "커",
+   "roman": [
+    "keo"
+   ]
+  },
+  {
+   "text": "크",
+   "roman": [
+    "keu"
+   ]
+  },
+  {
+   "text": "큰",
+   "roman": [
+    "keun"
+   ]
+  },
+  {
+   "text": "키",
+   "roman": [
+    "ki"
+   ]
+  },
+  {
+   "text": "트",
+   "roman": [
+    "teu"
+   ]
+  },
+  {
+   "text": "필",
+   "roman": [
+    "pi"
+   ]
+  },
+  {
+   "text": "하",
+   "roman": [
+    "ha"
+   ]
+  },
+  {
+   "text": "할",
+   "roman": [
+    "hal"
+   ]
+  },
+  {
+   "text": "혜",
+   "roman": [
+    "hye"
+   ]
+  },
+  {
+   "text": "혼",
+   "roman": [
+    "hon"
+   ]
+  },
+  {
+   "text": "히",
+   "roman": [
+    "hi"
    ]
   }
  ]

@@ -1,7 +1,1789 @@
 {
  "updated": "2027-01-01",
- "today_added": 294,
+ "today_added": 478,
  "entries": [
+  {
+   "date": "2027-01-01",
+   "lang": "fr",
+   "name": "法语",
+   "text": "Y",
+   "roman": "y",
+   "source": "contrib:zjbenjamin",
+   "type": "贡献新增"
+  },
+  {
+   "date": "2027-01-01",
+   "lang": "ja",
+   "name": "日语",
+   "text": "SとMが求め合うのは",
+   "roman": "to  ga moto me go u no wa",
+   "source": "contrib:zjbenjamin",
+   "type": "贡献新增"
+  },
+  {
+   "date": "2027-01-01",
+   "lang": "ja",
+   "name": "日语",
+   "text": "いつもドキドキしてる",
+   "roman": "i tsu mo do ki do ki shi te ru",
+   "source": "contrib:zjbenjamin",
+   "type": "贡献新增"
+  },
+  {
+   "date": "2027-01-01",
+   "lang": "ja",
+   "name": "日语",
+   "text": "うん美味しい",
+   "roman": "u n bim i shi i",
+   "source": "contrib:zjbenjamin",
+   "type": "贡献新增"
+  },
+  {
+   "date": "2027-01-01",
+   "lang": "ja",
+   "name": "日语",
+   "text": "けどどうして会话が続かない",
+   "roman": "ke do do u shi te ka iwa ga tsuzu ka na i",
+   "source": "contrib:zjbenjamin",
+   "type": "贡献新增"
+  },
+  {
+   "date": "2027-01-01",
+   "lang": "ja",
+   "name": "日语",
+   "text": "こっち好き",
+   "roman": "ko  chi su ki",
+   "source": "contrib:zjbenjamin",
+   "type": "贡献新增"
+  },
+  {
+   "date": "2027-01-01",
+   "lang": "ja",
+   "name": "日语",
+   "text": "これ美味しい",
+   "roman": "ko re bim i shi i",
+   "source": "contrib:zjbenjamin",
+   "type": "贡献新增"
+  },
+  {
+   "date": "2027-01-01",
+   "lang": "ja",
+   "name": "日语",
+   "text": "ずっと好き",
+   "roman": "zu  to su ki",
+   "source": "contrib:zjbenjamin",
+   "type": "贡献新增"
+  },
+  {
+   "date": "2027-01-01",
+   "lang": "ja",
+   "name": "日语",
+   "text": "でもどうして惹かれるのかしら",
+   "roman": "de mo do u shi te hika ka re ru no ka shi ra",
+   "source": "contrib:zjbenjamin",
+   "type": "贡献新增"
+  },
+  {
+   "date": "2027-01-01",
+   "lang": "ja",
+   "name": "日语",
+   "text": "でも本当はちょっとしてみたい",
+   "roman": "de mo hontou wa chotto shite mitai",
+   "source": "contrib:zjbenjamin",
+   "type": "贡献新增"
+  },
+  {
+   "date": "2027-01-01",
+   "lang": "ja",
+   "name": "日语",
+   "text": "どっち好き",
+   "roman": "do  chi su ki",
+   "source": "contrib:zjbenjamin",
+   "type": "贡献新增"
+  },
+  {
+   "date": "2027-01-01",
+   "lang": "ja",
+   "name": "日语",
+   "text": "オキシトシンドーパミン",
+   "roman": "o ki shi to shi n do  pa mi n",
+   "source": "contrib:zjbenjamin",
+   "type": "贡献新增"
+  },
+  {
+   "date": "2027-01-01",
+   "lang": "ja",
+   "name": "日语",
+   "text": "キ",
+   "roman": "ki",
+   "source": "contrib:zjbenjamin",
+   "type": "贡献新增"
+  },
+  {
+   "date": "2027-01-01",
+   "lang": "ja",
+   "name": "日语",
+   "text": "キュンが増殖",
+   "roman": "ki  n ga zo shoku",
+   "source": "contrib:zjbenjamin",
+   "type": "贡献新增"
+  },
+  {
+   "date": "2027-01-01",
+   "lang": "ja",
+   "name": "日语",
+   "text": "キュンは踊って",
+   "roman": "ki  n wa t  te",
+   "source": "contrib:zjbenjamin",
+   "type": "贡献新增"
+  },
+  {
+   "date": "2027-01-01",
+   "lang": "ja",
+   "name": "日语",
+   "text": "キュンを伝达",
+   "roman": "ki  n o tsu ta",
+   "source": "contrib:zjbenjamin",
+   "type": "贡献新增"
+  },
+  {
+   "date": "2027-01-01",
+   "lang": "ja",
+   "name": "日语",
+   "text": "キュンを受信中",
+   "roman": "ki  n o ju shi nchuu",
+   "source": "contrib:zjbenjamin",
+   "type": "贡献新增"
+  },
+  {
+   "date": "2027-01-01",
+   "lang": "ja",
+   "name": "日语",
+   "text": "コ",
+   "roman": "ko",
+   "source": "contrib:zjbenjamin",
+   "type": "贡献新增"
+  },
+  {
+   "date": "2027-01-01",
+   "lang": "ja",
+   "name": "日语",
+   "text": "ダ",
+   "roman": "da",
+   "source": "contrib:zjbenjamin",
+   "type": "贡献新增"
+  },
+  {
+   "date": "2027-01-01",
+   "lang": "ja",
+   "name": "日语",
+   "text": "ダイレクトコネクト",
+   "roman": "da i re ku to ko ne ku to",
+   "source": "contrib:zjbenjamin",
+   "type": "贡献新增"
+  },
+  {
+   "date": "2027-01-01",
+   "lang": "ja",
+   "name": "日语",
+   "text": "テ",
+   "roman": "t",
+   "source": "contrib:zjbenjamin",
+   "type": "贡献新增"
+  },
+  {
+   "date": "2027-01-01",
+   "lang": "ja",
+   "name": "日语",
+   "text": "デート＋実験が必要",
+   "roman": "de  to  ji kken ga hitsu you",
+   "source": "contrib:zjbenjamin",
+   "type": "贡献新增"
+  },
+  {
+   "date": "2027-01-01",
+   "lang": "ja",
+   "name": "日语",
+   "text": "トラブルも失败も続くのです",
+   "roman": "to ra bu ru mo shi ppai mo tsuzu ku no de su",
+   "source": "contrib:zjbenjamin",
+   "type": "贡献新增"
+  },
+  {
+   "date": "2027-01-01",
+   "lang": "ja",
+   "name": "日语",
+   "text": "ドキッとするこんな私に",
+   "roman": "do ki  to su ru  ko n na watashi ni",
+   "source": "contrib:zjbenjamin",
+   "type": "贡献新增"
+  },
+  {
+   "date": "2027-01-01",
+   "lang": "ja",
+   "name": "日语",
+   "text": "ネガティブ恋の前では",
+   "roman": "ne ga t i bu koi no mae de wa",
+   "source": "contrib:zjbenjamin",
+   "type": "贡献新增"
+  },
+  {
+   "date": "2027-01-01",
+   "lang": "ja",
+   "name": "日语",
+   "text": "ビビっとラブ",
+   "roman": "bi bi  tto ra bu",
+   "source": "contrib:zjbenjamin",
+   "type": "贡献新增"
+  },
+  {
+   "date": "2027-01-01",
+   "lang": "ja",
+   "name": "日语",
+   "text": "ビビっとラブキュンを受信中",
+   "roman": "bi bi  tto ra bu ki  n o ju shi nchuu",
+   "source": "contrib:zjbenjamin",
+   "type": "贡献新增"
+  },
+  {
+   "date": "2027-01-01",
+   "lang": "ja",
+   "name": "日语",
+   "text": "ブ",
+   "roman": "bu",
+   "source": "contrib:zjbenjamin",
+   "type": "贡献新增"
+  },
+  {
+   "date": "2027-01-01",
+   "lang": "ja",
+   "name": "日语",
+   "text": "ベ",
+   "roman": "be",
+   "source": "contrib:zjbenjamin",
+   "type": "贡献新增"
+  },
+  {
+   "date": "2027-01-01",
+   "lang": "ja",
+   "name": "日语",
+   "text": "ペアルックありえない",
+   "roman": "pe a ru  ku a ri e na i",
+   "source": "contrib:zjbenjamin",
+   "type": "贡献新增"
+  },
+  {
+   "date": "2027-01-01",
+   "lang": "ja",
+   "name": "日语",
+   "text": "ポジティブたまにはいいじゃん",
+   "roman": "po ji t i bu ta ma ni ha i i ja  n",
+   "source": "contrib:zjbenjamin",
+   "type": "贡献新增"
+  },
+  {
+   "date": "2027-01-01",
+   "lang": "ja",
+   "name": "日语",
+   "text": "ヤキモチ＝好きならば",
+   "roman": "ya ki mo chi  hao ki na ra ba",
+   "source": "contrib:zjbenjamin",
+   "type": "贡献新增"
+  },
+  {
+   "date": "2027-01-01",
+   "lang": "ja",
+   "name": "日语",
+   "text": "ラブコメじゃ恋は语れない",
+   "roman": "ra bu ko me ja koi ha go re na i",
+   "source": "contrib:zjbenjamin",
+   "type": "贡献新增"
+  },
+  {
+   "date": "2027-01-01",
+   "lang": "ja",
+   "name": "日语",
+   "text": "ララララララララ",
+   "roman": "ra ra ra ra ra ra ra ra",
+   "source": "contrib:zjbenjamin",
+   "type": "贡献新增"
+  },
+  {
+   "date": "2027-01-01",
+   "lang": "ja",
+   "name": "日语",
+   "text": "ル",
+   "roman": "ru",
+   "source": "contrib:zjbenjamin",
+   "type": "贡献新增"
+  },
+  {
+   "date": "2027-01-01",
+   "lang": "ja",
+   "name": "日语",
+   "text": "二人のクエスト挑みましょう",
+   "roman": "fu tari no ku e su to idomi mi ma sho u",
+   "source": "contrib:zjbenjamin",
+   "type": "贡献新增"
+  },
+  {
+   "date": "2027-01-01",
+   "lang": "ja",
+   "name": "日语",
+   "text": "人生のクエスト挑みましょう",
+   "roman": "jin sei no ku e su to idomi mi ma sho u",
+   "source": "contrib:zjbenjamin",
+   "type": "贡献新增"
+  },
+  {
+   "date": "2027-01-01",
+   "lang": "ja",
+   "name": "日语",
+   "text": "人类史上かつてない",
+   "roman": "jin rui shi jou ka tsu te na i",
+   "source": "contrib:zjbenjamin",
+   "type": "贡献新增"
+  },
+  {
+   "date": "2027-01-01",
+   "lang": "ja",
+   "name": "日语",
+   "text": "仆の方こそ见つけた",
+   "roman": "boku no kata ko so  mi tsu ke ta",
+   "source": "contrib:zjbenjamin",
+   "type": "贡献新增"
+  },
+  {
+   "date": "2027-01-01",
+   "lang": "ja",
+   "name": "日语",
+   "text": "伤ついた数が好きの大きさ",
+   "roman": "kizu tsu i ta kazu ga su ki no oo ki sa",
+   "source": "contrib:zjbenjamin",
+   "type": "贡献新增"
+  },
+  {
+   "date": "2027-01-01",
+   "lang": "ja",
+   "name": "日语",
+   "text": "共通点嬉しいのはなぜ",
+   "roman": "kyo utsuu ten ureshii shi i no wa na ze",
+   "source": "contrib:zjbenjamin",
+   "type": "贡献新增"
+  },
+  {
+   "date": "2027-01-01",
+   "lang": "ja",
+   "name": "日语",
+   "text": "口先じゃ何とでも言えるじゃん",
+   "roman": "kuchi saki ja  nani to de mo i e ru ja  n",
+   "source": "contrib:zjbenjamin",
+   "type": "贡献新增"
+  },
+  {
+   "date": "2027-01-01",
+   "lang": "ja",
+   "name": "日语",
+   "text": "口実にすれば一绪にいれる",
+   "roman": "ku chimi ni su re ba i ssho ni i re ru",
+   "source": "contrib:zjbenjamin",
+   "type": "贡献新增"
+  },
+  {
+   "date": "2027-01-01",
+   "lang": "ja",
+   "name": "日语",
+   "text": "史",
+   "roman": "shi",
+   "source": "contrib:zjbenjamin",
+   "type": "贡献新增"
+  },
+  {
+   "date": "2027-01-01",
+   "lang": "ja",
+   "name": "日语",
+   "text": "合いましたね",
+   "roman": "go i ma shi ta ne",
+   "source": "contrib:zjbenjamin",
+   "type": "贡献新增"
+  },
+  {
+   "date": "2027-01-01",
+   "lang": "ja",
+   "name": "日语",
+   "text": "合いませんね",
+   "roman": "go i ma se n ne",
+   "source": "contrib:zjbenjamin",
+   "type": "贡献新增"
+  },
+  {
+   "date": "2027-01-01",
+   "lang": "ja",
+   "name": "日语",
+   "text": "头じゃ解けない好きは",
+   "roman": "a ta  ma ja to ke  na i  haowa",
+   "source": "contrib:zjbenjamin",
+   "type": "贡献新增"
+  },
+  {
+   "date": "2027-01-01",
+   "lang": "ja",
+   "name": "日语",
+   "text": "态度＋解答が必要",
+   "roman": "ta ido  ko ta ga hitsu you",
+   "source": "contrib:zjbenjamin",
+   "type": "贡献新增"
+  },
+  {
+   "date": "2027-01-01",
+   "lang": "ja",
+   "name": "日语",
+   "text": "恋が解けるまで",
+   "roman": "koi ga to ke ru ma de",
+   "source": "contrib:zjbenjamin",
+   "type": "贡献新增"
+  },
+  {
+   "date": "2027-01-01",
+   "lang": "ja",
+   "name": "日语",
+   "text": "恋してる爱してる",
+   "roman": "koi shi te ru ai shi te ru",
+   "source": "contrib:zjbenjamin",
+   "type": "贡献新增"
+  },
+  {
+   "date": "2027-01-01",
+   "lang": "ja",
+   "name": "日语",
+   "text": "恋爱耐性持ってない",
+   "roman": "koi ai ta sho mo  te na i",
+   "source": "contrib:zjbenjamin",
+   "type": "贡献新增"
+  },
+  {
+   "date": "2027-01-01",
+   "lang": "ja",
+   "name": "日语",
+   "text": "恋知ってる爱知ってる",
+   "roman": "koi shi  te ru ai chi  te ru",
+   "source": "contrib:zjbenjamin",
+   "type": "贡献新增"
+  },
+  {
+   "date": "2027-01-01",
+   "lang": "ja",
+   "name": "日语",
+   "text": "惹",
+   "roman": "hika",
+   "source": "contrib:zjbenjamin",
+   "type": "贡献新增"
+  },
+  {
+   "date": "2027-01-01",
+   "lang": "ja",
+   "name": "日语",
+   "text": "懐疑心嫉妬心忘れましょう",
+   "roman": "futo koro gishin shi tto shinwa su re ma sho u",
+   "source": "contrib:zjbenjamin",
+   "type": "贡献新增"
+  },
+  {
+   "date": "2027-01-01",
+   "lang": "ja",
+   "name": "日语",
+   "text": "束缚のラインも难しい",
+   "roman": "so ku no ra i n mo muzuka shi i",
+   "source": "contrib:zjbenjamin",
+   "type": "贡献新增"
+  },
+  {
+   "date": "2027-01-01",
+   "lang": "ja",
+   "name": "日语",
+   "text": "束缚＝好きならば",
+   "roman": "so ku  hao ki na ra ba",
+   "source": "contrib:zjbenjamin",
+   "type": "贡献新增"
+  },
+  {
+   "date": "2027-01-01",
+   "lang": "ja",
+   "name": "日语",
+   "text": "类",
+   "roman": "rui",
+   "source": "contrib:zjbenjamin",
+   "type": "贡献新增"
+  },
+  {
+   "date": "2027-01-01",
+   "lang": "ja",
+   "name": "日语",
+   "text": "绪",
+   "roman": "ssho",
+   "source": "contrib:zjbenjamin",
+   "type": "贡献新增"
+  },
+  {
+   "date": "2027-01-01",
+   "lang": "ja",
+   "name": "日语",
+   "text": "缓んだら好きが冷めたってこと",
+   "roman": "kan n da ra su ki ga tsume me ta  te ko to",
+   "source": "contrib:zjbenjamin",
+   "type": "贡献新增"
+  },
+  {
+   "date": "2027-01-01",
+   "lang": "ja",
+   "name": "日语",
+   "text": "缚",
+   "roman": "ku",
+   "source": "contrib:zjbenjamin",
+   "type": "贡献新增"
+  },
+  {
+   "date": "2027-01-01",
+   "lang": "ja",
+   "name": "日语",
+   "text": "耻",
+   "roman": "haji",
+   "source": "contrib:zjbenjamin",
+   "type": "贡献新增"
+  },
+  {
+   "date": "2027-01-01",
+   "lang": "ja",
+   "name": "日语",
+   "text": "耻ずかしいし",
+   "roman": "haji zu ka shi i shi",
+   "source": "contrib:zjbenjamin",
+   "type": "贡献新增"
+  },
+  {
+   "date": "2027-01-01",
+   "lang": "ja",
+   "name": "日语",
+   "text": "补",
+   "roman": "ogina",
+   "source": "contrib:zjbenjamin",
+   "type": "贡献新增"
+  },
+  {
+   "date": "2027-01-01",
+   "lang": "ja",
+   "name": "日语",
+   "text": "话",
+   "roman": "iwa",
+   "source": "contrib:zjbenjamin",
+   "type": "贡献新增"
+  },
+  {
+   "date": "2027-01-01",
+   "lang": "ja",
+   "name": "日语",
+   "text": "败",
+   "roman": "ppai",
+   "source": "contrib:zjbenjamin",
+   "type": "贡献新增"
+  },
+  {
+   "date": "2027-01-01",
+   "lang": "ja",
+   "name": "日语",
+   "text": "足りないものとか补えるから",
+   "roman": "ashi ri na i mo no to ka ogina e ru ka ra",
+   "source": "contrib:zjbenjamin",
+   "type": "贡献新增"
+  },
+  {
+   "date": "2027-01-01",
+   "lang": "ja",
+   "name": "日语",
+   "text": "运",
+   "roman": "u",
+   "source": "contrib:zjbenjamin",
+   "type": "贡献新增"
+  },
+  {
+   "date": "2027-01-01",
+   "lang": "ja",
+   "name": "日语",
+   "text": "运命とか笑える",
+   "roman": "u nmei to ka  wara e ru",
+   "source": "contrib:zjbenjamin",
+   "type": "贡献新增"
+  },
+  {
+   "date": "2027-01-01",
+   "lang": "ja",
+   "name": "日语",
+   "text": "遗",
+   "roman": "i",
+   "source": "contrib:zjbenjamin",
+   "type": "贡献新增"
+  },
+  {
+   "date": "2027-01-01",
+   "lang": "ja",
+   "name": "日语",
+   "text": "遗伝子もハッピー",
+   "roman": "i k o mo ha  pi",
+   "source": "contrib:zjbenjamin",
+   "type": "贡献新增"
+  },
+  {
+   "date": "2027-01-01",
+   "lang": "ja",
+   "name": "日语",
+   "text": "遗伝子もビックリ",
+   "roman": "i k o mo bi  ku ri",
+   "source": "contrib:zjbenjamin",
+   "type": "贡献新增"
+  },
+  {
+   "date": "2027-01-01",
+   "lang": "ja",
+   "name": "日语",
+   "text": "遗伝子レベルでも",
+   "roman": "i k o re be ru de mo",
+   "source": "contrib:zjbenjamin",
+   "type": "贡献新增"
+  },
+  {
+   "date": "2027-01-01",
+   "lang": "ja",
+   "name": "日语",
+   "text": "遗伝子レベルなら",
+   "roman": "i k o re be ru na ra",
+   "source": "contrib:zjbenjamin",
+   "type": "贡献新增"
+  },
+  {
+   "date": "2027-01-01",
+   "lang": "ja",
+   "name": "日语",
+   "text": "都",
+   "roman": "tsu",
+   "source": "contrib:zjbenjamin",
+   "type": "贡献新增"
+  },
+  {
+   "date": "2027-01-01",
+   "lang": "ja",
+   "name": "日语",
+   "text": "都合のいい解釈ばかりで",
+   "roman": "tsu gou no i i t o ba ka ri de",
+   "source": "contrib:zjbenjamin",
+   "type": "贡献新增"
+  },
+  {
+   "date": "2027-01-01",
+   "lang": "ja",
+   "name": "日语",
+   "text": "釈",
+   "roman": "o",
+   "source": "contrib:zjbenjamin",
+   "type": "贡献新增"
+  },
+  {
+   "date": "2027-01-01",
+   "lang": "ja",
+   "name": "日语",
+   "text": "问",
+   "roman": "mon",
+   "source": "contrib:zjbenjamin",
+   "type": "贡献新增"
+  },
+  {
+   "date": "2027-01-01",
+   "lang": "ja",
+   "name": "日语",
+   "text": "阳キャのコミュ力学びたい",
+   "roman": "you kya  no ko mi  chikara gaku bi ta i",
+   "source": "contrib:zjbenjamin",
+   "type": "贡献新增"
+  },
+  {
+   "date": "2027-01-01",
+   "lang": "ja",
+   "name": "日语",
+   "text": "阴キャが悪いと思ってない",
+   "roman": "in kya  ga waru i to omo  te na i",
+   "source": "contrib:zjbenjamin",
+   "type": "贡献新增"
+  },
+  {
+   "date": "2027-01-01",
+   "lang": "ja",
+   "name": "日语",
+   "text": "难",
+   "roman": "muzuka",
+   "source": "contrib:zjbenjamin",
+   "type": "贡献新增"
+  },
+  {
+   "date": "2027-01-01",
+   "lang": "ja",
+   "name": "日语",
+   "text": "难问です",
+   "roman": "nan mon de su",
+   "source": "contrib:zjbenjamin",
+   "type": "贡献新增"
+  },
+  {
+   "date": "2027-01-01",
+   "lang": "ja",
+   "name": "日语",
+   "text": "非",
+   "roman": "hi",
+   "source": "contrib:zjbenjamin",
+   "type": "贡献新增"
+  },
+  {
+   "date": "2027-01-01",
+   "lang": "ja",
+   "name": "日语",
+   "text": "非科学的",
+   "roman": "hi ka gaku teki",
+   "source": "contrib:zjbenjamin",
+   "type": "贡献新增"
+  },
+  {
+   "date": "2027-01-01",
+   "lang": "ko",
+   "name": "韩语",
+   "text": "강",
+   "roman": "gang",
+   "source": "contrib:zjbenjamin",
+   "type": "贡献新增"
+  },
+  {
+   "date": "2027-01-01",
+   "lang": "ko",
+   "name": "韩语",
+   "text": "같",
+   "roman": "ga",
+   "source": "contrib:zjbenjamin",
+   "type": "贡献新增"
+  },
+  {
+   "date": "2027-01-01",
+   "lang": "ko",
+   "name": "韩语",
+   "text": "걸",
+   "roman": "geo",
+   "source": "contrib:zjbenjamin",
+   "type": "贡献新增"
+  },
+  {
+   "date": "2027-01-01",
+   "lang": "ko",
+   "name": "韩语",
+   "text": "겠",
+   "roman": "ge",
+   "source": "contrib:zjbenjamin",
+   "type": "贡献新增"
+  },
+  {
+   "date": "2027-01-01",
+   "lang": "ko",
+   "name": "韩语",
+   "text": "겨",
+   "roman": "gyeo",
+   "source": "contrib:zjbenjamin",
+   "type": "贡献新增"
+  },
+  {
+   "date": "2027-01-01",
+   "lang": "ko",
+   "name": "韩语",
+   "text": "격",
+   "roman": "gyeok",
+   "source": "contrib:zjbenjamin",
+   "type": "贡献新增"
+  },
+  {
+   "date": "2027-01-01",
+   "lang": "ko",
+   "name": "韩语",
+   "text": "교",
+   "roman": "gyo",
+   "source": "contrib:zjbenjamin",
+   "type": "贡献新增"
+  },
+  {
+   "date": "2027-01-01",
+   "lang": "ko",
+   "name": "韩语",
+   "text": "그냥뭐평범한정도",
+   "roman": "geu nyang mwo pyeong beom han jeong do",
+   "source": "contrib:zjbenjamin",
+   "type": "贡献新增"
+  },
+  {
+   "date": "2027-01-01",
+   "lang": "ko",
+   "name": "韩语",
+   "text": "그런남자가좋더라",
+   "roman": "geu reon nam ja ga jo teo ra",
+   "source": "contrib:zjbenjamin",
+   "type": "贡献新增"
+  },
+  {
+   "date": "2027-01-01",
+   "lang": "ko",
+   "name": "韩语",
+   "text": "그애는너무성격좋아여자가많을것같아",
+   "roman": "geu ae neun neo mu seong gyeok jo a yeo ja ga ma neul geot ga ta",
+   "source": "contrib:zjbenjamin",
+   "type": "贡献新增"
+  },
+  {
+   "date": "2027-01-01",
+   "lang": "ko",
+   "name": "韩语",
+   "text": "그애는너무키가작고얼굴이너무너무커",
+   "roman": "geu ae neun neo mu ki ga jak go eol gu ri neo mu neo mu keo",
+   "source": "contrib:zjbenjamin",
+   "type": "贡献新增"
+  },
+  {
+   "date": "2027-01-01",
+   "lang": "ko",
+   "name": "韩语",
+   "text": "그애는너무하루종일잘난척만해요",
+   "roman": "geu ae neun neo mu ha ru jong il jal nan cheok man hae yo",
+   "source": "contrib:zjbenjamin",
+   "type": "贡献新增"
+  },
+  {
+   "date": "2027-01-01",
+   "lang": "ko",
+   "name": "韩语",
+   "text": "금",
+   "roman": "geum",
+   "source": "contrib:zjbenjamin",
+   "type": "贡献新增"
+  },
+  {
+   "date": "2027-01-01",
+   "lang": "ko",
+   "name": "韩语",
+   "text": "껴",
+   "roman": "kkyeo",
+   "source": "contrib:zjbenjamin",
+   "type": "贡献新增"
+  },
+  {
+   "date": "2027-01-01",
+   "lang": "ko",
+   "name": "韩语",
+   "text": "나를송혜교보다예쁘다할남자",
+   "roman": "na reul song hye gyo bo da ye ppeu da hal nam ja",
+   "source": "contrib:zjbenjamin",
+   "type": "贡献新增"
+  },
+  {
+   "date": "2027-01-01",
+   "lang": "ko",
+   "name": "韩语",
+   "text": "나를아껴줄그런너면돼",
+   "roman": "na reul a kkyeo jul geu reon neo myeon dwae",
+   "source": "contrib:zjbenjamin",
+   "type": "贡献新增"
+  },
+  {
+   "date": "2027-01-01",
+   "lang": "ko",
+   "name": "韩语",
+   "text": "나만바라봐줄나만사랑해줄",
+   "roman": "na man ba ra bwa jul na man sa rang hae jul",
+   "source": "contrib:zjbenjamin",
+   "type": "贡献新增"
+  },
+  {
+   "date": "2027-01-01",
+   "lang": "ko",
+   "name": "韩语",
+   "text": "나혼자만솔로인이유",
+   "roman": "na hon ja man sol ro in i yu",
+   "source": "contrib:zjbenjamin",
+   "type": "贡献新增"
+  },
+  {
+   "date": "2027-01-01",
+   "lang": "ko",
+   "name": "韩语",
+   "text": "나혼자모임에나가는이유",
+   "roman": "na hon ja mo i me na ga neun i yu",
+   "source": "contrib:zjbenjamin",
+   "type": "贡献新增"
+  },
+  {
+   "date": "2027-01-01",
+   "lang": "ko",
+   "name": "韩语",
+   "text": "내가사랑못하는이유",
+   "roman": "nae ga sa rang mot ha neun i yu",
+   "source": "contrib:zjbenjamin",
+   "type": "贡献新增"
+  },
+  {
+   "date": "2027-01-01",
+   "lang": "ko",
+   "name": "韩语",
+   "text": "내가연애못하는이유",
+   "roman": "nae ga yeo nae mot ha neun i yu",
+   "source": "contrib:zjbenjamin",
+   "type": "贡献新增"
+  },
+  {
+   "date": "2027-01-01",
+   "lang": "ko",
+   "name": "韩语",
+   "text": "내성격받아줄남자",
+   "roman": "nae seong gyeok ba da jul nam ja",
+   "source": "contrib:zjbenjamin",
+   "type": "贡献新增"
+  },
+  {
+   "date": "2027-01-01",
+   "lang": "ko",
+   "name": "韩语",
+   "text": "냥",
+   "roman": "nyang",
+   "source": "contrib:zjbenjamin",
+   "type": "贡献新增"
+  },
+  {
+   "date": "2027-01-01",
+   "lang": "ko",
+   "name": "韩语",
+   "text": "니",
+   "roman": "ni",
+   "source": "contrib:zjbenjamin",
+   "type": "贡献新增"
+  },
+  {
+   "date": "2027-01-01",
+   "lang": "ko",
+   "name": "韩语",
+   "text": "다있는거야Hey",
+   "roman": "da it neun geo ya",
+   "source": "contrib:zjbenjamin",
+   "type": "贡献新增"
+  },
+  {
+   "date": "2027-01-01",
+   "lang": "ko",
+   "name": "韩语",
+   "text": "다있는거야다있을거야",
+   "roman": "da it neun geo ya da i sseul geo ya",
+   "source": "contrib:zjbenjamin",
+   "type": "贡献新增"
+  },
+  {
+   "date": "2027-01-01",
+   "lang": "ko",
+   "name": "韩语",
+   "text": "닮",
+   "roman": "dam",
+   "source": "contrib:zjbenjamin",
+   "type": "贡献新增"
+  },
+  {
+   "date": "2027-01-01",
+   "lang": "ko",
+   "name": "韩语",
+   "text": "돈조금많고큰이벤트는말고",
+   "roman": "don jo geum man ko keun i ben teu neun mal go",
+   "source": "contrib:zjbenjamin",
+   "type": "贡献新增"
+  },
+  {
+   "date": "2027-01-01",
+   "lang": "ko",
+   "name": "韩语",
+   "text": "돼",
+   "roman": "dwae",
+   "source": "contrib:zjbenjamin",
+   "type": "贡献新增"
+  },
+  {
+   "date": "2027-01-01",
+   "lang": "ko",
+   "name": "韩语",
+   "text": "디",
+   "roman": "di",
+   "source": "contrib:zjbenjamin",
+   "type": "贡献新增"
+  },
+  {
+   "date": "2027-01-01",
+   "lang": "ko",
+   "name": "韩语",
+   "text": "딜",
+   "roman": "dil",
+   "source": "contrib:zjbenjamin",
+   "type": "贡献新增"
+  },
+  {
+   "date": "2027-01-01",
+   "lang": "ko",
+   "name": "韩语",
+   "text": "라",
+   "roman": "ra",
+   "source": "contrib:zjbenjamin",
+   "type": "贡献新增"
+  },
+  {
+   "date": "2027-01-01",
+   "lang": "ko",
+   "name": "韩语",
+   "text": "람",
+   "roman": "ram",
+   "source": "contrib:zjbenjamin",
+   "type": "贡献新增"
+  },
+  {
+   "date": "2027-01-01",
+   "lang": "ko",
+   "name": "韩语",
+   "text": "런",
+   "roman": "reon",
+   "source": "contrib:zjbenjamin",
+   "type": "贡献新增"
+  },
+  {
+   "date": "2027-01-01",
+   "lang": "ko",
+   "name": "韩语",
+   "text": "루",
+   "roman": "ru",
+   "source": "contrib:zjbenjamin",
+   "type": "贡献新增"
+  },
+  {
+   "date": "2027-01-01",
+   "lang": "ko",
+   "name": "韩语",
+   "text": "르",
+   "roman": "reu",
+   "source": "contrib:zjbenjamin",
+   "type": "贡献新增"
+  },
+  {
+   "date": "2027-01-01",
+   "lang": "ko",
+   "name": "韩语",
+   "text": "를",
+   "roman": "reul",
+   "source": "contrib:zjbenjamin",
+   "type": "贡献新增"
+  },
+  {
+   "date": "2027-01-01",
+   "lang": "ko",
+   "name": "韩语",
+   "text": "많",
+   "roman": "ma",
+   "source": "contrib:zjbenjamin",
+   "type": "贡献新增"
+  },
+  {
+   "date": "2027-01-01",
+   "lang": "ko",
+   "name": "韩语",
+   "text": "맘",
+   "roman": "ma",
+   "source": "contrib:zjbenjamin",
+   "type": "贡献新增"
+  },
+  {
+   "date": "2027-01-01",
+   "lang": "ko",
+   "name": "韩语",
+   "text": "머",
+   "roman": "meo",
+   "source": "contrib:zjbenjamin",
+   "type": "贡献新增"
+  },
+  {
+   "date": "2027-01-01",
+   "lang": "ko",
+   "name": "韩语",
+   "text": "면",
+   "roman": "myeon",
+   "source": "contrib:zjbenjamin",
+   "type": "贡献新增"
+  },
+  {
+   "date": "2027-01-01",
+   "lang": "ko",
+   "name": "韩语",
+   "text": "문",
+   "roman": "mun",
+   "source": "contrib:zjbenjamin",
+   "type": "贡献新增"
+  },
+  {
+   "date": "2027-01-01",
+   "lang": "ko",
+   "name": "韩语",
+   "text": "뭐",
+   "roman": "mwo",
+   "source": "contrib:zjbenjamin",
+   "type": "贡献新增"
+  },
+  {
+   "date": "2027-01-01",
+   "lang": "ko",
+   "name": "韩语",
+   "text": "뭘",
+   "roman": "mwol",
+   "source": "contrib:zjbenjamin",
+   "type": "贡献新增"
+  },
+  {
+   "date": "2027-01-01",
+   "lang": "ko",
+   "name": "韩语",
+   "text": "미",
+   "roman": "mi",
+   "source": "contrib:zjbenjamin",
+   "type": "贡献新增"
+  },
+  {
+   "date": "2027-01-01",
+   "lang": "ko",
+   "name": "韩语",
+   "text": "바",
+   "roman": "ba",
+   "source": "contrib:zjbenjamin",
+   "type": "贡献新增"
+  },
+  {
+   "date": "2027-01-01",
+   "lang": "ko",
+   "name": "韩语",
+   "text": "밖",
+   "roman": "ba",
+   "source": "contrib:zjbenjamin",
+   "type": "贡献新增"
+  },
+  {
+   "date": "2027-01-01",
+   "lang": "ko",
+   "name": "韩语",
+   "text": "반",
+   "roman": "ban",
+   "source": "contrib:zjbenjamin",
+   "type": "贡献新增"
+  },
+  {
+   "date": "2027-01-01",
+   "lang": "ko",
+   "name": "韩语",
+   "text": "받",
+   "roman": "ba",
+   "source": "contrib:zjbenjamin",
+   "type": "贡献新增"
+  },
+  {
+   "date": "2027-01-01",
+   "lang": "ko",
+   "name": "韩语",
+   "text": "백",
+   "roman": "baek",
+   "source": "contrib:zjbenjamin",
+   "type": "贡献新增"
+  },
+  {
+   "date": "2027-01-01",
+   "lang": "ko",
+   "name": "韩语",
+   "text": "벤",
+   "roman": "ben",
+   "source": "contrib:zjbenjamin",
+   "type": "贡献新增"
+  },
+  {
+   "date": "2027-01-01",
+   "lang": "ko",
+   "name": "韩语",
+   "text": "벼",
+   "roman": "byeo",
+   "source": "contrib:zjbenjamin",
+   "type": "贡献新增"
+  },
+  {
+   "date": "2027-01-01",
+   "lang": "ko",
+   "name": "韩语",
+   "text": "보",
+   "roman": "bo",
+   "source": "contrib:zjbenjamin",
+   "type": "贡献新增"
+  },
+  {
+   "date": "2027-01-01",
+   "lang": "ko",
+   "name": "韩语",
+   "text": "빠",
+   "roman": "ppa",
+   "source": "contrib:zjbenjamin",
+   "type": "贡献新增"
+  },
+  {
+   "date": "2027-01-01",
+   "lang": "ko",
+   "name": "韩语",
+   "text": "쁘",
+   "roman": "ppeu",
+   "source": "contrib:zjbenjamin",
+   "type": "贡献新增"
+  },
+  {
+   "date": "2027-01-01",
+   "lang": "ko",
+   "name": "韩语",
+   "text": "사랑에뭐가중요하겠어",
+   "roman": "sa rang e mwo ga jung yo ha ge sseo",
+   "source": "contrib:zjbenjamin",
+   "type": "贡献新增"
+  },
+  {
+   "date": "2027-01-01",
+   "lang": "ko",
+   "name": "韩语",
+   "text": "살",
+   "roman": "sal",
+   "source": "contrib:zjbenjamin",
+   "type": "贡献新增"
+  },
+  {
+   "date": "2027-01-01",
+   "lang": "ko",
+   "name": "韩语",
+   "text": "솔",
+   "roman": "sol",
+   "source": "contrib:zjbenjamin",
+   "type": "贡献新增"
+  },
+  {
+   "date": "2027-01-01",
+   "lang": "ko",
+   "name": "韩语",
+   "text": "솔직히내가뭘많이바라디",
+   "roman": "sol jik hi nae ga mwol ma ni ba ra di",
+   "source": "contrib:zjbenjamin",
+   "type": "贡献新增"
+  },
+  {
+   "date": "2027-01-01",
+   "lang": "ko",
+   "name": "韩语",
+   "text": "솔직히뭐가필요있겠어",
+   "roman": "sol jik hi mwo ga pi ryo it ge sseo",
+   "source": "contrib:zjbenjamin",
+   "type": "贡献新增"
+  },
+  {
+   "date": "2027-01-01",
+   "lang": "ko",
+   "name": "韩语",
+   "text": "송",
+   "roman": "song",
+   "source": "contrib:zjbenjamin",
+   "type": "贡献新增"
+  },
+  {
+   "date": "2027-01-01",
+   "lang": "ko",
+   "name": "韩语",
+   "text": "애",
+   "roman": "ae",
+   "source": "contrib:zjbenjamin",
+   "type": "贡献新增"
+  },
+  {
+   "date": "2027-01-01",
+   "lang": "ko",
+   "name": "韩语",
+   "text": "야",
+   "roman": "ya",
+   "source": "contrib:zjbenjamin",
+   "type": "贡献新增"
+  },
+  {
+   "date": "2027-01-01",
+   "lang": "ko",
+   "name": "韩语",
+   "text": "어",
+   "roman": "seo",
+   "source": "contrib:zjbenjamin",
+   "type": "贡献新增"
+  },
+  {
+   "date": "2027-01-01",
+   "lang": "ko",
+   "name": "韩语",
+   "text": "어딜가도안빠질정도",
+   "roman": "eo dil ga do an ppa jil jeong do",
+   "source": "contrib:zjbenjamin",
+   "type": "贡献新增"
+  },
+  {
+   "date": "2027-01-01",
+   "lang": "ko",
+   "name": "韩语",
+   "text": "어머웃겨내가문제라니",
+   "roman": "eo meo ut gyeo nae ga mun je ra ni",
+   "source": "contrib:zjbenjamin",
+   "type": "贡献新增"
+  },
+  {
+   "date": "2027-01-01",
+   "lang": "ko",
+   "name": "韩语",
+   "text": "얼",
+   "roman": "eol",
+   "source": "contrib:zjbenjamin",
+   "type": "贡献新增"
+  },
+  {
+   "date": "2027-01-01",
+   "lang": "ko",
+   "name": "韩语",
+   "text": "없",
+   "roman": "eop",
+   "source": "contrib:zjbenjamin",
+   "type": "贡献新增"
+  },
+  {
+   "date": "2027-01-01",
+   "lang": "ko",
+   "name": "韩语",
+   "text": "에",
+   "roman": "me",
+   "source": "contrib:zjbenjamin",
+   "type": "贡献新增"
+  },
+  {
+   "date": "2027-01-01",
+   "lang": "ko",
+   "name": "韩语",
+   "text": "여자맘을조금만이해해주는그런사람",
+   "roman": "yeo ja ma meul jo geum man i hae hae ju neun geu reon sa ram",
+   "source": "contrib:zjbenjamin",
+   "type": "贡献新增"
+  },
+  {
+   "date": "2027-01-01",
+   "lang": "ko",
+   "name": "韩语",
+   "text": "여잔나밖에모르는난",
+   "roman": "yeo jan na ba kke mo reu neun nan",
+   "source": "contrib:zjbenjamin",
+   "type": "贡献新增"
+  },
+  {
+   "date": "2027-01-01",
+   "lang": "ko",
+   "name": "韩语",
+   "text": "웃",
+   "roman": "ut",
+   "source": "contrib:zjbenjamin",
+   "type": "贡献新增"
+  },
+  {
+   "date": "2027-01-01",
+   "lang": "ko",
+   "name": "韩语",
+   "text": "원",
+   "roman": "won",
+   "source": "contrib:zjbenjamin",
+   "type": "贡献新增"
+  },
+  {
+   "date": "2027-01-01",
+   "lang": "ko",
+   "name": "韩语",
+   "text": "임",
+   "roman": "i",
+   "source": "contrib:zjbenjamin",
+   "type": "贡献新增"
+  },
+  {
+   "date": "2027-01-01",
+   "lang": "ko",
+   "name": "韩语",
+   "text": "있",
+   "roman": "it",
+   "source": "contrib:zjbenjamin",
+   "type": "贡献新增"
+  },
+  {
+   "date": "2027-01-01",
+   "lang": "ko",
+   "name": "韩语",
+   "text": "자",
+   "roman": "ja",
+   "source": "contrib:zjbenjamin",
+   "type": "贡献新增"
+  },
+  {
+   "date": "2027-01-01",
+   "lang": "ko",
+   "name": "韩语",
+   "text": "작",
+   "roman": "jak",
+   "source": "contrib:zjbenjamin",
+   "type": "贡献新增"
+  },
+  {
+   "date": "2027-01-01",
+   "lang": "ko",
+   "name": "韩语",
+   "text": "잔",
+   "roman": "jan",
+   "source": "contrib:zjbenjamin",
+   "type": "贡献新增"
+  },
+  {
+   "date": "2027-01-01",
+   "lang": "ko",
+   "name": "韩语",
+   "text": "장미백송이다이아목걸이나반지",
+   "roman": "jang mi baek song i da i a mok geo ri na ban ji",
+   "source": "contrib:zjbenjamin",
+   "type": "贡献新增"
+  },
+  {
+   "date": "2027-01-01",
+   "lang": "ko",
+   "name": "韩语",
+   "text": "저바라는거없어요벼별로바라는거없어요",
+   "roman": "jeo ba ra neun geo eop seo yo byeo byeol ro ba ra neun geo eop seo yo",
+   "source": "contrib:zjbenjamin",
+   "type": "贡献新增"
+  },
+  {
+   "date": "2027-01-01",
+   "lang": "ko",
+   "name": "韩语",
+   "text": "저별로바라는거없어요",
+   "roman": "jeo byeol ro ba ra neun geo eop seo yo",
+   "source": "contrib:zjbenjamin",
+   "type": "贡献新增"
+  },
+  {
+   "date": "2027-01-01",
+   "lang": "ko",
+   "name": "韩语",
+   "text": "저저저정말바라는거없어요",
+   "roman": "jeo -jeo -jeo jeong mal ba ra neun geo eop seo yo",
+   "source": "contrib:zjbenjamin",
+   "type": "贡献新增"
+  },
+  {
+   "date": "2027-01-01",
+   "lang": "ko",
+   "name": "韩语",
+   "text": "저정말바라는거없어요",
+   "roman": "jeo jeong mal ba ra neun geo eop seo yo",
+   "source": "contrib:zjbenjamin",
+   "type": "贡献新增"
+  },
+  {
+   "date": "2027-01-01",
+   "lang": "ko",
+   "name": "韩语",
+   "text": "조",
+   "roman": "jo",
+   "source": "contrib:zjbenjamin",
+   "type": "贡献新增"
+  },
+  {
+   "date": "2027-01-01",
+   "lang": "ko",
+   "name": "韩语",
+   "text": "종",
+   "roman": "jong",
+   "source": "contrib:zjbenjamin",
+   "type": "贡献新增"
+  },
+  {
+   "date": "2027-01-01",
+   "lang": "ko",
+   "name": "韩语",
+   "text": "좋",
+   "roman": "jo",
+   "source": "contrib:zjbenjamin",
+   "type": "贡献新增"
+  },
+  {
+   "date": "2027-01-01",
+   "lang": "ko",
+   "name": "韩语",
+   "text": "직",
+   "roman": "jik",
+   "source": "contrib:zjbenjamin",
+   "type": "贡献新增"
+  },
+  {
+   "date": "2027-01-01",
+   "lang": "ko",
+   "name": "韩语",
+   "text": "질",
+   "roman": "jil",
+   "source": "contrib:zjbenjamin",
+   "type": "贡献新增"
+  },
+  {
+   "date": "2027-01-01",
+   "lang": "ko",
+   "name": "韩语",
+   "text": "짝",
+   "roman": "jjak",
+   "source": "contrib:zjbenjamin",
+   "type": "贡献新增"
+  },
+  {
+   "date": "2027-01-01",
+   "lang": "ko",
+   "name": "韩语",
+   "text": "척",
+   "roman": "cheok",
+   "source": "contrib:zjbenjamin",
+   "type": "贡献新增"
+  },
+  {
+   "date": "2027-01-01",
+   "lang": "ko",
+   "name": "韩语",
+   "text": "커",
+   "roman": "keo",
+   "source": "contrib:zjbenjamin",
+   "type": "贡献新增"
+  },
+  {
+   "date": "2027-01-01",
+   "lang": "ko",
+   "name": "韩语",
+   "text": "크",
+   "roman": "keu",
+   "source": "contrib:zjbenjamin",
+   "type": "贡献新增"
+  },
+  {
+   "date": "2027-01-01",
+   "lang": "ko",
+   "name": "韩语",
+   "text": "큰",
+   "roman": "keun",
+   "source": "contrib:zjbenjamin",
+   "type": "贡献新增"
+  },
+  {
+   "date": "2027-01-01",
+   "lang": "ko",
+   "name": "韩语",
+   "text": "키",
+   "roman": "ki",
+   "source": "contrib:zjbenjamin",
+   "type": "贡献新增"
+  },
+  {
+   "date": "2027-01-01",
+   "lang": "ko",
+   "name": "韩语",
+   "text": "키조금크고강동원살짝닮고",
+   "roman": "ki jo geum keu go gang dong won sal jjak dam go",
+   "source": "contrib:zjbenjamin",
+   "type": "贡献新增"
+  },
+  {
+   "date": "2027-01-01",
+   "lang": "ko",
+   "name": "韩语",
+   "text": "트",
+   "roman": "teu",
+   "source": "contrib:zjbenjamin",
+   "type": "贡献新增"
+  },
+  {
+   "date": "2027-01-01",
+   "lang": "ko",
+   "name": "韩语",
+   "text": "필",
+   "roman": "pi",
+   "source": "contrib:zjbenjamin",
+   "type": "贡献新增"
+  },
+  {
+   "date": "2027-01-01",
+   "lang": "ko",
+   "name": "韩语",
+   "text": "하",
+   "roman": "ha",
+   "source": "contrib:zjbenjamin",
+   "type": "贡献新增"
+  },
+  {
+   "date": "2027-01-01",
+   "lang": "ko",
+   "name": "韩语",
+   "text": "할",
+   "roman": "hal",
+   "source": "contrib:zjbenjamin",
+   "type": "贡献新增"
+  },
+  {
+   "date": "2027-01-01",
+   "lang": "ko",
+   "name": "韩语",
+   "text": "혜",
+   "roman": "hye",
+   "source": "contrib:zjbenjamin",
+   "type": "贡献新增"
+  },
+  {
+   "date": "2027-01-01",
+   "lang": "ko",
+   "name": "韩语",
+   "text": "혼",
+   "roman": "hon",
+   "source": "contrib:zjbenjamin",
+   "type": "贡献新增"
+  },
+  {
+   "date": "2027-01-01",
+   "lang": "ko",
+   "name": "韩语",
+   "text": "히",
+   "roman": "hi",
+   "source": "contrib:zjbenjamin",
+   "type": "贡献新增"
+  },
+  {
+   "date": "2027-01-01",
+   "lang": "ru",
+   "name": "俄语",
+   "text": "в",
+   "roman": "v",
+   "source": "contrib:zjbenjamin",
+   "type": "贡献新增"
+  },
+  {
+   "date": "2027-01-01",
+   "lang": "ru",
+   "name": "俄语",
+   "text": "г",
+   "roman": "g",
+   "source": "contrib:zjbenjamin",
+   "type": "贡献新增"
+  },
+  {
+   "date": "2027-01-01",
+   "lang": "ru",
+   "name": "俄语",
+   "text": "е",
+   "roman": "e",
+   "source": "contrib:zjbenjamin",
+   "type": "贡献新增"
+  },
+  {
+   "date": "2027-01-01",
+   "lang": "ru",
+   "name": "俄语",
+   "text": "з",
+   "roman": "z",
+   "source": "contrib:zjbenjamin",
+   "type": "贡献新增"
+  },
+  {
+   "date": "2027-01-01",
+   "lang": "ru",
+   "name": "俄语",
+   "text": "к",
+   "roman": "k",
+   "source": "contrib:zjbenjamin",
+   "type": "贡献新增"
+  },
+  {
+   "date": "2027-01-01",
+   "lang": "ru",
+   "name": "俄语",
+   "text": "н",
+   "roman": "n",
+   "source": "contrib:zjbenjamin",
+   "type": "贡献新增"
+  },
+  {
+   "date": "2027-01-01",
+   "lang": "ru",
+   "name": "俄语",
+   "text": "о",
+   "roman": "o",
+   "source": "contrib:zjbenjamin",
+   "type": "贡献新增"
+  },
+  {
+   "date": "2027-01-01",
+   "lang": "ru",
+   "name": "俄语",
+   "text": "п",
+   "roman": "p",
+   "source": "contrib:zjbenjamin",
+   "type": "贡献新增"
+  },
+  {
+   "date": "2027-01-01",
+   "lang": "ru",
+   "name": "俄语",
+   "text": "р",
+   "roman": "r",
+   "source": "contrib:zjbenjamin",
+   "type": "贡献新增"
+  },
+  {
+   "date": "2027-01-01",
+   "lang": "ru",
+   "name": "俄语",
+   "text": "т",
+   "roman": "t",
+   "source": "contrib:zjbenjamin",
+   "type": "贡献新增"
+  },
+  {
+   "date": "2027-01-01",
+   "lang": "ru",
+   "name": "俄语",
+   "text": "у",
+   "roman": "u",
+   "source": "contrib:zjbenjamin",
+   "type": "贡献新增"
+  },
+  {
+   "date": "2027-01-01",
+   "lang": "ru",
+   "name": "俄语",
+   "text": "я",
+   "roman": "ya",
+   "source": "contrib:zjbenjamin",
+   "type": "贡献新增"
+  },
+  {
+   "date": "2027-01-01",
+   "lang": "sv",
+   "name": "瑞典语",
+   "text": "O",
+   "roman": "o",
+   "source": "contrib:zjbenjamin",
+   "type": "贡献新增"
+  },
   {
    "date": "2027-01-01",
    "lang": "fr",
@@ -2753,1956 +4535,6 @@
    "roman": "kimi to mi te i ta sora o",
    "source": "contrib:zjbenjamin",
    "type": "贡献新增"
-  },
-  {
-   "date": "2027-01-01",
-   "lang": "ja",
-   "name": "日语",
-   "text": "君を怒らせたこと",
-   "roman": "kimi o ika ra se ta ko to",
-   "source": "contrib:zjbenjamin",
-   "type": "贡献新增"
-  },
-  {
-   "date": "2027-01-01",
-   "lang": "ja",
-   "name": "日语",
-   "text": "塞",
-   "roman": "fusai",
-   "source": "contrib:zjbenjamin",
-   "type": "贡献新增",
-   "gloss": "阻",
-   "gloss_en": "to block"
-  },
-  {
-   "date": "2027-01-01",
-   "lang": "ja",
-   "name": "日语",
-   "text": "好",
-   "roman": "hao",
-   "source": "contrib:zjbenjamin",
-   "type": "贡献新增",
-   "gloss": "很好",
-   "gloss_en": "good, nice"
-  },
-  {
-   "date": "2027-01-01",
-   "lang": "ja",
-   "name": "日语",
-   "text": "宵时が夜を连れて",
-   "roman": "yoi toki ga yoru o tsu re te",
-   "source": "contrib:zjbenjamin",
-   "type": "贡献新增"
-  },
-  {
-   "date": "2027-01-01",
-   "lang": "ja",
-   "name": "日语",
-   "text": "小さくなった音の先に",
-   "roman": "chii sa ku na t ta oto no saki ni",
-   "source": "contrib:zjbenjamin",
-   "type": "贡献新增"
-  },
-  {
-   "date": "2027-01-01",
-   "lang": "ja",
-   "name": "日语",
-   "text": "怒",
-   "roman": "ika",
-   "source": "contrib:zjbenjamin",
-   "type": "贡献新增",
-   "gloss": "愤怒",
-   "gloss_en": "anger, fury"
-  },
-  {
-   "date": "2027-01-01",
-   "lang": "ja",
-   "name": "日语",
-   "text": "慕",
-   "roman": "bo",
-   "source": "contrib:zjbenjamin",
-   "type": "贡献新增",
-   "gloss": "pining"
-  },
-  {
-   "date": "2027-01-01",
-   "lang": "ja",
-   "name": "日语",
-   "text": "时",
-   "roman": "toki",
-   "source": "contrib:zjbenjamin",
-   "type": "贡献新增",
-   "gloss": "alternative form of 時"
-  },
-  {
-   "date": "2027-01-01",
-   "lang": "ja",
-   "name": "日语",
-   "text": "时が夜を连れて",
-   "roman": "toki ga yoru o tsu re te",
-   "source": "contrib:zjbenjamin",
-   "type": "贡献新增"
-  },
-  {
-   "date": "2027-01-01",
-   "lang": "ja",
-   "name": "日语",
-   "text": "暗く染め上げる",
-   "roman": "an ku so me a ge ru",
-   "source": "contrib:zjbenjamin",
-   "type": "贡献新增"
-  },
-  {
-   "date": "2027-01-01",
-   "lang": "ja",
-   "name": "日语",
-   "text": "梦のまにまに",
-   "roman": "yume no ma ni ma ni",
-   "source": "contrib:zjbenjamin",
-   "type": "贡献新增"
-  },
-  {
-   "date": "2027-01-01",
-   "lang": "ja",
-   "name": "日语",
-   "text": "梦花火灯れ赤白黄色",
-   "roman": "yume hana bi to re aka shiro ki iro",
-   "source": "contrib:zjbenjamin",
-   "type": "贡献新增"
-  },
-  {
-   "date": "2027-01-01",
-   "lang": "ja",
-   "name": "日语",
-   "text": "気付かないフリしたくせに",
-   "roman": "- ki zu ka na i fu ri shi ta ku se ni -",
-   "source": "contrib:zjbenjamin",
-   "type": "贡献新增"
-  },
-  {
-   "date": "2027-01-01",
-   "lang": "ja",
-   "name": "日语",
-   "text": "水に写る月の色とか",
-   "roman": "mizu ni utsu ru tsuki no iro to ka",
-   "source": "contrib:zjbenjamin",
-   "type": "贡献新增"
-  },
-  {
-   "date": "2027-01-01",
-   "lang": "ja",
-   "name": "日语",
-   "text": "目を塞いできたその全て",
-   "roman": "me o fusai i de ki ta so no sube te",
-   "source": "contrib:zjbenjamin",
-   "type": "贡献新增"
-  },
-  {
-   "date": "2027-01-01",
-   "lang": "ja",
-   "name": "日语",
-   "text": "瞳の映写机の中",
-   "roman": "hitomi no eisa tsu ei no naka",
-   "source": "contrib:zjbenjamin",
-   "type": "贡献新增"
-  },
-  {
-   "date": "2027-01-01",
-   "lang": "ja",
-   "name": "日语",
-   "text": "社",
-   "roman": "a",
-   "source": "contrib:zjbenjamin",
-   "type": "贡献新增",
-   "gloss": "short for 会社 (kaisha): company, co."
-  },
-  {
-   "date": "2027-01-01",
-   "lang": "ja",
-   "name": "日语",
-   "text": "空は何処まで続くの",
-   "roman": "sora wa dok o ma de tsuzu ku no",
-   "source": "contrib:zjbenjamin",
-   "type": "贡献新增"
-  },
-  {
-   "date": "2027-01-01",
-   "lang": "ja",
-   "name": "日语",
-   "text": "空葬い明日の先に",
-   "roman": "sora housou i ashita no saki ni",
-   "source": "contrib:zjbenjamin",
-   "type": "贡献新增"
-  },
-  {
-   "date": "2027-01-01",
-   "lang": "ja",
-   "name": "日语",
-   "text": "続かないのは花火の音や",
-   "roman": "tsuzu ka na i no wa hana hi no oto ya",
-   "source": "contrib:zjbenjamin",
-   "type": "贡献新增"
-  },
-  {
-   "date": "2027-01-01",
-   "lang": "ja",
-   "name": "日语",
-   "text": "细",
-   "roman": "hoso",
-   "source": "contrib:zjbenjamin",
-   "type": "贡献新增"
-  },
-  {
-   "date": "2027-01-01",
-   "lang": "ja",
-   "name": "日语",
-   "text": "蝉",
-   "roman": "semi",
-   "source": "contrib:zjbenjamin",
-   "type": "贡献新增",
-   "gloss": "Extended shinjitai form of 蟬: cicada"
-  },
-  {
-   "date": "2027-01-01",
-   "lang": "ja",
-   "name": "日语",
-   "text": "行き交う谁かによそ见して",
-   "roman": "i ki ka u dare ka ni yo so mi shi te",
-   "source": "contrib:zjbenjamin",
-   "type": "贡献新增"
-  },
-  {
-   "date": "2027-01-01",
-   "lang": "ja",
-   "name": "日语",
-   "text": "裾",
-   "roman": "suso",
-   "source": "contrib:zjbenjamin",
-   "type": "贡献新增",
-   "gloss": "bottom hem"
-  },
-  {
-   "date": "2027-01-01",
-   "lang": "ja",
-   "name": "日语",
-   "text": "観",
-   "roman": "mi",
-   "source": "contrib:zjbenjamin",
-   "type": "贡献新增",
-   "gloss": "表面",
-   "gloss_en": "appearance"
-  },
-  {
-   "date": "2027-01-01",
-   "lang": "ja",
-   "name": "日语",
-   "text": "谁",
-   "roman": "dare",
-   "source": "contrib:zjbenjamin",
-   "type": "贡献新增"
-  },
-  {
-   "date": "2027-01-01",
-   "lang": "ja",
-   "name": "日语",
-   "text": "走",
-   "roman": "hashi",
-   "source": "contrib:zjbenjamin",
-   "type": "贡献新增",
-   "gloss": "run"
-  },
-  {
-   "date": "2027-01-01",
-   "lang": "ja",
-   "name": "日语",
-   "text": "走り寄る君の爱しさ",
-   "roman": "hashi ri yo ru kimi no ai shi sa",
-   "source": "contrib:zjbenjamin",
-   "type": "贡献新增"
-  },
-  {
-   "date": "2027-01-01",
-   "lang": "ja",
-   "name": "日语",
-   "text": "辿",
-   "roman": "tado",
-   "source": "contrib:zjbenjamin",
-   "type": "贡献新增",
-   "gloss": "接下来",
-   "gloss_en": "to follow"
-  },
-  {
-   "date": "2027-01-01",
-   "lang": "ja",
-   "name": "日语",
-   "text": "连",
-   "roman": "tsu",
-   "source": "contrib:zjbenjamin",
-   "type": "贡献新增"
-  },
-  {
-   "date": "2027-01-01",
-   "lang": "ja",
-   "name": "日语",
-   "text": "间",
-   "roman": "aida",
-   "source": "contrib:zjbenjamin",
-   "type": "贡献新增",
-   "gloss": "alternative form of 間"
-  },
-  {
-   "date": "2027-01-01",
-   "lang": "ja",
-   "name": "日语",
-   "text": "静けさがずっと続いたような",
-   "roman": "shizu ke sa ga zu t to tsuzu i ta yo u na",
-   "source": "contrib:zjbenjamin",
-   "type": "贡献新增"
-  },
-  {
-   "date": "2027-01-01",
-   "lang": "ja",
-   "name": "日语",
-   "text": "饱",
-   "roman": "a",
-   "source": "contrib:zjbenjamin",
-   "type": "贡献新增"
-  },
-  {
-   "date": "2027-01-01",
-   "lang": "ja",
-   "name": "日语",
-   "text": "饱きるまで见ていた",
-   "roman": "a ki ru ma de mi te i ta",
-   "source": "contrib:zjbenjamin",
-   "type": "贡献新增"
-  },
-  {
-   "date": "2027-01-01",
-   "lang": "ja",
-   "name": "日语",
-   "text": "黄",
-   "roman": "ki",
-   "source": "contrib:zjbenjamin",
-   "type": "贡献新增",
-   "gloss": "黄色",
-   "gloss_en": "yellow"
-  },
-  {
-   "date": "2027-01-01",
-   "lang": "ru",
-   "name": "俄语",
-   "text": "в",
-   "roman": "v",
-   "source": "contrib:zjbenjamin",
-   "type": "贡献新增"
-  },
-  {
-   "date": "2027-01-01",
-   "lang": "ru",
-   "name": "俄语",
-   "text": "г",
-   "roman": "g",
-   "source": "contrib:zjbenjamin",
-   "type": "贡献新增"
-  },
-  {
-   "date": "2027-01-01",
-   "lang": "ru",
-   "name": "俄语",
-   "text": "е",
-   "roman": "e",
-   "source": "contrib:zjbenjamin",
-   "type": "贡献新增"
-  },
-  {
-   "date": "2027-01-01",
-   "lang": "ru",
-   "name": "俄语",
-   "text": "з",
-   "roman": "z",
-   "source": "contrib:zjbenjamin",
-   "type": "贡献新增"
-  },
-  {
-   "date": "2027-01-01",
-   "lang": "ru",
-   "name": "俄语",
-   "text": "к",
-   "roman": "k",
-   "source": "contrib:zjbenjamin",
-   "type": "贡献新增"
-  },
-  {
-   "date": "2027-01-01",
-   "lang": "ru",
-   "name": "俄语",
-   "text": "н",
-   "roman": "n",
-   "source": "contrib:zjbenjamin",
-   "type": "贡献新增"
-  },
-  {
-   "date": "2027-01-01",
-   "lang": "ru",
-   "name": "俄语",
-   "text": "о",
-   "roman": "o",
-   "source": "contrib:zjbenjamin",
-   "type": "贡献新增"
-  },
-  {
-   "date": "2027-01-01",
-   "lang": "ru",
-   "name": "俄语",
-   "text": "п",
-   "roman": "p",
-   "source": "contrib:zjbenjamin",
-   "type": "贡献新增"
-  },
-  {
-   "date": "2027-01-01",
-   "lang": "ru",
-   "name": "俄语",
-   "text": "р",
-   "roman": "r",
-   "source": "contrib:zjbenjamin",
-   "type": "贡献新增"
-  },
-  {
-   "date": "2027-01-01",
-   "lang": "ru",
-   "name": "俄语",
-   "text": "т",
-   "roman": "t",
-   "source": "contrib:zjbenjamin",
-   "type": "贡献新增"
-  },
-  {
-   "date": "2027-01-01",
-   "lang": "ru",
-   "name": "俄语",
-   "text": "у",
-   "roman": "u",
-   "source": "contrib:zjbenjamin",
-   "type": "贡献新增"
-  },
-  {
-   "date": "2027-01-01",
-   "lang": "ru",
-   "name": "俄语",
-   "text": "я",
-   "roman": "ya",
-   "source": "contrib:zjbenjamin",
-   "type": "贡献新增"
-  },
-  {
-   "date": "2027-01-01",
-   "lang": "sv",
-   "name": "瑞典语",
-   "text": "O",
-   "roman": "o",
-   "source": "contrib:zjbenjamin",
-   "type": "贡献新增"
-  },
-  {
-   "date": "2026-12-31",
-   "lang": "fr",
-   "name": "法语",
-   "text": "Y",
-   "roman": "y",
-   "source": "contrib:zjbenjamin",
-   "type": "贡献新增"
-  },
-  {
-   "date": "2026-12-31",
-   "lang": "ru",
-   "name": "俄语",
-   "text": "в",
-   "roman": "v",
-   "source": "contrib:zjbenjamin",
-   "type": "贡献新增"
-  },
-  {
-   "date": "2026-12-31",
-   "lang": "ru",
-   "name": "俄语",
-   "text": "г",
-   "roman": "g",
-   "source": "contrib:zjbenjamin",
-   "type": "贡献新增"
-  },
-  {
-   "date": "2026-12-31",
-   "lang": "ru",
-   "name": "俄语",
-   "text": "е",
-   "roman": "e",
-   "source": "contrib:zjbenjamin",
-   "type": "贡献新增"
-  },
-  {
-   "date": "2026-12-31",
-   "lang": "ru",
-   "name": "俄语",
-   "text": "з",
-   "roman": "z",
-   "source": "contrib:zjbenjamin",
-   "type": "贡献新增"
-  },
-  {
-   "date": "2026-12-31",
-   "lang": "ru",
-   "name": "俄语",
-   "text": "к",
-   "roman": "k",
-   "source": "contrib:zjbenjamin",
-   "type": "贡献新增"
-  },
-  {
-   "date": "2026-12-31",
-   "lang": "ru",
-   "name": "俄语",
-   "text": "н",
-   "roman": "n",
-   "source": "contrib:zjbenjamin",
-   "type": "贡献新增"
-  },
-  {
-   "date": "2026-12-31",
-   "lang": "ru",
-   "name": "俄语",
-   "text": "о",
-   "roman": "o",
-   "source": "contrib:zjbenjamin",
-   "type": "贡献新增"
-  },
-  {
-   "date": "2026-12-31",
-   "lang": "ru",
-   "name": "俄语",
-   "text": "п",
-   "roman": "p",
-   "source": "contrib:zjbenjamin",
-   "type": "贡献新增"
-  },
-  {
-   "date": "2026-12-31",
-   "lang": "ru",
-   "name": "俄语",
-   "text": "р",
-   "roman": "r",
-   "source": "contrib:zjbenjamin",
-   "type": "贡献新增"
-  },
-  {
-   "date": "2026-12-31",
-   "lang": "ru",
-   "name": "俄语",
-   "text": "т",
-   "roman": "t",
-   "source": "contrib:zjbenjamin",
-   "type": "贡献新增"
-  },
-  {
-   "date": "2026-12-31",
-   "lang": "ru",
-   "name": "俄语",
-   "text": "у",
-   "roman": "u",
-   "source": "contrib:zjbenjamin",
-   "type": "贡献新增"
-  },
-  {
-   "date": "2026-12-31",
-   "lang": "ru",
-   "name": "俄语",
-   "text": "я",
-   "roman": "ya",
-   "source": "contrib:zjbenjamin",
-   "type": "贡献新增"
-  },
-  {
-   "date": "2026-12-31",
-   "lang": "sv",
-   "name": "瑞典语",
-   "text": "O",
-   "roman": "o",
-   "source": "contrib:zjbenjamin",
-   "type": "贡献新增"
-  },
-  {
-   "date": "2026-12-31",
-   "lang": "bm",
-   "name": "班巴拉语",
-   "text": "F",
-   "roman": "f",
-   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）",
-   "type": "新增"
-  },
-  {
-   "date": "2026-12-31",
-   "lang": "bm",
-   "name": "班巴拉语",
-   "text": "b",
-   "roman": "b",
-   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）",
-   "type": "新增"
-  },
-  {
-   "date": "2026-12-31",
-   "lang": "bm",
-   "name": "班巴拉语",
-   "text": "c",
-   "roman": "c",
-   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）",
-   "type": "新增"
-  },
-  {
-   "date": "2026-12-31",
-   "lang": "bm",
-   "name": "班巴拉语",
-   "text": "d",
-   "roman": "d",
-   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）",
-   "type": "新增"
-  },
-  {
-   "date": "2026-12-31",
-   "lang": "bm",
-   "name": "班巴拉语",
-   "text": "e",
-   "roman": "e",
-   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）",
-   "type": "新增"
-  },
-  {
-   "date": "2026-12-31",
-   "lang": "bm",
-   "name": "班巴拉语",
-   "text": "g",
-   "roman": "g",
-   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）",
-   "type": "新增"
-  },
-  {
-   "date": "2026-12-31",
-   "lang": "bm",
-   "name": "班巴拉语",
-   "text": "i",
-   "roman": "i",
-   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）",
-   "type": "新增"
-  },
-  {
-   "date": "2026-12-31",
-   "lang": "bm",
-   "name": "班巴拉语",
-   "text": "j",
-   "roman": "j",
-   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）",
-   "type": "新增"
-  },
-  {
-   "date": "2026-12-31",
-   "lang": "bm",
-   "name": "班巴拉语",
-   "text": "k",
-   "roman": "k",
-   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）",
-   "type": "新增"
-  },
-  {
-   "date": "2026-12-31",
-   "lang": "bm",
-   "name": "班巴拉语",
-   "text": "l",
-   "roman": "l",
-   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）",
-   "type": "新增"
-  },
-  {
-   "date": "2026-12-31",
-   "lang": "bm",
-   "name": "班巴拉语",
-   "text": "m",
-   "roman": "m",
-   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）",
-   "type": "新增"
-  },
-  {
-   "date": "2026-12-31",
-   "lang": "bm",
-   "name": "班巴拉语",
-   "text": "o",
-   "roman": "o",
-   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）",
-   "type": "新增"
-  },
-  {
-   "date": "2026-12-31",
-   "lang": "bm",
-   "name": "班巴拉语",
-   "text": "p",
-   "roman": "p",
-   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）",
-   "type": "新增"
-  },
-  {
-   "date": "2026-12-31",
-   "lang": "bm",
-   "name": "班巴拉语",
-   "text": "r",
-   "roman": "r",
-   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）",
-   "type": "新增"
-  },
-  {
-   "date": "2026-12-31",
-   "lang": "bm",
-   "name": "班巴拉语",
-   "text": "s",
-   "roman": "s",
-   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）",
-   "type": "新增"
-  },
-  {
-   "date": "2026-12-31",
-   "lang": "bm",
-   "name": "班巴拉语",
-   "text": "t",
-   "roman": "t",
-   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）",
-   "type": "新增"
-  },
-  {
-   "date": "2026-12-31",
-   "lang": "bm",
-   "name": "班巴拉语",
-   "text": "w",
-   "roman": "w",
-   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）",
-   "type": "新增"
-  },
-  {
-   "date": "2026-12-31",
-   "lang": "bm",
-   "name": "班巴拉语",
-   "text": "y",
-   "roman": "y",
-   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）",
-   "type": "新增"
-  },
-  {
-   "date": "2026-12-31",
-   "lang": "bm",
-   "name": "班巴拉语",
-   "text": "ì",
-   "roman": "i",
-   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）",
-   "type": "新增"
-  },
-  {
-   "date": "2026-12-31",
-   "lang": "bm",
-   "name": "班巴拉语",
-   "text": "ù",
-   "roman": "u",
-   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）",
-   "type": "新增"
-  },
-  {
-   "date": "2026-12-31",
-   "lang": "tg",
-   "name": "塔吉克语",
-   "text": "Б",
-   "roman": "b",
-   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）",
-   "type": "新增",
-   "gloss": "The second letter of the Tajik alphabet, written in the Cyrillic script."
-  },
-  {
-   "date": "2026-12-31",
-   "lang": "tg",
-   "name": "塔吉克语",
-   "text": "В",
-   "roman": "v",
-   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）",
-   "type": "新增",
-   "gloss": "The third letter of the Tajik alphabet, written in the Cyrillic script."
-  },
-  {
-   "date": "2026-12-31",
-   "lang": "tg",
-   "name": "塔吉克语",
-   "text": "Д",
-   "roman": "d",
-   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）",
-   "type": "新增",
-   "gloss": "The sixth letter of the Tajik alphabet, written in the Cyrillic script."
-  },
-  {
-   "date": "2026-12-31",
-   "lang": "tg",
-   "name": "塔吉克语",
-   "text": "И",
-   "roman": "i",
-   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）",
-   "type": "新增",
-   "gloss": "The eleventh letter of the Tajik alphabet, called и (i) and written in the Cyrillic script."
-  },
-  {
-   "date": "2026-12-31",
-   "lang": "tg",
-   "name": "塔吉克语",
-   "text": "К",
-   "roman": "k",
-   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）",
-   "type": "新增",
-   "gloss": "The fourteenth letter of the Tajik alphabet, called ке (ke) and written in the Cyrillic script."
-  },
-  {
-   "date": "2026-12-31",
-   "lang": "tg",
-   "name": "塔吉克语",
-   "text": "П",
-   "roman": "p",
-   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）",
-   "type": "新增",
-   "gloss": "The twentieth letter of the Tajik alphabet, written in the Cyrillic script; preceded by О (O) and followed by Р (R)."
-  },
-  {
-   "date": "2026-12-31",
-   "lang": "tg",
-   "name": "塔吉克语",
-   "text": "Т",
-   "roman": "t",
-   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）",
-   "type": "新增",
-   "gloss": "The twenty-third letter of the Tajik alphabet, written in the Cyrillic script; preceded by С (S) and followed by У (U)."
-  },
-  {
-   "date": "2026-12-31",
-   "lang": "tg",
-   "name": "塔吉克语",
-   "text": "У",
-   "roman": "u",
-   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）",
-   "type": "新增",
-   "gloss": "The twenty-fourth letter of the Tajik alphabet, written in the Cyrillic script; preceded by Т (T) and followed by Ӯ (Ü)."
-  },
-  {
-   "date": "2026-12-31",
-   "lang": "tg",
-   "name": "塔吉克语",
-   "text": "Ф",
-   "roman": "f",
-   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）",
-   "type": "新增",
-   "gloss": "The twenty-sixth letter of the Tajik alphabet, written in the Cyrillic script; preceded by Ӯ (Ü) and followed by Х (X)."
-  },
-  {
-   "date": "2026-12-31",
-   "lang": "tg",
-   "name": "塔吉克语",
-   "text": "Э",
-   "roman": "e",
-   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）",
-   "type": "新增",
-   "gloss": "The thirty-third letter of the Tajik alphabet, written in the Cyrillic script; preceded by Ъ and followed by Ю (Yu)."
-  },
-  {
-   "date": "2026-12-31",
-   "lang": "tg",
-   "name": "塔吉克语",
-   "text": "а",
-   "roman": "a",
-   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）",
-   "type": "新增",
-   "gloss": "The first letter of the Tajik alphabet, written in the Cyrillic script."
-  },
-  {
-   "date": "2026-12-31",
-   "lang": "tg",
-   "name": "塔吉克语",
-   "text": "г",
-   "roman": "g",
-   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）",
-   "type": "新增",
-   "gloss": "The fourth letter of the Tajik alphabet, written in the Cyrillic script."
-  },
-  {
-   "date": "2026-12-31",
-   "lang": "tg",
-   "name": "塔吉克语",
-   "text": "е",
-   "roman": "e",
-   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）",
-   "type": "新增",
-   "gloss": "The seventh letter of the Tajik alphabet, written in the Cyrillic script."
-  },
-  {
-   "date": "2026-12-31",
-   "lang": "tg",
-   "name": "塔吉克语",
-   "text": "ж",
-   "roman": "zh",
-   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）",
-   "type": "新增",
-   "gloss": "The ninth letter of the Tajik alphabet, written in the Cyrillic script."
-  },
-  {
-   "date": "2026-12-31",
-   "lang": "tg",
-   "name": "塔吉克语",
-   "text": "з",
-   "roman": "z",
-   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）",
-   "type": "新增",
-   "gloss": "The tenth letter of the Tajik alphabet, written in the Cyrillic script."
-  },
-  {
-   "date": "2026-12-31",
-   "lang": "tg",
-   "name": "塔吉克语",
-   "text": "й",
-   "roman": "y",
-   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）",
-   "type": "新增",
-   "gloss": "The thirteenth letter of the Tajik alphabet, written in the Cyrillic script."
-  },
-  {
-   "date": "2026-12-31",
-   "lang": "tg",
-   "name": "塔吉克语",
-   "text": "л",
-   "roman": "l",
-   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）",
-   "type": "新增",
-   "gloss": "The sixteenth letter of the Tajik alphabet, written in the Cyrillic script."
-  },
-  {
-   "date": "2026-12-31",
-   "lang": "tg",
-   "name": "塔吉克语",
-   "text": "м",
-   "roman": "m",
-   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）",
-   "type": "新增",
-   "gloss": "The seventeenth letter of the Tajik alphabet, written in the Cyrillic script."
-  },
-  {
-   "date": "2026-12-31",
-   "lang": "tg",
-   "name": "塔吉克语",
-   "text": "н",
-   "roman": "n",
-   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）",
-   "type": "新增",
-   "gloss": "The eighteenth letter of the Tajik alphabet, written in the Cyrillic script."
-  },
-  {
-   "date": "2026-12-31",
-   "lang": "tg",
-   "name": "塔吉克语",
-   "text": "о",
-   "roman": "o",
-   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）",
-   "type": "新增",
-   "gloss": "The nineteenth letter of the Tajik alphabet, written in the Cyrillic script."
-  },
-  {
-   "date": "2026-12-31",
-   "lang": "et",
-   "name": "爱沙尼亚语",
-   "text": "A",
-   "roman": "a",
-   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）",
-   "type": "新增"
-  },
-  {
-   "date": "2026-12-31",
-   "lang": "et",
-   "name": "爱沙尼亚语",
-   "text": "J",
-   "roman": "j",
-   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）",
-   "type": "新增",
-   "gloss": "The tenth letter of the Estonian alphabet, called jott and written in the Latin script."
-  },
-  {
-   "date": "2026-12-31",
-   "lang": "et",
-   "name": "爱沙尼亚语",
-   "text": "K",
-   "roman": "k",
-   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）",
-   "type": "新增",
-   "gloss": "The eleventh letter of the Estonian alphabet, called kaa and written in the Latin script."
-  },
-  {
-   "date": "2026-12-31",
-   "lang": "et",
-   "name": "爱沙尼亚语",
-   "text": "M",
-   "roman": "m",
-   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）",
-   "type": "新增",
-   "gloss": "The thirteenth letter of the Estonian alphabet, called emm and written in the Latin script."
-  },
-  {
-   "date": "2026-12-31",
-   "lang": "et",
-   "name": "爱沙尼亚语",
-   "text": "P",
-   "roman": "p",
-   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）",
-   "type": "新增",
-   "gloss": "The sixteenth letter of the Estonian alphabet, called pee and written in the Latin script."
-  },
-  {
-   "date": "2026-12-31",
-   "lang": "et",
-   "name": "爱沙尼亚语",
-   "text": "S",
-   "roman": "s",
-   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）",
-   "type": "新增",
-   "gloss": "The nineteenth letter of the Estonian alphabet, called ess and written in the Latin script."
-  },
-  {
-   "date": "2026-12-31",
-   "lang": "et",
-   "name": "爱沙尼亚语",
-   "text": "b",
-   "roman": "b",
-   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）",
-   "type": "新增",
-   "gloss": "The second letter of the Estonian alphabet, called bee and written in the Latin script."
-  },
-  {
-   "date": "2026-12-31",
-   "lang": "et",
-   "name": "爱沙尼亚语",
-   "text": "d",
-   "roman": "d",
-   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）",
-   "type": "新增",
-   "gloss": "The fourth letter of the Estonian alphabet, called dee and written in the Latin script."
-  },
-  {
-   "date": "2026-12-31",
-   "lang": "et",
-   "name": "爱沙尼亚语",
-   "text": "e",
-   "roman": "e",
-   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）",
-   "type": "新增",
-   "gloss": "The fifth letter of the Estonian alphabet, called ee and written in the Latin script."
-  },
-  {
-   "date": "2026-12-31",
-   "lang": "et",
-   "name": "爱沙尼亚语",
-   "text": "g",
-   "roman": "g",
-   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）",
-   "type": "新增",
-   "gloss": "The seventh letter of the Estonian alphabet, called gee and written in the Latin script."
-  },
-  {
-   "date": "2026-12-31",
-   "lang": "et",
-   "name": "爱沙尼亚语",
-   "text": "h",
-   "roman": "h",
-   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）",
-   "type": "新增",
-   "gloss": "The eighth letter of the Estonian alphabet, called haa or hašš and written in the Latin script."
-  },
-  {
-   "date": "2026-12-31",
-   "lang": "et",
-   "name": "爱沙尼亚语",
-   "text": "i",
-   "roman": "i",
-   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）",
-   "type": "新增"
-  },
-  {
-   "date": "2026-12-31",
-   "lang": "et",
-   "name": "爱沙尼亚语",
-   "text": "l",
-   "roman": "l",
-   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）",
-   "type": "新增",
-   "gloss": "The twelfth letter of the Estonian alphabet, called ell and written in the Latin script."
-  },
-  {
-   "date": "2026-12-31",
-   "lang": "et",
-   "name": "爱沙尼亚语",
-   "text": "n",
-   "roman": "n",
-   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）",
-   "type": "新增",
-   "gloss": "The fourteenth letter of the Estonian alphabet, called enn and written in the Latin script."
-  },
-  {
-   "date": "2026-12-31",
-   "lang": "et",
-   "name": "爱沙尼亚语",
-   "text": "o",
-   "roman": "o",
-   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）",
-   "type": "新增",
-   "gloss": "The fifteenth letter of the Estonian alphabet, called oo and written in the Latin script."
-  },
-  {
-   "date": "2026-12-31",
-   "lang": "et",
-   "name": "爱沙尼亚语",
-   "text": "r",
-   "roman": "r",
-   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）",
-   "type": "新增",
-   "gloss": "The eighteenth letter of the Estonian alphabet, called err and written in the Latin script."
-  },
-  {
-   "date": "2026-12-31",
-   "lang": "et",
-   "name": "爱沙尼亚语",
-   "text": "t",
-   "roman": "t",
-   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）",
-   "type": "新增",
-   "gloss": "The twenty-third letter of the Estonian alphabet, called tee or tõhh and written in the Latin script."
-  },
-  {
-   "date": "2026-12-31",
-   "lang": "et",
-   "name": "爱沙尼亚语",
-   "text": "u",
-   "roman": "u",
-   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）",
-   "type": "新增",
-   "gloss": "The twenty-fourth letter of the Estonian alphabet, called uu and written in the Latin script."
-  },
-  {
-   "date": "2026-12-31",
-   "lang": "et",
-   "name": "爱沙尼亚语",
-   "text": "v",
-   "roman": "v",
-   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）",
-   "type": "新增",
-   "gloss": "The twenty-fifth letter of the Estonian alphabet, called vee and written in the Latin script."
-  },
-  {
-   "date": "2026-12-31",
-   "lang": "et",
-   "name": "爱沙尼亚语",
-   "text": "ü",
-   "roman": "u",
-   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）",
-   "type": "新增",
-   "gloss": "The thirtieth letter of the Estonian alphabet, called üü and written in the Latin script."
-  },
-  {
-   "date": "2026-12-31",
-   "lang": "is",
-   "name": "冰岛语",
-   "text": "B",
-   "roman": "b",
-   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）",
-   "type": "新增",
-   "gloss": "The third letter of the Icelandic alphabet, written in the Latin script."
-  },
-  {
-   "date": "2026-12-31",
-   "lang": "is",
-   "name": "冰岛语",
-   "text": "E",
-   "roman": "e",
-   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）",
-   "type": "新增",
-   "gloss": "The sixth letter of the Icelandic alphabet, written in the Latin script."
-  },
-  {
-   "date": "2026-12-31",
-   "lang": "is",
-   "name": "冰岛语",
-   "text": "F",
-   "roman": "f",
-   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）",
-   "type": "新增",
-   "gloss": "The eighth letter of the Icelandic alphabet, written in the Latin script."
-  },
-  {
-   "date": "2026-12-31",
-   "lang": "is",
-   "name": "冰岛语",
-   "text": "G",
-   "roman": "g",
-   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）",
-   "type": "新增",
-   "gloss": "The ninth letter of the Icelandic alphabet, written in the Latin script."
-  },
-  {
-   "date": "2026-12-31",
-   "lang": "is",
-   "name": "冰岛语",
-   "text": "K",
-   "roman": "k",
-   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）",
-   "type": "新增",
-   "gloss": "The fourteenth letter of the Icelandic alphabet, written in the Latin script."
-  },
-  {
-   "date": "2026-12-31",
-   "lang": "is",
-   "name": "冰岛语",
-   "text": "M",
-   "roman": "m",
-   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）",
-   "type": "新增",
-   "gloss": "The sixteenth letter of the Icelandic alphabet, written in the Latin script."
-  },
-  {
-   "date": "2026-12-31",
-   "lang": "is",
-   "name": "冰岛语",
-   "text": "S",
-   "roman": "s",
-   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）",
-   "type": "新增",
-   "gloss": "The twenty-second letter of the Icelandic alphabet, written in the Latin script."
-  },
-  {
-   "date": "2026-12-31",
-   "lang": "is",
-   "name": "冰岛语",
-   "text": "a",
-   "roman": "a",
-   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）",
-   "type": "新增",
-   "gloss": "The first letter of the Icelandic alphabet, written in the Latin script."
-  },
-  {
-   "date": "2026-12-31",
-   "lang": "is",
-   "name": "冰岛语",
-   "text": "d",
-   "roman": "d",
-   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）",
-   "type": "新增",
-   "gloss": "The fourth letter of the Icelandic alphabet, written in the Latin script."
-  },
-  {
-   "date": "2026-12-31",
-   "lang": "is",
-   "name": "冰岛语",
-   "text": "h",
-   "roman": "h",
-   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）",
-   "type": "新增",
-   "gloss": "The tenth letter of the Icelandic alphabet, written in the Latin script."
-  },
-  {
-   "date": "2026-12-31",
-   "lang": "is",
-   "name": "冰岛语",
-   "text": "i",
-   "roman": "i",
-   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）",
-   "type": "新增"
-  },
-  {
-   "date": "2026-12-31",
-   "lang": "is",
-   "name": "冰岛语",
-   "text": "j",
-   "roman": "j",
-   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）",
-   "type": "新增",
-   "gloss": "The thirteenth letter of the Icelandic alphabet, written in the Latin script."
-  },
-  {
-   "date": "2026-12-31",
-   "lang": "is",
-   "name": "冰岛语",
-   "text": "l",
-   "roman": "l",
-   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）",
-   "type": "新增",
-   "gloss": "The fifteenth letter of the Icelandic alphabet, written in the Latin script."
-  },
-  {
-   "date": "2026-12-31",
-   "lang": "is",
-   "name": "冰岛语",
-   "text": "n",
-   "roman": "n",
-   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）",
-   "type": "新增",
-   "gloss": "The seventeenth letter of the Icelandic alphabet, written in the Latin script."
-  },
-  {
-   "date": "2026-12-31",
-   "lang": "is",
-   "name": "冰岛语",
-   "text": "o",
-   "roman": "o",
-   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）",
-   "type": "新增",
-   "gloss": "The fifteenth letter of the Icelandic alphabet, written in the Latin script."
-  },
-  {
-   "date": "2026-12-31",
-   "lang": "is",
-   "name": "冰岛语",
-   "text": "p",
-   "roman": "p",
-   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）",
-   "type": "新增",
-   "gloss": "The twentieth letter of the Icelandic alphabet, written in the Latin script."
-  },
-  {
-   "date": "2026-12-31",
-   "lang": "is",
-   "name": "冰岛语",
-   "text": "r",
-   "roman": "r",
-   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）",
-   "type": "新增",
-   "gloss": "The twenty-first letter of the Icelandic alphabet, written in the Latin script."
-  },
-  {
-   "date": "2026-12-31",
-   "lang": "is",
-   "name": "冰岛语",
-   "text": "t",
-   "roman": "t",
-   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）",
-   "type": "新增",
-   "gloss": "The twenty-third letter of the Icelandic alphabet, written in the Latin script."
-  },
-  {
-   "date": "2026-12-31",
-   "lang": "is",
-   "name": "冰岛语",
-   "text": "u",
-   "roman": "u",
-   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）",
-   "type": "新增",
-   "gloss": "The twenty-fourth letter of the Icelandic alphabet, written in the Latin script."
-  },
-  {
-   "date": "2026-12-31",
-   "lang": "is",
-   "name": "冰岛语",
-   "text": "v",
-   "roman": "v",
-   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）",
-   "type": "新增",
-   "gloss": "The twenty-sixth letter of the Icelandic alphabet, written in the Latin script."
-  },
-  {
-   "date": "2026-12-31",
-   "lang": "tum",
-   "name": "通布卡语",
-   "text": "u-",
-   "roman": "u",
-   "gloss": "2nd person singular subject concord. Translates as thou or you (singular or informal).",
-   "source": "wiktionary-kaikki-cc-by-sa",
-   "type": "新增"
-  },
-  {
-   "date": "2026-12-31",
-   "lang": "tum",
-   "name": "通布卡语",
-   "text": "mama",
-   "roman": "mama",
-   "gloss": "mother, mom",
-   "source": "wiktionary-kaikki-cc-by-sa",
-   "type": "新增"
-  },
-  {
-   "date": "2026-12-31",
-   "lang": "tum",
-   "name": "通布卡语",
-   "text": "li",
-   "roman": "li",
-   "gloss": "成为",
-   "source": "wiktionary-kaikki-cc-by-sa",
-   "type": "新增",
-   "gloss_en": "to be"
-  },
-  {
-   "date": "2026-12-31",
-   "lang": "tum",
-   "name": "通布卡语",
-   "text": "baba",
-   "roman": "baba",
-   "gloss": "给孩子生孩子",
-   "source": "wiktionary-kaikki-cc-by-sa",
-   "type": "新增",
-   "gloss_en": "to give birth"
-  },
-  {
-   "date": "2026-12-31",
-   "lang": "tum",
-   "name": "通布卡语",
-   "text": "oca",
-   "roman": "oca",
-   "gloss": "to burn, to roast",
-   "source": "wiktionary-kaikki-cc-by-sa",
-   "type": "新增"
-  },
-  {
-   "date": "2026-12-31",
-   "lang": "tum",
-   "name": "通布卡语",
-   "text": "kuya",
-   "roman": "kuya",
-   "gloss": "-ya 的不定式",
-   "source": "wiktionary-kaikki-cc-by-sa",
-   "type": "新增",
-   "gloss_en": "infinitive of -ya."
-  },
-  {
-   "date": "2026-12-31",
-   "lang": "tum",
-   "name": "通布卡语",
-   "text": "kura",
-   "roman": "kura",
-   "gloss": "增长",
-   "source": "wiktionary-kaikki-cc-by-sa",
-   "type": "新增",
-   "gloss_en": "to grow"
-  },
-  {
-   "date": "2026-12-31",
-   "lang": "tum",
-   "name": "通布卡语",
-   "text": "suru",
-   "roman": "suru",
-   "gloss": "牛奶",
-   "source": "wiktionary-kaikki-cc-by-sa",
-   "type": "新增",
-   "gloss_en": "milk"
-  },
-  {
-   "date": "2026-12-31",
-   "lang": "tum",
-   "name": "通布卡语",
-   "text": "bana",
-   "roman": "bana",
-   "gloss": "ŵana 的另一种拼写",
-   "source": "wiktionary-kaikki-cc-by-sa",
-   "type": "新增",
-   "gloss_en": "alternative spelling of ŵana."
-  },
-  {
-   "date": "2026-12-31",
-   "lang": "tum",
-   "name": "通布卡语",
-   "text": "kama",
-   "roman": "kama",
-   "gloss": "压缩",
-   "source": "wiktionary-kaikki-cc-by-sa",
-   "type": "新增",
-   "gloss_en": "to squeeze"
-  },
-  {
-   "date": "2026-12-31",
-   "lang": "tum",
-   "name": "通布卡语",
-   "text": "bira",
-   "roman": "bira",
-   "gloss": "to sink (in water)",
-   "source": "wiktionary-kaikki-cc-by-sa",
-   "type": "新增"
-  },
-  {
-   "date": "2026-12-31",
-   "lang": "tum",
-   "name": "通布卡语",
-   "text": "gula",
-   "roman": "gula",
-   "gloss": "购买",
-   "source": "wiktionary-kaikki-cc-by-sa",
-   "type": "新增",
-   "gloss_en": "to buy"
-  },
-  {
-   "date": "2026-12-31",
-   "lang": "tum",
-   "name": "通布卡语",
-   "text": "-i",
-   "roman": "i",
-   "gloss": "Forms agent nouns from verbs",
-   "source": "wiktionary-kaikki-cc-by-sa",
-   "type": "新增"
-  },
-  {
-   "date": "2026-12-31",
-   "lang": "tum",
-   "name": "通布卡语",
-   "text": "ya",
-   "roman": "ya",
-   "gloss": "走了",
-   "source": "wiktionary-kaikki-cc-by-sa",
-   "type": "新增",
-   "gloss_en": "to go"
-  },
-  {
-   "date": "2026-12-31",
-   "lang": "tum",
-   "name": "通布卡语",
-   "text": "lota",
-   "roman": "lota",
-   "gloss": "梦见",
-   "source": "wiktionary-kaikki-cc-by-sa",
-   "type": "新增",
-   "gloss_en": "to dream"
-  },
-  {
-   "date": "2026-12-31",
-   "lang": "tum",
-   "name": "通布卡语",
-   "text": "jira",
-   "roman": "jira",
-   "gloss": "无知",
-   "source": "wiktionary-kaikki-cc-by-sa",
-   "type": "新增",
-   "gloss_en": "ignorant"
-  },
-  {
-   "date": "2026-12-31",
-   "lang": "tum",
-   "name": "通布卡语",
-   "text": "lipa",
-   "roman": "lipa",
-   "gloss": "支付",
-   "source": "wiktionary-kaikki-cc-by-sa",
-   "type": "新增",
-   "gloss_en": "to pay"
-  },
-  {
-   "date": "2026-12-31",
-   "lang": "tum",
-   "name": "通布卡语",
-   "text": "ruta",
-   "roman": "ruta",
-   "gloss": "走了",
-   "source": "wiktionary-kaikki-cc-by-sa",
-   "type": "新增",
-   "gloss_en": "to go"
-  },
-  {
-   "date": "2026-12-31",
-   "lang": "tum",
-   "name": "通布卡语",
-   "text": "Mande",
-   "roman": "mande",
-   "gloss": "星期一",
-   "source": "wiktionary-kaikki-cc-by-sa",
-   "type": "新增",
-   "gloss_en": "Monday"
-  },
-  {
-   "date": "2026-12-31",
-   "lang": "tum",
-   "name": "通布卡语",
-   "text": "Juni",
-   "roman": "juni",
-   "gloss": "六月",
-   "source": "wiktionary-kaikki-cc-by-sa",
-   "type": "新增",
-   "gloss_en": "June"
-  },
-  {
-   "date": "2026-12-31",
-   "lang": "tum",
-   "name": "通布卡语",
-   "text": "Luka",
-   "roman": "luka",
-   "gloss": "Luke",
-   "source": "wiktionary-kaikki-cc-by-sa",
-   "type": "新增"
-  },
-  {
-   "date": "2026-12-31",
-   "lang": "tum",
-   "name": "通布卡语",
-   "text": "koma",
-   "roman": "koma",
-   "gloss": "杀人",
-   "source": "wiktionary-kaikki-cc-by-sa",
-   "type": "新增",
-   "gloss_en": "to kill"
-  },
-  {
-   "date": "2026-12-31",
-   "lang": "tum",
-   "name": "通布卡语",
-   "text": "uta",
-   "roman": "uta",
-   "gloss": "bow (for arrows)",
-   "source": "wiktionary-kaikki-cc-by-sa",
-   "type": "新增"
-  },
-  {
-   "date": "2026-12-31",
-   "lang": "tum",
-   "name": "通布卡语",
-   "text": "teta",
-   "roman": "teta",
-   "gloss": "撒谎",
-   "source": "wiktionary-kaikki-cc-by-sa",
-   "type": "新增",
-   "gloss_en": "to lie"
-  },
-  {
-   "date": "2026-12-31",
-   "lang": "tum",
-   "name": "通布卡语",
-   "text": "mwaka",
-   "roman": "mwaka",
-   "gloss": "很久以前",
-   "source": "wiktionary-kaikki-cc-by-sa",
-   "type": "新增",
-   "gloss_en": "long ago"
-  },
-  {
-   "date": "2026-12-31",
-   "lang": "tum",
-   "name": "通布卡语",
-   "text": "mwaka",
-   "roman": "mwaka",
-   "gloss": "很久以前",
-   "source": "wiktionary-kaikki-cc-by-sa",
-   "type": "新增",
-   "gloss_en": "year"
-  },
-  {
-   "date": "2026-12-31",
-   "lang": "tum",
-   "name": "通布卡语",
-   "text": "ata",
-   "roman": "ata",
-   "gloss": "创造",
-   "source": "wiktionary-kaikki-cc-by-sa",
-   "type": "新增",
-   "gloss_en": "to create"
-  },
-  {
-   "date": "2026-12-31",
-   "lang": "tum",
-   "name": "通布卡语",
-   "text": "moto",
-   "roman": "moto",
-   "gloss": "燃烧",
-   "source": "wiktionary-kaikki-cc-by-sa",
-   "type": "新增",
-   "gloss_en": "fire"
-  },
-  {
-   "date": "2026-12-31",
-   "lang": "tum",
-   "name": "通布卡语",
-   "text": "tako",
-   "roman": "tako",
-   "gloss": "子",
-   "source": "wiktionary-kaikki-cc-by-sa",
-   "type": "新增",
-   "gloss_en": "buttock"
-  },
-  {
-   "date": "2026-12-31",
-   "lang": "tum",
-   "name": "通布卡语",
-   "text": "wa",
-   "roman": "wa",
-   "gloss": "Class 1 inflected form of -a.",
-   "source": "wiktionary-kaikki-cc-by-sa",
-   "type": "新增"
-  },
-  {
-   "date": "2026-12-31",
-   "lang": "tum",
-   "name": "通布卡语",
-   "text": "wa",
-   "roman": "wa",
-   "gloss": "Class 3 inflected form of -a.",
-   "source": "wiktionary-kaikki-cc-by-sa",
-   "type": "新增"
-  },
-  {
-   "date": "2026-12-31",
-   "lang": "tum",
-   "name": "通布卡语",
-   "text": "wa",
-   "roman": "wa",
-   "gloss": "Class 14 inflected form of -a.",
-   "source": "wiktionary-kaikki-cc-by-sa",
-   "type": "新增"
-  },
-  {
-   "date": "2026-12-31",
-   "lang": "tum",
-   "name": "通布卡语",
-   "text": "kansa",
-   "roman": "kansa",
-   "gloss": "癌症",
-   "source": "wiktionary-kaikki-cc-by-sa",
-   "type": "新增",
-   "gloss_en": "cancer"
-  },
-  {
-   "date": "2026-12-31",
-   "lang": "tum",
-   "name": "通布卡语",
-   "text": "-ana",
-   "roman": "ana",
-   "gloss": "reciprocal suffix, each other",
-   "source": "wiktionary-kaikki-cc-by-sa",
-   "type": "新增"
-  },
-  {
-   "date": "2026-12-31",
-   "lang": "tum",
-   "name": "通布卡语",
-   "text": "kuru",
-   "roman": "kuru",
-   "gloss": "很大",
-   "source": "wiktionary-kaikki-cc-by-sa",
-   "type": "新增",
-   "gloss_en": "big"
-  },
-  {
-   "date": "2026-12-31",
-   "lang": "tum",
-   "name": "通布卡语",
-   "text": "yeni",
-   "roman": "yeni",
-   "gloss": "奇怪的",
-   "source": "wiktionary-kaikki-cc-by-sa",
-   "type": "新增",
-   "gloss_en": "strange"
-  },
-  {
-   "date": "2026-12-31",
-   "lang": "tum",
-   "name": "通布卡语",
-   "text": "tatu",
-   "roman": "tatu",
-   "gloss": "其他",
-   "source": "wiktionary-kaikki-cc-by-sa",
-   "type": "新增",
-   "gloss_en": "three"
-  },
-  {
-   "date": "2026-12-31",
-   "lang": "tum",
-   "name": "通布卡语",
-   "text": "ti-",
-   "roman": "ti",
-   "gloss": "1st person plural subject concord, we.",
-   "source": "wiktionary-kaikki-cc-by-sa",
-   "type": "新增"
-  },
-  {
-   "date": "2026-12-31",
-   "lang": "tum",
-   "name": "通布卡语",
-   "text": "ose",
-   "roman": "ose",
-   "gloss": "所有的",
-   "source": "wiktionary-kaikki-cc-by-sa",
-   "type": "新增",
-   "gloss_en": "all"
-  },
-  {
-   "date": "2026-12-31",
-   "lang": "tum",
-   "name": "通布卡语",
-   "text": "Rute",
-   "roman": "rute",
-   "gloss": "Ruth",
-   "source": "wiktionary-kaikki-cc-by-sa",
-   "type": "新增"
-  },
-  {
-   "date": "2026-12-31",
-   "lang": "tum",
-   "name": "通布卡语",
-   "text": "bulu",
-   "roman": "bulu",
-   "gloss": "驴子",
-   "source": "wiktionary-kaikki-cc-by-sa",
-   "type": "新增",
-   "gloss_en": "donkey"
-  },
-  {
-   "date": "2026-12-31",
-   "lang": "tum",
-   "name": "通布卡语",
-   "text": "ngoma",
-   "roman": "ngoma",
-   "gloss": "玉米",
-   "source": "wiktionary-kaikki-cc-by-sa",
-   "type": "新增",
-   "gloss_en": "maize, corn"
-  },
-  {
-   "date": "2026-12-31",
-   "lang": "tum",
-   "name": "通布卡语",
-   "text": "mutu",
-   "roman": "mutu",
-   "gloss": "头",
-   "source": "wiktionary-kaikki-cc-by-sa",
-   "type": "新增",
-   "gloss_en": "head"
-  },
-  {
-   "date": "2026-12-31",
-   "lang": "tum",
-   "name": "通布卡语",
-   "text": "katundu",
-   "roman": "katundu",
-   "gloss": "possessions",
-   "source": "wiktionary-kaikki-cc-by-sa",
-   "type": "新增"
-  },
-  {
-   "date": "2026-12-31",
-   "lang": "tum",
-   "name": "通布卡语",
-   "text": "ota",
-   "roman": "ota",
-   "gloss": "to warm oneself at a fire",
-   "source": "wiktionary-kaikki-cc-by-sa",
-   "type": "新增"
-  },
-  {
-   "date": "2026-12-31",
-   "lang": "tum",
-   "name": "通布卡语",
-   "text": "bele",
-   "roman": "bele",
-   "gloss": "乳腺",
-   "source": "wiktionary-kaikki-cc-by-sa",
-   "type": "新增",
-   "gloss_en": "breast"
-  },
-  {
-   "date": "2026-12-31",
-   "lang": "tum",
-   "name": "通布卡语",
-   "text": "boma",
-   "roman": "boma",
-   "gloss": "a walled enclosure",
-   "source": "wiktionary-kaikki-cc-by-sa",
-   "type": "新增"
-  },
-  {
-   "date": "2026-12-31",
-   "lang": "tum",
-   "name": "通布卡语",
-   "text": "mbuzi",
-   "roman": "mbuzi",
-   "gloss": "羊",
-   "source": "wiktionary-kaikki-cc-by-sa",
-   "type": "新增",
-   "gloss_en": "goat"
-  },
-  {
-   "date": "2026-12-31",
-   "lang": "tum",
-   "name": "通布卡语",
-   "text": "mitu",
-   "roman": "mitu",
-   "gloss": "mutu 的复数",
-   "source": "wiktionary-kaikki-cc-by-sa",
-   "type": "新增",
-   "gloss_en": "plural of mutu."
-  },
-  {
-   "date": "2026-12-31",
-   "lang": "tum",
-   "name": "通布卡语",
-   "text": "cimasa",
-   "roman": "cimasa",
-   "gloss": "eczema",
-   "source": "wiktionary-kaikki-cc-by-sa",
-   "type": "新增"
-  },
-  {
-   "date": "2026-12-31",
-   "lang": "tum",
-   "name": "通布卡语",
-   "text": "Lilongwe",
-   "roman": "lilongwe",
-   "gloss": "the capital city of Malawi.",
-   "source": "wiktionary-kaikki-cc-by-sa",
-   "type": "新增"
-  },
-  {
-   "date": "2026-12-31",
-   "lang": "tum",
-   "name": "通布卡语",
-   "text": "anula",
-   "roman": "anula",
-   "gloss": "reversive of -anika",
-   "source": "wiktionary-kaikki-cc-by-sa",
-   "type": "新增"
-  },
-  {
-   "date": "2026-12-31",
-   "lang": "tum",
-   "name": "通布卡语",
-   "text": "mino",
-   "roman": "mino",
-   "gloss": "jino 的复数",
-   "source": "wiktionary-kaikki-cc-by-sa",
-   "type": "新增",
-   "gloss_en": "plural of jino"
-  },
-  {
-   "date": "2026-12-31",
-   "lang": "tum",
-   "name": "通布卡语",
-   "text": "sumu",
-   "roman": "sumu",
-   "gloss": "曲子",
-   "source": "wiktionary-kaikki-cc-by-sa",
-   "type": "新增",
-   "gloss_en": "song"
-  },
-  {
-   "date": "2026-12-31",
-   "lang": "tum",
-   "name": "通布卡语",
-   "text": "tondo",
-   "roman": "tondo",
-   "gloss": "small edible bush rat",
-   "source": "wiktionary-kaikki-cc-by-sa",
-   "type": "新增"
-  },
-  {
-   "date": "2026-12-31",
-   "lang": "tum",
-   "name": "通布卡语",
-   "text": "maso",
-   "roman": "maso",
-   "gloss": "jiso 的复数",
-   "source": "wiktionary-kaikki-cc-by-sa",
-   "type": "新增",
-   "gloss_en": "plural of jiso."
   }
  ]
 }
