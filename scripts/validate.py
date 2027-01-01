@@ -144,9 +144,12 @@ def main():
         page = (ROOT / "index.html").read_text(encoding="utf-8")
         tmpl = (ROOT / "scripts" / "optimize_pages.py").read_text(encoding="utf-8")
         rc = idx.get("stats", {}).get("recent_count")
-        expect = int(rec.get("today_added") or 0) if rec.get("updated") == idx.get("generated") else 0
+        # hourly-cumulative:今日累计=总数-昨日末总数(hourly.json基线),真实值不封顶
+        _h = json.loads((ROOT / "data" / "meta" / "hourly.json").read_text(encoding="utf-8"))
+        _total = idx.get("stats", {}).get("word_entries_dedup") or 0
+        expect = max(0, _total - int(_h.get("baseline_total") or _total))
         if rc != expect:
-            errors.append(f"recent_count={rc} 与 today_added口径 {expect} 不一致(updated={rec.get('updated')} generated={idx.get('generated')})")
+            errors.append(f"recent_count={rc} 与小时累计口径 {expect} 不一致(总数={_total} 基线={_h.get('baseline_total')})")
         if not str(idx.get("generated_at", "")).startswith(str(idx.get("generated", ""))):
             errors.append(f"generated_at={idx.get('generated_at')} 与 generated={idx.get('generated')} 日期不一致")
         for name, text in (("index.html", page), ("scripts/optimize_pages.py", tmpl)):
