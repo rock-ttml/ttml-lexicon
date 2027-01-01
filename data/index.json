@@ -1,6 +1,6 @@
 {
  "generated": "2027-01-01",
- "generated_at": "2027-01-01T12:33+08:00",
+ "generated_at": "2027-01-01T12:47+08:00",
  "tool": "https://rock-ttml.github.io/ttml-editor/",
  "stats": {
   "word_langs": 110,
@@ -376,8 +376,8 @@
    "name": "日语",
    "count": 2988,
    "file": "data/ja.json",
-   "sha256": "0a9a3697193bc7af",
-   "bytes": 479045
+   "sha256": "5d8b6afc98fcd2f3",
+   "bytes": 479461
   },
   {
    "lang": "jv",

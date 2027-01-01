@@ -19,19 +19,19 @@
 | 原文 | 翻译 | 音译 | 语言 |
 | --- | --- | --- | --- |
 | Y | — | y | 法⁠语 |
-| あとどれだけ歩けばいい | — | a to do re da ke ho ke ba i i | 日⁠语 |
-| あのガラクタみたいに | — | a no ga ra ku ta mi ta i ni | 日⁠语 |
-| あの时をあの夜を | — | a no toki o a no yoru o | 日⁠语 |
-| あの街向かった仆ら | — | a no machi mu ka t ta boku ra | 日⁠语 |
-| いっそ止まってほしかった | — | i s so to ma t te ho shi ka t ta | 日⁠语 |
-| いつか青年に変わっていく | — | i tsu ka ao toshi ni ka wa t te i ku | 日⁠语 |
-| いつも谁かを杀したい歌を | — | i tsu mo dare ka o koro shi ta i uta o | 日⁠语 |
-| お金がないので | — | o kane ga na i no de | 日⁠语 |
-| けど思い出した | — | ke do omo i de shi ta | 日⁠语 |
+| в | — | v | 俄⁠语 |
+| г | — | g | 俄⁠语 |
+| е | — | e | 俄⁠语 |
+| з | — | z | 俄⁠语 |
+| к | — | k | 俄⁠语 |
+| н | — | n | 俄⁠语 |
+| о | — | o | 俄⁠语 |
+| п | — | p | 俄⁠语 |
+| р | — | r | 俄⁠语 |
 
 ### 优化变化
 
-均分 74.7 · 淘汰 0 · 择优 14 · 同字异读 874 处（合法异读 679 · 疑似普通话混入待核 195）（[明细](data/meta/conflicts.json)）
+均分 74.8 · 淘汰 0 · 择优 14 · 同字异读 874 处（合法异读 679 · 疑似普通话混入待核 195）（[明细](data/meta/conflicts.json)）
 
 <details>
 <summary><b>各语言条数（106 种，点开看）</b></summary>

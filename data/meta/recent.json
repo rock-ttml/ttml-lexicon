@@ -13,6 +13,132 @@
   },
   {
    "date": "2027-01-01",
+   "lang": "ru",
+   "name": "俄语",
+   "text": "в",
+   "roman": "v",
+   "source": "contrib:zjbenjamin",
+   "type": "贡献新增"
+  },
+  {
+   "date": "2027-01-01",
+   "lang": "ru",
+   "name": "俄语",
+   "text": "г",
+   "roman": "g",
+   "source": "contrib:zjbenjamin",
+   "type": "贡献新增"
+  },
+  {
+   "date": "2027-01-01",
+   "lang": "ru",
+   "name": "俄语",
+   "text": "е",
+   "roman": "e",
+   "source": "contrib:zjbenjamin",
+   "type": "贡献新增"
+  },
+  {
+   "date": "2027-01-01",
+   "lang": "ru",
+   "name": "俄语",
+   "text": "з",
+   "roman": "z",
+   "source": "contrib:zjbenjamin",
+   "type": "贡献新增"
+  },
+  {
+   "date": "2027-01-01",
+   "lang": "ru",
+   "name": "俄语",
+   "text": "к",
+   "roman": "k",
+   "source": "contrib:zjbenjamin",
+   "type": "贡献新增"
+  },
+  {
+   "date": "2027-01-01",
+   "lang": "ru",
+   "name": "俄语",
+   "text": "н",
+   "roman": "n",
+   "source": "contrib:zjbenjamin",
+   "type": "贡献新增"
+  },
+  {
+   "date": "2027-01-01",
+   "lang": "ru",
+   "name": "俄语",
+   "text": "о",
+   "roman": "o",
+   "source": "contrib:zjbenjamin",
+   "type": "贡献新增"
+  },
+  {
+   "date": "2027-01-01",
+   "lang": "ru",
+   "name": "俄语",
+   "text": "п",
+   "roman": "p",
+   "source": "contrib:zjbenjamin",
+   "type": "贡献新增"
+  },
+  {
+   "date": "2027-01-01",
+   "lang": "ru",
+   "name": "俄语",
+   "text": "р",
+   "roman": "r",
+   "source": "contrib:zjbenjamin",
+   "type": "贡献新增"
+  },
+  {
+   "date": "2027-01-01",
+   "lang": "ru",
+   "name": "俄语",
+   "text": "т",
+   "roman": "t",
+   "source": "contrib:zjbenjamin",
+   "type": "贡献新增"
+  },
+  {
+   "date": "2027-01-01",
+   "lang": "ru",
+   "name": "俄语",
+   "text": "у",
+   "roman": "u",
+   "source": "contrib:zjbenjamin",
+   "type": "贡献新增"
+  },
+  {
+   "date": "2027-01-01",
+   "lang": "ru",
+   "name": "俄语",
+   "text": "я",
+   "roman": "ya",
+   "source": "contrib:zjbenjamin",
+   "type": "贡献新增"
+  },
+  {
+   "date": "2027-01-01",
+   "lang": "sv",
+   "name": "瑞典语",
+   "text": "O",
+   "roman": "o",
+   "source": "contrib:zjbenjamin",
+   "type": "贡献新增"
+  },
+  {
+   "date": "2027-01-01",
+   "lang": "fr",
+   "name": "法语",
+   "text": "Y",
+   "roman": "y",
+   "source": "contrib:zjbenjamin",
+   "type": "贡献新增"
+  },
+  {
+   "date": "2027-01-01",
    "lang": "ja",
    "name": "日语",
    "text": "あとどれだけ歩けばいい",
@@ -480,7 +606,8 @@
    "text": "ゴ",
    "roman": "go",
    "source": "contrib:zjbenjamin",
-   "type": "贡献新增"
+   "type": "贡献新增",
+   "gloss": "The katakana syllable ゴ (go). Its equivalent in hiragana is ご (go)."
   },
   {
    "date": "2027-01-01",
@@ -499,7 +626,8 @@
    "text": "ッ",
    "roman": "s",
    "source": "contrib:zjbenjamin",
-   "type": "贡献新增"
+   "type": "贡献新增",
+   "gloss": "A glottal stop or “choked sound”."
   },
   {
    "date": "2027-01-01",
@@ -508,7 +636,8 @@
    "text": "ド",
    "roman": "do",
    "source": "contrib:zjbenjamin",
-   "type": "贡献新增"
+   "type": "贡献新增",
+   "gloss": "The katakana syllable ド (do). Its equivalent in hiragana is ど (do)."
   },
   {
    "date": "2027-01-01",
@@ -536,7 +665,8 @@
    "text": "プ",
    "roman": "pu",
    "source": "contrib:zjbenjamin",
-   "type": "贡献新增"
+   "type": "贡献新增",
+   "gloss": "The katakana syllable プ (pu). Its equivalent in hiragana is ぷ (pu)."
   },
   {
    "date": "2027-01-01",
@@ -545,7 +675,8 @@
    "text": "ボ",
    "roman": "bo",
    "source": "contrib:zjbenjamin",
-   "type": "贡献新增"
+   "type": "贡献新增",
+   "gloss": "The katakana syllable ボ (bo). Its equivalent in hiragana is ぼ (bo)."
   },
   {
    "date": "2027-01-01",
@@ -4596,156 +4727,6 @@
    "source": "wiktionary-kaikki-cc-by-sa",
    "type": "新增",
    "gloss_en": "infinitive of -vina."
-  },
-  {
-   "date": "2026-12-31",
-   "lang": "tum",
-   "name": "通布卡语",
-   "text": "-ve",
-   "roman": "ve",
-   "gloss": "Suffix that negates the verb.",
-   "source": "wiktionary-kaikki-cc-by-sa",
-   "type": "新增"
-  },
-  {
-   "date": "2026-12-31",
-   "lang": "tum",
-   "name": "通布卡语",
-   "text": "maji",
-   "roman": "maji",
-   "gloss": "水",
-   "source": "wiktionary-kaikki-cc-by-sa",
-   "type": "新增",
-   "gloss_en": "water"
-  },
-  {
-   "date": "2026-12-31",
-   "lang": "tum",
-   "name": "通布卡语",
-   "text": "usiku",
-   "roman": "usiku",
-   "gloss": "晚上",
-   "source": "wiktionary-kaikki-cc-by-sa",
-   "type": "新增",
-   "gloss_en": "night"
-  },
-  {
-   "date": "2026-12-31",
-   "lang": "tum",
-   "name": "通布卡语",
-   "text": "iba",
-   "roman": "iba",
-   "gloss": "偷窃",
-   "source": "wiktionary-kaikki-cc-by-sa",
-   "type": "新增",
-   "gloss_en": "to steal"
-  },
-  {
-   "date": "2026-12-31",
-   "lang": "tum",
-   "name": "通布卡语",
-   "text": "nyumba",
-   "roman": "nyumba",
-   "gloss": "房子",
-   "source": "wiktionary-kaikki-cc-by-sa",
-   "type": "新增",
-   "gloss_en": "house"
-  },
-  {
-   "date": "2026-12-31",
-   "lang": "tum",
-   "name": "通布卡语",
-   "text": "n-",
-   "roman": "n",
-   "gloss": "Class 9 noun prefix.",
-   "source": "wiktionary-kaikki-cc-by-sa",
-   "type": "新增"
-  },
-  {
-   "date": "2026-12-31",
-   "lang": "tum",
-   "name": "通布卡语",
-   "text": "nayi",
-   "roman": "nayi",
-   "gloss": "其他",
-   "source": "wiktionary-kaikki-cc-by-sa",
-   "type": "新增",
-   "gloss_en": "four"
-  },
-  {
-   "date": "2026-12-31",
-   "lang": "tum",
-   "name": "通布卡语",
-   "text": "woko",
-   "roman": "woko",
-   "gloss": "手",
-   "source": "wiktionary-kaikki-cc-by-sa",
-   "type": "新增",
-   "gloss_en": "hand"
-  },
-  {
-   "date": "2026-12-31",
-   "lang": "tum",
-   "name": "通布卡语",
-   "text": "panga",
-   "roman": "panga",
-   "gloss": "制造",
-   "source": "wiktionary-kaikki-cc-by-sa",
-   "type": "新增",
-   "gloss_en": "to make"
-  },
-  {
-   "date": "2026-12-31",
-   "lang": "tum",
-   "name": "通布卡语",
-   "text": "moza",
-   "roman": "moza",
-   "gloss": "一个",
-   "source": "wiktionary-kaikki-cc-by-sa",
-   "type": "新增",
-   "gloss_en": "one"
-  },
-  {
-   "date": "2026-12-31",
-   "lang": "tum",
-   "name": "通布卡语",
-   "text": "Efeso",
-   "roman": "efeso",
-   "gloss": "Ephesus",
-   "source": "wiktionary-kaikki-cc-by-sa",
-   "type": "新增"
-  },
-  {
-   "date": "2026-12-31",
-   "lang": "tum",
-   "name": "通布卡语",
-   "text": "amba",
-   "roman": "amba",
-   "gloss": "to begin, to commence",
-   "source": "wiktionary-kaikki-cc-by-sa",
-   "type": "新增"
-  },
-  {
-   "date": "2026-12-31",
-   "lang": "tum",
-   "name": "通布卡语",
-   "text": "towa",
-   "roman": "towa",
-   "gloss": "为了美丽",
-   "source": "wiktionary-kaikki-cc-by-sa",
-   "type": "新增",
-   "gloss_en": "to be beautiful"
-  },
-  {
-   "date": "2026-12-31",
-   "lang": "tum",
-   "name": "通布卡语",
-   "text": "zina",
-   "roman": "zina",
-   "gloss": "名称",
-   "source": "wiktionary-kaikki-cc-by-sa",
-   "type": "新增",
-   "gloss_en": "name"
   }
  ]
 }
