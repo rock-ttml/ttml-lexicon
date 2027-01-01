@@ -1217,12 +1217,14 @@
   {
    "text": "ö",
    "roman": "o",
-   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）"
+   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）",
+   "gloss_en": "The thirty-second letter of the Icelandic alphabet, written in the Latin script."
   },
   {
    "text": "ý",
    "roman": "y",
-   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）"
+   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）",
+   "gloss_en": "The twenty-ninth letter of the Icelandic alphabet, written in the Latin script."
   },
   {
    "text": "pabbi",

@@ -1,14 +1,14 @@
 {
  "generated": "2027-01-01",
- "generated_at": "2027-01-01T12:18+08:00",
+ "generated_at": "2027-01-01T12:33+08:00",
  "tool": "https://rock-ttml.github.io/ttml-editor/",
  "stats": {
   "word_langs": 110,
-  "word_entries": 148536,
-  "word_entries_dedup": 148004,
+  "word_entries": 148768,
+  "word_entries_dedup": 148236,
   "char_langs": 110,
-  "char_entries": 80693,
-  "char_entries_dedup": 60813,
+  "char_entries": 80772,
+  "char_entries_dedup": 60892,
   "wuu_display": {
    "word": 3077,
    "word_multi": 87,
@@ -17,7 +17,7 @@
    "char": 9668,
    "char_raw_sum": 29548
   },
-  "gloss_entries": 128814,
+  "gloss_entries": 128829,
   "recent_count": 9000,
   "expression_entries": 1970,
   "contrib_files": 1,
@@ -352,8 +352,8 @@
    "name": "冰岛语",
    "count": 2819,
    "file": "data/is.json",
-   "sha256": "af8b4504e6433c2e",
-   "bytes": 397300
+   "sha256": "ac8b23fbb66563e8",
+   "bytes": 397497
   },
   {
    "lang": "it",
@@ -374,10 +374,10 @@
   {
    "lang": "ja",
    "name": "日语",
-   "count": 2756,
+   "count": 2988,
    "file": "data/ja.json",
-   "sha256": "907ad81e1a9420eb",
-   "bytes": 448849
+   "sha256": "0a9a3697193bc7af",
+   "bytes": 479045
   },
   {
    "lang": "jv",
@@ -760,8 +760,8 @@
    "name": "塔吉克语",
    "count": 3149,
    "file": "data/tg.json",
-   "sha256": "9fec1b68bd5b0ab3",
-   "bytes": 490821
+   "sha256": "39587d83da64e904",
+   "bytes": 493957
   },
   {
    "lang": "th",
@@ -1256,10 +1256,10 @@
   {
    "lang": "ja",
    "name": "日语",
-   "count": 1939,
+   "count": 2018,
    "file": "data/char/ja.json",
-   "sha256": "17590e28e4a4dc17",
-   "bytes": 109866
+   "sha256": "74fbbb4149aa73fa",
+   "bytes": 114297
   },
   {
    "lang": "jv",

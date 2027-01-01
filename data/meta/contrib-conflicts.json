@@ -9,9 +9,30 @@
   },
   {
    "lang": "ja",
+   "text": "ょ",
+   "keep": "yo",
+   "contrib": "o",
+   "from": "zjbenjamin.json"
+  },
+  {
+   "lang": "ja",
+   "text": "一",
+   "keep": "hito",
+   "contrib": "issh",
+   "from": "zjbenjamin.json"
+  },
+  {
+   "lang": "ja",
    "text": "上",
    "keep": "ue",
    "contrib": "a",
+   "from": "zjbenjamin.json"
+  },
+  {
+   "lang": "ja",
+   "text": "世",
+   "keep": "yo",
+   "contrib": "se",
    "from": "zjbenjamin.json"
   },
   {
@@ -23,6 +44,13 @@
   },
   {
    "lang": "ja",
+   "text": "井",
+   "keep": "i",
+   "contrib": "jou",
+   "from": "zjbenjamin.json"
+  },
+  {
+   "lang": "ja",
    "text": "人",
    "keep": "hito",
    "contrib": "tari",
@@ -30,9 +58,23 @@
   },
   {
    "lang": "ja",
+   "text": "他",
+   "keep": "hoka",
+   "contrib": "h",
+   "from": "zjbenjamin.json"
+  },
+  {
+   "lang": "ja",
    "text": "何",
    "keep": "nani",
    "contrib": "dok",
+   "from": "zjbenjamin.json"
+  },
+  {
+   "lang": "ja",
+   "text": "値",
+   "keep": "atai",
+   "contrib": "chi",
    "from": "zjbenjamin.json"
   },
   {
@@ -51,9 +93,30 @@
   },
   {
    "lang": "ja",
+   "text": "分",
+   "keep": "fun",
+   "contrib": "bun",
+   "from": "zjbenjamin.json"
+  },
+  {
+   "lang": "ja",
+   "text": "利",
+   "keep": "ri",
+   "contrib": "iri",
+   "from": "zjbenjamin.json"
+  },
+  {
+   "lang": "ja",
    "text": "合",
    "keep": "go",
    "contrib": "a",
+   "from": "zjbenjamin.json"
+  },
+  {
+   "lang": "ja",
+   "text": "味",
+   "keep": "aji",
+   "contrib": "ji",
    "from": "zjbenjamin.json"
   },
   {
@@ -65,9 +128,30 @@
   },
   {
    "lang": "ja",
+   "text": "和",
+   "keep": "wa",
+   "contrib": "iwa",
+   "from": "zjbenjamin.json"
+  },
+  {
+   "lang": "ja",
+   "text": "境",
+   "keep": "kyo",
+   "contrib": "kyou",
+   "from": "zjbenjamin.json"
+  },
+  {
+   "lang": "ja",
    "text": "害",
    "keep": "gai",
    "contrib": "a",
+   "from": "zjbenjamin.json"
+  },
+  {
+   "lang": "ja",
+   "text": "局",
+   "keep": "tsubone",
+   "contrib": "kkyoku",
    "from": "zjbenjamin.json"
   },
   {
@@ -79,9 +163,44 @@
   },
   {
    "lang": "ja",
+   "text": "平",
+   "keep": "hira",
+   "contrib": "he",
+   "from": "zjbenjamin.json"
+  },
+  {
+   "lang": "ja",
+   "text": "年",
+   "keep": "toshi",
+   "contrib": "unen",
+   "from": "zjbenjamin.json"
+  },
+  {
+   "lang": "ja",
    "text": "延",
    "keep": "en",
    "contrib": "e",
+   "from": "zjbenjamin.json"
+  },
+  {
+   "lang": "ja",
+   "text": "恨",
+   "keep": "han",
+   "contrib": "ha",
+   "from": "zjbenjamin.json"
+  },
+  {
+   "lang": "ja",
+   "text": "想",
+   "keep": "omoi",
+   "contrib": "omo",
+   "from": "zjbenjamin.json"
+  },
+  {
+   "lang": "ja",
+   "text": "意",
+   "keep": "i",
+   "contrib": "a",
    "from": "zjbenjamin.json"
   },
   {
@@ -149,6 +268,20 @@
   },
   {
    "lang": "ja",
+   "text": "気付かないフリしたくせに",
+   "keep": "ki zu ka na i fu ri shi ta ku se ni",
+   "contrib": "- ki zu ka na i fu ri shi ta ku se ni -",
+   "from": "zjbenjamin.json"
+  },
+  {
+   "lang": "ja",
+   "text": "波",
+   "keep": "nami",
+   "contrib": "pa",
+   "from": "zjbenjamin.json"
+  },
+  {
+   "lang": "ja",
    "text": "火",
    "keep": "hi",
    "contrib": "uka",
@@ -163,6 +296,13 @@
   },
   {
    "lang": "ja",
+   "text": "着",
+   "keep": "ki",
+   "contrib": "uc",
+   "from": "zjbenjamin.json"
+  },
+  {
+   "lang": "ja",
    "text": "知",
    "keep": "shi",
    "contrib": "kue",
@@ -173,6 +313,13 @@
    "text": "神",
    "keep": "kami",
    "contrib": "jinj",
+   "from": "zjbenjamin.json"
+  },
+  {
+   "lang": "ja",
+   "text": "福",
+   "keep": "fuku",
+   "contrib": "awase",
    "from": "zjbenjamin.json"
   },
   {
@@ -194,6 +341,13 @@
    "text": "被",
    "keep": "kabu",
    "contrib": "hig",
+   "from": "zjbenjamin.json"
+  },
+  {
+   "lang": "ja",
+   "text": "部",
+   "keep": "he",
+   "contrib": "bu",
    "from": "zjbenjamin.json"
   },
   {

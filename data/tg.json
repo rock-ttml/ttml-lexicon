@@ -1049,117 +1049,140 @@
   {
    "text": "Б",
    "roman": "b",
-   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）"
+   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）",
+   "gloss_en": "The second letter of the Tajik alphabet, written in the Cyrillic script."
   },
   {
    "text": "В",
    "roman": "v",
-   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）"
+   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）",
+   "gloss_en": "The third letter of the Tajik alphabet, written in the Cyrillic script."
   },
   {
    "text": "Д",
    "roman": "d",
-   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）"
+   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）",
+   "gloss_en": "The sixth letter of the Tajik alphabet, written in the Cyrillic script."
   },
   {
    "text": "И",
    "roman": "i",
-   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）"
+   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）",
+   "gloss_en": "The eleventh letter of the Tajik alphabet, called и (i) and written in the Cyrillic script."
   },
   {
    "text": "К",
    "roman": "k",
-   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）"
+   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）",
+   "gloss_en": "The fourteenth letter of the Tajik alphabet, called ке (ke) and written in the Cyrillic script."
   },
   {
    "text": "П",
    "roman": "p",
-   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）"
+   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）",
+   "gloss_en": "The twentieth letter of the Tajik alphabet, written in the Cyrillic script; preceded by О (O) and followed by Р (R)."
   },
   {
    "text": "Т",
    "roman": "t",
-   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）"
+   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）",
+   "gloss_en": "The twenty-third letter of the Tajik alphabet, written in the Cyrillic script; preceded by С (S) and followed by У (U)."
   },
   {
    "text": "У",
    "roman": "u",
-   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）"
+   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）",
+   "gloss_en": "The twenty-fourth letter of the Tajik alphabet, written in the Cyrillic script; preceded by Т (T) and followed by Ӯ (Ü)."
   },
   {
    "text": "Ф",
    "roman": "f",
-   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）"
+   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）",
+   "gloss_en": "The twenty-sixth letter of the Tajik alphabet, written in the Cyrillic script; preceded by Ӯ (Ü) and followed by Х (X)."
   },
   {
    "text": "Э",
    "roman": "e",
-   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）"
+   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）",
+   "gloss_en": "The thirty-third letter of the Tajik alphabet, written in the Cyrillic script; preceded by Ъ and followed by Ю (Yu)."
   },
   {
    "text": "а",
    "roman": "a",
-   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）"
+   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）",
+   "gloss_en": "The first letter of the Tajik alphabet, written in the Cyrillic script."
   },
   {
    "text": "г",
    "roman": "g",
-   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）"
+   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）",
+   "gloss_en": "The fourth letter of the Tajik alphabet, written in the Cyrillic script."
   },
   {
    "text": "е",
    "roman": "e",
-   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）"
+   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）",
+   "gloss_en": "The seventh letter of the Tajik alphabet, written in the Cyrillic script."
   },
   {
    "text": "ж",
    "roman": "zh",
-   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）"
+   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）",
+   "gloss_en": "The ninth letter of the Tajik alphabet, written in the Cyrillic script."
   },
   {
    "text": "з",
    "roman": "z",
-   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）"
+   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）",
+   "gloss_en": "The tenth letter of the Tajik alphabet, written in the Cyrillic script."
   },
   {
    "text": "й",
    "roman": "y",
-   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）"
+   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）",
+   "gloss_en": "The thirteenth letter of the Tajik alphabet, written in the Cyrillic script."
   },
   {
    "text": "л",
    "roman": "l",
-   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）"
+   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）",
+   "gloss_en": "The sixteenth letter of the Tajik alphabet, written in the Cyrillic script."
   },
   {
    "text": "м",
    "roman": "m",
-   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）"
+   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）",
+   "gloss_en": "The seventeenth letter of the Tajik alphabet, written in the Cyrillic script."
   },
   {
    "text": "н",
    "roman": "n",
-   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）"
+   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）",
+   "gloss_en": "The eighteenth letter of the Tajik alphabet, written in the Cyrillic script."
   },
   {
    "text": "о",
    "roman": "o",
-   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）"
+   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）",
+   "gloss_en": "The nineteenth letter of the Tajik alphabet, written in the Cyrillic script."
   },
   {
    "text": "р",
    "roman": "r",
-   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）"
+   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）",
+   "gloss_en": "The twenty-first letter of the Tajik alphabet, written in the Cyrillic script."
   },
   {
    "text": "с",
    "roman": "s",
-   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）"
+   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）",
+   "gloss_en": "The twenty-second letter of the Tajik alphabet, written in the Cyrillic script."
   },
   {
    "text": "х",
    "roman": "kh",
-   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）"
+   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）",
+   "gloss_en": "The twenty-seventh letter of the Tajik alphabet, written in the Cyrillic script."
   },
   {
    "text": "ц",
@@ -1169,17 +1192,20 @@
   {
    "text": "ч",
    "roman": "ch",
-   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）"
+   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）",
+   "gloss_en": "The twenty-ninth letter of the Tajik alphabet, written in the Cyrillic script."
   },
   {
    "text": "ш",
    "roman": "sh",
-   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）"
+   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）",
+   "gloss_en": "The thirty-first letter of the Tajik alphabet, written in the Cyrillic script."
   },
   {
    "text": "ъ",
    "roman": "'",
-   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）"
+   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）",
+   "gloss_en": "The thirty-second letter of the Tajik alphabet, written in the Cyrillic script."
   },
   {
    "text": "ь",
@@ -1189,28 +1215,33 @@
   {
    "text": "я",
    "roman": "ya",
-   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）"
+   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）",
+   "gloss_en": "The thirty-fifth letter of the Tajik alphabet, written in the Cyrillic script."
   },
   {
    "text": "ё",
    "roman": "yo",
-   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）"
+   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）",
+   "gloss_en": "The eighth letter of the Tajik alphabet, written in the Cyrillic script."
   },
   {
    "text": "ғ",
    "roman": "gh",
-   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）"
+   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）",
+   "gloss_en": "The fifth letter of the Tajik alphabet, written in the Cyrillic script."
   },
   {
    "text": "қ",
    "roman": "q",
-   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）"
+   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）",
+   "gloss_en": "The fifteenth letter of the Tajik alphabet, written in the Cyrillic script."
   },
   {
    "text": "сурфа",
    "roman": "surfa",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss_en": "colloquial form of суфра (sufra)"
+   "gloss_en": "cough",
+   "gloss": "咳"
   },
   {
    "text": "апелсин",
@@ -1222,7 +1253,8 @@
    "text": "рӯ",
    "roman": "ru",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss_en": "colloquial form of рав (rav, present stem of рафтан (raftan))"
+   "gloss_en": "alternative form of рӯй (rüy, “face”)",
+   "gloss": "рӯй (rüy，“face”) 的异体"
   },
   {
    "text": "толӣ",
@@ -1640,7 +1672,7 @@
    "text": "помирӣ",
    "roman": "pomiri",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss_en": "Pamiri (a member of an ethnic minority in Central Asia, inhabiting the Pamir Mountains)"
+   "gloss_en": "Pamiri"
   },
   {
    "text": "яғнобӣ",
@@ -3564,7 +3596,8 @@
    "text": "тухм",
    "roman": "tuxm",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss_en": "seed"
+   "gloss_en": "egg",
+   "gloss": "蛋"
   },
   {
    "text": "реша",
@@ -6436,7 +6469,8 @@
    "text": "яъне",
    "roman": "ya'ne",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss_en": "[he/she/it] means"
+   "gloss_en": "means",
+   "gloss": "平均"
   },
   {
    "text": "ороиш",
@@ -15939,7 +15973,7 @@
    "text": "ҳавлӣ",
    "roman": "havli",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss_en": "unbacked colt"
+   "gloss_en": "courtyard house (a dwelling compound consisting of one or more separate houses enclosed within a courtyard)"
   },
   {
    "text": "чӯян",

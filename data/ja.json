@@ -1,7 +1,7 @@
 {
  "lang": "ja",
  "name": "日语",
- "count": 2756,
+ "count": 2988,
  "entries": [
   {
    "text": "-chan",
@@ -2920,7 +2920,8 @@
   {
    "text": "イ",
    "roman": "i",
-   "source": "contrib:zjbenjamin"
+   "source": "contrib:zjbenjamin",
+   "gloss_en": "The katakana syllable イ (i). Its equivalent in hiragana is い (i). It is the second syllable in the gojūon order; its pos"
   },
   {
    "text": "ェ",
@@ -2973,7 +2974,8 @@
   {
    "text": "ト",
    "roman": "to",
-   "source": "contrib:zjbenjamin"
+   "source": "contrib:zjbenjamin",
+   "gloss_en": "The katakana syllable ト (to). Its equivalent in hiragana is と (to). It is the twentieth syllable in the gojūon order; it"
   },
   {
    "text": "ドラゴン",
@@ -2985,7 +2987,8 @@
   {
    "text": "ナ",
    "roman": "na",
-   "source": "contrib:zjbenjamin"
+   "source": "contrib:zjbenjamin",
+   "gloss_en": "The katakana syllable ナ (na). Its equivalent in hiragana is な (na). It is the twenty-first syllable in the gojūon order;"
   },
   {
    "text": "パッド",
@@ -2997,7 +3000,8 @@
   {
    "text": "フ",
    "roman": "f",
-   "source": "contrib:zjbenjamin"
+   "source": "contrib:zjbenjamin",
+   "gloss_en": "The katakana syllable フ (fu). Its equivalent in hiragana is ふ (fu). It is the twenty-eighth syllable in the gojūon order"
   },
   {
    "text": "フィナーレのように见违える",
@@ -3053,7 +3057,8 @@
   {
    "text": "レ",
    "roman": "re",
-   "source": "contrib:zjbenjamin"
+   "source": "contrib:zjbenjamin",
+   "gloss_en": "The katakana syllable レ (re). Its equivalent in hiragana is れ (re). It is the forty-second syllable in the gojūon order;"
   },
   {
    "text": "ン",
@@ -4495,7 +4500,8 @@
   {
    "text": "养",
    "roman": "you",
-   "source": "contrib:zjbenjamin"
+   "source": "contrib:zjbenjamin",
+   "gloss": "alternative form of 美"
   },
   {
    "text": "冀",
@@ -16041,7 +16047,8 @@
   {
    "text": "荒",
    "roman": "ara",
-   "source": "contrib:zjbenjamin"
+   "source": "contrib:zjbenjamin",
+   "gloss_en": "uncultivated, wild"
   },
   {
    "text": "荒れ",
@@ -16370,7 +16377,8 @@
   {
    "text": "解",
    "roman": "to",
-   "source": "contrib:zjbenjamin"
+   "source": "contrib:zjbenjamin",
+   "gloss_en": "solution, untie"
   },
   {
    "text": "解く",
@@ -16731,7 +16739,8 @@
   {
    "text": "踌",
    "roman": "cho",
-   "source": "contrib:zjbenjamin"
+   "source": "contrib:zjbenjamin",
+   "gloss_en": "hesitation"
   },
   {
    "text": "踌躇すべきだったと知る放火犯",
@@ -16827,7 +16836,8 @@
   {
    "text": "达",
    "roman": "tachi",
-   "source": "contrib:zjbenjamin"
+   "source": "contrib:zjbenjamin",
+   "gloss_en": "arrive at, reach"
   },
   {
    "text": "迎",
@@ -16871,7 +16881,8 @@
   {
    "text": "迫",
    "roman": "sema",
-   "source": "contrib:zjbenjamin"
+   "source": "contrib:zjbenjamin",
+   "gloss_en": "to urge, to spur, to force"
   },
   {
    "text": "送",
@@ -17800,7 +17811,9 @@
   {
    "text": "首",
    "roman": "kubi",
-   "source": "contrib:zjbenjamin"
+   "source": "contrib:zjbenjamin",
+   "gloss": "子",
+   "gloss_en": "neck"
   },
   {
    "text": "馬",
@@ -17980,7 +17993,8 @@
   {
    "text": "麻",
    "roman": "ma",
-   "source": "contrib:zjbenjamin"
+   "source": "contrib:zjbenjamin",
+   "gloss_en": "hemp, Cannabis sativa"
   },
   {
    "text": "黄昏",
@@ -18304,7 +18318,8 @@
   {
    "text": "蝉",
    "roman": "semi",
-   "source": "contrib:zjbenjamin"
+   "source": "contrib:zjbenjamin",
+   "gloss": "Extended shinjitai form of 蟬: cicada"
   },
   {
    "text": "行き交う谁かによそ见して",
@@ -18314,12 +18329,15 @@
   {
    "text": "裾",
    "roman": "suso",
-   "source": "contrib:zjbenjamin"
+   "source": "contrib:zjbenjamin",
+   "gloss_en": "bottom hem"
   },
   {
    "text": "観",
    "roman": "mi",
-   "source": "contrib:zjbenjamin"
+   "source": "contrib:zjbenjamin",
+   "gloss": "表面",
+   "gloss_en": "appearance"
   },
   {
    "text": "谁",
@@ -18329,7 +18347,8 @@
   {
    "text": "走",
    "roman": "hashi",
-   "source": "contrib:zjbenjamin"
+   "source": "contrib:zjbenjamin",
+   "gloss_en": "run"
   },
   {
    "text": "走り寄る君の爱しさ",
@@ -18339,7 +18358,9 @@
   {
    "text": "辿",
    "roman": "tado",
-   "source": "contrib:zjbenjamin"
+   "source": "contrib:zjbenjamin",
+   "gloss": "接下来",
+   "gloss_en": "to follow"
   },
   {
    "text": "连",
@@ -18349,7 +18370,8 @@
   {
    "text": "间",
    "roman": "aida",
-   "source": "contrib:zjbenjamin"
+   "source": "contrib:zjbenjamin",
+   "gloss": "alternative form of 間"
   },
   {
    "text": "静けさがずっと続いたような",
@@ -18369,7 +18391,1191 @@
   {
    "text": "黄",
    "roman": "ki",
+   "source": "contrib:zjbenjamin",
+   "gloss": "黄色",
+   "gloss_en": "yellow"
+  },
+  {
+   "text": "あとどれだけ歩けばいい",
+   "roman": "a to do re da ke ho ke ba i i",
    "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "あのガラクタみたいに",
+   "roman": "a no ga ra ku ta mi ta i ni",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "あの时をあの夜を",
+   "roman": "a no toki o a no yoru o",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "あの街向かった仆ら",
+   "roman": "a no machi mu ka t ta boku ra",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "いっそ止まってほしかった",
+   "roman": "i s so to ma t te ho shi ka t ta",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "いつか青年に変わっていく",
+   "roman": "i tsu ka ao toshi ni ka wa t te i ku",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "いつも谁かを杀したい歌を",
+   "roman": "i tsu mo dare ka o koro shi ta i uta o",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "お金がないので",
+   "roman": "o kane ga na i no de",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "けど思い出した",
+   "roman": "ke do omo i de shi ta",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "ここにいるから",
+   "roman": "ko ko ni i ru ka ra",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "この伤が表せていいものか",
+   "roman": "ko no kizu ga hyou se te i i mo no ka",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "この命を爱してしまった",
+   "roman": "ko no inochi o ai shi te shi ma t ta",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "この心臓が脉打つだけの",
+   "roman": "ko no shinzo u ga mya kuu tsu da ke no",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "この懐かしい旋律が",
+   "roman": "ko no futokoro ka shi i sen ritsu ga",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "これがボクの人生です",
+   "roman": "ko re ga bo ku no jinse i de su",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "これ以上伤つきたくない",
+   "roman": "ko re ijo u kizu tsu ki ta ku na i",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "これ以上失いたくない",
+   "roman": "ko re ijo us hitsu i ta ku na i",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "さあ旅を続けよう",
+   "roman": "sa a tabi o tsuzu ke yo u",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "さよならが仆に教えた",
+   "roman": "sa yo na ra ga boku ni kyo e ta",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "さよならばかりが好きすぎて",
+   "roman": "sa yo na ra ba ka ri ga hao ki su gi te",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "すべて无駄になるかもしれない",
+   "roman": "su be te mu da ni na ru ka mo shi re na i",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "ずっと一人で笑えよ",
+   "roman": "zu t to hito ri de wara e yo",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "そうだ",
+   "roman": "so u da",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "それが嫌だからっていう",
+   "roman": "so re ga iya da ka ra t te i u",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "それでも仆らは必死に生きて",
+   "roman": "so re de mo boku ra wa hi sshi ni i ki te",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "それでも周りに生きて欲しくて",
+   "roman": "so re de mo shuu ri ni i ki te yoku shi ku te",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "それでも平和に生きよう",
+   "roman": "so re de mo he iwa ni i ki yo u",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "それに感化された少年が",
+   "roman": "so re ni kan ka sa re ta sho unen ga",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "それを叹いて谁かが歌って",
+   "roman": "so re o nage i te dare ka ga uta t te",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "そんなSFを妄想してる",
+   "roman": "so n na o mo usou shi te ru",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "そんなもんだろうと嗤い",
+   "roman": "so n na mo n da ro u to wara i",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "そんな意地ばかり抱え",
+   "roman": "so n na i ji ba ka ri kaka e",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "そんな歌が正しいなんて",
+   "roman": "so n na uta ga tada shi i na n te",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "ちっぽけなプライド",
+   "roman": "chi p po ke na pu ra i do",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "でたらめな歌を歌い",
+   "roman": "de ta ra me na uta o uta i",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "どこかで马鹿にした",
+   "roman": "do ko ka de bak a ni shi ta",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "どんなにどんなに",
+   "roman": "do n na ni do n na ni",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "ならばどうか",
+   "roman": "na ra ba do u ka",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "なり损ないだろう",
+   "roman": "na ri soko na i da ro u",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "なんだよそれって笑う",
+   "roman": "na n da yo so re t te wara u",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "なんて怒られてしまう",
+   "roman": "na n te ika ra re te shi ma u",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "なんて素敌なことでしょう",
+   "roman": "na n te su teki na ko to de sh o u",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "ねえボクはこんなんさ",
+   "roman": "ne e bo ku ha ko n na n sa",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "ほら君と见上げてた流れ星",
+   "roman": "ho ra kimi to mi ue ge te ta naga re hoshi",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "もうどうしようもないくらいに",
+   "roman": "mo u do u shi yo u mo na i ku ra i ni",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "わかってよ",
+   "roman": "wa ka t te yo",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "ァ",
+   "roman": "a",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "エ",
+   "roman": "e",
+   "source": "contrib:zjbenjamin",
+   "gloss_en": "The katakana syllable エ (e). Its equivalent in hiragana is え (e). It is the fourth syllable in the gojūon order; its pos"
+  },
+  {
+   "text": "エゴなんです",
+   "roman": "e go na n de su",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "カ",
+   "roman": "ka",
+   "source": "contrib:zjbenjamin",
+   "gloss_en": "The katakana syllable カ (ka). Its equivalent in hiragana is か (ka). It is the sixth syllable in the gojūon order; its po"
+  },
+  {
+   "text": "ク",
+   "roman": "ku",
+   "source": "contrib:zjbenjamin",
+   "gloss_en": "The katakana syllable ク (ku). Its equivalent in hiragana is く (ku). It is the eighth syllable in the gojūon order; its p"
+  },
+  {
+   "text": "ゴ",
+   "roman": "go",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "タ",
+   "roman": "ta",
+   "source": "contrib:zjbenjamin",
+   "gloss_en": "The katakana syllable タ (ta). Its equivalent in hiragana is た (ta). It is the sixteenth syllable in the gojūon order; it"
+  },
+  {
+   "text": "ッ",
+   "roman": "s",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "ド",
+   "roman": "do",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "ナイフを持って走った",
+   "roman": "na i fu o mo t te hashi t ta",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "ネ",
+   "roman": "ne",
+   "source": "contrib:zjbenjamin",
+   "gloss_en": "The katakana syllable ネ (ne). Its equivalent in hiragana is ね (ne). It is the twenty-fourth syllable in the gojūon order"
+  },
+  {
+   "text": "プ",
+   "roman": "pu",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "ボ",
+   "roman": "bo",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "ボクをひともどきと呼ぶ",
+   "roman": "bo ku o hi to mo do ki to ko bu",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "ボクを覚えてくれましたか",
+   "roman": "bo ku o obo e te ku re ma shi ta ka",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "ョ",
+   "roman": "o",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "ラ",
+   "roman": "ra",
+   "source": "contrib:zjbenjamin",
+   "gloss_en": "The katakana syllable ラ (ra). Its equivalent in hiragana is ら (ra). It is the thirty-ninth syllable in the gojūon order;"
+  },
+  {
+   "text": "一生死なずに生きていく",
+   "roman": "issh ou shi na zu ni i ki te i ku",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "不死身の身体を手に入れて",
+   "roman": "fu jim i no tai o te ni i re te",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "书",
+   "roman": "sho",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "买",
+   "roman": "ka",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "产",
+   "roman": "san",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "产まれた环境ばかり憎んで",
+   "roman": "san ma re ta kan kyou ba ka ri niku n de",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "人の形で人になれずに",
+   "roman": "hito no katachi de hito ni na re zu ni",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "人もどきは今日も息を吸って",
+   "roman": "hito mo do ki wa kyou mo iki o su t te",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "人らしい心の证明",
+   "roman": "hito ra shi i kokoro no shoume i",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "仆は仆を守った",
+   "roman": "boku wa boku o mamo t ta",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "仆らがいるいつでも逢える",
+   "roman": "boku ra ga i ru i tsu de mo a e ru",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "仆らに届くまで",
+   "roman": "boku ra ni todo ku ma de",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "仆らは命に嫌われている",
+   "roman": "boku ra wa inochi ni iya wa re te i ru",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "今日に缒ってしまった",
+   "roman": "kyou ni sugaru t te shi ma t ta",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "今日も一人ベッドに眠る",
+   "roman": "kyou mo hito ri be d do ni nemu ru",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "今日も一日中惰眠を讴歌する",
+   "roman": "kyou mo ichi ni chij uu damin o o uka su ru",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "他人が生きてもどうでもよくて",
+   "roman": "h oka ga i ki te mo do u de mo yo ku te",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "付",
+   "roman": "tsu",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "优",
+   "roman": "yasa",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "优しい人の人になれずに",
+   "roman": "yasa shi i hito no hito ni na re zu ni",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "优しい梦を见ている",
+   "roman": "yasa shi i yume o mi te i ru",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "伤",
+   "roman": "kizu",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "何もないまま歩けてた仆らは",
+   "roman": "nani mo na i ma ma ho ke te ta boku ra wa",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "価値観もエゴも押し付けて",
+   "roman": "ka chi mi mo e go mo o shi tsu ke te",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "信じきるには頼りなくて",
+   "roman": "shin ji ki ru ni wa tayo ri na ku te",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "光が射しいつかこの道の",
+   "roman": "hikari ga sa shi i tsu ka ko no michi no",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "全部カネで买える代物",
+   "roman": "zen bu ka ne de ka e ru shiro mono",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "切",
+   "roman": "gire",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "别",
+   "roman": "betsu",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "単",
+   "roman": "tan",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "友",
+   "roman": "yuu",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "叶",
+   "roman": "ba",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "叹",
+   "roman": "nage",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "同",
+   "roman": "ona",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "同じ时思い出して弾くよ",
+   "roman": "ona ji toki omo i da shi te dan ku yo",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "君が生きていたならそれでいい",
+   "roman": "kimi ga i ki te i ta na ra so re de i i",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "君だって仆だっていつかは",
+   "roman": "kimi da t te boku da t te i tsu ka wa",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "周りが死んだら悲しくて",
+   "roman": "shuu ri ga shi n da ra kana shi ku te",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "呪",
+   "roman": "noro",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "呪って恨んだ世界を",
+   "roman": "noro t te ha n da se kai o",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "命に嫌われている",
+   "roman": "inochi ni kira wa re te i ru",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "命を必死に抱えて生きて",
+   "roman": "inochi o hi sshi ni kaka e te i ki te",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "响",
+   "roman": "hibiki",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "嗤",
+   "roman": "wara",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "変わらず谁かがどこかで死ぬ",
+   "roman": "ka wa ra zu dare ka ga do ko ka de shi nu",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "変わらない事を繋いだ星空に",
+   "roman": "ka wa ra na i koto o tsuna i da hoshi zora ni",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "多",
+   "roman": "ta",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "多分こう言うよ",
+   "roman": "ta bun ko u i u yo",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "失",
+   "roman": "hitsu",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "失うことが怖くなるような",
+   "roman": "ushina u ko to ga kowa ku na ru yo u na",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "嫌",
+   "roman": "iya",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "嫌ってもらっても构わないや",
+   "roman": "kira t te mo ra t te mo kamawa wa na i ya",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "実际自分は死んでもよくて",
+   "roman": "mi sai ji bun wa shi n de mo yo ku te",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "寂しいなんて言叶で",
+   "roman": "sabi shi i na n te koto ba de",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "寂しいよ",
+   "roman": "sabi shi i yo",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "寂しくないよそこにいるから",
+   "roman": "sabi shi ku na i yo so ko ni i ru ka ra",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "射",
+   "roman": "sa",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "少",
+   "roman": "sho",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "少しずつ谛めて手放したんだ",
+   "roman": "suko shi zu tsu akira me te te bana shi ta n da",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "少年だった仆たちは",
+   "roman": "sho unen da t ta boku ta chi wa",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "年老いていつか枯れ叶のように",
+   "roman": "toshi o i te i tsu ka ka re ha no yo u ni",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "幸福の意味すらわからず",
+   "roman": "shi awase no i mi su ra wa ka ra zu",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "幸福も别れも爱情も友情も",
+   "roman": "shi awase mo waka re mo ai jou mo yuu jou mo",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "开",
+   "roman": "hira",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "强",
+   "roman": "tsuyo",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "强がって歌ったって",
+   "roman": "tsuyo ga t te uta t ta t te",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "弾くよ弾くよ",
+   "roman": "dan ku yo haji ku yo",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "心臓よ心臓よ",
+   "roman": "shinzo u yo shinzo u yo",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "必",
+   "roman": "hi",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "忘れはしない响け",
+   "roman": "wasu re ha shi na i hibiki ke",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "怖",
+   "roman": "kowa",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "恨んでくれないか君も",
+   "roman": "han n de ku re na i ka kimi mo",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "悲しくなるならそれでもいいなら",
+   "roman": "kana shi ku na ru na ra so re de mo i i na ra",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "悲しみが続く道を",
+   "roman": "kana shi mi ga tsuzu ku michi o",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "憎",
+   "roman": "niku",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "戯",
+   "roman": "ja",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "打",
+   "roman": "kuu",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "抱",
+   "roman": "kaka",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "振",
+   "roman": "fu",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "振り返ってももう见えない",
+   "roman": "fu ri kae t te mo mo u mi e na i",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "损",
+   "roman": "soko",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "敌",
+   "roman": "teki",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "旅は続くと思った",
+   "roman": "tabi wa tsuzu ku to omo t ta",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "旋",
+   "roman": "sen",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "无",
+   "roman": "mu",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "无駄を自覚して息をする",
+   "roman": "mu da o ji obo shi te iki o su ru",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "明日死んでしまうかもしれない",
+   "roman": "ashita shi n de shi ma u ka mo shi re na i",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "朝も夜も春も秋も",
+   "roman": "asa mo yoru mo haru mo aki mo",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "本当の别れなど知らない",
+   "roman": "hon tou no betsu re na do shi ra na i",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "本当はそういうことが歌いたい",
+   "roman": "hon tou ha so u i u ko to ga uta i ta i",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "朽",
+   "roman": "ku",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "杀",
+   "roman": "koro",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "杀してあがいて笑って抱えて",
+   "roman": "koroshi shi te a ga i te wara t te kaka e te",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "构",
+   "roman": "kamawa",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "枯れ叶のように朽ちてく",
+   "roman": "ka re ha no yo u ni kuchi chi te ku",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "梦というには马鹿みたいで",
+   "roman": "yume to i u ni wa bak a mi ta i de",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "梦も明日も何もいらない",
+   "roman": "yume mo ashita mo nani mo i ra na i",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "正しいものは正しくいなさい",
+   "roman": "「tada shi i mo no wa tada shi ku i na sa i",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "死にたいなんて言うなよ",
+   "roman": "「shi ni ta i na n te i u na yo",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "死にたくないなら生きていなさい",
+   "roman": "「shi ni ta ku na i na ra i ki te i na sa i",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "気づいたよ辞书に名もないような",
+   "roman": "ki zu i ta yo ji sho ni na mo na i yo u na",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "気まぐれに鸣り出す君のせいで",
+   "roman": "ki ma gu re ni na ri da su kimi no se i de",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "滑",
+   "roman": "ko",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "滑稽な梦の戯れで",
+   "roman": "ko kkei na yume no ja re de",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "爱してしまった",
+   "roman": "ai shi te shi ma t ta",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "爱する事を寂しくないよ",
+   "roman": "ai su ru koto o sabi shi ku na i yo",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "爱とか未来とか",
+   "roman": "ai to ka mi rai to ka",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "环",
+   "roman": "kan",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "生きてく理由はあるの",
+   "roman": "「i ki te ku ri yuu wa a ru no",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "生きて生きて生きて生きて生きろ",
+   "roman": "i ki te i ki te i ki te i ki te i ki ro",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "生きる意味なんて见出せず",
+   "roman": "i ki ru a ji na n te mi da se zu",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "电",
+   "roman": "den",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "画面の先では谁かが死んで",
+   "roman": "ga men no saki de wa dare ka ga shi n de",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "矛盾を抱えて生きてく",
+   "roman": "hoko tate o kaka e te i ki te ku",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "知ってたまるもんか",
+   "roman": "shi t te ta ma ru mo n ka",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "知らずに开いた心の穴が痛いよ",
+   "roman": "shi ra zu ni hira i ta kokoro no ana ga ita i yo",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "稽",
+   "roman": "kkei",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "穴开いた両目にあふれていく",
+   "roman": "ana hira i ta ryou me ni a fu re te i ku",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "笑いたい日々から退场",
+   "roman": "wara i ta i hibi ka ra tai jou",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "笑えない日々だけ観赏",
+   "roman": "wara e na i hibi da ke mi shou",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "答",
+   "roman": "kota",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "简",
+   "roman": "kan",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "简単に电波で流した",
+   "roman": "kan tan ni den pa de naga shi ta",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "简単に过去ばかり呪う",
+   "roman": "kan tan ni ka ko ba ka ri noro u",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "繋",
+   "roman": "tsuna",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "终",
+   "roman": "shu",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "终着地点で仆らはまた会える",
+   "roman": "shu uc hakuchi ten de boku ra ha ma ta a e ru",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "结局いつかは死んでいく",
+   "roman": "ke kkyoku i tsu ka wa shi n de i ku",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "美しい思い出があの日々が",
+   "roman": "utsuku shi i omo i de ga a no hibi ga",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "耳障りな言叶",
+   "roman": "mimi za ri na koto ba",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "脉",
+   "roman": "mya",
+   "source": "contrib:zjbenjamin",
+   "gloss_en": "vein, artery, vessel, duct"
+  },
+  {
+   "text": "臓",
+   "roman": "u",
+   "source": "contrib:zjbenjamin",
+   "gloss_en": "entrails"
+  },
+  {
+   "text": "自分が死んでもどうでもよくて",
+   "roman": "ji bun ga shi n de mo do u de mo yo ku te",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "表",
+   "roman": "hyou",
+   "source": "contrib:zjbenjamin",
+   "gloss_en": "surface; face (visible side of an object)"
+  },
+  {
+   "text": "覚めない梦を见ている",
+   "roman": "obo me na i yume o mi te i ru",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "见ろよこれが答えだ",
+   "roman": "「mi ro yo ko re ga kota e da",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "譲",
+   "roman": "yuzu",
+   "source": "contrib:zjbenjamin",
+   "gloss_en": "to allow, to permit, to yield, to concede"
+  },
+  {
+   "text": "证",
+   "roman": "shoume",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "谁かを嫌うこともファッションで",
+   "roman": "dare ka o kira u ko to mo f a s sh o n de",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "谁にも知られず朽ちていく",
+   "roman": "dare ni mo shi ra re zu ku chi te i ku",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "谁にも言えないことを増やした",
+   "roman": "dare ni mo i e na i ko to o zo ya shi ta",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "谁にも譲れない",
+   "roman": "dare ni mo yuzu re na i",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "谛",
+   "roman": "「akirame",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "谛めないで生きろよ",
+   "roman": "「akirame me na i de i ki ro yo",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "踏んでくれたならいいのに",
+   "roman": "fumi n de ku re ta na ra i i no ni",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "蹴",
+   "roman": "ke",
+   "source": "contrib:zjbenjamin",
+   "gloss": "子",
+   "gloss_en": "kick"
+  },
+  {
+   "text": "蹴とばして",
+   "roman": "ke to ba shi te",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "軽々しく命を见てる",
+   "roman": "karugaru shi ku inochi o mi te ru",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "軽々しく死にたいだとか",
+   "roman": "karugaru shi ku shi ni ta i da to ka",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "辉",
+   "roman": "kagaya",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "辉くのは过ぎた日",
+   "roman": "kagaya ku no wa su gi ta hi",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "辞",
+   "roman": "ji",
+   "source": "contrib:zjbenjamin",
+   "gloss": "语音",
+   "gloss_en": "speech"
+  },
+  {
+   "text": "过",
+   "roman": "ka",
+   "source": "contrib:zjbenjamin",
+   "gloss": "alternative form of 過"
+  },
+  {
+   "text": "返",
+   "roman": "kae",
+   "source": "contrib:zjbenjamin",
+   "gloss_en": "to come back, to return, to go back to"
+  },
+  {
+   "text": "远",
+   "roman": "too",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "远のいた天井に缒ってる",
+   "roman": "too no i ta ten jou ni sugaru t te ru",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "连れていこうあの歌を",
+   "roman": "tsure re te i ko u a no uta o",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "途",
+   "roman": "to",
+   "source": "contrib:zjbenjamin",
+   "gloss_en": "way; path; road"
+  },
+  {
+   "text": "途切れた想いを集め弾くよ",
+   "roman": "to gire re ta omo i o atsu me dan ku yo",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "金",
+   "roman": "kane",
+   "source": "contrib:zjbenjamin",
+   "gloss_en": "gold (Au)"
+  },
+  {
+   "text": "锐",
+   "roman": "e",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "锐利な刃物の深い伤より",
+   "roman": "e iri na ha mono no fuka i kizu yo ri",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "际",
+   "roman": "sai",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "障",
+   "roman": "za",
+   "source": "contrib:zjbenjamin",
+   "gloss_en": "damage, harm, hinder"
+  },
+  {
+   "text": "頼",
+   "roman": "tayo",
+   "source": "contrib:zjbenjamin",
+   "gloss_en": "request, rely"
+  },
+  {
+   "text": "马",
+   "roman": "bak",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "马鹿げてるよな",
+   "roman": "bak a ge te ru yo na",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "鸣",
+   "roman": "na",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "鹿",
+   "roman": "a",
+   "source": "contrib:zjbenjamin",
+   "gloss": "鹿",
+   "gloss_en": "deer"
   }
  ]
 }

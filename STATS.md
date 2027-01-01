@@ -2,8 +2,8 @@
 
 更新：2027-01-01 · [← 返回 README](README.md) · [最新抓包日志](logs/fetch/latest.md) · [Actions](https://github.com/rock-ttml/ttml-lexicon/actions/workflows/sync.yml)
 
-- 词表：106 种语言 · 148,004 条（去重）
-- 单字表：106 种语言 · 60,813 字（去重）
+- 词表：106 种语言 · 148,236 条（去重）
+- 单字表：106 种语言 · 60,892 字（去重）
 - 吴语：词表 3,077 条（多字词 87 · 单字条目 2,990）、单字表 9,668 字，五张分表合并去重（五表相加为 3,609 / 29,548，重复计数不作展示）
 - 覆盖：46/46 种注音语言，缺口 0 种（无）
 - 词表/单字表冲突：874 处（以词表为准，逐步核对）
@@ -31,9 +31,9 @@
 | 普通话 | `zh` | 3,000 | [data/zh.json](data/zh.json) |
 | 白俄罗斯语 | `be` | 2,999 | [data/be.json](data/be.json) |
 | 马其顿语 | `mk` | 2,999 | [data/mk.json](data/mk.json) |
+| 日语 | `ja` | 2,988 | [data/ja.json](data/ja.json) |
 | 印地语 | `hi` | 2,876 | [data/hi.json](data/hi.json) |
 | 冰岛语 | `is` | 2,819 | [data/is.json](data/is.json) |
-| 日语 | `ja` | 2,756 | [data/ja.json](data/ja.json) |
 | 乌克兰语 | `uk` | 2,686 | [data/uk.json](data/uk.json) |
 | 巴斯克语 | `eu` | 2,521 | [data/eu.json](data/eu.json) |
 | 印尼语 | `id` | 2,469 | [data/id.json](data/id.json) |
@@ -133,7 +133,7 @@
 | 四川话 | `sichuan` | 4,151 | [data/char/sichuan.json](data/char/sichuan.json) |
 | 赣语 | `gan` | 3,867 | [data/char/gan.json](data/char/gan.json) |
 | 蛮讲话（温州泰顺） | `manjiang` | 3,565 | [data/char/manjiang.json](data/char/manjiang.json) |
-| 日语 | `ja` | 1,939 | [data/char/ja.json](data/char/ja.json) |
+| 日语 | `ja` | 2,018 | [data/char/ja.json](data/char/ja.json) |
 | 韩语 | `ko` | 230 | [data/char/ko.json](data/char/ko.json) |
 | 闽南语 | `nan` | 220 | [data/char/nan.json](data/char/nan.json) |
 | 越南语 | `vi` | 160 | [data/char/vi.json](data/char/vi.json) |

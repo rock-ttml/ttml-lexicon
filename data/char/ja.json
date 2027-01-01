@@ -1,7 +1,7 @@
 {
  "lang": "ja",
  "name": "日语",
- "count": 1939,
+ "count": 2018,
  "source": "工具内置假名表+汉字读音兜底表",
  "entries": [
   {
@@ -11636,6 +11636,480 @@
    "text": "黄",
    "roman": [
     "ki"
+   ]
+  },
+  {
+   "text": "ァ",
+   "roman": [
+    "a"
+   ]
+  },
+  {
+   "text": "エ",
+   "roman": [
+    "e"
+   ]
+  },
+  {
+   "text": "カ",
+   "roman": [
+    "ka"
+   ]
+  },
+  {
+   "text": "ク",
+   "roman": [
+    "ku"
+   ]
+  },
+  {
+   "text": "ゴ",
+   "roman": [
+    "go"
+   ]
+  },
+  {
+   "text": "タ",
+   "roman": [
+    "ta"
+   ]
+  },
+  {
+   "text": "ッ",
+   "roman": [
+    "s"
+   ]
+  },
+  {
+   "text": "ド",
+   "roman": [
+    "do"
+   ]
+  },
+  {
+   "text": "ネ",
+   "roman": [
+    "ne"
+   ]
+  },
+  {
+   "text": "プ",
+   "roman": [
+    "pu"
+   ]
+  },
+  {
+   "text": "ボ",
+   "roman": [
+    "bo"
+   ]
+  },
+  {
+   "text": "ョ",
+   "roman": [
+    "o"
+   ]
+  },
+  {
+   "text": "ラ",
+   "roman": [
+    "ra"
+   ]
+  },
+  {
+   "text": "书",
+   "roman": [
+    "sho"
+   ]
+  },
+  {
+   "text": "买",
+   "roman": [
+    "ka"
+   ]
+  },
+  {
+   "text": "产",
+   "roman": [
+    "san"
+   ]
+  },
+  {
+   "text": "付",
+   "roman": [
+    "tsu"
+   ]
+  },
+  {
+   "text": "优",
+   "roman": [
+    "yasa"
+   ]
+  },
+  {
+   "text": "伤",
+   "roman": [
+    "kizu"
+   ]
+  },
+  {
+   "text": "切",
+   "roman": [
+    "gire"
+   ]
+  },
+  {
+   "text": "别",
+   "roman": [
+    "betsu"
+   ]
+  },
+  {
+   "text": "単",
+   "roman": [
+    "tan"
+   ]
+  },
+  {
+   "text": "友",
+   "roman": [
+    "yuu"
+   ]
+  },
+  {
+   "text": "叶",
+   "roman": [
+    "ba"
+   ]
+  },
+  {
+   "text": "叹",
+   "roman": [
+    "nage"
+   ]
+  },
+  {
+   "text": "同",
+   "roman": [
+    "ona"
+   ]
+  },
+  {
+   "text": "呪",
+   "roman": [
+    "noro"
+   ]
+  },
+  {
+   "text": "响",
+   "roman": [
+    "hibiki"
+   ]
+  },
+  {
+   "text": "嗤",
+   "roman": [
+    "wara"
+   ]
+  },
+  {
+   "text": "多",
+   "roman": [
+    "ta"
+   ]
+  },
+  {
+   "text": "失",
+   "roman": [
+    "hitsu"
+   ]
+  },
+  {
+   "text": "嫌",
+   "roman": [
+    "iya"
+   ]
+  },
+  {
+   "text": "射",
+   "roman": [
+    "sa"
+   ]
+  },
+  {
+   "text": "少",
+   "roman": [
+    "sho"
+   ]
+  },
+  {
+   "text": "开",
+   "roman": [
+    "hira"
+   ]
+  },
+  {
+   "text": "强",
+   "roman": [
+    "tsuyo"
+   ]
+  },
+  {
+   "text": "必",
+   "roman": [
+    "hi"
+   ]
+  },
+  {
+   "text": "怖",
+   "roman": [
+    "kowa"
+   ]
+  },
+  {
+   "text": "憎",
+   "roman": [
+    "niku"
+   ]
+  },
+  {
+   "text": "戯",
+   "roman": [
+    "ja"
+   ]
+  },
+  {
+   "text": "打",
+   "roman": [
+    "kuu"
+   ]
+  },
+  {
+   "text": "抱",
+   "roman": [
+    "kaka"
+   ]
+  },
+  {
+   "text": "振",
+   "roman": [
+    "fu"
+   ]
+  },
+  {
+   "text": "损",
+   "roman": [
+    "soko"
+   ]
+  },
+  {
+   "text": "敌",
+   "roman": [
+    "teki"
+   ]
+  },
+  {
+   "text": "旋",
+   "roman": [
+    "sen"
+   ]
+  },
+  {
+   "text": "无",
+   "roman": [
+    "mu"
+   ]
+  },
+  {
+   "text": "朽",
+   "roman": [
+    "ku"
+   ]
+  },
+  {
+   "text": "杀",
+   "roman": [
+    "koro"
+   ]
+  },
+  {
+   "text": "构",
+   "roman": [
+    "kamawa"
+   ]
+  },
+  {
+   "text": "滑",
+   "roman": [
+    "ko"
+   ]
+  },
+  {
+   "text": "环",
+   "roman": [
+    "kan"
+   ]
+  },
+  {
+   "text": "电",
+   "roman": [
+    "den"
+   ]
+  },
+  {
+   "text": "稽",
+   "roman": [
+    "kkei"
+   ]
+  },
+  {
+   "text": "答",
+   "roman": [
+    "kota"
+   ]
+  },
+  {
+   "text": "简",
+   "roman": [
+    "kan"
+   ]
+  },
+  {
+   "text": "繋",
+   "roman": [
+    "tsuna"
+   ]
+  },
+  {
+   "text": "终",
+   "roman": [
+    "shu"
+   ]
+  },
+  {
+   "text": "脉",
+   "roman": [
+    "mya"
+   ]
+  },
+  {
+   "text": "臓",
+   "roman": [
+    "u"
+   ]
+  },
+  {
+   "text": "表",
+   "roman": [
+    "hyou"
+   ]
+  },
+  {
+   "text": "譲",
+   "roman": [
+    "yuzu"
+   ]
+  },
+  {
+   "text": "证",
+   "roman": [
+    "shoume"
+   ]
+  },
+  {
+   "text": "谛",
+   "roman": [
+    "「akirame"
+   ]
+  },
+  {
+   "text": "蹴",
+   "roman": [
+    "ke"
+   ]
+  },
+  {
+   "text": "辉",
+   "roman": [
+    "kagaya"
+   ]
+  },
+  {
+   "text": "辞",
+   "roman": [
+    "ji"
+   ]
+  },
+  {
+   "text": "过",
+   "roman": [
+    "ka"
+   ]
+  },
+  {
+   "text": "返",
+   "roman": [
+    "kae"
+   ]
+  },
+  {
+   "text": "远",
+   "roman": [
+    "too"
+   ]
+  },
+  {
+   "text": "途",
+   "roman": [
+    "to"
+   ]
+  },
+  {
+   "text": "金",
+   "roman": [
+    "kane"
+   ]
+  },
+  {
+   "text": "锐",
+   "roman": [
+    "e"
+   ]
+  },
+  {
+   "text": "际",
+   "roman": [
+    "sai"
+   ]
+  },
+  {
+   "text": "障",
+   "roman": [
+    "za"
+   ]
+  },
+  {
+   "text": "頼",
+   "roman": [
+    "tayo"
+   ]
+  },
+  {
+   "text": "马",
+   "roman": [
+    "bak"
+   ]
+  },
+  {
+   "text": "鸣",
+   "roman": [
+    "na"
+   ]
+  },
+  {
+   "text": "鹿",
+   "roman": [
+    "a"
    ]
   }
  ]
