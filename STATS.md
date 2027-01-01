@@ -2,7 +2,7 @@
 
 更新：2027-01-01 · [← 返回 README](README.md) · [最新抓包日志](logs/fetch/latest.md) · [Actions](https://github.com/rock-ttml/ttml-lexicon/actions/workflows/sync.yml)
 
-- 词表：117 种语言 · 159,040 条（去重）
+- 词表：117 种语言 · 159,068 条（去重）
 - 单字表：117 种语言 · 61,343 字（去重）
 - 吴语：词表 3,077 条（多字词 87 · 单字条目 2,990）、单字表 9,668 字，五张分表合并去重（五表相加为 3,609 / 29,548，重复计数不作展示）
 - 覆盖：46/46 种注音语言，缺口 0 种（无）
@@ -48,14 +48,14 @@
 | 信德语 | `sd` | 1,547 | [data/sd.json](data/sd.json) |
 | 越南语 | `vi` | 1,534 | [data/vi.json](data/vi.json) |
 | 纳瓦霍语 | `nv` | 1,531 | [data/nv.json](data/nv.json) |
+| 西班牙语 | `es` | 1,526 | [data/es.json](data/es.json) |
 | 瑞典语 | `sv` | 1,526 | [data/sv.json](data/sv.json) |
-| 法语 | `fr` | 1,517 | [data/fr.json](data/fr.json) |
+| 法语 | `fr` | 1,519 | [data/fr.json](data/fr.json) |
 | 维吾尔语 | `ug` | 1,513 | [data/ug.json](data/ug.json) |
 | 保加利亚语 | `bg` | 1,500 | [data/bg.json](data/bg.json) |
 | 捷克语 | `cs` | 1,500 | [data/cs.json](data/cs.json) |
 | 丹麦语 | `da` | 1,500 | [data/da.json](data/da.json) |
 | 德语 | `de` | 1,500 | [data/de.json](data/de.json) |
-| 西班牙语 | `es` | 1,500 | [data/es.json](data/es.json) |
 | 波斯语 | `fa` | 1,500 | [data/fa.json](data/fa.json) |
 | 芬兰语 | `fi` | 1,500 | [data/fi.json](data/fi.json) |
 | 匈牙利语 | `hu` | 1,500 | [data/hu.json](data/hu.json) |

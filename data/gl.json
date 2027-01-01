@@ -908,7 +908,8 @@
   {
    "text": "a",
    "roman": "a",
-   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）"
+   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）",
+   "gloss_en": "to, toward; indicating direction of motion"
   },
   {
    "text": "b",
@@ -928,7 +929,9 @@
   {
    "text": "e",
    "roman": "e",
-   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）"
+   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）",
+   "gloss": "其他",
+   "gloss_en": "and"
   },
   {
    "text": "f",
@@ -963,7 +966,9 @@
   {
    "text": "o",
    "roman": "o",
-   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）"
+   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）",
+   "gloss": "单一的男性单一的定义",
+   "gloss_en": "masculine singular definite article; the"
   },
   {
    "text": "p",
@@ -988,7 +993,8 @@
   {
    "text": "u",
    "roman": "u",
-   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）"
+   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）",
+   "gloss_en": "The twentieth letter of the Galician alphabet, written in the Latin script."
   },
   {
    "text": "v",
@@ -1026,13 +1032,14 @@
    "text": "coca",
    "roman": "coca",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss_en": "coca (plant)"
+   "gloss_en": "cockatrice, in Galician folklore a water creature"
   },
   {
    "text": "pito",
    "roman": "pito",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss_en": "whistle (instrument)"
+   "gloss_en": "chick",
+   "gloss": "子"
   },
   {
    "text": "tío",
@@ -1051,7 +1058,8 @@
    "text": "francés",
    "roman": "frances",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss_en": "blowjob"
+   "gloss_en": "French",
+   "gloss": "法国语"
   },
   {
    "text": "chulo",
@@ -1069,7 +1077,8 @@
    "text": "meco",
    "roman": "meco",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss_en": "a person from O Grove"
+   "gloss_en": "one-eyed",
+   "gloss": "一眼的"
   },
   {
    "text": "tía",
@@ -1101,7 +1110,8 @@
    "text": "chato",
    "roman": "chato",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss_en": "low cup for drinking wine"
+   "gloss_en": "flat",
+   "gloss": "平"
   },
   {
    "text": "tele",
@@ -1191,13 +1201,14 @@
    "text": "aquel",
    "roman": "aquel",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss_en": "je ne sais quoi, an imprecise positive quality"
+   "gloss_en": "that (far from the speaker and listener)"
   },
   {
    "text": "tipo",
    "roman": "tipo",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss_en": "guy, fellow, fella, dude, bloke (UK), chap (UK)"
+   "gloss_en": "type",
+   "gloss": "类型"
   },
   {
    "text": "mol",
@@ -1210,7 +1221,8 @@
    "text": "testo",
    "roman": "testo",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss_en": "hard; stiff; tight"
+   "gloss_en": "skull",
+   "gloss": "头骨"
   },
   {
    "text": "gratis",
@@ -1480,7 +1492,8 @@
    "text": "sela",
    "roman": "sela",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss_en": "inflection of selar:"
+   "gloss_en": "saddle",
+   "gloss": "子"
   },
   {
    "text": "euro",
@@ -1838,7 +1851,8 @@
    "text": "habitual",
    "roman": "habitual",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss_en": "habitual"
+   "gloss_en": "common",
+   "gloss": "常见"
   },
   {
    "text": "anterior",
@@ -2159,7 +2173,7 @@
    "text": "saia",
    "roman": "saia",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss_en": "inflection of saír:"
+   "gloss_en": "long skirt (women's clothing)"
   },
   {
    "text": "deem",
@@ -2196,7 +2210,7 @@
    "text": "español",
    "roman": "espanol",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss_en": "Spaniard (man)"
+   "gloss_en": "Spanish; pertaining to Spain, its people, culture, or language"
   },
   {
    "text": "viña",
@@ -2357,7 +2371,7 @@
    "text": "canal",
    "roman": "canal",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss_en": "canal"
+   "gloss_en": "fish-weir; place or installation for fishing, on a river"
   },
   {
    "text": "legal",
@@ -2894,7 +2908,8 @@
    "text": "lunar",
    "roman": "lunar",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss_en": "lunar"
+   "gloss_en": "mole, birthmark",
+   "gloss": "子，出生标志"
   },
   {
    "text": "idea",
@@ -3362,7 +3377,8 @@
    "text": "bar",
    "roman": "bar",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss_en": "bar (unit of pressure)"
+   "gloss_en": "bar, coffee shop, café, pub (an establishment where refreshments and alcohol drinks are served)",
+   "gloss": "酒吧，咖啡馆，酒吧 (提供清和酒精饮料的机构)"
   },
   {
    "text": "rectangular",
@@ -3844,7 +3860,7 @@
    "text": "libra",
    "roman": "libra",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss_en": "Libra (someone with the Libra star sign)"
+   "gloss_en": "English or American pound, a unit of mass equivalent to 453.6 g"
   },
   {
    "text": "serra",
@@ -4491,7 +4507,7 @@
    "text": "superficial",
    "roman": "superficial",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss_en": "superficial"
+   "gloss_en": "surficial; of the surface"
   },
   {
    "text": "amen",
@@ -4795,7 +4811,7 @@
    "text": "paxaro",
    "roman": "paxaro",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss_en": "an astute man"
+   "gloss_en": "bird, specifically a passeriform (perching) bird"
   },
   {
    "text": "olla",
@@ -5145,7 +5161,7 @@
    "text": "catalán",
    "roman": "catalan",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss_en": "Catalan; the language of Catalonia"
+   "gloss_en": "Catalan (of, from or relating to Catalonia)"
   },
   {
    "text": "babe",
@@ -5348,7 +5364,7 @@
    "text": "húngara",
    "roman": "hungara",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss_en": "female equivalent of húngaro"
+   "gloss_en": "feminine singular of húngaro"
   },
   {
    "text": "refute",
@@ -5608,7 +5624,7 @@
    "text": "trema",
    "roman": "trema",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss_en": "inflection of tremar:"
+   "gloss_en": "quaking bog (place with a wet spongy ground, sometimes too soft for walking)"
   },
   {
    "text": "ave",
@@ -5834,7 +5850,7 @@
    "text": "pinta",
    "roman": "pinta",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss_en": "inflection of pintar:"
+   "gloss_en": "feminine singular of pinto"
   },
   {
    "text": "lace",
@@ -5956,7 +5972,7 @@
    "text": "fresco",
    "roman": "fresco",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss_en": "fresh, recent, young, rested"
+   "gloss_en": "cool moderate or refreshing state of cold"
   },
   {
    "text": "cereal",
@@ -6296,13 +6312,13 @@
    "text": "polo",
    "roman": "polo",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss_en": "chick (young bird, especially a chicken)"
+   "gloss_en": "contraction of por (“through/by/for”) + o m sg (“the”)"
   },
   {
    "text": "pela",
    "roman": "pela",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss_en": "peel"
+   "gloss_en": "lump, dollop, mass (of butter, grease, lard)"
   },
   {
    "text": "sacar",
@@ -6361,7 +6377,7 @@
    "text": "leu",
    "roman": "leu",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss_en": "leu"
+   "gloss_en": "third-person singular preterite indicative of ler"
   },
   {
    "text": "relax",
@@ -6400,7 +6416,7 @@
    "text": "circular",
    "roman": "circular",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss_en": "circular"
+   "gloss_en": "circular letter (official communication distributed to interested parties)"
   },
   {
    "text": "rural",
@@ -6425,7 +6441,7 @@
    "text": "virtuosa",
    "roman": "virtuosa",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss_en": "female equivalent of virtuoso"
+   "gloss_en": "feminine singular of virtuoso"
   },
   {
    "text": "virtuoso",
@@ -6888,7 +6904,7 @@
    "text": "volta",
    "roman": "volta",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss_en": "inflection of voltar:"
+   "gloss_en": "turnaround"
   },
   {
    "text": "areal",
@@ -7042,7 +7058,7 @@
    "text": "ulna",
    "roman": "ulna",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss_en": "ulna"
+   "gloss_en": "cubit (unit of length)"
   },
   {
    "text": "pretender",
@@ -7318,7 +7334,7 @@
    "text": "cana",
    "roman": "cana",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss_en": "white or gray hair"
+   "gloss_en": "cane, reed (any plant with a fibrous, elongated stalk, such as a sugarcane or bamboo)"
   },
   {
    "text": "diverso",
@@ -7503,7 +7519,8 @@
    "text": "grade",
    "roman": "grade",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss_en": "inflection of gradar:"
+   "gloss_en": "cage",
+   "gloss": "子"
   },
   {
    "text": "incentivar",
@@ -7645,7 +7662,7 @@
    "text": "frontal",
    "roman": "frontal",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss_en": "frontal"
+   "gloss_en": "the frontal bone"
   },
   {
    "text": "hebreo",
@@ -7858,7 +7875,7 @@
    "text": "barra",
    "roman": "barra",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss_en": "sandbank"
+   "gloss_en": "loft or platform, usually inside the house or the stables, used for storing items"
   },
   {
    "text": "topa",
@@ -8106,7 +8123,7 @@
    "text": "italiana",
    "roman": "italiana",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss_en": "female equivalent of italiano"
+   "gloss_en": "feminine singular of italiano"
   },
   {
    "text": "console",
@@ -8193,7 +8210,7 @@
    "text": "meu",
    "roman": "meu",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss_en": "man; dude; pal; bro"
+   "gloss_en": "First-person singular possessive determiner."
   },
   {
    "text": "bozo",
@@ -8625,7 +8642,7 @@
    "text": "copia",
    "roman": "copia",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss_en": "inflection of copiar:"
+   "gloss_en": "copy (result of copying; an identical duplication)"
   },
   {
    "text": "mais",
@@ -8684,7 +8701,8 @@
    "text": "sé",
    "roman": "se",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss_en": "see; cathedral"
+   "gloss_en": "second-person singular imperative of ser",
+   "gloss": "ser 的第二人称单数形式"
   },
   {
    "text": "neta",
@@ -8717,7 +8735,7 @@
    "text": "tremor",
    "roman": "tremor",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss_en": "tremor"
+   "gloss_en": "agitation"
   },
   {
    "text": "inimigo",
@@ -8769,7 +8787,7 @@
    "text": "lida",
    "roman": "lida",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss_en": "inflection of lidar:"
+   "gloss_en": "feminine singular of lido"
   },
   {
    "text": "mofo",
@@ -10046,7 +10064,7 @@
    "text": "dita",
    "roman": "dita",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss_en": "bliss"
+   "gloss_en": "feminine singular of dito"
   },
   {
    "text": "centro",
@@ -10154,7 +10172,7 @@
    "text": "corre",
    "roman": "corre",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss_en": "inflection of correr:"
+   "gloss_en": "twisted twig (usually wicker or other flexible wood) used for binding of for making baskets"
   },
   {
    "text": "atmosfera",
@@ -10188,7 +10206,7 @@
    "text": "presente",
    "roman": "presente",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss_en": "present, the current time or moment"
+   "gloss_en": "pertaining to the current time; present"
   },
   {
    "text": "traduce",
@@ -10212,7 +10230,7 @@
    "text": "mata",
    "roman": "mata",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss_en": "kill (act of killing)"
+   "gloss_en": "forest, woodland"
   },
   {
    "text": "meta",
@@ -10354,7 +10372,7 @@
    "text": "zorra",
    "roman": "zorra",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss_en": "sled, sledge for hauling loads"
+   "gloss_en": "feminine singular of zorro"
   },
   {
    "text": "número",
@@ -10424,7 +10442,7 @@
    "text": "reproducible",
    "roman": "reproducible",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss_en": "reproducible"
+   "gloss_en": "playable (capable of being to play a song)"
   },
   {
    "text": "reproduce",
@@ -11194,7 +11212,7 @@
    "text": "indonesia",
    "roman": "indonesia",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss_en": "female equivalent of indonesio"
+   "gloss_en": "feminine singular of indonesio"
   },
   {
    "text": "ecuador",
@@ -11206,7 +11224,7 @@
    "text": "eritrea",
    "roman": "eritrea",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss_en": "female equivalent of eritreo"
+   "gloss_en": "feminine singular of eritreo"
   },
   {
    "text": "cu",
@@ -11233,7 +11251,7 @@
    "text": "siria",
    "roman": "siria",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss_en": "female equivalent of sirio"
+   "gloss_en": "feminine singular of sirio"
   },
   {
    "text": "mo",
@@ -11427,7 +11445,7 @@
    "text": "bebida",
    "roman": "bebida",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss_en": "drink (any beverage)"
+   "gloss_en": "feminine singular of bebido"
   },
   {
    "text": "cambio",
@@ -11522,7 +11540,7 @@
    "text": "lamia",
    "roman": "lamia",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss_en": "iron rim or tyre of a cart's wheel"
+   "gloss_en": "lamia (a monster preying upon human beings, who sucked the blood of children, often described as having the head and bre"
   },
   {
    "text": "magnolia",
@@ -11679,7 +11697,7 @@
    "text": "indiana",
    "roman": "indiana",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss_en": "female equivalent of indiano"
+   "gloss_en": "feminine singular of indiano"
   },
   {
    "text": "así",
@@ -11717,7 +11735,8 @@
    "text": "busca",
    "roman": "busca",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss_en": "inflection of buscar:"
+   "gloss_en": "search",
+   "gloss": "搜索"
   },
   {
    "text": "vivo",
@@ -11758,7 +11777,7 @@
    "text": "americana",
    "roman": "americana",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss_en": "female equivalent of americano"
+   "gloss_en": "feminine singular of americano"
   },
   {
    "text": "americano",
@@ -11783,7 +11802,7 @@
    "text": "ría",
    "roman": "ria",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss_en": "inflection of rir:"
+   "gloss_en": "Geographical coastal landform where a river valley is partially subducted under the sea level; similar to a firth, altho"
   },
   {
    "text": "detective",
@@ -12039,7 +12058,7 @@
    "text": "filipino",
    "roman": "filipino",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss_en": "Filipino"
+   "gloss_en": "Filipino (person)"
   },
   {
    "text": "vala",
@@ -12201,7 +12220,7 @@
    "text": "textual",
    "roman": "textual",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss_en": "textual"
+   "gloss_en": "verbatim, word-for-word"
   },
   {
    "text": "manque",
@@ -12325,7 +12344,7 @@
    "text": "cepa",
    "roman": "cepa",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss_en": "inflection of cepar:"
+   "gloss_en": "stump; also the trunk of a living tree that has suffered many prunings"
   },
   {
    "text": "soñar",
@@ -12401,7 +12420,7 @@
    "text": "suspense",
    "roman": "suspense",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss_en": "suspense"
+   "gloss_en": "thriller"
   },
   {
    "text": "cincuenta",
@@ -12451,7 +12470,7 @@
    "text": "crónica",
    "roman": "cronica",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss_en": "chronicle"
+   "gloss_en": "feminine singular of crónico"
   },
   {
    "text": "violoncello",
@@ -12624,7 +12643,7 @@
    "text": "novena",
    "roman": "novena",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss_en": "novena"
+   "gloss_en": "feminine singular of noveno"
   },
   {
    "text": "lê",
@@ -13035,7 +13054,7 @@
    "text": "asa",
    "roman": "asa",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss_en": "inflection of asar:"
+   "gloss_en": "handle (of a container)"
   },
   {
    "text": "incendie",
@@ -13198,7 +13217,7 @@
    "text": "fecha",
    "roman": "fecha",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss_en": "inflection of fechar:"
+   "gloss_en": "gulp, sip"
   },
   {
    "text": "violencia",
@@ -13283,7 +13302,7 @@
    "text": "ataque",
    "roman": "ataque",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss_en": "inflection of atacar:"
+   "gloss_en": "attack (an attempt to damage an opponent or enemy)"
   },
   {
    "text": "protesta",
@@ -15076,7 +15095,8 @@
    "text": "tortura",
    "roman": "tortura",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss_en": "inflection of torturar:"
+   "gloss_en": "torture (intentional causing of somebody's experiencing agony)",
+   "gloss": "酷刑 (故意造成某人遭受痛苦)"
   },
   {
    "text": "tropa",
@@ -15268,7 +15288,7 @@
    "text": "marcar",
    "roman": "marcar",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss_en": "to mark, put a mark"
+   "gloss_en": "to demarcate, delimit"
   },
   {
    "text": "disparar",
@@ -15701,7 +15721,7 @@
    "text": "santa",
    "roman": "santa",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss_en": "female equivalent of santo"
+   "gloss_en": "feminine singular of santo"
   },
   {
    "text": "dobra",
@@ -15947,7 +15967,7 @@
    "text": "costal",
    "roman": "costal",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss_en": "costal"
+   "gloss_en": "sack used for carrying loads at the back"
   },
   {
    "text": "peixe",
@@ -15971,7 +15991,7 @@
    "text": "pinto",
    "roman": "pinto",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss_en": "mottled, variegated"
+   "gloss_en": "a spotted variety of Ballan wrasse (Labrus bergylta), locally considered a different species"
   },
   {
    "text": "rama",
@@ -16016,7 +16036,8 @@
    "text": "librar",
    "roman": "librar",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss_en": "to balance, equilibrate"
+   "gloss_en": "to empty",
+   "gloss": "清空"
   },
   {
    "text": "imposible",
@@ -16164,7 +16185,7 @@
    "text": "galego",
    "roman": "galego",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss_en": "the Galician language"
+   "gloss_en": "Galician (pertaining to Galicia or the Galician language)"
   },
   {
    "text": "magistral",
@@ -16247,7 +16268,7 @@
    "text": "rico",
    "roman": "rico",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss_en": "a rich person"
+   "gloss_en": "powerful, noble"
   },
   {
    "text": "cate",
@@ -16460,7 +16481,7 @@
    "text": "mozo",
    "roman": "mozo",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss_en": "young; younger"
+   "gloss_en": "boy; teenager; young man; single man"
   },
   {
    "text": "rece",
@@ -16535,7 +16556,7 @@
    "text": "obra",
    "roman": "obra",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss_en": "inflection of obrar:"
+   "gloss_en": "work, labor, the action of toiling or working"
   },
   {
    "text": "ópera",
@@ -16877,7 +16898,8 @@
    "text": "vacío",
    "roman": "vacio",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss_en": "flank"
+   "gloss_en": "empty",
+   "gloss": "没有任何东西"
   },
   {
    "text": "vagabundear",
@@ -16902,7 +16924,7 @@
    "text": "vagar",
    "roman": "vagar",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss_en": "time; occasion, opportunity"
+   "gloss_en": "to be vacant or void"
   },
   {
    "text": "vagón",
@@ -17140,7 +17162,7 @@
    "text": "parietal",
    "roman": "parietal",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss_en": "the parietal bone"
+   "gloss_en": "parietal, pertaining to the parietal region of the head"
   },
   {
    "text": "letra",
@@ -17549,7 +17571,7 @@
    "text": "fura",
    "roman": "fura",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss_en": "inflection of furar:"
+   "gloss_en": "mortise (a hole that is made to receive a tenon)"
   },
   {
    "text": "picar",
@@ -17833,7 +17855,7 @@
    "text": "coito",
    "roman": "coito",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss_en": "coitus, intercourse"
+   "gloss_en": "baked, cooked"
   },
   {
    "text": "intestinal",
@@ -17922,7 +17944,7 @@
    "text": "ripa",
    "roman": "ripa",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss_en": "flax ripple"
+   "gloss_en": "lath; one of many little boards placed over the rafters for sustaining the roof tiles"
   },
   {
    "text": "fames",
@@ -18082,13 +18104,13 @@
    "text": "vinda",
    "roman": "vinda",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss_en": "arrival"
+   "gloss_en": "feminine singular of vindo"
   },
   {
    "text": "malva",
    "roman": "malva",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss_en": "inflection of malvar:"
+   "gloss_en": "mallow (any plant of the family Malvaceae)"
   },
   {
    "text": "suspire",
@@ -18348,7 +18370,7 @@
    "text": "cava",
    "roman": "cava",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss_en": "inflection of cavar:"
+   "gloss_en": "digging, hoeing the ground"
   },
   {
    "text": "cardo",
@@ -18890,7 +18912,7 @@
    "text": "marra",
    "roman": "marra",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss_en": "inflection of marrar:"
+   "gloss_en": "maul, sledgehammer"
   },
   {
    "text": "vestir",
@@ -18916,7 +18938,7 @@
    "text": "talla",
    "roman": "talla",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss_en": "inflection of tallar:"
+   "gloss_en": "carving, make, cut"
   },
   {
    "text": "tallar",
@@ -19117,13 +19139,13 @@
    "text": "sarda",
    "roman": "sarda",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss_en": "female equivalent of sardo"
+   "gloss_en": "feminine singular of sardo"
   },
   {
    "text": "sardo",
    "roman": "sardo",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss_en": "Sardinian (language)"
+   "gloss_en": "Sardinian (of, from or relating to Sardinia, Italy)"
   },
   {
    "text": "canella",
@@ -19147,7 +19169,7 @@
    "text": "fina",
    "roman": "fina",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss_en": "inflection of finar:"
+   "gloss_en": "feminine singular of fino"
   },
   {
    "text": "detrás",
@@ -19338,7 +19360,7 @@
    "text": "menta",
    "roman": "menta",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss_en": "whelk (Buccinum undatum)"
+   "gloss_en": "mint (any plant in the genus Mentha in the family Lamiaceae)"
   },
   {
    "text": "noz",
@@ -19448,7 +19470,7 @@
    "text": "relo",
    "roman": "relo",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss_en": "mole cricket (Gryllotalpa gryllotalpa)"
+   "gloss_en": "ripple or hackle"
   },
   {
    "text": "romana",
@@ -19904,7 +19926,7 @@
    "text": "dura",
    "roman": "dura",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss_en": "inflection of durar:"
+   "gloss_en": "feminine singular of duro"
   },
   {
    "text": "volva",
@@ -19966,7 +19988,7 @@
    "text": "calza",
    "roman": "calza",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss_en": "inflection of calzar:"
+   "gloss_en": "breeches, hoses"
   },
   {
    "text": "polémico",
@@ -20009,7 +20031,7 @@
    "text": "patín",
    "roman": "patin",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss_en": "skate, roller skate"
+   "gloss_en": "terrace in a house which is acceded through an exterior staircase and that opens to the upper floor"
   },
   {
    "text": "fans",
@@ -20169,7 +20191,7 @@
    "text": "lera",
    "roman": "lera",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss_en": "kind of short cloak made of felt"
+   "gloss_en": "first/third-person singular pluperfect indicative of ler"
   },
   {
    "text": "descrição",
@@ -20250,7 +20272,7 @@
    "text": "negra",
    "roman": "negra",
    "source": "wiktionary-kaikki-cc-by-sa",
-   "gloss_en": "female equivalent of negro"
+   "gloss_en": "feminine singular of negro"
   },
   {
    "text": "chupa",

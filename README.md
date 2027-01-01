@@ -12,7 +12,7 @@
 <!-- lexicon-auto:start -->
 ## 词库一览
 
-**159,040** 条词表（去重） · **61,343** 字单字表（去重） · 覆盖 **46/46** 种语言 · 更新 2027-01-01
+**159,068** 条词表（去重） · **61,343** 字单字表（去重） · 覆盖 **46/46** 种语言 · 更新 2027-01-01
 
 ### 最近新增
 
@@ -20,20 +20,20 @@
 
 | 原文 | 翻译 | 音译 | 语言 |
 | --- | --- | --- | --- |
-| Y | — | y | 法⁠语 |
-| в | — | v | 俄⁠语 |
-| г | — | g | 俄⁠语 |
-| е | — | e | 俄⁠语 |
-| з | — | z | 俄⁠语 |
-| к | — | k | 俄⁠语 |
-| н | — | n | 俄⁠语 |
-| о | — | o | 俄⁠语 |
-| п | — | p | 俄⁠语 |
-| р | — | r | 俄⁠语 |
+| Ajá | — | a j a | 西⁠班⁠牙⁠语 |
+| Asíquevamosaromper | — | a si q u e v a m os r o m pe r | 西⁠班⁠牙⁠语 |
+| Botellasparaarribaasí | — | b o tell as p a r a a r r i ba as i | 西⁠班⁠牙⁠语 |
+| Esotropaloy¡blam | — | e s o t r o p al o y b la m | 西⁠班⁠牙⁠语 |
+| Estafiestanotienefin | — | e s ta f i es ta n o ti en e f i n | 西⁠班⁠牙⁠语 |
+| FranciaColombia | — | f r a n c i a c o l o m bi a | 西⁠班⁠牙⁠语 |
+| Hagomúsicaqueentretiene | — | h ago musica q u e en t re ti en e | 西⁠班⁠牙⁠语 |
+| JBalvinWillyWilliam | — | j b al vi n w i l l y w i l l i a m | 西⁠班⁠牙⁠语 |
+| Lalalalala | — | l a - la - la la - la | 西⁠班⁠牙⁠语 |
+| M | — | m | 西⁠班⁠牙⁠语 |
 
 ### 优化变化
 
-均分 74.4 · 淘汰 2 · 择优 241 · 同字异读 940 处（合法异读 686 · 疑似普通话混入待核 254）（[明细](data/meta/conflicts.json)）
+均分 74.6 · 淘汰 0 · 择优 16 · 同字异读 940 处（合法异读 686 · 疑似普通话混入待核 254）（[明细](data/meta/conflicts.json)）
 
 <details>
 <summary><b>各语言条数（117 种，点开看）</b></summary>
@@ -76,16 +76,16 @@
 | [格陵兰语](data/kl.json) | 1,643 | 29 |
 | [信德语](data/sd.json) | 1,547 | 75 |
 | [维吾尔语](data/ug.json) | 1,513 | 79 |
+| [西班牙语](data/es.json) | 1,526 | 34 |
 | [纳瓦霍语](data/nv.json) | 1,531 | 26 |
 | [瑞典语](data/sv.json) | 1,526 | 31 |
 | [阿拉伯语](data/ar.json) | 1,499 | 57 |
+| [法语](data/fr.json) | 1,519 | 35 |
 | [土库曼语](data/tk.json) | 1,481 | 73 |
 | [塞尔维亚语](data/sr.json) | 1,500 | 53 |
-| [法语](data/fr.json) | 1,517 | 35 |
 | [马拉地语](data/mr.json) | 1,500 | 45 |
 | [波斯语](data/fa.json) | 1,500 | 43 |
 | [葡萄牙语](data/pt.json) | 1,500 | 36 |
-| [西班牙语](data/es.json) | 1,500 | 34 |
 | [匈牙利语](data/hu.json) | 1,500 | 33 |
 | [捷克语](data/cs.json) | 1,500 | 32 |
 | [德语](data/de.json) | 1,500 | 31 |

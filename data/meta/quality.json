@@ -1,11 +1,11 @@
 {
- "entries_scored": 240475,
- "avg_score": 74.4,
+ "entries_scored": 240823,
+ "avg_score": 74.6,
  "score_note": "来源30+读音30+中文释义25+词频文本15;单字表无source按整表来源计,表达式不计分",
- "pruned_low_quality": 2,
- "conflicts_resolved_high_freq": 241,
- "dedup_removed": 241,
- "junk_removed": 2,
+ "pruned_low_quality": 0,
+ "conflicts_resolved_high_freq": 16,
+ "dedup_removed": 16,
+ "junk_removed": 0,
  "word_char_conflicts": 940,
  "word_char_by_kind": {
   "疑似普通话读音混入方言词表(单字表优先,待核)": 254,

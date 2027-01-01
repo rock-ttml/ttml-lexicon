@@ -1,7 +1,7 @@
 {
  "lang": "fr",
  "name": "法语",
- "count": 1517,
+ "count": 1519,
  "entries": [
   {
    "text": "gratis",
@@ -9899,6 +9899,16 @@
    "roman": "r",
    "source": "contrib:zjbenjamin",
    "gloss_en": "The eighteenth letter of the French alphabet, written in the Latin script."
+  },
+  {
+   "text": "Cestcommecicestcommeça",
+   "roman": "c ' es t c o m me ci c ' es t c o m me c a",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "Maisfautbougerlatête",
+   "roman": "m ai s fa u t b o u g e r la t e te",
+   "source": "contrib:zjbenjamin"
   }
  ]
 }
