@@ -134,7 +134,27 @@ def main():
  for x in words:
   d=json.loads((ROOT/x["file"]).read_text(encoding="utf-8"))
   gloss_entries+=sum(1 for e in d.get("entries",[]) if str(e.get("gloss") or e.get("translation") or "").strip())
- try: _rd=json.loads((ROOT/"data"/"meta"/"recent.json").read_text(encoding="utf-8")); recent_count=int(_rd.get("today_added") or 0) if _rd.get("updated")==today_cst() else 0  # badge-live:entries是500上限示例,非今日新增=0
+ # hourly-cumulative-20270101:气泡=今日累计真实新增(当前总数-昨日末总数),每小时快照存data/meta/hourly.json,不取整不封顶,不用today_added示例值
+ recent_count=0
+ try:
+  import datetime as _dt
+  _now=_dt.datetime.now(_dt.timezone(_dt.timedelta(hours=8))); _today=_now.strftime("%Y-%m-%d")
+  _total=sum(x["count"] for x in agg_words)
+  _hp=ROOT/"data"/"meta"/"hourly.json"
+  _h=json.loads(_hp.read_text(encoding="utf-8")) if _hp.exists() else {"snapshots":[]}
+  _snaps=_h.get("snapshots") or []
+  _base=None
+  for _sn in reversed(_snaps):
+   if _sn.get("date")<_today: _base=int(_sn.get("total") or 0); break
+  if _base is None and _h.get("baseline_date") and _h.get("baseline_date")<_today: _base=int(_h.get("baseline_total") or 0)
+  if not _snaps or _snaps[-1].get("date")!=_today or _snaps[-1].get("hour")!=_now.hour:
+   _snaps.append({"date":_today,"hour":_now.hour,"total":_total})
+  else: _snaps[-1]["total"]=_total
+  _h["snapshots"]=_snaps[-24*14:]
+  if _base is not None:
+   _h["baseline_date"]=max([_sn["date"] for _sn in _snaps if _sn.get("date")<_today],default=_h.get("baseline_date"))
+   _h["baseline_total"]=_base; recent_count=max(0,_total-_base)
+  _hp.write_text(json.dumps(_h,ensure_ascii=False,indent=1)+"\n",encoding="utf-8")
  except Exception: recent_count=0
  try: expr_entries=len(json.loads((ROOT/"data"/"expressions"/"zh.json").read_text(encoding="utf-8")).get("entries",[]))
  except Exception: expr_entries=0

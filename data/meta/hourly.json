@@ -1,0 +1,16 @@
+{
+ "snapshots": [
+  {
+   "date": "2026-12-31",
+   "hour": 23,
+   "total": 147942
+  },
+  {
+   "date": "2027-01-01",
+   "hour": 12,
+   "total": 148236
+  }
+ ],
+ "baseline_date": "2026-12-31",
+ "baseline_total": 147942
+}
