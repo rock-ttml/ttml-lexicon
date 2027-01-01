@@ -1,7 +1,7 @@
 {
  "lang": "nan",
  "name": "闽南语",
- "count": 1797,
+ "count": 1818,
  "entries": [
   {
    "text": "--eh",
@@ -9693,6 +9693,132 @@
    "source": "seed",
    "gloss": "黑暗",
    "gloss_en": "dark"
+  },
+  {
+   "text": "qua",
+   "roman": "qua",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "Irregular romanization of 官 (“official”)"
+  },
+  {
+   "text": "Holopedia",
+   "roman": "holopedia",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "Southern Min Wikipedia"
+  },
+  {
+   "text": "アア",
+   "roman": "a",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "Taiwanese kana transliteration of 阿"
+  },
+  {
+   "text": "ム",
+   "roman": "m",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "Taiwanese kana form of ㆬ (a Zhuyin fuhao letter)"
+  },
+  {
+   "text": "ㇷ゚",
+   "roman": "p",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "Taiwanese kana form of ㄅ (a Zhuyin fuhao letter) when used in syllable finals."
+  },
+  {
+   "text": "𛅦",
+   "roman": "oh",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "Small combining form of Taiwanese Kana ヲ (o) having used to mark the syllable ending /-oʔ/, which only appears after sev"
+  },
+  {
+   "text": "アウ",
+   "roman": "au",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "Taiwanese kana form of ㄠ (a Zhuyin fuhao letter)"
+  },
+  {
+   "text": "ウウ",
+   "roman": "u",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "Taiwanese kana form of ㄨ (a Zhuyin fuhao letter)"
+  },
+  {
+   "text": "アム",
+   "roman": "am",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "Taiwanese kana form of ㆰ (a Zhuyin fuhao letter)"
+  },
+  {
+   "text": "エエ",
+   "roman": "e",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "Taiwanese kana form of ㆤ (a Zhuyin fuhao letter)"
+  },
+  {
+   "text": "チ̅",
+   "roman": "ti",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "the [ti] sound at the start of some syllables"
+  },
+  {
+   "text": "カ̣",
+   "roman": "kha",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "the [kʰa] sound at the start of some syllables"
+  },
+  {
+   "text": "キ̣",
+   "roman": "khi",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "the [kʰi] sound at the start of some syllables"
+  },
+  {
+   "text": "ク̣",
+   "roman": "khu",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "the [kʰu] sound at the start of some syllables"
+  },
+  {
+   "text": "ケ̣",
+   "roman": "khe",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "the [kʰe] sound at the start of some syllables"
+  },
+  {
+   "text": "コ̣",
+   "roman": "kho",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "the [kʰo] sound at the start of some syllables"
+  },
+  {
+   "text": "タ̣",
+   "roman": "tha",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "the [tʰa] sound at the start of some syllables"
+  },
+  {
+   "text": "チ̣̅",
+   "roman": "thi",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "the [tʰi] sound at the start of some syllables"
+  },
+  {
+   "text": "ツ̅",
+   "roman": "tu",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "the [tu] sound at the start of some syllables"
+  },
+  {
+   "text": "ツ̣̅",
+   "roman": "thu",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "the [tʰu] sound at the start of some syllables"
+  },
+  {
+   "text": "テ̣",
+   "roman": "the",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "the [tʰe] sound at the start of some syllables"
   }
  ]
 }

@@ -12,7 +12,7 @@
 <!-- lexicon-auto:start -->
 ## 词库一览
 
-**148,589** 条词表（去重） · **61,023** 字单字表（去重） · 覆盖 **46/46** 种语言 · 更新 2027-01-01
+**159,040** 条词表（去重） · **61,343** 字单字表（去重） · 覆盖 **46/46** 种语言 · 更新 2027-01-01
 
 ### 最近新增
 
@@ -21,22 +21,22 @@
 | 原文 | 翻译 | 音译 | 语言 |
 | --- | --- | --- | --- |
 | Y | — | y | 法⁠语 |
-| いついつ出やる | — | i tsu i tsu da ya ru | 日⁠语 |
-| うらめしいことひとつすらないさ | — | u ra me shi i ko to hi to tsu su ra na i sa | 日⁠语 |
-| かごめかごめ笼の中の鸟は | — | ka go me ka go me kago no naka no tori wa | 日⁠语 |
-| その刹那に手招く迷ひ処まで | — | so no se tsuna ni tem aneki ku mayo hi tokoro ma de | 日⁠语 |
-| どろりどろろり | — | do ro ri do ro ro ri | 日⁠语 |
-| ねえどうして | — | ne e do u shi te | 日⁠语 |
-| もう何ももうどこにも | — | mo u nani mo mo u do ko ni mo | 日⁠语 |
-| ボクらなんかを导くのは | — | bo ku ra na n ka o shirube ku no wa | 日⁠语 |
-| 世人に疎まれても | — | se jin ni so ma re te mo | 日⁠语 |
+| в | — | v | 俄⁠语 |
+| г | — | g | 俄⁠语 |
+| е | — | e | 俄⁠语 |
+| з | — | z | 俄⁠语 |
+| к | — | k | 俄⁠语 |
+| н | — | n | 俄⁠语 |
+| о | — | o | 俄⁠语 |
+| п | — | p | 俄⁠语 |
+| р | — | r | 俄⁠语 |
 
 ### 优化变化
 
-均分 74.7 · 淘汰 0 · 择优 14 · 同字异读 940 处（合法异读 686 · 疑似普通话混入待核 254）（[明细](data/meta/conflicts.json)）
+均分 74.4 · 淘汰 2 · 择优 241 · 同字异读 940 处（合法异读 686 · 疑似普通话混入待核 254）（[明细](data/meta/conflicts.json)）
 
 <details>
-<summary><b>各语言条数（106 种，点开看）</b></summary>
+<summary><b>各语言条数（117 种，点开看）</b></summary>
 
 | 语言 | 词表（条） | 单字表（字） |
 | --- | ---: | ---: |
@@ -51,10 +51,12 @@
 | [赣语](data/gan.json) | 3,000 | 3,867 |
 | [蛮讲话（温州泰顺）](data/manjiang.json) | 3,000 | 3,565 |
 | [日语](data/ja.json) | 3,151 | 2,072 |
+| [加利西亚语](data/gl.json) | 3,147 | 38 |
 | [塔吉克语](data/tg.json) | 3,149 | 35 |
 | [斯洛文尼亚语](data/sl.json) | 3,150 | 32 |
 | [阿尔巴尼亚语](data/sq.json) | 3,150 | 30 |
 | [爱沙尼亚语](data/et.json) | 3,150 | 28 |
+| [拉脱维亚语](data/lv.json) | 3,146 | 24 |
 | [泰语](data/th.json) | 3,085 | 51 |
 | [希腊语](data/el.json) | 3,076 | 41 |
 | [希伯来语](data/he.json) | 3,063 | 27 |
@@ -67,7 +69,7 @@
 | [印尼语](data/id.json) | 2,469 | 32 |
 | [俄语](data/ru.json) | 2,091 | 51 |
 | [韩语](data/ko.json) | 1,745 | 303 |
-| [闽南语](data/nan.json) | 1,797 | 220 |
+| [闽南语](data/nan.json) | 1,818 | 224 |
 | [英语](data/en.json) | 1,870 | 28 |
 | [切罗基语](data/chr.json) | 1,650 | 85 |
 | [越南语](data/vi.json) | 1,534 | 160 |
@@ -99,11 +101,15 @@
 | [他加禄语](data/tl.json) | 1,500 | 26 |
 | [毛利语](data/mi.json) | 1,438 | 16 |
 | [奥吉布瓦语](data/oj.json) | 1,406 | 23 |
+| [梵语](data/sa.json) | 1,310 | 52 |
 | [克丘亚语](data/qu.json) | 1,296 | 26 |
+| [奥罗莫语](data/om.json) | 1,127 | 25 |
 | [夏威夷语](data/haw.json) | 1,049 | 19 |
 | [帕皮阿门托语](data/pap.json) | 980 | 36 |
 | [祖鲁语](data/zu.json) | 745 | 26 |
 | [苗语](data/hmn.json) | 631 | 129 |
+| [塞索托语](data/st.json) | 671 | 22 |
+| [吉尔吉斯语](data/ky.json) | 432 | 47 |
 | [班巴拉语](data/bm.json) | 441 | 32 |
 | [俾路支语](data/bal.json) | 427 | 37 |
 | [斐济语](data/fj.json) | 433 | 24 |
@@ -112,29 +118,32 @@
 | [挪威语](data/no.json) | 282 | 27 |
 | [古苗语](data/gumiao.json) | 174 | 118 |
 | [汤加语](data/to.json) | 268 | 18 |
-| [吉尔吉斯语](data/ky.json) | 149 | 36 |
 | [巴利语](data/pi.json) | 138 | 47 |
 | [普什图语](data/ps.json) | 150 | 34 |
 | [斯洛伐克语](data/sk.json) | 149 | 32 |
 | [加泰罗尼亚语](data/ca.json) | 144 | 31 |
 | [马耳他语](data/mt.json) | 150 | 25 |
 | [立陶宛语](data/lt.json) | 150 | 21 |
-| [奥罗莫语](data/om.json) | 146 | 24 |
 | [阿法尔语](data/aa.json) | 145 | 23 |
-| [塞索托语](data/st.json) | 147 | 21 |
 | [威尔士语](data/cy.json) | 144 | 23 |
-| [拉脱维亚语](data/lv.json) | 146 | 21 |
 | [科萨语](data/xh.json) | 141 | 26 |
 | [爪哇语](data/jv.json) | 146 | 20 |
-| [加利西亚语](data/gl.json) | 147 | 18 |
+| [卢森堡语](data/lb.json) | 138 | 26 |
 | [沃洛夫语](data/wo.json) | 138 | 26 |
 | [绍纳语](data/sn.json) | 140 | 23 |
+| [阿拉贡语](data/an.json) | 136 | 26 |
+| [奥克语](data/oc.json) | 138 | 24 |
 | [斯威士语](data/ss.json) | 140 | 22 |
 | [富拉语](data/ff.json) | 139 | 22 |
+| [康沃尔语](data/kw.json) | 138 | 23 |
+| [法罗语](data/fo.json) | 134 | 26 |
 | [林加拉语](data/ln.json) | 136 | 24 |
+| [布列塔尼语](data/br.json) | 133 | 26 |
 | [爱尔兰语](data/ga.json) | 135 | 24 |
+| [马恩语](data/gv.json) | 133 | 25 |
 | [通布卡语](data/tum.json) | 134 | 24 |
 | [巽他语](data/su.json) | 134 | 23 |
+| [伊洛卡诺语](data/ilo.json) | 134 | 22 |
 | [约鲁巴语](data/yo.json) | 134 | 21 |
 | [齐切瓦语](data/ny.json) | 128 | 24 |
 | [马达加斯加语](data/mg.json) | 130 | 21 |
@@ -142,9 +151,11 @@
 | [埃维语](data/ee.json) | 123 | 26 |
 | [奥里亚语](data/or.json) | 143 | 6 |
 | [藏语](data/bo.json) | 125 | 20 |
+| [宿务语](data/ceb.json) | 123 | 22 |
 | [提格里尼亚语](data/ti.json) | 143 | 0 |
 | [阿萨姆语](data/as.json) | 136 | 0 |
-| [梵语](data/sa.json) | 98 | 33 |
+| [希利盖农语](data/hil.json) | 110 | 22 |
+| [邦板牙语](data/pam.json) | 113 | 19 |
 | [阿坎语](data/ak.json) | 111 | 18 |
 
 吴语：词表与单字表分开计，均为吴语/苏州/上海/绍兴/越白五张分表合并后按词形/字形去重，不再五表相加；同一字在各分表的不同读音保留在后台数据。

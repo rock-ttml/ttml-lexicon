@@ -1,7 +1,7 @@
 {
  "lang": "ky",
  "name": "吉尔吉斯语",
- "count": 36,
+ "count": 47,
  "source": "词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）",
  "entries": [
   {
@@ -218,6 +218,72 @@
    "text": "گ",
    "roman": [
     "g"
+   ]
+  },
+  {
+   "text": "ф",
+   "roman": [
+    "f"
+   ]
+  },
+  {
+   "text": "ю",
+   "roman": [
+    "yu"
+   ]
+  },
+  {
+   "text": "ё",
+   "roman": [
+    "yo"
+   ]
+  },
+  {
+   "text": "ت",
+   "roman": [
+    "t"
+   ]
+  },
+  {
+   "text": "س",
+   "roman": [
+    "s"
+   ]
+  },
+  {
+   "text": "ش",
+   "roman": [
+    "sh"
+   ]
+  },
+  {
+   "text": "ط",
+   "roman": [
+    "t"
+   ]
+  },
+  {
+   "text": "ن",
+   "roman": [
+    "n"
+   ]
+  },
+  {
+   "text": "و",
+   "roman": [
+    "w"
+   ]
+  },
+  {
+   "text": "ي",
+   "roman": [
+    "y"
+   ]
+  },
+  {
+   "text": "چ",
+   "roman": [
+    "ch"
    ]
   }
  ]

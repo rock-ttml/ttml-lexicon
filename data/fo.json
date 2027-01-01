@@ -1,0 +1,886 @@
+{
+ "lang": "fo",
+ "name": "法罗语",
+ "count": 134,
+ "entries": [
+  {
+   "text": "máni",
+   "roman": "mani",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "a moon"
+  },
+  {
+   "text": "feitur",
+   "roman": "feitur",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "肥胖",
+   "gloss_en": "fat"
+  },
+  {
+   "text": "didda",
+   "roman": "didda",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "姐姐",
+   "gloss_en": "sister"
+  },
+  {
+   "text": "steik",
+   "roman": "steik",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "烤肉",
+   "gloss_en": "roast"
+  },
+  {
+   "text": "skeivur",
+   "roman": "skeivur",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "leaning"
+  },
+  {
+   "text": "Norra",
+   "roman": "norra",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "挪威 (北欧斯堪的纳维亚国家)",
+   "gloss_en": "Norway (a country in Scandinavia in Northern Europe)"
+  },
+  {
+   "text": "túa",
+   "roman": "tua",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "to address with the informal T-form, to thou"
+  },
+  {
+   "text": "ske",
+   "roman": "ske",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "to happen, occur"
+  },
+  {
+   "text": "liri",
+   "roman": "liri",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "spotted wolffish"
+  },
+  {
+   "text": "Lukas",
+   "roman": "lukas",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "男性名字",
+   "gloss_en": "a male given name"
+  },
+  {
+   "text": "tí",
+   "roman": "ti",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "it, dative singular form of tað (it)"
+  },
+  {
+   "text": "Kristin",
+   "roman": "kristin",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "男性名字",
+   "gloss_en": "a male given name"
+  },
+  {
+   "text": "menn",
+   "roman": "menn",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "nominative/accusative plural of maður"
+  },
+  {
+   "text": "Allan",
+   "roman": "allan",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "男性名字",
+   "gloss_en": "a male given name"
+  },
+  {
+   "text": "torg",
+   "roman": "torg",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "city square, market"
+  },
+  {
+   "text": "komma",
+   "roman": "komma",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "a comma (,)"
+  },
+  {
+   "text": "hála",
+   "roman": "hala",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "to pull, to heave, to haul"
+  },
+  {
+   "text": "Karina",
+   "roman": "karina",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "女性名字",
+   "gloss_en": "a female given name"
+  },
+  {
+   "text": "tó",
+   "roman": "to",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "a grassy patch among rocks or cliffs"
+  },
+  {
+   "text": "dani",
+   "roman": "dani",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "丹麦人",
+   "gloss_en": "Dane"
+  },
+  {
+   "text": "danska",
+   "roman": "danska",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "danicize"
+  },
+  {
+   "text": "torv",
+   "roman": "torv",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "peat, turf"
+  },
+  {
+   "text": "hjól",
+   "roman": "hjol",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "a wheel"
+  },
+  {
+   "text": "vakt",
+   "roman": "vakt",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "guard"
+  },
+  {
+   "text": "verk",
+   "roman": "verk",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "工作",
+   "gloss_en": "work"
+  },
+  {
+   "text": "Doris",
+   "roman": "doris",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "女性名字",
+   "gloss_en": "a female given name"
+  },
+  {
+   "text": "Elias",
+   "roman": "elias",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "男性名字",
+   "gloss_en": "a male given name"
+  },
+  {
+   "text": "hav",
+   "roman": "hav",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "sea, ocean between two lands"
+  },
+  {
+   "text": "Julianna",
+   "roman": "julianna",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "女性名字",
+   "gloss_en": "a female given name"
+  },
+  {
+   "text": "dropa",
+   "roman": "dropa",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "inflection of dropi:"
+  },
+  {
+   "text": "fram",
+   "roman": "fram",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "forward, ahead"
+  },
+  {
+   "text": "Sirius",
+   "roman": "sirius",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "男性名字",
+   "gloss_en": "a male given name"
+  },
+  {
+   "text": "innan",
+   "roman": "innan",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "在内",
+   "gloss_en": "inside"
+  },
+  {
+   "text": "oddur",
+   "roman": "oddur",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "尖点",
+   "gloss_en": "sharp point"
+  },
+  {
+   "text": "pund",
+   "roman": "pund",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "pound (weight or currency)"
+  },
+  {
+   "text": "raka",
+   "roman": "raka",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "to hit, to strike"
+  },
+  {
+   "text": "rísa",
+   "roman": "risa",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "升起",
+   "gloss_en": "to rise"
+  },
+  {
+   "text": "skarpur",
+   "roman": "skarpur",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "dry, shrivelled"
+  },
+  {
+   "text": "segl",
+   "roman": "segl",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "帆船",
+   "gloss_en": "sail"
+  },
+  {
+   "text": "sjúkur",
+   "roman": "sjukur",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "病",
+   "gloss_en": "sick"
+  },
+  {
+   "text": "spann",
+   "roman": "spann",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "桶",
+   "gloss_en": "bucket, pail"
+  },
+  {
+   "text": "spilla",
+   "roman": "spilla",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "浪费",
+   "gloss_en": "to waste"
+  },
+  {
+   "text": "spinna",
+   "roman": "spinna",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "To spin."
+  },
+  {
+   "text": "stýra",
+   "roman": "styra",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "to govern"
+  },
+  {
+   "text": "stilla",
+   "roman": "stilla",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "to stop, to come to a standstill"
+  },
+  {
+   "text": "sund",
+   "roman": "sund",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "sound, channel, strait"
+  },
+  {
+   "text": "tagl",
+   "roman": "tagl",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "tail (of a horse or cow)"
+  },
+  {
+   "text": "teld",
+   "roman": "teld",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "data / computer processing, computation"
+  },
+  {
+   "text": "tryggur",
+   "roman": "tryggur",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "安全",
+   "gloss_en": "safe, secure"
+  },
+  {
+   "text": "upp",
+   "roman": "upp",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "起身",
+   "gloss_en": "up"
+  },
+  {
+   "text": "loga",
+   "roman": "loga",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "to burn (flame)"
+  },
+  {
+   "text": "vald",
+   "roman": "vald",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "power, authority"
+  },
+  {
+   "text": "vanta",
+   "roman": "vanta",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "缺少",
+   "gloss_en": "to lack"
+  },
+  {
+   "text": "rangur",
+   "roman": "rangur",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "错误",
+   "gloss_en": "wrong"
+  },
+  {
+   "text": "armur",
+   "roman": "armur",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "子",
+   "gloss_en": "arm"
+  },
+  {
+   "text": "hungur",
+   "roman": "hungur",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "饥饿",
+   "gloss_en": "hunger"
+  },
+  {
+   "text": "askur",
+   "roman": "askur",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "ash tree"
+  },
+  {
+   "text": "blástur",
+   "roman": "blastur",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "blow, blowing"
+  },
+  {
+   "text": "íkorni",
+   "roman": "ikorni",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "squirrel (Sciurus vulgaris)"
+  },
+  {
+   "text": "brún",
+   "roman": "brun",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "inflection of brúnur (“brown”):"
+  },
+  {
+   "text": "gir",
+   "roman": "gir",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "gear"
+  },
+  {
+   "text": "hatur",
+   "roman": "hatur",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "hatred, spite, aversion"
+  },
+  {
+   "text": "ugla",
+   "roman": "ugla",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "猫头鹰",
+   "gloss_en": "owl"
+  },
+  {
+   "text": "hylja",
+   "roman": "hylja",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "to veil, to envelop, to cover"
+  },
+  {
+   "text": "kraft",
+   "roman": "kraft",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "强度，功率",
+   "gloss_en": "strength, power"
+  },
+  {
+   "text": "limur",
+   "roman": "limur",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "肢体",
+   "gloss_en": "limb"
+  },
+  {
+   "text": "njóta",
+   "roman": "njota",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "享受",
+   "gloss_en": "to enjoy"
+  },
+  {
+   "text": "Ása",
+   "roman": "asa",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "女性名字",
+   "gloss_en": "a female given name"
+  },
+  {
+   "text": "sita",
+   "roman": "sita",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "坐下来",
+   "gloss_en": "to sit"
+  },
+  {
+   "text": "dropi",
+   "roman": "dropi",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "落",
+   "gloss_en": "drop"
+  },
+  {
+   "text": "belti",
+   "roman": "belti",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "带",
+   "gloss_en": "belt"
+  },
+  {
+   "text": "rund",
+   "roman": "rund",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "inflection of rundur:"
+  },
+  {
+   "text": "klokka",
+   "roman": "klokka",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "时间",
+   "gloss_en": "clock"
+  },
+  {
+   "text": "heita",
+   "roman": "heita",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "热",
+   "gloss_en": "to heat"
+  },
+  {
+   "text": "hveiti",
+   "roman": "hveiti",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "wheat (Triticum)"
+  },
+  {
+   "text": "vinstri",
+   "roman": "vinstri",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "左边",
+   "gloss_en": "left"
+  },
+  {
+   "text": "velja",
+   "roman": "velja",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "选择",
+   "gloss_en": "to choose"
+  },
+  {
+   "text": "blindur",
+   "roman": "blindur",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "盲人",
+   "gloss_en": "blind"
+  },
+  {
+   "text": "líkur",
+   "roman": "likur",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "alike"
+  },
+  {
+   "text": "bresta",
+   "roman": "bresta",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "to burst, to break"
+  },
+  {
+   "text": "hana",
+   "roman": "hana",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "her, accusative singular of hon (she)"
+  },
+  {
+   "text": "bringa",
+   "roman": "bringa",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "乳房，胸部",
+   "gloss_en": "breast, chest"
+  },
+  {
+   "text": "Edna",
+   "roman": "edna",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "女性名字",
+   "gloss_en": "a female given name"
+  },
+  {
+   "text": "frekur",
+   "roman": "frekur",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "贪",
+   "gloss_en": "greedy"
+  },
+  {
+   "text": "fylla",
+   "roman": "fylla",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "填充",
+   "gloss_en": "to fill"
+  },
+  {
+   "text": "geispa",
+   "roman": "geispa",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "向打打打打打打打打打",
+   "gloss_en": "to yawn"
+  },
+  {
+   "text": "gjalda",
+   "roman": "gjalda",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "支付",
+   "gloss_en": "to pay"
+  },
+  {
+   "text": "heilagur",
+   "roman": "heilagur",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "圣洁",
+   "gloss_en": "holy"
+  },
+  {
+   "text": "milti",
+   "roman": "milti",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "子",
+   "gloss_en": "spleen"
+  },
+  {
+   "text": "mildur",
+   "roman": "mildur",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "mild, gentle, genial, pleasant"
+  },
+  {
+   "text": "há",
+   "roman": "ha",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "拉丁字母H/h的名称",
+   "gloss_en": "The name of the Latin script letter H/h."
+  },
+  {
+   "text": "basalt",
+   "roman": "basalt",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "酸盐",
+   "gloss_en": "basalt"
+  },
+  {
+   "text": "leka",
+   "roman": "leka",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "泄漏",
+   "gloss_en": "to leak"
+  },
+  {
+   "text": "bola",
+   "roman": "bola",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "scowl, glower"
+  },
+  {
+   "text": "Betta",
+   "roman": "betta",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "女性名字",
+   "gloss_en": "a female given name"
+  },
+  {
+   "text": "kál",
+   "roman": "kal",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "cabbage (Brassica)"
+  },
+  {
+   "text": "barmur",
+   "roman": "barmur",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "胸部",
+   "gloss_en": "bosom"
+  },
+  {
+   "text": "blettur",
+   "roman": "blettur",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "stain, blot, patch"
+  },
+  {
+   "text": "dalur",
+   "roman": "dalur",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "valley, dale, vale"
+  },
+  {
+   "text": "flokkur",
+   "roman": "flokkur",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "group, flock"
+  },
+  {
+   "text": "hagi",
+   "roman": "hagi",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "pasture"
+  },
+  {
+   "text": "Malja",
+   "roman": "malja",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "女性名字",
+   "gloss_en": "a female given name"
+  },
+  {
+   "text": "astma",
+   "roman": "astma",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "The chronic respiratory disease asthma"
+  },
+  {
+   "text": "krem",
+   "roman": "krem",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "奶油",
+   "gloss_en": "cream"
+  },
+  {
+   "text": "Hanna",
+   "roman": "hanna",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "女性名字",
+   "gloss_en": "a female given name"
+  },
+  {
+   "text": "trom",
+   "roman": "trom",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "edge (of a board)"
+  },
+  {
+   "text": "Immanuel",
+   "roman": "immanuel",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "男性名字",
+   "gloss_en": "a male given name from Hebrew"
+  },
+  {
+   "text": "teisti",
+   "roman": "teisti",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "black guillemot, tystie (Cepphus grylle)"
+  },
+  {
+   "text": "branda",
+   "roman": "branda",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "to shine (the sun)"
+  },
+  {
+   "text": "Matilda",
+   "roman": "matilda",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "女性名字",
+   "gloss_en": "a female given name"
+  },
+  {
+   "text": "Dania",
+   "roman": "dania",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "女性名字",
+   "gloss_en": "a female given name"
+  },
+  {
+   "text": "mangan",
+   "roman": "mangan",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "许多",
+   "gloss_en": "many"
+  },
+  {
+   "text": "Absalon",
+   "roman": "absalon",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "男性名字",
+   "gloss_en": "a male given name"
+  },
+  {
+   "text": "sulu",
+   "roman": "sulu",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "Zulu"
+  },
+  {
+   "text": "tendra",
+   "roman": "tendra",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "to light"
+  },
+  {
+   "text": "kasta",
+   "roman": "kasta",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "投",
+   "gloss_en": "to throw"
+  },
+  {
+   "text": "Albin",
+   "roman": "albin",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "男性名字",
+   "gloss_en": "a male given name"
+  },
+  {
+   "text": "skarn",
+   "roman": "skarn",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "排便",
+   "gloss_en": "stool, feces"
+  },
+  {
+   "text": "rena",
+   "roman": "rena",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "坚持",
+   "gloss_en": "to stick"
+  },
+  {
+   "text": "sak",
+   "roman": "sak",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "action, proceedings"
+  },
+  {
+   "text": "Elisa",
+   "roman": "elisa",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "女性名字",
+   "gloss_en": "a female given name"
+  },
+  {
+   "text": "Bernhard",
+   "roman": "bernhard",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "男性名字",
+   "gloss_en": "a male given name"
+  },
+  {
+   "text": "Gustav",
+   "roman": "gustav",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "男性名字",
+   "gloss_en": "a male given name"
+  },
+  {
+   "text": "avokado",
+   "roman": "avokado",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "梨",
+   "gloss_en": "avocado"
+  },
+  {
+   "text": "andi",
+   "roman": "andi",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "呼吸",
+   "gloss_en": "breath"
+  },
+  {
+   "text": "detta",
+   "roman": "detta",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "跌倒",
+   "gloss_en": "to fall"
+  },
+  {
+   "text": "Samson",
+   "roman": "samson",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "男性名字",
+   "gloss_en": "a male given name"
+  },
+  {
+   "text": "blanda",
+   "roman": "blanda",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "混合",
+   "gloss_en": "to mix"
+  },
+  {
+   "text": "avtala",
+   "roman": "avtala",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "arrangement"
+  },
+  {
+   "text": "Hannibal",
+   "roman": "hannibal",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "Hannibal"
+  },
+  {
+   "text": "Maud",
+   "roman": "maud",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "女性名字",
+   "gloss_en": "a female given name"
+  },
+  {
+   "text": "narra",
+   "roman": "narra",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "to call off an engagement"
+  },
+  {
+   "text": "salva",
+   "roman": "salva",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "油膏",
+   "gloss_en": "ointment"
+  },
+  {
+   "text": "talan",
+   "roman": "talan",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "talking, saying (in expressions)"
+  }
+ ]
+}

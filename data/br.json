@@ -1,0 +1,895 @@
+{
+ "lang": "br",
+ "name": "布列塔尼语",
+ "count": 133,
+ "entries": [
+  {
+   "text": "lost",
+   "roman": "lost",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "A tail."
+  },
+  {
+   "text": "binioù",
+   "roman": "biniou",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "instrument played by blowing, made of a leather sack, a chanter and a drone."
+  },
+  {
+   "text": "Okitania",
+   "roman": "okitania",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "Occitania (a cultural region in southwestern Europe where Occitan has historically been spoken, consisting of southern F"
+  },
+  {
+   "text": "verb",
+   "roman": "verb",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "动词",
+   "gloss_en": "verb"
+  },
+  {
+   "text": "te",
+   "roman": "te",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "你 (单一)",
+   "gloss_en": "you (singular)"
+  },
+  {
+   "text": "seven",
+   "roman": "seven",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "courteous"
+  },
+  {
+   "text": "o",
+   "roman": "o",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "他们的",
+   "gloss_en": "their"
+  },
+  {
+   "text": "Japan",
+   "roman": "japan",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "日本 (东亚的一个国家)",
+   "gloss_en": "Japan (a country in East Asia)"
+  },
+  {
+   "text": "adverb",
+   "roman": "adverb",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "词词 (词词类)",
+   "gloss_en": "adverb (lexical category)"
+  },
+  {
+   "text": "war",
+   "roman": "war",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "on, over"
+  },
+  {
+   "text": "Finland",
+   "roman": "finland",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "芬兰 (北欧国家)",
+   "gloss_en": "Finland (a country in Northern Europe)"
+  },
+  {
+   "text": "bank",
+   "roman": "bank",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "子",
+   "gloss_en": "bench"
+  },
+  {
+   "text": "Bangladesh",
+   "roman": "bangladesh",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "孟加拉国 (南亚的一个国家)",
+   "gloss_en": "Bangladesh (a country in South Asia)"
+  },
+  {
+   "text": "Burundi",
+   "roman": "burundi",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "布隆迪 (位于东非的一个国家)",
+   "gloss_en": "Burundi (a country in East Africa)"
+  },
+  {
+   "text": "Bolivia",
+   "roman": "bolivia",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "玻利维亚 (南美洲的一个国家)",
+   "gloss_en": "Bolivia (a country in South America)"
+  },
+  {
+   "text": "Botswana",
+   "roman": "botswana",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "Botswana (a country in Southern Africa)"
+  },
+  {
+   "text": "Gabon",
+   "roman": "gabon",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "加 (位于中非的一个国家)",
+   "gloss_en": "Gabon (a country in Central Africa)"
+  },
+  {
+   "text": "Iran",
+   "roman": "iran",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "伊朗 (西亚的一个国家)",
+   "gloss_en": "Iran (a country in West Asia)"
+  },
+  {
+   "text": "Monaco",
+   "roman": "monaco",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "摩纳哥 (西欧的一个城市国家)",
+   "gloss_en": "Monaco (a city-state in Western Europe)"
+  },
+  {
+   "text": "vi",
+   "roman": "vi",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "蛋",
+   "gloss_en": "egg"
+  },
+  {
+   "text": "person",
+   "roman": "person",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "vicar"
+  },
+  {
+   "text": "an",
+   "roman": "an",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "the (before n, d, t, and vowels)"
+  },
+  {
+   "text": "fall",
+   "roman": "fall",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "坏",
+   "gloss_en": "bad"
+  },
+  {
+   "text": "all",
+   "roman": "all",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "其他",
+   "gloss_en": "other"
+  },
+  {
+   "text": "ant",
+   "roman": "ant",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "子",
+   "gloss_en": "furrow"
+  },
+  {
+   "text": "tan",
+   "roman": "tan",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "燃烧",
+   "gloss_en": "fire"
+  },
+  {
+   "text": "hi",
+   "roman": "hi",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "她",
+   "gloss_en": "she"
+  },
+  {
+   "text": "al",
+   "roman": "al",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "the (before l)"
+  },
+  {
+   "text": "del",
+   "roman": "del",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "foliage, leaves"
+  },
+  {
+   "text": "voz",
+   "roman": "voz",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "soft mutation of boz"
+  },
+  {
+   "text": "balan",
+   "roman": "balan",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "broom (genus Genista)"
+  },
+  {
+   "text": "bed",
+   "roman": "bed",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "世界",
+   "gloss_en": "world"
+  },
+  {
+   "text": "bran",
+   "roman": "bran",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "乌",
+   "gloss_en": "crow, raven"
+  },
+  {
+   "text": "he",
+   "roman": "he",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "her"
+  },
+  {
+   "text": "me",
+   "roman": "me",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "我",
+   "gloss_en": "I, me"
+  },
+  {
+   "text": "re",
+   "roman": "re",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "too much"
+  },
+  {
+   "text": "dua",
+   "roman": "dua",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "to blacken"
+  },
+  {
+   "text": "went",
+   "roman": "went",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "soft mutation of gwent"
+  },
+  {
+   "text": "had",
+   "roman": "had",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "seed"
+  },
+  {
+   "text": "led",
+   "roman": "led",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "尺寸",
+   "gloss_en": "size"
+  },
+  {
+   "text": "met",
+   "roman": "met",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "没有",
+   "gloss_en": "but"
+  },
+  {
+   "text": "rod",
+   "roman": "rod",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "车轮",
+   "gloss_en": "wheel"
+  },
+  {
+   "text": "sin",
+   "roman": "sin",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "标志",
+   "gloss_en": "sign"
+  },
+  {
+   "text": "bag",
+   "roman": "bag",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "船舶",
+   "gloss_en": "boat"
+  },
+  {
+   "text": "ran",
+   "roman": "ran",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "青",
+   "gloss_en": "frog"
+  },
+  {
+   "text": "sell",
+   "roman": "sell",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "看，看看",
+   "gloss_en": "look, glance"
+  },
+  {
+   "text": "stank",
+   "roman": "stank",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "池",
+   "gloss_en": "pond"
+  },
+  {
+   "text": "veot",
+   "roman": "veot",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "soft mutation of meot"
+  },
+  {
+   "text": "du",
+   "roman": "du",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "黑色",
+   "gloss_en": "black"
+  },
+  {
+   "text": "tall",
+   "roman": "tall",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "hard mutation of dall"
+  },
+  {
+   "text": "broad",
+   "roman": "broad",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "person from a country"
+  },
+  {
+   "text": "metal",
+   "roman": "metal",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "金属",
+   "gloss_en": "metal"
+  },
+  {
+   "text": "liver",
+   "roman": "liver",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "画家",
+   "gloss_en": "painter"
+  },
+  {
+   "text": "e",
+   "roman": "e",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "自己的",
+   "gloss_en": "his"
+  },
+  {
+   "text": "ano",
+   "roman": "ano",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "名称",
+   "gloss_en": "name"
+  },
+  {
+   "text": "proton",
+   "roman": "proton",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "protons"
+  },
+  {
+   "text": "neutron",
+   "roman": "neutron",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "neutrons"
+  },
+  {
+   "text": "start",
+   "roman": "start",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "坚定，坚强",
+   "gloss_en": "firm, strong"
+  },
+  {
+   "text": "fri",
+   "roman": "fri",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "鼻子",
+   "gloss_en": "nose"
+  },
+  {
+   "text": "trein",
+   "roman": "trein",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "hard mutation of drein"
+  },
+  {
+   "text": "hun",
+   "roman": "hun",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "睡觉",
+   "gloss_en": "sleep"
+  },
+  {
+   "text": "mond",
+   "roman": "mond",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "mont 的另一种拼写",
+   "gloss_en": "alternative spelling of mont"
+  },
+  {
+   "text": "labour",
+   "roman": "labour",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "工作，劳动",
+   "gloss_en": "work, labor"
+  },
+  {
+   "text": "ha",
+   "roman": "ha",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "其他",
+   "gloss_en": "and"
+  },
+  {
+   "text": "ni",
+   "roman": "ni",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "子",
+   "gloss_en": "nephew"
+  },
+  {
+   "text": "un",
+   "roman": "un",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "a/an (before n, d, t, and vowels)"
+  },
+  {
+   "text": "tre",
+   "roman": "tre",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "非常",
+   "gloss_en": "very"
+  },
+  {
+   "text": "dev",
+   "roman": "dev",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "soft mutation of tev"
+  },
+  {
+   "text": "test",
+   "roman": "test",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "证人",
+   "gloss_en": "witness"
+  },
+  {
+   "text": "atom",
+   "roman": "atom",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "atoms"
+  },
+  {
+   "text": "tungsten",
+   "roman": "tungsten",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "tungsten"
+  },
+  {
+   "text": "ne",
+   "roman": "ne",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "没有",
+   "gloss_en": "not"
+  },
+  {
+   "text": "kana",
+   "roman": "kana",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "唱歌",
+   "gloss_en": "to sing"
+  },
+  {
+   "text": "ar",
+   "roman": "ar",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "其他",
+   "gloss_en": "the"
+  },
+  {
+   "text": "ti",
+   "roman": "ti",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "房子",
+   "gloss_en": "house"
+  },
+  {
+   "text": "se",
+   "roman": "se",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "that, this"
+  },
+  {
+   "text": "ho",
+   "roman": "ho",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "your pl"
+  },
+  {
+   "text": "pa",
+   "roman": "pa",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "when, if"
+  },
+  {
+   "text": "tri",
+   "roman": "tri",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "其他",
+   "gloss_en": "three"
+  },
+  {
+   "text": "tu",
+   "roman": "tu",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "侧面",
+   "gloss_en": "side"
+  },
+  {
+   "text": "pe",
+   "roman": "pe",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "或",
+   "gloss_en": "or"
+  },
+  {
+   "text": "pik",
+   "roman": "pik",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "点点",
+   "gloss_en": "dot"
+  },
+  {
+   "text": "banal",
+   "roman": "banal",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "bramble"
+  },
+  {
+   "text": "bont",
+   "roman": "bont",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "插头",
+   "gloss_en": "plug"
+  },
+  {
+   "text": "judo",
+   "roman": "judo",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "柔道",
+   "gloss_en": "judo"
+  },
+  {
+   "text": "don",
+   "roman": "don",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "深处",
+   "gloss_en": "deep"
+  },
+  {
+   "text": "da",
+   "roman": "da",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "为了",
+   "gloss_en": "to"
+  },
+  {
+   "text": "gast",
+   "roman": "gast",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "whore, bitch"
+  },
+  {
+   "text": "aber",
+   "roman": "aber",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "ria, estuary, mouth of a river"
+  },
+  {
+   "text": "anal",
+   "roman": "anal",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "呼吸",
+   "gloss_en": "breath"
+  },
+  {
+   "text": "brav",
+   "roman": "brav",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "漂亮的",
+   "gloss_en": "beautiful"
+  },
+  {
+   "text": "per",
+   "roman": "per",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "pears"
+  },
+  {
+   "text": "arme",
+   "roman": "arme",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "军队",
+   "gloss_en": "army"
+  },
+  {
+   "text": "gar",
+   "roman": "gar",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "腿",
+   "gloss_en": "leg"
+  },
+  {
+   "text": "hen",
+   "roman": "hen",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "旧，古老",
+   "gloss_en": "old, ancient"
+  },
+  {
+   "text": "salud",
+   "roman": "salud",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "您好",
+   "gloss_en": "hello"
+  },
+  {
+   "text": "tor",
+   "roman": "tor",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "腹部，胃",
+   "gloss_en": "belly, stomach, abdomen"
+  },
+  {
+   "text": "ken",
+   "roman": "ken",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "exclamative adverb"
+  },
+  {
+   "text": "kon",
+   "roman": "kon",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "ki 的复数",
+   "gloss_en": "plural of ki"
+  },
+  {
+   "text": "den",
+   "roman": "den",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "人类",
+   "gloss_en": "human being"
+  },
+  {
+   "text": "barn",
+   "roman": "barn",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "To judge."
+  },
+  {
+   "text": "bier",
+   "roman": "bier",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "酒",
+   "gloss_en": "beer"
+  },
+  {
+   "text": "dir",
+   "roman": "dir",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "钢铁",
+   "gloss_en": "steel"
+  },
+  {
+   "text": "pester",
+   "roman": "pester",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "post 的复数",
+   "gloss_en": "plural of post"
+  },
+  {
+   "text": "-ed",
+   "roman": "ed",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "Suffix denoting plural of certain nouns"
+  },
+  {
+   "text": "rok",
+   "roman": "rok",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "傲慢",
+   "gloss_en": "arrogant"
+  },
+  {
+   "text": "Italia",
+   "roman": "italia",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "意大利 (位于南欧的一个国家)",
+   "gloss_en": "Italy (a country in Southern Europe)"
+  },
+  {
+   "text": "aer",
+   "roman": "aer",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "气",
+   "gloss_en": "air"
+  },
+  {
+   "text": "dad",
+   "roman": "dad",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "Mutated form of tad."
+  },
+  {
+   "text": "hast",
+   "roman": "hast",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "快速",
+   "gloss_en": "haste"
+  },
+  {
+   "text": "ein",
+   "roman": "ein",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "oan 的复数",
+   "gloss_en": "plural of oan"
+  },
+  {
+   "text": "tour",
+   "roman": "tour",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "塔楼",
+   "gloss_en": "tower"
+  },
+  {
+   "text": "abad",
+   "roman": "abad",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "修道士",
+   "gloss_en": "abbot"
+  },
+  {
+   "text": "mel",
+   "roman": "mel",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "亲爱的",
+   "gloss_en": "honey"
+  },
+  {
+   "text": "diner",
+   "roman": "diner",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "denary"
+  },
+  {
+   "text": "le",
+   "roman": "le",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "vow"
+  },
+  {
+   "text": "boue",
+   "roman": "boue",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "船",
+   "gloss_en": "buoy"
+  },
+  {
+   "text": "loa",
+   "roman": "loa",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "子",
+   "gloss_en": "spoon"
+  },
+  {
+   "text": "park",
+   "roman": "park",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "领域",
+   "gloss_en": "field"
+  },
+  {
+   "text": "mad",
+   "roman": "mad",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "很好",
+   "gloss_en": "good"
+  },
+  {
+   "text": "ma",
+   "roman": "ma",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "我的",
+   "gloss_en": "my"
+  },
+  {
+   "text": "avel",
+   "roman": "avel",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "风",
+   "gloss_en": "wind"
+  },
+  {
+   "text": "va",
+   "roman": "va",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "我的",
+   "gloss_en": "my"
+  },
+  {
+   "text": "tra",
+   "roman": "tra",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "什么东西",
+   "gloss_en": "thing"
+  },
+  {
+   "text": "mat",
+   "roman": "mat",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "很好",
+   "gloss_en": "good"
+  },
+  {
+   "text": "trist",
+   "roman": "trist",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "悲伤",
+   "gloss_en": "sad"
+  },
+  {
+   "text": "ñ",
+   "roman": "n",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "Nasalizes the preceding vowel."
+  },
+  {
+   "text": "bro",
+   "roman": "bro",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "country (nation state); homeland"
+  },
+  {
+   "text": "dont",
+   "roman": "dont",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "为了来",
+   "gloss_en": "to come"
+  },
+  {
+   "text": "az",
+   "roman": "az",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "you (sg acc.)"
+  },
+  {
+   "text": "petra",
+   "roman": "petra",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "什么? 什么?",
+   "gloss_en": "what?"
+  },
+  {
+   "text": "chas",
+   "roman": "chas",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "ki 的复数",
+   "gloss_en": "plural of ki"
+  },
+  {
+   "text": "yen",
+   "roman": "yen",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "寒冷",
+   "gloss_en": "cold"
+  }
+ ]
+}

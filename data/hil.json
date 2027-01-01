@@ -1,0 +1,742 @@
+{
+ "lang": "hil",
+ "name": "希利盖农语",
+ "count": 110,
+ "entries": [
+  {
+   "text": "bao",
+   "roman": "bao",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "鱼",
+   "gloss_en": "tortoise, turtle"
+  },
+  {
+   "text": "Hinaraya",
+   "roman": "hinaraya",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "Karay-a (language, usually perceived as a dialect of Hiligaynon spoken in the mountain regions of Iloilo province)"
+  },
+  {
+   "text": "abut",
+   "roman": "abut",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "to arrive at a place"
+  },
+  {
+   "text": "libre",
+   "roman": "libre",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "free; without charge; gratis"
+  },
+  {
+   "text": "tao",
+   "roman": "tao",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "man; person"
+  },
+  {
+   "text": "ami",
+   "roman": "ami",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "second harvest"
+  },
+  {
+   "text": "too",
+   "roman": "too",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "dexter, right"
+  },
+  {
+   "text": "bakud",
+   "roman": "bakud",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "强度",
+   "gloss_en": "strength"
+  },
+  {
+   "text": "abuela",
+   "roman": "abuela",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "祖母",
+   "gloss_en": "grandmother"
+  },
+  {
+   "text": "barato",
+   "roman": "barato",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "廉价",
+   "gloss_en": "cheap; inexpensive"
+  },
+  {
+   "text": "basin",
+   "roman": "basin",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "卫生间",
+   "gloss_en": "toilet"
+  },
+  {
+   "text": "bayad",
+   "roman": "bayad",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "charge; payment; fee; toll"
+  },
+  {
+   "text": "kawa",
+   "roman": "kawa",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "炉",
+   "gloss_en": "boiler"
+  },
+  {
+   "text": "kita",
+   "roman": "kita",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "我们 (包括)",
+   "gloss_en": "we (inclusive)"
+  },
+  {
+   "text": "kami",
+   "roman": "kami",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "we (exclusive)"
+  },
+  {
+   "text": "human",
+   "roman": "human",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "completed; finished; accomplished"
+  },
+  {
+   "text": "baba",
+   "roman": "baba",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "嘴",
+   "gloss_en": "mouth"
+  },
+  {
+   "text": "toro",
+   "roman": "toro",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "牛",
+   "gloss_en": "bull, ox"
+  },
+  {
+   "text": "daan",
+   "roman": "daan",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "旧的",
+   "gloss_en": "old"
+  },
+  {
+   "text": "ini",
+   "roman": "ini",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "这",
+   "gloss_en": "this"
+  },
+  {
+   "text": "mango",
+   "roman": "mango",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "瓜",
+   "gloss_en": "idiot"
+  },
+  {
+   "text": "agi",
+   "roman": "agi",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "经历",
+   "gloss_en": "passage"
+  },
+  {
+   "text": "baas",
+   "roman": "baas",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "diminish, lessen"
+  },
+  {
+   "text": "ada",
+   "roman": "ada",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "妖精",
+   "gloss_en": "fairy"
+  },
+  {
+   "text": "apian",
+   "roman": "apian",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "片",
+   "gloss_en": "opium"
+  },
+  {
+   "text": "apa",
+   "roman": "apa",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "dumb, mute, tongue-tied"
+  },
+  {
+   "text": "abu",
+   "roman": "abu",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "灰",
+   "gloss_en": "ash"
+  },
+  {
+   "text": "amat",
+   "roman": "amat",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "gradual, step-by-step, slow"
+  },
+  {
+   "text": "numero",
+   "roman": "numero",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "号码",
+   "gloss_en": "number"
+  },
+  {
+   "text": "ayo",
+   "roman": "ayo",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "a pet name"
+  },
+  {
+   "text": "daku",
+   "roman": "daku",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "很大",
+   "gloss_en": "big, large"
+  },
+  {
+   "text": "abang",
+   "roman": "abang",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "avarice, greediness"
+  },
+  {
+   "text": "fresa",
+   "roman": "fresa",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "草",
+   "gloss_en": "strawberry"
+  },
+  {
+   "text": "ilo",
+   "roman": "ilo",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "孤儿",
+   "gloss_en": "orphan"
+  },
+  {
+   "text": "abusar",
+   "roman": "abusar",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "滥用",
+   "gloss_en": "misuse, abuse"
+  },
+  {
+   "text": "abuso",
+   "roman": "abuso",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "abuse, impropriety"
+  },
+  {
+   "text": "patron",
+   "roman": "patron",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "守护者",
+   "gloss_en": "patron saint"
+  },
+  {
+   "text": "asin",
+   "roman": "asin",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "salt (sodium chloride)"
+  },
+  {
+   "text": "sobre",
+   "roman": "sobre",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "包裹",
+   "gloss_en": "envelope"
+  },
+  {
+   "text": "gata",
+   "roman": "gata",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "子奶",
+   "gloss_en": "coconut milk"
+  },
+  {
+   "text": "emperador",
+   "roman": "emperador",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "皇帝",
+   "gloss_en": "emperor"
+  },
+  {
+   "text": "abad",
+   "roman": "abad",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "修道士",
+   "gloss_en": "abbot"
+  },
+  {
+   "text": "abo",
+   "roman": "abo",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "灰",
+   "gloss_en": "ash"
+  },
+  {
+   "text": "aba",
+   "roman": "aba",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "alas, gosh, well, whew"
+  },
+  {
+   "text": "ako",
+   "roman": "ako",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "我",
+   "gloss_en": "I"
+  },
+  {
+   "text": "bana",
+   "roman": "bana",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "丈夫",
+   "gloss_en": "husband"
+  },
+  {
+   "text": "abierto",
+   "roman": "abierto",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "开放",
+   "gloss_en": "open"
+  },
+  {
+   "text": "lima",
+   "roman": "lima",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "五 (5)",
+   "gloss_en": "five (5)"
+  },
+  {
+   "text": "banka",
+   "roman": "banka",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "船舶",
+   "gloss_en": "boat"
+  },
+  {
+   "text": "abat",
+   "roman": "abat",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "to follow after"
+  },
+  {
+   "text": "abogado",
+   "roman": "abogado",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "律师",
+   "gloss_en": "lawyer"
+  },
+  {
+   "text": "-an",
+   "roman": "an",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "used to form place names"
+  },
+  {
+   "text": "tuo",
+   "roman": "tuo",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "相信",
+   "gloss_en": "to believe"
+  },
+  {
+   "text": "distrito",
+   "roman": "distrito",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "territory, province, district"
+  },
+  {
+   "text": "amo",
+   "roman": "amo",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "子",
+   "gloss_en": "monkey"
+  },
+  {
+   "text": "alan",
+   "roman": "alan",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "的",
+   "gloss_en": "rancid"
+  },
+  {
+   "text": "baton",
+   "roman": "baton",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "accept, get, receive"
+  },
+  {
+   "text": "ulan",
+   "roman": "ulan",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "雨",
+   "gloss_en": "rain"
+  },
+  {
+   "text": "adelantado",
+   "roman": "adelantado",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "advanced, modern"
+  },
+  {
+   "text": "isa",
+   "roman": "isa",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "一个",
+   "gloss_en": "one"
+  },
+  {
+   "text": "tatlo",
+   "roman": "tatlo",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "其他",
+   "gloss_en": "three"
+  },
+  {
+   "text": "apat",
+   "roman": "apat",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "其他",
+   "gloss_en": "four"
+  },
+  {
+   "text": "pito",
+   "roman": "pito",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "七个",
+   "gloss_en": "seven"
+  },
+  {
+   "text": "walo",
+   "roman": "walo",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "八个",
+   "gloss_en": "eight"
+  },
+  {
+   "text": "siyam",
+   "roman": "siyam",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "九个",
+   "gloss_en": "nine"
+  },
+  {
+   "text": "Biyernes",
+   "roman": "biyernes",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "星期五",
+   "gloss_en": "Friday"
+  },
+  {
+   "text": "Sabado",
+   "roman": "sabado",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "星期六",
+   "gloss_en": "Saturday"
+  },
+  {
+   "text": "Pebrero",
+   "roman": "pebrero",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "2月",
+   "gloss_en": "February"
+  },
+  {
+   "text": "Marso",
+   "roman": "marso",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "时间:",
+   "gloss_en": "March"
+  },
+  {
+   "text": "Hunyo",
+   "roman": "hunyo",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "六月",
+   "gloss_en": "June"
+  },
+  {
+   "text": "Hulyo",
+   "roman": "hulyo",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "七月",
+   "gloss_en": "July"
+  },
+  {
+   "text": "Setyembre",
+   "roman": "setyembre",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "9月",
+   "gloss_en": "September"
+  },
+  {
+   "text": "Oktubre",
+   "roman": "oktubre",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "10月",
+   "gloss_en": "October"
+  },
+  {
+   "text": "Nobyembre",
+   "roman": "nobyembre",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "11月",
+   "gloss_en": "November"
+  },
+  {
+   "text": "Disyembre",
+   "roman": "disyembre",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "12月",
+   "gloss_en": "December"
+  },
+  {
+   "text": "sila",
+   "roman": "sila",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "他们",
+   "gloss_en": "they, them"
+  },
+  {
+   "text": "bobo",
+   "roman": "bobo",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "to pour out or over"
+  },
+  {
+   "text": "basta",
+   "roman": "basta",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "足够的",
+   "gloss_en": "enough"
+  },
+  {
+   "text": "adlaw",
+   "roman": "adlaw",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "太阳",
+   "gloss_en": "sun"
+  },
+  {
+   "text": "dado",
+   "roman": "dado",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "a young fish"
+  },
+  {
+   "text": "banda",
+   "roman": "banda",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "带",
+   "gloss_en": "strap"
+  },
+  {
+   "text": "-um-",
+   "roman": "um",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "an agent trigger infix"
+  },
+  {
+   "text": "aso",
+   "roman": "aso",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "烟雾",
+   "gloss_en": "smoke"
+  },
+  {
+   "text": "bati",
+   "roman": "bati",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "痛苦",
+   "gloss_en": "to suffer"
+  },
+  {
+   "text": "titi",
+   "roman": "titi",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "乳腺",
+   "gloss_en": "breast"
+  },
+  {
+   "text": "tiki",
+   "roman": "tiki",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "common house gecko"
+  },
+  {
+   "text": "problema",
+   "roman": "problema",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "问题",
+   "gloss_en": "problem"
+  },
+  {
+   "text": "kamao",
+   "roman": "kamao",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "成为",
+   "gloss_en": "to be"
+  },
+  {
+   "text": "basa",
+   "roman": "basa",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "damp, soaked, wet"
+  },
+  {
+   "text": "multa",
+   "roman": "multa",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "fine (fee)"
+  },
+  {
+   "text": "mais",
+   "roman": "mais",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "maize; corn"
+  },
+  {
+   "text": "kalis",
+   "roman": "kalis",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "杯子",
+   "gloss_en": "chalice"
+  },
+  {
+   "text": "abadesa",
+   "roman": "abadesa",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "修女",
+   "gloss_en": "abbess"
+  },
+  {
+   "text": "bario",
+   "roman": "bario",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "community, hamlet"
+  },
+  {
+   "text": "baka",
+   "roman": "baka",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "cow, bull, ox"
+  },
+  {
+   "text": "mata",
+   "roman": "mata",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "眼睛 (器官)",
+   "gloss_en": "eye (organ)"
+  },
+  {
+   "text": "arte",
+   "roman": "arte",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "art, skill"
+  },
+  {
+   "text": "tanga",
+   "roman": "tanga",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "蟑螂",
+   "gloss_en": "cockroach"
+  },
+  {
+   "text": "Abril",
+   "roman": "abril",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "七月",
+   "gloss_en": "April"
+  },
+  {
+   "text": "Agosto",
+   "roman": "agosto",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "八月",
+   "gloss_en": "August"
+  },
+  {
+   "text": "Cruz",
+   "roman": "cruz",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "a Christian surname from Spanish"
+  },
+  {
+   "text": "Enero",
+   "roman": "enero",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "十一月",
+   "gloss_en": "January"
+  },
+  {
+   "text": "Martes",
+   "roman": "martes",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "星期二",
+   "gloss_en": "Tuesday"
+  },
+  {
+   "text": "Mayo",
+   "roman": "mayo",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "五月",
+   "gloss_en": "May"
+  },
+  {
+   "text": "usa",
+   "roman": "usa",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "鹿",
+   "gloss_en": "deer"
+  },
+  {
+   "text": "bali",
+   "roman": "bali",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "破碎",
+   "gloss_en": "broken"
+  },
+  {
+   "text": "abas",
+   "roman": "abas",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "a type of bean"
+  },
+  {
+   "text": "Lunes",
+   "roman": "lunes",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "星期一",
+   "gloss_en": "Monday"
+  },
+  {
+   "text": "taas",
+   "roman": "taas",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "度",
+   "gloss_en": "height"
+  },
+  {
+   "text": "sabat",
+   "roman": "sabat",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "answer; reply"
+  }
+ ]
+}

@@ -1,0 +1,931 @@
+{
+ "lang": "oc",
+ "name": "奥克语",
+ "count": 138,
+ "entries": [
+  {
+   "text": "gola",
+   "roman": "gola",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "snout, face"
+  },
+  {
+   "text": "occitan",
+   "roman": "occitan",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "Occitan (native or inhabitant of Occitania) (usually male)"
+  },
+  {
+   "text": "agricultura",
+   "roman": "agricultura",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "农业",
+   "gloss_en": "agriculture"
+  },
+  {
+   "text": "ala",
+   "roman": "ala",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "翼",
+   "gloss_en": "wing"
+  },
+  {
+   "text": "vulgar",
+   "roman": "vulgar",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "vulgar, common to the people"
+  },
+  {
+   "text": "frustra",
+   "roman": "frustra",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "inflection of frustrar:"
+  },
+  {
+   "text": "lista",
+   "roman": "lista",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "列表",
+   "gloss_en": "list"
+  },
+  {
+   "text": "boisson",
+   "roman": "boisson",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "树",
+   "gloss_en": "bush"
+  },
+  {
+   "text": "pirata",
+   "roman": "pirata",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "海盗",
+   "gloss_en": "pirate"
+  },
+  {
+   "text": "dent",
+   "roman": "dent",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "牙",
+   "gloss_en": "tooth"
+  },
+  {
+   "text": "geometria",
+   "roman": "geometria",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "几何学",
+   "gloss_en": "geometry"
+  },
+  {
+   "text": "ducal",
+   "roman": "ducal",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "ducal"
+  },
+  {
+   "text": "balai",
+   "roman": "balai",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "子",
+   "gloss_en": "broom"
+  },
+  {
+   "text": "din",
+   "roman": "din",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "inside; alternative form of dins"
+  },
+  {
+   "text": "fons",
+   "roman": "fons",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "bottom (lowest part)"
+  },
+  {
+   "text": "brand",
+   "roman": "brand",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "pitch (movement around the beam axis)"
+  },
+  {
+   "text": "det",
+   "roman": "det",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "指",
+   "gloss_en": "finger"
+  },
+  {
+   "text": "question",
+   "roman": "question",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "问题",
+   "gloss_en": "question"
+  },
+  {
+   "text": "faire",
+   "roman": "faire",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "工作",
+   "gloss_en": "to do"
+  },
+  {
+   "text": "fer",
+   "roman": "fer",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "faire 的异体",
+   "gloss_en": "alternative form of faire"
+  },
+  {
+   "text": "paire",
+   "roman": "paire",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "父亲",
+   "gloss_en": "father"
+  },
+  {
+   "text": "traire",
+   "roman": "traire",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "to pull, drag"
+  },
+  {
+   "text": "aire",
+   "roman": "aire",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "air (mixture of gases)"
+  },
+  {
+   "text": "abstrait",
+   "roman": "abstrait",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "抽象",
+   "gloss_en": "abstract"
+  },
+  {
+   "text": "reservar",
+   "roman": "reservar",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "to reserve"
+  },
+  {
+   "text": "bana",
+   "roman": "bana",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "horn (on an animal's head)"
+  },
+  {
+   "text": "plaire",
+   "roman": "plaire",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "to please"
+  },
+  {
+   "text": "balena",
+   "roman": "balena",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "鱼",
+   "gloss_en": "whale"
+  },
+  {
+   "text": "mar",
+   "roman": "mar",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "海 (大水体)",
+   "gloss_en": "sea (large body of water)"
+  },
+  {
+   "text": "vagina",
+   "roman": "vagina",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "阴道",
+   "gloss_en": "vagina"
+  },
+  {
+   "text": "astrologia",
+   "roman": "astrologia",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "占星学",
+   "gloss_en": "astrology"
+  },
+  {
+   "text": "mes",
+   "roman": "mes",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "月",
+   "gloss_en": "month"
+  },
+  {
+   "text": "blanc",
+   "roman": "blanc",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "白色",
+   "gloss_en": "white"
+  },
+  {
+   "text": "aver",
+   "roman": "aver",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "to have; to possess"
+  },
+  {
+   "text": "avocat",
+   "roman": "avocat",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "律师",
+   "gloss_en": "lawyer, attorney"
+  },
+  {
+   "text": "sec",
+   "roman": "sec",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "干燥",
+   "gloss_en": "dry"
+  },
+  {
+   "text": "val",
+   "roman": "val",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "谷",
+   "gloss_en": "valley"
+  },
+  {
+   "text": "d'",
+   "roman": "d'",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "de (before a vowel) 的异体",
+   "gloss_en": "alternative form of de (before a vowel)"
+  },
+  {
+   "text": "pal",
+   "roman": "pal",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "post, pole, stake"
+  },
+  {
+   "text": "Richard",
+   "roman": "richard",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "男性名字",
+   "gloss_en": "a male given name"
+  },
+  {
+   "text": "triumvir",
+   "roman": "triumvir",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "triumvir"
+  },
+  {
+   "text": "trist",
+   "roman": "trist",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "悲伤",
+   "gloss_en": "sad"
+  },
+  {
+   "text": "autobus",
+   "roman": "autobus",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "公共汽车",
+   "gloss_en": "bus"
+  },
+  {
+   "text": "sentir",
+   "roman": "sentir",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "to feel (have a feeling)"
+  },
+  {
+   "text": "favor",
+   "roman": "favor",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "favor"
+  },
+  {
+   "text": "dont",
+   "roman": "dont",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "where?, in, at or to what place?"
+  },
+  {
+   "text": "violent",
+   "roman": "violent",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "暴力",
+   "gloss_en": "violent"
+  },
+  {
+   "text": "chaud",
+   "roman": "chaud",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "caud (“warm，hot”) 的异体",
+   "gloss_en": "alternative form of caud (“warm, hot”)"
+  },
+  {
+   "text": "tot",
+   "roman": "tot",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "所有的",
+   "gloss_en": "all"
+  },
+  {
+   "text": "abat",
+   "roman": "abat",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "修道士",
+   "gloss_en": "abbot"
+  },
+  {
+   "text": "absolut",
+   "roman": "absolut",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "绝对",
+   "gloss_en": "absolute"
+  },
+  {
+   "text": "pus",
+   "roman": "pus",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "更多",
+   "gloss_en": "more"
+  },
+  {
+   "text": "autor",
+   "roman": "autor",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "作者",
+   "gloss_en": "author"
+  },
+  {
+   "text": "mosca",
+   "roman": "mosca",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "飞 (昆虫)",
+   "gloss_en": "fly (insect)"
+  },
+  {
+   "text": "moneda",
+   "roman": "moneda",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "currency, coinage"
+  },
+  {
+   "text": "chas",
+   "roman": "chas",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "to, at, in (a place)"
+  },
+  {
+   "text": "mandar",
+   "roman": "mandar",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "发送",
+   "gloss_en": "to send"
+  },
+  {
+   "text": "-ar",
+   "roman": "ar",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "Suffix of verbs of the first conjugation"
+  },
+  {
+   "text": "tè",
+   "roman": "te",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "茶",
+   "gloss_en": "tea"
+  },
+  {
+   "text": "desastre",
+   "roman": "desastre",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "灾难",
+   "gloss_en": "disaster"
+  },
+  {
+   "text": "bever",
+   "roman": "bever",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "beure 的异体",
+   "gloss_en": "alternative form of beure"
+  },
+  {
+   "text": "intrada",
+   "roman": "intrada",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "进入",
+   "gloss_en": "entrance"
+  },
+  {
+   "text": "dire",
+   "roman": "dire",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "to say (express using language)"
+  },
+  {
+   "text": "lei",
+   "roman": "lei",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "lo 的复数",
+   "gloss_en": "plural of lo"
+  },
+  {
+   "text": "espasa",
+   "roman": "espasa",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "剑",
+   "gloss_en": "sword"
+  },
+  {
+   "text": "Alps",
+   "roman": "alps",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "Aups 的异体",
+   "gloss_en": "alternative form of Aups"
+  },
+  {
+   "text": "ombra",
+   "roman": "ombra",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "阴影",
+   "gloss_en": "shade, shadow"
+  },
+  {
+   "text": "expulsion",
+   "roman": "expulsion",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "驱逐",
+   "gloss_en": "expulsion"
+  },
+  {
+   "text": "magnetic",
+   "roman": "magnetic",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "磁性",
+   "gloss_en": "magnetic"
+  },
+  {
+   "text": "principal",
+   "roman": "principal",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "主",
+   "gloss_en": "main, principal"
+  },
+  {
+   "text": "pastor",
+   "roman": "pastor",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "牧羊人",
+   "gloss_en": "shepherd"
+  },
+  {
+   "text": "region",
+   "roman": "region",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "地区",
+   "gloss_en": "region"
+  },
+  {
+   "text": "jos",
+   "roman": "jos",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "下面",
+   "gloss_en": "below"
+  },
+  {
+   "text": "inferior",
+   "roman": "inferior",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "低级",
+   "gloss_en": "inferior"
+  },
+  {
+   "text": "superior",
+   "roman": "superior",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "superior"
+  },
+  {
+   "text": "excellent",
+   "roman": "excellent",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "非常好",
+   "gloss_en": "excellent"
+  },
+  {
+   "text": "opera",
+   "roman": "opera",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "inflection of operar:"
+  },
+  {
+   "text": "tasca",
+   "roman": "tasca",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "sack, pouch"
+  },
+  {
+   "text": "garganta",
+   "roman": "garganta",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "喉",
+   "gloss_en": "throat"
+  },
+  {
+   "text": "jo",
+   "roman": "jo",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "我",
+   "gloss_en": "I"
+  },
+  {
+   "text": "alfabet",
+   "roman": "alfabet",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "字母",
+   "gloss_en": "alphabet"
+  },
+  {
+   "text": "pilar",
+   "roman": "pilar",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "柱子",
+   "gloss_en": "pillar"
+  },
+  {
+   "text": "figa",
+   "roman": "figa",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "果树",
+   "gloss_en": "fig"
+  },
+  {
+   "text": "fanatic",
+   "roman": "fanatic",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "fanatical"
+  },
+  {
+   "text": "alga",
+   "roman": "alga",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "鱼",
+   "gloss_en": "seaweed"
+  },
+  {
+   "text": "blat",
+   "roman": "blat",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "麦",
+   "gloss_en": "wheat"
+  },
+  {
+   "text": "cabana",
+   "roman": "cabana",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "cabin, hut"
+  },
+  {
+   "text": "farina",
+   "roman": "farina",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "面粉",
+   "gloss_en": "flour"
+  },
+  {
+   "text": "ferric",
+   "roman": "ferric",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "ferric"
+  },
+  {
+   "text": "lac",
+   "roman": "lac",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "湖泊",
+   "gloss_en": "lake"
+  },
+  {
+   "text": "lop",
+   "roman": "lop",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "狼",
+   "gloss_en": "wolf"
+  },
+  {
+   "text": "lutz",
+   "roman": "lutz",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "灯光",
+   "gloss_en": "light"
+  },
+  {
+   "text": "mort",
+   "roman": "mort",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "死亡",
+   "gloss_en": "death"
+  },
+  {
+   "text": "pas",
+   "roman": "pas",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "not (negates the meaning of a verb)"
+  },
+  {
+   "text": "pion",
+   "roman": "pion",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "标志",
+   "gloss_en": "pawn"
+  },
+  {
+   "text": "renal",
+   "roman": "renal",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "脏 (与脏有关)",
+   "gloss_en": "renal (pertaining to the kidneys)"
+  },
+  {
+   "text": "document",
+   "roman": "document",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "文件",
+   "gloss_en": "document"
+  },
+  {
+   "text": "grand",
+   "roman": "grand",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "很大",
+   "gloss_en": "big, large"
+  },
+  {
+   "text": "scribe",
+   "roman": "scribe",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "写作",
+   "gloss_en": "to write"
+  },
+  {
+   "text": "vassal",
+   "roman": "vassal",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "vassal"
+  },
+  {
+   "text": "volcanic",
+   "roman": "volcanic",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "火山",
+   "gloss_en": "volcanic"
+  },
+  {
+   "text": "mai",
+   "roman": "mai",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "没有",
+   "gloss_en": "but"
+  },
+  {
+   "text": "argent",
+   "roman": "argent",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "银",
+   "gloss_en": "silver"
+  },
+  {
+   "text": "continental",
+   "roman": "continental",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "continental"
+  },
+  {
+   "text": "scientific",
+   "roman": "scientific",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "scientific, scientifical"
+  },
+  {
+   "text": "articles",
+   "roman": "articles",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "article 的复数",
+   "gloss_en": "plural of article"
+  },
+  {
+   "text": "gat",
+   "roman": "gat",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "a cat"
+  },
+  {
+   "text": "novembre",
+   "roman": "novembre",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "11月",
+   "gloss_en": "November"
+  },
+  {
+   "text": "ferradura",
+   "roman": "ferradura",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "马",
+   "gloss_en": "horseshoe"
+  },
+  {
+   "text": "jardin",
+   "roman": "jardin",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "园林",
+   "gloss_en": "garden"
+  },
+  {
+   "text": "inclusion",
+   "roman": "inclusion",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "inclusion"
+  },
+  {
+   "text": "equivalent",
+   "roman": "equivalent",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "同等",
+   "gloss_en": "equivalent"
+  },
+  {
+   "text": "mon",
+   "roman": "mon",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "我的",
+   "gloss_en": "my"
+  },
+  {
+   "text": "lait",
+   "roman": "lait",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "lach 的异体",
+   "gloss_en": "alternative form of lach"
+  },
+  {
+   "text": "causa",
+   "roman": "causa",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "原因",
+   "gloss_en": "cause"
+  },
+  {
+   "text": "evident",
+   "roman": "evident",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "显而易见",
+   "gloss_en": "evident"
+  },
+  {
+   "text": "persona",
+   "roman": "persona",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "个人",
+   "gloss_en": "person"
+  },
+  {
+   "text": "social",
+   "roman": "social",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "social (relating to society)"
+  },
+  {
+   "text": "movement",
+   "roman": "movement",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "运动 (物理运动)",
+   "gloss_en": "movement (physical motion)"
+  },
+  {
+   "text": "abril",
+   "roman": "abril",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "农历年",
+   "gloss_en": "April (month)"
+  },
+  {
+   "text": "inspector",
+   "roman": "inspector",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "检查员",
+   "gloss_en": "inspector"
+  },
+  {
+   "text": "zoologia",
+   "roman": "zoologia",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "动物学",
+   "gloss_en": "zoology"
+  },
+  {
+   "text": "oriental",
+   "roman": "oriental",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "东部",
+   "gloss_en": "eastern"
+  },
+  {
+   "text": "braces",
+   "roman": "braces",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "braç 的复数",
+   "gloss_en": "plural of braç"
+  },
+  {
+   "text": "conclusion",
+   "roman": "conclusion",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "conclusion"
+  },
+  {
+   "text": "conic",
+   "roman": "conic",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "conical (of or relating to a cone)"
+  },
+  {
+   "text": "dau",
+   "roman": "dau",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "Contraction of de + lo"
+  },
+  {
+   "text": "mil",
+   "roman": "mil",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "千万",
+   "gloss_en": "thousand"
+  },
+  {
+   "text": "que",
+   "roman": "que",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "that, which"
+  },
+  {
+   "text": "plans",
+   "roman": "plans",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "plan 的复数",
+   "gloss_en": "plural of plan"
+  },
+  {
+   "text": "basic",
+   "roman": "basic",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "基本",
+   "gloss_en": "basic"
+  },
+  {
+   "text": "portable",
+   "roman": "portable",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "portable"
+  },
+  {
+   "text": "illa",
+   "roman": "illa",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "岛屿",
+   "gloss_en": "island"
+  },
+  {
+   "text": "version",
+   "roman": "version",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "version"
+  },
+  {
+   "text": "vendre",
+   "roman": "vendre",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "卖掉",
+   "gloss_en": "to sell"
+  },
+  {
+   "text": "mens",
+   "roman": "mens",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "减少",
+   "gloss_en": "less"
+  },
+  {
+   "text": "vin",
+   "roman": "vin",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "葡萄酒",
+   "gloss_en": "wine"
+  },
+  {
+   "text": "banda",
+   "roman": "banda",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "乐队 (音乐家组)",
+   "gloss_en": "band (group of musicians)"
+  }
+ ]
+}

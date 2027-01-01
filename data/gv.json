@@ -1,0 +1,907 @@
+{
+ "lang": "gv",
+ "name": "马恩语",
+ "count": 133,
+ "entries": [
+  {
+   "text": "dty",
+   "roman": "dty",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "your (singular informal), thy"
+  },
+  {
+   "text": "shen",
+   "roman": "shen",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "这",
+   "gloss_en": "that"
+  },
+  {
+   "text": "jiu",
+   "roman": "jiu",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "今天",
+   "gloss_en": "today"
+  },
+  {
+   "text": "egin",
+   "roman": "egin",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "强势",
+   "gloss_en": "force"
+  },
+  {
+   "text": "chay",
+   "roman": "chay",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "lenited form of kay"
+  },
+  {
+   "text": "nane",
+   "roman": "nane",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "unnane 的异体",
+   "gloss_en": "alternative form of unnane"
+  },
+  {
+   "text": "collane",
+   "roman": "collane",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "gut, bowel, intestine"
+  },
+  {
+   "text": "rass",
+   "roman": "rass",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "seed"
+  },
+  {
+   "text": "grees",
+   "roman": "grees",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "起",
+   "gloss_en": "to stir"
+  },
+  {
+   "text": "yn",
+   "roman": "yn",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "其他",
+   "gloss_en": "the"
+  },
+  {
+   "text": "doo-oallee",
+   "roman": "doo-oallee",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "子",
+   "gloss_en": "spider"
+  },
+  {
+   "text": "caa",
+   "roman": "caa",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "chance, opportunity"
+  },
+  {
+   "text": "giare",
+   "roman": "giare",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "简短",
+   "gloss_en": "short, brief"
+  },
+  {
+   "text": "s'",
+   "roman": "s'",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "Present/future copula form"
+  },
+  {
+   "text": "doon",
+   "roman": "doon",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "关闭",
+   "gloss_en": "close, shut"
+  },
+  {
+   "text": "stott",
+   "roman": "stott",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "牛牛，牛",
+   "gloss_en": "bullock, steer"
+  },
+  {
+   "text": "v'",
+   "roman": "v'",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "apocopic form of va"
+  },
+  {
+   "text": "myr",
+   "roman": "myr",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "作为",
+   "gloss_en": "as"
+  },
+  {
+   "text": "edd",
+   "roman": "edd",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "帽子",
+   "gloss_en": "hat"
+  },
+  {
+   "text": "gaue",
+   "roman": "gaue",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "hazard, danger"
+  },
+  {
+   "text": "quing",
+   "roman": "quing",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "子",
+   "gloss_en": "yoke"
+  },
+  {
+   "text": "fendit",
+   "roman": "fendit",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "protected, defended"
+  },
+  {
+   "text": "seyr",
+   "roman": "seyr",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "free (of cost)"
+  },
+  {
+   "text": "laad",
+   "roman": "laad",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "负载",
+   "gloss_en": "load, burden"
+  },
+  {
+   "text": "broie",
+   "roman": "broie",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "verbal noun of broie"
+  },
+  {
+   "text": "vio",
+   "roman": "vio",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "lenited form of bio"
+  },
+  {
+   "text": "traen",
+   "roman": "traen",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "列车",
+   "gloss_en": "train"
+  },
+  {
+   "text": "gay",
+   "roman": "gay",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "eclipsed form of kay"
+  },
+  {
+   "text": "bannit",
+   "roman": "bannit",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "祝福",
+   "gloss_en": "blessed"
+  },
+  {
+   "text": "fakin",
+   "roman": "fakin",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "verbal noun of faik"
+  },
+  {
+   "text": "mean",
+   "roman": "mean",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "中部",
+   "gloss_en": "centre, middle"
+  },
+  {
+   "text": "cluin",
+   "roman": "cluin",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "听到",
+   "gloss_en": "to hear"
+  },
+  {
+   "text": "creid",
+   "roman": "creid",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "believe"
+  },
+  {
+   "text": "gair",
+   "roman": "gair",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "eclipsed form of cair"
+  },
+  {
+   "text": "sneeu",
+   "roman": "sneeu",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "旋转",
+   "gloss_en": "to spin"
+  },
+  {
+   "text": "kys",
+   "roman": "kys",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "如何",
+   "gloss_en": "how"
+  },
+  {
+   "text": "cray",
+   "roman": "cray",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "粘土",
+   "gloss_en": "clay"
+  },
+  {
+   "text": "mamm",
+   "roman": "mamm",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "囊",
+   "gloss_en": "blister"
+  },
+  {
+   "text": "cruinn",
+   "roman": "cruinn",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "accurate, detailed, unambiguous"
+  },
+  {
+   "text": "kayt",
+   "roman": "kayt",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "猫",
+   "gloss_en": "cat"
+  },
+  {
+   "text": "follan",
+   "roman": "follan",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "声音",
+   "gloss_en": "sound"
+  },
+  {
+   "text": "carrick",
+   "roman": "carrick",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "石头",
+   "gloss_en": "rock, stone"
+  },
+  {
+   "text": "bolgan",
+   "roman": "bolgan",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "blister (on paint, etc.)"
+  },
+  {
+   "text": "so-",
+   "roman": "so",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "X-able, easily Xed"
+  },
+  {
+   "text": "ushag",
+   "roman": "ushag",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "鸟",
+   "gloss_en": "bird"
+  },
+  {
+   "text": "boal",
+   "roman": "boal",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "boalley 的异体",
+   "gloss_en": "alternative form of boalley"
+  },
+  {
+   "text": "awin",
+   "roman": "awin",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "河流",
+   "gloss_en": "river"
+  },
+  {
+   "text": "laa",
+   "roman": "laa",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "day, daytime"
+  },
+  {
+   "text": "roon",
+   "roman": "roon",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "rune"
+  },
+  {
+   "text": "cah",
+   "roman": "cah",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "战斗",
+   "gloss_en": "battle"
+  },
+  {
+   "text": "Aue",
+   "roman": "aue",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "Eve (Biblical figure)"
+  },
+  {
+   "text": "brah",
+   "roman": "brah",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "背叛",
+   "gloss_en": "to betray"
+  },
+  {
+   "text": "shoh",
+   "roman": "shoh",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "这",
+   "gloss_en": "this"
+  },
+  {
+   "text": "feme",
+   "roman": "feme",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "需要，必要性",
+   "gloss_en": "need, necessity"
+  },
+  {
+   "text": "lagg",
+   "roman": "lagg",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "空",
+   "gloss_en": "hollow"
+  },
+  {
+   "text": "moir",
+   "roman": "moir",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "母亲",
+   "gloss_en": "mother"
+  },
+  {
+   "text": "Canadey",
+   "roman": "canadey",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "加拿大 (北美国家)",
+   "gloss_en": "Canada (a country in North America)"
+  },
+  {
+   "text": "paa",
+   "roman": "paa",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "渴",
+   "gloss_en": "thirsty"
+  },
+  {
+   "text": "braar",
+   "roman": "braar",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "兄弟",
+   "gloss_en": "brother"
+  },
+  {
+   "text": "ennym",
+   "roman": "ennym",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "名称",
+   "gloss_en": "name"
+  },
+  {
+   "text": "dorrys",
+   "roman": "dorrys",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "door, doorway, portal"
+  },
+  {
+   "text": "argid",
+   "roman": "argid",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "钱",
+   "gloss_en": "money"
+  },
+  {
+   "text": "booa",
+   "roman": "booa",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "牛",
+   "gloss_en": "cow"
+  },
+  {
+   "text": "kiare",
+   "roman": "kiare",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "其他",
+   "gloss_en": "four"
+  },
+  {
+   "text": "keead",
+   "roman": "keead",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "世纪",
+   "gloss_en": "century"
+  },
+  {
+   "text": "jeih",
+   "roman": "jeih",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "十个",
+   "gloss_en": "ten"
+  },
+  {
+   "text": "nuy",
+   "roman": "nuy",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "九个",
+   "gloss_en": "nine"
+  },
+  {
+   "text": "queig",
+   "roman": "queig",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "五个",
+   "gloss_en": "five"
+  },
+  {
+   "text": "shey",
+   "roman": "shey",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "六个",
+   "gloss_en": "six"
+  },
+  {
+   "text": "shiaght",
+   "roman": "shiaght",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "七个",
+   "gloss_en": "seven"
+  },
+  {
+   "text": "hoght",
+   "roman": "hoght",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "八个",
+   "gloss_en": "eight"
+  },
+  {
+   "text": "aane",
+   "roman": "aane",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "肝脏",
+   "gloss_en": "liver"
+  },
+  {
+   "text": "beeal",
+   "roman": "beeal",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "嘴",
+   "gloss_en": "mouth"
+  },
+  {
+   "text": "beishteig",
+   "roman": "beishteig",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "虫",
+   "gloss_en": "worm"
+  },
+  {
+   "text": "billey",
+   "roman": "billey",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "树木",
+   "gloss_en": "tree"
+  },
+  {
+   "text": "blaa",
+   "roman": "blaa",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "花",
+   "gloss_en": "flower"
+  },
+  {
+   "text": "dooinney",
+   "roman": "dooinney",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "人",
+   "gloss_en": "human, person"
+  },
+  {
+   "text": "cass",
+   "roman": "cass",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "脚，腿",
+   "gloss_en": "foot, leg"
+  },
+  {
+   "text": "clagh",
+   "roman": "clagh",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "石头",
+   "gloss_en": "stone"
+  },
+  {
+   "text": "cleaysh",
+   "roman": "cleaysh",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "耳朵",
+   "gloss_en": "ear"
+  },
+  {
+   "text": "collaneyn",
+   "roman": "collaneyn",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "collane 的复数",
+   "gloss_en": "plural of collane"
+  },
+  {
+   "text": "crackan",
+   "roman": "crackan",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "skin, pelt, fur, hide"
+  },
+  {
+   "text": "craue",
+   "roman": "craue",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "骨头",
+   "gloss_en": "bone"
+  },
+  {
+   "text": "eayst",
+   "roman": "eayst",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "月亮",
+   "gloss_en": "moon"
+  },
+  {
+   "text": "eairk",
+   "roman": "eairk",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "角",
+   "gloss_en": "horn, antler"
+  },
+  {
+   "text": "eeast",
+   "roman": "eeast",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "鱼",
+   "gloss_en": "fish"
+  },
+  {
+   "text": "cappan",
+   "roman": "cappan",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "杯子",
+   "gloss_en": "cup"
+  },
+  {
+   "text": "cabbyl",
+   "roman": "cabbyl",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "马",
+   "gloss_en": "horse"
+  },
+  {
+   "text": "vondeish",
+   "roman": "vondeish",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "优势",
+   "gloss_en": "advantage"
+  },
+  {
+   "text": "ushtey",
+   "roman": "ushtey",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "水",
+   "gloss_en": "water"
+  },
+  {
+   "text": "thalloo",
+   "roman": "thalloo",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "land, country, terrain, territory, shore"
+  },
+  {
+   "text": "stroin",
+   "roman": "stroin",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "鼻子",
+   "gloss_en": "nose"
+  },
+  {
+   "text": "niart",
+   "roman": "niart",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "strength, power, force"
+  },
+  {
+   "text": "paitçhey",
+   "roman": "paitchey",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "儿童",
+   "gloss_en": "child"
+  },
+  {
+   "text": "laue",
+   "roman": "laue",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "双手，手臂",
+   "gloss_en": "hand; arm"
+  },
+  {
+   "text": "lioar",
+   "roman": "lioar",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "书籍",
+   "gloss_en": "book"
+  },
+  {
+   "text": "faiyr",
+   "roman": "faiyr",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "草",
+   "gloss_en": "grass"
+  },
+  {
+   "text": "jees",
+   "roman": "jees",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "双子",
+   "gloss_en": "pair"
+  },
+  {
+   "text": "lhiannoo",
+   "roman": "lhiannoo",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "婴儿，儿童",
+   "gloss_en": "infant, baby, child"
+  },
+  {
+   "text": "eayn",
+   "roman": "eayn",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "羊羔",
+   "gloss_en": "lamb"
+  },
+  {
+   "text": "fuill",
+   "roman": "fuill",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "血",
+   "gloss_en": "blood"
+  },
+  {
+   "text": "geay",
+   "roman": "geay",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "风",
+   "gloss_en": "wind"
+  },
+  {
+   "text": "keyll",
+   "roman": "keyll",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "森林，木材",
+   "gloss_en": "forest, wood"
+  },
+  {
+   "text": "aggle",
+   "roman": "aggle",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "恐惧",
+   "gloss_en": "fear"
+  },
+  {
+   "text": "skynn",
+   "roman": "skynn",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "刀",
+   "gloss_en": "knife"
+  },
+  {
+   "text": "slieau",
+   "roman": "slieau",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "山",
+   "gloss_en": "mountain"
+  },
+  {
+   "text": "cronk",
+   "roman": "cronk",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "山",
+   "gloss_en": "hill"
+  },
+  {
+   "text": "sooill",
+   "roman": "sooill",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "眼睛",
+   "gloss_en": "eye"
+  },
+  {
+   "text": "keyrrey",
+   "roman": "keyrrey",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "羊",
+   "gloss_en": "sheep"
+  },
+  {
+   "text": "jaagh",
+   "roman": "jaagh",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "烟雾",
+   "gloss_en": "smoke"
+  },
+  {
+   "text": "sniaghtey",
+   "roman": "sniaghtey",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "雪",
+   "gloss_en": "snow"
+  },
+  {
+   "text": "rollage",
+   "roman": "rollage",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "星星",
+   "gloss_en": "star"
+  },
+  {
+   "text": "feeackle",
+   "roman": "feeackle",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "牙",
+   "gloss_en": "tooth"
+  },
+  {
+   "text": "arran",
+   "roman": "arran",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "面包",
+   "gloss_en": "bread"
+  },
+  {
+   "text": "lhong",
+   "roman": "lhong",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "船舶",
+   "gloss_en": "ship, vessel"
+  },
+  {
+   "text": "baatey",
+   "roman": "baatey",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "船舶",
+   "gloss_en": "boat"
+  },
+  {
+   "text": "caggey",
+   "roman": "caggey",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "verbal noun of cagg"
+  },
+  {
+   "text": "Manninagh",
+   "roman": "manninagh",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "Manx (in nationality)"
+  },
+  {
+   "text": "kione",
+   "roman": "kione",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "头",
+   "gloss_en": "head"
+  },
+  {
+   "text": "logh",
+   "roman": "logh",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "湖泊",
+   "gloss_en": "lake"
+  },
+  {
+   "text": "jeeragh",
+   "roman": "jeeragh",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "straight, straightforward, rigid, lineal"
+  },
+  {
+   "text": "ribbey",
+   "roman": "ribbey",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "陷",
+   "gloss_en": "trap"
+  },
+  {
+   "text": "peccah",
+   "roman": "peccah",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "罪恶",
+   "gloss_en": "sin"
+  },
+  {
+   "text": "reeoil",
+   "roman": "reeoil",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "royal"
+  },
+  {
+   "text": "geinnagh",
+   "roman": "geinnagh",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "沙子",
+   "gloss_en": "sand"
+  },
+  {
+   "text": "glioon",
+   "roman": "glioon",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "膝盖",
+   "gloss_en": "knee"
+  },
+  {
+   "text": "saggyrt",
+   "roman": "saggyrt",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "牧师",
+   "gloss_en": "priest"
+  },
+  {
+   "text": "dreeym",
+   "roman": "dreeym",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "背部 (身体)",
+   "gloss_en": "back (of the body)"
+  },
+  {
+   "text": "duillag",
+   "roman": "duillag",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "叶子",
+   "gloss_en": "leaf"
+  },
+  {
+   "text": "faarkey",
+   "roman": "faarkey",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "海洋",
+   "gloss_en": "sea, ocean"
+  },
+  {
+   "text": "feill",
+   "roman": "feill",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "肉类",
+   "gloss_en": "flesh"
+  },
+  {
+   "text": "balley",
+   "roman": "balley",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "城市",
+   "gloss_en": "town"
+  },
+  {
+   "text": "berçhagh",
+   "roman": "berchagh",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "wealthy, rich, opulent, well-to-do"
+  }
+ ]
+}

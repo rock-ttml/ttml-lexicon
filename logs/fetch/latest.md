@@ -1,24 +1,30 @@
-# 最新抓包日志（2026-12-31）
+# 最新抓包日志（2027-01-01）
 
-[← 全部抓包日志](README.md) · [当日归档](2026-12-31.md) · [巡查日志](../self-check/latest.md) · [Actions 运行页](https://github.com/rock-ttml/ttml-lexicon/actions/workflows/sync.yml)
+[← 全部抓包日志](README.md) · [当日归档](2027-01-01.md) · [巡查日志](../self-check/latest.md) · [Actions 运行页](https://github.com/rock-ttml/ttml-lexicon/actions/workflows/sync.yml)
 
-## 12-31 15:04 · 新增 9000 条 · [Actions](https://github.com/rock-ttml/ttml-lexicon/actions/runs/52920339499)
+## 01-01 15:28 · 新增 9000 条 · [Actions](https://github.com/rock-ttml/ttml-lexicon/actions/runs/53106852545)
 
 | 语言 | 新增 |
 | --- | ---: |
-| 班巴拉语 | 331 |
-| 塔吉克语 | 3000 |
-| 爱沙尼亚语 | 3000 |
-| 冰岛语 | 2669 |
+| 梵语 | 1212 |
+| 拉脱维亚语 | 3000 |
+| 奥罗莫语 | 981 |
+| 加利西亚语 | 3000 |
+| 塞索托语 | 524 |
+| 吉尔吉斯语 | 283 |
 
-班巴拉语样例：F = f、b = b、c = c、d = d、e = e、g = g、i = i、j = j
+梵语样例：अ = a、आ = aa、इ = i、ई = ee、उ = u、ऋ = ri、क = ka、ख = kha
 
-塔吉克语样例：Б = b、В = v、Д = d、И = i、К = k、П = p、Т = t、У = u
+拉脱维亚语样例：a = a、b = b、c = c、d = d、e = e、f = f、g = g、i = i
 
-爱沙尼亚语样例：A = a、J = j、K = k、M = m、P = p、S = s、b = b、d = d
+奥罗莫语样例：E = e、F = f、K = k、a = a、b = b、c = c、d = d、g = g
 
-冰岛语样例：B = b、E = e、F = f、G = g、K = k、M = m、S = s、a = a
+加利西亚语样例：a = a、b = b、c = c、d = d、e = e、f = f、g = g、i = i
 
-## 2026-12-31 · 翻译进化：新翻 3000 · 模板 304 · 样式优化 0 · 低质重翻 0 · 套用 15778
+塞索托语样例：M = m、a = a、b = b、d = d、e = e、f = f、g = g、h = h
 
-翻译覆盖最低：拉脱维亚语 2/146、立陶宛语 4/150、爱尔兰语 17/135、梵语 13/98、加利西亚语 20/147、闽南语 367/1797、巴利语 31/138、藏语 48/125
+吉尔吉斯语样例：А = a、Б = b、В = v、Г = g、Д = d、Ж = zh、К = k、Л = l
+
+## 2027-01-01 · 翻译进化：新翻 3000 · 模板 184 · 样式优化 0 · 低质重翻 0 · 套用 19933
+
+翻译覆盖最低：立陶宛语 4/150、拉脱维亚语 369/3146、爱尔兰语 17/135、闽南语 369/1818、巴利语 31/138、梵语 315/1310、宿务语 41/123、康沃尔语 48/138

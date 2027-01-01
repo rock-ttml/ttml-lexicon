@@ -1,7 +1,7 @@
 {
  "lang": "st",
  "name": "塞索托语",
- "count": 21,
+ "count": 22,
  "source": "词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）",
  "entries": [
   {
@@ -128,6 +128,12 @@
    "text": "y",
    "roman": [
     "y"
+   ]
+  },
+  {
+   "text": "q",
+   "roman": [
+    "q"
    ]
   }
  ]

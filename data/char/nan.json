@@ -1,7 +1,7 @@
 {
  "lang": "nan",
  "name": "闽南语",
- "count": 220,
+ "count": 224,
  "source": "词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）",
  "entries": [
   {
@@ -1322,6 +1322,30 @@
    "text": "都",
    "roman": [
     "lóng"
+   ]
+  },
+  {
+   "text": "ム",
+   "roman": [
+    "m"
+   ]
+  },
+  {
+   "text": "𛅦",
+   "roman": [
+    "oh"
+   ]
+  },
+  {
+   "text": "d",
+   "roman": [
+    "d"
+   ]
+  },
+  {
+   "text": "q",
+   "roman": [
+    "q"
    ]
   }
  ]

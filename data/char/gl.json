@@ -1,7 +1,7 @@
 {
  "lang": "gl",
  "name": "加利西亚语",
- "count": 18,
+ "count": 38,
  "source": "词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）",
  "entries": [
   {
@@ -110,6 +110,126 @@
    "text": "v",
    "roman": [
     "v"
+   ]
+  },
+  {
+   "text": "à",
+   "roman": [
+    "a"
+   ]
+  },
+  {
+   "text": "á",
+   "roman": [
+    "a"
+   ]
+  },
+  {
+   "text": "ó",
+   "roman": [
+    "o"
+   ]
+  },
+  {
+   "text": "h",
+   "roman": [
+    "h"
+   ]
+  },
+  {
+   "text": "j",
+   "roman": [
+    "j"
+   ]
+  },
+  {
+   "text": "k",
+   "roman": [
+    "k"
+   ]
+  },
+  {
+   "text": "q",
+   "roman": [
+    "q"
+   ]
+  },
+  {
+   "text": "w",
+   "roman": [
+    "w"
+   ]
+  },
+  {
+   "text": "x",
+   "roman": [
+    "x"
+   ]
+  },
+  {
+   "text": "y",
+   "roman": [
+    "y"
+   ]
+  },
+  {
+   "text": "z",
+   "roman": [
+    "z"
+   ]
+  },
+  {
+   "text": "â",
+   "roman": [
+    "a"
+   ]
+  },
+  {
+   "text": "ã",
+   "roman": [
+    "a"
+   ]
+  },
+  {
+   "text": "ç",
+   "roman": [
+    "c"
+   ]
+  },
+  {
+   "text": "é",
+   "roman": [
+    "e"
+   ]
+  },
+  {
+   "text": "ê",
+   "roman": [
+    "e"
+   ]
+  },
+  {
+   "text": "í",
+   "roman": [
+    "i"
+   ]
+  },
+  {
+   "text": "ñ",
+   "roman": [
+    "n"
+   ]
+  },
+  {
+   "text": "ú",
+   "roman": [
+    "u"
+   ]
+  },
+  {
+   "text": "ü",
+   "roman": [
+    "u"
    ]
   }
  ]

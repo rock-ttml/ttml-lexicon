@@ -1,0 +1,883 @@
+{
+ "lang": "kw",
+ "name": "康沃尔语",
+ "count": 138,
+ "entries": [
+  {
+   "text": "bewonieth",
+   "roman": "bewonieth",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "生物学",
+   "gloss_en": "biology"
+  },
+  {
+   "text": "bewosyk",
+   "roman": "bewosyk",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "biotic"
+  },
+  {
+   "text": "bewva",
+   "roman": "bewva",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "habitat"
+  },
+  {
+   "text": "bewweyth",
+   "roman": "bewweyth",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "终身",
+   "gloss_en": "lifetime"
+  },
+  {
+   "text": "bewyn",
+   "roman": "bewyn",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "kernel"
+  },
+  {
+   "text": "bewys",
+   "roman": "bewys",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "经验丰富",
+   "gloss_en": "experienced"
+  },
+  {
+   "text": "bileni",
+   "roman": "bileni",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "villainy, ill-treatment"
+  },
+  {
+   "text": "bilvil",
+   "roman": "bilvil",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "billion, (long scale) milliard"
+  },
+  {
+   "text": "bilvilves",
+   "roman": "bilvilves",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "billionth"
+  },
+  {
+   "text": "bilvilweyth",
+   "roman": "bilvilweyth",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "a billion times"
+  },
+  {
+   "text": "bilvilyas",
+   "roman": "bilvilyas",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "billionaire"
+  },
+  {
+   "text": "bismerus",
+   "roman": "bismerus",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "infamous"
+  },
+  {
+   "text": "blagura",
+   "roman": "blagura",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "芽",
+   "gloss_en": "to bud"
+  },
+  {
+   "text": "blamya",
+   "roman": "blamya",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "to blame, find fault with"
+  },
+  {
+   "text": "blessya",
+   "roman": "blessya",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "祝福",
+   "gloss_en": "to bless"
+  },
+  {
+   "text": "bleudh",
+   "roman": "bleudh",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "软",
+   "gloss_en": "soft"
+  },
+  {
+   "text": "bleudhder",
+   "roman": "bleudhder",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "delicacy, softness tenderness"
+  },
+  {
+   "text": "bleudhya",
+   "roman": "bleudhya",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "to soften"
+  },
+  {
+   "text": "bleudhyans",
+   "roman": "bleudhyans",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "damping"
+  },
+  {
+   "text": "blaguren",
+   "roman": "blaguren",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "子",
+   "gloss_en": "bud"
+  },
+  {
+   "text": "milvil",
+   "roman": "milvil",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "百万",
+   "gloss_en": "million"
+  },
+  {
+   "text": "milvilves",
+   "roman": "milvilves",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "millionth"
+  },
+  {
+   "text": "skoll",
+   "roman": "skoll",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "垃圾，废物",
+   "gloss_en": "rubbish, waste"
+  },
+  {
+   "text": "skollya",
+   "roman": "skollya",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "to waste, shed, spill, tip"
+  },
+  {
+   "text": "tregeredh",
+   "roman": "tregeredh",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "怜悯",
+   "gloss_en": "mercy"
+  },
+  {
+   "text": "forsakya",
+   "roman": "forsakya",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "to forsake, abandon, desert"
+  },
+  {
+   "text": "forghya",
+   "roman": "forghya",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "子",
+   "gloss_en": "to fork"
+  },
+  {
+   "text": "bleusa",
+   "roman": "bleusa",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "to flour"
+  },
+  {
+   "text": "bleusek",
+   "roman": "bleusek",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "floury"
+  },
+  {
+   "text": "blewek",
+   "roman": "blewek",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "hairy, long-haired"
+  },
+  {
+   "text": "blodhweyth",
+   "roman": "blodhweyth",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "duration of a year"
+  },
+  {
+   "text": "blogh",
+   "roman": "blogh",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "发头发",
+   "gloss_en": "bald"
+  },
+  {
+   "text": "bloghhe",
+   "roman": "bloghhe",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "to make bald"
+  },
+  {
+   "text": "bloghter",
+   "roman": "bloghter",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "发光",
+   "gloss_en": "baldness"
+  },
+  {
+   "text": "blojon",
+   "roman": "blojon",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "子",
+   "gloss_en": "mallet"
+  },
+  {
+   "text": "blonegek",
+   "roman": "blonegek",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "油脂",
+   "gloss_en": "greasy"
+  },
+  {
+   "text": "bockla",
+   "roman": "bockla",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "to buckle"
+  },
+  {
+   "text": "bockyl",
+   "roman": "bockyl",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "子",
+   "gloss_en": "buckle"
+  },
+  {
+   "text": "bodhara",
+   "roman": "bodhara",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "to become deaf"
+  },
+  {
+   "text": "bodharel",
+   "roman": "bodharel",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "deafening"
+  },
+  {
+   "text": "bodharek",
+   "roman": "bodharek",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "half-deaf"
+  },
+  {
+   "text": "bodharhe",
+   "roman": "bodharhe",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "to deafen"
+  },
+  {
+   "text": "bodharsys",
+   "roman": "bodharsys",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "失聪症",
+   "gloss_en": "deafness"
+  },
+  {
+   "text": "bodharus",
+   "roman": "bodharus",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "deafening"
+  },
+  {
+   "text": "a-dreus",
+   "roman": "a-dreus",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "across"
+  },
+  {
+   "text": "a-dhia",
+   "roman": "a-dhia",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "根据",
+   "gloss_en": "from"
+  },
+  {
+   "text": "bryghlin",
+   "roman": "bryghlin",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "疫苗",
+   "gloss_en": "vaccine"
+  },
+  {
+   "text": "bryghlina",
+   "roman": "bryghlina",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "接种疫苗",
+   "gloss_en": "to vaccinate"
+  },
+  {
+   "text": "kymyst",
+   "roman": "kymyst",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "pharmacy, chemist's"
+  },
+  {
+   "text": "kymystes",
+   "roman": "kymystes",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "pharmacist, chemist"
+  },
+  {
+   "text": "feryl",
+   "roman": "feryl",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "chemist, pharmacist"
+  },
+  {
+   "text": "feryles",
+   "roman": "feryles",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "chemist, pharmacist"
+  },
+  {
+   "text": "ferylva",
+   "roman": "ferylva",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "pharmacy, chemist's"
+  },
+  {
+   "text": "ymun",
+   "roman": "ymun",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "immune"
+  },
+  {
+   "text": "ymunedh",
+   "roman": "ymunedh",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "immunity"
+  },
+  {
+   "text": "ymunhe",
+   "roman": "ymunhe",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "to immunise"
+  },
+  {
+   "text": "ymunheans",
+   "roman": "ymunheans",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "immunisation"
+  },
+  {
+   "text": "doktour",
+   "roman": "doktour",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "医生",
+   "gloss_en": "doctor"
+  },
+  {
+   "text": "medhek",
+   "roman": "medhek",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "医生",
+   "gloss_en": "doctor, physician"
+  },
+  {
+   "text": "medhegieth",
+   "roman": "medhegieth",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "medical science, medicine"
+  },
+  {
+   "text": "medhegneth",
+   "roman": "medhegneth",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "药物",
+   "gloss_en": "medicine, medication"
+  },
+  {
+   "text": "medhegva",
+   "roman": "medhegva",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "clinic, doctor's, surgery"
+  },
+  {
+   "text": "medhoges",
+   "roman": "medhoges",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "医生",
+   "gloss_en": "doctor, physician"
+  },
+  {
+   "text": "leuvvedhek",
+   "roman": "leuvvedhek",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "医生",
+   "gloss_en": "surgeon"
+  },
+  {
+   "text": "leuvvedhoges",
+   "roman": "leuvvedhoges",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "医生",
+   "gloss_en": "surgeon"
+  },
+  {
+   "text": "gevren",
+   "roman": "gevren",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "soft mutation of kevren"
+  },
+  {
+   "text": "gorgevren",
+   "roman": "gorgevren",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "hyperlink"
+  },
+  {
+   "text": "bodhek",
+   "roman": "bodhek",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "voluntary, willing"
+  },
+  {
+   "text": "bodhegi",
+   "roman": "bodhegi",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "to volunteer"
+  },
+  {
+   "text": "bodhel",
+   "roman": "bodhel",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "consensual"
+  },
+  {
+   "text": "bodhesik",
+   "roman": "bodhesik",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "amateurish"
+  },
+  {
+   "text": "bodhesiges",
+   "roman": "bodhesiges",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "业余",
+   "gloss_en": "amateur"
+  },
+  {
+   "text": "bodhoges",
+   "roman": "bodhoges",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "volunteer"
+  },
+  {
+   "text": "bogalen",
+   "roman": "bogalen",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "语音",
+   "gloss_en": "vowel"
+  },
+  {
+   "text": "bogalek",
+   "roman": "bogalek",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "vocalic"
+  },
+  {
+   "text": "boghes",
+   "roman": "boghes",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "few, little, slight"
+  },
+  {
+   "text": "boghosekhe",
+   "roman": "boghosekhe",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "to impoverish"
+  },
+  {
+   "text": "boghosogneth",
+   "roman": "boghosogneth",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "destitution, poverty"
+  },
+  {
+   "text": "bojet",
+   "roman": "bojet",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "预算",
+   "gloss_en": "budget"
+  },
+  {
+   "text": "tanbren",
+   "roman": "tanbren",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "match, matchstick"
+  },
+  {
+   "text": "boksuser",
+   "roman": "boksuser",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "拳击手",
+   "gloss_en": "boxer"
+  },
+  {
+   "text": "boksusi",
+   "roman": "boksusi",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "to box"
+  },
+  {
+   "text": "bolgar",
+   "roman": "bolgar",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "bulgur"
+  },
+  {
+   "text": "bolik",
+   "roman": "bolik",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "axe, hatchet, chopper"
+  },
+  {
+   "text": "bollyn",
+   "roman": "bollyn",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "bulletin"
+  },
+  {
+   "text": "bolonjedh",
+   "roman": "bolonjedh",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "wish, will"
+  },
+  {
+   "text": "bommell",
+   "roman": "bommell",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "buffer"
+  },
+  {
+   "text": "bonkya",
+   "roman": "bonkya",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "to bump, knock"
+  },
+  {
+   "text": "dalgh",
+   "roman": "dalgh",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "内容",
+   "gloss_en": "content"
+  },
+  {
+   "text": "durya",
+   "roman": "durya",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "to continue, endure, last"
+  },
+  {
+   "text": "boragweyth",
+   "roman": "boragweyth",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "morning twilight"
+  },
+  {
+   "text": "bosek",
+   "roman": "bosek",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "bushy"
+  },
+  {
+   "text": "bosik",
+   "roman": "bosik",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "small habitation"
+  },
+  {
+   "text": "boslan",
+   "roman": "boslan",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "种植",
+   "gloss_en": "plantation"
+  },
+  {
+   "text": "bospren",
+   "roman": "bospren",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "子",
+   "gloss_en": "chopstick"
+  },
+  {
+   "text": "bostus",
+   "roman": "bostus",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "boasting, smug"
+  },
+  {
+   "text": "bostya",
+   "roman": "bostya",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "to boast, swank"
+  },
+  {
+   "text": "bostyans",
+   "roman": "bostyans",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "boasting, swank"
+  },
+  {
+   "text": "bostyer",
+   "roman": "bostyer",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "boaster, swank"
+  },
+  {
+   "text": "bostyores",
+   "roman": "bostyores",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "boaster, swank"
+  },
+  {
+   "text": "bosva",
+   "roman": "bosva",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "existence, entity"
+  },
+  {
+   "text": "powes",
+   "roman": "powes",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "pause, stop, interval, halt"
+  },
+  {
+   "text": "botha",
+   "roman": "botha",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "to emboss"
+  },
+  {
+   "text": "bothek",
+   "roman": "bothek",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "humped, protuberant"
+  },
+  {
+   "text": "bothel",
+   "roman": "bothel",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "囊",
+   "gloss_en": "blister"
+  },
+  {
+   "text": "bothen",
+   "roman": "bothen",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "lump, swelling"
+  },
+  {
+   "text": "bothfurvek",
+   "roman": "bothfurvek",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "形",
+   "gloss_en": "convex"
+  },
+  {
+   "text": "bothkrom",
+   "roman": "bothkrom",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "形",
+   "gloss_en": "convex"
+  },
+  {
+   "text": "botler",
+   "roman": "botler",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "butler"
+  },
+  {
+   "text": "botonyow",
+   "roman": "botonyow",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "boton 的复数",
+   "gloss_en": "plural of boton"
+  },
+  {
+   "text": "boubas",
+   "roman": "boubas",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "恐吓",
+   "gloss_en": "scarecrow"
+  },
+  {
+   "text": "bowji",
+   "roman": "bowji",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "牛棚",
+   "gloss_en": "cowshed"
+  },
+  {
+   "text": "bowlan",
+   "roman": "bowlan",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "cow fold"
+  },
+  {
+   "text": "brager",
+   "roman": "brager",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "酒厂",
+   "gloss_en": "brewer"
+  },
+  {
+   "text": "bragores",
+   "roman": "bragores",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "酒厂",
+   "gloss_en": "brewer"
+  },
+  {
+   "text": "braggya",
+   "roman": "braggya",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "to menace, threaten"
+  },
+  {
+   "text": "bragji",
+   "roman": "bragji",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "brewery"
+  },
+  {
+   "text": "brall",
+   "roman": "brall",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "dent"
+  },
+  {
+   "text": "brallya",
+   "roman": "brallya",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "to dent"
+  },
+  {
+   "text": "bramm",
+   "roman": "bramm",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "皮",
+   "gloss_en": "fart"
+  },
+  {
+   "text": "brashe",
+   "roman": "brashe",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "to enlarge, magnify"
+  },
+  {
+   "text": "brasheans",
+   "roman": "brasheans",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "enlargement"
+  },
+  {
+   "text": "braslavar",
+   "roman": "braslavar",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "boast, verbal threat"
+  },
+  {
+   "text": "brasoberys",
+   "roman": "brasoberys",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "伟大的",
+   "gloss_en": "magnificent"
+  },
+  {
+   "text": "brasores",
+   "roman": "brasores",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "conspirator, plotter"
+  },
+  {
+   "text": "brastiryel",
+   "roman": "brastiryel",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "continental"
+  },
+  {
+   "text": "gwynnek",
+   "roman": "gwynnek",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "whiting (Merlangius merlangus)"
+  },
+  {
+   "text": "nownek",
+   "roman": "nownek",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "饥饿",
+   "gloss_en": "hungry"
+  },
+  {
+   "text": "marth",
+   "roman": "marth",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "amazement, surprise"
+  },
+  {
+   "text": "brathek",
+   "roman": "brathek",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "caustic"
+  },
+  {
+   "text": "bravder",
+   "roman": "bravder",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "finery, opulence"
+  },
+  {
+   "text": "braysya",
+   "roman": "braysya",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "的",
+   "gloss_en": "to braise"
+  },
+  {
+   "text": "brendya",
+   "roman": "brendya",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "to frown"
+  },
+  {
+   "text": "brennyas",
+   "roman": "brennyas",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "shipmate, mate"
+  },
+  {
+   "text": "breselek",
+   "roman": "breselek",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "军事",
+   "gloss_en": "military"
+  },
+  {
+   "text": "breseler",
+   "roman": "breseler",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "武装分子",
+   "gloss_en": "militant"
+  },
+  {
+   "text": "breselores",
+   "roman": "breselores",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "武装分子",
+   "gloss_en": "militant"
+  },
+  {
+   "text": "breselyans",
+   "roman": "breselyans",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "warfare"
+  }
+ ]
+}

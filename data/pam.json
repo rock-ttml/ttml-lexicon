@@ -1,0 +1,734 @@
+{
+ "lang": "pam",
+ "name": "邦板牙语",
+ "count": 113,
+ "entries": [
+  {
+   "text": "say",
+   "roman": "say",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "buddy; close female friend; girl"
+  },
+  {
+   "text": "ke",
+   "roman": "ke",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "即使",
+   "gloss_en": "even if; whether"
+  },
+  {
+   "text": "lingo",
+   "roman": "lingo",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "disoriented; distracted; scatterbrained"
+  },
+  {
+   "text": "yu",
+   "roman": "yu",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "He; She; that"
+  },
+  {
+   "text": "pa",
+   "roman": "pa",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "clipping of papa"
+  },
+  {
+   "text": "soy",
+   "roman": "soy",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "buddy; close male friend; boy"
+  },
+  {
+   "text": "tara",
+   "roman": "tara",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "走吧!",
+   "gloss_en": "let's go!"
+  },
+  {
+   "text": "kaya",
+   "roman": "kaya",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "his; her"
+  },
+  {
+   "text": "kasi",
+   "roman": "kasi",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "because; due to"
+  },
+  {
+   "text": "katak",
+   "roman": "katak",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "谈话",
+   "gloss_en": "talk"
+  },
+  {
+   "text": "sige",
+   "roman": "sige",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "departure; leaving; goodbye"
+  },
+  {
+   "text": "aliya",
+   "roman": "aliya",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "isn't it"
+  },
+  {
+   "text": "tabalu",
+   "roman": "tabalu",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "I don't know; I forgot; no idea"
+  },
+  {
+   "text": "ebalu",
+   "roman": "ebalu",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "I don't know; I have no idea"
+  },
+  {
+   "text": "kapamu",
+   "roman": "kapamu",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "wait a moment!; hold on for a while!"
+  },
+  {
+   "text": "pamu",
+   "roman": "pamu",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "for a moment!; hold on for a while!"
+  },
+  {
+   "text": "o",
+   "roman": "o",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "sentence-ending particle used to express warning or to catch someone's attention; see also oy, uy and ay"
+  },
+  {
+   "text": "mi",
+   "roman": "mi",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "by us, of us"
+  },
+  {
+   "text": "e",
+   "roman": "e",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "Used to acknowledge a statement or situation: well; so"
+  },
+  {
+   "text": "ne",
+   "roman": "ne",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "sentence-final particle indicating emotion or mild emphasis"
+  },
+  {
+   "text": "na",
+   "roman": "na",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "used to get someone's attention, generally carries neutral or slightly positive connotations"
+  },
+  {
+   "text": "sa",
+   "roman": "sa",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "particle used to express an unrealized intention or situation"
+  },
+  {
+   "text": "ya",
+   "roman": "ya",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "he; she (third person singular animate personal pronoun)"
+  },
+  {
+   "text": "ngamu",
+   "roman": "ngamu",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "said (by you) sentence-final particle used to emphasize a point."
+  },
+  {
+   "text": "ngayu",
+   "roman": "ngayu",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "said (by all of you) sentence-final particle used to emphasize a point."
+  },
+  {
+   "text": "ngana",
+   "roman": "ngana",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "said (by him/her/it) sentence-final particle used to emphasize a point."
+  },
+  {
+   "text": "iya",
+   "roman": "iya",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "he; she (third person singular animate personal pronoun)"
+  },
+  {
+   "text": "kase",
+   "roman": "kase",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "indicating that the speaker is trying to recall or remember some information"
+  },
+  {
+   "text": "tisoy",
+   "roman": "tisoy",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "mestizo; biracial; mixed-race (especially of a Spanish or Caucasian mix)"
+  },
+  {
+   "text": "ngakuna",
+   "roman": "ngakuna",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "Sentence-final particle used to emphasize a point and express irritation."
+  },
+  {
+   "text": "ngako",
+   "roman": "ngako",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "said (by me) sentence-final particle used to emphasize a point."
+  },
+  {
+   "text": "ngada",
+   "roman": "ngada",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "said (by them) sentence-final particle used to emphasize a point."
+  },
+  {
+   "text": "kami",
+   "roman": "kami",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "我们；我们 (不包括与人交谈的人)",
+   "gloss_en": "we; us (exclusive of the person spoken to)"
+  },
+  {
+   "text": "Kapampangan",
+   "roman": "kapampangan",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "the Kapampangan language, spoken in the Philippines, in particular, Pampanga and Tarlac, both located north of Metro Man"
+  },
+  {
+   "text": "tamu",
+   "roman": "tamu",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "we; us (inclusive of the person spoken to)"
+  },
+  {
+   "text": "itamu",
+   "roman": "itamu",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "we; us (inclusive of the person spoken to)"
+  },
+  {
+   "text": "ikami",
+   "roman": "ikami",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "我们；我们 (不包括与人交谈的人)",
+   "gloss_en": "we; us (exclusive of the person spoken to)"
+  },
+  {
+   "text": "man",
+   "roman": "man",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "although; even if; even though"
+  },
+  {
+   "text": "animal",
+   "roman": "animal",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "动物",
+   "gloss_en": "animal"
+  },
+  {
+   "text": "at",
+   "roman": "at",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "其他",
+   "gloss_en": "and"
+  },
+  {
+   "text": "ate",
+   "roman": "ate",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "肝脏",
+   "gloss_en": "liver"
+  },
+  {
+   "text": "tutu",
+   "roman": "tutu",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "真理",
+   "gloss_en": "truth"
+  },
+  {
+   "text": "balik",
+   "roman": "balik",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "回归；回归 (回一个地方)",
+   "gloss_en": "return; going back (to a place)"
+  },
+  {
+   "text": "me",
+   "roman": "me",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "muya 的另一种拼写",
+   "gloss_en": "alternative spelling of muya"
+  },
+  {
+   "text": "aku",
+   "roman": "aku",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "个人代名词",
+   "gloss_en": "I (personal pronoun)"
+  },
+  {
+   "text": "pin",
+   "roman": "pin",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "a particle used to indicate affirmation"
+  },
+  {
+   "text": "mal",
+   "roman": "mal",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "爱的人",
+   "gloss_en": "beloved"
+  },
+  {
+   "text": "ye",
+   "roman": "ye",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "yula 的另一种拼写",
+   "gloss_en": "alternative spelling of yula"
+  },
+  {
+   "text": "sake",
+   "roman": "sake",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "to board, to embark, to ride"
+  },
+  {
+   "text": "kata",
+   "roman": "kata",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "we, us"
+  },
+  {
+   "text": "ni",
+   "roman": "ni",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "既不是",
+   "gloss_en": "neither; nor"
+  },
+  {
+   "text": "mu",
+   "roman": "mu",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "only; just; one; all"
+  },
+  {
+   "text": "kana",
+   "roman": "kana",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "put; to place"
+  },
+  {
+   "text": "la",
+   "roman": "la",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "enclitic form of ila"
+  },
+  {
+   "text": "lu",
+   "roman": "lu",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "they (third person plural)"
+  },
+  {
+   "text": "ra",
+   "roman": "ra",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "da 的另一种拼写",
+   "gloss_en": "alternative spelling of da"
+  },
+  {
+   "text": "mate",
+   "roman": "mate",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "死亡",
+   "gloss_en": "dead"
+  },
+  {
+   "text": "banal",
+   "roman": "banal",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "圣洁",
+   "gloss_en": "holy; sacred"
+  },
+  {
+   "text": "pun",
+   "roman": "pun",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "trunk of a tree"
+  },
+  {
+   "text": "pat",
+   "roman": "pat",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "chisel (for woodworking)"
+  },
+  {
+   "text": "ika",
+   "roman": "ika",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "you (exclusive singular)"
+  },
+  {
+   "text": "tau",
+   "roman": "tau",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "person; human; man"
+  },
+  {
+   "text": "da",
+   "roman": "da",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "their (postposed)"
+  },
+  {
+   "text": "lupa",
+   "roman": "lupa",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "face; looks"
+  },
+  {
+   "text": "bapa",
+   "roman": "bapa",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "叔叔",
+   "gloss_en": "uncle"
+  },
+  {
+   "text": "batis",
+   "roman": "batis",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "brook; stream"
+  },
+  {
+   "text": "kayu",
+   "roman": "kayu",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "你的",
+   "gloss_en": "you"
+  },
+  {
+   "text": "abu",
+   "roman": "abu",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "灰 (火灾的固体残骸)",
+   "gloss_en": "ash (solid remains of a fire)"
+  },
+  {
+   "text": "yang",
+   "roman": "yang",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "yang"
+  },
+  {
+   "text": "anak",
+   "roman": "anak",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "儿童",
+   "gloss_en": "children"
+  },
+  {
+   "text": "kamu",
+   "roman": "kamu",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "你的",
+   "gloss_en": "you"
+  },
+  {
+   "text": "single",
+   "roman": "single",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "fried rice"
+  },
+  {
+   "text": "pane",
+   "roman": "pane",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "frequent"
+  },
+  {
+   "text": "ua",
+   "roman": "ua",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "没有",
+   "gloss_en": "yes"
+  },
+  {
+   "text": "lua",
+   "roman": "lua",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "tear; teardrop"
+  },
+  {
+   "text": "alto",
+   "roman": "alto",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "漂浮",
+   "gloss_en": "to float"
+  },
+  {
+   "text": "ala",
+   "roman": "ala",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "nothing; no one; none; nonexistent; zero"
+  },
+  {
+   "text": "din",
+   "roman": "din",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "too; also; really"
+  },
+  {
+   "text": "palus",
+   "roman": "palus",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "black eel"
+  },
+  {
+   "text": "ako",
+   "roman": "ako",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "aku 的另一种拼写",
+   "gloss_en": "alternative spelling of aku"
+  },
+  {
+   "text": "ko",
+   "roman": "ko",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "kayu 的另一种拼写",
+   "gloss_en": "alternative spelling of kayu"
+  },
+  {
+   "text": "una",
+   "roman": "una",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "首先 (在其他人的前面)",
+   "gloss_en": "first (ahead of others)"
+  },
+  {
+   "text": "ali",
+   "roman": "ali",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "no; stop; not"
+  },
+  {
+   "text": "lapis",
+   "roman": "lapis",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "笔",
+   "gloss_en": "pencil"
+  },
+  {
+   "text": "David",
+   "roman": "david",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "大卫",
+   "gloss_en": "David"
+  },
+  {
+   "text": "eran",
+   "roman": "eran",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "楼梯",
+   "gloss_en": "stairs"
+  },
+  {
+   "text": "yo",
+   "roman": "yo",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "yula 的另一种拼写",
+   "gloss_en": "alternative spelling of yula"
+  },
+  {
+   "text": "lima",
+   "roman": "lima",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "五个",
+   "gloss_en": "five"
+  },
+  {
+   "text": "abat",
+   "roman": "abat",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "to accost"
+  },
+  {
+   "text": "-an",
+   "roman": "an",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "Used to indicate groups."
+  },
+  {
+   "text": "pala",
+   "roman": "pala",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "成为",
+   "gloss_en": "to be"
+  },
+  {
+   "text": "laya",
+   "roman": "laya",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "子",
+   "gloss_en": "ginger"
+  },
+  {
+   "text": "nana",
+   "roman": "nana",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "子",
+   "gloss_en": "pus"
+  },
+  {
+   "text": "lasing",
+   "roman": "lasing",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "醉酒",
+   "gloss_en": "drunk; inebriated"
+  },
+  {
+   "text": "bira",
+   "roman": "bira",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "suprise; quick; sudden"
+  },
+  {
+   "text": "wari",
+   "roman": "wari",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "uari 的异体",
+   "gloss_en": "alternative form of uari"
+  },
+  {
+   "text": "bale",
+   "roman": "bale",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "房子",
+   "gloss_en": "house"
+  },
+  {
+   "text": "batu",
+   "roman": "batu",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "stone (substance)"
+  },
+  {
+   "text": "babi",
+   "roman": "babi",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "猪 (苏斯属哺乳动物)",
+   "gloss_en": "pig (mammal of genus Sus)"
+  },
+  {
+   "text": "tai",
+   "roman": "tai",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "接",
+   "gloss_en": "to sew"
+  },
+  {
+   "text": "ku",
+   "roman": "ku",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "我的",
+   "gloss_en": "my; mine"
+  },
+  {
+   "text": "isa",
+   "roman": "isa",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "一个",
+   "gloss_en": "one"
+  },
+  {
+   "text": "apat",
+   "roman": "apat",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "其他",
+   "gloss_en": "four"
+  },
+  {
+   "text": "kaku",
+   "roman": "kaku",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "kanaku 的另一种拼写",
+   "gloss_en": "alternative spelling of kanaku"
+  },
+  {
+   "text": "bye",
+   "roman": "bye",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "生命",
+   "gloss_en": "life"
+  },
+  {
+   "text": "salita",
+   "roman": "salita",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "story; word; vocabulary"
+  },
+  {
+   "text": "dagli",
+   "roman": "dagli",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "立即",
+   "gloss_en": "at once; instantaneously; immediately"
+  },
+  {
+   "text": "dau",
+   "roman": "dau",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "dao (Dracontomelon dao)"
+  },
+  {
+   "text": "tud",
+   "roman": "tud",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "膝盖",
+   "gloss_en": "knee"
+  },
+  {
+   "text": "tune",
+   "roman": "tune",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "real; genuine; original"
+  },
+  {
+   "text": "durian",
+   "roman": "durian",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "durian"
+  },
+  {
+   "text": "tung",
+   "roman": "tung",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "nung 的另一种拼写",
+   "gloss_en": "alternative spelling of nung"
+  },
+  {
+   "text": "anti",
+   "roman": "anti",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "like; similar to; as if"
+  }
+ ]
+}

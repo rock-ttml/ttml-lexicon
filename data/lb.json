@@ -1,0 +1,893 @@
+{
+ "lang": "lb",
+ "name": "卢森堡语",
+ "count": 138,
+ "entries": [
+  {
+   "text": "Ochs",
+   "roman": "ochs",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "牛",
+   "gloss_en": "ox"
+  },
+  {
+   "text": "Streech",
+   "roman": "streech",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "beating, thrashing"
+  },
+  {
+   "text": "Flapp",
+   "roman": "flapp",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "cowpat"
+  },
+  {
+   "text": "Muuss",
+   "roman": "muuss",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "猫",
+   "gloss_en": "cat"
+  },
+  {
+   "text": "Fatz",
+   "roman": "fatz",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "cloth, rag"
+  },
+  {
+   "text": "Zatz",
+   "roman": "zatz",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "bitch, slut, hussy"
+  },
+  {
+   "text": "Brak",
+   "roman": "brak",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "shack, hut"
+  },
+  {
+   "text": "Sak",
+   "roman": "sak",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "sack (bag)"
+  },
+  {
+   "text": "sëtzen",
+   "roman": "setzen",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "to sit (to be seated)"
+  },
+  {
+   "text": "asetzen",
+   "roman": "asetzen",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "to use, to utilise"
+  },
+  {
+   "text": "Brigang",
+   "roman": "brigang",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "robber, thief, highwayman"
+  },
+  {
+   "text": "ëmleeën",
+   "roman": "emleeen",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "to tilt, to lay something on its side"
+  },
+  {
+   "text": "eraleeën",
+   "roman": "eraleeen",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "to put inside"
+  },
+  {
+   "text": "Wick",
+   "roman": "wick",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "wick"
+  },
+  {
+   "text": "schiel",
+   "roman": "schiel",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "一眼的",
+   "gloss_en": "one-eyed"
+  },
+  {
+   "text": "trëllen",
+   "roman": "trellen",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "to fall, to trip, to stumble"
+  },
+  {
+   "text": "Kittchen",
+   "roman": "kittchen",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "nick, jail"
+  },
+  {
+   "text": "Juck",
+   "roman": "juck",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "coop"
+  },
+  {
+   "text": "katzen",
+   "roman": "katzen",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "to vomit, to puke"
+  },
+  {
+   "text": "schëdden",
+   "roman": "schedden",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "成",
+   "gloss_en": "to pour"
+  },
+  {
+   "text": "schmäissen",
+   "roman": "schmaissen",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "to throw, to fling"
+  },
+  {
+   "text": "baffen",
+   "roman": "baffen",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "to wolf down"
+  },
+  {
+   "text": "Pout",
+   "roman": "pout",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "手",
+   "gloss_en": "hand"
+  },
+  {
+   "text": "Nervesee",
+   "roman": "nervesee",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "pain in the neck, pain in the ass"
+  },
+  {
+   "text": "mierf",
+   "roman": "mierf",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "mellow, soft"
+  },
+  {
+   "text": "jauwen",
+   "roman": "jauwen",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "to dash, to career"
+  },
+  {
+   "text": "Schnéiwick",
+   "roman": "schneiwick",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "雪",
+   "gloss_en": "snowdrift"
+  },
+  {
+   "text": "Reeschauer",
+   "roman": "reeschauer",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "rain shower"
+  },
+  {
+   "text": "Schnéischauer",
+   "roman": "schneischauer",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "snow shower"
+  },
+  {
+   "text": "Fisemreen",
+   "roman": "fisemreen",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "雨",
+   "gloss_en": "drizzle"
+  },
+  {
+   "text": "reenen",
+   "roman": "reenen",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "降雨",
+   "gloss_en": "to rain"
+  },
+  {
+   "text": "Fies",
+   "roman": "fies",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "肌肉",
+   "gloss_en": "sinew, tendon"
+  },
+  {
+   "text": "hermetesch",
+   "roman": "hermetesch",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "hermetic"
+  },
+  {
+   "text": "Sonnenauer",
+   "roman": "sonnenauer",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "阳钟",
+   "gloss_en": "sundial"
+  },
+  {
+   "text": "Sonnenënnergang",
+   "roman": "sonnenennergang",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "夕阳",
+   "gloss_en": "sunset"
+  },
+  {
+   "text": "Sonnenopgang",
+   "roman": "sonnenopgang",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "黎明",
+   "gloss_en": "sunrise"
+  },
+  {
+   "text": "Sonnebrand",
+   "roman": "sonnebrand",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "阳光烧伤",
+   "gloss_en": "sunburn"
+  },
+  {
+   "text": "Sonnefleck",
+   "roman": "sonnefleck",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "sunspot"
+  },
+  {
+   "text": "Grousskrees",
+   "roman": "grousskrees",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "great circle"
+  },
+  {
+   "text": "Schäin",
+   "roman": "schain",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "shine"
+  },
+  {
+   "text": "Sonneschäin",
+   "roman": "sonneschain",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "阳光",
+   "gloss_en": "sunshine"
+  },
+  {
+   "text": "schäinhelleg",
+   "roman": "schainhelleg",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "hypocritical"
+  },
+  {
+   "text": "Schimtlëps",
+   "roman": "schimtleps",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "labium"
+  },
+  {
+   "text": "Schimtlëpsen",
+   "roman": "schimtlepsen",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "Schimtlëps 的复数",
+   "gloss_en": "plural of Schimtlëps"
+  },
+  {
+   "text": "Schimt",
+   "roman": "schimt",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "羞耻",
+   "gloss_en": "shame"
+  },
+  {
+   "text": "Schinn",
+   "roman": "schinn",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "铁路",
+   "gloss_en": "rail"
+  },
+  {
+   "text": "Masturbatioun",
+   "roman": "masturbatioun",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "淫",
+   "gloss_en": "masturbation"
+  },
+  {
+   "text": "pornographesch",
+   "roman": "pornographesch",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "pornografesch 的异体",
+   "gloss_en": "alternative form of pornografesch"
+  },
+  {
+   "text": "Meenung",
+   "roman": "meenung",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "意见",
+   "gloss_en": "opinion"
+  },
+  {
+   "text": "natierlech",
+   "roman": "natierlech",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "天然",
+   "gloss_en": "natural"
+  },
+  {
+   "text": "onnatierlech",
+   "roman": "onnatierlech",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "没有自然",
+   "gloss_en": "unnatural"
+  },
+  {
+   "text": "narzisstesch",
+   "roman": "narzisstesch",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "narcissistic"
+  },
+  {
+   "text": "Pubertéit",
+   "roman": "puberteit",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "puberty"
+  },
+  {
+   "text": "kengesfalls",
+   "roman": "kengesfalls",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "by no means, certainly not"
+  },
+  {
+   "text": "gelenkeg",
+   "roman": "gelenkeg",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "agile"
+  },
+  {
+   "text": "aussergewéinlech",
+   "roman": "aussergeweinlech",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "extraordinary, exceptional"
+  },
+  {
+   "text": "Niewefloss",
+   "roman": "niewefloss",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "附属",
+   "gloss_en": "tributary"
+  },
+  {
+   "text": "Waff",
+   "roman": "waff",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "武器",
+   "gloss_en": "weapon, arm"
+  },
+  {
+   "text": "Rousekranz",
+   "roman": "rousekranz",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "rosary"
+  },
+  {
+   "text": "Rousestack",
+   "roman": "rousestack",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "rosebush"
+  },
+  {
+   "text": "Rousenueleg",
+   "roman": "rousenueleg",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "rose oil"
+  },
+  {
+   "text": "Rei",
+   "roman": "rei",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "排行",
+   "gloss_en": "row, line"
+  },
+  {
+   "text": "wäert",
+   "roman": "waert",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "worth; worthy"
+  },
+  {
+   "text": "Landstrooss",
+   "roman": "landstrooss",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "country road"
+  },
+  {
+   "text": "Dénger",
+   "roman": "denger",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "服务员",
+   "gloss_en": "servant"
+  },
+  {
+   "text": "ënnereneen",
+   "roman": "ennereneen",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "among each other, among themselves"
+  },
+  {
+   "text": "erlaben",
+   "roman": "erlaben",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "to allow, to permit"
+  },
+  {
+   "text": "nidderträchteg",
+   "roman": "niddertrachteg",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "恶人",
+   "gloss_en": "wicked"
+  },
+  {
+   "text": "Nidderträchtegkeet",
+   "roman": "niddertrachtegkeet",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "wickedness"
+  },
+  {
+   "text": "Opschrëft",
+   "roman": "opschreft",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "label"
+  },
+  {
+   "text": "wichteg",
+   "roman": "wichteg",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "重要",
+   "gloss_en": "important"
+  },
+  {
+   "text": "aneneen",
+   "roman": "aneneen",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "into each other, into one another"
+  },
+  {
+   "text": "Eckzant",
+   "roman": "eckzant",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "canine (tooth), eyetooth"
+  },
+  {
+   "text": "eckeg",
+   "roman": "eckeg",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "angular"
+  },
+  {
+   "text": "iergerlech",
+   "roman": "iergerlech",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "annoying"
+  },
+  {
+   "text": "Spaut",
+   "roman": "spaut",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "唾液",
+   "gloss_en": "saliva"
+  },
+  {
+   "text": "Spaweck",
+   "roman": "spaweck",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "spiderweb; cobweb"
+  },
+  {
+   "text": "Wonn",
+   "roman": "wonn",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "伤口",
+   "gloss_en": "wound"
+  },
+  {
+   "text": "Waarzel",
+   "roman": "waarzel",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "子",
+   "gloss_en": "wart"
+  },
+  {
+   "text": "waasserdicht",
+   "roman": "waasserdicht",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "watertight"
+  },
+  {
+   "text": "Pistoul",
+   "roman": "pistoul",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "枪",
+   "gloss_en": "pistol"
+  },
+  {
+   "text": "Wäermt",
+   "roman": "waermt",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "热量",
+   "gloss_en": "warmth, heat"
+  },
+  {
+   "text": "Wäich",
+   "roman": "waich",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "points, switch (on a railway)"
+  },
+  {
+   "text": "Giicht",
+   "roman": "giicht",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "gout"
+  },
+  {
+   "text": "Huwwelbeen",
+   "roman": "huwwelbeen",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "囊",
+   "gloss_en": "ganglion cyst"
+  },
+  {
+   "text": "Gripp",
+   "roman": "gripp",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "流感",
+   "gloss_en": "flu, influenza"
+  },
+  {
+   "text": "Riedelen",
+   "roman": "riedelen",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "麻疹",
+   "gloss_en": "measles"
+  },
+  {
+   "text": "Riselen",
+   "roman": "riselen",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "rubella, German measles"
+  },
+  {
+   "text": "Waasserpouken",
+   "roman": "waasserpouken",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "chickenpox"
+  },
+  {
+   "text": "Pouk",
+   "roman": "pouk",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "pock"
+  },
+  {
+   "text": "Pissblumm",
+   "roman": "pissblumm",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "子",
+   "gloss_en": "dandelion"
+  },
+  {
+   "text": "Bettseechesch",
+   "roman": "bettseechesch",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "子",
+   "gloss_en": "dandelion"
+  },
+  {
+   "text": "Sënn",
+   "roman": "senn",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "sense, perception"
+  },
+  {
+   "text": "schloen",
+   "roman": "schloen",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "to beat, to batter"
+  },
+  {
+   "text": "Vollek",
+   "roman": "vollek",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "人民，国家",
+   "gloss_en": "people, nation"
+  },
+  {
+   "text": "Vollmound",
+   "roman": "vollmound",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "满月",
+   "gloss_en": "full moon"
+  },
+  {
+   "text": "Neimound",
+   "roman": "neimound",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "new moon"
+  },
+  {
+   "text": "Figebam",
+   "roman": "figebam",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "无花果树",
+   "gloss_en": "fig tree"
+  },
+  {
+   "text": "schäinbar",
+   "roman": "schainbar",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "apparent"
+  },
+  {
+   "text": "verréckelen",
+   "roman": "verreckelen",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "to shift, to displace"
+  },
+  {
+   "text": "réckelen",
+   "roman": "reckelen",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "移动",
+   "gloss_en": "to move"
+  },
+  {
+   "text": "saafteg",
+   "roman": "saafteg",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "汁",
+   "gloss_en": "juicy"
+  },
+  {
+   "text": "Zeechen",
+   "roman": "zeechen",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "标志",
+   "gloss_en": "sign"
+  },
+  {
+   "text": "Ongléck",
+   "roman": "ongleck",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "不幸",
+   "gloss_en": "misfortune"
+  },
+  {
+   "text": "zeechnen",
+   "roman": "zeechnen",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "绘制",
+   "gloss_en": "to draw"
+  },
+  {
+   "text": "Kuerf",
+   "roman": "kuerf",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "篮子",
+   "gloss_en": "basket"
+  },
+  {
+   "text": "schappeg",
+   "roman": "schappeg",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "的",
+   "gloss_en": "shabby"
+  },
+  {
+   "text": "zidderen",
+   "roman": "zidderen",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "动",
+   "gloss_en": "to tremble"
+  },
+  {
+   "text": "wonnerbar",
+   "roman": "wonnerbar",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "非常棒",
+   "gloss_en": "wonderful"
+  },
+  {
+   "text": "hoffentlech",
+   "roman": "hoffentlech",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "很希望",
+   "gloss_en": "hopefully"
+  },
+  {
+   "text": "zevill",
+   "roman": "zevill",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "too much, too many"
+  },
+  {
+   "text": "Stouss",
+   "roman": "stouss",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "hit, blow"
+  },
+  {
+   "text": "Keelt",
+   "roman": "keelt",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "cold, coldness"
+  },
+  {
+   "text": "Paart",
+   "roman": "paart",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "门口",
+   "gloss_en": "gate"
+  },
+  {
+   "text": "Spënnchen",
+   "roman": "spennchen",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "pantry, larder"
+  },
+  {
+   "text": "Wäschkichen",
+   "roman": "waschkichen",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "laundry (room)"
+  },
+  {
+   "text": "Plafong",
+   "roman": "plafong",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "顶层",
+   "gloss_en": "ceiling"
+  },
+  {
+   "text": "Schräiner",
+   "roman": "schrainer",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "Schräin 的复数",
+   "gloss_en": "plural of Schräin"
+  },
+  {
+   "text": "Gipser",
+   "roman": "gipser",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "plasterer"
+  },
+  {
+   "text": "Installateur",
+   "roman": "installateur",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "plumber"
+  },
+  {
+   "text": "Eisekuch",
+   "roman": "eisekuch",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "waffle"
+  },
+  {
+   "text": "Kuddelfleck",
+   "roman": "kuddelfleck",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "tripe (food)"
+  },
+  {
+   "text": "Träip",
+   "roman": "traip",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "entrails, intestines, tripe"
+  },
+  {
+   "text": "Schouster",
+   "roman": "schouster",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "cobbler, shoemaker"
+  },
+  {
+   "text": "Schënner",
+   "roman": "schenner",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "knacker (of animals)"
+  },
+  {
+   "text": "Kierfmécher",
+   "roman": "kierfmecher",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "basketmaker"
+  },
+  {
+   "text": "Fäil",
+   "roman": "fail",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "箭头",
+   "gloss_en": "arrow"
+  },
+  {
+   "text": "Feil",
+   "roman": "feil",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "箭头",
+   "gloss_en": "arrow"
+  },
+  {
+   "text": "Steemetzer",
+   "roman": "steemetzer",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "mason, stonemason"
+  },
+  {
+   "text": "Krou",
+   "roman": "krou",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "jug"
+  },
+  {
+   "text": "Auermécher",
+   "roman": "auermecher",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "watchmaker, clockmaker"
+  },
+  {
+   "text": "Uergelbauer",
+   "roman": "uergelbauer",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "organ builder"
+  },
+  {
+   "text": "Schéifer",
+   "roman": "scheifer",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "牧羊人",
+   "gloss_en": "shepherd"
+  },
+  {
+   "text": "Mëllechmann",
+   "roman": "mellechmann",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "奶牛",
+   "gloss_en": "milkman"
+  },
+  {
+   "text": "Dekorateur",
+   "roman": "dekorateur",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "decorator"
+  },
+  {
+   "text": "Kachkéis",
+   "roman": "kachkeis",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "cancoillotte, cooked cheese"
+  },
+  {
+   "text": "Salzdëppchen",
+   "roman": "salzdeppchen",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "salt cellar"
+  },
+  {
+   "text": "Kalleffleesch",
+   "roman": "kalleffleesch",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "veal"
+  }
+ ]
+}

@@ -1,7 +1,7 @@
 {
  "lang": "sa",
  "name": "梵语",
- "count": 98,
+ "count": 1310,
  "entries": [
   {
    "text": "सूक्त",
@@ -603,6 +603,7547 @@
    "roman": "ajati",
    "source": "wiktionary-kaikki-cc-by-sa",
    "gloss_en": "sham merchandise (Yājñ.)"
+  },
+  {
+   "text": "अ",
+   "roman": "a",
+   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）"
+  },
+  {
+   "text": "आ",
+   "roman": "aa",
+   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）"
+  },
+  {
+   "text": "इ",
+   "roman": "i",
+   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）"
+  },
+  {
+   "text": "ई",
+   "roman": "ee",
+   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）"
+  },
+  {
+   "text": "उ",
+   "roman": "u",
+   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）"
+  },
+  {
+   "text": "ऋ",
+   "roman": "ri",
+   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）"
+  },
+  {
+   "text": "क",
+   "roman": "ka",
+   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）"
+  },
+  {
+   "text": "ख",
+   "roman": "kha",
+   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）"
+  },
+  {
+   "text": "ग",
+   "roman": "ga",
+   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）"
+  },
+  {
+   "text": "घ",
+   "roman": "gha",
+   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）"
+  },
+  {
+   "text": "ङ",
+   "roman": "nga",
+   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）"
+  },
+  {
+   "text": "च",
+   "roman": "cha",
+   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）"
+  },
+  {
+   "text": "ज",
+   "roman": "ja",
+   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）"
+  },
+  {
+   "text": "ञ",
+   "roman": "nya",
+   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）"
+  },
+  {
+   "text": "ड",
+   "roman": "da",
+   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）"
+  },
+  {
+   "text": "ण",
+   "roman": "na",
+   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）"
+  },
+  {
+   "text": "त",
+   "roman": "ta",
+   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）"
+  },
+  {
+   "text": "थ",
+   "roman": "tha",
+   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）"
+  },
+  {
+   "text": "द",
+   "roman": "da",
+   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）"
+  },
+  {
+   "text": "ध",
+   "roman": "dha",
+   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）"
+  },
+  {
+   "text": "न",
+   "roman": "na",
+   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）"
+  },
+  {
+   "text": "प",
+   "roman": "pa",
+   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）"
+  },
+  {
+   "text": "ब",
+   "roman": "ba",
+   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）"
+  },
+  {
+   "text": "भ",
+   "roman": "bha",
+   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）"
+  },
+  {
+   "text": "म",
+   "roman": "ma",
+   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）"
+  },
+  {
+   "text": "य",
+   "roman": "ya",
+   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）"
+  },
+  {
+   "text": "र",
+   "roman": "ra",
+   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）"
+  },
+  {
+   "text": "ल",
+   "roman": "la",
+   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）"
+  },
+  {
+   "text": "व",
+   "roman": "va",
+   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）"
+  },
+  {
+   "text": "श",
+   "roman": "sha",
+   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）"
+  },
+  {
+   "text": "ष",
+   "roman": "sha",
+   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）"
+  },
+  {
+   "text": "स",
+   "roman": "sa",
+   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）"
+  },
+  {
+   "text": "ह",
+   "roman": "ha",
+   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）"
+  },
+  {
+   "text": "विश्व",
+   "roman": "visva",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "the whole world, universe (AV., etc.)"
+  },
+  {
+   "text": "ओ",
+   "roman": "o",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "哦",
+   "gloss_en": "ow, ouch"
+  },
+  {
+   "text": "ट",
+   "roman": "ta",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "a sound like the twang of a bow-string"
+  },
+  {
+   "text": "ढ",
+   "roman": "dha",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "an imitative sound (L.)"
+  },
+  {
+   "text": "कमल",
+   "roman": "kamala",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "pale red, rose-colored"
+  },
+  {
+   "text": "बुद्ध",
+   "roman": "buddha",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "佛陀，是启蒙者",
+   "gloss_en": "Buddha, the enlightened one"
+  },
+  {
+   "text": "शलभ",
+   "roman": "salabha",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "虫",
+   "gloss_en": "locust"
+  },
+  {
+   "text": "स्निह्",
+   "roman": "snih",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "wetness; moisture"
+  },
+  {
+   "text": "तन्तुवाय",
+   "roman": "tantuvaya",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "子",
+   "gloss_en": "spider"
+  },
+  {
+   "text": "आसन",
+   "roman": "asana",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "seat, chair"
+  },
+  {
+   "text": "वद्",
+   "roman": "vad",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "to speak, tell"
+  },
+  {
+   "text": "वच्",
+   "roman": "vac",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "说",
+   "gloss_en": "to say, speak, utter"
+  },
+  {
+   "text": "तरंग",
+   "roman": "taramga",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "a wave, billow (a \"through-goer\")"
+  },
+  {
+   "text": "तीर",
+   "roman": "tira",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "beach, shore"
+  },
+  {
+   "text": "वन",
+   "roman": "vana",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "一棵树",
+   "gloss_en": "a tree"
+  },
+  {
+   "text": "गज",
+   "roman": "gaja",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "象",
+   "gloss_en": "elephant"
+  },
+  {
+   "text": "गण्",
+   "roman": "gan",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "to count, calculate"
+  },
+  {
+   "text": "यदि",
+   "roman": "yadi",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "if; in case that"
+  },
+  {
+   "text": "गृह",
+   "roman": "grha",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "a house; habitation; home; dwelling"
+  },
+  {
+   "text": "तर्हि",
+   "roman": "tarhi",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "接下来",
+   "gloss_en": "then"
+  },
+  {
+   "text": "सह",
+   "roman": "saha",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "powerful, mighty"
+  },
+  {
+   "text": "मेघ",
+   "roman": "megha",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "一个云",
+   "gloss_en": "a cloud"
+  },
+  {
+   "text": "आकाश",
+   "roman": "akasa",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "天空",
+   "gloss_en": "sky"
+  },
+  {
+   "text": "मूर्ख",
+   "roman": "murkha",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "foolish, silly, stupid, idiotic"
+  },
+  {
+   "text": "वली",
+   "roman": "vali",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "fold of the skin; wrinkle"
+  },
+  {
+   "text": "मधुर",
+   "roman": "madhura",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "sweet, delicious, nectarous"
+  },
+  {
+   "text": "विन्द्",
+   "roman": "vind",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "找出",
+   "gloss_en": "to find"
+  },
+  {
+   "text": "मी",
+   "roman": "mi",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "to lessen, diminish"
+  },
+  {
+   "text": "स्वस्तिक",
+   "roman": "svastika",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "a mansion or temple of a particular form"
+  },
+  {
+   "text": "त्विष्",
+   "roman": "tvis",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "to be violently agitated"
+  },
+  {
+   "text": "शब्दकोश",
+   "roman": "sabdakosa",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "字典",
+   "gloss_en": "dictionary"
+  },
+  {
+   "text": "शनिवार",
+   "roman": "sanivara",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "星期六",
+   "gloss_en": "Saturday"
+  },
+  {
+   "text": "सूनु",
+   "roman": "sunu",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "son, child, offspring"
+  },
+  {
+   "text": "अनुवाद",
+   "roman": "anuvada",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "解释",
+   "gloss_en": "interpretation"
+  },
+  {
+   "text": "अनुराग",
+   "roman": "anuraga",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "predilection"
+  },
+  {
+   "text": "आद",
+   "roman": "ada",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "perfect of अद् (ad)"
+  },
+  {
+   "text": "देवता",
+   "roman": "devata",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "godhead, divinity"
+  },
+  {
+   "text": "ईश्वर",
+   "roman": "isvara",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "able to do, capable of"
+  },
+  {
+   "text": "फल",
+   "roman": "phala",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "果实",
+   "gloss_en": "fruit"
+  },
+  {
+   "text": "वस्तु",
+   "roman": "vastu",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "一个东西",
+   "gloss_en": "a thing"
+  },
+  {
+   "text": "ભારત",
+   "roman": "bharata",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "Gujarati script form of भारत"
+  },
+  {
+   "text": "एक",
+   "roman": "eka",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "一个",
+   "gloss_en": "one"
+  },
+  {
+   "text": "पर",
+   "roman": "para",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "other, different (than)"
+  },
+  {
+   "text": "अनन्य",
+   "roman": "ananya",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "not different, identical"
+  },
+  {
+   "text": "कृष्ण",
+   "roman": "krsna",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "black, dark, dark-blue"
+  },
+  {
+   "text": "श्वेत",
+   "roman": "sveta",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "white, bright, dressed in white"
+  },
+  {
+   "text": "मातृ",
+   "roman": "matr",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "母亲",
+   "gloss_en": "mother"
+  },
+  {
+   "text": "सुजित",
+   "roman": "sujita",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "easy conquest (MaitrS.)"
+  },
+  {
+   "text": "आप",
+   "roman": "apa",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "perfect of आप् (āp, “to reach”)"
+  },
+  {
+   "text": "संस्कृति",
+   "roman": "samskrti",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "制备",
+   "gloss_en": "preparation"
+  },
+  {
+   "text": "कपोत",
+   "roman": "kapota",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "子",
+   "gloss_en": "pigeon, dove"
+  },
+  {
+   "text": "गुजराती",
+   "roman": "gujarati",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "吉拉提 (来自或与吉拉特有关)",
+   "gloss_en": "Gujarati (of or relating to Gujarat)"
+  },
+  {
+   "text": "दर्पण",
+   "roman": "darpana",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "镜子",
+   "gloss_en": "mirror"
+  },
+  {
+   "text": "धन्यवाद",
+   "roman": "dhanyavada",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "谢谢你",
+   "gloss_en": "thank you"
+  },
+  {
+   "text": "घृणा",
+   "roman": "ghrna",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "仇恨",
+   "gloss_en": "hatred"
+  },
+  {
+   "text": "ग्रह",
+   "roman": "graha",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "行星",
+   "gloss_en": "planet"
+  },
+  {
+   "text": "ताम्र",
+   "roman": "tamra",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "of a coppery red color"
+  },
+  {
+   "text": "गणपति",
+   "roman": "ganapati",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "the leader of a troop or gang or horde"
+  },
+  {
+   "text": "रुह्",
+   "roman": "ruh",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "to grow, climb"
+  },
+  {
+   "text": "बीज",
+   "roman": "bija",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "seed"
+  },
+  {
+   "text": "अस्मद्",
+   "roman": "asmad",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "combining form of अ॒स्म (asmá)"
+  },
+  {
+   "text": "युष्मद्",
+   "roman": "yusmad",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "combining form of यु॒ष्म (yuṣmá)"
+  },
+  {
+   "text": "सर्व",
+   "roman": "sarva",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "整体，所有，每一个",
+   "gloss_en": "whole, entire, all, every"
+  },
+  {
+   "text": "नृप",
+   "roman": "nrpa",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "king, sovereign"
+  },
+  {
+   "text": "जन",
+   "roman": "jana",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "generating"
+  },
+  {
+   "text": "निन्दति",
+   "roman": "nindati",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "侮辱",
+   "gloss_en": "to insult"
+  },
+  {
+   "text": "मत्स्य",
+   "roman": "matsya",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "a fish"
+  },
+  {
+   "text": "इच्छति",
+   "roman": "icchati",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "to desire, wish, long for"
+  },
+  {
+   "text": "दिव्",
+   "roman": "div",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "to cast, throw (a dice)"
+  },
+  {
+   "text": "तद्",
+   "roman": "tad",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "它们",
+   "gloss_en": "it"
+  },
+  {
+   "text": "क्षालयति",
+   "roman": "ksalayati",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "to wash, cleanse"
+  },
+  {
+   "text": "काव्य",
+   "roman": "kavya",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "a poem"
+  },
+  {
+   "text": "अश्व",
+   "roman": "asva",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "horse, stallion"
+  },
+  {
+   "text": "गगन",
+   "roman": "gagana",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "the atmosphere, sky, firmament"
+  },
+  {
+   "text": "आराम",
+   "roman": "arama",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "感觉快乐，快乐，幸福",
+   "gloss_en": "sensual pleasure, delight, bliss"
+  },
+  {
+   "text": "जरा",
+   "roman": "jara",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "年龄",
+   "gloss_en": "old age"
+  },
+  {
+   "text": "अभाव",
+   "roman": "abhava",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "死亡",
+   "gloss_en": "death"
+  },
+  {
+   "text": "विना",
+   "roman": "vina",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "without, except"
+  },
+  {
+   "text": "पावक",
+   "roman": "pavaka",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "pure, clear, bright, shining"
+  },
+  {
+   "text": "नित्य",
+   "roman": "nitya",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "一个人自己的",
+   "gloss_en": "one's own"
+  },
+  {
+   "text": "आढ्य",
+   "roman": "adhya",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "富有",
+   "gloss_en": "wealthy, opulent, rich"
+  },
+  {
+   "text": "आदि",
+   "roman": "adi",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "开始",
+   "gloss_en": "beginning, commencement"
+  },
+  {
+   "text": "अहिंसा",
+   "roman": "ahimsa",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "无暴力",
+   "gloss_en": "nonviolence"
+  },
+  {
+   "text": "अमृत",
+   "roman": "amrta",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "immortal, god"
+  },
+  {
+   "text": "हर्ष",
+   "roman": "harsa",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "joy, pleasure, happiness"
+  },
+  {
+   "text": "हस्तिन्",
+   "roman": "hastin",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "an elephant"
+  },
+  {
+   "text": "द्वार",
+   "roman": "dvara",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "door, gate, passage, entrance"
+  },
+  {
+   "text": "द्वेष",
+   "roman": "dvesa",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "hatred, hate"
+  },
+  {
+   "text": "दया",
+   "roman": "daya",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "sympathy"
+  },
+  {
+   "text": "देह",
+   "roman": "deha",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "身体",
+   "gloss_en": "body"
+  },
+  {
+   "text": "ब्राह्मि",
+   "roman": "brahmi",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "holy, divine"
+  },
+  {
+   "text": "सत्त्व",
+   "roman": "sattva",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "质量",
+   "gloss_en": "essence"
+  },
+  {
+   "text": "सुख",
+   "roman": "sukha",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "name of a man"
+  },
+  {
+   "text": "सूर्य",
+   "roman": "surya",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "太阳",
+   "gloss_en": "the sun"
+  },
+  {
+   "text": "तामस",
+   "roman": "tamasa",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "Dark, consisting of darkness"
+  },
+  {
+   "text": "आद्य",
+   "roman": "adya",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "being at the beginning, first, primitive"
+  },
+  {
+   "text": "अभय",
+   "roman": "abhaya",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "unfearful, not dangerous, secure"
+  },
+  {
+   "text": "अभ्र",
+   "roman": "abhra",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "cloud, thunder-cloud, rainy weather"
+  },
+  {
+   "text": "अनेक",
+   "roman": "aneka",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "超过一个",
+   "gloss_en": "more than one"
+  },
+  {
+   "text": "अभक्त",
+   "roman": "abhakta",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "not received as a share"
+  },
+  {
+   "text": "धृत",
+   "roman": "dhrta",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "held"
+  },
+  {
+   "text": "दोष",
+   "roman": "dosa",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "fault, deficiency"
+  },
+  {
+   "text": "कार्य",
+   "roman": "karya",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "fit to be done, proper, right"
+  },
+  {
+   "text": "क्षेत्र",
+   "roman": "ksetra",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "land, soil, ground"
+  },
+  {
+   "text": "माहात्म्य",
+   "roman": "mahatmya",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "magnanimity, highmindedness"
+  },
+  {
+   "text": "मान",
+   "roman": "mana",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "opinion; notion; conception; idea"
+  },
+  {
+   "text": "निर्मम",
+   "roman": "nirmama",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "unselfish"
+  },
+  {
+   "text": "निर्वैर",
+   "roman": "nirvaira",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "absence of enmity"
+  },
+  {
+   "text": "ह्री",
+   "roman": "hri",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "羞耻",
+   "gloss_en": "shame"
+  },
+  {
+   "text": "प्राणायाम",
+   "roman": "pranayama",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "pranayama"
+  },
+  {
+   "text": "यम",
+   "roman": "yama",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "控制",
+   "gloss_en": "rein"
+  },
+  {
+   "text": "ब्रह्मचर्य",
+   "roman": "brahmacarya",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "Brahmacharya: the study of the Veda"
+  },
+  {
+   "text": "ग्रन्थ",
+   "roman": "grantha",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "tying, binding, stringing together"
+  },
+  {
+   "text": "प्रयत्न",
+   "roman": "prayatna",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "effort; endeavor; try; attempt"
+  },
+  {
+   "text": "संस्कार",
+   "roman": "samskara",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "purification"
+  },
+  {
+   "text": "गुरुत्व",
+   "roman": "gurutva",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "体重",
+   "gloss_en": "weight"
+  },
+  {
+   "text": "परत्व",
+   "roman": "paratva",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "distance; remoteness"
+  },
+  {
+   "text": "अपरत्व",
+   "roman": "aparatva",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "proximity"
+  },
+  {
+   "text": "द्रवत्व",
+   "roman": "dravatva",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "fluidity"
+  },
+  {
+   "text": "विभाग",
+   "roman": "vibhaga",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "disjunction"
+  },
+  {
+   "text": "संयोग",
+   "roman": "samyoga",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "conjunction, combination, connection"
+  },
+  {
+   "text": "परिमाण",
+   "roman": "parimana",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "measuring, meting out"
+  },
+  {
+   "text": "स्पर्श",
+   "roman": "sparsa",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "touch"
+  },
+  {
+   "text": "रूप",
+   "roman": "rupa",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "outward appearance, color, form, shape"
+  },
+  {
+   "text": "शब्द",
+   "roman": "sabda",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "sound, noise, voice, tone, note"
+  },
+  {
+   "text": "ये",
+   "roman": "ye",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "inflection of यद् (yád, “who”):"
+  },
+  {
+   "text": "इन",
+   "roman": "ina",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "a lord, master"
+  },
+  {
+   "text": "तक",
+   "roman": "taka",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "this, this little"
+  },
+  {
+   "text": "वे",
+   "roman": "ve",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "织",
+   "gloss_en": "to weave"
+  },
+  {
+   "text": "सोमवार",
+   "roman": "somavara",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "星期一",
+   "gloss_en": "Monday"
+  },
+  {
+   "text": "का",
+   "roman": "ka",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "inflection of किम् (kím, “who”):"
+  },
+  {
+   "text": "नमस्ते",
+   "roman": "namaste",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "a bow to you; salutations, greetings"
+  },
+  {
+   "text": "दूत",
+   "roman": "duta",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "messenger, envoy"
+  },
+  {
+   "text": "आवास",
+   "roman": "avasa",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "居住",
+   "gloss_en": "abode"
+  },
+  {
+   "text": "अद्वैत",
+   "roman": "advaita",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "non-dual (ŚBr., etc.)"
+  },
+  {
+   "text": "भूगोल",
+   "roman": "bhugola",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "the globe, Earth"
+  },
+  {
+   "text": "आम",
+   "roman": "ama",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "raw, uncooked, unbaked, undressed"
+  },
+  {
+   "text": "इस्लाम",
+   "roman": "islama",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "伊斯兰教",
+   "gloss_en": "Islam"
+  },
+  {
+   "text": "मूत",
+   "roman": "muta",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "a woven basket"
+  },
+  {
+   "text": "मूत्र",
+   "roman": "mutra",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "尿液",
+   "gloss_en": "urine"
+  },
+  {
+   "text": "ताली",
+   "roman": "tali",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "name of several trees"
+  },
+  {
+   "text": "तुला",
+   "roman": "tula",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "均衡，平衡",
+   "gloss_en": "balance, scales"
+  },
+  {
+   "text": "नाभि",
+   "roman": "nabhi",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "子，肚",
+   "gloss_en": "navel, belly button"
+  },
+  {
+   "text": "डकार",
+   "roman": "dakara",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "the letter ड"
+  },
+  {
+   "text": "दीप",
+   "roman": "dipa",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "a lamp, light"
+  },
+  {
+   "text": "दीपिका",
+   "roman": "dipika",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "light, lamp, lantern"
+  },
+  {
+   "text": "पुरुष",
+   "roman": "purusa",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "man, male, human being"
+  },
+  {
+   "text": "स्त्री",
+   "roman": "stri",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "a woman, female"
+  },
+  {
+   "text": "मनुष्य",
+   "roman": "manusya",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "human (human being)"
+  },
+  {
+   "text": "मस्तिष्क",
+   "roman": "mastiska",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "脑部",
+   "gloss_en": "brain"
+  },
+  {
+   "text": "शरीर",
+   "roman": "sarira",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "身体",
+   "gloss_en": "body"
+  },
+  {
+   "text": "तन",
+   "roman": "tana",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "offspring, posterity"
+  },
+  {
+   "text": "इच्छा",
+   "roman": "iccha",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "wish, desire, inclination"
+  },
+  {
+   "text": "सत्य",
+   "roman": "satya",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "true, real, actual, genuine"
+  },
+  {
+   "text": "असत्य",
+   "roman": "asatya",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "假的",
+   "gloss_en": "false"
+  },
+  {
+   "text": "माता",
+   "roman": "mata",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "periphrastic future of मा (mā)"
+  },
+  {
+   "text": "पति",
+   "roman": "pati",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "丈夫",
+   "gloss_en": "husband"
+  },
+  {
+   "text": "पत्नी",
+   "roman": "patni",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "妻子",
+   "gloss_en": "wife"
+  },
+  {
+   "text": "रोटी",
+   "roman": "roti",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "synonym of रोटिका (roṭikā, “bread”)"
+  },
+  {
+   "text": "खाद्य",
+   "roman": "khadya",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "eatable, edible"
+  },
+  {
+   "text": "नदी",
+   "roman": "nadi",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "flowing water, river"
+  },
+  {
+   "text": "पर्वत",
+   "roman": "parvata",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "knotty, rugged (said of mountains)"
+  },
+  {
+   "text": "युग",
+   "roman": "yuga",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "子",
+   "gloss_en": "yoke"
+  },
+  {
+   "text": "राजनीति",
+   "roman": "rajaniti",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "政务",
+   "gloss_en": "politics"
+  },
+  {
+   "text": "गणित",
+   "roman": "ganita",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "counted, numbered, reckoned, calculated"
+  },
+  {
+   "text": "खेल",
+   "roman": "khela",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "moving, shaking, trembling"
+  },
+  {
+   "text": "बुधवार",
+   "roman": "budhavara",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "星期三",
+   "gloss_en": "Wednesday"
+  },
+  {
+   "text": "शुक्रवार",
+   "roman": "sukravara",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "星期五",
+   "gloss_en": "Friday"
+  },
+  {
+   "text": "रविवार",
+   "roman": "ravivara",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "星期日",
+   "gloss_en": "Sunday"
+  },
+  {
+   "text": "चार",
+   "roman": "cara",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "going, motion, progression, course"
+  },
+  {
+   "text": "सात",
+   "roman": "sata",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "gained, obtained"
+  },
+  {
+   "text": "नौ",
+   "roman": "nau",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "ship; boat"
+  },
+  {
+   "text": "दण्ड",
+   "roman": "danda",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "stick, staff, rod, pole, cudgel, club"
+  },
+  {
+   "text": "वैज्ञानिक",
+   "roman": "vaijnanika",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "rich in knowledge, proficient (L.)"
+  },
+  {
+   "text": "शिक्षक",
+   "roman": "siksaka",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "teacher, instructor"
+  },
+  {
+   "text": "कवि",
+   "roman": "kavi",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "wise man, sage, seer, prophet"
+  },
+  {
+   "text": "लेखक",
+   "roman": "lekhaka",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "写作者",
+   "gloss_en": "writer"
+  },
+  {
+   "text": "चिकित्सक",
+   "roman": "cikitsaka",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "医生",
+   "gloss_en": "doctor, physician"
+  },
+  {
+   "text": "ज्योतिष",
+   "roman": "jyotisa",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "an astronomer"
+  },
+  {
+   "text": "कृषि",
+   "roman": "krsi",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "农业",
+   "gloss_en": "agriculture, farming"
+  },
+  {
+   "text": "युद्ध",
+   "roman": "yuddha",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "battle, fight, war"
+  },
+  {
+   "text": "कला",
+   "roman": "kala",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "a boat"
+  },
+  {
+   "text": "संगीत",
+   "roman": "samgita",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "sung together, sung in harmony"
+  },
+  {
+   "text": "परमाणु",
+   "roman": "paramanu",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "atom; an infinitesimal particle"
+  },
+  {
+   "text": "वेग",
+   "roman": "vega",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "speed; velocity; rapidity"
+  },
+  {
+   "text": "बल",
+   "roman": "bala",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "乌",
+   "gloss_en": "crow"
+  },
+  {
+   "text": "ऊर्जा",
+   "roman": "urja",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "vigor"
+  },
+  {
+   "text": "द्रव",
+   "roman": "drava",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "running (as a horse)"
+  },
+  {
+   "text": "द्रव्य",
+   "roman": "dravya",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "derived from or relating to a tree"
+  },
+  {
+   "text": "गुरुत्वाकर्षण",
+   "roman": "gurutvakarsana",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "引力",
+   "gloss_en": "gravity"
+  },
+  {
+   "text": "कीट",
+   "roman": "kita",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "a worm, insect"
+  },
+  {
+   "text": "सर्प",
+   "roman": "sarpa",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "creeping, crawling, stealing along"
+  },
+  {
+   "text": "पृथ्वी",
+   "roman": "prthvi",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "inflection of पृथु (pṛthú, “broad”):"
+  },
+  {
+   "text": "बुध",
+   "roman": "budha",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "a wise or learned man, sage"
+  },
+  {
+   "text": "शुक्र",
+   "roman": "sukra",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "bright, resplendent"
+  },
+  {
+   "text": "गुरु",
+   "roman": "guru",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "heavy; weighty"
+  },
+  {
+   "text": "अन्तरिक्ष",
+   "roman": "antariksa",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "the midspace, between earth and heaven"
+  },
+  {
+   "text": "ब्रह्माण्ड",
+   "roman": "brahmanda",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "Lord Brahma's egg"
+  },
+  {
+   "text": "हीरा",
+   "roman": "hira",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "an ant"
+  },
+  {
+   "text": "पीतल",
+   "roman": "pitala",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "黄色",
+   "gloss_en": "yellow (color)"
+  },
+  {
+   "text": "हिम",
+   "roman": "hima",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "cold, frost"
+  },
+  {
+   "text": "लेखन",
+   "roman": "lekhana",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "写作",
+   "gloss_en": "writing"
+  },
+  {
+   "text": "पाल",
+   "roman": "pala",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "guard, protector, keeper"
+  },
+  {
+   "text": "पुल",
+   "roman": "pula",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "horripilation"
+  },
+  {
+   "text": "चक्रवात",
+   "roman": "cakravata",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "气旋",
+   "gloss_en": "cyclone"
+  },
+  {
+   "text": "बाढ",
+   "roman": "badha",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "strong, mighty"
+  },
+  {
+   "text": "सिंह",
+   "roman": "simha",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "狮子",
+   "gloss_en": "lion"
+  },
+  {
+   "text": "अणु",
+   "roman": "anu",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "minute, atomic"
+  },
+  {
+   "text": "अम्ल",
+   "roman": "amla",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "酸",
+   "gloss_en": "sour"
+  },
+  {
+   "text": "दूरदर्शन",
+   "roman": "duradarsana",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "vulture (literally, “far-seeing one”)"
+  },
+  {
+   "text": "दूरभाष",
+   "roman": "durabhasa",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "电话",
+   "gloss_en": "telephone"
+  },
+  {
+   "text": "संगणक",
+   "roman": "samganaka",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "计算机",
+   "gloss_en": "computer"
+  },
+  {
+   "text": "संख्या",
+   "roman": "samkhya",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "a number, sum, total"
+  },
+  {
+   "text": "चल",
+   "roman": "cala",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "moving, trembling, shaking, loose"
+  },
+  {
+   "text": "हृदय",
+   "roman": "hrdaya",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "the heart"
+  },
+  {
+   "text": "शिश्न",
+   "roman": "sisna",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "phallus, penis"
+  },
+  {
+   "text": "पेट",
+   "roman": "peta",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "a basket, bag"
+  },
+  {
+   "text": "मस्तक",
+   "roman": "mastaka",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "the head, skull"
+  },
+  {
+   "text": "अंश",
+   "roman": "amsa",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "a share, portion, part, party"
+  },
+  {
+   "text": "दूर",
+   "roman": "dura",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "distant, far, long, remote"
+  },
+  {
+   "text": "विशाल",
+   "roman": "visala",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "spacious, extensive, broad, wide, large"
+  },
+  {
+   "text": "नीचा",
+   "roman": "nica",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "below, down, downwards"
+  },
+  {
+   "text": "शीघ्र",
+   "roman": "sighra",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "quick, rapid, speedy"
+  },
+  {
+   "text": "युवा",
+   "roman": "yuva",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "inflection of युव॑न् (yúvan):"
+  },
+  {
+   "text": "काम",
+   "roman": "kama",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "wish, desire, longing"
+  },
+  {
+   "text": "अकाल",
+   "roman": "akala",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "unseasonable"
+  },
+  {
+   "text": "रस",
+   "roman": "rasa",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "the sap or juice of plants and fruits"
+  },
+  {
+   "text": "गन्ध",
+   "roman": "gandha",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "odour, smell, fragrance"
+  },
+  {
+   "text": "अन्तर",
+   "roman": "antara",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "being in the interior, interior"
+  },
+  {
+   "text": "अच्छा",
+   "roman": "accha",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "转向",
+   "gloss_en": "to, towards"
+  },
+  {
+   "text": "अधिकार",
+   "roman": "adhikara",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "权威",
+   "gloss_en": "authority"
+  },
+  {
+   "text": "अनाथ",
+   "roman": "anatha",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "orphan, fatherless, parentless"
+  },
+  {
+   "text": "अर्थ",
+   "roman": "artha",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "aim; purpose; meaning"
+  },
+  {
+   "text": "अवकाश",
+   "roman": "avakasa",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "space; room"
+  },
+  {
+   "text": "अवश्य",
+   "roman": "avasya",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "inevitable (not under control)"
+  },
+  {
+   "text": "आज",
+   "roman": "aja",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "一个",
+   "gloss_en": "a vulture"
+  },
+  {
+   "text": "आदर",
+   "roman": "adara",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "respect, regard, honour"
+  },
+  {
+   "text": "आयु",
+   "roman": "ayu",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "duration of life, lifetime, long life"
+  },
+  {
+   "text": "आवश्यकता",
+   "roman": "avasyakata",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "necessity, inevitability"
+  },
+  {
+   "text": "आवश्यक",
+   "roman": "avasyaka",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "necessary, required"
+  },
+  {
+   "text": "अक्षर",
+   "roman": "aksara",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "imperishable, lasting"
+  },
+  {
+   "text": "अधिक",
+   "roman": "adhika",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "excess, surplus"
+  },
+  {
+   "text": "आशा",
+   "roman": "asa",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "期待，希望",
+   "gloss_en": "hope, expectation"
+  },
+  {
+   "text": "आश्चर्य",
+   "roman": "ascarya",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "appearing rarely"
+  },
+  {
+   "text": "उत्तर",
+   "roman": "uttara",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "upper, higher, loftier"
+  },
+  {
+   "text": "गुरुवार",
+   "roman": "guruvara",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "星期四",
+   "gloss_en": "Thursday"
+  },
+  {
+   "text": "दिन",
+   "roman": "dina",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "日",
+   "gloss_en": "day"
+  },
+  {
+   "text": "चोर",
+   "roman": "cora",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "thief, robber"
+  },
+  {
+   "text": "गम्भीर",
+   "roman": "gambhira",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "深处",
+   "gloss_en": "deep"
+  },
+  {
+   "text": "गर्भ",
+   "roman": "garbha",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "the womb"
+  },
+  {
+   "text": "गीत",
+   "roman": "gita",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "sung, chanted"
+  },
+  {
+   "text": "गीता",
+   "roman": "gita",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "a song, sacred song or poem"
+  },
+  {
+   "text": "गान",
+   "roman": "gana",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "唱歌",
+   "gloss_en": "song, singing"
+  },
+  {
+   "text": "घण्टा",
+   "roman": "ghanta",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "一个钟声",
+   "gloss_en": "a bell"
+  },
+  {
+   "text": "गोद",
+   "roman": "goda",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "giving cows or cattle"
+  },
+  {
+   "text": "घास",
+   "roman": "ghasa",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "food; meadow or pasture grass"
+  },
+  {
+   "text": "ललाट",
+   "roman": "lalata",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "额头，眉头",
+   "gloss_en": "forehead, brow"
+  },
+  {
+   "text": "बाल",
+   "roman": "bala",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "boy; child"
+  },
+  {
+   "text": "पुस्तक",
+   "roman": "pustaka",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "a protuberant ornament, boss"
+  },
+  {
+   "text": "मित्र",
+   "roman": "mitra",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "a friend, companion, associate"
+  },
+  {
+   "text": "कष्ट",
+   "roman": "kasta",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "bad, evil, ill, wrong"
+  },
+  {
+   "text": "स्वप्न",
+   "roman": "svapna",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "睡觉",
+   "gloss_en": "sleep, sleeping"
+  },
+  {
+   "text": "उदार",
+   "roman": "udara",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "贵族",
+   "gloss_en": "noble"
+  },
+  {
+   "text": "उदास",
+   "roman": "udasa",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "throwing out, casting out"
+  },
+  {
+   "text": "पुत्री",
+   "roman": "putri",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "女儿",
+   "gloss_en": "daughter"
+  },
+  {
+   "text": "खेद",
+   "roman": "kheda",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "lassitude, depression"
+  },
+  {
+   "text": "जगत्",
+   "roman": "jagat",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "wind, air (L.)"
+  },
+  {
+   "text": "नाथ",
+   "roman": "natha",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "refuge, help, resort"
+  },
+  {
+   "text": "चन्द्र",
+   "roman": "candra",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "the moon (also personified as a deity)"
+  },
+  {
+   "text": "मठ",
+   "roman": "matha",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "hut, cottage"
+  },
+  {
+   "text": "अमृता",
+   "roman": "amrta",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "inflection of अमृत (amṛta, “immortal”):"
+  },
+  {
+   "text": "वर्ष",
+   "roman": "varsa",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "rain, raining, a shower"
+  },
+  {
+   "text": "अश्वमेध",
+   "roman": "asvamedha",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "马祭，阿什瓦梅达仪式",
+   "gloss_en": "horse sacrifice, the Ashvamedha ritual"
+  },
+  {
+   "text": "आज्ञा",
+   "roman": "ajna",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "to mind, perceive, notice, understand"
+  },
+  {
+   "text": "अज्ञान",
+   "roman": "ajnana",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "ignorance, illusion, incognizance"
+  },
+  {
+   "text": "उदर",
+   "roman": "udara",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "the belly, abdomen, stomach"
+  },
+  {
+   "text": "अरविन्द",
+   "roman": "aravinda",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "莲花",
+   "gloss_en": "lotus"
+  },
+  {
+   "text": "पागल",
+   "roman": "pagala",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "mad, deranged, demented"
+  },
+  {
+   "text": "मन्त्रिन्",
+   "roman": "mantrin",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "wise, eloquent"
+  },
+  {
+   "text": "उचित",
+   "roman": "ucita",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "delightful, pleasurable, agreeable"
+  },
+  {
+   "text": "कठिन",
+   "roman": "kathina",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "难以实现",
+   "gloss_en": "difficult"
+  },
+  {
+   "text": "कन्या",
+   "roman": "kanya",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "maiden, virgin, unmarried girl"
+  },
+  {
+   "text": "कमर",
+   "roman": "kamara",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "desirous, wishing, lustful"
+  },
+  {
+   "text": "अल्लाह",
+   "roman": "allaha",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "God in Islam."
+  },
+  {
+   "text": "जङ्गल",
+   "roman": "jangala",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "arid, sterile, desert (L.)"
+  },
+  {
+   "text": "हल",
+   "roman": "hala",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "犁",
+   "gloss_en": "plough"
+  },
+  {
+   "text": "बुलबुल",
+   "roman": "bulabula",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "鱼",
+   "gloss_en": "nightingale; bulbul"
+  },
+  {
+   "text": "कार",
+   "roman": "kara",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "making; doing; working"
+  },
+  {
+   "text": "मृग",
+   "roman": "mrga",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "a forest animal, wild beast"
+  },
+  {
+   "text": "शाल",
+   "roman": "sala",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "being in a house"
+  },
+  {
+   "text": "दीन",
+   "roman": "dina",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "scarce, scanty"
+  },
+  {
+   "text": "किशोर",
+   "roman": "kisora",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "colt (young male horse)"
+  },
+  {
+   "text": "किशोरी",
+   "roman": "kisori",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "a female colt"
+  },
+  {
+   "text": "क्षौरी",
+   "roman": "ksauri",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "剃须刀",
+   "gloss_en": "razor"
+  },
+  {
+   "text": "क्षौर",
+   "roman": "ksaura",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "performed with a razor (VarBṛS.)"
+  },
+  {
+   "text": "राग",
+   "roman": "raga",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "dye, colour, especially red colour"
+  },
+  {
+   "text": "मेष",
+   "roman": "mesa",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "羊羊",
+   "gloss_en": "ram, sheep"
+  },
+  {
+   "text": "वलय",
+   "roman": "valaya",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "name of certain round bones"
+  },
+  {
+   "text": "उमा",
+   "roman": "uma",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "flax (Linum usitatissimum)"
+  },
+  {
+   "text": "घर्म",
+   "roman": "gharma",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "热",
+   "gloss_en": "heat, warmth"
+  },
+  {
+   "text": "परशु",
+   "roman": "parasu",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "a hatchet, an axe"
+  },
+  {
+   "text": "परुष",
+   "roman": "parusa",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "spotted, variegated, dirty-colored"
+  },
+  {
+   "text": "आलु",
+   "roman": "alu",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "a pitcher, a small water jar"
+  },
+  {
+   "text": "इन्द्र",
+   "roman": "indra",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "the supreme being"
+  },
+  {
+   "text": "गौर",
+   "roman": "gaura",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "white, yellowish, reddish, pale red"
+  },
+  {
+   "text": "तारा",
+   "roman": "tara",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "star, asterism"
+  },
+  {
+   "text": "पूर्ण",
+   "roman": "purna",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "full, filled, filled with, full of"
+  },
+  {
+   "text": "साय",
+   "roman": "saya",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "the close of day, evening"
+  },
+  {
+   "text": "माल",
+   "roman": "mala",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "a forest or wood near a village"
+  },
+  {
+   "text": "चाप",
+   "roman": "capa",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "下弓",
+   "gloss_en": "bow"
+  },
+  {
+   "text": "दम",
+   "roman": "dama",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "房子",
+   "gloss_en": "house"
+  },
+  {
+   "text": "คุณ",
+   "roman": "guna",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "Thai script form of गुण (“merit”)"
+  },
+  {
+   "text": "सप्ताह",
+   "roman": "saptaha",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "a period of seven days: week"
+  },
+  {
+   "text": "कुल",
+   "roman": "kula",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "家庭",
+   "gloss_en": "family"
+  },
+  {
+   "text": "मधु",
+   "roman": "madhu",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "亲爱的",
+   "gloss_en": "honey"
+  },
+  {
+   "text": "स्वागम",
+   "roman": "svagama",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "salutation"
+  },
+  {
+   "text": "मानस",
+   "roman": "manasa",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "the mental powers, mind, spirit"
+  },
+  {
+   "text": "गुल",
+   "roman": "gula",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "raw or unrefined sugar, molasses"
+  },
+  {
+   "text": "पत्र",
+   "roman": "patra",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "पत्त्र॑ (páttra) 的异体",
+   "gloss_en": "alternative form of पत्त्र॑ (páttra)"
+  },
+  {
+   "text": "प्रभात",
+   "roman": "prabhata",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "daybreak, dawn, morning"
+  },
+  {
+   "text": "उत्तम",
+   "roman": "uttama",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "uppermost, highest, most elevated"
+  },
+  {
+   "text": "पद्म",
+   "roman": "padma",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "莲花",
+   "gloss_en": "lotus"
+  },
+  {
+   "text": "नारायण",
+   "roman": "narayana",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "of or pertaining to Narayana or Krishna"
+  },
+  {
+   "text": "काम्बोज",
+   "roman": "kamboja",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "a native of Kamboja"
+  },
+  {
+   "text": "पलाण्डु",
+   "roman": "palandu",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "子",
+   "gloss_en": "onion"
+  },
+  {
+   "text": "नाक",
+   "roman": "naka",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "heaven, firmament"
+  },
+  {
+   "text": "चुम्बन",
+   "roman": "cumbana",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "the act of kissing; a kiss"
+  },
+  {
+   "text": "भय",
+   "roman": "bhaya",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "fear, alarm, dread, terror, dismay"
+  },
+  {
+   "text": "भोजन",
+   "roman": "bhojana",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "the act of enjoying, using"
+  },
+  {
+   "text": "नक्ति",
+   "roman": "nakti",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "晚上",
+   "gloss_en": "night"
+  },
+  {
+   "text": "स्रवति",
+   "roman": "sravati",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "to flow, stream"
+  },
+  {
+   "text": "वयति",
+   "roman": "vayati",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "to spin, weave"
+  },
+  {
+   "text": "स्वसृ",
+   "roman": "svasr",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "a sister"
+  },
+  {
+   "text": "चर्मन्",
+   "roman": "carman",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "皮肤",
+   "gloss_en": "skin"
+  },
+  {
+   "text": "भर्ग",
+   "roman": "bharga",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "radiance, effulgence, splendour"
+  },
+  {
+   "text": "भाति",
+   "roman": "bhati",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "to shine, be bright or luminous"
+  },
+  {
+   "text": "भरति",
+   "roman": "bharati",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "to bear, carry"
+  },
+  {
+   "text": "भुरति",
+   "roman": "bhurati",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "跳动心脏",
+   "gloss_en": "to palpitate"
+  },
+  {
+   "text": "बर्हयति",
+   "roman": "barhayati",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "to cause to tear, pluck, root up"
+  },
+  {
+   "text": "बोधति",
+   "roman": "bodhati",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "to wake, wake up"
+  },
+  {
+   "text": "भवति",
+   "roman": "bhavati",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "成为一个",
+   "gloss_en": "to become"
+  },
+  {
+   "text": "भ्रू",
+   "roman": "bhru",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "眉毛",
+   "gloss_en": "eyebrow"
+  },
+  {
+   "text": "भ्रातृ",
+   "roman": "bhratr",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "a brother"
+  },
+  {
+   "text": "बुध्न",
+   "roman": "budhna",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "बुध्न्य (budhnyà) 的误拼",
+   "gloss_en": "misspelling of बुध्न्य (budhnyà)"
+  },
+  {
+   "text": "पितृ",
+   "roman": "pitr",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "a father"
+  },
+  {
+   "text": "भूर्ज",
+   "roman": "bhurja",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "Himalayan birch (Betula utilis)"
+  },
+  {
+   "text": "दाम्यति",
+   "roman": "damyati",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "to be tamed or tranquilised"
+  },
+  {
+   "text": "दक्षिण",
+   "roman": "daksina",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "right, righthand; located on the right"
+  },
+  {
+   "text": "ह्यस्",
+   "roman": "hyas",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "昨天",
+   "gloss_en": "yesterday"
+  },
+  {
+   "text": "दीर्घ",
+   "roman": "dirgha",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "long (in space and time)"
+  },
+  {
+   "text": "जिह्वा",
+   "roman": "jihva",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "语言",
+   "gloss_en": "tongue"
+  },
+  {
+   "text": "दोस्",
+   "roman": "dos",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "forearm, arm"
+  },
+  {
+   "text": "अश्रु",
+   "roman": "asru",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "滴滴滴",
+   "gloss_en": "tear"
+  },
+  {
+   "text": "व्रत",
+   "roman": "vrata",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "现在",
+   "gloss_en": "will"
+  },
+  {
+   "text": "चित्त",
+   "roman": "citta",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "noticed"
+  },
+  {
+   "text": "यभति",
+   "roman": "yabhati",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "to have sexual intercourse, to copulate"
+  },
+  {
+   "text": "सूत्र",
+   "roman": "sutra",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "thread, yarn, string, line, cord, wire"
+  },
+  {
+   "text": "मृत",
+   "roman": "mrta",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "dead; deceased"
+  },
+  {
+   "text": "आस्य",
+   "roman": "asya",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "嘴，口腔",
+   "gloss_en": "mouth, jaws"
+  },
+  {
+   "text": "कान्त",
+   "roman": "kanta",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "desired"
+  },
+  {
+   "text": "वारि",
+   "roman": "vari",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "水",
+   "gloss_en": "water"
+  },
+  {
+   "text": "जा",
+   "roman": "ja",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "后代",
+   "gloss_en": "offspring"
+  },
+  {
+   "text": "धी",
+   "roman": "dhi",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "to perceive, think, reflect"
+  },
+  {
+   "text": "भू",
+   "roman": "bhu",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "to be, become"
+  },
+  {
+   "text": "द्व",
+   "roman": "dva",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "two; both"
+  },
+  {
+   "text": "द्राति",
+   "roman": "drati",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "睡觉",
+   "gloss_en": "to sleep"
+  },
+  {
+   "text": "द्रायति",
+   "roman": "drayati",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "睡觉",
+   "gloss_en": "to sleep"
+  },
+  {
+   "text": "दश",
+   "roman": "dasa",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "十个",
+   "gloss_en": "ten"
+  },
+  {
+   "text": "दारु",
+   "roman": "daru",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "piece of wood, wood, timber"
+  },
+  {
+   "text": "जाति",
+   "roman": "jati",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "birth, production"
+  },
+  {
+   "text": "दहति",
+   "roman": "dahati",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "to burn, consume by fire, scorch, roast"
+  },
+  {
+   "text": "धयति",
+   "roman": "dhayati",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "to suck, drink, suck or drink in"
+  },
+  {
+   "text": "दधाति",
+   "roman": "dadhati",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "to put, place, set, lay in or on"
+  },
+  {
+   "text": "दुहितृ",
+   "roman": "duhitr",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "女儿",
+   "gloss_en": "daughter"
+  },
+  {
+   "text": "दातृ",
+   "roman": "datr",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "mowing, mower"
+  },
+  {
+   "text": "जनि",
+   "roman": "jani",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "女，妻子",
+   "gloss_en": "woman, wife"
+  },
+  {
+   "text": "गो",
+   "roman": "go",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "a cow"
+  },
+  {
+   "text": "गिरि",
+   "roman": "giri",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "mountain, hill, elevation, rising ground"
+  },
+  {
+   "text": "ग्ना",
+   "roman": "gna",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "妻子",
+   "gloss_en": "wife"
+  },
+  {
+   "text": "अर्जुन",
+   "roman": "arjuna",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "white; clear; bright"
+  },
+  {
+   "text": "अन",
+   "roman": "ana",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "呼吸",
+   "gloss_en": "breath, respiration"
+  },
+  {
+   "text": "आति",
+   "roman": "ati",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "an aquatic bird, probably a duck"
+  },
+  {
+   "text": "अङ्क",
+   "roman": "anka",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "子",
+   "gloss_en": "hook"
+  },
+  {
+   "text": "मांस",
+   "roman": "mamsa",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "肉类",
+   "gloss_en": "flesh, meat"
+  },
+  {
+   "text": "एड",
+   "roman": "eda",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "耳聋",
+   "gloss_en": "deaf"
+  },
+  {
+   "text": "अश्मन्",
+   "roman": "asman",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "a stone, a rock"
+  },
+  {
+   "text": "ओषति",
+   "roman": "osati",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "to burn, burn down"
+  },
+  {
+   "text": "शाखा",
+   "roman": "sakha",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "branch (literally and figuratively)"
+  },
+  {
+   "text": "शिरस्",
+   "roman": "siras",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "head, skull"
+  },
+  {
+   "text": "शर्वर",
+   "roman": "sarvara",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "variegated, spotted (L.)"
+  },
+  {
+   "text": "शिशिर",
+   "roman": "sisira",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "cool, chilly, cold, frigid, freezing"
+  },
+  {
+   "text": "राजन्",
+   "roman": "rajan",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "a king, sovereign, prince, chief"
+  },
+  {
+   "text": "अविक",
+   "roman": "avika",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "羊",
+   "gloss_en": "sheep"
+  },
+  {
+   "text": "अस्थि",
+   "roman": "asthi",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "a bone"
+  },
+  {
+   "text": "अक्षि",
+   "roman": "aksi",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "眼睛",
+   "gloss_en": "eye"
+  },
+  {
+   "text": "नभ्य",
+   "roman": "nabhya",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "the centre part of a wheel, nave"
+  },
+  {
+   "text": "अयस्",
+   "roman": "ayas",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "metal; copper"
+  },
+  {
+   "text": "अहर्",
+   "roman": "ahar",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "一天",
+   "gloss_en": "a day"
+  },
+  {
+   "text": "द्वार्",
+   "roman": "dvar",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "gate, door, entrance or issue"
+  },
+  {
+   "text": "क्ष",
+   "roman": "ksa",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "field (L.)"
+  },
+  {
+   "text": "हनु",
+   "roman": "hanu",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "a jaw"
+  },
+  {
+   "text": "जानु",
+   "roman": "janu",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "膝盖",
+   "gloss_en": "knee"
+  },
+  {
+   "text": "जम्भ",
+   "roman": "jambha",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "tooth, eyetooth, tusk"
+  },
+  {
+   "text": "हरि",
+   "roman": "hari",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "yellow or green"
+  },
+  {
+   "text": "हिरण्य",
+   "roman": "hiranya",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "黄金",
+   "gloss_en": "gold"
+  },
+  {
+   "text": "हेमन्त",
+   "roman": "hemanta",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "winter, the cold season"
+  },
+  {
+   "text": "हस्त",
+   "roman": "hasta",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "the hand"
+  },
+  {
+   "text": "गञ्ज",
+   "roman": "ganja",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "失礼",
+   "gloss_en": "disrespect"
+  },
+  {
+   "text": "ग्रसति",
+   "roman": "grasati",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "to affect or control"
+  },
+  {
+   "text": "घोर",
+   "roman": "ghora",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "\"the terrible\", Śiva"
+  },
+  {
+   "text": "घृण",
+   "roman": "ghrna",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "heat, ardour, sunshine"
+  },
+  {
+   "text": "ईर्म",
+   "roman": "irma",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "子",
+   "gloss_en": "arm"
+  },
+  {
+   "text": "दत्",
+   "roman": "dat",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "a tooth"
+  },
+  {
+   "text": "अस्ति",
+   "roman": "asti",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "成为",
+   "gloss_en": "to be"
+  },
+  {
+   "text": "नामन्",
+   "roman": "naman",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "name, personal name, appellation"
+  },
+  {
+   "text": "आस्",
+   "roman": "as",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "坐下来",
+   "gloss_en": "to sit"
+  },
+  {
+   "text": "ओष्ठ",
+   "roman": "ostha",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "嘴唇",
+   "gloss_en": "lip"
+  },
+  {
+   "text": "अंस",
+   "roman": "amsa",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "shoulder, shoulder-blade"
+  },
+  {
+   "text": "सवितृ",
+   "roman": "savitr",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "impeller, vivifier (epithet of Tvashtar)"
+  },
+  {
+   "text": "असृज्",
+   "roman": "asrj",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "血",
+   "gloss_en": "blood"
+  },
+  {
+   "text": "दृषद्",
+   "roman": "drsad",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "a rock"
+  },
+  {
+   "text": "प्रकाश",
+   "roman": "prakasa",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "lustre, brightness, light"
+  },
+  {
+   "text": "अजा",
+   "roman": "aja",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "she-goat, nanny-goat"
+  },
+  {
+   "text": "अक्ष",
+   "roman": "aksa",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "轴",
+   "gloss_en": "axle, axis"
+  },
+  {
+   "text": "एध",
+   "roman": "edha",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "fuel, firewood"
+  },
+  {
+   "text": "अप्",
+   "roman": "ap",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "water (also personified as a deity)"
+  },
+  {
+   "text": "नस",
+   "roman": "nasa",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "the nose"
+  },
+  {
+   "text": "क्रविस्",
+   "roman": "kravis",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "raw flesh"
+  },
+  {
+   "text": "लघु",
+   "roman": "laghu",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "lightly; quickly; easily"
+  },
+  {
+   "text": "लषति",
+   "roman": "lasati",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "to wish, desire"
+  },
+  {
+   "text": "उद्र",
+   "roman": "udra",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "一个",
+   "gloss_en": "an otter"
+  },
+  {
+   "text": "उदन्",
+   "roman": "udan",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "水",
+   "gloss_en": "water"
+  },
+  {
+   "text": "मूष्",
+   "roman": "mus",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "鼠标",
+   "gloss_en": "mouse"
+  },
+  {
+   "text": "धातु",
+   "roman": "dhatu",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "layer, stratum"
+  },
+  {
+   "text": "पाठ",
+   "roman": "patha",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "recitation, recital"
+  },
+  {
+   "text": "नगर",
+   "roman": "nagara",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "城市",
+   "gloss_en": "town, city"
+  },
+  {
+   "text": "स्वर",
+   "roman": "svara",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "噪音",
+   "gloss_en": "sound, noise"
+  },
+  {
+   "text": "व्यञ्जन",
+   "roman": "vyanjana",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "manifesting, indicating"
+  },
+  {
+   "text": "ह्रस्व",
+   "roman": "hrasva",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "short, small, dwarfish, little"
+  },
+  {
+   "text": "नीड",
+   "roman": "nida",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "a bird's nest"
+  },
+  {
+   "text": "पसस्",
+   "roman": "pasas",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "penis, phallus"
+  },
+  {
+   "text": "यातृ",
+   "roman": "yatr",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "going; travelling"
+  },
+  {
+   "text": "यकृत्",
+   "roman": "yakrt",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "肝脏",
+   "gloss_en": "the liver"
+  },
+  {
+   "text": "वृक",
+   "roman": "vrka",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "一只狼",
+   "gloss_en": "a wolf"
+  },
+  {
+   "text": "वि",
+   "roman": "vi",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "apart"
+  },
+  {
+   "text": "वाज",
+   "roman": "vaja",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "ghee or clarified butter"
+  },
+  {
+   "text": "वस्ते",
+   "roman": "vaste",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "to put on, invest, wear (clothes etc.)"
+  },
+  {
+   "text": "उरण",
+   "roman": "urana",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "a ram"
+  },
+  {
+   "text": "ऊर्णा",
+   "roman": "urna",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "wool, a woollen thread, thread"
+  },
+  {
+   "text": "भीति",
+   "roman": "bhiti",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "恐惧",
+   "gloss_en": "fear"
+  },
+  {
+   "text": "बोधन",
+   "roman": "bodhana",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "waking, being awake"
+  },
+  {
+   "text": "पठन",
+   "roman": "pathana",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "study"
+  },
+  {
+   "text": "हृद्",
+   "roman": "hrd",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "灵魂",
+   "gloss_en": "heart"
+  },
+  {
+   "text": "कृत्ति",
+   "roman": "krtti",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "皮肤",
+   "gloss_en": "skin"
+  },
+  {
+   "text": "आख्या",
+   "roman": "akhya",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "to behold"
+  },
+  {
+   "text": "भीषा",
+   "roman": "bhisa",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "through fear of (+ ablative)"
+  },
+  {
+   "text": "नारी",
+   "roman": "nari",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "女，妻子",
+   "gloss_en": "woman, wife"
+  },
+  {
+   "text": "जाया",
+   "roman": "jaya",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "a wife"
+  },
+  {
+   "text": "जय",
+   "roman": "jaya",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "conquering, winning"
+  },
+  {
+   "text": "यात्रा",
+   "roman": "yatra",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "journey, travel, march, expedition"
+  },
+  {
+   "text": "स्यन्दन",
+   "roman": "syandana",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "流动",
+   "gloss_en": "flowing"
+  },
+  {
+   "text": "वृश्चिक",
+   "roman": "vrscika",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "鱼",
+   "gloss_en": "scorpion"
+  },
+  {
+   "text": "बिडाली",
+   "roman": "bidali",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "a female cat"
+  },
+  {
+   "text": "मार्जार",
+   "roman": "marjara",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "猫",
+   "gloss_en": "cat"
+  },
+  {
+   "text": "वाति",
+   "roman": "vati",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "to blow (as the wind)"
+  },
+  {
+   "text": "विग्रह",
+   "roman": "vigraha",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "分类",
+   "gloss_en": "division"
+  },
+  {
+   "text": "जनन",
+   "roman": "janana",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "progenitor, creator"
+  },
+  {
+   "text": "नवनीत",
+   "roman": "navanita",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "fresh butter"
+  },
+  {
+   "text": "कल",
+   "roman": "kala",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "indistinct, dumb"
+  },
+  {
+   "text": "दुग्ध",
+   "roman": "dugdha",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "牛奶",
+   "gloss_en": "milk"
+  },
+  {
+   "text": "क्षीर",
+   "roman": "ksira",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "milk, thickened milk"
+  },
+  {
+   "text": "दुःस्वप्न",
+   "roman": "duhsvapna",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "梦幻",
+   "gloss_en": "nightmare"
+  },
+  {
+   "text": "ភូមិ",
+   "roman": "bhumi",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "Khmer script form of भूमि (“ground”)"
+  },
+  {
+   "text": "तुरग",
+   "roman": "turaga",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "马",
+   "gloss_en": "horse"
+  },
+  {
+   "text": "नभस्",
+   "roman": "nabhas",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "mist, fog, clouds, vapour"
+  },
+  {
+   "text": "शृङ्ग",
+   "roman": "srnga",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "the horn of an animal"
+  },
+  {
+   "text": "ពុទ្ធ",
+   "roman": "buddha",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "Khmer script form of बुद्ध (“awake”)"
+  },
+  {
+   "text": "वाट",
+   "roman": "vata",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "Panicum spicatum"
+  },
+  {
+   "text": "मधुलिह्",
+   "roman": "madhulih",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "蜂",
+   "gloss_en": "bee"
+  },
+  {
+   "text": "सर्पिणी",
+   "roman": "sarpini",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "female serpent"
+  },
+  {
+   "text": "मक्षिक",
+   "roman": "maksika",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "蜂",
+   "gloss_en": "bee"
+  },
+  {
+   "text": "मक्षिकामल",
+   "roman": "maksikamala",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "蜡蜡",
+   "gloss_en": "wax"
+  },
+  {
+   "text": "पयस्",
+   "roman": "payas",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "牛奶",
+   "gloss_en": "milk"
+  },
+  {
+   "text": "वर्षा",
+   "roman": "varsa",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "雨",
+   "gloss_en": "rain"
+  },
+  {
+   "text": "अन्तरात्मन्",
+   "roman": "antaratman",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "the soul"
+  },
+  {
+   "text": "चेतस्",
+   "roman": "cetas",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "splendour"
+  },
+  {
+   "text": "भुज",
+   "roman": "bhuja",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "子",
+   "gloss_en": "arm"
+  },
+  {
+   "text": "वादक",
+   "roman": "vadaka",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "making a speech; speaking"
+  },
+  {
+   "text": "भा",
+   "roman": "bha",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "to shine, be luminous"
+  },
+  {
+   "text": "शिर",
+   "roman": "sira",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "头",
+   "gloss_en": "head"
+  },
+  {
+   "text": "चुम्ब",
+   "roman": "cumba",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "kissing"
+  },
+  {
+   "text": "अनिल",
+   "roman": "anila",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "气",
+   "gloss_en": "air"
+  },
+  {
+   "text": "मरुत्",
+   "roman": "marut",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "风，空气",
+   "gloss_en": "wind, air"
+  },
+  {
+   "text": "मारुत",
+   "roman": "maruta",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "wind, air, the god of wind"
+  },
+  {
+   "text": "वात",
+   "roman": "vata",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "风，空气",
+   "gloss_en": "wind, air"
+  },
+  {
+   "text": "द्यु",
+   "roman": "dyu",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "heaven; the sky"
+  },
+  {
+   "text": "अण्ड",
+   "roman": "anda",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "蛋",
+   "gloss_en": "egg"
+  },
+  {
+   "text": "लाला",
+   "roman": "lala",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "saliva, spittle, slobber"
+  },
+  {
+   "text": "अल्प",
+   "roman": "alpa",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "small, minute, trifling, little"
+  },
+  {
+   "text": "चतुर्",
+   "roman": "catur",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "其他",
+   "gloss_en": "four"
+  },
+  {
+   "text": "मह",
+   "roman": "maha",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "feast; festival (MBh.)"
+  },
+  {
+   "text": "बृहत्",
+   "roman": "brhat",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "度",
+   "gloss_en": "height"
+  },
+  {
+   "text": "कुमार",
+   "roman": "kumara",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "a child, boy, youth"
+  },
+  {
+   "text": "शिशु",
+   "roman": "sisu",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "young, infantine (L.)"
+  },
+  {
+   "text": "श्वन्",
+   "roman": "svan",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "a dog; hound; cur"
+  },
+  {
+   "text": "त्वच्",
+   "roman": "tvac",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "覆盖",
+   "gloss_en": "to cover"
+  },
+  {
+   "text": "वल्क",
+   "roman": "valka",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "树皮",
+   "gloss_en": "bark (of a tree)"
+  },
+  {
+   "text": "पुष्प",
+   "roman": "puspa",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "flower, blossom"
+  },
+  {
+   "text": "पीवस्",
+   "roman": "pivas",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "肥胖",
+   "gloss_en": "fat"
+  },
+  {
+   "text": "मेदस्",
+   "roman": "medas",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "fat; flesh; marrow; lymph"
+  },
+  {
+   "text": "पर्ण",
+   "roman": "parna",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "pinion, feather (also of an arrow), wing"
+  },
+  {
+   "text": "कर्ण",
+   "roman": "karna",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "耳朵",
+   "gloss_en": "ear"
+  },
+  {
+   "text": "श्रवण",
+   "roman": "sravana",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "limping, lame"
+  },
+  {
+   "text": "श्रुति",
+   "roman": "sruti",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "听",
+   "gloss_en": "hearing, listening"
+  },
+  {
+   "text": "पट",
+   "roman": "pata",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "garment, piece of cloth"
+  },
+  {
+   "text": "अंशक",
+   "roman": "amsaka",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "forming part"
+  },
+  {
+   "text": "अंशुक",
+   "roman": "amsuka",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "布料",
+   "gloss_en": "cloth"
+  },
+  {
+   "text": "अंशुमत्",
+   "roman": "amsumat",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "fibrous, rich in filaments"
+  },
+  {
+   "text": "अंसल",
+   "roman": "amsala",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "贪的",
+   "gloss_en": "lusty"
+  },
+  {
+   "text": "अंहस्",
+   "roman": "amhas",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "anxiety, trouble, distress, affliction"
+  },
+  {
+   "text": "अकनिष्ठ",
+   "roman": "akanistha",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "a class of Buddhist deities"
+  },
+  {
+   "text": "अकम्प्य",
+   "roman": "akampya",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "not to be shaken"
+  },
+  {
+   "text": "अकर्तृ",
+   "roman": "akartr",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "not an agent"
+  },
+  {
+   "text": "अकर्मन्",
+   "roman": "akarman",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "not working"
+  },
+  {
+   "text": "अकर्मक",
+   "roman": "akarmaka",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "无过渡性",
+   "gloss_en": "intransitive"
+  },
+  {
+   "text": "अकाम",
+   "roman": "akama",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "without desire or wish"
+  },
+  {
+   "text": "अकार",
+   "roman": "akara",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "the Devanagari letter अ"
+  },
+  {
+   "text": "अकारण",
+   "roman": "akarana",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "causeless"
+  },
+  {
+   "text": "अकार्य",
+   "roman": "akarya",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "not to be done, improper"
+  },
+  {
+   "text": "अकिञ्चन",
+   "roman": "akincana",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "without anything, utterly destitute"
+  },
+  {
+   "text": "सत्",
+   "roman": "sat",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "entity or existence, essence"
+  },
+  {
+   "text": "मन्त्र",
+   "roman": "mantra",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "sacred text or speech"
+  },
+  {
+   "text": "जीवति",
+   "roman": "jivati",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "to live; to be or remain alive"
+  },
+  {
+   "text": "अकीर्तिकर",
+   "roman": "akirtikara",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "causing disgrace, disparaging, insulting"
+  },
+  {
+   "text": "अकूपार",
+   "roman": "akupara",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "unbounded"
+  },
+  {
+   "text": "अकृत",
+   "roman": "akrta",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "undone, not committed"
+  },
+  {
+   "text": "अकृत्य",
+   "roman": "akrtya",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "not to be done, criminal"
+  },
+  {
+   "text": "अकृष्ट",
+   "roman": "akrsta",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "unploughed, untilled"
+  },
+  {
+   "text": "अकेश",
+   "roman": "akesa",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "没有毛",
+   "gloss_en": "hairless"
+  },
+  {
+   "text": "अक्का",
+   "roman": "akka",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "母亲",
+   "gloss_en": "mother"
+  },
+  {
+   "text": "अक्त",
+   "roman": "akta",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "oil, ointment"
+  },
+  {
+   "text": "अक्तु",
+   "roman": "aktu",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "油膏",
+   "gloss_en": "ointment"
+  },
+  {
+   "text": "अक्रूर",
+   "roman": "akrura",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "not cruel, gentle"
+  },
+  {
+   "text": "अक्लिष्ट",
+   "roman": "aklista",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "untroubled"
+  },
+  {
+   "text": "अक्षम",
+   "roman": "aksama",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "unable to endure, impatient"
+  },
+  {
+   "text": "अक्षय",
+   "roman": "aksaya",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "exempt from decay, undecaying"
+  },
+  {
+   "text": "अक्षमा",
+   "roman": "aksama",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "impatience, envy"
+  },
+  {
+   "text": "अक्षता",
+   "roman": "aksata",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "处女",
+   "gloss_en": "virgin"
+  },
+  {
+   "text": "अकाले",
+   "roman": "akale",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "unseasonably"
+  },
+  {
+   "text": "अकारणे",
+   "roman": "akarane",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "causelessly"
+  },
+  {
+   "text": "अकारणेन",
+   "roman": "akaranena",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "causelessly"
+  },
+  {
+   "text": "अकारणम्",
+   "roman": "akaranam",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "causelessly"
+  },
+  {
+   "text": "अकारणात्",
+   "roman": "akaranat",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "causelessly"
+  },
+  {
+   "text": "अकालतस्",
+   "roman": "akalatas",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "unseasonably"
+  },
+  {
+   "text": "अक्तोस्",
+   "roman": "aktos",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "在夜间",
+   "gloss_en": "at night"
+  },
+  {
+   "text": "अक्तुभिस्",
+   "roman": "aktubhis",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "在夜间",
+   "gloss_en": "at night"
+  },
+  {
+   "text": "अक्षयता",
+   "roman": "aksayata",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "imperishableness"
+  },
+  {
+   "text": "अक्षयत्व",
+   "roman": "aksayatva",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "imperishability"
+  },
+  {
+   "text": "अक्षय्य",
+   "roman": "aksayya",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "undecaying"
+  },
+  {
+   "text": "अक्षरा",
+   "roman": "aksara",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "字",
+   "gloss_en": "word"
+  },
+  {
+   "text": "अक्षान्ति",
+   "roman": "aksanti",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "impatience, jealousy, intolerance"
+  },
+  {
+   "text": "अक्षार",
+   "roman": "aksara",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "free from alkali or factitious salt"
+  },
+  {
+   "text": "अक्षन्",
+   "roman": "aksan",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "an organ of sense"
+  },
+  {
+   "text": "अक्षोभ्य",
+   "roman": "aksobhya",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "immovable, imperturbable"
+  },
+  {
+   "text": "अक्षौहिणी",
+   "roman": "aksauhini",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "akshauhini"
+  },
+  {
+   "text": "अखण्ड",
+   "roman": "akhanda",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "not fragmentary, entire, whole"
+  },
+  {
+   "text": "अखिल",
+   "roman": "akhila",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "without a gap, complete, whole"
+  },
+  {
+   "text": "अखिलेन",
+   "roman": "akhilena",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "completely"
+  },
+  {
+   "text": "अग",
+   "roman": "aga",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "unable to walk"
+  },
+  {
+   "text": "अगद",
+   "roman": "agada",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "free from disease, healthy"
+  },
+  {
+   "text": "अगम्यागमन",
+   "roman": "agamyagamana",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "illicit intercourse with a woman"
+  },
+  {
+   "text": "अगस्ति",
+   "roman": "agasti",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "山",
+   "gloss_en": "mountain"
+  },
+  {
+   "text": "अगाध",
+   "roman": "agadha",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "not shallow, deep, unfathomable"
+  },
+  {
+   "text": "अगार",
+   "roman": "agara",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "आगार (āgāra) 的另一种拼写",
+   "gloss_en": "alternative spelling of आगार (āgāra)"
+  },
+  {
+   "text": "अगुण",
+   "roman": "aguna",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "fault, wickedness"
+  },
+  {
+   "text": "अगुरु",
+   "roman": "aguru",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "not heavy, light"
+  },
+  {
+   "text": "सप्त",
+   "roman": "sapta",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "七个",
+   "gloss_en": "seven"
+  },
+  {
+   "text": "नर",
+   "roman": "nara",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "a human, a person, a man (generic)"
+  },
+  {
+   "text": "वीरा",
+   "roman": "vira",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "a female hero"
+  },
+  {
+   "text": "अंह्रि",
+   "roman": "amhri",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "脚",
+   "gloss_en": "foot"
+  },
+  {
+   "text": "रात्रि",
+   "roman": "ratri",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "晚上",
+   "gloss_en": "night"
+  },
+  {
+   "text": "वायु",
+   "roman": "vayu",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "风",
+   "gloss_en": "wind"
+  },
+  {
+   "text": "धेनु",
+   "roman": "dhenu",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "a milk cow or any cow"
+  },
+  {
+   "text": "देवी",
+   "roman": "devi",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "女神",
+   "gloss_en": "female deity, goddess"
+  },
+  {
+   "text": "पाप",
+   "roman": "papa",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "a wicked man, wretch, villain"
+  },
+  {
+   "text": "ननान्दृ",
+   "roman": "nanandr",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "(丈夫的姐姐)",
+   "gloss_en": "sister-in-law (husband's sister)"
+  },
+  {
+   "text": "नृ",
+   "roman": "nr",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "一个男人",
+   "gloss_en": "a man"
+  },
+  {
+   "text": "स्तृ",
+   "roman": "str",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "一颗星",
+   "gloss_en": "a star"
+  },
+  {
+   "text": "उसृ",
+   "roman": "usr",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "morning light; daybreak; day"
+  },
+  {
+   "text": "नप्तृ",
+   "roman": "naptr",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "descendant, offspring, son"
+  },
+  {
+   "text": "प्रबुध्",
+   "roman": "prabudh",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "awaking"
+  },
+  {
+   "text": "सुदृश्",
+   "roman": "sudrs",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "keen-sighted"
+  },
+  {
+   "text": "अद्रुह्",
+   "roman": "adruh",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "free from malice or treachery"
+  },
+  {
+   "text": "वेदविद्",
+   "roman": "veda-vid",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "knowing the Veda, conversant with it"
+  },
+  {
+   "text": "उपस्थसद्",
+   "roman": "upasthasad",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "sitting in the lap or in the centre"
+  },
+  {
+   "text": "प्रजाकाम",
+   "roman": "prajakama",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "desirous of offspring"
+  },
+  {
+   "text": "सभार्य",
+   "roman": "sabharya",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "with a wife, having a wife"
+  },
+  {
+   "text": "दम्पति",
+   "roman": "dampati",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "the lord of the house"
+  },
+  {
+   "text": "सखि",
+   "roman": "sakhi",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "a friend, companion"
+  },
+  {
+   "text": "वेद",
+   "roman": "veda",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "finding, obtaining, acquisition"
+  },
+  {
+   "text": "अङ्गार",
+   "roman": "angara",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "charcoal, either heated or not heated"
+  },
+  {
+   "text": "अत्ति",
+   "roman": "atti",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "to eat, consume, devour"
+  },
+  {
+   "text": "अभि",
+   "roman": "abhi",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "无畏",
+   "gloss_en": "fearless"
+  },
+  {
+   "text": "एति",
+   "roman": "eti",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "走",
+   "gloss_en": "to go, walk"
+  },
+  {
+   "text": "अर्भ",
+   "roman": "arbha",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "child, boy (BhP.)"
+  },
+  {
+   "text": "अंहु",
+   "roman": "amhu",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "狭窄",
+   "gloss_en": "narrow"
+  },
+  {
+   "text": "कृपाण",
+   "roman": "krpana",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "sword, dagger"
+  },
+  {
+   "text": "अजति",
+   "roman": "ajati",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "开车",
+   "gloss_en": "to drive"
+  },
+  {
+   "text": "पिपर्ति",
+   "roman": "piparti",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "填充",
+   "gloss_en": "to fill"
+  },
+  {
+   "text": "पुत्र",
+   "roman": "putra",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "一个儿子，一个孩子",
+   "gloss_en": "a son, child"
+  },
+  {
+   "text": "मध्यमपुरुष",
+   "roman": "madhyamapurusa",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "a particular personification"
+  },
+  {
+   "text": "अपत्यता",
+   "roman": "apatyata",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "state of childhood (Mn.)"
+  },
+  {
+   "text": "कच्छ",
+   "roman": "kaccha",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "Cedrela tuna"
+  },
+  {
+   "text": "श्री",
+   "roman": "sri",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "to make perfect, to make shine"
+  },
+  {
+   "text": "बहुव्रीहि",
+   "roman": "bahuvrihi",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "possessing much rice"
+  },
+  {
+   "text": "मिहिर",
+   "roman": "mihira",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "太阳",
+   "gloss_en": "sun"
+  },
+  {
+   "text": "नक्त",
+   "roman": "nakta",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "晚上",
+   "gloss_en": "night"
+  },
+  {
+   "text": "अमल",
+   "roman": "amala",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "spotless, stainless, immaculate"
+  },
+  {
+   "text": "पाद",
+   "roman": "pada",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "foot (of a person or animal)"
+  },
+  {
+   "text": "लक्ष्मी",
+   "roman": "laksmi",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "mark, sign, token"
+  },
+  {
+   "text": "आशु",
+   "roman": "asu",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "fast, quick, swift, rapid, going quickly"
+  },
+  {
+   "text": "वृकतात्",
+   "roman": "vrka-tat",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "wolfishness, rapacity"
+  },
+  {
+   "text": "अवि",
+   "roman": "avi",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "子",
+   "gloss_en": "ewe"
+  },
+  {
+   "text": "ऋच्",
+   "roman": "rc",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "अर्च् (arc) 的异体",
+   "gloss_en": "alternative form of अर्च् (arc)"
+  },
+  {
+   "text": "वरुण",
+   "roman": "varuna",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "海洋",
+   "gloss_en": "ocean"
+  },
+  {
+   "text": "पुराण",
+   "roman": "purana",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "a कर्ष (karṣa) or measure of silver"
+  },
+  {
+   "text": "भाल",
+   "roman": "bhala",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "the forehead, brow"
+  },
+  {
+   "text": "गभस्ति",
+   "roman": "gabhasti",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "fork (?)"
+  },
+  {
+   "text": "सीदति",
+   "roman": "sidati",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "to sit, sit down"
+  },
+  {
+   "text": "गच्छति",
+   "roman": "gacchati",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "to go, move, go away, set out, come"
+  },
+  {
+   "text": "द्यति",
+   "roman": "dyati",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "结合",
+   "gloss_en": "to bind"
+  },
+  {
+   "text": "देग्धि",
+   "roman": "degdhi",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "to anoint, smear, plaster, besmear"
+  },
+  {
+   "text": "ऋक्ष",
+   "roman": "rksa",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "a bear"
+  },
+  {
+   "text": "द्राक्षा",
+   "roman": "draksa",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "grape, vine, raisin"
+  },
+  {
+   "text": "पुर",
+   "roman": "pura",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "fortress, castle, city, town"
+  },
+  {
+   "text": "ऊधस्",
+   "roman": "udhas",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "the udder of any female, breast, bosom"
+  },
+  {
+   "text": "ऊधर्",
+   "roman": "udhar",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "the udder of any female, breast, bosom"
+  },
+  {
+   "text": "नारङ्ग",
+   "roman": "naranga",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "the orange tree"
+  },
+  {
+   "text": "अज्र",
+   "roman": "ajra",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "地，平坦",
+   "gloss_en": "field, plain"
+  },
+  {
+   "text": "नव",
+   "roman": "nava",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "new, fresh, recent, young, modern"
+  },
+  {
+   "text": "पस्त्य",
+   "roman": "pastya",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "stall, stable (as the back-building?)"
+  },
+  {
+   "text": "पक्ष",
+   "roman": "paksa",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "wing, pinion"
+  },
+  {
+   "text": "अजिर",
+   "roman": "ajira",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "agile, quick, rapid"
+  },
+  {
+   "text": "पाति",
+   "roman": "pati",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "to watch, keep, preserve"
+  },
+  {
+   "text": "पचति",
+   "roman": "pacati",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "to cook, bake, roast, boil"
+  },
+  {
+   "text": "पलाल",
+   "roman": "palala",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "a stalk, straw"
+  },
+  {
+   "text": "व्रीहि",
+   "roman": "vrihi",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "子",
+   "gloss_en": "rice"
+  },
+  {
+   "text": "पलित",
+   "roman": "palita",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "grey, hoary, old, aged"
+  },
+  {
+   "text": "पन्था",
+   "roman": "pantha",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "a way, path, roadway, course"
+  },
+  {
+   "text": "पर्दते",
+   "roman": "pardate",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "皮",
+   "gloss_en": "to fart"
+  },
+  {
+   "text": "पर्कटी",
+   "roman": "parkati",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "Ficus infectoria"
+  },
+  {
+   "text": "पृषत्",
+   "roman": "prsat",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "色",
+   "gloss_en": "spotted, speckled"
+  },
+  {
+   "text": "पार्ष्णि",
+   "roman": "parsni",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "the heel"
+  },
+  {
+   "text": "पर्शु",
+   "roman": "parsu",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "a rib"
+  },
+  {
+   "text": "पतति",
+   "roman": "patati",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "to fly, soar, rush on"
+  },
+  {
+   "text": "प्रश्न",
+   "roman": "prasna",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "basket-work, a plaited basket"
+  },
+  {
+   "text": "क्लोमन्",
+   "roman": "kloman",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "the right lung"
+  },
+  {
+   "text": "प्लुषि",
+   "roman": "plusi",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "a species of noxious insect"
+  },
+  {
+   "text": "फेन",
+   "roman": "phena",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "foam, froth, scum"
+  },
+  {
+   "text": "पार्वती",
+   "roman": "parvati",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "a mountain stream"
+  },
+  {
+   "text": "प्रवते",
+   "roman": "pravate",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "to spring up, jump"
+  },
+  {
+   "text": "पूर",
+   "roman": "pura",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "filling, making full"
+  },
+  {
+   "text": "पुलक",
+   "roman": "pulaka",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "a species of edible plant"
+  },
+  {
+   "text": "पुलस्ति",
+   "roman": "pulasti",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "wearing the hair straight or smooth"
+  },
+  {
+   "text": "भट्ट",
+   "roman": "bhatta",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "venerable"
+  },
+  {
+   "text": "ब्राह्मण",
+   "roman": "brahmana",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "that which is divine, the divine"
+  },
+  {
+   "text": "पायु",
+   "roman": "payu",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "部",
+   "gloss_en": "anus"
+  },
+  {
+   "text": "दान",
+   "roman": "dana",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "gift, alms, donation"
+  },
+  {
+   "text": "अहि",
+   "roman": "ahi",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "一个蛇",
+   "gloss_en": "a snake, serpent"
+  },
+  {
+   "text": "वृत्र",
+   "roman": "vrtra",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "a thunder-cloud"
+  },
+  {
+   "text": "दिशति",
+   "roman": "disati",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "to point out, show, exhibit"
+  },
+  {
+   "text": "वल",
+   "roman": "vala",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "洞穴",
+   "gloss_en": "cave, cavern"
+  },
+  {
+   "text": "तर्कु",
+   "roman": "tarku",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "子",
+   "gloss_en": "spindle"
+  },
+  {
+   "text": "तोय",
+   "roman": "toya",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "水",
+   "gloss_en": "water"
+  },
+  {
+   "text": "तोयज",
+   "roman": "toyaja",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "water-born"
+  },
+  {
+   "text": "तोयकण",
+   "roman": "toyakana",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "a drop of water"
+  },
+  {
+   "text": "तमस्",
+   "roman": "tamas",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "darkness, gloom (also in plural)"
+  },
+  {
+   "text": "तनु",
+   "roman": "tanu",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "body, person, self"
+  },
+  {
+   "text": "तपस्",
+   "roman": "tapas",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "热量",
+   "gloss_en": "warmth, heat"
+  },
+  {
+   "text": "तपु",
+   "roman": "tapu",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "burning hot"
+  },
+  {
+   "text": "तिरस्",
+   "roman": "tiras",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "通过",
+   "gloss_en": "through"
+  },
+  {
+   "text": "तृष्यति",
+   "roman": "trsyati",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "to be thirsty, thirst, thirst for"
+  },
+  {
+   "text": "तित्तिर",
+   "roman": "tittira",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "子",
+   "gloss_en": "partridge"
+  },
+  {
+   "text": "तित्तिरि",
+   "roman": "tittiri",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "雌性",
+   "gloss_en": "female partridge"
+  },
+  {
+   "text": "तक्षति",
+   "roman": "taksati",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "to form by cutting, plane, chisel, chop"
+  },
+  {
+   "text": "त्रि",
+   "roman": "tri",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "其他",
+   "gloss_en": "three"
+  },
+  {
+   "text": "तल्प",
+   "roman": "talpa",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "couch, bed, sofa"
+  },
+  {
+   "text": "तन्यति",
+   "roman": "tanyati",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "to resound, roar"
+  },
+  {
+   "text": "धूम",
+   "roman": "dhuma",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "smoke, vapour, mist"
+  },
+  {
+   "text": "शश",
+   "roman": "sasa",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "子",
+   "gloss_en": "hare, rabbit"
+  },
+  {
+   "text": "श्रीणति",
+   "roman": "srinati",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "श्रीणाति (śrīṇāti) 的误拼",
+   "gloss_en": "misspelling of श्रीणाति (śrīṇāti)"
+  },
+  {
+   "text": "श्रायति",
+   "roman": "srayati",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "to cook, boil, seethe, mature, ripen"
+  },
+  {
+   "text": "शारि",
+   "roman": "sari",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "myna (bird of the family Sturnidae)"
+  },
+  {
+   "text": "शुप्ति",
+   "roman": "supti",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "肩膀",
+   "gloss_en": "shoulder"
+  },
+  {
+   "text": "श्रोणि",
+   "roman": "sroni",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "the hip and loins, buttocks"
+  },
+  {
+   "text": "पद्",
+   "roman": "pad",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "a foot"
+  },
+  {
+   "text": "तरु",
+   "roman": "taru",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "树木",
+   "gloss_en": "tree"
+  },
+  {
+   "text": "कुज",
+   "roman": "kuja",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "\"born from the earth\", i.e. a tree"
+  },
+  {
+   "text": "कु",
+   "roman": "ku",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "a pronominal base for interrogatives"
+  },
+  {
+   "text": "मुहुर्",
+   "roman": "muhur",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "suddenly, at once, in a moment"
+  },
+  {
+   "text": "मुहु",
+   "roman": "muhu",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "मुहुर् (múhur) 的异体",
+   "gloss_en": "alternative form of मुहुर् (múhur)"
+  },
+  {
+   "text": "महिला",
+   "roman": "mahila",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "a woman, a female"
+  },
+  {
+   "text": "प्रियङ्गु",
+   "roman": "priyangu",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "panic grass (Setaria italica)"
+  },
+  {
+   "text": "अबला",
+   "roman": "abala",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "女人",
+   "gloss_en": "woman"
+  },
+  {
+   "text": "उदात्त",
+   "roman": "udatta",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "lifted, upraised, lofty, elevated, high"
+  },
+  {
+   "text": "अनुदात्त",
+   "roman": "anudatta",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "anudātta"
+  },
+  {
+   "text": "स्वरित",
+   "roman": "svarita",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "caused to sound"
+  },
+  {
+   "text": "कल्य",
+   "roman": "kalya",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "well, healthy, free from sickness"
+  },
+  {
+   "text": "कल्ल",
+   "roman": "kalla",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "耳聋",
+   "gloss_en": "deaf"
+  },
+  {
+   "text": "हि",
+   "roman": "hi",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "to send forth, impel, urge on, hasten on"
+  },
+  {
+   "text": "निघण्टु",
+   "roman": "nighantu",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "词典",
+   "gloss_en": "glossary"
+  },
+  {
+   "text": "सकर्मक",
+   "roman": "sakarmaka",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "effective, having consequences"
+  },
+  {
+   "text": "कर्मक",
+   "roman": "karmaka",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "कर्मन् (karman), work, action etc."
+  },
+  {
+   "text": "प्रथमम्",
+   "roman": "prathamam",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "firstly, at first, for the first time"
+  },
+  {
+   "text": "मन्दार",
+   "roman": "mandara",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "a flower of the coral tree"
+  },
+  {
+   "text": "मन्दर",
+   "roman": "mandara",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "heaven (compare मेरु (meru)) (L.)"
+  },
+  {
+   "text": "छन्दस्",
+   "roman": "chandas",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "desire, longing for, yearning, will"
+  },
+  {
+   "text": "गोपुर",
+   "roman": "gopura",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "town-gate"
+  },
+  {
+   "text": "ईश्",
+   "roman": "is",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "to own, possess"
+  },
+  {
+   "text": "जाङ्गल",
+   "roman": "jangala",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "the francoline partridge"
+  },
+  {
+   "text": "नासा",
+   "roman": "nasa",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "鼻子",
+   "gloss_en": "nose"
+  },
+  {
+   "text": "उषस्",
+   "roman": "usas",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "the outer passage of the ear (L.)"
+  },
+  {
+   "text": "ऊर्ध्व",
+   "roman": "urdhva",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "height, elevation"
+  },
+  {
+   "text": "अपर",
+   "roman": "apara",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "the hind foot of an elephant (Śiś.)"
+  },
+  {
+   "text": "पृदाकु",
+   "roman": "prdaku",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "adder, viper, snake"
+  },
+  {
+   "text": "क्षप्",
+   "roman": "ksap",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "晚上",
+   "gloss_en": "night"
+  },
+  {
+   "text": "ब्राह्म",
+   "roman": "brahma",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "relating to Brahma, holy, sacred, divine"
+  },
+  {
+   "text": "जनस्",
+   "roman": "janas",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "race, class of beings"
+  },
+  {
+   "text": "मल",
+   "roman": "mala",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "污秽",
+   "gloss_en": "dirty"
+  },
+  {
+   "text": "नपात्",
+   "roman": "napat",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "descendant, offspring, son"
+  },
+  {
+   "text": "मनु",
+   "roman": "manu",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "thinking, wise, intelligent"
+  },
+  {
+   "text": "मास",
+   "roman": "masa",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "月亮",
+   "gloss_en": "the moon"
+  },
+  {
+   "text": "सरस्वती",
+   "roman": "sarasvati",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "any river"
+  },
+  {
+   "text": "राम",
+   "roman": "rama",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "darkness, night"
+  },
+  {
+   "text": "शिव",
+   "roman": "siva",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "auspicious; favourable; kind"
+  },
+  {
+   "text": "गुञ्जति",
+   "roman": "gunjati",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "to buzz, hum"
+  },
+  {
+   "text": "उद्गूर्ण",
+   "roman": "udgurna",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "raised, lifted, held up"
+  },
+  {
+   "text": "राज्य",
+   "roman": "rajya",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "kingly; princely; royal"
+  },
+  {
+   "text": "ภูมิ",
+   "roman": "bhumi",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "Thai script form of भूमि (“ground”)"
+  },
+  {
+   "text": "देवदासी",
+   "roman": "devadasi",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "devadasi"
+  },
+  {
+   "text": "ทูต",
+   "roman": "duta",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "Thai script form of दूत (“messenger”)"
+  },
+  {
+   "text": "राशिचक्र",
+   "roman": "rasi-cakra",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "the zodiacal circle, zodiac"
+  },
+  {
+   "text": "कर्कट",
+   "roman": "karkata",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "螃蟹蟹",
+   "gloss_en": "crab"
+  },
+  {
+   "text": "ऋद्धि",
+   "roman": "rddhi",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "增长",
+   "gloss_en": "growth, increase"
+  },
+  {
+   "text": "मृत्यु",
+   "roman": "mrtyu",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "death, dying"
+  },
+  {
+   "text": "परिवार",
+   "roman": "parivara",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "cover, covering"
+  },
+  {
+   "text": "लोह",
+   "roman": "loha",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "red; reddish; copper-coloured"
+  },
+  {
+   "text": "पर्जन्य",
+   "roman": "parjanya",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "rain-cloud, cloud"
+  },
+  {
+   "text": "सिंहल",
+   "roman": "simhala",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "Sri Lanka (an island of South Asia)"
+  },
+  {
+   "text": "वैश्य",
+   "roman": "vaisya",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "vassalage, dependence"
+  },
+  {
+   "text": "सकृत्",
+   "roman": "sakrt",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "一次",
+   "gloss_en": "once, one time"
+  },
+  {
+   "text": "सर्म",
+   "roman": "sarma",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "going, running, flowing"
+  },
+  {
+   "text": "लाक्षा",
+   "roman": "laksa",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "a species of plant"
+  },
+  {
+   "text": "सहस्र",
+   "roman": "sahasra",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "一千个",
+   "gloss_en": "a thousand"
+  },
+  {
+   "text": "द्रु",
+   "roman": "dru",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "to run, hasten, flee"
+  },
+  {
+   "text": "नवोदय",
+   "roman": "navodaya",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "newly risen (moon)"
+  },
+  {
+   "text": "नवोदित",
+   "roman": "navodita",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "newly risen (sun)"
+  },
+  {
+   "text": "सन",
+   "roman": "sana",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "旧，古老",
+   "gloss_en": "old, ancient"
+  },
+  {
+   "text": "सुवर्ण",
+   "roman": "suvarna",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "黄金",
+   "gloss_en": "gold"
+  },
+  {
+   "text": "उदय",
+   "roman": "udaya",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "升起",
+   "gloss_en": "going up, rising"
+  },
+  {
+   "text": "विहार",
+   "roman": "vihara",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "distribution, transposition (of words)"
+  },
+  {
+   "text": "विष",
+   "roman": "visa",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "poison, venom, bane"
+  },
+  {
+   "text": "राजकुमार",
+   "roman": "rajakumara",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "king's son, prince"
+  },
+  {
+   "text": "अधिप",
+   "roman": "adhipa",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "ruler, commander, regent, king"
+  },
+  {
+   "text": "अपस्मार",
+   "roman": "apasmara",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "epilepsy, falling sickness"
+  },
+  {
+   "text": "तनूज",
+   "roman": "tanuja",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "儿子",
+   "gloss_en": "son"
+  },
+  {
+   "text": "तन्वी",
+   "roman": "tanvi",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "slender or delicate woman"
+  },
+  {
+   "text": "नाग",
+   "roman": "naga",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "a snake, especially of species Naja naja"
+  },
+  {
+   "text": "फणिन्",
+   "roman": "phanin",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "tin or lead"
+  },
+  {
+   "text": "राहु",
+   "roman": "rahu",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "Rahu, one of the Navagrahas."
+  },
+  {
+   "text": "केतु",
+   "roman": "ketu",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "bright appearance, clearness, brightness"
+  },
+  {
+   "text": "सांख्य",
+   "roman": "samkhya",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "numeral, relating to number"
+  },
+  {
+   "text": "तप",
+   "roman": "tapa",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "\"consuming by heat\""
+  },
+  {
+   "text": "शरण",
+   "roman": "sarana",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "protecting, guarding, defending"
+  },
+  {
+   "text": "भक्ति",
+   "roman": "bhakti",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "distribution, partition, separation"
+  },
+  {
+   "text": "वसु",
+   "roman": "vasu",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "excellent, good, beneficent"
+  },
+  {
+   "text": "साहाय्य",
+   "roman": "sahayya",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "help, succour"
+  },
+  {
+   "text": "साधकत्व",
+   "roman": "sadhakatva",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "magic, jugglery (Daś.)"
+  },
+  {
+   "text": "साधु",
+   "roman": "sadhu",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "直接，正确",
+   "gloss_en": "straight, right"
+  },
+  {
+   "text": "गञ्जा",
+   "roman": "ganja",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "tavern"
+  },
+  {
+   "text": "साधार",
+   "roman": "sadhara",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "having a support or basis or foundation"
+  },
+  {
+   "text": "साधारण",
+   "roman": "sadharana",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "常见，普通",
+   "gloss_en": "common, ordinary"
+  },
+  {
+   "text": "साध्य",
+   "roman": "sadhya",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "accomplishment, perfection"
+  },
+  {
+   "text": "सहित",
+   "roman": "sahita",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "a bow weighing 300 palas (L.)"
+  },
+  {
+   "text": "विपक्ष",
+   "roman": "vipaksa",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "deprived of wings"
+  },
+  {
+   "text": "นรก",
+   "roman": "naraka",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "Thai script form of नरक (“hell”)"
+  },
+  {
+   "text": "गोपाल",
+   "roman": "gopala",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "一个牧羊人",
+   "gloss_en": "a cowherd"
+  },
+  {
+   "text": "मुरली",
+   "roman": "murali",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "笛子，管子",
+   "gloss_en": "flute, pipe"
+  },
+  {
+   "text": "प्रथस्",
+   "roman": "prathas",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "width, extension"
+  },
+  {
+   "text": "जगदीश",
+   "roman": "jagadisa",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "an epithet of Vishnu"
+  },
+  {
+   "text": "शुनक",
+   "roman": "sunaka",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "a young or small dog, any dog"
+  },
+  {
+   "text": "सूकर",
+   "roman": "sukara",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "pig, hog, swine, boar"
+  },
+  {
+   "text": "सार",
+   "roman": "sara",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "hard, firm, solid, strong"
+  },
+  {
+   "text": "आहार",
+   "roman": "ahara",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "bringing near, procuring"
+  },
+  {
+   "text": "ऋष्व",
+   "roman": "rsva",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "elevated, high"
+  },
+  {
+   "text": "विधवा",
+   "roman": "vidhava",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "widow; woman whose husband has died"
+  },
+  {
+   "text": "अङ्कस्",
+   "roman": "ankas",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "a curve or bend"
+  },
+  {
+   "text": "तायु",
+   "roman": "tayu",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "盗窃者",
+   "gloss_en": "thief"
+  },
+  {
+   "text": "क्षिति",
+   "roman": "ksiti",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "wane, perishing, destruction, ruin"
+  },
+  {
+   "text": "अनेकान्तवाद",
+   "roman": "anekantavada",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "怀疑",
+   "gloss_en": "skepticism"
+  },
+  {
+   "text": "बोधिसत्त्व",
+   "roman": "bodhisattva",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "bodhisattva"
+  },
+  {
+   "text": "अङ्गुरि",
+   "roman": "anguri",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "指，脚",
+   "gloss_en": "finger, toe"
+  },
+  {
+   "text": "अङ्गुलि",
+   "roman": "anguli",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "a finger"
+  },
+  {
+   "text": "हर",
+   "roman": "hara",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "a divisor"
+  },
+  {
+   "text": "मिथुन",
+   "roman": "mithuna",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "paired, forming a pair"
+  },
+  {
+   "text": "मरण",
+   "roman": "marana",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "the act of dying; death"
+  },
+  {
+   "text": "वृषभ",
+   "roman": "vrsabha",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "manly, mighty, vigorous, strong"
+  },
+  {
+   "text": "सृगाल",
+   "roman": "srgala",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "鱼",
+   "gloss_en": "jackal"
+  },
+  {
+   "text": "शृगाल",
+   "roman": "srgala",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "सृगाल (sṛgāla) 的异体",
+   "gloss_en": "alternative form of सृगाल (sṛgāla)"
+  },
+  {
+   "text": "शृकाल",
+   "roman": "srkala",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "सृगाल (sṛgāla) 的异体",
+   "gloss_en": "alternative form of सृगाल (sṛgāla)"
+  },
+  {
+   "text": "चिन्तन",
+   "roman": "cintana",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "thinking, thinking of, reflecting upon"
+  },
+  {
+   "text": "घोटक",
+   "roman": "ghotaka",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "马",
+   "gloss_en": "horse"
+  },
+  {
+   "text": "चूर्ण",
+   "roman": "curna",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "时间",
+   "gloss_en": "minute"
+  },
+  {
+   "text": "वाणिज",
+   "roman": "vanija",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "merchant; trader"
+  },
+  {
+   "text": "क्रोश",
+   "roman": "krosa",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "cry, yell, shriek, shout"
+  },
+  {
+   "text": "प्रान्त",
+   "roman": "pranta",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "dwelling near the boundaries (Divyāv.)"
+  },
+  {
+   "text": "मस्त",
+   "roman": "masta",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "head, forehead"
+  },
+  {
+   "text": "मुख",
+   "roman": "mukha",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "嘴",
+   "gloss_en": "mouth"
+  },
+  {
+   "text": "छल्ली",
+   "roman": "challi",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "皮",
+   "gloss_en": "bark"
+  },
+  {
+   "text": "वसति",
+   "roman": "vasati",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "staying, dwelling, abiding, sojourn"
+  },
+  {
+   "text": "गोल",
+   "roman": "gola",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "一个球",
+   "gloss_en": "a ball"
+  },
+  {
+   "text": "कतर",
+   "roman": "katara",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "who, which (of two)?; whether (of two)?"
+  },
+  {
+   "text": "क्रव्य",
+   "roman": "kravya",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "raw flesh, carrion"
+  },
+  {
+   "text": "तन्त्री",
+   "roman": "tantri",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "the wire or string of a lute"
+  },
+  {
+   "text": "कुञ्चिका",
+   "roman": "kuncika",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "关键",
+   "gloss_en": "key"
+  },
+  {
+   "text": "वशगा",
+   "roman": "vasaga",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "obedient wife (MW.)"
+  },
+  {
+   "text": "शौर्य",
+   "roman": "saurya",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "heroism, valour, prowess, might"
+  },
+  {
+   "text": "तुच्छ",
+   "roman": "tuccha",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "empty, vain, small, little, trifling"
+  },
+  {
+   "text": "उपरम",
+   "roman": "uparama",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "cessation, stopping, expiration"
+  },
+  {
+   "text": "उदन्या",
+   "roman": "udanya",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "渴望水；渴望",
+   "gloss_en": "desire for water; thirst"
+  },
+  {
+   "text": "विहग",
+   "roman": "vihaga",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "鸟",
+   "gloss_en": "bird"
+  },
+  {
+   "text": "पिप्पलि",
+   "roman": "pippali",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "果",
+   "gloss_en": "berry"
+  },
+  {
+   "text": "ऋषित्व",
+   "roman": "rsitva",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "the state of a rishi (ऋषि (ṛṣi))"
+  },
+  {
+   "text": "आलय",
+   "roman": "alaya",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "house; dwelling"
+  },
+  {
+   "text": "भूर्जपत्त्र",
+   "roman": "bhurjapattra",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "the birch tree (Pañcat.)"
+  },
+  {
+   "text": "मषि",
+   "roman": "masi",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "粉末",
+   "gloss_en": "powder"
+  },
+  {
+   "text": "कलम",
+   "roman": "kalama",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "writing reed"
+  },
+  {
+   "text": "सूत",
+   "roman": "suta",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "urged, impelled"
+  },
+  {
+   "text": "शिष्ट",
+   "roman": "sista",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "总裁",
+   "gloss_en": "chief"
+  },
+  {
+   "text": "विद्युत्",
+   "roman": "vidyut",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "flashing, shining, glittering"
+  },
+  {
+   "text": "गाथ",
+   "roman": "gatha",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "曲子",
+   "gloss_en": "song"
+  },
+  {
+   "text": "अपभ्रंश",
+   "roman": "apabhramsa",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "falling down, a fall"
+  },
+  {
+   "text": "घृत",
+   "roman": "ghrta",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "sprinkled"
+  },
+  {
+   "text": "संहिता",
+   "roman": "sam-hita",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "conjunction, connection, union"
+  },
+  {
+   "text": "शस्त्र",
+   "roman": "sastra",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "sword (L.)"
+  },
+  {
+   "text": "अध्वर्यु",
+   "roman": "adhvaryu",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "one who institutes an अध्वर (adhvara)"
+  },
+  {
+   "text": "मूषक",
+   "roman": "musaka",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "rat, mouse"
+  },
+  {
+   "text": "आखु",
+   "roman": "akhu",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "一个子",
+   "gloss_en": "a mole"
+  },
+  {
+   "text": "गिरिका",
+   "roman": "girika",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "鼠标",
+   "gloss_en": "mouse"
+  },
+  {
+   "text": "स्वेद",
+   "roman": "sveda",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "汗",
+   "gloss_en": "sweat, perspiration"
+  },
+  {
+   "text": "स्वेदते",
+   "roman": "svedate",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "to sweat, perspire"
+  },
+  {
+   "text": "कुण्डलिनी",
+   "roman": "kundalini",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "Cocculus cordifolius ⇒ moonseed"
+  },
+  {
+   "text": "मण्डल",
+   "roman": "mandala",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "圆形",
+   "gloss_en": "circular, round"
+  },
+  {
+   "text": "पवमान",
+   "roman": "pavamana",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "wind or the god of wind"
+  },
+  {
+   "text": "लभते",
+   "roman": "labhate",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "to take, seize, catch"
+  },
+  {
+   "text": "काल",
+   "roman": "kala",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "black, dark blue"
+  },
+  {
+   "text": "वैश्वानर",
+   "roman": "vaisvanara",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "men collectively, mankind"
+  },
+  {
+   "text": "तूलि",
+   "roman": "tuli",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "painter's brush"
+  },
+  {
+   "text": "विबोध",
+   "roman": "vibodha",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "awaking"
+  },
+  {
+   "text": "साति",
+   "roman": "sati",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "end, destruction (L.)"
+  },
+  {
+   "text": "त्रिंशत्",
+   "roman": "trimsat",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "十三",
+   "gloss_en": "thirty"
+  },
+  {
+   "text": "चत्वारिंशत्",
+   "roman": "catvarimsat",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "十四",
+   "gloss_en": "forty"
+  },
+  {
+   "text": "पञ्चाशत्",
+   "roman": "pancasat",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "五十个",
+   "gloss_en": "fifty"
+  },
+  {
+   "text": "वृष",
+   "roman": "vrsa",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "man, male, husband"
+  },
+  {
+   "text": "रोच",
+   "roman": "roca",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "shining, radiant"
+  },
+  {
+   "text": "रुचि",
+   "roman": "ruci",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "light, lustre, splendour, beauty"
+  },
+  {
+   "text": "कनीन",
+   "roman": "kanina",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "年轻",
+   "gloss_en": "young, youthful"
+  },
+  {
+   "text": "रुधिर",
+   "roman": "rudhira",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "red; blood-red; bloody"
+  },
+  {
+   "text": "सा",
+   "roman": "sa",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "name of Lakshmi or Gauri"
+  },
+  {
+   "text": "दुर्जन",
+   "roman": "durjana",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "bad man, villain, scoundrel"
+  },
+  {
+   "text": "तटाक",
+   "roman": "tataka",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "a pool"
+  },
+  {
+   "text": "तर्क",
+   "roman": "tarka",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "猜测",
+   "gloss_en": "conjecture"
+  },
+  {
+   "text": "तर्का",
+   "roman": "tarka",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "reasoning, inquiry"
+  },
+  {
+   "text": "जीवित",
+   "roman": "jivita",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "活着",
+   "gloss_en": "living"
+  },
+  {
+   "text": "जुष्ट",
+   "roman": "justa",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "the remnants of a meal (L.)"
+  },
+  {
+   "text": "ದೇವ",
+   "roman": "deva",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "Kannada script form of देव (“god”)"
+  },
+  {
+   "text": "ಗಜ",
+   "roman": "gaja",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "Kannada script form of गज (“elephant”)"
+  },
+  {
+   "text": "वसन्त",
+   "roman": "vasanta",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "\"brilliant (season)\"; the spring"
+  },
+  {
+   "text": "मैत्रेय",
+   "roman": "maitreya",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "friendly, benevolent (MBh.)"
+  },
+  {
+   "text": "घूक",
+   "roman": "ghuka",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "owl (Pañcad. I, 42, Subh.)"
+  },
+  {
+   "text": "નદી",
+   "roman": "nadi",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "Gujarati script form of नदी (“river”)"
+  },
+  {
+   "text": "मृदु",
+   "roman": "mrdu",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "the planet Saturn (VarBṛS.)"
+  },
+  {
+   "text": "द्वीप",
+   "roman": "dvipa",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "island, peninsula, sandbank"
+  },
+  {
+   "text": "वणिज्",
+   "roman": "vanij",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "merchant, trader, businessman"
+  },
+  {
+   "text": "पुरु",
+   "roman": "puru",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "much, many, abundant (RV. etc.)"
+  },
+  {
+   "text": "अन्त",
+   "roman": "anta",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "end, conclusion, termination"
+  },
+  {
+   "text": "जीवन्मुक्ति",
+   "roman": "jivan-mukti",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "emancipation while still alive (Madhus.)"
+  },
+  {
+   "text": "जघन",
+   "roman": "jaghana",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "子",
+   "gloss_en": "buttocks"
+  },
+  {
+   "text": "सुम्न",
+   "roman": "sumna",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "benevolence, favour, grace (RV., TS.)"
+  },
+  {
+   "text": "दन्त",
+   "roman": "danta",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "牙",
+   "gloss_en": "tooth"
+  },
+  {
+   "text": "काफी",
+   "roman": "kaphi",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "咖啡",
+   "gloss_en": "coffee"
+  },
+  {
+   "text": "मैथुन",
+   "roman": "maithuna",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "sex, sexual intercourse; copulation"
+  },
+  {
+   "text": "हस्तमैथुन",
+   "roman": "hastamaithuna",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "淫",
+   "gloss_en": "masturbation"
+  },
+  {
+   "text": "वीर्य",
+   "roman": "virya",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "manliness, valour, strength, virility"
+  },
+  {
+   "text": "रक्त",
+   "roman": "rakta",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "coloured, dyed"
+  },
+  {
+   "text": "सुन्दर",
+   "roman": "sundara",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "Clerodendrum phlomidis (L.)"
+  },
+  {
+   "text": "छवि",
+   "roman": "chavi",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "skin, cuticle"
+  },
+  {
+   "text": "शास्त्र",
+   "roman": "sastra",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "命令",
+   "gloss_en": "order, command"
+  },
+  {
+   "text": "शिला",
+   "roman": "sila",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "stone, rock, crag (Av.)"
+  },
+  {
+   "text": "रवि",
+   "roman": "ravi",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "the sun or the sun-god"
+  },
+  {
+   "text": "मूत्रमार्ग",
+   "roman": "mutramarga",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "the urethra"
+  },
+  {
+   "text": "चिबुक",
+   "roman": "cibuka",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "子",
+   "gloss_en": "chin"
+  },
+  {
+   "text": "श्वान",
+   "roman": "svana",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "一个狗",
+   "gloss_en": "a dog"
+  },
+  {
+   "text": "विकास",
+   "roman": "vikasa",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "development, progress"
+  },
+  {
+   "text": "कण्ठ",
+   "roman": "kantha",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "throat, neck"
+  },
+  {
+   "text": "हिमपात",
+   "roman": "himapata",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "降雪",
+   "gloss_en": "snowfall"
+  },
+  {
+   "text": "चन्द्रबिन्दु",
+   "roman": "candrabindu",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "candrabindu"
+  },
+  {
+   "text": "संजय",
+   "roman": "samjaya",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "completely victorious, triumphant"
+  },
+  {
+   "text": "सञ्जय",
+   "roman": "sanjaya",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "pronunciation spelling of संजय (saṃjaya)"
+  },
+  {
+   "text": "ধর্ম",
+   "roman": "dharma",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "Bengali script form of धर्म (“law”)"
+  },
+  {
+   "text": "वेश्या",
+   "roman": "vesya",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "a prostitute, courtesan, harlot"
+  },
+  {
+   "text": "लिपि",
+   "roman": "lipi",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "写作",
+   "gloss_en": "writing"
+  },
+  {
+   "text": "कामुक",
+   "roman": "kamuka",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "wishing for, desiring, longing after"
+  },
+  {
+   "text": "उद्यान",
+   "roman": "udyana",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "园区",
+   "gloss_en": "park"
+  },
+  {
+   "text": "काली",
+   "roman": "kali",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "black colour, ink or blacking"
+  },
+  {
+   "text": "कपाल",
+   "roman": "kapala",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "头骨",
+   "gloss_en": "skull, cranium"
+  },
+  {
+   "text": "लज्जा",
+   "roman": "lajja",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "shame, embarrassment, modesty"
+  },
+  {
+   "text": "ज्ञ",
+   "roman": "jna",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "A wise and learned man"
+  },
+  {
+   "text": "मार्ग",
+   "roman": "marga",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "way, road, route, path"
+  },
+  {
+   "text": "निरोध",
+   "roman": "nirodha",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "confinement"
+  },
+  {
+   "text": "सुलभ",
+   "roman": "sulabha",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "the fire at a domestic sacrifice (L.)"
+  },
+  {
+   "text": "सम",
+   "roman": "sama",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "same, equal, alike"
+  },
+  {
+   "text": "करण",
+   "roman": "karana",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "doing, making, effecting, causing"
+  },
+  {
+   "text": "हो",
+   "roman": "ho",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "used in calling a person: ho!"
+  },
+  {
+   "text": "शुभ",
+   "roman": "subha",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "splendid, bright, beautiful, handsome"
+  },
+  {
+   "text": "अशुभ",
+   "roman": "asubha",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "dirty, foul, inauspicious"
+  },
+  {
+   "text": "ठ",
+   "roman": "tha",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "An imitative sound, as of a metallic jar rolling down steps"
+  },
+  {
+   "text": "साम्य",
+   "roman": "samya",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "equality, evenness, equilibrium, equipoise, equal or normal state"
+  },
+  {
+   "text": "वृक्ष",
+   "roman": "vrksa",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "a tree, (especially) any tree bearing visible flowers and fruit, but also applied to any tree and other plants, often in"
+  },
+  {
+   "text": "तृण",
+   "roman": "trna",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "grass, herb, any gramineous plant, blade of grass, straw (often symbolic of minuteness and worthlessness)"
+  },
+  {
+   "text": "संस्कृत",
+   "roman": "samskrta",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "a man of one of the three classes who has been sanctified by the purificatory rites"
+  },
+  {
+   "text": "समुद्र",
+   "roman": "samudra",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "any large body of water, confluence of two rivers; especially the sea, ocean"
+  },
+  {
+   "text": "ॐ",
+   "roman": "om",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "the sacred syllable and mantra in Hinduism, Buddhism, Jainism and Sikhism: om; aum"
+  },
+  {
+   "text": "संधि",
+   "roman": "samdhi",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "junction, connection, combination, union with (+ instrumental)"
+  },
+  {
+   "text": "तुष्",
+   "roman": "tus",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "to like (with inst.), become calm, be satisfied or pleased with anyone or anything"
+  },
+  {
+   "text": "मुक्ति",
+   "roman": "mukti",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "setting or becoming free, release, liberation, deliverance from (in compounds)"
+  },
+  {
+   "text": "भारत",
+   "roman": "bharata",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "descended from भरत (bharata) or the Bhāratas (applied to Agni either \"sprung from the priests called Bharatas\" or \"beare"
+  },
+  {
+   "text": "दो",
+   "roman": "do",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "दा (dā，“to divide，mow”) 的异体",
+   "gloss_en": "alternative form of दा (dā, “to divide, mow”)"
+  },
+  {
+   "text": "काला",
+   "roman": "kala",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "name of several plants (Indigofera tinctoria, Piper longum, Rubia cordifolia (syn. Rubia munjista), Nigella sativa var."
+  },
+  {
+   "text": "अग्नि",
+   "roman": "agni",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "fire, sacrificial fire (of three kinds, गार्हपत्य (gārhapatya), आहवनीय (āhavanīya), and दक्षिण (dakṣiṇa))"
+  },
+  {
+   "text": "रयि",
+   "roman": "rayi",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "property, goods, possessions, treasure, wealth, house (often personified)"
+  },
+  {
+   "text": "भाषा",
+   "roman": "bhasa",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "speech, language (especially common, vernacular or vulgar speech, as opposed to Vedic or in later times to Sanskrit, as"
+  },
+  {
+   "text": "देश",
+   "roman": "desa",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "point, region, spot, place, part, portion"
+  },
+  {
+   "text": "खादति",
+   "roman": "khadati",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "to chew, bite, eat, devour, feed, prey upon"
+  },
+  {
+   "text": "प्रिय",
+   "roman": "priya",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "beloved, dear to (with locative or genitive or dative of the subject or in compounds)"
+  },
+  {
+   "text": "प्राण",
+   "roman": "prana",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "breath, respiration, the breath of life, vitality, life, vital air (usually plural in this sense)"
+  },
+  {
+   "text": "ज्ञान",
+   "roman": "jnana",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "knowing, becoming acquainted with, knowledge, (esp.) the higher knowledge (in Buddhism, pure awareness free from concept"
+  },
+  {
+   "text": "बुद्धि",
+   "roman": "buddhi",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "intelligence (the power of forming and retaining conceptions and general notions)"
+  },
+  {
+   "text": "अधर्म",
+   "roman": "adharma",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "unrighteousness, wickedness, demerit, guilt, injustice, sin, irreligion"
+  },
+  {
+   "text": "नियम",
+   "roman": "niyama",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "restraining, checking, holding back, preventing, controlling"
+  },
+  {
+   "text": "समाधि",
+   "roman": "samadhi",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "putting together, joining or combining with (+ instrumental)"
+  },
+  {
+   "text": "ध्यान",
+   "roman": "dhyana",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "meditation, contemplation, thought, reflection, (especially) profound and abstract religious meditation; a dhyana"
+  },
+  {
+   "text": "देव",
+   "roman": "deva",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "heavenly, divine, also said of terrestrial things of high excellence"
+  },
+  {
+   "text": "पण्डित",
+   "roman": "pandita",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "learned, wise, shrewd, clever, skilful in, conversant with (with locative case)"
+  },
+  {
+   "text": "दुःख",
+   "roman": "duhkha",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "sorrow, distress, suffering, grief, misery, uneasiness, pain"
+  },
+  {
+   "text": "स्नेह",
+   "roman": "sneha",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "oiliness, unctuousness, fattiness, greasiness, lubricity, viscidity (also as one of the 24 gunas of the vaisheshika bran"
+  },
+  {
+   "text": "पृथक्त्व",
+   "roman": "prthaktva",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "separateness, severalty, singleness, individuality"
+  },
+  {
+   "text": "अपि",
+   "roman": "api",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "and, also, moreover, besides, assuredly, surely"
+  },
+  {
+   "text": "सौभाग्य",
+   "roman": "saubhagya",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "welfare, good luck, good fortune, success, prosperity, happiness (esp. conjugal felicity)"
+  },
+  {
+   "text": "खनिज",
+   "roman": "khanija",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "gold or silver obtained through mines, pits or quarries"
+  },
+  {
+   "text": "चेतना",
+   "roman": "cetana",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "consciousness, understanding, sense, intelligence"
+  },
+  {
+   "text": "साहित्य",
+   "roman": "sahitya",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "association, connection, society, combination, union with (instrumental or compound)"
+  },
+  {
+   "text": "इतिहास",
+   "roman": "itihasa",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "legend; tradition; traditional account of history; story"
+  },
+  {
+   "text": "विशेषण",
+   "roman": "visesana",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "区分，歧视，规范，资格",
+   "gloss_en": "distinguishing, discriminative, specifying, qualifying"
+  },
+  {
+   "text": "धर्म",
+   "roman": "dharma",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "that which is established or firm, steadfast decree, statute, ordinance, law"
+  },
+  {
+   "text": "व्यापार",
+   "roman": "vyapara",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "occupation, employment, business, profession, function"
+  },
+  {
+   "text": "आचार्य",
+   "roman": "acarya",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "‘knowing or teaching the rules’; a spiritual guide or teacher (especially one who invests the student with the sacrifici"
+  },
+  {
+   "text": "गति",
+   "roman": "gati",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "going, moving, gait, deportment, motion in general"
+  },
+  {
+   "text": "समय",
+   "roman": "samaya",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "coming together, meeting or a place of meeting"
+  },
+  {
+   "text": "विज्ञान",
+   "roman": "vijnana",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "the act of discerning, understanding, comprehending"
+  },
+  {
+   "text": "चक्र",
+   "roman": "cakra",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "a wheel (of a chariot or a potter's wheel)"
+  },
+  {
+   "text": "क्षार",
+   "roman": "ksara",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "Corrosive, caustic, acid, pungent, saline"
+  },
+  {
+   "text": "गण",
+   "roman": "gana",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "a flock, troop, multitude, number, tribe, series, class (of animate or inanimate beings), body of followers or attendant"
+  },
+  {
+   "text": "योनि",
+   "roman": "yoni",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "the womb, uterus, vulva, vagina, female organs of generation, (together with the lingam, a typical symbol of the divine"
+  },
+  {
+   "text": "स्तन",
+   "roman": "stana",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "the female breast (either human or animal), teat, udder"
+  },
+  {
+   "text": "टीका",
+   "roman": "tika",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "a commentary (esp. on another commentary), gloss"
+  },
+  {
+   "text": "धीरे",
+   "roman": "dhire",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "locative singular masculine/neuter and vocative singular feminine and nominative/vocative/accusative feminine/neuter dua"
+  },
+  {
+   "text": "क्रिया",
+   "roman": "kriya",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "doing, performing, performance, occupation with (in compounds), business, act, action, undertaking, activity, work, labo"
+  },
+  {
+   "text": "आचार",
+   "roman": "acara",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "conduct, manner of action, behaviour, good behaviour, good conduct"
+  },
+  {
+   "text": "आनन्द",
+   "roman": "ananda",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "happiness, joy, enjoyment, sexual pleasure"
+  },
+  {
+   "text": "आरम्भ",
+   "roman": "arambha",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "beginning, commencement, undertaking (ant. अन्त (anta))"
+  },
+  {
+   "text": "ईर्षा",
+   "roman": "irsa",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "envy or impatience over another's success"
+  },
+  {
+   "text": "ग्रीष्म",
+   "roman": "grisma",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "summer, the hot season (from the middle of May to the middle of July)"
+  },
+  {
+   "text": "केश",
+   "roman": "kesa",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "hair (of the head), locks of hair, tresses"
+  },
+  {
+   "text": "खेलना",
+   "roman": "khelana",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "खेलन (khelana)，from खेलन (khelana) + -आ (-ā) 的另一种拼写",
+   "gloss_en": "alternative spelling of खेलन (khelana), from खेलन (khelana) + -आ (-ā)"
+  },
+  {
+   "text": "ऋतु",
+   "roman": "rtu",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "any settled point of time; fixed time; time appointed for any action (especially for sacrifices and other regular worshi"
+  },
+  {
+   "text": "मनस्",
+   "roman": "manas",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "mind (in its widest sense as applied to all the mental powers), intellect, intelligence, understanding, perception, sens"
+  },
+  {
+   "text": "जगन्नाथ",
+   "roman": "jagannatha",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "贾甘纳斯，是克里斯纳的名字之一，是维什努的形",
+   "gloss_en": "Jagannath, one of the names of Krishna, an avatar of Vishnu"
+  },
+  {
+   "text": "मेध",
+   "roman": "medha",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "juice of meat, broth, nourishing or strengthening drink"
+  },
+  {
+   "text": "दैव",
+   "roman": "daiva",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "divine power or will, destiny, fate, chance"
+  },
+  {
+   "text": "इव",
+   "roman": "iva",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "like, in the same manner as (in this sense = यथा (yathā), and used correlatively to तथा (tathā))"
+  },
+  {
+   "text": "अवतार",
+   "roman": "avatara",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "avatar: descent (especially of a deity from heaven), appearance of any deity upon earth (but more particularly the incar"
+  },
+  {
+   "text": "राज",
+   "roman": "raja",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "combining form of राजन् (rā́jan, “king”) (in compounds)"
+  },
+  {
+   "text": "माया",
+   "roman": "maya",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "art, wisdom, inhuman or supernatural power"
+  },
+  {
+   "text": "मर्दन",
+   "roman": "mardana",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "碎，磨碎，破坏，折磨，擦",
+   "gloss_en": "crushing, grinding, destroying, tormenting, rubbing"
+  },
+  {
+   "text": "कालचक्र",
+   "roman": "kalacakra",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "wheel of time, cycle, wheel of fortune (a time circle which rotates as time goes on, in the Hindu Vedas)"
+  },
+  {
+   "text": "अभिनय",
+   "roman": "abhinaya",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "acting (indication of a passion or purpose by look & gesture)"
+  },
+  {
+   "text": "गिरी",
+   "roman": "giri",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "nominative/accusative dual of गिरि (girí, “mountain”)"
+  },
+  {
+   "text": "बहु",
+   "roman": "bahu",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "much; many; frequent; abundant; numerous; great or considerable in quantity"
+  },
+  {
+   "text": "ददाति",
+   "roman": "dadati",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "to give, bestow, grant, yield, impart, present, offer to"
+  },
+  {
+   "text": "देवर",
+   "roman": "devara",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "woman's brother-in-law; husband's brother"
+  },
+  {
+   "text": "योग",
+   "roman": "yoga",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "yoga, a group of mental and physical practises"
+  },
+  {
+   "text": "यन्त्र",
+   "roman": "yantra",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "any instrument for holding or restraining or fastening, a prop, support, barrier; a fetter, band, tie, thong, rein"
+  },
+  {
+   "text": "दुष्यति",
+   "roman": "dusyati",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "to become bad or corrupted, to be defiled or impure, to be ruined, perish"
+  },
+  {
+   "text": "धृष्णोति",
+   "roman": "dhrsnoti",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "to be bold or courageous or confident or proud"
+  },
+  {
+   "text": "द्रुह्यति",
+   "roman": "druhyati",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "to hurt, injure, harm, seek to harm, be hostile to"
+  },
+  {
+   "text": "जानाति",
+   "roman": "janati",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "to know, have knowledge, become acquainted with"
+  },
+  {
+   "text": "हंस",
+   "roman": "hamsa",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "a goose, gander, swan, flamingo (or other aquatic bird, considered as a bird of passage)"
+  },
+  {
+   "text": "ह्वरति",
+   "roman": "hvarati",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "to deviate or diverge from the right line, be crooked, bend"
+  },
+  {
+   "text": "ग्रावन्",
+   "roman": "gravan",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "(traditional translation) a stone for pressing out the Soma juice"
+  },
+  {
+   "text": "हन्ति",
+   "roman": "hanti",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "to strike, beat (also a drum), pound, hammer (+ accusative) etc.; upon (+ locative)"
+  },
+  {
+   "text": "अथर्वन्",
+   "roman": "atharvan",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "a priest who has to do with fire and Soma"
+  },
+  {
+   "text": "सुवति",
+   "roman": "suvati",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "to set in motion, urge, impel, vivify, create, produce"
+  },
+  {
+   "text": "अन्य",
+   "roman": "anya",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "other; different; other than; different from; opposed to"
+  },
+  {
+   "text": "मोह",
+   "roman": "moha",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "loss of consciousness, bewilderment, perplexity, distraction, infatuation, delusion, error, folly"
+  },
+  {
+   "text": "असि",
+   "roman": "asi",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "sword, scimitar, knife (used for killing animals)"
+  },
+  {
+   "text": "राजन",
+   "roman": "rajana",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "belonging to a royal family (but not to the warrior caste)"
+  },
+  {
+   "text": "वाच्",
+   "roman": "vac",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "speech, voice, talk, language (also of animals), sound (also of inanimate objects as of the stones used for pressing, of"
+  },
+  {
+   "text": "शङ्ख",
+   "roman": "sankha",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "a shell, (especially) the conch-shell (used for making libations of water or as an ornament for the arms or for the temp"
+  },
+  {
+   "text": "वहति",
+   "roman": "vahati",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "to carry, transport, convey (with instr. of vehicle)"
+  },
+  {
+   "text": "वत्स",
+   "roman": "vatsa",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "m a calf, the young of any animal, offspring, child"
+  },
+  {
+   "text": "वमति",
+   "roman": "vamati",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "to vomit, spit out, eject (literally and figuratively)"
+  },
+  {
+   "text": "वृणोति",
+   "roman": "vrnoti",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "to cover, screen, veil, conceal, hide, envelop, obstruct"
+  },
+  {
+   "text": "भीम",
+   "roman": "bhima",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "fearful, frightening, terrific, terrible, awful, formidable, tremendous"
+  },
+  {
+   "text": "रथ",
+   "roman": "ratha",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "chariot, car, especially a two-wheeled war-chariot (lighter and swifter than the अनस् (anas)), any vehicle or equipage o"
+  },
+  {
+   "text": "श्वशुर",
+   "roman": "svasura",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "father-in-law (either the husband's or the wife's father)"
+  },
+  {
+   "text": "देवृ",
+   "roman": "devr",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "woman's brother-in-law, husband's brother (especially his younger brother)"
+  },
+  {
+   "text": "पित्त",
+   "roman": "pitta",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "bile, the bilious humor (one of the three humors or that secreted between the stomach and bowels and flowing through the"
+  },
+  {
+   "text": "कृमि",
+   "roman": "krmi",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "a worm, insect (VS., TS., AV., ŚBr., Mn. etc.)"
+  },
+  {
+   "text": "भ्रमर",
+   "roman": "bhramara",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "a large black bee, a kind of bumblebee, any bee"
+  },
+  {
+   "text": "शोभा",
+   "roman": "sobha",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "splendour, brilliance, lustre, beauty, grace, loveliness"
+  },
+  {
+   "text": "पवन",
+   "roman": "pavana",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "\"purifier\", wind or the god of wind, breeze, air"
+  },
+  {
+   "text": "अंशु",
+   "roman": "amsu",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "filament, stalk, beam (especially of the Soma plant)"
+  },
+  {
+   "text": "अकन्या",
+   "roman": "akanya",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "没有处女；失去了处女或曾发生性关系的女性",
+   "gloss_en": "not a virgin; a female who has lost her virginity or has had sexual intercourse"
+  },
+  {
+   "text": "अकीर्ति",
+   "roman": "akirti",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "ill fame, notoriety, disrepute, ill repute, disgrace"
+  },
+  {
+   "text": "अकृतार्थ",
+   "roman": "akrtartha",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "having one's objective unaccomplished, unsuccessful"
+  },
+  {
+   "text": "अक्षया",
+   "roman": "aksaya",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "the seventh day of a lunar month, if it falls on Sunday or Monday"
+  },
+  {
+   "text": "अकृता",
+   "roman": "akrta",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "a daughter who has not been made पुत्रिका (putrikā), or a sharer in the privileges of a son (Pāṇ.)"
+  },
+  {
+   "text": "अक्षहृदय",
+   "roman": "aksahrdaya",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "innermost nature of dice, perfect skill in gambling"
+  },
+  {
+   "text": "अगम्य",
+   "roman": "agamya",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "unfit to be walked in, or to be approached"
+  },
+  {
+   "text": "वीर",
+   "roman": "vira",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "a man, especially a brave or eminent man, hero, chief"
+  },
+  {
+   "text": "अग्निचित्",
+   "roman": "agnicit",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "arranging the sacrificial fire, or one who has arranged it"
+  },
+  {
+   "text": "बाला",
+   "roman": "bala",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "female child, girl, young woman (especially one under 16 years)"
+  },
+  {
+   "text": "इदानि",
+   "roman": "idani",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "a measure of time (the fifteenth part of an etarhi)"
+  },
+  {
+   "text": "सेना",
+   "roman": "sena",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "an army, armament, battle-array, armed force, troops"
+  },
+  {
+   "text": "वधू",
+   "roman": "vadhu",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "a bride or newly-married woman, young wife, spouse or any wife or woman"
+  },
+  {
+   "text": "श्वश्रू",
+   "roman": "svasru",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "a mother-in-law (either the wife's or the husband's mother)"
+  },
+  {
+   "text": "वृत्रहन्",
+   "roman": "vrtrahan",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "killing enemies or Vritra, victorious (mostly applied to Indra, but also to Agni and even to Sarasvati)"
+  },
+  {
+   "text": "वेत्ति",
+   "roman": "vetti",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "to know, understand, perceive, learn, become or be acquainted with, be conscious of, have a correct notion of (RV. etc.)"
+  },
+  {
+   "text": "शर्करा",
+   "roman": "sarkara",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "gravel, grit, pebbles, shingle, gravelly mould or soil (mostly plural)"
+  },
+  {
+   "text": "भग",
+   "roman": "bhaga",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "Bhaga, one of the Adityas, a god of wealth and marriage in Hinduism. In the Rigveda, Bhaga is the god who supervises the"
+  },
+  {
+   "text": "आर्य",
+   "roman": "arya",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "an Indo-Aryan, i.e. an Ārya, a self-designator of the peoples of Ancient India who speak आर्यभाषा (āryabhāṣā)"
+  },
+  {
+   "text": "वातिगगम",
+   "roman": "vatigagama",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "eggplant (Solanum melongena) (by folk etymology, \"the plant that cures the wind\")"
+  },
+  {
+   "text": "प्रथमपुरुष",
+   "roman": "prathamapurusa",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "third person, but literally the \"first person\" in Sanskrit grammar tradition"
+  },
+  {
+   "text": "उत्तमपुरुष",
+   "roman": "uttamapurusa",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "first person, literally \"the last person\" in Sanskrit grammar tradition"
+  },
+  {
+   "text": "वृद्धि",
+   "roman": "vrddhi",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "growth, increase, augmentation, prolongation"
+  },
+  {
+   "text": "मुद्रा",
+   "roman": "mudra",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "a seal or any instrument used for sealing or stamping, a seal-ring, signet-ring, any ring"
+  },
+  {
+   "text": "होतृ",
+   "roman": "hotr",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "an offerer of an oblation or yajna, sacrificer, priest, especially a priest who at a sacrifice invokes the gods or recit"
+  },
+  {
+   "text": "अभिधानम्",
+   "roman": "abhidhanam",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "nominative/accusative singular of अभिधान (abhidhāna)"
+  },
+  {
+   "text": "ब्रह्मन्",
+   "roman": "brahman",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "pious effusion or utterance, outpouring of the heart in worshipping the gods, prayer"
+  },
+  {
+   "text": "तिष्ठति",
+   "roman": "tisthati",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "to stand, stand firmly, station oneself, stand upon, get upon, take up a position on"
+  },
+  {
+   "text": "हरति",
+   "roman": "harati",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "to take, bear, carry in or on (with instrumental), carry, convey, fetch, bring"
+  },
+  {
+   "text": "सचते",
+   "roman": "sacate",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "to be associated or united with, have to do with, be familiar with, associate oneself with"
+  },
+  {
+   "text": "नमस्",
+   "roman": "namas",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "bow, obeisance, homage, adoration; greeting, salutation"
+  },
+  {
+   "text": "आगस्",
+   "roman": "agas",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "transgression, offence, injury, sin, fault"
+  },
+  {
+   "text": "अश्रि",
+   "roman": "asri",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "the sharp side of anything, corner, angle (of a room or house), edge (of a sword)"
+  },
+  {
+   "text": "चरति",
+   "roman": "carati",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "to move oneself, go, walk, move, stir, roam about, wander (said of men, animals, water, ships, stars, etc.)"
+  },
+  {
+   "text": "रोचते",
+   "roman": "rocate",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "to shine, be bright or radiant or resplendent"
+  },
+  {
+   "text": "मन्यते",
+   "roman": "manyate",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "to think, believe, imagine, suppose, conjecture"
+  },
+  {
+   "text": "तनोति",
+   "roman": "tanoti",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "to extend, spread, be diffused (as light) over, shine, extend towards, reach to"
+  },
+  {
+   "text": "पिबति",
+   "roman": "pibati",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "to drink, quaff, suck, sip, swallow (with accusative, rarely genitive)"
+  },
+  {
+   "text": "पृथु",
+   "roman": "prthu",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "broad, wide, expansive, extensive, spacious, large"
+  },
+  {
+   "text": "प्रीणाति",
+   "roman": "prinati",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "to please, gladden, delight, gratify, cheer"
+  },
+  {
+   "text": "पृच्छति",
+   "roman": "prcchati",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "to ask, question, pray, interrogate (+ accusative)"
+  },
+  {
+   "text": "प्रथम",
+   "roman": "prathama",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "foremost, first (in time or in a series or in rank)"
+  },
+  {
+   "text": "ऋत",
+   "roman": "rta",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "proper, right, fit, apt, suitable, able, brave, honest"
+  },
+  {
+   "text": "तपति",
+   "roman": "tapati",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "to give out heat, be hot, shine (as the sun)"
+  },
+  {
+   "text": "तरति",
+   "roman": "tarati",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "to pass across or over, cross over (a river), sail across"
+  },
+  {
+   "text": "क्षेति",
+   "roman": "kseti",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "to abide, stay, dwell, reside (used especially of an undisturbed or secret residence)"
+  },
+  {
+   "text": "रिशादस्",
+   "roman": "risadas",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "这一词的含义不确定",
+   "gloss_en": "The meaning of this term is uncertain. Possibilities include:"
+  },
+  {
+   "text": "श्रयति",
+   "roman": "srayati",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "to cause to lean or rest on, lay on or in, fix on, fasten to, direct or turn towards, (especially) spread or diffuse (li"
+  },
+  {
+   "text": "द्रुम",
+   "roman": "druma",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "tree (sometimes also any plant; according to some especially a tree of Indra's paradise = पारिजात (pārijāta))"
+  },
+  {
+   "text": "वनिता",
+   "roman": "vanita",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "a loved wife, mistress, any woman (also applied to the female of an animal or bird)"
+  },
+  {
+   "text": "सर्पिस्",
+   "roman": "sarpis",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "ghee (i.e. melted butter with the scum cleared off, either fluid or solidified; also in plural)"
+  },
+  {
+   "text": "अङ्गना",
+   "roman": "angana",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "\"a woman with well-rounded limbs\", any woman or female"
+  },
+  {
+   "text": "पुण्डरीक",
+   "roman": "pundarika",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "lotus-flower (especially one that is white)"
+  },
+  {
+   "text": "यजुस्",
+   "roman": "yajus",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "religious reverence, veneration, worship, sacrifice"
+  },
+  {
+   "text": "स्थान",
+   "roman": "sthana",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "the act of standing, standing firmly, being fixed or stationary"
+  },
+  {
+   "text": "कर्मन्",
+   "roman": "karman",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "an act, action, performance, business; work, labour, activity"
+  },
+  {
+   "text": "कोश",
+   "roman": "kosa",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "cask, vessel for holding liquids, (figuratively) cloud"
+  },
+  {
+   "text": "सामन्",
+   "roman": "saman",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "any song or tune (sacred or profane, also the hum of bees)"
+  },
+  {
+   "text": "सोम",
+   "roman": "soma",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "the Soma drink; the juice or extract, of the soma plant"
+  },
+  {
+   "text": "ऋषि",
+   "roman": "rsi",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "a rishi: a singer of sacred hymns, an inspired poet or sage, any person who alone or with others invokes the deities in"
+  },
+  {
+   "text": "पृदाकुसानु",
+   "roman": "prdakusanu",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "having a surface like that of a serpent, smooth or shining like a serpent"
+  },
+  {
+   "text": "युवन्",
+   "roman": "yuvan",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "young, youthful, adult (applied to men and animals), strong, good, healthy"
+  },
+  {
+   "text": "सिन्धु",
+   "roman": "sindhu",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "a river, stream (especially the Indus, and in this sense said to be the only river regarded as masculine gender; compare"
+  },
+  {
+   "text": "पृष्ठ",
+   "roman": "prstha",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "the back; the hinder part or rear of anything"
+  },
+  {
+   "text": "प्रकटम्",
+   "roman": "prakatam",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "evidently, clearly, visibly, openly, in public"
+  },
+  {
+   "text": "असुर",
+   "roman": "asura",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "spirit, good spirit, supreme spirit (said of Varuna)"
+  },
+  {
+   "text": "ग्रीवा",
+   "roman": "griva",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "the back part of the neck, nape, neck (in the earlier literature generally used in plural)"
+  },
+  {
+   "text": "विवाह",
+   "roman": "vivaha",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "marriage; marriage with (with instrumental case, with or without सह (saha))"
+  },
+  {
+   "text": "हेतु",
+   "roman": "hetu",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "\"impulse\", motive, cause, cause of, reason for (+locative, rarely dative or genitive)"
+  },
+  {
+   "text": "मणि",
+   "roman": "mani",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "jewel, gem, pearl; any ornament or amulet, globule, crystal"
+  },
+  {
+   "text": "बिन्दु",
+   "roman": "bindu",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "a detached particle, drop, globule, dot, spot"
+  },
+  {
+   "text": "तन्तु",
+   "roman": "tantu",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "thread, cord, string, line, wire, warp (of a web), filament, fibre"
+  },
+  {
+   "text": "बालातप",
+   "roman": "balatapa",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "early heat of the sun, heat of the morning sun, morning sunshine (Mn., Kālid.)"
+  },
+  {
+   "text": "सिद्धार्थ",
+   "roman": "siddhartha",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "reached a goal, accomplished an aim; successful"
+  },
+  {
+   "text": "वास्तु",
+   "roman": "vastu",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "the site or foundation of a house, site, ground, building or dwelling-place, habitation, homestead, house"
+  },
+  {
+   "text": "अभिधान",
+   "roman": "abhi-dhana",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "telling, naming, speaking, speech, manifesting"
+  },
+  {
+   "text": "साधन",
+   "roman": "sadhana",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "leading straight to a goal, guiding well, furthering"
+  },
+  {
+   "text": "साधर्म्य",
+   "roman": "sadharmya",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "community or equality of duty or office or properties, sameness or identity of nature, likeness or homogeneousness with"
+  },
+  {
+   "text": "समर्थ",
+   "roman": "samartha",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "having a similar or suitable aim or object, having proper aim or force, very forcible or adequate, well answering or cor"
+  },
+  {
+   "text": "सहाय",
+   "roman": "sahaya",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "\"one who goes along with (another)\", a companion, follower, adherent, ally, assistant, helper in or to (locative or comp"
+  },
+  {
+   "text": "प्रदेश",
+   "roman": "pradesa",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "pointing out, showing, indication, direction, decision, determination"
+  },
+  {
+   "text": "संसार",
+   "roman": "samsara",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "going or wandering through, undergoing transmigration; samsara"
+  },
+  {
+   "text": "प्रसाद",
+   "roman": "prasada",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "clearness, brightness, pellucidness, purity"
+  },
+  {
+   "text": "आश्रम",
+   "roman": "asrama",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "hermitage, the abode of ascetics, the cell of a hermit or of retired saints or sages; ashram"
+  },
+  {
+   "text": "बणिज्",
+   "roman": "banij",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "वणिज् (vaṇíj，“merchant，trader”) 的异体",
+   "gloss_en": "alternative form of वणिज् (vaṇíj, “merchant, trader”)"
+  },
+  {
+   "text": "धरित्री",
+   "roman": "dharitri",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "female equivalent of धर्तृ (dhartṛ, “bearer, supporter, holder”)"
+  },
+  {
+   "text": "सभा",
+   "roman": "sabha",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "an assembly, congregation, meeting, council, public audience"
+  },
+  {
+   "text": "भूमि",
+   "roman": "bhumi",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "earth, soil, ground; Earth personified as Bhumi"
+  },
+  {
+   "text": "मरु",
+   "roman": "maru",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "wilderness, sandy waste, desert (often in plural)"
+  },
+  {
+   "text": "स्वश्व",
+   "roman": "svasva",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "having excellent horses, well mounted, well yoked"
+  },
+  {
+   "text": "अन्तर्",
+   "roman": "antar",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "within, between, amongst, in the middle or interior"
+  },
+  {
+   "text": "ऋतावन्",
+   "roman": "rtavan",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "keeping within the fixed order or rule, regular, proper (as inanimated objects)"
+  },
+  {
+   "text": "गाथा",
+   "roman": "gatha",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "verse, stanza (especially one which is neither ऋच् (ṛc), nor सामन् (sāman), nor यजुस् (yajus), a verse not belonging to"
+  },
+  {
+   "text": "उद्गातृ",
+   "roman": "udgatr",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "one of the four chief-priests (namely the one who chants the hymns of the Samaveda), chanter"
+  },
+  {
+   "text": "स्मृति",
+   "roman": "smrti",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "remembrance, reminiscence, thinking of or upon (+locative or compound), memory, calling to mind"
+  },
+  {
+   "text": "सीम्",
+   "roman": "sim",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "him, her, it, them (employed for all genders, numbers and persons and often weakened into a generalizing and emphasizing"
+  },
+  {
+   "text": "एवम्",
+   "roman": "evam",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "so; thus; in this way; in such a manner; such; as such"
+  },
+  {
+   "text": "अचित्ति",
+   "roman": "acitti",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "want of sense, senselessness, infatuation"
+  },
+  {
+   "text": "वैबोधिक",
+   "roman": "vaibodhika",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "one who awakens (princes by announcing the time etc.), bard, panegyrist (Kir.)"
+  },
+  {
+   "text": "जुहू",
+   "roman": "juhu",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "tongue (especially of Agni; 7 are named), flame"
+  },
+  {
+   "text": "ภู",
+   "roman": "bhu",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "Thai script form of भू (“becoming; world”)"
+  },
+  {
+   "text": "विंशति",
+   "roman": "vimsati",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "twenty, a score (with a noun either in genitive or in apposition, e.g.)"
+  },
+  {
+   "text": "समर",
+   "roman": "samara",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "coming together, meeting, concourse, confluence"
+  },
+  {
+   "text": "ईषा",
+   "roman": "isa",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "the pole or shafts of a carriage or plough"
+  },
+  {
+   "text": "आविस्",
+   "roman": "avis",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "before the eyes, openly, manifestly, evidently"
+  },
+  {
+   "text": "धरति",
+   "roman": "dharati",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "to hold, bear (also bring forth), carry, maintain, preserve, keep, possess, have, use, employ, practise, undergo"
+  },
+  {
+   "text": "स्वपू",
+   "roman": "svapu",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "这一词的含义不确定",
+   "gloss_en": "The meaning of this term is uncertain. Possibilities include:"
+  },
+  {
+   "text": "दृष्टि",
+   "roman": "drsti",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "seeing, viewing, beholding (also with the mental eye)"
+  },
+  {
+   "text": "श्रद्दधाति",
+   "roman": "sraddadhati",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "to have faith or faithfulness, have belief or confidence, believe, be true or trustful (RV. etc.)"
+  },
+  {
+   "text": "भृष्टि",
+   "roman": "bhrsti",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "spike, point, top, corner, edge (RV., AV., GṛS.)"
+  },
+  {
+   "text": "औपरिष्टक",
+   "roman": "auparistaka",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "\"mouth congress\" (Burton 1883); fellatio or cunnilingus"
+  },
+  {
+   "text": "द्युम्न",
+   "roman": "dyumna",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "splendour, glory, majesty, power, strength"
+  },
+  {
+   "text": "सङ्गीत",
+   "roman": "sangita",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "संगीत (saṃgīta，“sung together”) 的异体",
+   "gloss_en": "alternative form of संगीत (saṃgīta, “sung together”)"
+  },
+  {
+   "text": "रोग",
+   "roman": "roga",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "‘breaking up of strength’; disease, infirmity, sickness, ache"
+  },
+  {
+   "text": "मिथ्या",
+   "roman": "mithya",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "invertedly, contrarily, incorrectly, wrongly, improperly"
+  },
+  {
+   "text": "अनुस्वार",
+   "roman": "anusvara",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "anusvara, the \"after-sound\" (a nasal consonant following a vowel; denoted by a dot or circle in various scripts and by ṃ"
+  },
+  {
+   "text": "वर्ग",
+   "roman": "varga",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "a separate division, class, set, or multitude of similar things or people; group; company; family; ilk; lot etc."
+  },
+  {
+   "text": "वर्णमाला",
+   "roman": "varnamala",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "order or series of letters (esp. rows of letters written on a board or in a diagram), the alphabet (L.)"
+  },
+  {
+   "text": "सृष्टि",
+   "roman": "srsti",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "emission, distribution"
+  },
+  {
+   "text": "पद",
+   "roman": "pada",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "step, pace, stride"
+  },
+  {
+   "text": "शत",
+   "roman": "sata",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "一百个",
+   "gloss_en": "hundred"
+  },
+  {
+   "text": "नाम",
+   "roman": "nama",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "नामन् (nā́man) 的主格单数形式",
+   "gloss_en": "nominative singular of नामन् (nā́man)"
+  },
+  {
+   "text": "अहम्",
+   "roman": "aham",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "म (ma)；I 的主格单数形式",
+   "gloss_en": "nominative singular of म (ma); I"
+  },
+  {
+   "text": "कश्चिद्",
+   "roman": "kascid",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "masculine singular of किंचिद् (kiṃcid)"
+  },
+  {
+   "text": "ताला",
+   "roman": "tala",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "neuter nominative plural of ताल (tāla)"
+  },
+  {
+   "text": "आत्मा",
+   "roman": "atma",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "आत्मन् (ātmán) 的主格单数形式",
+   "gloss_en": "nominative singular of आत्मन् (ātmán)"
+  },
+  {
+   "text": "पक्षी",
+   "roman": "paksi",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "पक्षिन् (pakṣín) 的主格单数形式",
+   "gloss_en": "nominative singular of पक्षिन् (pakṣín)"
+  },
+  {
+   "text": "त्वम्",
+   "roman": "tvam",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "त्व (tva) 的主格单数形式",
+   "gloss_en": "nominative singular of त्व (tva)"
+  },
+  {
+   "text": "जन्म",
+   "roman": "janma",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "जन्मन् (jánman) 的主格单数形式",
+   "gloss_en": "nominative singular of जन्मन् (jánman)"
+  },
+  {
+   "text": "ऋक्षेण",
+   "roman": "rksena",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "ऋक्ष (ṛkṣa) 的工具格单数形式",
+   "gloss_en": "instrumental singular of ऋक्ष (ṛkṣa)"
+  },
+  {
+   "text": "त्वचा",
+   "roman": "tvaca",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "त्वच् (tvac) 的工具格单数形式",
+   "gloss_en": "instrumental singular of त्वच् (tvac)"
+  },
+  {
+   "text": "राजा",
+   "roman": "raja",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "राज॑न् (rā́jan，“king”) 的主格单数形式",
+   "gloss_en": "nominative singular of राज॑न् (rā́jan, “king”)"
+  },
+  {
+   "text": "पिता",
+   "roman": "pita",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "पि॒तृ (pitṛ́，“father”) 的主格单数形式",
+   "gloss_en": "nominative singular of पि॒तृ (pitṛ́, “father”)"
+  },
+  {
+   "text": "भगवान्",
+   "roman": "bhagavan",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "masculine nominative singular of भग॑वत् (bhágavat)"
+  },
+  {
+   "text": "संस्कृतम्",
+   "roman": "samskrtam",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "masculine singular accusative of संस्कृत (saṃskṛta)"
+  },
+  {
+   "text": "अधिकारी",
+   "roman": "adhikari",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "अधिकारिन् (adhikārin) 的主格单数形式",
+   "gloss_en": "nominative singular of अधिकारिन् (adhikārin)"
+  },
+  {
+   "text": "मित्रा",
+   "roman": "mitra",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "masculine nominative/vocative/accusative dual of मित्र (mitrá, “friend”)"
+  },
+  {
+   "text": "भ्राता",
+   "roman": "bhrata",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "भ्रातृ (bhrā́tṛ，“brother”) 的主格单数形式",
+   "gloss_en": "nominative singular of भ्रातृ (bhrā́tṛ, “brother”)"
+  },
+  {
+   "text": "अत्स्यति",
+   "roman": "atsyati",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "future active indicative third-person singular of अत्ति (átti)"
+  },
+  {
+   "text": "वादा",
+   "roman": "vada",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "nominative singular feminine of वाद (vāda, “speaking”)"
+  },
+  {
+   "text": "अस्मि",
+   "roman": "asmi",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "present active first-person singular of अस्ति (ásti)"
+  },
+  {
+   "text": "जुगुप्सु",
+   "roman": "jugupsu",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "present active desiderative participle of गुप् (gup)"
+  },
+  {
+   "text": "के",
+   "roman": "ke",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "nominative plural masculine of किम् (kim, “who”)"
+  },
+  {
+   "text": "लिख",
+   "roman": "likha",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "present imperative active third-person singular of लिखति (likhati, “to scratch”)"
+  },
+  {
+   "text": "लिखते",
+   "roman": "likhate",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "present indicative middle third-person singular of लिखति (likhati, “to scratch”)"
+  },
+  {
+   "text": "लिखे",
+   "roman": "likhe",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "present indicative middle first-person singular of लिखति (likhati, “to scratch”)"
   }
  ]
 }
