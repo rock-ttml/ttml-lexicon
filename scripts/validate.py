@@ -159,6 +159,19 @@ def main():
             errors.append("badge-live-20261230 标记缺失:页面/模板气泡单一数据源规则被回退")
         if "setInterval(poll,30000)" not in page:
             errors.append("index.html: 气泡30秒轮询实时更新缺失")
+        # hourly-single-source-20270101 防回退:底注/气泡单一数据源 + 每小时工作流 + 入口文案
+        if rec.get("today_added") != rc:
+            errors.append(f"recent.today_added={rec.get('today_added')} 与 index.recent_count={rc} 不一致(单一数据源原子更新被回退)")
+        for name, text in (("index.html", page), ("scripts/optimize_pages.py", tmpl)):
+            if "today_added??" in text and "hourly-single-source-20270101" not in text:
+                errors.append(f"{name}: 今日新增仍走 recent.today_added 第二数据源")
+            if "hourly-single-source-20270101" not in text:
+                errors.append(f"{name}: hourly-single-source-20270101 标记缺失(气泡/底注同口径被回退)")
+        if "免" + "V" + "PN" in page:
+            errors.append("index.html: 入口文案旧说法残留,应为大陆直连/大陆镜像")
+        _hw = ROOT / ".github" / "workflows" / "hourly.yml"
+        if not _hw.exists() or "cron:" not in _hw.read_text(encoding="utf-8"):
+            errors.append(".github/workflows/hourly.yml 缺失或无 cron:每小时累计更新被回退")
     except Exception as e:
         errors.append(f"badge口径校验失败: {e}")
     if errors:

@@ -265,7 +265,7 @@ function aggregate(list,kind,st){const m=new Map();for(const t of list){const k=
  const o=m.get(k);o.count+=t.count;if(t.lang===k){o.name=t.name;o.file=t.file}}
  if(st&&st.wuu_display&&m.has('wuu'))m.get('wuu').count=st.wuu_display[kind];
  return[...m.values()]}
-/* lexicon-mirror-20261229 大陆免VPN:同源Pages优先,超时回退jsDelivr/gh-proxy/raw */
+/* lexicon-mirror-20261229 大陆直连:同源Pages优先,超时回退jsDelivr/gh-proxy/raw */
 async function j(u){const bases=['','https://cdn.jsdelivr.net/gh/rock-ttml/ttml-lexicon@main/','https://gcore.jsdelivr.net/gh/rock-ttml/ttml-lexicon@main/','https://gh-proxy.com/https://raw.githubusercontent.com/rock-ttml/ttml-lexicon/main/','https://raw.githubusercontent.com/rock-ttml/ttml-lexicon/main/'];let err;for(const b of bases){try{const ctl=new AbortController();const to=setTimeout(()=>ctl.abort(),b?15000:8000);const r=await fetch(b+u,{cache:u==='data/index.json'?'no-store':'default',signal:ctl.signal});clearTimeout(to);if(!r.ok)throw new Error(u);return await r.json()}catch(e){err=e}}throw err}
 (async()=>{
  try{
@@ -273,8 +273,8 @@ async function j(u){const bases=['','https://cdn.jsdelivr.net/gh/rock-ttml/ttml-
   const upd=(()=>{const d=new Date(idx.generated_at||idx.generated);return isNaN(d)?esc(String(idx.generated)):d.getFullYear()+'年'+(d.getMonth()+1)+'月'+d.getDate()+'日'+String(d.getHours()).padStart(2,'0')+'时'+String(d.getMinutes()).padStart(2,'0')+'分'})();
   const capRecent=n=>`更新于${upd}`;
   $('stats').innerHTML=`<span class="totalnum"><span class="unit">已收录</span><b id="totalNum">0</b><span class="unit">条</span><span class="badge" id="recentCount"></span></span><div class="statcaps"><span class="statcap">${tables.filter(t=>t.count>0).length} 种语言</span><span class="statcap" id="updateCap">${capRecent(st.recent_count)}</span></div>`;;(()=>{const el=$('totalNum'),target=st.word_entries_dedup??st.word_entries;if(!el||!target)return;if(matchMedia('(prefers-reduced-motion: reduce)').matches){el.textContent=fmt(target);return}const t0=performance.now(),dur=1500;const tick=t=>{const k=Math.min(1,(t-t0)/dur),e=1-Math.pow(1-k,3);el.textContent=fmt(Math.round((target-(st.recent_count||0))+(st.recent_count||0)*e));if(k<1)requestAnimationFrame(tick)};requestAnimationFrame(tick)})()
-  if(st.recent_count!=null)$('recentCount').textContent='今日新增 '+fmt(st.recent_count)+' 条';
-  else idle(()=>ensureRecent().then(rec=>{const c=$('updateCap');if(c)c.textContent=capRecent(rec.entries.length);$('recentCount').textContent='今日新增 '+fmt(rec.today_added??rec.entries.length)+' 条'}).catch(()=>{}));
+  window.__lexRecentCount=st.recent_count;if(st.recent_count!=null)$('recentCount').textContent='今日新增 '+fmt(st.recent_count)+' 条';
+  /* hourly-single-source-20270101 气泡只认index.recent_count,无值不拿recent列表冒充 */
   idle(()=>{ // 抽屉芯片与搜索范围:首屏画完再建,不挡大数字
    $('langs').innerHTML=tables.filter(t=>t.count>0).slice().sort((a,b)=>b.count-a.count).map(t=>`<button class="chip" data-lang="${t.lang}">${esc(t.name)} <small>词表 ${fmt(t.count)}</small></button>`).join('');
    document.querySelectorAll('#langs .chip').forEach(b=>b.onclick=()=>showLang(b.dataset.lang,b));
@@ -285,10 +285,10 @@ async function j(u){const bases=['','https://cdn.jsdelivr.net/gh/rock-ttml/ttml-
 let charTablesCache=[],recentPromise=null,changesPromise=null,langsShown=false;
 const idle=fn=>('requestIdleCallback'in window?requestIdleCallback(fn,{timeout:1200}):setTimeout(fn,60));
 function ensureRecent(){if(!recentPromise)recentPromise=j('data/meta/recent.json').catch(()=>({entries:[]}));return recentPromise}
-async function lazyRecent(){const rec=await ensureRecent();
+async function lazyRecent(){const rec=await ensureRecent();if(window.__lexRecentCount==null){try{window.__lexRecentCount=(await j('data/index.json')).stats.recent_count}catch(e){}}
  /* badge-live-20261230 气泡只认index.recent_count轮询更新,recent列表不覆盖 */
  $('recent').innerHTML=[...new Map(rec.entries.map(e=>[dispLang(e.lang)+'|'+e.text+'|'+e.roman,e])).values()].slice(0,50).map(e=>`<tr><td>${esc(e.text)}</td><td>${esc(transOf(e,e.lang))}</td><td class="roman">${esc(e.roman)}</td><td>${esc(dispName(e.lang,e.name))}<div class="muted">${esc(e.date||'')}</div></td></tr>`).join('')||'<tr><td colspan="4" class="empty">暂无新增记录</td></tr>';
- $('recentNote').textContent=rec.entries.length>50?`只显示最近 50 条，今日新增 ${fmt(rec.today_added??rec.entries.length)} 条，最近记录保留 ${fmt(rec.entries.length)} 条见 data/meta/recent.json`:'每天抓包新增自动出现在这里（原文 · 翻译 · 音译 · 语言）。';}
+ $('recentNote').textContent=rec.entries.length>50?`只显示最近 50 条，今日新增 ${fmt(window.__lexRecentCount??0)} 条，最近记录保留 ${fmt(rec.entries.length)} 条见 data/meta/recent.json`:'每天抓包新增自动出现在这里（原文 · 翻译 · 音译 · 语言）。';}
 async function lazyChanges(){if(!changesPromise)changesPromise=j('data/meta/changes.json').catch(()=>null);
  const ch=await changesPromise;
  if(ch){const s=ch.summary||{};
@@ -382,7 +382,7 @@ if(!reduced)raf=requestAnimationFrame(loop);
 (()=>{let timer=0,cur=null;const fmt=n=>Number(n||0).toLocaleString('zh-CN');
 function roll(to){const el=document.getElementById('totalNum');if(!el)return;const from=(cur??parseInt(el.textContent.replace(/[^0-9]/g,'')))||0;cur=to;if(from===to){el.textContent=fmt(to);return}const t0=performance.now(),dur=1200;const tick=t=>{const k=Math.min(1,(t-t0)/dur),e=1-Math.pow(1-k,3);el.textContent=fmt(Math.round(from+(to-from)*e));if(k<1&&navigator.onLine)requestAnimationFrame(tick)};requestAnimationFrame(tick)}
 function paused(on){const c=document.getElementById('updateCap');if(!c)return;if(on&&!c.textContent.includes('已暂停'))c.dataset.prev=c.textContent,c.textContent=c.textContent+' · 已暂停';if(!on&&c.dataset.prev)c.textContent=c.dataset.prev,delete c.dataset.prev}
-async function poll(){if(!navigator.onLine||document.hidden)return;try{const r=await fetch('data/index.json',{cache:'no-store'});if(!r.ok)throw 0;const idx=await r.json(),st=idx.stats,to=st.word_entries_dedup??st.word_entries;paused(false);if(to)roll(to);const c=document.getElementById('updateCap');if(c&&st.recent_count!=null)c.textContent='更新于'+(()=>{const d=new Date(idx.generated_at||idx.generated);return isNaN(d)?String(idx.generated):d.getFullYear()+'年'+(d.getMonth()+1)+'月'+d.getDate()+'日'+String(d.getHours()).padStart(2,'0')+'时'+String(d.getMinutes()).padStart(2,'0')+'分'})();const b=document.getElementById('recentCount');if(b&&st.recent_count!=null)b.textContent='今日新增 '+fmt(st.recent_count)+' 条'}catch(e){paused(true)}}
+async function poll(){if(!navigator.onLine||document.hidden)return;try{const r=await fetch('data/index.json',{cache:'no-store'});if(!r.ok)throw 0;const idx=await r.json(),st=idx.stats,to=st.word_entries_dedup??st.word_entries;paused(false);if(to)roll(to);const c=document.getElementById('updateCap');if(c&&st.recent_count!=null)c.textContent='更新于'+(()=>{const d=new Date(idx.generated_at||idx.generated);return isNaN(d)?String(idx.generated):d.getFullYear()+'年'+(d.getMonth()+1)+'月'+d.getDate()+'日'+String(d.getHours()).padStart(2,'0')+'时'+String(d.getMinutes()).padStart(2,'0')+'分'})();window.__lexRecentCount=st.recent_count;const b=document.getElementById('recentCount');if(b&&st.recent_count!=null)b.textContent='今日新增 '+fmt(st.recent_count)+' 条';const rn=document.getElementById('recentNote');if(rn&&st.recent_count!=null&&rn.textContent.includes('今日新增'))rn.textContent=rn.textContent.replace(/今日新增 [0-9,]+ 条/,'今日新增 '+fmt(st.recent_count)+' 条')}catch(e){paused(true)}}
 function start(){if(timer||!navigator.onLine)return;timer=setInterval(poll,30000)}function stop(){clearInterval(timer);timer=0;paused(true)}
 addEventListener('offline',stop);addEventListener('online',()=>{paused(false);poll();start()});
 document.addEventListener('visibilitychange',()=>{if(document.hidden){clearInterval(timer);timer=0}else{poll();start()}});

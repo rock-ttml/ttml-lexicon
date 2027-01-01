@@ -154,7 +154,13 @@ def main():
   if _base is not None:
    _h["baseline_date"]=max([_sn["date"] for _sn in _snaps if _sn.get("date")<_today],default=_h.get("baseline_date"))
    _h["baseline_total"]=_base; recent_count=max(0,_total-_base)
-  _hp.write_text(json.dumps(_h,ensure_ascii=False,indent=1)+"\n",encoding="utf-8")
+  # hourly-single-source-20270101:hourly/index/recent.today_added 同一份 recent_count 原子落盘
+  # (先写 hourly 与 recent,最后写 index;页面气泡与最近新增底注只认 index.stats.recent_count)
+  _tmp=_hp.with_suffix(".json.tmp"); _tmp.write_text(json.dumps(_h,ensure_ascii=False,indent=1)+"\n",encoding="utf-8"); _tmp.replace(_hp)
+  _rp=ROOT/"data"/"meta"/"recent.json"
+  _rec=json.loads(_rp.read_text(encoding="utf-8")) if _rp.exists() else {"entries":[]}
+  _rec["updated"]=_today; _rec["today_added"]=recent_count
+  _rt=_rp.with_suffix(".json.tmp"); _rt.write_text(json.dumps(_rec,ensure_ascii=False,indent=1)+"\n",encoding="utf-8"); _rt.replace(_rp)
  except Exception: recent_count=0
  try: expr_entries=len(json.loads((ROOT/"data"/"expressions"/"zh.json").read_text(encoding="utf-8")).get("entries",[]))
  except Exception: expr_entries=0
@@ -170,10 +176,10 @@ def main():
  # 数据没变时保留旧 generated_at:同步链一天跑多次,更新时间不能每次重建就跳
  try:
   _old=json.loads((ROOT/"data"/"index.json").read_text(encoding="utf-8"))
-  if _old.get("generated")==index["generated"] and _old.get("stats")==index["stats"] and _old.get("word_tables")==index["word_tables"] and _old.get("char_tables")==index["char_tables"] and _old.get("generated_at"):
+  if _old.get("generated")==index["generated"] and _old.get("stats")==index["stats"] and _old.get("word_tables")==index["word_tables"] and _old.get("char_tables")==index["char_tables"] and str(_old.get("generated_at") or "")[:13]==_gen_at[:13]:
    index["generated_at"]=_old["generated_at"]
  except Exception: pass
- (ROOT/"data"/"index.json").write_text(json.dumps(index,ensure_ascii=False,indent=1)+"\n",encoding="utf-8")
+ _ip=ROOT/"data"/"index.json"; _it=_ip.with_suffix(".json.tmp"); _it.write_text(json.dumps(index,ensure_ascii=False,indent=1)+"\n",encoding="utf-8"); _it.replace(_ip)
  st=index["stats"]; wd=st["wuu_display"]
  lines=["# 词库统计\n\n",f"更新：{index['generated']} · [← 返回 README](README.md) · [最新抓包日志](logs/fetch/latest.md) · [Actions](https://github.com/rock-ttml/ttml-lexicon/actions/workflows/sync.yml)\n\n",
  f"- 词表：{len([x for x in agg_words if x['count']])} 种语言 · {fmt(st['word_entries_dedup'])} 条（去重）\n- 单字表：{len(agg_chars)} 种语言 · {fmt(st['char_entries_dedup'])} 字（去重）\n- 吴语：词表 {fmt(wd['word'])} 条（多字词 {fmt(wd['word_multi'])} · 单字条目 {fmt(wd['word_single'])}）、单字表 {fmt(wd['char'])} 字，五张分表合并去重（五表相加为 {fmt(wd['word_raw_sum'])} / {fmt(wd['char_raw_sum'])}，重复计数不作展示）\n- 覆盖：{st['covered_langs']}/{st['expected_langs']} 种注音语言，缺口 {len(st['missing_langs'])} 种（{'、'.join(st['missing_langs']) or '无'}）\n- 词表/单字表冲突：{st['word_char_conflicts']} 处（以词表为准，逐步核对）\n\n## 词表\n\n| 语言 | 代码 | 条数（去重） | 文件 |\n| --- | --- | ---: | --- |\n"]

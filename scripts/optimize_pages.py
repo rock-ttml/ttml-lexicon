@@ -341,6 +341,8 @@ def optimize_index_html(index, check=False):
                       "td:last-child,th:last-child{white-space:nowrap;width:1%}"
                       "td:last-child .muted{display:block;white-space:nowrap;font-size:12px}", 1)
     # 词库加速镜像自愈:大陆直连,同源Pages超时回退jsDelivr/gh-proxy/raw
+    # 入口文案统一:旧注释说法自愈替换为大陆直连(保留海外/大陆镜像口径)
+    s = s.replace("大陆免" + "V" + "PN", "大陆直连")
     if "lexicon-mirror-20261229" not in s:
         s = s.replace("async function j(u){const r=await fetch(u,{cache:'no-store'});if(!r.ok)throw new Error(u);return r.json()}",
             "/* lexicon-mirror-20261229 大陆直连:同源Pages优先,超时回退jsDelivr/gh-proxy/raw */\n"
@@ -408,6 +410,20 @@ def optimize_index_html(index, check=False):
     s = s.replace("timer=setInterval(poll,60000)", "timer=setInterval(poll,30000)")
     s = s.replace("`只显示最近 50 条，共 ${fmt(rec.entries.length)} 条，全部见 data/meta/recent.json`",
                   "`只显示最近 50 条，今日新增 ${fmt(rec.today_added??rec.entries.length)} 条，最近记录保留 ${fmt(rec.entries.length)} 条见 data/meta/recent.json`")
+    # hourly-single-source-20270101:气泡与最近新增底注同认 index.stats.recent_count
+    # (每小时累计真实具体数,不取整不封顶);recent.json 只供列表,底注/气泡禁止第二数据源
+    if "hourly-single-source-20270101" not in s:
+     s = s.replace("else idle(()=>ensureRecent().then(rec=>{const c=$('updateCap');if(c)c.textContent=capRecent(rec.entries.length);$('recentCount').textContent='今日新增 '+fmt(rec.today_added??rec.entries.length)+' 条'}).catch(()=>{}));",
+                  "/* hourly-single-source-20270101 气泡只认index.recent_count,无值不拿recent列表冒充 */")
+     s = s.replace("if(st.recent_count!=null)$('recentCount').textContent='今日新增 '+fmt(st.recent_count)+' 条';",
+                  "window.__lexRecentCount=st.recent_count;if(st.recent_count!=null)$('recentCount').textContent='今日新增 '+fmt(st.recent_count)+' 条';")
+     s = s.replace("`只显示最近 50 条，今日新增 ${fmt(rec.today_added??rec.entries.length)} 条，最近记录保留 ${fmt(rec.entries.length)} 条见 data/meta/recent.json`",
+                  "`只显示最近 50 条，今日新增 ${fmt(window.__lexRecentCount??0)} 条，最近记录保留 ${fmt(rec.entries.length)} 条见 data/meta/recent.json`")
+     # lazyRecent同源补拉:底注预渲染早于index加载时仍只认index.recent_count
+     s = s.replace("async function lazyRecent(){const rec=await ensureRecent();",
+                   "async function lazyRecent(){const rec=await ensureRecent();if(window.__lexRecentCount==null){try{window.__lexRecentCount=(await j('data/index.json')).stats.recent_count}catch(e){}}")
+     s = s.replace("const b=document.getElementById('recentCount');if(b&&st.recent_count!=null)b.textContent='今日新增 '+fmt(st.recent_count)+' 条'",
+                  "window.__lexRecentCount=st.recent_count;const b=document.getElementById('recentCount');if(b&&st.recent_count!=null)b.textContent='今日新增 '+fmt(st.recent_count)+' 条';const rn=document.getElementById('recentNote');if(rn&&st.recent_count!=null&&rn.textContent.includes('今日新增'))rn.textContent=rn.textContent.replace(/今日新增 [0-9,]+ 条/,'今日新增 '+fmt(st.recent_count)+' 条')")
     if s != orig and not check: p.write_text(s, encoding="utf-8")
     return s != orig
 
