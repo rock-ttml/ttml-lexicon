@@ -1,0 +1,49 @@
+name: 词库每小时累计统计
+
+# hourly-single-source-20270101:每小时累计真实具体数(当前总数-昨日末总数),
+# 不取整不封顶;build_index 同一份 recent_count 原子写 hourly.json /
+# recent.json today_added / index.json,页面气泡与最近新增底注只认 index。
+on:
+  schedule:
+    - cron: "7 * * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: lexicon-sync
+  cancel-in-progress: false
+
+jobs:
+  hourly:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: 重建每小时累计统计(单一数据源原子更新)
+        run: python3 scripts/build_index.py
+      - name: 校验口径一致
+        run: python3 scripts/validate.py
+      - name: 提交变更
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/index.json data/meta/hourly.json data/meta/recent.json STATS.md README.md
+          if git diff --cached --quiet; then echo "无变更"; exit 0; fi
+          git commit -m "chore(hourly): 每小时累计统计更新"
+          for i in 1 2 3; do
+            if git push origin HEAD:main; then exit 0; fi
+            echo "push 被拒（第 $i 次），rebase 后重建统计重试"
+            git fetch origin main
+            git rebase origin/main || { git rebase --abort; echo "::warning::rebase 冲突，放弃本次提交，下个整点自动补"; exit 0; }
+            python3 scripts/build_index.py
+            git add data/index.json data/meta/hourly.json data/meta/recent.json STATS.md README.md
+            git diff --cached --quiet || git commit --amend --no-edit
+          done
+          git push origin HEAD:main
