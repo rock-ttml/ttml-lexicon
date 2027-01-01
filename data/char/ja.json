@@ -1,7 +1,7 @@
 {
  "lang": "ja",
  "name": "日语",
- "count": 1918,
+ "count": 1939,
  "source": "工具内置假名表+汉字读音兜底表",
  "entries": [
   {
@@ -11510,6 +11510,132 @@
    "text": "麻",
    "roman": [
     "ma"
+   ]
+  },
+  {
+   "text": "交",
+   "roman": [
+    "ka"
+   ]
+  },
+  {
+   "text": "侧",
+   "roman": [
+    "soba"
+   ]
+  },
+  {
+   "text": "写",
+   "roman": [
+    "tsu"
+   ]
+  },
+  {
+   "text": "処",
+   "roman": [
+    "o"
+   ]
+  },
+  {
+   "text": "塞",
+   "roman": [
+    "fusai"
+   ]
+  },
+  {
+   "text": "好",
+   "roman": [
+    "hao"
+   ]
+  },
+  {
+   "text": "怒",
+   "roman": [
+    "ika"
+   ]
+  },
+  {
+   "text": "慕",
+   "roman": [
+    "bo"
+   ]
+  },
+  {
+   "text": "时",
+   "roman": [
+    "toki"
+   ]
+  },
+  {
+   "text": "社",
+   "roman": [
+    "a"
+   ]
+  },
+  {
+   "text": "细",
+   "roman": [
+    "hoso"
+   ]
+  },
+  {
+   "text": "蝉",
+   "roman": [
+    "semi"
+   ]
+  },
+  {
+   "text": "裾",
+   "roman": [
+    "suso"
+   ]
+  },
+  {
+   "text": "観",
+   "roman": [
+    "mi"
+   ]
+  },
+  {
+   "text": "谁",
+   "roman": [
+    "dare"
+   ]
+  },
+  {
+   "text": "走",
+   "roman": [
+    "hashi"
+   ]
+  },
+  {
+   "text": "辿",
+   "roman": [
+    "tado"
+   ]
+  },
+  {
+   "text": "连",
+   "roman": [
+    "tsu"
+   ]
+  },
+  {
+   "text": "间",
+   "roman": [
+    "aida"
+   ]
+  },
+  {
+   "text": "饱",
+   "roman": [
+    "a"
+   ]
+  },
+  {
+   "text": "黄",
+   "roman": [
+    "ki"
    ]
   }
  ]

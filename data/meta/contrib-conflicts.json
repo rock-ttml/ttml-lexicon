@@ -9,9 +9,37 @@
   },
   {
    "lang": "ja",
+   "text": "上",
+   "keep": "ue",
+   "contrib": "a",
+   "from": "zjbenjamin.json"
+  },
+  {
+   "lang": "ja",
    "text": "事",
    "keep": "koto",
    "contrib": "ji",
+   "from": "zjbenjamin.json"
+  },
+  {
+   "lang": "ja",
+   "text": "人",
+   "keep": "hito",
+   "contrib": "tari",
+   "from": "zjbenjamin.json"
+  },
+  {
+   "lang": "ja",
+   "text": "何",
+   "keep": "nani",
+   "contrib": "dok",
+   "from": "zjbenjamin.json"
+  },
+  {
+   "lang": "ja",
+   "text": "全",
+   "keep": "zen",
+   "contrib": "sube",
    "from": "zjbenjamin.json"
   },
   {
@@ -86,6 +114,27 @@
   },
   {
    "lang": "ja",
+   "text": "映",
+   "keep": "ei",
+   "contrib": "eisa",
+   "from": "zjbenjamin.json"
+  },
+  {
+   "lang": "ja",
+   "text": "暗",
+   "keep": "an",
+   "contrib": "n",
+   "from": "zjbenjamin.json"
+  },
+  {
+   "lang": "ja",
+   "text": "机",
+   "keep": "tsukue",
+   "contrib": "ei",
+   "from": "zjbenjamin.json"
+  },
+  {
+   "lang": "ja",
    "text": "来",
    "keep": "ku",
    "contrib": "ki",
@@ -117,6 +166,13 @@
    "text": "知",
    "keep": "shi",
    "contrib": "kue",
+   "from": "zjbenjamin.json"
+  },
+  {
+   "lang": "ja",
+   "text": "神",
+   "keep": "kami",
+   "contrib": "jinj",
    "from": "zjbenjamin.json"
   },
   {

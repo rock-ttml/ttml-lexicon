@@ -1,7 +1,7 @@
 {
  "lang": "ja",
  "name": "日语",
- "count": 2694,
+ "count": 2756,
  "entries": [
   {
    "text": "-chan",
@@ -3183,7 +3183,8 @@
   {
    "text": "不",
    "roman": "fu",
-   "source": "contrib:zjbenjamin"
+   "source": "contrib:zjbenjamin",
+   "gloss_en": "not, non-, un-"
   },
   {
    "text": "不例な病に祟られて",
@@ -3361,7 +3362,9 @@
   {
    "text": "乞",
    "roman": "ko",
-   "source": "contrib:zjbenjamin"
+   "source": "contrib:zjbenjamin",
+   "gloss": "求你",
+   "gloss_en": "beg"
   },
   {
    "text": "乱",
@@ -3481,7 +3484,8 @@
   {
    "text": "些",
    "roman": "sa",
-   "source": "contrib:zjbenjamin"
+   "source": "contrib:zjbenjamin",
+   "gloss_en": "a few, a little; some"
   },
   {
    "text": "些事な延命を乞う患者达",
@@ -3652,7 +3656,8 @@
   {
    "text": "以",
    "roman": "n",
-   "source": "contrib:zjbenjamin"
+   "source": "contrib:zjbenjamin",
+   "gloss_en": "compared to"
   },
   {
    "text": "仮",
@@ -3759,7 +3764,8 @@
   {
    "text": "伴",
    "roman": "han",
-   "source": "contrib:zjbenjamin"
+   "source": "contrib:zjbenjamin",
+   "gloss_en": "consort"
   },
   {
    "text": "伴侣たる者はと覚るペイシェント",
@@ -4322,7 +4328,8 @@
   {
    "text": "充",
    "roman": "a",
-   "source": "contrib:zjbenjamin"
+   "source": "contrib:zjbenjamin",
+   "gloss_en": "bring up"
   },
   {
    "text": "兆",
@@ -5203,7 +5210,8 @@
   {
    "text": "卧",
    "roman": "fu",
-   "source": "contrib:zjbenjamin"
+   "source": "contrib:zjbenjamin",
+   "gloss": "alternative form of 臥 (“to lie down, to prostrate”)"
   },
   {
    "text": "印",
@@ -5312,7 +5320,8 @@
   {
    "text": "反",
    "roman": "kae",
-   "source": "contrib:zjbenjamin"
+   "source": "contrib:zjbenjamin",
+   "gloss_en": "anti-"
   },
   {
    "text": "叡",
@@ -5487,7 +5496,9 @@
   {
    "text": "吸",
    "roman": "kyuu",
-   "source": "contrib:zjbenjamin"
+   "source": "contrib:zjbenjamin",
+   "gloss": "的",
+   "gloss_en": "suck"
   },
   {
    "text": "吹",
@@ -5977,7 +5988,8 @@
   {
    "text": "固",
    "roman": "kata",
-   "source": "contrib:zjbenjamin"
+   "source": "contrib:zjbenjamin",
+   "gloss_en": "hard; to harden"
   },
   {
    "text": "国",
@@ -8429,7 +8441,8 @@
   {
    "text": "待",
    "roman": "tai",
-   "source": "contrib:zjbenjamin"
+   "source": "contrib:zjbenjamin",
+   "gloss_en": "wait"
   },
   {
    "text": "待つ",
@@ -8975,7 +8988,9 @@
   {
    "text": "成",
    "roman": "na",
-   "source": "contrib:zjbenjamin"
+   "source": "contrib:zjbenjamin",
+   "gloss": "成为一个",
+   "gloss_en": "to become"
   },
   {
    "text": "我",
@@ -9107,7 +9122,8 @@
   {
    "text": "扶",
    "roman": "fu",
-   "source": "contrib:zjbenjamin"
+   "source": "contrib:zjbenjamin",
+   "gloss_en": "aid, help, assist"
   },
   {
    "text": "承",
@@ -9505,7 +9521,9 @@
   {
    "text": "放",
    "roman": "ho",
-   "source": "contrib:zjbenjamin"
+   "source": "contrib:zjbenjamin",
+   "gloss": "释放",
+   "gloss_en": "set free"
   },
   {
    "text": "政",
@@ -10887,7 +10905,8 @@
   {
    "text": "梦",
    "roman": "yume",
-   "source": "contrib:zjbenjamin"
+   "source": "contrib:zjbenjamin",
+   "gloss": "alternative form of 夢"
   },
   {
    "text": "梨",
@@ -11910,7 +11929,8 @@
   {
    "text": "治",
    "roman": "chi",
-   "source": "contrib:zjbenjamin"
+   "source": "contrib:zjbenjamin",
+   "gloss_en": "to govern, to regulate, to administer, to reign"
   },
   {
    "text": "沼",
@@ -12732,7 +12752,8 @@
   {
    "text": "然",
    "roman": "sa",
-   "source": "contrib:zjbenjamin"
+   "source": "contrib:zjbenjamin",
+   "gloss_en": "and, and then, and therefore"
   },
   {
    "text": "煌",
@@ -12955,7 +12976,8 @@
   {
    "text": "犯",
    "roman": "han",
-   "source": "contrib:zjbenjamin"
+   "source": "contrib:zjbenjamin",
+   "gloss_en": "crime, offense"
   },
   {
    "text": "狂う",
@@ -15671,7 +15693,8 @@
   {
    "text": "耐",
    "roman": "ta",
-   "source": "contrib:zjbenjamin"
+   "source": "contrib:zjbenjamin",
+   "gloss_en": "to withstand"
   },
   {
    "text": "耳",
@@ -18023,6 +18046,330 @@
    "roman": "kame",
    "source": "char-table:工具内置假名表+汉字读音兜底表",
    "gloss": "Kyūjitai form of 亀"
+  },
+  {
+   "text": "あの夏空の下",
+   "roman": "a no natsu sora no shita",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "あの神社の侧",
+   "roman": "a no jinj a no soba",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "あの细い指先とか",
+   "roman": "a no hoso i yubi saki to ka",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "あの花火を観に行くんだ",
+   "roman": "a no hana bi o mi ni i ku n da",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "きっと辿れば横恋慕",
+   "roman": "ki t to tado re ba yoko ren bo",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "すれ违って空蝉",
+   "roman": "su re chiga t te utsu semi",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "そう二人の恋",
+   "roman": "so u fu tari no koi",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "そんな幸せと待ち合わせ",
+   "roman": "so n na ko se to ma chi go wa se",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "ってさ君は言う",
+   "roman": "t te sa kimi wa koto u",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "ねえ",
+   "roman": "ne e",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "ねえまだ君はいますか",
+   "roman": "ne e ma da kimi ha i ma su ka",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "はぐれないようにとつぶやいて",
+   "roman": "wa gu re na i yo u ni to tsu bu ya i te",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "ひとつふたつ数えていく",
+   "roman": "hi to tsu fu ta tsu kazu e te i ku",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "また何度もまた何度でも",
+   "roman": "ma ta nan do mo ma ta nan do de mo",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "もう戻れない",
+   "roman": "mo u rei re na i",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "五月暗が明けて",
+   "roman": "itsu kia n ga a ke te",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "交",
+   "roman": "ka",
+   "source": "contrib:zjbenjamin",
+   "gloss_en": "to intersect"
+  },
+  {
+   "text": "仆とあの子の间で",
+   "roman": "boku to a no ko no aida de",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "仆の裾をつかんだ",
+   "roman": "boku no suso o tsu ka n da",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "仆はまだ君が好きだよ",
+   "roman": "boku ha ma da kimi ga hao ki da yo",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "今は触れないものや忘れたものを",
+   "roman": "ima wa fure re na i mo no ya wasu re ta mo no o",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "今思い出させて",
+   "roman": "ima omo i da sa se te",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "侧",
+   "roman": "soba",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "写",
+   "roman": "tsu",
+   "source": "contrib:zjbenjamin",
+   "gloss": "照片，复制，转载",
+   "gloss_en": "photograph, copy, replicate, reproduce, transcribe"
+  },
+  {
+   "text": "処",
+   "roman": "o",
+   "source": "contrib:zjbenjamin",
+   "gloss": "地方",
+   "gloss_en": "place"
+  },
+  {
+   "text": "君と见ていた",
+   "roman": "kimi to mi te i ta",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "君と见ていた空を",
+   "roman": "kimi to mi te i ta sora o",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "君を怒らせたこと",
+   "roman": "kimi o ika ra se ta ko to",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "塞",
+   "roman": "fusai",
+   "source": "contrib:zjbenjamin",
+   "gloss": "阻",
+   "gloss_en": "to block"
+  },
+  {
+   "text": "好",
+   "roman": "hao",
+   "source": "contrib:zjbenjamin",
+   "gloss": "很好",
+   "gloss_en": "good, nice"
+  },
+  {
+   "text": "宵时が夜を连れて",
+   "roman": "yoi toki ga yoru o tsu re te",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "小さくなった音の先に",
+   "roman": "chii sa ku na t ta oto no saki ni",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "怒",
+   "roman": "ika",
+   "source": "contrib:zjbenjamin",
+   "gloss": "愤怒",
+   "gloss_en": "anger, fury"
+  },
+  {
+   "text": "慕",
+   "roman": "bo",
+   "source": "contrib:zjbenjamin",
+   "gloss_en": "pining"
+  },
+  {
+   "text": "时",
+   "roman": "toki",
+   "source": "contrib:zjbenjamin",
+   "gloss": "alternative form of 時"
+  },
+  {
+   "text": "时が夜を连れて",
+   "roman": "toki ga yoru o tsu re te",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "暗く染め上げる",
+   "roman": "an ku so me a ge ru",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "梦のまにまに",
+   "roman": "yume no ma ni ma ni",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "梦花火灯れ赤白黄色",
+   "roman": "yume hana bi to re aka shiro ki iro",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "気付かないフリしたくせに",
+   "roman": "ki zu ka na i fu ri shi ta ku se ni",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "水に写る月の色とか",
+   "roman": "mizu ni utsu ru tsuki no iro to ka",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "目を塞いできたその全て",
+   "roman": "me o fusai i de ki ta so no sube te",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "瞳の映写机の中",
+   "roman": "hitomi no eisa tsu ei no naka",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "社",
+   "roman": "a",
+   "source": "contrib:zjbenjamin",
+   "gloss": "short for 会社 (kaisha): company, co."
+  },
+  {
+   "text": "空は何処まで続くの",
+   "roman": "sora wa dok o ma de tsuzu ku no",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "空葬い明日の先に",
+   "roman": "sora housou i ashita no saki ni",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "続かないのは花火の音や",
+   "roman": "tsuzu ka na i no wa hana hi no oto ya",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "细",
+   "roman": "hoso",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "蝉",
+   "roman": "semi",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "行き交う谁かによそ见して",
+   "roman": "i ki ka u dare ka ni yo so mi shi te",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "裾",
+   "roman": "suso",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "観",
+   "roman": "mi",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "谁",
+   "roman": "dare",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "走",
+   "roman": "hashi",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "走り寄る君の爱しさ",
+   "roman": "hashi ri yo ru kimi no ai shi sa",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "辿",
+   "roman": "tado",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "连",
+   "roman": "tsu",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "间",
+   "roman": "aida",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "静けさがずっと続いたような",
+   "roman": "shizu ke sa ga zu t to tsuzu i ta yo u na",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "饱",
+   "roman": "a",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "饱きるまで见ていた",
+   "roman": "a ki ru ma de mi te i ta",
+   "source": "contrib:zjbenjamin"
+  },
+  {
+   "text": "黄",
+   "roman": "ki",
+   "source": "contrib:zjbenjamin"
   }
  ]
 }

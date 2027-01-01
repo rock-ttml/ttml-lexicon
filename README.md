@@ -10,28 +10,28 @@
 <!-- lexicon-auto:start -->
 ## 词库一览
 
-**147,942** 条词表（去重） · **60,792** 字单字表（去重） · 覆盖 **46/46** 种语言 · 更新 2026-12-31
+**148,004** 条词表（去重） · **60,813** 字单字表（去重） · 覆盖 **46/46** 种语言 · 更新 2027-01-01
 
 ### 最近新增
 
-2026-12-31 · 来源 contrib:zjbenjamin
+2027-01-01 · 来源 contrib:zjbenjamin
 
 | 原文 | 翻译 | 音译 | 语言 |
 | --- | --- | --- | --- |
 | Y | — | y | 法⁠语 |
-| в | — | v | 俄⁠语 |
-| г | — | g | 俄⁠语 |
-| е | — | e | 俄⁠语 |
-| з | — | z | 俄⁠语 |
-| к | — | k | 俄⁠语 |
-| н | — | n | 俄⁠语 |
-| о | — | o | 俄⁠语 |
-| п | — | p | 俄⁠语 |
-| р | — | r | 俄⁠语 |
+| あの夏空の下 | — | a no natsu sora no shita | 日⁠语 |
+| あの神社の侧 | — | a no jinj a no soba | 日⁠语 |
+| あの细い指先とか | — | a no hoso i yubi saki to ka | 日⁠语 |
+| あの花火を観に行くんだ | — | a no hana bi o mi ni i ku n da | 日⁠语 |
+| きっと辿れば横恋慕 | — | ki t to tado re ba yoko ren bo | 日⁠语 |
+| すれ违って空蝉 | — | su re chiga t te utsu semi | 日⁠语 |
+| そう二人の恋 | — | so u fu tari no koi | 日⁠语 |
+| そんな幸せと待ち合わせ | — | so n na ko se to ma chi go wa se | 日⁠语 |
+| ってさ君は言う | — | t te sa kimi wa koto u | 日⁠语 |
 
 ### 优化变化
 
-均分 74.6 · 淘汰 3 · 择优 197 · 同字异读 874 处（合法异读 679 · 疑似普通话混入待核 195）（[明细](data/meta/conflicts.json)）
+均分 74.9 · 淘汰 0 · 择优 14 · 同字异读 874 处（合法异读 679 · 疑似普通话混入待核 195）（[明细](data/meta/conflicts.json)）
 
 <details>
 <summary><b>各语言条数（106 种，点开看）</b></summary>
@@ -48,7 +48,7 @@
 | [四川话](data/sichuan.json) | 3,000 | 4,151 |
 | [赣语](data/gan.json) | 3,000 | 3,867 |
 | [蛮讲话（温州泰顺）](data/manjiang.json) | 3,000 | 3,565 |
-| [日语](data/ja.json) | 2,694 | 1,918 |
+| [日语](data/ja.json) | 2,756 | 1,939 |
 | [塔吉克语](data/tg.json) | 3,149 | 35 |
 | [斯洛文尼亚语](data/sl.json) | 3,150 | 32 |
 | [阿尔巴尼亚语](data/sq.json) | 3,150 | 30 |

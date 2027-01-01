@@ -1,14 +1,14 @@
 {
- "generated": "2026-12-31",
- "generated_at": "2026-12-31T15:14+08:00",
+ "generated": "2027-01-01",
+ "generated_at": "2027-01-01T12:18+08:00",
  "tool": "https://rock-ttml.github.io/ttml-editor/",
  "stats": {
   "word_langs": 110,
-  "word_entries": 148474,
-  "word_entries_dedup": 147942,
+  "word_entries": 148536,
+  "word_entries_dedup": 148004,
   "char_langs": 110,
-  "char_entries": 80672,
-  "char_entries_dedup": 60792,
+  "char_entries": 80693,
+  "char_entries_dedup": 60813,
   "wuu_display": {
    "word": 3077,
    "word_multi": 87,
@@ -17,7 +17,7 @@
    "char": 9668,
    "char_raw_sum": 29548
   },
-  "gloss_entries": 130459,
+  "gloss_entries": 128814,
   "recent_count": 9000,
   "expression_entries": 1970,
   "contrib_files": 1,
@@ -200,8 +200,8 @@
    "name": "爱沙尼亚语",
    "count": 3150,
    "file": "data/et.json",
-   "sha256": "5ca66ffba4b874ed",
-   "bytes": 461513
+   "sha256": "6c57074702ad42a7",
+   "bytes": 465330
   },
   {
    "lang": "eu",
@@ -352,8 +352,8 @@
    "name": "冰岛语",
    "count": 2819,
    "file": "data/is.json",
-   "sha256": "478a4b972ded5224",
-   "bytes": 393267
+   "sha256": "af8b4504e6433c2e",
+   "bytes": 397300
   },
   {
    "lang": "it",
@@ -374,26 +374,26 @@
   {
    "lang": "ja",
    "name": "日语",
-   "count": 2694,
+   "count": 2756,
    "file": "data/ja.json",
-   "sha256": "0491c56b5fde1f47",
-   "bytes": 440698
+   "sha256": "907ad81e1a9420eb",
+   "bytes": 448849
   },
   {
    "lang": "jv",
    "name": "爪哇语",
    "count": 146,
    "file": "data/jv.json",
-   "sha256": "a611440b9a0e52dc",
-   "bytes": 21196
+   "sha256": "a3fc212d3ed0c321",
+   "bytes": 21325
   },
   {
    "lang": "ki",
    "name": "基库尤语",
    "count": 131,
    "file": "data/ki.json",
-   "sha256": "7c1250eac2c282ff",
-   "bytes": 17752
+   "sha256": "686c17ef2f4604dd",
+   "bytes": 17905
   },
   {
    "lang": "kl",
@@ -560,8 +560,8 @@
    "name": "奥里亚语",
    "count": 143,
    "file": "data/or.json",
-   "sha256": "24488053dc391928",
-   "bytes": 20502
+   "sha256": "113ae64a84f15bf2",
+   "bytes": 20727
   },
   {
    "lang": "pap",
@@ -576,8 +576,8 @@
    "name": "巴利语",
    "count": 138,
    "file": "data/pi.json",
-   "sha256": "820b3f920c622a81",
-   "bytes": 21354
+   "sha256": "f1893c0e2cbd232d",
+   "bytes": 21672
   },
   {
    "lang": "pl",
@@ -632,8 +632,8 @@
    "name": "梵语",
    "count": 98,
    "file": "data/sa.json",
-   "sha256": "b6fda97b8a1e719e",
-   "bytes": 14458
+   "sha256": "0323720e4f2e429c",
+   "bytes": 14710
   },
   {
    "lang": "sd",
@@ -704,8 +704,8 @@
    "name": "阿尔巴尼亚语",
    "count": 3150,
    "file": "data/sq.json",
-   "sha256": "18f23d1303a7f0f6",
-   "bytes": 445273
+   "sha256": "d86a2938d66ef318",
+   "bytes": 444677
   },
   {
    "lang": "sr",
@@ -720,24 +720,24 @@
    "name": "斯威士语",
    "count": 140,
    "file": "data/ss.json",
-   "sha256": "7bd3cb8eda7b723b",
-   "bytes": 18827
+   "sha256": "61022ac51715e074",
+   "bytes": 18968
   },
   {
    "lang": "st",
    "name": "塞索托语",
    "count": 147,
    "file": "data/st.json",
-   "sha256": "aad7169164ba683e",
-   "bytes": 19720
+   "sha256": "cc81ec4ce890b014",
+   "bytes": 19813
   },
   {
    "lang": "su",
    "name": "巽他语",
    "count": 134,
    "file": "data/su.json",
-   "sha256": "e4c833778e64aa65",
-   "bytes": 18628
+   "sha256": "133712af75722f35",
+   "bytes": 18784
   },
   {
    "lang": "suzhou",
@@ -760,8 +760,8 @@
    "name": "塔吉克语",
    "count": 3149,
    "file": "data/tg.json",
-   "sha256": "6a4caf0fbc0ec1da",
-   "bytes": 487551
+   "sha256": "9fec1b68bd5b0ab3",
+   "bytes": 490821
   },
   {
    "lang": "th",
@@ -816,8 +816,8 @@
    "name": "通布卡语",
    "count": 134,
    "file": "data/tum.json",
-   "sha256": "64c3254b77285a81",
-   "bytes": 18397
+   "sha256": "7997baf3c8a7a19e",
+   "bytes": 18523
   },
   {
    "lang": "ug",
@@ -1256,10 +1256,10 @@
   {
    "lang": "ja",
    "name": "日语",
-   "count": 1918,
+   "count": 1939,
    "file": "data/char/ja.json",
-   "sha256": "e57d21574ba5db29",
-   "bytes": 108688
+   "sha256": "17590e28e4a4dc17",
+   "bytes": 109866
   },
   {
    "lang": "jv",

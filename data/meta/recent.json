@@ -1,7 +1,705 @@
 {
- "updated": "2026-12-31",
+ "updated": "2027-01-01",
  "today_added": 9000,
  "entries": [
+  {
+   "date": "2027-01-01",
+   "lang": "fr",
+   "name": "法语",
+   "text": "Y",
+   "roman": "y",
+   "source": "contrib:zjbenjamin",
+   "type": "贡献新增"
+  },
+  {
+   "date": "2027-01-01",
+   "lang": "ja",
+   "name": "日语",
+   "text": "あの夏空の下",
+   "roman": "a no natsu sora no shita",
+   "source": "contrib:zjbenjamin",
+   "type": "贡献新增"
+  },
+  {
+   "date": "2027-01-01",
+   "lang": "ja",
+   "name": "日语",
+   "text": "あの神社の侧",
+   "roman": "a no jinj a no soba",
+   "source": "contrib:zjbenjamin",
+   "type": "贡献新增"
+  },
+  {
+   "date": "2027-01-01",
+   "lang": "ja",
+   "name": "日语",
+   "text": "あの细い指先とか",
+   "roman": "a no hoso i yubi saki to ka",
+   "source": "contrib:zjbenjamin",
+   "type": "贡献新增"
+  },
+  {
+   "date": "2027-01-01",
+   "lang": "ja",
+   "name": "日语",
+   "text": "あの花火を観に行くんだ",
+   "roman": "a no hana bi o mi ni i ku n da",
+   "source": "contrib:zjbenjamin",
+   "type": "贡献新增"
+  },
+  {
+   "date": "2027-01-01",
+   "lang": "ja",
+   "name": "日语",
+   "text": "きっと辿れば横恋慕",
+   "roman": "ki t to tado re ba yoko ren bo",
+   "source": "contrib:zjbenjamin",
+   "type": "贡献新增"
+  },
+  {
+   "date": "2027-01-01",
+   "lang": "ja",
+   "name": "日语",
+   "text": "すれ违って空蝉",
+   "roman": "su re chiga t te utsu semi",
+   "source": "contrib:zjbenjamin",
+   "type": "贡献新增"
+  },
+  {
+   "date": "2027-01-01",
+   "lang": "ja",
+   "name": "日语",
+   "text": "そう二人の恋",
+   "roman": "so u fu tari no koi",
+   "source": "contrib:zjbenjamin",
+   "type": "贡献新增"
+  },
+  {
+   "date": "2027-01-01",
+   "lang": "ja",
+   "name": "日语",
+   "text": "そんな幸せと待ち合わせ",
+   "roman": "so n na ko se to ma chi go wa se",
+   "source": "contrib:zjbenjamin",
+   "type": "贡献新增"
+  },
+  {
+   "date": "2027-01-01",
+   "lang": "ja",
+   "name": "日语",
+   "text": "ってさ君は言う",
+   "roman": "t te sa kimi wa koto u",
+   "source": "contrib:zjbenjamin",
+   "type": "贡献新增"
+  },
+  {
+   "date": "2027-01-01",
+   "lang": "ja",
+   "name": "日语",
+   "text": "ねえ",
+   "roman": "ne e",
+   "source": "contrib:zjbenjamin",
+   "type": "贡献新增"
+  },
+  {
+   "date": "2027-01-01",
+   "lang": "ja",
+   "name": "日语",
+   "text": "ねえまだ君はいますか",
+   "roman": "ne e ma da kimi ha i ma su ka",
+   "source": "contrib:zjbenjamin",
+   "type": "贡献新增"
+  },
+  {
+   "date": "2027-01-01",
+   "lang": "ja",
+   "name": "日语",
+   "text": "はぐれないようにとつぶやいて",
+   "roman": "wa gu re na i yo u ni to tsu bu ya i te",
+   "source": "contrib:zjbenjamin",
+   "type": "贡献新增"
+  },
+  {
+   "date": "2027-01-01",
+   "lang": "ja",
+   "name": "日语",
+   "text": "ひとつふたつ数えていく",
+   "roman": "hi to tsu fu ta tsu kazu e te i ku",
+   "source": "contrib:zjbenjamin",
+   "type": "贡献新增"
+  },
+  {
+   "date": "2027-01-01",
+   "lang": "ja",
+   "name": "日语",
+   "text": "また何度もまた何度でも",
+   "roman": "ma ta nan do mo ma ta nan do de mo",
+   "source": "contrib:zjbenjamin",
+   "type": "贡献新增"
+  },
+  {
+   "date": "2027-01-01",
+   "lang": "ja",
+   "name": "日语",
+   "text": "もう戻れない",
+   "roman": "mo u rei re na i",
+   "source": "contrib:zjbenjamin",
+   "type": "贡献新增"
+  },
+  {
+   "date": "2027-01-01",
+   "lang": "ja",
+   "name": "日语",
+   "text": "五月暗が明けて",
+   "roman": "itsu kia n ga a ke te",
+   "source": "contrib:zjbenjamin",
+   "type": "贡献新增"
+  },
+  {
+   "date": "2027-01-01",
+   "lang": "ja",
+   "name": "日语",
+   "text": "交",
+   "roman": "ka",
+   "source": "contrib:zjbenjamin",
+   "type": "贡献新增",
+   "gloss": "to intersect"
+  },
+  {
+   "date": "2027-01-01",
+   "lang": "ja",
+   "name": "日语",
+   "text": "仆とあの子の间で",
+   "roman": "boku to a no ko no aida de",
+   "source": "contrib:zjbenjamin",
+   "type": "贡献新增"
+  },
+  {
+   "date": "2027-01-01",
+   "lang": "ja",
+   "name": "日语",
+   "text": "仆の裾をつかんだ",
+   "roman": "boku no suso o tsu ka n da",
+   "source": "contrib:zjbenjamin",
+   "type": "贡献新增"
+  },
+  {
+   "date": "2027-01-01",
+   "lang": "ja",
+   "name": "日语",
+   "text": "仆はまだ君が好きだよ",
+   "roman": "boku ha ma da kimi ga hao ki da yo",
+   "source": "contrib:zjbenjamin",
+   "type": "贡献新增"
+  },
+  {
+   "date": "2027-01-01",
+   "lang": "ja",
+   "name": "日语",
+   "text": "今は触れないものや忘れたものを",
+   "roman": "ima wa fure re na i mo no ya wasu re ta mo no o",
+   "source": "contrib:zjbenjamin",
+   "type": "贡献新增"
+  },
+  {
+   "date": "2027-01-01",
+   "lang": "ja",
+   "name": "日语",
+   "text": "今思い出させて",
+   "roman": "ima omo i da sa se te",
+   "source": "contrib:zjbenjamin",
+   "type": "贡献新增"
+  },
+  {
+   "date": "2027-01-01",
+   "lang": "ja",
+   "name": "日语",
+   "text": "侧",
+   "roman": "soba",
+   "source": "contrib:zjbenjamin",
+   "type": "贡献新增"
+  },
+  {
+   "date": "2027-01-01",
+   "lang": "ja",
+   "name": "日语",
+   "text": "写",
+   "roman": "tsu",
+   "source": "contrib:zjbenjamin",
+   "type": "贡献新增",
+   "gloss": "照片，复制，转载",
+   "gloss_en": "photograph, copy, replicate, reproduce, transcribe"
+  },
+  {
+   "date": "2027-01-01",
+   "lang": "ja",
+   "name": "日语",
+   "text": "処",
+   "roman": "o",
+   "source": "contrib:zjbenjamin",
+   "type": "贡献新增",
+   "gloss": "地方",
+   "gloss_en": "place"
+  },
+  {
+   "date": "2027-01-01",
+   "lang": "ja",
+   "name": "日语",
+   "text": "君と见ていた",
+   "roman": "kimi to mi te i ta",
+   "source": "contrib:zjbenjamin",
+   "type": "贡献新增"
+  },
+  {
+   "date": "2027-01-01",
+   "lang": "ja",
+   "name": "日语",
+   "text": "君と见ていた空を",
+   "roman": "kimi to mi te i ta sora o",
+   "source": "contrib:zjbenjamin",
+   "type": "贡献新增"
+  },
+  {
+   "date": "2027-01-01",
+   "lang": "ja",
+   "name": "日语",
+   "text": "君を怒らせたこと",
+   "roman": "kimi o ika ra se ta ko to",
+   "source": "contrib:zjbenjamin",
+   "type": "贡献新增"
+  },
+  {
+   "date": "2027-01-01",
+   "lang": "ja",
+   "name": "日语",
+   "text": "塞",
+   "roman": "fusai",
+   "source": "contrib:zjbenjamin",
+   "type": "贡献新增",
+   "gloss": "阻",
+   "gloss_en": "to block"
+  },
+  {
+   "date": "2027-01-01",
+   "lang": "ja",
+   "name": "日语",
+   "text": "好",
+   "roman": "hao",
+   "source": "contrib:zjbenjamin",
+   "type": "贡献新增",
+   "gloss": "很好",
+   "gloss_en": "good, nice"
+  },
+  {
+   "date": "2027-01-01",
+   "lang": "ja",
+   "name": "日语",
+   "text": "宵时が夜を连れて",
+   "roman": "yoi toki ga yoru o tsu re te",
+   "source": "contrib:zjbenjamin",
+   "type": "贡献新增"
+  },
+  {
+   "date": "2027-01-01",
+   "lang": "ja",
+   "name": "日语",
+   "text": "小さくなった音の先に",
+   "roman": "chii sa ku na t ta oto no saki ni",
+   "source": "contrib:zjbenjamin",
+   "type": "贡献新增"
+  },
+  {
+   "date": "2027-01-01",
+   "lang": "ja",
+   "name": "日语",
+   "text": "怒",
+   "roman": "ika",
+   "source": "contrib:zjbenjamin",
+   "type": "贡献新增",
+   "gloss": "愤怒",
+   "gloss_en": "anger, fury"
+  },
+  {
+   "date": "2027-01-01",
+   "lang": "ja",
+   "name": "日语",
+   "text": "慕",
+   "roman": "bo",
+   "source": "contrib:zjbenjamin",
+   "type": "贡献新增",
+   "gloss": "pining"
+  },
+  {
+   "date": "2027-01-01",
+   "lang": "ja",
+   "name": "日语",
+   "text": "时",
+   "roman": "toki",
+   "source": "contrib:zjbenjamin",
+   "type": "贡献新增",
+   "gloss": "alternative form of 時"
+  },
+  {
+   "date": "2027-01-01",
+   "lang": "ja",
+   "name": "日语",
+   "text": "时が夜を连れて",
+   "roman": "toki ga yoru o tsu re te",
+   "source": "contrib:zjbenjamin",
+   "type": "贡献新增"
+  },
+  {
+   "date": "2027-01-01",
+   "lang": "ja",
+   "name": "日语",
+   "text": "暗く染め上げる",
+   "roman": "an ku so me a ge ru",
+   "source": "contrib:zjbenjamin",
+   "type": "贡献新增"
+  },
+  {
+   "date": "2027-01-01",
+   "lang": "ja",
+   "name": "日语",
+   "text": "梦のまにまに",
+   "roman": "yume no ma ni ma ni",
+   "source": "contrib:zjbenjamin",
+   "type": "贡献新增"
+  },
+  {
+   "date": "2027-01-01",
+   "lang": "ja",
+   "name": "日语",
+   "text": "梦花火灯れ赤白黄色",
+   "roman": "yume hana bi to re aka shiro ki iro",
+   "source": "contrib:zjbenjamin",
+   "type": "贡献新增"
+  },
+  {
+   "date": "2027-01-01",
+   "lang": "ja",
+   "name": "日语",
+   "text": "気付かないフリしたくせに",
+   "roman": "- ki zu ka na i fu ri shi ta ku se ni -",
+   "source": "contrib:zjbenjamin",
+   "type": "贡献新增"
+  },
+  {
+   "date": "2027-01-01",
+   "lang": "ja",
+   "name": "日语",
+   "text": "水に写る月の色とか",
+   "roman": "mizu ni utsu ru tsuki no iro to ka",
+   "source": "contrib:zjbenjamin",
+   "type": "贡献新增"
+  },
+  {
+   "date": "2027-01-01",
+   "lang": "ja",
+   "name": "日语",
+   "text": "目を塞いできたその全て",
+   "roman": "me o fusai i de ki ta so no sube te",
+   "source": "contrib:zjbenjamin",
+   "type": "贡献新增"
+  },
+  {
+   "date": "2027-01-01",
+   "lang": "ja",
+   "name": "日语",
+   "text": "瞳の映写机の中",
+   "roman": "hitomi no eisa tsu ei no naka",
+   "source": "contrib:zjbenjamin",
+   "type": "贡献新增"
+  },
+  {
+   "date": "2027-01-01",
+   "lang": "ja",
+   "name": "日语",
+   "text": "社",
+   "roman": "a",
+   "source": "contrib:zjbenjamin",
+   "type": "贡献新增",
+   "gloss": "short for 会社 (kaisha): company, co."
+  },
+  {
+   "date": "2027-01-01",
+   "lang": "ja",
+   "name": "日语",
+   "text": "空は何処まで続くの",
+   "roman": "sora wa dok o ma de tsuzu ku no",
+   "source": "contrib:zjbenjamin",
+   "type": "贡献新增"
+  },
+  {
+   "date": "2027-01-01",
+   "lang": "ja",
+   "name": "日语",
+   "text": "空葬い明日の先に",
+   "roman": "sora housou i ashita no saki ni",
+   "source": "contrib:zjbenjamin",
+   "type": "贡献新增"
+  },
+  {
+   "date": "2027-01-01",
+   "lang": "ja",
+   "name": "日语",
+   "text": "続かないのは花火の音や",
+   "roman": "tsuzu ka na i no wa hana hi no oto ya",
+   "source": "contrib:zjbenjamin",
+   "type": "贡献新增"
+  },
+  {
+   "date": "2027-01-01",
+   "lang": "ja",
+   "name": "日语",
+   "text": "细",
+   "roman": "hoso",
+   "source": "contrib:zjbenjamin",
+   "type": "贡献新增"
+  },
+  {
+   "date": "2027-01-01",
+   "lang": "ja",
+   "name": "日语",
+   "text": "蝉",
+   "roman": "semi",
+   "source": "contrib:zjbenjamin",
+   "type": "贡献新增"
+  },
+  {
+   "date": "2027-01-01",
+   "lang": "ja",
+   "name": "日语",
+   "text": "行き交う谁かによそ见して",
+   "roman": "i ki ka u dare ka ni yo so mi shi te",
+   "source": "contrib:zjbenjamin",
+   "type": "贡献新增"
+  },
+  {
+   "date": "2027-01-01",
+   "lang": "ja",
+   "name": "日语",
+   "text": "裾",
+   "roman": "suso",
+   "source": "contrib:zjbenjamin",
+   "type": "贡献新增"
+  },
+  {
+   "date": "2027-01-01",
+   "lang": "ja",
+   "name": "日语",
+   "text": "観",
+   "roman": "mi",
+   "source": "contrib:zjbenjamin",
+   "type": "贡献新增"
+  },
+  {
+   "date": "2027-01-01",
+   "lang": "ja",
+   "name": "日语",
+   "text": "谁",
+   "roman": "dare",
+   "source": "contrib:zjbenjamin",
+   "type": "贡献新增"
+  },
+  {
+   "date": "2027-01-01",
+   "lang": "ja",
+   "name": "日语",
+   "text": "走",
+   "roman": "hashi",
+   "source": "contrib:zjbenjamin",
+   "type": "贡献新增"
+  },
+  {
+   "date": "2027-01-01",
+   "lang": "ja",
+   "name": "日语",
+   "text": "走り寄る君の爱しさ",
+   "roman": "hashi ri yo ru kimi no ai shi sa",
+   "source": "contrib:zjbenjamin",
+   "type": "贡献新增"
+  },
+  {
+   "date": "2027-01-01",
+   "lang": "ja",
+   "name": "日语",
+   "text": "辿",
+   "roman": "tado",
+   "source": "contrib:zjbenjamin",
+   "type": "贡献新增"
+  },
+  {
+   "date": "2027-01-01",
+   "lang": "ja",
+   "name": "日语",
+   "text": "连",
+   "roman": "tsu",
+   "source": "contrib:zjbenjamin",
+   "type": "贡献新增"
+  },
+  {
+   "date": "2027-01-01",
+   "lang": "ja",
+   "name": "日语",
+   "text": "间",
+   "roman": "aida",
+   "source": "contrib:zjbenjamin",
+   "type": "贡献新增"
+  },
+  {
+   "date": "2027-01-01",
+   "lang": "ja",
+   "name": "日语",
+   "text": "静けさがずっと続いたような",
+   "roman": "shizu ke sa ga zu t to tsuzu i ta yo u na",
+   "source": "contrib:zjbenjamin",
+   "type": "贡献新增"
+  },
+  {
+   "date": "2027-01-01",
+   "lang": "ja",
+   "name": "日语",
+   "text": "饱",
+   "roman": "a",
+   "source": "contrib:zjbenjamin",
+   "type": "贡献新增"
+  },
+  {
+   "date": "2027-01-01",
+   "lang": "ja",
+   "name": "日语",
+   "text": "饱きるまで见ていた",
+   "roman": "a ki ru ma de mi te i ta",
+   "source": "contrib:zjbenjamin",
+   "type": "贡献新增"
+  },
+  {
+   "date": "2027-01-01",
+   "lang": "ja",
+   "name": "日语",
+   "text": "黄",
+   "roman": "ki",
+   "source": "contrib:zjbenjamin",
+   "type": "贡献新增"
+  },
+  {
+   "date": "2027-01-01",
+   "lang": "ru",
+   "name": "俄语",
+   "text": "в",
+   "roman": "v",
+   "source": "contrib:zjbenjamin",
+   "type": "贡献新增"
+  },
+  {
+   "date": "2027-01-01",
+   "lang": "ru",
+   "name": "俄语",
+   "text": "г",
+   "roman": "g",
+   "source": "contrib:zjbenjamin",
+   "type": "贡献新增"
+  },
+  {
+   "date": "2027-01-01",
+   "lang": "ru",
+   "name": "俄语",
+   "text": "е",
+   "roman": "e",
+   "source": "contrib:zjbenjamin",
+   "type": "贡献新增"
+  },
+  {
+   "date": "2027-01-01",
+   "lang": "ru",
+   "name": "俄语",
+   "text": "з",
+   "roman": "z",
+   "source": "contrib:zjbenjamin",
+   "type": "贡献新增"
+  },
+  {
+   "date": "2027-01-01",
+   "lang": "ru",
+   "name": "俄语",
+   "text": "к",
+   "roman": "k",
+   "source": "contrib:zjbenjamin",
+   "type": "贡献新增"
+  },
+  {
+   "date": "2027-01-01",
+   "lang": "ru",
+   "name": "俄语",
+   "text": "н",
+   "roman": "n",
+   "source": "contrib:zjbenjamin",
+   "type": "贡献新增"
+  },
+  {
+   "date": "2027-01-01",
+   "lang": "ru",
+   "name": "俄语",
+   "text": "о",
+   "roman": "o",
+   "source": "contrib:zjbenjamin",
+   "type": "贡献新增"
+  },
+  {
+   "date": "2027-01-01",
+   "lang": "ru",
+   "name": "俄语",
+   "text": "п",
+   "roman": "p",
+   "source": "contrib:zjbenjamin",
+   "type": "贡献新增"
+  },
+  {
+   "date": "2027-01-01",
+   "lang": "ru",
+   "name": "俄语",
+   "text": "р",
+   "roman": "r",
+   "source": "contrib:zjbenjamin",
+   "type": "贡献新增"
+  },
+  {
+   "date": "2027-01-01",
+   "lang": "ru",
+   "name": "俄语",
+   "text": "т",
+   "roman": "t",
+   "source": "contrib:zjbenjamin",
+   "type": "贡献新增"
+  },
+  {
+   "date": "2027-01-01",
+   "lang": "ru",
+   "name": "俄语",
+   "text": "у",
+   "roman": "u",
+   "source": "contrib:zjbenjamin",
+   "type": "贡献新增"
+  },
+  {
+   "date": "2027-01-01",
+   "lang": "ru",
+   "name": "俄语",
+   "text": "я",
+   "roman": "ya",
+   "source": "contrib:zjbenjamin",
+   "type": "贡献新增"
+  },
+  {
+   "date": "2027-01-01",
+   "lang": "sv",
+   "name": "瑞典语",
+   "text": "O",
+   "roman": "o",
+   "source": "contrib:zjbenjamin",
+   "type": "贡献新增"
+  },
   {
    "date": "2026-12-31",
    "lang": "fr",
@@ -504,7 +1202,8 @@
    "text": "J",
    "roman": "j",
    "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）",
-   "type": "新增"
+   "type": "新增",
+   "gloss": "The tenth letter of the Estonian alphabet, called jott and written in the Latin script."
   },
   {
    "date": "2026-12-31",
@@ -513,7 +1212,8 @@
    "text": "K",
    "roman": "k",
    "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）",
-   "type": "新增"
+   "type": "新增",
+   "gloss": "The eleventh letter of the Estonian alphabet, called kaa and written in the Latin script."
   },
   {
    "date": "2026-12-31",
@@ -522,7 +1222,8 @@
    "text": "M",
    "roman": "m",
    "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）",
-   "type": "新增"
+   "type": "新增",
+   "gloss": "The thirteenth letter of the Estonian alphabet, called emm and written in the Latin script."
   },
   {
    "date": "2026-12-31",
@@ -531,7 +1232,8 @@
    "text": "P",
    "roman": "p",
    "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）",
-   "type": "新增"
+   "type": "新增",
+   "gloss": "The sixteenth letter of the Estonian alphabet, called pee and written in the Latin script."
   },
   {
    "date": "2026-12-31",
@@ -540,7 +1242,8 @@
    "text": "S",
    "roman": "s",
    "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）",
-   "type": "新增"
+   "type": "新增",
+   "gloss": "The nineteenth letter of the Estonian alphabet, called ess and written in the Latin script."
   },
   {
    "date": "2026-12-31",
@@ -549,7 +1252,8 @@
    "text": "b",
    "roman": "b",
    "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）",
-   "type": "新增"
+   "type": "新增",
+   "gloss": "The second letter of the Estonian alphabet, called bee and written in the Latin script."
   },
   {
    "date": "2026-12-31",
@@ -558,7 +1262,8 @@
    "text": "d",
    "roman": "d",
    "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）",
-   "type": "新增"
+   "type": "新增",
+   "gloss": "The fourth letter of the Estonian alphabet, called dee and written in the Latin script."
   },
   {
    "date": "2026-12-31",
@@ -567,7 +1272,8 @@
    "text": "e",
    "roman": "e",
    "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）",
-   "type": "新增"
+   "type": "新增",
+   "gloss": "The fifth letter of the Estonian alphabet, called ee and written in the Latin script."
   },
   {
    "date": "2026-12-31",
@@ -576,7 +1282,8 @@
    "text": "g",
    "roman": "g",
    "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）",
-   "type": "新增"
+   "type": "新增",
+   "gloss": "The seventh letter of the Estonian alphabet, called gee and written in the Latin script."
   },
   {
    "date": "2026-12-31",
@@ -585,7 +1292,8 @@
    "text": "h",
    "roman": "h",
    "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）",
-   "type": "新增"
+   "type": "新增",
+   "gloss": "The eighth letter of the Estonian alphabet, called haa or hašš and written in the Latin script."
   },
   {
    "date": "2026-12-31",
@@ -603,7 +1311,8 @@
    "text": "l",
    "roman": "l",
    "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）",
-   "type": "新增"
+   "type": "新增",
+   "gloss": "The twelfth letter of the Estonian alphabet, called ell and written in the Latin script."
   },
   {
    "date": "2026-12-31",
@@ -612,7 +1321,8 @@
    "text": "n",
    "roman": "n",
    "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）",
-   "type": "新增"
+   "type": "新增",
+   "gloss": "The fourteenth letter of the Estonian alphabet, called enn and written in the Latin script."
   },
   {
    "date": "2026-12-31",
@@ -621,7 +1331,8 @@
    "text": "o",
    "roman": "o",
    "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）",
-   "type": "新增"
+   "type": "新增",
+   "gloss": "The fifteenth letter of the Estonian alphabet, called oo and written in the Latin script."
   },
   {
    "date": "2026-12-31",
@@ -630,7 +1341,8 @@
    "text": "r",
    "roman": "r",
    "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）",
-   "type": "新增"
+   "type": "新增",
+   "gloss": "The eighteenth letter of the Estonian alphabet, called err and written in the Latin script."
   },
   {
    "date": "2026-12-31",
@@ -639,7 +1351,8 @@
    "text": "t",
    "roman": "t",
    "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）",
-   "type": "新增"
+   "type": "新增",
+   "gloss": "The twenty-third letter of the Estonian alphabet, called tee or tõhh and written in the Latin script."
   },
   {
    "date": "2026-12-31",
@@ -648,7 +1361,8 @@
    "text": "u",
    "roman": "u",
    "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）",
-   "type": "新增"
+   "type": "新增",
+   "gloss": "The twenty-fourth letter of the Estonian alphabet, called uu and written in the Latin script."
   },
   {
    "date": "2026-12-31",
@@ -657,7 +1371,8 @@
    "text": "v",
    "roman": "v",
    "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）",
-   "type": "新增"
+   "type": "新增",
+   "gloss": "The twenty-fifth letter of the Estonian alphabet, called vee and written in the Latin script."
   },
   {
    "date": "2026-12-31",
@@ -666,7 +1381,8 @@
    "text": "ü",
    "roman": "u",
    "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）",
-   "type": "新增"
+   "type": "新增",
+   "gloss": "The thirtieth letter of the Estonian alphabet, called üü and written in the Latin script."
   },
   {
    "date": "2026-12-31",
@@ -675,7 +1391,8 @@
    "text": "B",
    "roman": "b",
    "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）",
-   "type": "新增"
+   "type": "新增",
+   "gloss": "The third letter of the Icelandic alphabet, written in the Latin script."
   },
   {
    "date": "2026-12-31",
@@ -684,7 +1401,8 @@
    "text": "E",
    "roman": "e",
    "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）",
-   "type": "新增"
+   "type": "新增",
+   "gloss": "The sixth letter of the Icelandic alphabet, written in the Latin script."
   },
   {
    "date": "2026-12-31",
@@ -693,7 +1411,8 @@
    "text": "F",
    "roman": "f",
    "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）",
-   "type": "新增"
+   "type": "新增",
+   "gloss": "The eighth letter of the Icelandic alphabet, written in the Latin script."
   },
   {
    "date": "2026-12-31",
@@ -702,7 +1421,8 @@
    "text": "G",
    "roman": "g",
    "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）",
-   "type": "新增"
+   "type": "新增",
+   "gloss": "The ninth letter of the Icelandic alphabet, written in the Latin script."
   },
   {
    "date": "2026-12-31",
@@ -711,7 +1431,8 @@
    "text": "K",
    "roman": "k",
    "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）",
-   "type": "新增"
+   "type": "新增",
+   "gloss": "The fourteenth letter of the Icelandic alphabet, written in the Latin script."
   },
   {
    "date": "2026-12-31",
@@ -720,7 +1441,8 @@
    "text": "M",
    "roman": "m",
    "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）",
-   "type": "新增"
+   "type": "新增",
+   "gloss": "The sixteenth letter of the Icelandic alphabet, written in the Latin script."
   },
   {
    "date": "2026-12-31",
@@ -729,7 +1451,8 @@
    "text": "S",
    "roman": "s",
    "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）",
-   "type": "新增"
+   "type": "新增",
+   "gloss": "The twenty-second letter of the Icelandic alphabet, written in the Latin script."
   },
   {
    "date": "2026-12-31",
@@ -738,7 +1461,8 @@
    "text": "a",
    "roman": "a",
    "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）",
-   "type": "新增"
+   "type": "新增",
+   "gloss": "The first letter of the Icelandic alphabet, written in the Latin script."
   },
   {
    "date": "2026-12-31",
@@ -747,7 +1471,8 @@
    "text": "d",
    "roman": "d",
    "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）",
-   "type": "新增"
+   "type": "新增",
+   "gloss": "The fourth letter of the Icelandic alphabet, written in the Latin script."
   },
   {
    "date": "2026-12-31",
@@ -756,7 +1481,8 @@
    "text": "h",
    "roman": "h",
    "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）",
-   "type": "新增"
+   "type": "新增",
+   "gloss": "The tenth letter of the Icelandic alphabet, written in the Latin script."
   },
   {
    "date": "2026-12-31",
@@ -774,7 +1500,8 @@
    "text": "j",
    "roman": "j",
    "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）",
-   "type": "新增"
+   "type": "新增",
+   "gloss": "The thirteenth letter of the Icelandic alphabet, written in the Latin script."
   },
   {
    "date": "2026-12-31",
@@ -783,7 +1510,8 @@
    "text": "l",
    "roman": "l",
    "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）",
-   "type": "新增"
+   "type": "新增",
+   "gloss": "The fifteenth letter of the Icelandic alphabet, written in the Latin script."
   },
   {
    "date": "2026-12-31",
@@ -792,7 +1520,8 @@
    "text": "n",
    "roman": "n",
    "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）",
-   "type": "新增"
+   "type": "新增",
+   "gloss": "The seventeenth letter of the Icelandic alphabet, written in the Latin script."
   },
   {
    "date": "2026-12-31",
@@ -801,7 +1530,8 @@
    "text": "o",
    "roman": "o",
    "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）",
-   "type": "新增"
+   "type": "新增",
+   "gloss": "The fifteenth letter of the Icelandic alphabet, written in the Latin script."
   },
   {
    "date": "2026-12-31",
@@ -810,7 +1540,8 @@
    "text": "p",
    "roman": "p",
    "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）",
-   "type": "新增"
+   "type": "新增",
+   "gloss": "The twentieth letter of the Icelandic alphabet, written in the Latin script."
   },
   {
    "date": "2026-12-31",
@@ -819,7 +1550,8 @@
    "text": "r",
    "roman": "r",
    "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）",
-   "type": "新增"
+   "type": "新增",
+   "gloss": "The twenty-first letter of the Icelandic alphabet, written in the Latin script."
   },
   {
    "date": "2026-12-31",
@@ -828,7 +1560,8 @@
    "text": "t",
    "roman": "t",
    "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）",
-   "type": "新增"
+   "type": "新增",
+   "gloss": "The twenty-third letter of the Icelandic alphabet, written in the Latin script."
   },
   {
    "date": "2026-12-31",
@@ -837,7 +1570,8 @@
    "text": "u",
    "roman": "u",
    "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）",
-   "type": "新增"
+   "type": "新增",
+   "gloss": "The twenty-fourth letter of the Icelandic alphabet, written in the Latin script."
   },
   {
    "date": "2026-12-31",
@@ -846,7 +1580,8 @@
    "text": "v",
    "roman": "v",
    "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）",
-   "type": "新增"
+   "type": "新增",
+   "gloss": "The twenty-sixth letter of the Icelandic alphabet, written in the Latin script."
   },
   {
    "date": "2026-12-31",
@@ -4323,806 +5058,6 @@
    "gloss": "to pour out, to pour away",
    "source": "wiktionary-kaikki-cc-by-sa",
    "type": "新增"
-  },
-  {
-   "date": "2026-12-31",
-   "lang": "ki",
-   "name": "基库尤语",
-   "text": "mai",
-   "roman": "mai",
-   "gloss": "shit, stool",
-   "source": "wiktionary-kaikki-cc-by-sa",
-   "type": "新增"
-  },
-  {
-   "date": "2026-12-31",
-   "lang": "ki",
-   "name": "基库尤语",
-   "text": "iguana",
-   "roman": "iguana",
-   "gloss": "同意",
-   "source": "wiktionary-kaikki-cc-by-sa",
-   "type": "新增",
-   "gloss_en": "to agree"
-  },
-  {
-   "date": "2026-12-31",
-   "lang": "ki",
-   "name": "基库尤语",
-   "text": "aka",
-   "roman": "aka",
-   "gloss": "建造",
-   "source": "wiktionary-kaikki-cc-by-sa",
-   "type": "新增",
-   "gloss_en": "to build"
-  },
-  {
-   "date": "2026-12-31",
-   "lang": "ki",
-   "name": "基库尤语",
-   "text": "aka",
-   "roman": "aka",
-   "gloss": "建造",
-   "source": "wiktionary-kaikki-cc-by-sa",
-   "type": "新增",
-   "gloss_en": "plural of mũka"
-  },
-  {
-   "date": "2026-12-31",
-   "lang": "ki",
-   "name": "基库尤语",
-   "text": "ithe",
-   "roman": "ithe",
-   "gloss": "his or her father",
-   "source": "wiktionary-kaikki-cc-by-sa",
-   "type": "新增"
-  },
-  {
-   "date": "2026-12-31",
-   "lang": "ki",
-   "name": "基库尤语",
-   "text": "haka",
-   "roman": "haka",
-   "gloss": "to paint, to smear",
-   "source": "wiktionary-kaikki-cc-by-sa",
-   "type": "新增"
-  },
-  {
-   "date": "2026-12-31",
-   "lang": "ki",
-   "name": "基库尤语",
-   "text": "mata",
-   "roman": "mata",
-   "gloss": "唾液",
-   "source": "wiktionary-kaikki-cc-by-sa",
-   "type": "新增",
-   "gloss_en": "saliva"
-  },
-  {
-   "date": "2026-12-31",
-   "lang": "ki",
-   "name": "基库尤语",
-   "text": "ruta",
-   "roman": "ruta",
-   "gloss": "to take out from",
-   "source": "wiktionary-kaikki-cc-by-sa",
-   "type": "新增"
-  },
-  {
-   "date": "2026-12-31",
-   "lang": "ki",
-   "name": "基库尤语",
-   "text": "maria",
-   "roman": "maria",
-   "gloss": "iria 的复数",
-   "source": "wiktionary-kaikki-cc-by-sa",
-   "type": "新增",
-   "gloss_en": "plural of iria."
-  },
-  {
-   "date": "2026-12-31",
-   "lang": "ki",
-   "name": "基库尤语",
-   "text": "rota",
-   "roman": "rota",
-   "gloss": "梦见",
-   "source": "wiktionary-kaikki-cc-by-sa",
-   "type": "新增",
-   "gloss_en": "to dream"
-  },
-  {
-   "date": "2026-12-31",
-   "lang": "ki",
-   "name": "基库尤语",
-   "text": "cina",
-   "roman": "cina",
-   "gloss": "烧毁",
-   "source": "wiktionary-kaikki-cc-by-sa",
-   "type": "新增",
-   "gloss_en": "to burn"
-  },
-  {
-   "date": "2026-12-31",
-   "lang": "ki",
-   "name": "基库尤语",
-   "text": "reka",
-   "roman": "reka",
-   "gloss": "to allow, to permit",
-   "source": "wiktionary-kaikki-cc-by-sa",
-   "type": "新增"
-  },
-  {
-   "date": "2026-12-31",
-   "lang": "ki",
-   "name": "基库尤语",
-   "text": "ime",
-   "roman": "ime",
-   "gloss": "露",
-   "source": "wiktionary-kaikki-cc-by-sa",
-   "type": "新增",
-   "gloss_en": "dew"
-  },
-  {
-   "date": "2026-12-31",
-   "lang": "ki",
-   "name": "基库尤语",
-   "text": "ura",
-   "roman": "ura",
-   "gloss": "discharge, bleed",
-   "source": "wiktionary-kaikki-cc-by-sa",
-   "type": "新增"
-  },
-  {
-   "date": "2026-12-31",
-   "lang": "ki",
-   "name": "基库尤语",
-   "text": "koma",
-   "roman": "koma",
-   "gloss": "to sleep, to lie down",
-   "source": "wiktionary-kaikki-cc-by-sa",
-   "type": "新增"
-  },
-  {
-   "date": "2026-12-31",
-   "lang": "ki",
-   "name": "基库尤语",
-   "text": "rega",
-   "roman": "rega",
-   "gloss": "to refuse",
-   "source": "wiktionary-kaikki-cc-by-sa",
-   "type": "新增"
-  },
-  {
-   "date": "2026-12-31",
-   "lang": "ki",
-   "name": "基库尤语",
-   "text": "bara",
-   "roman": "bara",
-   "gloss": "道路",
-   "source": "wiktionary-kaikki-cc-by-sa",
-   "type": "新增",
-   "gloss_en": "road"
-  },
-  {
-   "date": "2026-12-31",
-   "lang": "ki",
-   "name": "基库尤语",
-   "text": "gera",
-   "roman": "gera",
-   "gloss": "to count, to measure, to reckon",
-   "source": "wiktionary-kaikki-cc-by-sa",
-   "type": "新增"
-  },
-  {
-   "date": "2026-12-31",
-   "lang": "ki",
-   "name": "基库尤语",
-   "text": "kaara",
-   "roman": "kaara",
-   "gloss": "kĩara 的指小形式",
-   "source": "wiktionary-kaikki-cc-by-sa",
-   "type": "新增",
-   "gloss_en": "diminutive of kĩara"
-  },
-  {
-   "date": "2026-12-31",
-   "lang": "ki",
-   "name": "基库尤语",
-   "text": "ihu",
-   "roman": "ihu",
-   "gloss": "pregnancy, conception",
-   "source": "wiktionary-kaikki-cc-by-sa",
-   "type": "新增"
-  },
-  {
-   "date": "2026-12-31",
-   "lang": "ki",
-   "name": "基库尤语",
-   "text": "mauna",
-   "roman": "mauna",
-   "gloss": "riuna 的复数",
-   "source": "wiktionary-kaikki-cc-by-sa",
-   "type": "新增",
-   "gloss_en": "plural of riuna"
-  },
-  {
-   "date": "2026-12-31",
-   "lang": "ki",
-   "name": "基库尤语",
-   "text": "teta",
-   "roman": "teta",
-   "gloss": "to grumble",
-   "source": "wiktionary-kaikki-cc-by-sa",
-   "type": "新增"
-  },
-  {
-   "date": "2026-12-31",
-   "lang": "ki",
-   "name": "基库尤语",
-   "text": "mwaka",
-   "roman": "mwaka",
-   "gloss": "年",
-   "source": "wiktionary-kaikki-cc-by-sa",
-   "type": "新增",
-   "gloss_en": "year"
-  },
-  {
-   "date": "2026-12-31",
-   "lang": "ki",
-   "name": "基库尤语",
-   "text": "uma",
-   "roman": "uma",
-   "gloss": "to go out, come out",
-   "source": "wiktionary-kaikki-cc-by-sa",
-   "type": "新增"
-  },
-  {
-   "date": "2026-12-31",
-   "lang": "ki",
-   "name": "基库尤语",
-   "text": "cuma",
-   "roman": "cuma",
-   "gloss": "iron, steel",
-   "source": "wiktionary-kaikki-cc-by-sa",
-   "type": "新增"
-  },
-  {
-   "date": "2026-12-31",
-   "lang": "ki",
-   "name": "基库尤语",
-   "text": "iru",
-   "roman": "iru",
-   "gloss": "膝盖",
-   "source": "wiktionary-kaikki-cc-by-sa",
-   "type": "新增",
-   "gloss_en": "knee"
-  },
-  {
-   "date": "2026-12-31",
-   "lang": "ki",
-   "name": "基库尤语",
-   "text": "ruga",
-   "roman": "ruga",
-   "gloss": "要煮饭",
-   "source": "wiktionary-kaikki-cc-by-sa",
-   "type": "新增",
-   "gloss_en": "to cook"
-  },
-  {
-   "date": "2026-12-31",
-   "lang": "ki",
-   "name": "基库尤语",
-   "text": "rika",
-   "roman": "rika",
-   "gloss": "riika 的另一种拼写",
-   "source": "wiktionary-kaikki-cc-by-sa",
-   "type": "新增",
-   "gloss_en": "alternative spelling of riika"
-  },
-  {
-   "date": "2026-12-31",
-   "lang": "ki",
-   "name": "基库尤语",
-   "text": "kiino",
-   "roman": "kiino",
-   "gloss": "see kĩino",
-   "source": "wiktionary-kaikki-cc-by-sa",
-   "type": "新增"
-  },
-  {
-   "date": "2026-12-31",
-   "lang": "ki",
-   "name": "基库尤语",
-   "text": "iga",
-   "roman": "iga",
-   "gloss": "给出",
-   "source": "wiktionary-kaikki-cc-by-sa",
-   "type": "新增",
-   "gloss_en": "to put"
-  },
-  {
-   "date": "2026-12-31",
-   "lang": "ki",
-   "name": "基库尤语",
-   "text": "kari",
-   "roman": "kari",
-   "gloss": "some species of the family Connaraceae",
-   "source": "wiktionary-kaikki-cc-by-sa",
-   "type": "新增"
-  },
-  {
-   "date": "2026-12-31",
-   "lang": "ki",
-   "name": "基库尤语",
-   "text": "kuura",
-   "roman": "kuura",
-   "gloss": "-ura 的不定式",
-   "source": "wiktionary-kaikki-cc-by-sa",
-   "type": "新增",
-   "gloss_en": "infinitive of -ura"
-  },
-  {
-   "date": "2026-12-31",
-   "lang": "ki",
-   "name": "基库尤语",
-   "text": "kora",
-   "roman": "kora",
-   "gloss": "to find, come across",
-   "source": "wiktionary-kaikki-cc-by-sa",
-   "type": "新增"
-  },
-  {
-   "date": "2026-12-31",
-   "lang": "ki",
-   "name": "基库尤语",
-   "text": "waru",
-   "roman": "waru",
-   "gloss": "potato (of not sweet variety)",
-   "source": "wiktionary-kaikki-cc-by-sa",
-   "type": "新增"
-  },
-  {
-   "date": "2026-12-31",
-   "lang": "ki",
-   "name": "基库尤语",
-   "text": "rangi",
-   "roman": "rangi",
-   "gloss": "颜色",
-   "source": "wiktionary-kaikki-cc-by-sa",
-   "type": "新增",
-   "gloss_en": "colour"
-  },
-  {
-   "date": "2026-12-31",
-   "lang": "ki",
-   "name": "基库尤语",
-   "text": "ina",
-   "roman": "ina",
-   "gloss": "跳舞",
-   "source": "wiktionary-kaikki-cc-by-sa",
-   "type": "新增",
-   "gloss_en": "to dance"
-  },
-  {
-   "date": "2026-12-31",
-   "lang": "ki",
-   "name": "基库尤语",
-   "text": "ngoma",
-   "roman": "ngoma",
-   "gloss": "spirit of the deceased",
-   "source": "wiktionary-kaikki-cc-by-sa",
-   "type": "新增"
-  },
-  {
-   "date": "2026-12-31",
-   "lang": "ki",
-   "name": "基库尤语",
-   "text": "aga",
-   "roman": "aga",
-   "gloss": "to lack, to miss, to fail to find",
-   "source": "wiktionary-kaikki-cc-by-sa",
-   "type": "新增"
-  },
-  {
-   "date": "2026-12-31",
-   "lang": "ki",
-   "name": "基库尤语",
-   "text": "tombo",
-   "roman": "tombo",
-   "gloss": "脑部",
-   "source": "wiktionary-kaikki-cc-by-sa",
-   "type": "新增",
-   "gloss_en": "brain"
-  },
-  {
-   "date": "2026-12-31",
-   "lang": "ki",
-   "name": "基库尤语",
-   "text": "taha",
-   "roman": "taha",
-   "gloss": "to draw (water, beer, etc.)",
-   "source": "wiktionary-kaikki-cc-by-sa",
-   "type": "新增"
-  },
-  {
-   "date": "2026-12-31",
-   "lang": "ki",
-   "name": "基库尤语",
-   "text": "nyua",
-   "roman": "nyua",
-   "gloss": "喝酒",
-   "source": "wiktionary-kaikki-cc-by-sa",
-   "type": "新增",
-   "gloss_en": "to drink"
-  },
-  {
-   "date": "2026-12-31",
-   "lang": "ki",
-   "name": "基库尤语",
-   "text": "aca",
-   "roman": "aca",
-   "gloss": "没有",
-   "source": "wiktionary-kaikki-cc-by-sa",
-   "type": "新增",
-   "gloss_en": "no"
-  },
-  {
-   "date": "2026-12-31",
-   "lang": "ki",
-   "name": "基库尤语",
-   "text": "rema",
-   "roman": "rema",
-   "gloss": "to disobey",
-   "source": "wiktionary-kaikki-cc-by-sa",
-   "type": "新增"
-  },
-  {
-   "date": "2026-12-31",
-   "lang": "ki",
-   "name": "基库尤语",
-   "text": "kunya",
-   "roman": "kunya",
-   "gloss": "子",
-   "source": "wiktionary-kaikki-cc-by-sa",
-   "type": "新增",
-   "gloss_en": "to pinch"
-  },
-  {
-   "date": "2026-12-31",
-   "lang": "ki",
-   "name": "基库尤语",
-   "text": "no",
-   "roman": "no",
-   "gloss": "只有",
-   "source": "wiktionary-kaikki-cc-by-sa",
-   "type": "新增",
-   "gloss_en": "only"
-  },
-  {
-   "date": "2026-12-31",
-   "lang": "ki",
-   "name": "基库尤语",
-   "text": "no",
-   "roman": "no",
-   "gloss": "只有",
-   "source": "wiktionary-kaikki-cc-by-sa",
-   "type": "新增",
-   "gloss_en": "but"
-  },
-  {
-   "date": "2026-12-31",
-   "lang": "ki",
-   "name": "基库尤语",
-   "text": "moni",
-   "roman": "moni",
-   "gloss": "ear lobe",
-   "source": "wiktionary-kaikki-cc-by-sa",
-   "type": "新增"
-  },
-  {
-   "date": "2026-12-31",
-   "lang": "ki",
-   "name": "基库尤语",
-   "text": "kua",
-   "roman": "kua",
-   "gloss": "死亡",
-   "source": "wiktionary-kaikki-cc-by-sa",
-   "type": "新增",
-   "gloss_en": "to die"
-  },
-  {
-   "date": "2026-12-31",
-   "lang": "ki",
-   "name": "基库尤语",
-   "text": "enda",
-   "roman": "enda",
-   "gloss": "to like, to love",
-   "source": "wiktionary-kaikki-cc-by-sa",
-   "type": "新增"
-  },
-  {
-   "date": "2026-12-31",
-   "lang": "ki",
-   "name": "基库尤语",
-   "text": "rora",
-   "roman": "rora",
-   "gloss": "看到，看",
-   "source": "wiktionary-kaikki-cc-by-sa",
-   "type": "新增",
-   "gloss_en": "to see, to look"
-  },
-  {
-   "date": "2026-12-31",
-   "lang": "ki",
-   "name": "基库尤语",
-   "text": "roga",
-   "roman": "roga",
-   "gloss": "to bewitch",
-   "source": "wiktionary-kaikki-cc-by-sa",
-   "type": "新增"
-  },
-  {
-   "date": "2026-12-31",
-   "lang": "ki",
-   "name": "基库尤语",
-   "text": "cuba",
-   "roman": "cuba",
-   "gloss": "瓶子",
-   "source": "wiktionary-kaikki-cc-by-sa",
-   "type": "新增",
-   "gloss_en": "bottle"
-  },
-  {
-   "date": "2026-12-31",
-   "lang": "ki",
-   "name": "基库尤语",
-   "text": "ikoni",
-   "roman": "ikoni",
-   "gloss": "bark of tree",
-   "source": "wiktionary-kaikki-cc-by-sa",
-   "type": "新增"
-  },
-  {
-   "date": "2026-12-31",
-   "lang": "ki",
-   "name": "基库尤语",
-   "text": "ikoni",
-   "roman": "ikoni",
-   "gloss": "plural of gĩkoni",
-   "source": "wiktionary-kaikki-cc-by-sa",
-   "type": "新增"
-  },
-  {
-   "date": "2026-12-31",
-   "lang": "ki",
-   "name": "基库尤语",
-   "text": "kuuna",
-   "roman": "kuuna",
-   "gloss": "-una 的不定式",
-   "source": "wiktionary-kaikki-cc-by-sa",
-   "type": "新增",
-   "gloss_en": "infinitive of -una"
-  },
-  {
-   "date": "2026-12-31",
-   "lang": "ki",
-   "name": "基库尤语",
-   "text": "mena",
-   "roman": "mena",
-   "gloss": "to dislike, to despise",
-   "source": "wiktionary-kaikki-cc-by-sa",
-   "type": "新增"
-  },
-  {
-   "date": "2026-12-31",
-   "lang": "ki",
-   "name": "基库尤语",
-   "text": "cau",
-   "roman": "cau",
-   "gloss": "garrulity",
-   "source": "wiktionary-kaikki-cc-by-sa",
-   "type": "新增"
-  },
-  {
-   "date": "2026-12-31",
-   "lang": "ki",
-   "name": "基库尤语",
-   "text": "onga",
-   "roman": "onga",
-   "gloss": "的",
-   "source": "wiktionary-kaikki-cc-by-sa",
-   "type": "新增",
-   "gloss_en": "to suck"
-  },
-  {
-   "date": "2026-12-31",
-   "lang": "ki",
-   "name": "基库尤语",
-   "text": "cua",
-   "roman": "cua",
-   "gloss": "completely, absolutely",
-   "source": "wiktionary-kaikki-cc-by-sa",
-   "type": "新增"
-  },
-  {
-   "date": "2026-12-31",
-   "lang": "ki",
-   "name": "基库尤语",
-   "text": "cua",
-   "roman": "cua",
-   "gloss": "description of smart cutting",
-   "source": "wiktionary-kaikki-cc-by-sa",
-   "type": "新增"
-  },
-  {
-   "date": "2026-12-31",
-   "lang": "ki",
-   "name": "基库尤语",
-   "text": "cua",
-   "roman": "cua",
-   "gloss": "alternative form of cau",
-   "source": "wiktionary-kaikki-cc-by-sa",
-   "type": "新增"
-  },
-  {
-   "date": "2026-12-31",
-   "lang": "ki",
-   "name": "基库尤语",
-   "text": "hoya",
-   "roman": "hoya",
-   "gloss": "求求",
-   "source": "wiktionary-kaikki-cc-by-sa",
-   "type": "新增",
-   "gloss_en": "to ask for, to beg for"
-  },
-  {
-   "date": "2026-12-31",
-   "lang": "ki",
-   "name": "基库尤语",
-   "text": "hota",
-   "roman": "hota",
-   "gloss": "to be able, to be capable",
-   "source": "wiktionary-kaikki-cc-by-sa",
-   "type": "新增"
-  },
-  {
-   "date": "2026-12-31",
-   "lang": "ki",
-   "name": "基库尤语",
-   "text": "ndoo",
-   "roman": "ndoo",
-   "gloss": "waterbuck (Kobus ellipsiprymnus)",
-   "source": "wiktionary-kaikki-cc-by-sa",
-   "type": "新增"
-  },
-  {
-   "date": "2026-12-31",
-   "lang": "ki",
-   "name": "基库尤语",
-   "text": "ndoo",
-   "roman": "ndoo",
-   "gloss": "桶",
-   "source": "wiktionary-kaikki-cc-by-sa",
-   "type": "新增",
-   "gloss_en": "bucket, pail"
-  },
-  {
-   "date": "2026-12-31",
-   "lang": "ki",
-   "name": "基库尤语",
-   "text": "higo",
-   "roman": "higo",
-   "gloss": "脏",
-   "source": "wiktionary-kaikki-cc-by-sa",
-   "type": "新增",
-   "gloss_en": "kidney"
-  },
-  {
-   "date": "2026-12-31",
-   "lang": "ki",
-   "name": "基库尤语",
-   "text": "nyama",
-   "roman": "nyama",
-   "gloss": "肉类",
-   "source": "wiktionary-kaikki-cc-by-sa",
-   "type": "新增",
-   "gloss_en": "meat, flesh"
-  },
-  {
-   "date": "2026-12-31",
-   "lang": "ki",
-   "name": "基库尤语",
-   "text": "nyama",
-   "roman": "nyama",
-   "gloss": "肉类",
-   "source": "wiktionary-kaikki-cc-by-sa",
-   "type": "新增",
-   "gloss_en": "aardvark"
-  },
-  {
-   "date": "2026-12-31",
-   "lang": "ki",
-   "name": "基库尤语",
-   "text": "handa",
-   "roman": "handa",
-   "gloss": "to sow, to plant",
-   "source": "wiktionary-kaikki-cc-by-sa",
-   "type": "新增"
-  },
-  {
-   "date": "2026-12-31",
-   "lang": "ki",
-   "name": "基库尤语",
-   "text": "nyota",
-   "roman": "nyota",
-   "gloss": "to thirst",
-   "source": "wiktionary-kaikki-cc-by-sa",
-   "type": "新增"
-  },
-  {
-   "date": "2026-12-31",
-   "lang": "ki",
-   "name": "基库尤语",
-   "text": "nyota",
-   "roman": "nyota",
-   "gloss": "渴",
-   "source": "wiktionary-kaikki-cc-by-sa",
-   "type": "新增",
-   "gloss_en": "thirst"
-  },
-  {
-   "date": "2026-12-31",
-   "lang": "ki",
-   "name": "基库尤语",
-   "text": "nyota",
-   "roman": "nyota",
-   "gloss": "级别",
-   "source": "wiktionary-kaikki-cc-by-sa",
-   "type": "新增",
-   "gloss_en": "rank"
-  },
-  {
-   "date": "2026-12-31",
-   "lang": "ki",
-   "name": "基库尤语",
-   "text": "cira",
-   "roman": "cira",
-   "gloss": "辩论",
-   "source": "wiktionary-kaikki-cc-by-sa",
-   "type": "新增",
-   "gloss_en": "debate"
-  },
-  {
-   "date": "2026-12-31",
-   "lang": "ki",
-   "name": "基库尤语",
-   "text": "cira",
-   "roman": "cira",
-   "gloss": "辩论",
-   "source": "wiktionary-kaikki-cc-by-sa",
-   "type": "新增",
-   "gloss_en": "dispute"
-  },
-  {
-   "date": "2026-12-31",
-   "lang": "ki",
-   "name": "基库尤语",
-   "text": "haaro",
-   "roman": "haaro",
-   "gloss": "quarrel, dispute",
-   "source": "wiktionary-kaikki-cc-by-sa",
-   "type": "新增"
-  },
-  {
-   "date": "2026-12-31",
-   "lang": "ki",
-   "name": "基库尤语",
-   "text": "tura",
-   "roman": "tura",
-   "gloss": "造",
-   "source": "wiktionary-kaikki-cc-by-sa",
-   "type": "新增",
-   "gloss_en": "to forge"
   }
  ]
 }
