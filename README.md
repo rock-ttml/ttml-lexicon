@@ -7,6 +7,8 @@
 
 [TTML Editor](https://rock-ttml.github.io/ttml-editor/) 的注音词库：方言与国际语言的词表、单字读音表。工具生成注音/翻译时自动拉取合并，本地命中不调大模型、省额度；大模型补读与手动修正存本机学习词库，一键贡献歌词时注音词条自动同步到本仓库。
 
+词库网页入口：[GitHub Pages](https://rock-ttml.github.io/ttml-lexicon/) · [Cloudflare 海外入口](https://ttml-lexicon.pages.dev)（大陆直连不保证） · [大陆镜像（魔搭）](https://modelscope.cn/studios/rockdev2003/ttml-lexicon)（手动上传版，可能晚于最新版）。
+
 <!-- lexicon-auto:start -->
 ## 词库一览
 
