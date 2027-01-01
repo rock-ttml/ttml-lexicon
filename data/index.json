@@ -1,6 +1,6 @@
 {
- "generated": "2027-01-01",
- "generated_at": "2027-01-01T22:49+08:00",
+ "generated": "2027-01-02",
+ "generated_at": "2027-01-02T05:39+08:00",
  "tool": "https://rock-ttml.github.io/ttml-editor/",
  "stats": {
   "word_langs": 121,
@@ -18,7 +18,7 @@
    "char_raw_sum": 29548
   },
   "gloss_entries": 133295,
-  "recent_count": 11130,
+  "recent_count": 0,
   "expression_entries": 2053,
   "contrib_files": 1,
   "expected_langs": 46,

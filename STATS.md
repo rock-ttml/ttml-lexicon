@@ -1,6 +1,6 @@
 # 词库统计
 
-更新：2027-01-01 · [← 返回 README](README.md) · [最新抓包日志](logs/fetch/latest.md) · [Actions](https://github.com/rock-ttml/ttml-lexicon/actions/workflows/sync.yml)
+更新：2027-01-02 · [← 返回 README](README.md) · [最新抓包日志](logs/fetch/latest.md) · [Actions](https://github.com/rock-ttml/ttml-lexicon/actions/workflows/sync.yml)
 
 - 词表：117 种语言 · 159,072 条（去重）
 - 单字表：117 种语言 · 61,343 字（去重）

@@ -34,8 +34,13 @@
    "date": "2027-01-01",
    "hour": 22,
    "total": 159072
+  },
+  {
+   "date": "2027-01-02",
+   "hour": 5,
+   "total": 159072
   }
  ],
- "baseline_date": "2026-12-31",
- "baseline_total": 147942
+ "baseline_date": "2027-01-01",
+ "baseline_total": 159072
 }
