@@ -1,7 +1,7 @@
 {
  "lang": "aa",
  "name": "阿法尔语",
- "count": 145,
+ "count": 1194,
  "entries": [
   {
    "text": "tamah",
@@ -947,6 +947,6824 @@
    "source": "wiktionary-kaikki-cc-by-sa",
    "gloss": "风",
    "gloss_en": "wind"
+  },
+  {
+   "text": "M",
+   "roman": "m",
+   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）"
+  },
+  {
+   "text": "Q",
+   "roman": "q",
+   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）"
+  },
+  {
+   "text": "a",
+   "roman": "a",
+   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）"
+  },
+  {
+   "text": "b",
+   "roman": "b",
+   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）"
+  },
+  {
+   "text": "c",
+   "roman": "c",
+   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）"
+  },
+  {
+   "text": "d",
+   "roman": "d",
+   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）"
+  },
+  {
+   "text": "e",
+   "roman": "e",
+   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）"
+  },
+  {
+   "text": "f",
+   "roman": "f",
+   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）"
+  },
+  {
+   "text": "g",
+   "roman": "g",
+   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）"
+  },
+  {
+   "text": "h",
+   "roman": "h",
+   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）"
+  },
+  {
+   "text": "i",
+   "roman": "i",
+   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）"
+  },
+  {
+   "text": "j",
+   "roman": "j",
+   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）"
+  },
+  {
+   "text": "k",
+   "roman": "k",
+   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）"
+  },
+  {
+   "text": "l",
+   "roman": "l",
+   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）"
+  },
+  {
+   "text": "n",
+   "roman": "n",
+   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）"
+  },
+  {
+   "text": "o",
+   "roman": "o",
+   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）"
+  },
+  {
+   "text": "r",
+   "roman": "r",
+   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）"
+  },
+  {
+   "text": "s",
+   "roman": "s",
+   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）"
+  },
+  {
+   "text": "t",
+   "roman": "t",
+   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）"
+  },
+  {
+   "text": "u",
+   "roman": "u",
+   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）"
+  },
+  {
+   "text": "w",
+   "roman": "w",
+   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）"
+  },
+  {
+   "text": "x",
+   "roman": "x",
+   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）"
+  },
+  {
+   "text": "y",
+   "roman": "y",
+   "source": "char-table:词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）"
+  },
+  {
+   "text": "ama",
+   "roman": "ama",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "this, that, these, those (masculine; near the spoken to)"
+  },
+  {
+   "text": "tama",
+   "roman": "tama",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "this, that, these, those (feminine; near the spoken to)"
+  },
+  {
+   "text": "amah",
+   "roman": "amah",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "this, that (masculine; proximal to the spoken to)"
+  },
+  {
+   "text": "abba",
+   "roman": "abba",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "父亲",
+   "gloss_en": "father"
+  },
+  {
+   "text": "en",
+   "roman": "en",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "be, exist"
+  },
+  {
+   "text": "can",
+   "roman": "can",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "牛奶",
+   "gloss_en": "milk"
+  },
+  {
+   "text": "is",
+   "roman": "is",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "她",
+   "gloss_en": "she"
+  },
+  {
+   "text": "too",
+   "roman": "too",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "that, those (feminine)"
+  },
+  {
+   "text": "case",
+   "roman": "case",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "wave at"
+  },
+  {
+   "text": "bee",
+   "roman": "bee",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "接收",
+   "gloss_en": "to take"
+  },
+  {
+   "text": "male",
+   "roman": "male",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "maléey 的异体",
+   "gloss_en": "alternative form of maléey"
+  },
+  {
+   "text": "alo",
+   "roman": "alo",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "popcorn"
+  },
+  {
+   "text": "anu",
+   "roman": "anu",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "我",
+   "gloss_en": "I"
+  },
+  {
+   "text": "bad",
+   "roman": "bad",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "lake, sea, ocean"
+  },
+  {
+   "text": "face",
+   "roman": "face",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "煮",
+   "gloss_en": "boil"
+  },
+  {
+   "text": "heel",
+   "roman": "heel",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "cardamom"
+  },
+  {
+   "text": "baru",
+   "roman": "baru",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "子",
+   "gloss_en": "freckle"
+  },
+  {
+   "text": "sin",
+   "roman": "sin",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "ye, you"
+  },
+  {
+   "text": "bir",
+   "roman": "bir",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "昨晚",
+   "gloss_en": "last night"
+  },
+  {
+   "text": "san",
+   "roman": "san",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "鼻子",
+   "gloss_en": "nose"
+  },
+  {
+   "text": "mare",
+   "roman": "mare",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "family, relationship"
+  },
+  {
+   "text": "essere",
+   "roman": "essere",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "ask"
+  },
+  {
+   "text": "wee",
+   "roman": "wee",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "lack"
+  },
+  {
+   "text": "ah",
+   "roman": "ah",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "this, these (masculine)"
+  },
+  {
+   "text": "ni",
+   "roman": "ni",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "our"
+  },
+  {
+   "text": "ta",
+   "roman": "ta",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "this, these (feminine)"
+  },
+  {
+   "text": "ne",
+   "roman": "ne",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "we, us"
+  },
+  {
+   "text": "bus",
+   "roman": "bus",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "阴道",
+   "gloss_en": "vagina"
+  },
+  {
+   "text": "tu",
+   "roman": "tu",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "什么东西",
+   "gloss_en": "thing"
+  },
+  {
+   "text": "way",
+   "roman": "way",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "affirmative imperative singular of wée"
+  },
+  {
+   "text": "bar",
+   "roman": "bar",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "晚上",
+   "gloss_en": "night"
+  },
+  {
+   "text": "fan",
+   "roman": "fan",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "中部，中心",
+   "gloss_en": "middle, centre"
+  },
+  {
+   "text": "dari",
+   "roman": "dari",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "tapeworm"
+  },
+  {
+   "text": "mango",
+   "roman": "mango",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "be many; be much"
+  },
+  {
+   "text": "yi",
+   "roman": "yi",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "我的",
+   "gloss_en": "my"
+  },
+  {
+   "text": "gale",
+   "roman": "gale",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "角落",
+   "gloss_en": "corner"
+  },
+  {
+   "text": "mano",
+   "roman": "mano",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "生命",
+   "gloss_en": "life"
+  },
+  {
+   "text": "rob",
+   "roman": "rob",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "雨",
+   "gloss_en": "rain"
+  },
+  {
+   "text": "nee",
+   "roman": "nee",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "Full form of né"
+  },
+  {
+   "text": "baa",
+   "roman": "baa",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "apocopic form of babba"
+  },
+  {
+   "text": "ken",
+   "roman": "ken",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "他们",
+   "gloss_en": "they, them"
+  },
+  {
+   "text": "boor",
+   "roman": "boor",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "港口",
+   "gloss_en": "port, harbour"
+  },
+  {
+   "text": "ado",
+   "roman": "ado",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "产物",
+   "gloss_en": "generation"
+  },
+  {
+   "text": "ada",
+   "roman": "ada",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "disturbance, bother"
+  },
+  {
+   "text": "ale",
+   "roman": "ale",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "signifies surprise; wow!"
+  },
+  {
+   "text": "abu",
+   "roman": "abu",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "母亲叔叔",
+   "gloss_en": "maternal uncle"
+  },
+  {
+   "text": "maa",
+   "roman": "maa",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "má 的异体",
+   "gloss_en": "alternative form of má"
+  },
+  {
+   "text": "luk",
+   "roman": "luk",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "synonym of lih (“with”)"
+  },
+  {
+   "text": "wanna",
+   "roman": "wanna",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "灵魂",
+   "gloss_en": "heart"
+  },
+  {
+   "text": "ala",
+   "roman": "ala",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "animal, wild animal"
+  },
+  {
+   "text": "bun",
+   "roman": "bun",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "咖啡",
+   "gloss_en": "coffee"
+  },
+  {
+   "text": "gib",
+   "roman": "gib",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "钱包",
+   "gloss_en": "pocket"
+  },
+  {
+   "text": "data",
+   "roman": "data",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "be black"
+  },
+  {
+   "text": "albo",
+   "roman": "albo",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "囊",
+   "gloss_en": "blister"
+  },
+  {
+   "text": "lab",
+   "roman": "lab",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "side (of a body)"
+  },
+  {
+   "text": "aaker",
+   "roman": "aaker",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "aakír 的异体",
+   "gloss_en": "alternative form of aakír"
+  },
+  {
+   "text": "abaci",
+   "roman": "abaci",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "abíc 的异体",
+   "gloss_en": "alternative form of abíc"
+  },
+  {
+   "text": "ko",
+   "roman": "ko",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "thee, you"
+  },
+  {
+   "text": "le",
+   "roman": "le",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "没有",
+   "gloss_en": "have"
+  },
+  {
+   "text": "anna",
+   "roman": "anna",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "姑姑",
+   "gloss_en": "aunt"
+  },
+  {
+   "text": "guma",
+   "roman": "guma",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "vultures"
+  },
+  {
+   "text": "kondom",
+   "roman": "kondom",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "避孕套",
+   "gloss_en": "condom"
+  },
+  {
+   "text": "ali",
+   "roman": "ali",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "爬行动物",
+   "gloss_en": "reptile"
+  },
+  {
+   "text": "ma",
+   "roman": "ma",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "what? what kind of?"
+  },
+  {
+   "text": "saga",
+   "roman": "saga",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "牛",
+   "gloss_en": "cow"
+  },
+  {
+   "text": "yo",
+   "roman": "yo",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "我",
+   "gloss_en": "I, me"
+  },
+  {
+   "text": "gad",
+   "roman": "gad",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "曲子",
+   "gloss_en": "song"
+  },
+  {
+   "text": "bice",
+   "roman": "bice",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "be able to"
+  },
+  {
+   "text": "gee",
+   "roman": "gee",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "找",
+   "gloss_en": "find"
+  },
+  {
+   "text": "amo",
+   "roman": "amo",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "头",
+   "gloss_en": "head"
+  },
+  {
+   "text": "balsa",
+   "roman": "balsa",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "声誉",
+   "gloss_en": "reputation"
+  },
+  {
+   "text": "basal",
+   "roman": "basal",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "onions"
+  },
+  {
+   "text": "duma",
+   "roman": "duma",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "once upon a time"
+  },
+  {
+   "text": "kay",
+   "roman": "kay",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "自己的",
+   "gloss_en": "his"
+  },
+  {
+   "text": "wale",
+   "roman": "wale",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "可能",
+   "gloss_en": "possibility"
+  },
+  {
+   "text": "fake",
+   "roman": "fake",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "开放",
+   "gloss_en": "open"
+  },
+  {
+   "text": "ku",
+   "roman": "ku",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "thy, your"
+  },
+  {
+   "text": "inki",
+   "roman": "inki",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "genitive of iník, enék"
+  },
+  {
+   "text": "woo",
+   "roman": "woo",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "that, those (masculine)"
+  },
+  {
+   "text": "basta",
+   "roman": "basta",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "pasta"
+  },
+  {
+   "text": "ballo",
+   "roman": "ballo",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "uxorial mother-in-law"
+  },
+  {
+   "text": "barra",
+   "roman": "barra",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "女人",
+   "gloss_en": "woman"
+  },
+  {
+   "text": "karma",
+   "roman": "karma",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "autumn rainy season"
+  },
+  {
+   "text": "abur",
+   "roman": "abur",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "牛",
+   "gloss_en": "bull, ox"
+  },
+  {
+   "text": "bufo",
+   "roman": "bufo",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "camel fat"
+  },
+  {
+   "text": "lee",
+   "roman": "lee",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "水",
+   "gloss_en": "water"
+  },
+  {
+   "text": "tabu",
+   "roman": "tabu",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "过渡",
+   "gloss_en": "transition"
+  },
+  {
+   "text": "dul",
+   "roman": "dul",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "affirmative imperative singular of dulé"
+  },
+  {
+   "text": "anke",
+   "roman": "anke",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "在哪里?",
+   "gloss_en": "where?"
+  },
+  {
+   "text": "elle",
+   "roman": "elle",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "that (the one mentioned before)"
+  },
+  {
+   "text": "agat",
+   "roman": "agat",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "民族",
+   "gloss_en": "nation"
+  },
+  {
+   "text": "sola",
+   "roman": "sola",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "grill (for cooking)"
+  },
+  {
+   "text": "afa",
+   "roman": "afa",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "在外面",
+   "gloss_en": "outside"
+  },
+  {
+   "text": "ka",
+   "roman": "ka",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "he, him"
+  },
+  {
+   "text": "bakar",
+   "roman": "bakar",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "渴",
+   "gloss_en": "thirst"
+  },
+  {
+   "text": "asi",
+   "roman": "asi",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "reg (hard surface of rock in sand)"
+  },
+  {
+   "text": "mari",
+   "roman": "mari",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "mára 的异体",
+   "gloss_en": "alternative form of mára"
+  },
+  {
+   "text": "Tigre",
+   "roman": "tigre",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "Tigre people"
+  },
+  {
+   "text": "lak",
+   "roman": "lak",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "腿",
+   "gloss_en": "leg"
+  },
+  {
+   "text": "abe",
+   "roman": "abe",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "do"
+  },
+  {
+   "text": "adam",
+   "roman": "adam",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "人类",
+   "gloss_en": "human"
+  },
+  {
+   "text": "ankara",
+   "roman": "ankara",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "deprecation"
+  },
+  {
+   "text": "kalam",
+   "roman": "kalam",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "galám 的异体",
+   "gloss_en": "alternative form of galám"
+  },
+  {
+   "text": "salat",
+   "roman": "salat",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "祷告",
+   "gloss_en": "prayer"
+  },
+  {
+   "text": "toh",
+   "roman": "toh",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "that, those (feminine)"
+  },
+  {
+   "text": "num",
+   "roman": "num",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "男",
+   "gloss_en": "man, male"
+  },
+  {
+   "text": "isi",
+   "roman": "isi",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "thy own, your own"
+  },
+  {
+   "text": "acad",
+   "roman": "acad",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "星期日",
+   "gloss_en": "Sunday"
+  },
+  {
+   "text": "kooma",
+   "roman": "kooma",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "山",
+   "gloss_en": "hill"
+  },
+  {
+   "text": "aro",
+   "roman": "aro",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "bite (act of biting)"
+  },
+  {
+   "text": "sitta",
+   "roman": "sitta",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "ítta 的异体",
+   "gloss_en": "alternative form of ítta"
+  },
+  {
+   "text": "waar",
+   "roman": "waar",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "eternal life, immortality"
+  },
+  {
+   "text": "beera",
+   "roman": "beera",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "明天",
+   "gloss_en": "tomorrow"
+  },
+  {
+   "text": "bara",
+   "roman": "bara",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "sake"
+  },
+  {
+   "text": "hitta",
+   "roman": "hitta",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "ítta 的异体",
+   "gloss_en": "alternative form of ítta"
+  },
+  {
+   "text": "ganga",
+   "roman": "ganga",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "双胞胎",
+   "gloss_en": "twins"
+  },
+  {
+   "text": "maro",
+   "roman": "maro",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "组装",
+   "gloss_en": "assembly"
+  },
+  {
+   "text": "ase",
+   "roman": "ase",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "to pass the day"
+  },
+  {
+   "text": "af",
+   "roman": "af",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "嘴",
+   "gloss_en": "mouth"
+  },
+  {
+   "text": "im",
+   "roman": "im",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "什么东西",
+   "gloss_en": "thing"
+  },
+  {
+   "text": "aki",
+   "roman": "aki",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "其他",
+   "gloss_en": "other, another"
+  },
+  {
+   "text": "gira",
+   "roman": "gira",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "燃烧",
+   "gloss_en": "fire"
+  },
+  {
+   "text": "iro",
+   "roman": "iro",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "高度",
+   "gloss_en": "high"
+  },
+  {
+   "text": "santa",
+   "roman": "santa",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "包",
+   "gloss_en": "bag, sack"
+  },
+  {
+   "text": "uma",
+   "roman": "uma",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "to be bad"
+  },
+  {
+   "text": "dago",
+   "roman": "dago",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "be few"
+  },
+  {
+   "text": "cate",
+   "roman": "cate",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "帮助",
+   "gloss_en": "to help"
+  },
+  {
+   "text": "baan",
+   "roman": "baan",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "宇宙",
+   "gloss_en": "universe"
+  },
+  {
+   "text": "haan",
+   "roman": "haan",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "solitude"
+  },
+  {
+   "text": "kulli",
+   "roman": "kulli",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "每一个",
+   "gloss_en": "each, every"
+  },
+  {
+   "text": "abace",
+   "roman": "abace",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "气味，臭味",
+   "gloss_en": "smell, stink"
+  },
+  {
+   "text": "cabe",
+   "roman": "cabe",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "leave"
+  },
+  {
+   "text": "ikke",
+   "roman": "ikke",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "地方",
+   "gloss_en": "place"
+  },
+  {
+   "text": "fatta",
+   "roman": "fatta",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "感恩",
+   "gloss_en": "gratitude"
+  },
+  {
+   "text": "tet",
+   "roman": "tet",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "she, her"
+  },
+  {
+   "text": "kos",
+   "roman": "kos",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "limp, lameness"
+  },
+  {
+   "text": "yoo",
+   "roman": "yoo",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "Full form of yó"
+  },
+  {
+   "text": "egel",
+   "roman": "egel",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "docility"
+  },
+  {
+   "text": "ruga",
+   "roman": "ruga",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "male calf"
+  },
+  {
+   "text": "ossa",
+   "roman": "ossa",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "增加",
+   "gloss_en": "addition"
+  },
+  {
+   "text": "garbo",
+   "roman": "garbo",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "子",
+   "gloss_en": "thicket"
+  },
+  {
+   "text": "lactam",
+   "roman": "lactam",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "六十",
+   "gloss_en": "sixty"
+  },
+  {
+   "text": "buta",
+   "roman": "buta",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "lycanthropy"
+  },
+  {
+   "text": "kas",
+   "roman": "kas",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "advise"
+  },
+  {
+   "text": "kitab",
+   "roman": "kitab",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "书籍",
+   "gloss_en": "book"
+  },
+  {
+   "text": "inni",
+   "roman": "inni",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "myself"
+  },
+  {
+   "text": "aru",
+   "roman": "aru",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "石坑",
+   "gloss_en": "crater"
+  },
+  {
+   "text": "ida",
+   "roman": "ida",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "子",
+   "gloss_en": "ewe"
+  },
+  {
+   "text": "erre",
+   "roman": "erre",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "eerré 的异体",
+   "gloss_en": "alternative form of eerré"
+  },
+  {
+   "text": "kino",
+   "roman": "kino",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "scurvy"
+  },
+  {
+   "text": "naba",
+   "roman": "naba",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "be big"
+  },
+  {
+   "text": "bakal",
+   "roman": "bakal",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "male kid (baby goat)"
+  },
+  {
+   "text": "kum",
+   "roman": "kum",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "thine, yours"
+  },
+  {
+   "text": "mara",
+   "roman": "mara",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "人",
+   "gloss_en": "people"
+  },
+  {
+   "text": "magla",
+   "roman": "magla",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "结",
+   "gloss_en": "knot"
+  },
+  {
+   "text": "buna",
+   "roman": "buna",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "咖啡",
+   "gloss_en": "coffee"
+  },
+  {
+   "text": "barite",
+   "roman": "barite",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "learn"
+  },
+  {
+   "text": "inti",
+   "roman": "inti",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "眼睛",
+   "gloss_en": "eye"
+  },
+  {
+   "text": "madu",
+   "roman": "madu",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "male lion"
+  },
+  {
+   "text": "ardi",
+   "roman": "ardi",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "土地",
+   "gloss_en": "earth"
+  },
+  {
+   "text": "ina",
+   "roman": "ina",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "母亲",
+   "gloss_en": "mother"
+  },
+  {
+   "text": "canti",
+   "roman": "canti",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "genitive of can"
+  },
+  {
+   "text": "agur",
+   "roman": "agur",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "牛",
+   "gloss_en": "bull"
+  },
+  {
+   "text": "magan",
+   "roman": "magan",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "interdiction, prohibition"
+  },
+  {
+   "text": "wac",
+   "roman": "wac",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "寒冷",
+   "gloss_en": "coldness"
+  },
+  {
+   "text": "lih",
+   "roman": "lih",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "随着",
+   "gloss_en": "with"
+  },
+  {
+   "text": "sinni",
+   "roman": "sinni",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "让自己",
+   "gloss_en": "yourselves"
+  },
+  {
+   "text": "kalti",
+   "roman": "kalti",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "removal"
+  },
+  {
+   "text": "kinni",
+   "roman": "kinni",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "be"
+  },
+  {
+   "text": "saro",
+   "roman": "saro",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "布料",
+   "gloss_en": "cloth"
+  },
+  {
+   "text": "olu",
+   "roman": "olu",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "shrubbery"
+  },
+  {
+   "text": "wak",
+   "roman": "wak",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "有时",
+   "gloss_en": "sometimes"
+  },
+  {
+   "text": "dina",
+   "roman": "dina",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "淫乱",
+   "gloss_en": "adultery"
+  },
+  {
+   "text": "abite",
+   "roman": "abite",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "Autobenefactive form of abé"
+  },
+  {
+   "text": "abre",
+   "roman": "abre",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "后果",
+   "gloss_en": "consequence"
+  },
+  {
+   "text": "dule",
+   "roman": "dule",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "move with one's flocks to new pastures"
+  },
+  {
+   "text": "bata",
+   "roman": "bata",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "doum fruit"
+  },
+  {
+   "text": "cato",
+   "roman": "cato",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "帮助",
+   "gloss_en": "help"
+  },
+  {
+   "text": "gane",
+   "roman": "gane",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "betray"
+  },
+  {
+   "text": "orris",
+   "roman": "orris",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "ground squirrel"
+  },
+  {
+   "text": "hee",
+   "roman": "hee",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "put, place"
+  },
+  {
+   "text": "nim",
+   "roman": "nim",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "ours"
+  },
+  {
+   "text": "kantar",
+   "roman": "kantar",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "synonym of kimbíxxa"
+  },
+  {
+   "text": "kee",
+   "roman": "kee",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "and, also, including"
+  },
+  {
+   "text": "hawa",
+   "roman": "hawa",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "气候",
+   "gloss_en": "climate"
+  },
+  {
+   "text": "rade",
+   "roman": "rade",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "fall; descend"
+  },
+  {
+   "text": "anni",
+   "roman": "anni",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "什么是?",
+   "gloss_en": "which?"
+  },
+  {
+   "text": "hoba",
+   "roman": "hoba",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "exaggeration"
+  },
+  {
+   "text": "gita",
+   "roman": "gita",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "道路，路",
+   "gloss_en": "road, way, path"
+  },
+  {
+   "text": "tumme",
+   "roman": "tumme",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "elbowing; nudge; poke"
+  },
+  {
+   "text": "kabel",
+   "roman": "kabel",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "shoes, sandals"
+  },
+  {
+   "text": "karamella",
+   "roman": "karamella",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "甜蜜的糖果",
+   "gloss_en": "sweet, candy"
+  },
+  {
+   "text": "enek",
+   "roman": "enek",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "iník 的异体",
+   "gloss_en": "alternative form of iník"
+  },
+  {
+   "text": "olmo",
+   "roman": "olmo",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "enveloping, wrapping"
+  },
+  {
+   "text": "abal",
+   "roman": "abal",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "游戏",
+   "gloss_en": "game"
+  },
+  {
+   "text": "woh",
+   "roman": "woh",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "that, those (masculine)"
+  },
+  {
+   "text": "babba",
+   "roman": "babba",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "爸爸",
+   "gloss_en": "dad"
+  },
+  {
+   "text": "xin",
+   "roman": "xin",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "睡觉",
+   "gloss_en": "sleep"
+  },
+  {
+   "text": "saqal",
+   "roman": "saqal",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "长哥",
+   "gloss_en": "elder brother"
+  },
+  {
+   "text": "kafe",
+   "roman": "kafe",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "dry out"
+  },
+  {
+   "text": "gile",
+   "roman": "gile",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "刀",
+   "gloss_en": "knife"
+  },
+  {
+   "text": "manni",
+   "roman": "manni",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "synonym of anní"
+  },
+  {
+   "text": "tufo",
+   "roman": "tufo",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "spit; spittle"
+  },
+  {
+   "text": "butta",
+   "roman": "butta",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "集团",
+   "gloss_en": "group"
+  },
+  {
+   "text": "burri",
+   "roman": "burri",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "面粉",
+   "gloss_en": "flour"
+  },
+  {
+   "text": "litri",
+   "roman": "litri",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "升",
+   "gloss_en": "litre"
+  },
+  {
+   "text": "rara",
+   "roman": "rara",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "packsaddle"
+  },
+  {
+   "text": "molta",
+   "roman": "molta",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "female lion; lioness"
+  },
+  {
+   "text": "tuut",
+   "roman": "tuut",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "棉花",
+   "gloss_en": "cotton"
+  },
+  {
+   "text": "sanat",
+   "roman": "sanat",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "年",
+   "gloss_en": "year"
+  },
+  {
+   "text": "olo",
+   "roman": "olo",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "包",
+   "gloss_en": "bag, sack"
+  },
+  {
+   "text": "akat",
+   "roman": "akat",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "akátta 的异体",
+   "gloss_en": "alternative form of akátta"
+  },
+  {
+   "text": "kuta",
+   "roman": "kuta",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "雄性狗",
+   "gloss_en": "male dog"
+  },
+  {
+   "text": "isin",
+   "roman": "isin",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "ye, you (plural)"
+  },
+  {
+   "text": "masu",
+   "roman": "masu",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "厚度",
+   "gloss_en": "thickness"
+  },
+  {
+   "text": "cado",
+   "roman": "cado",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "肉类",
+   "gloss_en": "meat"
+  },
+  {
+   "text": "sanot",
+   "roman": "sanot",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "santá 的复数",
+   "gloss_en": "plural of santá"
+  },
+  {
+   "text": "kuuta",
+   "roman": "kuuta",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "kúta，kutá 的复数",
+   "gloss_en": "plural of kúta, kutá"
+  },
+  {
+   "text": "atu",
+   "roman": "atu",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "thou, you (singular)"
+  },
+  {
+   "text": "elmo",
+   "roman": "elmo",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "强度",
+   "gloss_en": "strength"
+  },
+  {
+   "text": "sute",
+   "roman": "sute",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "go out of sight"
+  },
+  {
+   "text": "suge",
+   "roman": "suge",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "remain"
+  },
+  {
+   "text": "fida",
+   "roman": "fida",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "牺牲",
+   "gloss_en": "sacrifice"
+  },
+  {
+   "text": "bussa",
+   "roman": "bussa",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "hopscotch"
+  },
+  {
+   "text": "laahi",
+   "roman": "laahi",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "subjective of laa"
+  },
+  {
+   "text": "nussi",
+   "roman": "nussi",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "半个",
+   "gloss_en": "half"
+  },
+  {
+   "text": "arhot",
+   "roman": "arhot",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "t-postpositioned form of arhó"
+  },
+  {
+   "text": "ilu",
+   "roman": "ilu",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "子",
+   "gloss_en": "twig"
+  },
+  {
+   "text": "gaso",
+   "roman": "gaso",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "paddock"
+  },
+  {
+   "text": "iba",
+   "roman": "iba",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "脚，腿",
+   "gloss_en": "foot, leg"
+  },
+  {
+   "text": "titta",
+   "roman": "titta",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "ítta 的异体",
+   "gloss_en": "alternative form of ítta"
+  },
+  {
+   "text": "lafe",
+   "roman": "lafe",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "be more intense"
+  },
+  {
+   "text": "rasu",
+   "roman": "rasu",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "territory"
+  },
+  {
+   "text": "arab",
+   "roman": "arab",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "皮肤",
+   "gloss_en": "skin"
+  },
+  {
+   "text": "wana",
+   "roman": "wana",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "calmness"
+  },
+  {
+   "text": "loyna",
+   "roman": "loyna",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "警卫",
+   "gloss_en": "guard, watch"
+  },
+  {
+   "text": "raba",
+   "roman": "raba",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "死亡",
+   "gloss_en": "death"
+  },
+  {
+   "text": "barri",
+   "roman": "barri",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "荒野",
+   "gloss_en": "wilderness"
+  },
+  {
+   "text": "kedo",
+   "roman": "kedo",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "paternal family; clan"
+  },
+  {
+   "text": "sara",
+   "roman": "sara",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "saró 的复数",
+   "gloss_en": "plural of saró"
+  },
+  {
+   "text": "birta",
+   "roman": "birta",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "金属",
+   "gloss_en": "metal"
+  },
+  {
+   "text": "koo",
+   "roman": "koo",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "Full form of kó"
+  },
+  {
+   "text": "baqla",
+   "roman": "baqla",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "业主",
+   "gloss_en": "owner"
+  },
+  {
+   "text": "barwa",
+   "roman": "barwa",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "báru 的复数",
+   "gloss_en": "plural of báru"
+  },
+  {
+   "text": "kaa",
+   "roman": "kaa",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "Full form of ká"
+  },
+  {
+   "text": "arho",
+   "roman": "arho",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "车队",
+   "gloss_en": "caravan"
+  },
+  {
+   "text": "namma",
+   "roman": "namma",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "genitive of nammáy"
+  },
+  {
+   "text": "salaamata",
+   "roman": "salaamata",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "见面",
+   "gloss_en": "goodbye"
+  },
+  {
+   "text": "gari",
+   "roman": "gari",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "giraffe (Giraffa camelopardalis)"
+  },
+  {
+   "text": "ayti",
+   "roman": "ayti",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "耳朵",
+   "gloss_en": "ear"
+  },
+  {
+   "text": "tamu",
+   "roman": "tamu",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "味道",
+   "gloss_en": "taste"
+  },
+  {
+   "text": "xiba",
+   "roman": "xiba",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "伤口",
+   "gloss_en": "scar"
+  },
+  {
+   "text": "kabir",
+   "roman": "kabir",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "教授",
+   "gloss_en": "teacher"
+  },
+  {
+   "text": "erga",
+   "roman": "erga",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "outcry"
+  },
+  {
+   "text": "kaca",
+   "roman": "kaca",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "子",
+   "gloss_en": "heap, pile"
+  },
+  {
+   "text": "gaba",
+   "roman": "gaba",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "hand, arm"
+  },
+  {
+   "text": "kusur",
+   "roman": "kusur",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "kusurá，kusrá 的复数",
+   "gloss_en": "plural of kusurá, kusrá"
+  },
+  {
+   "text": "marcaba",
+   "roman": "marcaba",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "欢迎您",
+   "gloss_en": "welcome"
+  },
+  {
+   "text": "bokol",
+   "roman": "bokol",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "bakál 的复数",
+   "gloss_en": "plural of bakál"
+  },
+  {
+   "text": "galab",
+   "roman": "galab",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "身体",
+   "gloss_en": "body"
+  },
+  {
+   "text": "gabbi",
+   "roman": "gabbi",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "南方",
+   "gloss_en": "south"
+  },
+  {
+   "text": "takke",
+   "roman": "takke",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "在这里",
+   "gloss_en": "here"
+  },
+  {
+   "text": "maca",
+   "roman": "maca",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "what? (inanimate)"
+  },
+  {
+   "text": "addo",
+   "roman": "addo",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "juvenile female camel"
+  },
+  {
+   "text": "laa",
+   "roman": "laa",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "牛",
+   "gloss_en": "cattle"
+  },
+  {
+   "text": "inna",
+   "roman": "inna",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "类似性",
+   "gloss_en": "likeness"
+  },
+  {
+   "text": "gino",
+   "roman": "gino",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "创造",
+   "gloss_en": "creation"
+  },
+  {
+   "text": "kurta",
+   "roman": "kurta",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "sharing"
+  },
+  {
+   "text": "wili",
+   "roman": "wili",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "a certain; some"
+  },
+  {
+   "text": "daro",
+   "roman": "daro",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "谷物",
+   "gloss_en": "grain"
+  },
+  {
+   "text": "illi",
+   "roman": "illi",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "羊 (羊)",
+   "gloss_en": "sheep (Ovis aries)"
+  },
+  {
+   "text": "gili",
+   "roman": "gili",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "指，大指",
+   "gloss_en": "thumb, big toe"
+  },
+  {
+   "text": "awka",
+   "roman": "awka",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "孩子",
+   "gloss_en": "boy"
+  },
+  {
+   "text": "kasal",
+   "roman": "kasal",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "charcoal"
+  },
+  {
+   "text": "rusas",
+   "roman": "rusas",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "bullets"
+  },
+  {
+   "text": "ballu",
+   "roman": "ballu",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "uxorial father-in-law"
+  },
+  {
+   "text": "raddi",
+   "roman": "raddi",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "后代",
+   "gloss_en": "descendant"
+  },
+  {
+   "text": "bool",
+   "roman": "bool",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "一百个",
+   "gloss_en": "hundred"
+  },
+  {
+   "text": "ninni",
+   "roman": "ninni",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "ourselves"
+  },
+  {
+   "text": "irga",
+   "roman": "irga",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "delegation"
+  },
+  {
+   "text": "gura",
+   "roman": "gura",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "在左边",
+   "gloss_en": "on the left"
+  },
+  {
+   "text": "sharti",
+   "roman": "sharti",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "宪章",
+   "gloss_en": "charter"
+  },
+  {
+   "text": "bodo",
+   "roman": "bodo",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "商品",
+   "gloss_en": "commodity"
+  },
+  {
+   "text": "taban",
+   "roman": "taban",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "十个",
+   "gloss_en": "ten"
+  },
+  {
+   "text": "faxe",
+   "roman": "faxe",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "想要",
+   "gloss_en": "want"
+  },
+  {
+   "text": "axa",
+   "roman": "axa",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "瘤",
+   "gloss_en": "tumor"
+  },
+  {
+   "text": "sifu",
+   "roman": "sifu",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "woodchips"
+  },
+  {
+   "text": "fule",
+   "roman": "fule",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "surpass"
+  },
+  {
+   "text": "saaku",
+   "roman": "saaku",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "日",
+   "gloss_en": "day"
+  },
+  {
+   "text": "meqe",
+   "roman": "meqe",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "be good"
+  },
+  {
+   "text": "urri",
+   "roman": "urri",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "inflection of urru:"
+  },
+  {
+   "text": "caxa",
+   "roman": "caxa",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "树木",
+   "gloss_en": "tree"
+  },
+  {
+   "text": "gaqambo",
+   "roman": "gaqambo",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "面包",
+   "gloss_en": "bread"
+  },
+  {
+   "text": "faras",
+   "roman": "faras",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "马",
+   "gloss_en": "horse"
+  },
+  {
+   "text": "almo",
+   "roman": "almo",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "waste"
+  },
+  {
+   "text": "danan",
+   "roman": "danan",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "donkey, ass (Equus asinus)"
+  },
+  {
+   "text": "darfi",
+   "roman": "darfi",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "包裹",
+   "gloss_en": "envelope"
+  },
+  {
+   "text": "mitri",
+   "roman": "mitri",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "子",
+   "gloss_en": "metre"
+  },
+  {
+   "text": "daftar",
+   "roman": "daftar",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "notebook, exercise book"
+  },
+  {
+   "text": "aamiin",
+   "roman": "aamiin",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "愿意",
+   "gloss_en": "amen"
+  },
+  {
+   "text": "erde",
+   "roman": "erde",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "run"
+  },
+  {
+   "text": "hagga",
+   "roman": "hagga",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "amazement"
+  },
+  {
+   "text": "nake",
+   "roman": "nake",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "to drink (milk)"
+  },
+  {
+   "text": "baad",
+   "roman": "baad",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "世界",
+   "gloss_en": "world"
+  },
+  {
+   "text": "qatar",
+   "roman": "qatar",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "子",
+   "gloss_en": "peas"
+  },
+  {
+   "text": "lacey",
+   "roman": "lacey",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "六个",
+   "gloss_en": "six"
+  },
+  {
+   "text": "baye",
+   "roman": "baye",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "be lost"
+  },
+  {
+   "text": "bilo",
+   "roman": "bilo",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "crescent moon"
+  },
+  {
+   "text": "sokkar",
+   "roman": "sokkar",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "糖",
+   "gloss_en": "sugar"
+  },
+  {
+   "text": "adda",
+   "roman": "adda",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "time, occasion"
+  },
+  {
+   "text": "aalat",
+   "roman": "aalat",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "instrument, tool"
+  },
+  {
+   "text": "sinam",
+   "roman": "sinam",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "人",
+   "gloss_en": "people"
+  },
+  {
+   "text": "ulmo",
+   "roman": "ulmo",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "tact"
+  },
+  {
+   "text": "furum",
+   "roman": "furum",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "烤箱",
+   "gloss_en": "oven"
+  },
+  {
+   "text": "abice",
+   "roman": "abice",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "气味，臭味",
+   "gloss_en": "smell, stink"
+  },
+  {
+   "text": "baxa",
+   "roman": "baxa",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "孩子",
+   "gloss_en": "boy"
+  },
+  {
+   "text": "qam",
+   "roman": "qam",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "apocopic form of qammí"
+  },
+  {
+   "text": "labob",
+   "roman": "labob",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "粘液",
+   "gloss_en": "mucus"
+  },
+  {
+   "text": "xamu",
+   "roman": "xamu",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "syncopic form of xaqámu"
+  },
+  {
+   "text": "alca",
+   "roman": "alca",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "childbirth of a camel"
+  },
+  {
+   "text": "comor",
+   "roman": "comor",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "tamarinds (Tamarindus indica)"
+  },
+  {
+   "text": "furunto",
+   "roman": "furunto",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "loaf of bread"
+  },
+  {
+   "text": "satta",
+   "roman": "satta",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "rejoicing"
+  },
+  {
+   "text": "ramad",
+   "roman": "ramad",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "根",
+   "gloss_en": "root"
+  },
+  {
+   "text": "buxa",
+   "roman": "buxa",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "家庭",
+   "gloss_en": "family"
+  },
+  {
+   "text": "angu",
+   "roman": "angu",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "乳腺",
+   "gloss_en": "breast"
+  },
+  {
+   "text": "kalda",
+   "roman": "kalda",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "small plain"
+  },
+  {
+   "text": "giba",
+   "roman": "giba",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "巡逻",
+   "gloss_en": "patrol"
+  },
+  {
+   "text": "alkool",
+   "roman": "alkool",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "酒精",
+   "gloss_en": "alcohol"
+  },
+  {
+   "text": "yaa",
+   "roman": "yaa",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "syncopic form of yayyá"
+  },
+  {
+   "text": "ahak",
+   "roman": "ahak",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "k-postpositioned form of áh"
+  },
+  {
+   "text": "effere",
+   "roman": "effere",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "fail; be unable to do"
+  },
+  {
+   "text": "buuk",
+   "roman": "buuk",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "书籍",
+   "gloss_en": "book"
+  },
+  {
+   "text": "digire",
+   "roman": "digire",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "玩",
+   "gloss_en": "play"
+  },
+  {
+   "text": "afur",
+   "roman": "afur",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "开始",
+   "gloss_en": "start, beginning"
+  },
+  {
+   "text": "ifu",
+   "roman": "ifu",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "灯光",
+   "gloss_en": "light"
+  },
+  {
+   "text": "abud",
+   "roman": "abud",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "贷款",
+   "gloss_en": "loan"
+  },
+  {
+   "text": "abadan",
+   "roman": "abadan",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "没有",
+   "gloss_en": "never"
+  },
+  {
+   "text": "nanu",
+   "roman": "nanu",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "我们",
+   "gloss_en": "we"
+  },
+  {
+   "text": "galbo",
+   "roman": "galbo",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "hide, skin (of cattle)"
+  },
+  {
+   "text": "umman",
+   "roman": "umman",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "总是",
+   "gloss_en": "always"
+  },
+  {
+   "text": "qasir",
+   "roman": "qasir",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "课程",
+   "gloss_en": "lesson"
+  },
+  {
+   "text": "yim",
+   "roman": "yim",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "自己的",
+   "gloss_en": "mine"
+  },
+  {
+   "text": "uli",
+   "roman": "uli",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "a certain; some"
+  },
+  {
+   "text": "gudri",
+   "roman": "gudri",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "幼虫",
+   "gloss_en": "smallpox"
+  },
+  {
+   "text": "waane",
+   "roman": "waane",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "chat, talk"
+  },
+  {
+   "text": "aana",
+   "roman": "aana",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "arrogance, pride"
+  },
+  {
+   "text": "abale",
+   "roman": "abale",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "玩",
+   "gloss_en": "play"
+  },
+  {
+   "text": "rala",
+   "roman": "rala",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "布料",
+   "gloss_en": "rag"
+  },
+  {
+   "text": "darot",
+   "roman": "darot",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "t-postpositioned form of daró"
+  },
+  {
+   "text": "ilmu",
+   "roman": "ilmu",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "bastards (illegitimate children)"
+  },
+  {
+   "text": "barti",
+   "roman": "barti",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "集团",
+   "gloss_en": "group"
+  },
+  {
+   "text": "qari",
+   "roman": "qari",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "房子",
+   "gloss_en": "house"
+  },
+  {
+   "text": "safre",
+   "roman": "safre",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "safaré 的异体",
+   "gloss_en": "alternative form of safaré"
+  },
+  {
+   "text": "naag",
+   "roman": "naag",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "报复",
+   "gloss_en": "revenge"
+  },
+  {
+   "text": "boliis",
+   "roman": "boliis",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "警方",
+   "gloss_en": "police"
+  },
+  {
+   "text": "awki",
+   "roman": "awki",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "inflection of áwka (“boy, son”):"
+  },
+  {
+   "text": "basaltu",
+   "roman": "basaltu",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "子",
+   "gloss_en": "onion"
+  },
+  {
+   "text": "ximo",
+   "roman": "ximo",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "滴滴滴",
+   "gloss_en": "tear"
+  },
+  {
+   "text": "missila",
+   "roman": "missila",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "箴言",
+   "gloss_en": "proverb"
+  },
+  {
+   "text": "dahab",
+   "roman": "dahab",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "黄金",
+   "gloss_en": "gold"
+  },
+  {
+   "text": "obol",
+   "roman": "obol",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "尘埃",
+   "gloss_en": "dust"
+  },
+  {
+   "text": "galam",
+   "roman": "galam",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "笔",
+   "gloss_en": "pen"
+  },
+  {
+   "text": "itta",
+   "roman": "itta",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "each other, one another"
+  },
+  {
+   "text": "sagaal",
+   "roman": "sagaal",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "九个",
+   "gloss_en": "nine"
+  },
+  {
+   "text": "amal",
+   "roman": "amal",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "盼望",
+   "gloss_en": "hope"
+  },
+  {
+   "text": "usun",
+   "roman": "usun",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "他们",
+   "gloss_en": "they"
+  },
+  {
+   "text": "inik",
+   "roman": "inik",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "一个",
+   "gloss_en": "one"
+  },
+  {
+   "text": "dinnit",
+   "roman": "dinnit",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "potatoes"
+  },
+  {
+   "text": "soom",
+   "roman": "soom",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "快速",
+   "gloss_en": "fast, fasting"
+  },
+  {
+   "text": "rabe",
+   "roman": "rabe",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "死亡",
+   "gloss_en": "die"
+  },
+  {
+   "text": "warru",
+   "roman": "warru",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "serpent"
+  },
+  {
+   "text": "safar",
+   "roman": "safar",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "旅行",
+   "gloss_en": "journey, trip"
+  },
+  {
+   "text": "-ime",
+   "roman": "-ime",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "Used to form passive verbs."
+  },
+  {
+   "text": "minin",
+   "roman": "minin",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "眉毛",
+   "gloss_en": "eyebrow"
+  },
+  {
+   "text": "garab",
+   "roman": "garab",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "半个",
+   "gloss_en": "half"
+  },
+  {
+   "text": "malab",
+   "roman": "malab",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "亲爱的",
+   "gloss_en": "honey"
+  },
+  {
+   "text": "buuxa",
+   "roman": "buuxa",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "皮",
+   "gloss_en": "fart"
+  },
+  {
+   "text": "dardar",
+   "roman": "dardar",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "synonym of amóyta"
+  },
+  {
+   "text": "alsa",
+   "roman": "alsa",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "月",
+   "gloss_en": "month"
+  },
+  {
+   "text": "kamri",
+   "roman": "kamri",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "酒",
+   "gloss_en": "beer"
+  },
+  {
+   "text": "gaddi",
+   "roman": "gaddi",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "genitive of gád"
+  },
+  {
+   "text": "sabti",
+   "roman": "sabti",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "星期六",
+   "gloss_en": "Saturday"
+  },
+  {
+   "text": "talaata",
+   "roman": "talaata",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "星期二",
+   "gloss_en": "Tuesday"
+  },
+  {
+   "text": "xaa",
+   "roman": "xaa",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "石头",
+   "gloss_en": "stone"
+  },
+  {
+   "text": "baabur",
+   "roman": "baabur",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "列车",
+   "gloss_en": "train"
+  },
+  {
+   "text": "kimbiro",
+   "roman": "kimbiro",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "鸟",
+   "gloss_en": "bird"
+  },
+  {
+   "text": "buyyi",
+   "roman": "buyyi",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "shallow well (for getting water)"
+  },
+  {
+   "text": "koofiyat",
+   "roman": "koofiyat",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "帽子",
+   "gloss_en": "hat"
+  },
+  {
+   "text": "amoyta",
+   "roman": "amoyta",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "king, chief, lord, sultan"
+  },
+  {
+   "text": "cerka",
+   "roman": "cerka",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "a species of crab"
+  },
+  {
+   "text": "cibix",
+   "roman": "cibix",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "mollusc shells"
+  },
+  {
+   "text": "adame",
+   "roman": "adame",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "chase, hunt"
+  },
+  {
+   "text": "luwa",
+   "roman": "luwa",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "饥饿",
+   "gloss_en": "hunger"
+  },
+  {
+   "text": "qasa",
+   "roman": "qasa",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "红色",
+   "gloss_en": "to be red"
+  },
+  {
+   "text": "usuk",
+   "roman": "usuk",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "他",
+   "gloss_en": "he"
+  },
+  {
+   "text": "aqa",
+   "roman": "aqa",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "young livestock"
+  },
+  {
+   "text": "fardi",
+   "roman": "fardi",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "枪",
+   "gloss_en": "pistol"
+  },
+  {
+   "text": "salfa",
+   "roman": "salfa",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "flavour"
+  },
+  {
+   "text": "ruddi",
+   "roman": "ruddi",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "子",
+   "gloss_en": "rice"
+  },
+  {
+   "text": "bedu",
+   "roman": "bedu",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "brand (on livestock; especially a camel)"
+  },
+  {
+   "text": "akatta",
+   "roman": "akatta",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "绳子",
+   "gloss_en": "rope"
+  },
+  {
+   "text": "lubak",
+   "roman": "lubak",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "狮子 (特拉狮子)",
+   "gloss_en": "lion (Panthera leo)"
+  },
+  {
+   "text": "bagu",
+   "roman": "bagu",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "上面",
+   "gloss_en": "above"
+  },
+  {
+   "text": "gubun",
+   "roman": "gubun",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "A very venomous black snake."
+  },
+  {
+   "text": "buun",
+   "roman": "buun",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "bún 的异体",
+   "gloss_en": "alternative form of bún"
+  },
+  {
+   "text": "kabad",
+   "roman": "kabad",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "avoidance, evasion"
+  },
+  {
+   "text": "abxa",
+   "roman": "abxa",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "半个",
+   "gloss_en": "half"
+  },
+  {
+   "text": "kabat",
+   "roman": "kabat",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "叶子 (树叶)",
+   "gloss_en": "leaf (of a tree)"
+  },
+  {
+   "text": "labha",
+   "roman": "labha",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "men"
+  },
+  {
+   "text": "ahali",
+   "roman": "ahali",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "áhli 的异体",
+   "gloss_en": "alternative form of áhli"
+  },
+  {
+   "text": "iyya",
+   "roman": "iyya",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "who? whom? (interrogative)"
+  },
+  {
+   "text": "reyta",
+   "roman": "reyta",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "she-goat"
+  },
+  {
+   "text": "niya",
+   "roman": "niya",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "wish, will"
+  },
+  {
+   "text": "adab",
+   "roman": "adab",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "adábi 的异体",
+   "gloss_en": "alternative form of adábi"
+  },
+  {
+   "text": "boco",
+   "roman": "boco",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "木材",
+   "gloss_en": "wood"
+  },
+  {
+   "text": "kontom",
+   "roman": "kontom",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "五十个",
+   "gloss_en": "fifty"
+  },
+  {
+   "text": "hida",
+   "roman": "hida",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "boastfulness"
+  },
+  {
+   "text": "lica",
+   "roman": "lica",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "genitive of lacéy, lecéy"
+  },
+  {
+   "text": "aaman",
+   "roman": "aaman",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "忠诚",
+   "gloss_en": "faithfulness"
+  },
+  {
+   "text": "aako",
+   "roman": "aako",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "calling out"
+  },
+  {
+   "text": "bosol",
+   "roman": "bosol",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "good-for-nothing"
+  },
+  {
+   "text": "iyyi",
+   "roman": "iyyi",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "subjective of íyya"
+  },
+  {
+   "text": "amri",
+   "roman": "amri",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "命令",
+   "gloss_en": "command, order"
+  },
+  {
+   "text": "kenim",
+   "roman": "kenim",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "theirs"
+  },
+  {
+   "text": "ahli",
+   "roman": "ahli",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "家庭",
+   "gloss_en": "family"
+  },
+  {
+   "text": "alemu",
+   "roman": "alemu",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "combativeness"
+  },
+  {
+   "text": "qaro",
+   "roman": "qaro",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "子",
+   "gloss_en": "spider"
+  },
+  {
+   "text": "xalu",
+   "roman": "xalu",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "结果",
+   "gloss_en": "result"
+  },
+  {
+   "text": "misli",
+   "roman": "misli",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "royalty"
+  },
+  {
+   "text": "labna",
+   "roman": "labna",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "male genitals"
+  },
+  {
+   "text": "loqo",
+   "roman": "loqo",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "昼间",
+   "gloss_en": "daytime"
+  },
+  {
+   "text": "turru",
+   "roman": "turru",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "开玩笑",
+   "gloss_en": "joke"
+  },
+  {
+   "text": "kataysa",
+   "roman": "kataysa",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "朋友",
+   "gloss_en": "friend"
+  },
+  {
+   "text": "narig",
+   "roman": "narig",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "baby male camel"
+  },
+  {
+   "text": "yayya",
+   "roman": "yayya",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "mum"
+  },
+  {
+   "text": "barteyna",
+   "roman": "barteyna",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "female student"
+  },
+  {
+   "text": "umel",
+   "roman": "umel",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "sap"
+  },
+  {
+   "text": "habbal",
+   "roman": "habbal",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "忘记",
+   "gloss_en": "forgetfulness"
+  },
+  {
+   "text": "asaaku",
+   "roman": "asaaku",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "a sáaku 的另一种拼写",
+   "gloss_en": "alternative spelling of a sáaku"
+  },
+  {
+   "text": "telfoon",
+   "roman": "telfoon",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "电话",
+   "gloss_en": "telephone"
+  },
+  {
+   "text": "Qarabi",
+   "roman": "qarabi",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "阿拉伯人",
+   "gloss_en": "Arab"
+  },
+  {
+   "text": "Faransaawi",
+   "roman": "faransaawi",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "Frenchmen, French people"
+  },
+  {
+   "text": "maleey",
+   "roman": "maleey",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "没有",
+   "gloss_en": "no"
+  },
+  {
+   "text": "dibuk",
+   "roman": "dibuk",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "独处",
+   "gloss_en": "alone"
+  },
+  {
+   "text": "yeey",
+   "roman": "yeey",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "没有",
+   "gloss_en": "yes"
+  },
+  {
+   "text": "immay",
+   "roman": "immay",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "没有",
+   "gloss_en": "but"
+  },
+  {
+   "text": "agboyta",
+   "roman": "agboyta",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "女人",
+   "gloss_en": "woman"
+  },
+  {
+   "text": "satqa",
+   "roman": "satqa",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "饥饿",
+   "gloss_en": "hunger"
+  },
+  {
+   "text": "kacuw",
+   "roman": "kacuw",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "咳",
+   "gloss_en": "cough"
+  },
+  {
+   "text": "kixa",
+   "roman": "kixa",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "咳",
+   "gloss_en": "cough"
+  },
+  {
+   "text": "boolo",
+   "roman": "boolo",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "precipice"
+  },
+  {
+   "text": "moolo",
+   "roman": "moolo",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "shave, shaving"
+  },
+  {
+   "text": "gamqe",
+   "roman": "gamqe",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "depravity"
+  },
+  {
+   "text": "buuba",
+   "roman": "buuba",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "seizure, expropriation"
+  },
+  {
+   "text": "ablaake",
+   "roman": "ablaake",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "puberty"
+  },
+  {
+   "text": "miraarib",
+   "roman": "miraarib",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "twilight, dusk"
+  },
+  {
+   "text": "dalka",
+   "roman": "dalka",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "疾病",
+   "gloss_en": "disease"
+  },
+  {
+   "text": "adlaake",
+   "roman": "adlaake",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "感染",
+   "gloss_en": "infection"
+  },
+  {
+   "text": "irba",
+   "roman": "irba",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "injection"
+  },
+  {
+   "text": "mabla",
+   "roman": "mabla",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "视力",
+   "gloss_en": "vision, sight"
+  },
+  {
+   "text": "madab",
+   "roman": "madab",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "seat, chair"
+  },
+  {
+   "text": "bomodooro",
+   "roman": "bomodooro",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "茄",
+   "gloss_en": "tomato"
+  },
+  {
+   "text": "bitamiin",
+   "roman": "bitamiin",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "维生素",
+   "gloss_en": "vitamin"
+  },
+  {
+   "text": "waame",
+   "roman": "waame",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "denigration"
+  },
+  {
+   "text": "mamqa",
+   "roman": "mamqa",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "reconciliation"
+  },
+  {
+   "text": "sasam",
+   "roman": "sasam",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "teasing"
+  },
+  {
+   "text": "manqa",
+   "roman": "manqa",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "骄傲",
+   "gloss_en": "pride"
+  },
+  {
+   "text": "awkitte",
+   "roman": "awkitte",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "áwka (“boy，son”) 的复数",
+   "gloss_en": "plural of áwka (“boy, son”)"
+  },
+  {
+   "text": "urru",
+   "roman": "urru",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "儿童",
+   "gloss_en": "children"
+  },
+  {
+   "text": "qeela",
+   "roman": "qeela",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "well (for getting water)"
+  },
+  {
+   "text": "qeeli",
+   "roman": "qeeli",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "subjective of qéela"
+  },
+  {
+   "text": "qeelitte",
+   "roman": "qeelitte",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "qéela 的复数",
+   "gloss_en": "plural of qéela"
+  },
+  {
+   "text": "qarwa",
+   "roman": "qarwa",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "qári 的复数",
+   "gloss_en": "plural of qári"
+  },
+  {
+   "text": "qeebi",
+   "roman": "qeebi",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "战争",
+   "gloss_en": "war"
+  },
+  {
+   "text": "qeebitte",
+   "roman": "qeebitte",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "qéebi 的复数",
+   "gloss_en": "plural of qéebi"
+  },
+  {
+   "text": "xaahi",
+   "roman": "xaahi",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "subjective of xaa"
+  },
+  {
+   "text": "xeet",
+   "roman": "xeet",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "xáa 的复数",
+   "gloss_en": "plural of xáa"
+  },
+  {
+   "text": "canoowa",
+   "roman": "canoowa",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "can 的复数",
+   "gloss_en": "plural of can"
+  },
+  {
+   "text": "gadoowa",
+   "roman": "gadoowa",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "gad 的复数",
+   "gloss_en": "plural of gad"
+  },
+  {
+   "text": "tayyaara",
+   "roman": "tayyaara",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "飞机",
+   "gloss_en": "airplane"
+  },
+  {
+   "text": "bustaan",
+   "roman": "bustaan",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "garden, field"
+  },
+  {
+   "text": "muqallim",
+   "roman": "muqallim",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "maqallím 的异体",
+   "gloss_en": "alternative form of maqallím"
+  },
+  {
+   "text": "makiina",
+   "roman": "makiina",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "机器",
+   "gloss_en": "machine"
+  },
+  {
+   "text": "wadar",
+   "roman": "wadar",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "goats"
+  },
+  {
+   "text": "gaalaytu",
+   "roman": "gaalaytu",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "驼",
+   "gloss_en": "camel"
+  },
+  {
+   "text": "lakqo",
+   "roman": "lakqo",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "钱",
+   "gloss_en": "money"
+  },
+  {
+   "text": "duyye",
+   "roman": "duyye",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "钱",
+   "gloss_en": "money"
+  },
+  {
+   "text": "garob",
+   "roman": "garob",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "garbó 的复数",
+   "gloss_en": "plural of garbó"
+  },
+  {
+   "text": "dabelwa",
+   "roman": "dabelwa",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "dabéela 的复数",
+   "gloss_en": "plural of dabéela"
+  },
+  {
+   "text": "qale",
+   "roman": "qale",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "mountains, hills"
+  },
+  {
+   "text": "booha",
+   "roman": "booha",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "hole, puncture"
+  },
+  {
+   "text": "wacro",
+   "roman": "wacro",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "wacaró 的异体",
+   "gloss_en": "alternative form of wacaró"
+  },
+  {
+   "text": "warkat",
+   "roman": "warkat",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "纸",
+   "gloss_en": "paper"
+  },
+  {
+   "text": "waraakit",
+   "roman": "waraakit",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "warkát 的复数",
+   "gloss_en": "plural of warkát"
+  },
+  {
+   "text": "kimbir",
+   "roman": "kimbir",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "鸟类",
+   "gloss_en": "birds"
+  },
+  {
+   "text": "eqeb",
+   "roman": "eqeb",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "acacia"
+  },
+  {
+   "text": "eqebto",
+   "roman": "eqebto",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "acacia plant"
+  },
+  {
+   "text": "qunga",
+   "roman": "qunga",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "doum palm"
+  },
+  {
+   "text": "qungayto",
+   "roman": "qungayto",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "doum palm"
+  },
+  {
+   "text": "kullum",
+   "roman": "kullum",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "鱼",
+   "gloss_en": "fish"
+  },
+  {
+   "text": "xaylo",
+   "roman": "xaylo",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "children, offspring"
+  },
+  {
+   "text": "Cabsa",
+   "roman": "cabsa",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "Ethiopian people"
+  },
+  {
+   "text": "Cabsiita",
+   "roman": "cabsiita",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "Ethiopian man"
+  },
+  {
+   "text": "Soomaali",
+   "roman": "soomaali",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "Somali people"
+  },
+  {
+   "text": "Soomaaliita",
+   "roman": "soomaaliita",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "Somali male"
+  },
+  {
+   "text": "Faransaawiita",
+   "roman": "faransaawiita",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "法国人",
+   "gloss_en": "Frenchman"
+  },
+  {
+   "text": "barseyna",
+   "roman": "barseyna",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "女教师",
+   "gloss_en": "female teacher"
+  },
+  {
+   "text": "xaagu",
+   "roman": "xaagu",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "新闻",
+   "gloss_en": "news"
+  },
+  {
+   "text": "xaafu",
+   "roman": "xaafu",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "insult, affront"
+  },
+  {
+   "text": "qaada",
+   "roman": "qaada",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "额头",
+   "gloss_en": "forehead"
+  },
+  {
+   "text": "gaanta",
+   "roman": "gaanta",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "露营场",
+   "gloss_en": "campsite"
+  },
+  {
+   "text": "biyak",
+   "roman": "biyak",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "hurt, pain"
+  },
+  {
+   "text": "gubuna",
+   "roman": "gubuna",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "寡妇",
+   "gloss_en": "widow"
+  },
+  {
+   "text": "qibina",
+   "roman": "qibina",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "guests"
+  },
+  {
+   "text": "kasab",
+   "roman": "kasab",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "管道",
+   "gloss_en": "tube, pipe"
+  },
+  {
+   "text": "rugaagi",
+   "roman": "rugaagi",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "calves"
+  },
+  {
+   "text": "rugaagiyow",
+   "roman": "rugaagiyow",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "rugaagí 的复数",
+   "gloss_en": "plural of rugaagí"
+  },
+  {
+   "text": "musaahara",
+   "roman": "musaahara",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "salary, wage"
+  },
+  {
+   "text": "baskil",
+   "roman": "baskil",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "车辆",
+   "gloss_en": "bicycle"
+  },
+  {
+   "text": "badiila",
+   "roman": "badiila",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "子",
+   "gloss_en": "shovel"
+  },
+  {
+   "text": "idoola",
+   "roman": "idoola",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "elderly, seniors"
+  },
+  {
+   "text": "idaltu",
+   "roman": "idaltu",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "老人",
+   "gloss_en": "old man"
+  },
+  {
+   "text": "idalto",
+   "roman": "idalto",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "年老妇人",
+   "gloss_en": "old woman"
+  },
+  {
+   "text": "Oroomo",
+   "roman": "oroomo",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "Oromo people"
+  },
+  {
+   "text": "Amcar",
+   "roman": "amcar",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "Amhara people"
+  },
+  {
+   "text": "kaxxa-abba",
+   "roman": "kaxxa-abba",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "祖父",
+   "gloss_en": "grandfather"
+  },
+  {
+   "text": "Qarab",
+   "roman": "qarab",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "Arabs"
+  },
+  {
+   "text": "ramid",
+   "roman": "ramid",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "ramád 的异体",
+   "gloss_en": "alternative form of ramád"
+  },
+  {
+   "text": "garci",
+   "roman": "garci",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "惊喜",
+   "gloss_en": "surprise"
+  },
+  {
+   "text": "Oroomoyta",
+   "roman": "oroomoyta",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "Oromo male"
+  },
+  {
+   "text": "Amcartu",
+   "roman": "amcartu",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "Amhara man"
+  },
+  {
+   "text": "Amcarto",
+   "roman": "amcarto",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "Amhara woman"
+  },
+  {
+   "text": "Tigreyta",
+   "roman": "tigreyta",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "Tigre male"
+  },
+  {
+   "text": "Qarabtoyta",
+   "roman": "qarabtoyta",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "Arab male"
+  },
+  {
+   "text": "Qarabtu",
+   "roman": "qarabtu",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "synonym of Qarabtóyta"
+  },
+  {
+   "text": "nariige",
+   "roman": "nariige",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "narigtó 的复数",
+   "gloss_en": "plural of narigtó"
+  },
+  {
+   "text": "lagaade",
+   "roman": "lagaade",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "lambs"
+  },
+  {
+   "text": "lagaddu",
+   "roman": "lagaddu",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "male lamb"
+  },
+  {
+   "text": "lagaddo",
+   "roman": "lagaddo",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "female lamb"
+  },
+  {
+   "text": "bakaltu",
+   "roman": "bakaltu",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "bakál 的指小形式",
+   "gloss_en": "diminutive of bakál"
+  },
+  {
+   "text": "baklo",
+   "roman": "baklo",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "bakaló 的异体",
+   "gloss_en": "alternative form of bakaló"
+  },
+  {
+   "text": "rugaytu",
+   "roman": "rugaytu",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "male calf"
+  },
+  {
+   "text": "damaaqe",
+   "roman": "damaaqe",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "baboons"
+  },
+  {
+   "text": "kaaqay",
+   "roman": "kaaqay",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "苍蝇",
+   "gloss_en": "flies"
+  },
+  {
+   "text": "kayniiqe",
+   "roman": "kayniiqe",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "蚊子",
+   "gloss_en": "mosquito"
+  },
+  {
+   "text": "qadaala",
+   "roman": "qadaala",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "gnats"
+  },
+  {
+   "text": "kullunta",
+   "roman": "kullunta",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "鱼",
+   "gloss_en": "fish"
+  },
+  {
+   "text": "qoobaari",
+   "roman": "qoobaari",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "dolphins, porpoises"
+  },
+  {
+   "text": "ceray",
+   "roman": "ceray",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "warthogs"
+  },
+  {
+   "text": "goroyya",
+   "roman": "goroyya",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "草",
+   "gloss_en": "ostrich"
+  },
+  {
+   "text": "goray",
+   "roman": "goray",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "goroyyá 的复数",
+   "gloss_en": "plural of goroyyá"
+  },
+  {
+   "text": "sarra",
+   "roman": "sarra",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "之后",
+   "gloss_en": "afterwards"
+  },
+  {
+   "text": "kasalto",
+   "roman": "kasalto",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "babul (Vachellia nilotica)"
+  },
+  {
+   "text": "comorto",
+   "roman": "comorto",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "鱼",
+   "gloss_en": "tamarind"
+  },
+  {
+   "text": "innaa",
+   "roman": "innaa",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "or (both inclusive and exclusive)"
+  },
+  {
+   "text": "saahi",
+   "roman": "saahi",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "茶",
+   "gloss_en": "tea"
+  },
+  {
+   "text": "sidiica",
+   "roman": "sidiica",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "genitive of sidóc, sidocóy"
+  },
+  {
+   "text": "affara",
+   "roman": "affara",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "genitive of feréy, faréy"
+  },
+  {
+   "text": "koona",
+   "roman": "koona",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "genitive of konóy"
+  },
+  {
+   "text": "malcina",
+   "roman": "malcina",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "malcíin 的异体",
+   "gloss_en": "alternative form of malcíin"
+  },
+  {
+   "text": "bacra",
+   "roman": "bacra",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "genitive of bacáar"
+  },
+  {
+   "text": "sagla",
+   "roman": "sagla",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "genitive of sagáal"
+  },
+  {
+   "text": "tabna",
+   "roman": "tabna",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "genitive of tában, tabán"
+  },
+  {
+   "text": "labaatanni",
+   "roman": "labaatanni",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "subjective of labaatánna"
+  },
+  {
+   "text": "iniki",
+   "roman": "iniki",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "predicative of iník"
+  },
+  {
+   "text": "nammaya",
+   "roman": "nammaya",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "predicative of nammáy"
+  },
+  {
+   "text": "sidocu",
+   "roman": "sidocu",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "predicative of sidóc"
+  },
+  {
+   "text": "fareyi",
+   "roman": "fareyi",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "predicative of faréy"
+  },
+  {
+   "text": "konoyu",
+   "roman": "konoyu",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "predicative of konóy"
+  },
+  {
+   "text": "laceyi",
+   "roman": "laceyi",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "predicative of lacéy"
+  },
+  {
+   "text": "malciini",
+   "roman": "malciini",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "predicative of malcíin"
+  },
+  {
+   "text": "bacaara",
+   "roman": "bacaara",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "predicative of bacáar"
+  },
+  {
+   "text": "sagaala",
+   "roman": "sagaala",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "predicative of sagáal"
+  },
+  {
+   "text": "tabana",
+   "roman": "tabana",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "predicative of taban"
+  },
+  {
+   "text": "soddom",
+   "roman": "soddom",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "十三",
+   "gloss_en": "thirty"
+  },
+  {
+   "text": "morootom",
+   "roman": "morootom",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "十四",
+   "gloss_en": "forty"
+  },
+  {
+   "text": "malcina-taban",
+   "roman": "malcina-taban",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "七十",
+   "gloss_en": "seventy"
+  },
+  {
+   "text": "bacra-taban",
+   "roman": "bacra-taban",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "八十",
+   "gloss_en": "eighty"
+  },
+  {
+   "text": "sagla-taban",
+   "roman": "sagla-taban",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "九十",
+   "gloss_en": "ninety"
+  },
+  {
+   "text": "alfi",
+   "roman": "alfi",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "千万",
+   "gloss_en": "thousand"
+  },
+  {
+   "text": "malyuun",
+   "roman": "malyuun",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "百万",
+   "gloss_en": "million"
+  },
+  {
+   "text": "milyaar",
+   "roman": "milyaar",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "亿万",
+   "gloss_en": "billion"
+  },
+  {
+   "text": "waqdi",
+   "roman": "waqdi",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "当",
+   "gloss_en": "when"
+  },
+  {
+   "text": "rubqi",
+   "roman": "rubqi",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "quarter, fourth"
+  },
+  {
+   "text": "figgaan",
+   "roman": "figgaan",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "glass, cup"
+  },
+  {
+   "text": "kiilo",
+   "roman": "kiilo",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "千克",
+   "gloss_en": "kilogram"
+  },
+  {
+   "text": "digloyta",
+   "roman": "digloyta",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "fragmentation"
+  },
+  {
+   "text": "catuffa",
+   "roman": "catuffa",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "decimal point"
+  },
+  {
+   "text": "hebelto",
+   "roman": "hebelto",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "no, none, not any"
+  },
+  {
+   "text": "ummaan",
+   "roman": "ummaan",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "所有，每一个",
+   "gloss_en": "all, every"
+  },
+  {
+   "text": "kidoh",
+   "roman": "kidoh",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "已经",
+   "gloss_en": "already"
+  },
+  {
+   "text": "markab",
+   "roman": "markab",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "船舶，船",
+   "gloss_en": "boat, ship"
+  },
+  {
+   "text": "ayro",
+   "roman": "ayro",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "太阳",
+   "gloss_en": "Sun"
+  },
+  {
+   "text": "kummuuqo",
+   "roman": "kummuuqo",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "拳头",
+   "gloss_en": "fist"
+  },
+  {
+   "text": "xeeru",
+   "roman": "xeeru",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "an open hand"
+  },
+  {
+   "text": "lifiq",
+   "roman": "lifiq",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "子",
+   "gloss_en": "nail"
+  },
+  {
+   "text": "kiilomitri",
+   "roman": "kiilomitri",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "公里",
+   "gloss_en": "kilometre"
+  },
+  {
+   "text": "qasbo",
+   "roman": "qasbo",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "盐",
+   "gloss_en": "salt"
+  },
+  {
+   "text": "siino",
+   "roman": "siino",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "烟草",
+   "gloss_en": "snuff"
+  },
+  {
+   "text": "sucul",
+   "roman": "sucul",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "肘部",
+   "gloss_en": "elbow"
+  },
+  {
+   "text": "cusul",
+   "roman": "cusul",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "肘部",
+   "gloss_en": "elbow"
+  },
+  {
+   "text": "koleera",
+   "roman": "koleera",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "霍乱",
+   "gloss_en": "cholera"
+  },
+  {
+   "text": "kimal",
+   "roman": "kimal",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "昨天",
+   "gloss_en": "yesterday"
+  },
+  {
+   "text": "wotti",
+   "roman": "wotti",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "that, those (very far away)"
+  },
+  {
+   "text": "laahinti",
+   "roman": "laahinti",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "蝶",
+   "gloss_en": "butterfly, moth"
+  },
+  {
+   "text": "baritto",
+   "roman": "baritto",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "教育",
+   "gloss_en": "education"
+  },
+  {
+   "text": "nagay",
+   "roman": "nagay",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "good, well"
+  },
+  {
+   "text": "mateeba",
+   "roman": "mateeba",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "saucepan"
+  },
+  {
+   "text": "xagor",
+   "roman": "xagor",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "头发",
+   "gloss_en": "hair"
+  },
+  {
+   "text": "fareen",
+   "roman": "fareen",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "brake (of a vehicle)"
+  },
+  {
+   "text": "galto",
+   "roman": "galto",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "奖励",
+   "gloss_en": "reward"
+  },
+  {
+   "text": "boodifa",
+   "roman": "boodifa",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "去年",
+   "gloss_en": "last year"
+  },
+  {
+   "text": "daktara",
+   "roman": "daktara",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "医院",
+   "gloss_en": "hospital"
+  },
+  {
+   "text": "dayla",
+   "roman": "dayla",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "护理",
+   "gloss_en": "care"
+  },
+  {
+   "text": "diriq",
+   "roman": "diriq",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "服装",
+   "gloss_en": "dress"
+  },
+  {
+   "text": "qaxa",
+   "roman": "qaxa",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "漂亮",
+   "gloss_en": "beauty"
+  },
+  {
+   "text": "kaxxam",
+   "roman": "kaxxam",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "greatly, largely"
+  },
+  {
+   "text": "sultaan",
+   "roman": "sultaan",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "苏丹",
+   "gloss_en": "sultan"
+  },
+  {
+   "text": "daboyta",
+   "roman": "daboyta",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "屋子",
+   "gloss_en": "hut"
+  },
+  {
+   "text": "baaladi",
+   "roman": "baaladi",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "桶",
+   "gloss_en": "bucket"
+  },
+  {
+   "text": "umaane",
+   "roman": "umaane",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "问题",
+   "gloss_en": "trouble"
+  },
+  {
+   "text": "maggom",
+   "roman": "maggom",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "much, very much, a lot"
+  },
+  {
+   "text": "alwa",
+   "roman": "alwa",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "ála 的复数",
+   "gloss_en": "plural of ála"
+  },
+  {
+   "text": "iyyin",
+   "roman": "iyyin",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "genitive of íyya; whose?"
+  },
+  {
+   "text": "wottih",
+   "roman": "wottih",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "that, those (very distal)"
+  },
+  {
+   "text": "maxco",
+   "roman": "maxco",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "aim, intention"
+  },
+  {
+   "text": "taama",
+   "roman": "taama",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "工作",
+   "gloss_en": "work"
+  },
+  {
+   "text": "caafat",
+   "roman": "caafat",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "neighbourhood, quarter, district"
+  },
+  {
+   "text": "qaafiyata",
+   "roman": "qaafiyata",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "predicative of qaafiyát"
+  },
+  {
+   "text": "diggah",
+   "roman": "diggah",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "确实",
+   "gloss_en": "certainly"
+  },
+  {
+   "text": "magaala",
+   "roman": "magaala",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "town, village"
+  },
+  {
+   "text": "wakri",
+   "roman": "wakri",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "鱼",
+   "gloss_en": "jackal"
+  },
+  {
+   "text": "yiimi",
+   "roman": "yiimi",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "predicative of yim"
+  },
+  {
+   "text": "niimi",
+   "roman": "niimi",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "predicative of ním"
+  },
+  {
+   "text": "kuumu",
+   "roman": "kuumu",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "predicative of kúm"
+  },
+  {
+   "text": "kayiimi",
+   "roman": "kayiimi",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "predicative of kayím"
+  },
+  {
+   "text": "tetiimi",
+   "roman": "tetiimi",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "predicative of tetím"
+  },
+  {
+   "text": "siniimi",
+   "roman": "siniimi",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "predicative of siním"
+  },
+  {
+   "text": "keniimi",
+   "roman": "keniimi",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "predicative of kením"
+  },
+  {
+   "text": "rooci",
+   "roman": "rooci",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "灵魂",
+   "gloss_en": "soul"
+  },
+  {
+   "text": "udulume",
+   "roman": "udulume",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "treat unjustly"
+  },
+  {
+   "text": "utuluke",
+   "roman": "utuluke",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "get lost, lose one's way"
+  },
+  {
+   "text": "undullume",
+   "roman": "undullume",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "Passive form of udulumé"
+  },
+  {
+   "text": "untulluke",
+   "roman": "untulluke",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "Passive form of utuluké"
+  },
+  {
+   "text": "uftuce",
+   "roman": "uftuce",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "slip"
+  },
+  {
+   "text": "unfuttuce",
+   "roman": "unfuttuce",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "Passive form of uftucé: be made to slip"
+  },
+  {
+   "text": "ifdige",
+   "roman": "ifdige",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "release"
+  },
+  {
+   "text": "infiddige",
+   "roman": "infiddige",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "Passive form of ifdigé"
+  },
+  {
+   "text": "inkile",
+   "roman": "inkile",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "mate"
+  },
+  {
+   "text": "innikille",
+   "roman": "innikille",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "Passive form of inkilé"
+  },
+  {
+   "text": "ukkuqe",
+   "roman": "ukkuqe",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "接下来",
+   "gloss_en": "pick up"
+  },
+  {
+   "text": "ubqure",
+   "roman": "ubqure",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "cultivate"
+  },
+  {
+   "text": "umubqure",
+   "roman": "umubqure",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "Passive form of ubquré"
+  },
+  {
+   "text": "ooqore",
+   "roman": "ooqore",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "隐藏",
+   "gloss_en": "hide"
+  },
+  {
+   "text": "omooqore",
+   "roman": "omooqore",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "Passive form of ooqoré"
+  },
+  {
+   "text": "oogoqe",
+   "roman": "oogoqe",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "bury"
+  },
+  {
+   "text": "omoogoqe",
+   "roman": "omoogoqe",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "Passive form of oogoqé"
+  },
+  {
+   "text": "seece",
+   "roman": "seece",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "电话",
+   "gloss_en": "call"
+  },
+  {
+   "text": "seecime",
+   "roman": "seecime",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "Passive form of seecé"
+  },
+  {
+   "text": "bixaaxe",
+   "roman": "bixaaxe",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "hinder"
+  },
+  {
+   "text": "bixaaxime",
+   "roman": "bixaaxime",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "Passive form of bixaaxé"
+  },
+  {
+   "text": "abbiime",
+   "roman": "abbiime",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "Passive form of abé"
+  },
+  {
+   "text": "cassiime",
+   "roman": "cassiime",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "Passive form of casé"
+  },
+  {
+   "text": "qassoowe",
+   "roman": "qassoowe",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "Inchoative form of qasá: become red"
+  },
+  {
+   "text": "qado",
+   "roman": "qado",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "成为白色",
+   "gloss_en": "be white"
+  },
+  {
+   "text": "qaddoowe",
+   "roman": "qaddoowe",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "Inchoative form of qadó"
+  },
+  {
+   "text": "galbabbaqini",
+   "roman": "galbabbaqini",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "be flat"
+  },
+  {
+   "text": "galbabbaqinnoowe",
+   "roman": "galbabbaqinnoowe",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "Inchoative form of galbabbaqiní"
+  },
+  {
+   "text": "xabcini",
+   "roman": "xabcini",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "to be fresh"
+  },
+  {
+   "text": "xabcinnoowe",
+   "roman": "xabcinnoowe",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "Inchoative form of xabciní"
+  },
+  {
+   "text": "kaxxa",
+   "roman": "kaxxa",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "be big"
+  },
+  {
+   "text": "uskute",
+   "roman": "uskute",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "油脂",
+   "gloss_en": "grease"
+  },
+  {
+   "text": "ussukute",
+   "roman": "ussukute",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "Autobenefactive form of uskuté"
+  },
+  {
+   "text": "usguude",
+   "roman": "usguude",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "屠杀",
+   "gloss_en": "slaughter"
+  },
+  {
+   "text": "ussuguude",
+   "roman": "ussuguude",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "Autobenefactive form of usguudé"
+  },
+  {
+   "text": "essemeqe",
+   "roman": "essemeqe",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "Autobenefactive form of eymeeqé"
+  },
+  {
+   "text": "eynebe",
+   "roman": "eynebe",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "Causative form of enbé: adopt; respect"
+  },
+  {
+   "text": "essenebbe",
+   "roman": "essenebbe",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "Autobenefactive form of eynebé"
+  },
+  {
+   "text": "ugdube",
+   "roman": "ugdube",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "accomplish"
+  },
+  {
+   "text": "usgudube",
+   "roman": "usgudube",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "Causative form of ugdubé"
+  },
+  {
+   "text": "icfide",
+   "roman": "icfide",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "memorise"
+  },
+  {
+   "text": "iscifide",
+   "roman": "iscifide",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "Causative form of icfidé"
+  },
+  {
+   "text": "eleele",
+   "roman": "eleele",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "reach"
+  },
+  {
+   "text": "eleelise",
+   "roman": "eleelise",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "Causative form of eleelé"
+  },
+  {
+   "text": "asise",
+   "roman": "asise",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "Causative form of asé"
+  },
+  {
+   "text": "yaabe",
+   "roman": "yaabe",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "talk, speak"
+  },
+  {
+   "text": "yaabise",
+   "roman": "yaabise",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "Causative form of yaabé: make speak"
+  },
+  {
+   "text": "cabsiise",
+   "roman": "cabsiise",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "Causative form of cabé"
+  },
+  {
+   "text": "faxsiise",
+   "roman": "faxsiise",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "Causative form of faxé"
+  },
+  {
+   "text": "ceele",
+   "roman": "ceele",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "类似",
+   "gloss_en": "resemble"
+  },
+  {
+   "text": "celsiise",
+   "roman": "celsiise",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "Causative form of ceelé"
+  },
+  {
+   "text": "baahe",
+   "roman": "baahe",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "带来",
+   "gloss_en": "bring"
+  },
+  {
+   "text": "bahsiise",
+   "roman": "bahsiise",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "Causative form of baahé"
+  },
+  {
+   "text": "absiise",
+   "roman": "absiise",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "Causative form of abé"
+  },
+  {
+   "text": "tuffaac",
+   "roman": "tuffaac",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "果",
+   "gloss_en": "apple"
+  },
+  {
+   "text": "isillime",
+   "roman": "isillime",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "come out safe and sound"
+  },
+  {
+   "text": "iysillime",
+   "roman": "iysillime",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "Causative form of isillimé; save"
+  },
+  {
+   "text": "offoofe",
+   "roman": "offoofe",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "relax"
+  },
+  {
+   "text": "oyfoofe",
+   "roman": "oyfoofe",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "Causative form of offoofé; to calm down"
+  },
+  {
+   "text": "obboode",
+   "roman": "obboode",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "give up hope"
+  },
+  {
+   "text": "oyboode",
+   "roman": "oyboode",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "Causative form of obboodé"
+  },
+  {
+   "text": "eyredde",
+   "roman": "eyredde",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "Causative form of erdé; chase"
+  },
+  {
+   "text": "uble",
+   "roman": "uble",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "see"
+  },
+  {
+   "text": "uybulle",
+   "roman": "uybulle",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "Causative form of ublé"
+  },
+  {
+   "text": "ixcixe",
+   "roman": "ixcixe",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "接",
+   "gloss_en": "sew"
+  },
+  {
+   "text": "ixiggile",
+   "roman": "ixiggile",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "牛奶",
+   "gloss_en": "milk"
+  },
+  {
+   "text": "eexege",
+   "roman": "eexege",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "知道",
+   "gloss_en": "know"
+  },
+  {
+   "text": "etteexege",
+   "roman": "etteexege",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "Autobenefactive form of eexegé"
+  },
+  {
+   "text": "ooqobe",
+   "roman": "ooqobe",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "饮料",
+   "gloss_en": "drink"
+  },
+  {
+   "text": "eerre",
+   "roman": "eerre",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "load; pack"
+  },
+  {
+   "text": "ottoogoqe",
+   "roman": "ottoogoqe",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "Autobenefactive form of oogoqé"
+  },
+  {
+   "text": "alayse",
+   "roman": "alayse",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "厨师",
+   "gloss_en": "cook"
+  },
+  {
+   "text": "alaysite",
+   "roman": "alaysite",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "Autobenefactive form of alaysé"
+  },
+  {
+   "text": "gexe",
+   "roman": "gexe",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "走吧",
+   "gloss_en": "go"
+  },
+  {
+   "text": "gexite",
+   "roman": "gexite",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "Autobenefactive form of gexé"
+  },
+  {
+   "text": "geyite",
+   "roman": "geyite",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "Autobenefactive form of gée"
+  },
+  {
+   "text": "weyite",
+   "roman": "weyite",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "Autobenefactive form of wée"
+  },
+  {
+   "text": "beete",
+   "roman": "beete",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "Autobenefactive form of bée"
+  },
+  {
+   "text": "argiqite",
+   "roman": "argiqite",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "Autobenefactive form of irgiqé"
+  },
+  {
+   "text": "akkite",
+   "roman": "akkite",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "Autobenefactive form of ekké"
+  },
+  {
+   "text": "amaatite",
+   "roman": "amaatite",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "Autobenefactive form of emeeté"
+  },
+  {
+   "text": "oobbe",
+   "roman": "oobbe",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "听到",
+   "gloss_en": "hear"
+  },
+  {
+   "text": "oysobbe",
+   "roman": "oysobbe",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "Causative form of oobbé"
+  },
+  {
+   "text": "eyserre",
+   "roman": "eyserre",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "Causative form of eerré: cause to pack"
+  },
+  {
+   "text": "ibbixe",
+   "roman": "ibbixe",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "陷",
+   "gloss_en": "trap"
+  },
+  {
+   "text": "iysibbixe",
+   "roman": "iysibbixe",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "Causative form of ibbixé"
+  },
+  {
+   "text": "itqite",
+   "roman": "itqite",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "curdle, clot"
+  },
+  {
+   "text": "iysitiqe",
+   "roman": "iysitiqe",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "Causative form of itqité"
+  },
+  {
+   "text": "qaddoyse",
+   "roman": "qaddoyse",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "Causative form of qaddoowé"
+  },
+  {
+   "text": "xeeri",
+   "roman": "xeeri",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "be high; long; tall"
+  },
+  {
+   "text": "exxeere",
+   "roman": "exxeere",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "Inchoative form of xeerí"
+  },
+  {
+   "text": "uxxi",
+   "roman": "uxxi",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "be short"
+  },
+  {
+   "text": "uxxuxe",
+   "roman": "uxxuxe",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "Inchoative form of uxxí"
+  },
+  {
+   "text": "intibbixe",
+   "roman": "intibbixe",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "Passive form of ibbixé"
+  },
+  {
+   "text": "ontobbe",
+   "roman": "ontobbe",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "Passive form of oobbé"
+  },
+  {
+   "text": "abbaasite",
+   "roman": "abbaasite",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "Autobenefactive form of abé"
+  },
+  {
+   "text": "fakkaasite",
+   "roman": "fakkaasite",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "Autobenefactive form of faké"
+  },
+  {
+   "text": "dodoobe",
+   "roman": "dodoobe",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "to tie, bind"
+  },
+  {
+   "text": "dodobbaasite",
+   "roman": "dodobbaasite",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "Autobenefactive form of dodoobé"
+  },
+  {
+   "text": "uybuude",
+   "roman": "uybuude",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "完整的",
+   "gloss_en": "complete"
+  },
+  {
+   "text": "unbuude",
+   "roman": "unbuude",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "Passive form of uybuudé"
+  },
+  {
+   "text": "eygerre",
+   "roman": "eygerre",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "shelter someone from the rain"
+  },
+  {
+   "text": "eykebeebe",
+   "roman": "eykebeebe",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "prepare"
+  },
+  {
+   "text": "oqamooqobe",
+   "roman": "oqamooqobe",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "Frequentative form of ooqobé"
+  },
+  {
+   "text": "oogore",
+   "roman": "oogore",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "hit, strike"
+  },
+  {
+   "text": "ogamoogore",
+   "roman": "ogamoogore",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "Frequentative form of oogoré"
+  },
+  {
+   "text": "emeete",
+   "roman": "emeete",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "come"
+  },
+  {
+   "text": "gabat",
+   "roman": "gabat",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "hand in hand with; together with"
+  },
+  {
+   "text": "gexamgexe",
+   "roman": "gexamgexe",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "Frequentative form of gexé"
+  },
+  {
+   "text": "alaysamalayse",
+   "roman": "alaysamalayse",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "Frequentative form of alaysé"
+  },
+  {
+   "text": "qasamqasa",
+   "roman": "qasamqasa",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "Frequentative form of qasá; be reddish"
+  },
+  {
+   "text": "cadoyta",
+   "roman": "cadoyta",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "piece of meat"
+  },
+  {
+   "text": "wixih",
+   "roman": "wixih",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "仍然",
+   "gloss_en": "still"
+  },
+  {
+   "text": "qaddoysite",
+   "roman": "qaddoysite",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "Autobenefactive form of qaddoysé"
+  },
+  {
+   "text": "facise",
+   "roman": "facise",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "Causative form of facé; boil"
+  },
+  {
+   "text": "facisite",
+   "roman": "facisite",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "Autobenefactive form of facisé"
+  },
+  {
+   "text": "kafise",
+   "roman": "kafise",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "Causative form of kafé"
+  },
+  {
+   "text": "kafisite",
+   "roman": "kafisite",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "Autobenefactive form of kafisé"
+  },
+  {
+   "text": "cabsiisite",
+   "roman": "cabsiisite",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "Autobenefactive form of cabsiisé"
+  },
+  {
+   "text": "faxsiisite",
+   "roman": "faxsiisite",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "Autobenefactive form of faxsiisé"
+  },
+  {
+   "text": "ifiile",
+   "roman": "ifiile",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "pick up one by one"
+  },
+  {
+   "text": "iyfiile",
+   "roman": "iyfiile",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "Causative form of ifiilé"
+  },
+  {
+   "text": "iyfiilise",
+   "roman": "iyfiilise",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "Causative form of iyfiilé"
+  },
+  {
+   "text": "uduure",
+   "roman": "uduure",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "come back; return"
+  },
+  {
+   "text": "uyduure",
+   "roman": "uyduure",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "Causative form of uduuré; bring back"
+  },
+  {
+   "text": "uyduuruse",
+   "roman": "uyduuruse",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "Causative form of uyduuré"
+  },
+  {
+   "text": "uybulluse",
+   "roman": "uybulluse",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "Causative form of uybullé"
+  },
+  {
+   "text": "maqallim",
+   "roman": "maqallim",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "教授",
+   "gloss_en": "teacher"
+  },
+  {
+   "text": "alwaggaso",
+   "roman": "alwaggaso",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "动物园",
+   "gloss_en": "zoo"
+  },
+  {
+   "text": "emeexege",
+   "roman": "emeexege",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "Passive form of eexegé"
+  },
+  {
+   "text": "oqamomooqobe",
+   "roman": "oqamomooqobe",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "Passive form of oqamooqobé"
+  },
+  {
+   "text": "ubamuble",
+   "roman": "ubamuble",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "Frequentative form of ublé"
+  },
+  {
+   "text": "ubamumbulle",
+   "roman": "ubamumbulle",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "Passive form of ubamublé"
+  },
+  {
+   "text": "casamcase",
+   "roman": "casamcase",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "Frequentative form of casé"
+  },
+  {
+   "text": "casamcassiime",
+   "roman": "casamcassiime",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "Frequentative form of cassiimé"
+  },
+  {
+   "text": "abamabe",
+   "roman": "abamabe",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "Frequentative form of abé"
+  },
+  {
+   "text": "abamabbiime",
+   "roman": "abamabbiime",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "Passive form of abamabé"
+  },
+  {
+   "text": "obbeerasiyonu",
+   "roman": "obbeerasiyonu",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "运行",
+   "gloss_en": "operation"
+  },
+  {
+   "text": "wadir",
+   "roman": "wadir",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "之后",
+   "gloss_en": "after"
+  },
+  {
+   "text": "daaco",
+   "roman": "daaco",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "尿液",
+   "gloss_en": "urine"
+  },
+  {
+   "text": "eramerde",
+   "roman": "eramerde",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "Frequentative form of erdé"
+  },
+  {
+   "text": "erameyredde",
+   "roman": "erameyredde",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "Frequentative form of eyreddé"
+  },
+  {
+   "text": "ubamuybulle",
+   "roman": "ubamuybulle",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "Causative form of ubamublé"
+  },
+  {
+   "text": "tuuristi",
+   "roman": "tuuristi",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "tourists"
+  },
+  {
+   "text": "abamabsiise",
+   "roman": "abamabsiise",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "Causative form of abamabé"
+  },
+  {
+   "text": "fakamfake",
+   "roman": "fakamfake",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "Frequentative form of faké"
+  },
+  {
+   "text": "fakamfaksiise",
+   "roman": "fakamfaksiise",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "Causative form of fakamfaké"
+  },
+  {
+   "text": "bilqa",
+   "roman": "bilqa",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "elegance"
+  },
+  {
+   "text": "exce",
+   "roman": "exce",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "现在说",
+   "gloss_en": "say"
+  },
+  {
+   "text": "haysiise",
+   "roman": "haysiise",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "Causative form of hée"
+  },
+  {
+   "text": "kabba",
+   "roman": "kabba",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "proximity"
+  },
+  {
+   "text": "taamite",
+   "roman": "taamite",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "工作",
+   "gloss_en": "work"
+  },
+  {
+   "text": "boddina",
+   "roman": "boddina",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "牙",
+   "gloss_en": "tooth"
+  },
+  {
+   "text": "yab",
+   "roman": "yab",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "谈话",
+   "gloss_en": "conversation"
+  },
+  {
+   "text": "kataf",
+   "roman": "kataf",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "nastiness"
+  },
+  {
+   "text": "qolla",
+   "roman": "qolla",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "A cavern by a riverbank or lake."
+  },
+  {
+   "text": "irgiqe",
+   "roman": "irgiqe",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "cut down"
+  },
+  {
+   "text": "haade",
+   "roman": "haade",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "飞翔",
+   "gloss_en": "fly"
+  },
+  {
+   "text": "ekke",
+   "roman": "ekke",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "become"
+  },
+  {
+   "text": "usuule",
+   "roman": "usuule",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "笑",
+   "gloss_en": "laugh"
+  },
+  {
+   "text": "okme",
+   "roman": "okme",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "吃饭",
+   "gloss_en": "eat"
+  },
+  {
+   "text": "ecee",
+   "roman": "ecee",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "give"
+  },
+  {
+   "text": "soole",
+   "roman": "soole",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "站立",
+   "gloss_en": "to stand"
+  },
+  {
+   "text": "gadda",
+   "roman": "gadda",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "财富",
+   "gloss_en": "wealth"
+  },
+  {
+   "text": "saare",
+   "roman": "saare",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "赞美歌",
+   "gloss_en": "song of praise"
+  },
+  {
+   "text": "talafoon",
+   "roman": "talafoon",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "télfoon 的异体",
+   "gloss_en": "alternative form of télfoon"
+  },
+  {
+   "text": "alkumeena",
+   "roman": "alkumeena",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "synonym of qibná"
+  },
+  {
+   "text": "duude",
+   "roman": "duude",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "be able to"
+  },
+  {
+   "text": "qayso",
+   "roman": "qayso",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "草",
+   "gloss_en": "grass"
+  },
+  {
+   "text": "raare",
+   "roman": "raare",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "intend to"
+  },
+  {
+   "text": "xaaxe",
+   "roman": "xaaxe",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "intend to"
+  },
+  {
+   "text": "aado",
+   "roman": "aado",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "产物",
+   "gloss_en": "generation"
+  },
+  {
+   "text": "aadoodi",
+   "roman": "aadoodi",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "aadó 的复数",
+   "gloss_en": "plural of aadó"
+  },
+  {
+   "text": "aakam",
+   "roman": "aakam",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "引入",
+   "gloss_en": "introduction"
+  },
+  {
+   "text": "aakir",
+   "roman": "aakir",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "结束",
+   "gloss_en": "end, finish"
+  },
+  {
+   "text": "aakooka",
+   "roman": "aakooka",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "aakó 的复数",
+   "gloss_en": "plural of aakó"
+  },
+  {
+   "text": "aakumale",
+   "roman": "aakumale",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "precedence"
+  },
+  {
+   "text": "aalam",
+   "roman": "aalam",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "assent, agreement"
+  },
+  {
+   "text": "aaloota",
+   "roman": "aaloota",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "aalát 的复数",
+   "gloss_en": "plural of aalát"
+  },
+  {
+   "text": "aqakkan",
+   "roman": "aqakkan",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "试图",
+   "gloss_en": "attempt"
+  },
+  {
+   "text": "aqan",
+   "roman": "aqan",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "frogs, toads"
+  },
+  {
+   "text": "aqantu",
+   "roman": "aqantu",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "青",
+   "gloss_en": "frog, toad"
+  },
+  {
+   "text": "aqantibaxa",
+   "roman": "aqantibaxa",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "子",
+   "gloss_en": "tadpole"
+  },
+  {
+   "text": "aqto",
+   "roman": "aqto",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "whimper, sob"
+  },
+  {
+   "text": "abaare",
+   "roman": "abaare",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "诅咒",
+   "gloss_en": "curse"
+  },
+  {
+   "text": "abaareyna",
+   "roman": "abaareyna",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "curser"
+  },
+  {
+   "text": "abaaro",
+   "roman": "abaaro",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "诅咒",
+   "gloss_en": "curse"
+  },
+  {
+   "text": "abaaroli",
+   "roman": "abaaroli",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "evil man"
+  },
+  {
+   "text": "abaaroleela",
+   "roman": "abaaroleela",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "abaaró 的复数",
+   "gloss_en": "plural of abaaró"
+  },
+  {
+   "text": "abqa",
+   "roman": "abqa",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "spring (of water)"
+  },
+  {
+   "text": "abooqa",
+   "roman": "abooqa",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "abqá 的复数",
+   "gloss_en": "plural of abqá"
+  },
+  {
+   "text": "abooqi",
+   "roman": "abooqi",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "abqá 的复数",
+   "gloss_en": "plural of abqá"
+  },
+  {
+   "text": "abbobti",
+   "roman": "abbobti",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "abbá 的复数",
+   "gloss_en": "plural of abbá"
+  },
+  {
+   "text": "abbaahiye",
+   "roman": "abbaahiye",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "crawl"
+  },
+  {
+   "text": "abbadabqis",
+   "roman": "abbadabqis",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "night heron (Nycticorax nycticorax)"
+  },
+  {
+   "text": "abbowtan",
+   "roman": "abbowtan",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "权威",
+   "gloss_en": "authority"
+  },
+  {
+   "text": "abeesa",
+   "roman": "abeesa",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "venomous snake"
+  },
+  {
+   "text": "abeesas",
+   "roman": "abeesas",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "abeesá 的复数",
+   "gloss_en": "plural of abeesá"
+  },
+  {
+   "text": "abeesos",
+   "roman": "abeesos",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "abeesá 的复数",
+   "gloss_en": "plural of abeesá"
+  },
+  {
+   "text": "abeyna",
+   "roman": "abeyna",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "行为者",
+   "gloss_en": "doer"
+  },
+  {
+   "text": "abic",
+   "roman": "abic",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "stink, stench, reek"
+  },
+  {
+   "text": "abicleela",
+   "roman": "abicleela",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "abiclé 的复数",
+   "gloss_en": "plural of abiclé"
+  },
+  {
+   "text": "abiica",
+   "roman": "abiica",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "abáci 的复数",
+   "gloss_en": "plural of abáci"
+  },
+  {
+   "text": "abicle",
+   "roman": "abicle",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "smelly woman"
+  },
+  {
+   "text": "abicli",
+   "roman": "abicli",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "smelly man"
+  },
+  {
+   "text": "abina",
+   "roman": "abina",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "工作",
+   "gloss_en": "work"
+  },
+  {
+   "text": "abni",
+   "roman": "abni",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "abína 的复数",
+   "gloss_en": "plural of abína"
+  },
+  {
+   "text": "aboyya",
+   "roman": "aboyya",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "祖母",
+   "gloss_en": "grandmother"
+  },
+  {
+   "text": "aboyyay",
+   "roman": "aboyyay",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "aboyyá 的复数",
+   "gloss_en": "plural of aboyyá"
+  },
+  {
+   "text": "abreera",
+   "roman": "abreera",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "abré 的复数",
+   "gloss_en": "plural of abré"
+  },
+  {
+   "text": "abrik",
+   "roman": "abrik",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "水器",
+   "gloss_en": "kettle"
+  },
+  {
+   "text": "abaarik",
+   "roman": "abaarik",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "abrík 的复数",
+   "gloss_en": "plural of abrík"
+  },
+  {
+   "text": "abriika",
+   "roman": "abriika",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "abrík 的复数",
+   "gloss_en": "plural of abrík"
+  },
+  {
+   "text": "absuma",
+   "roman": "absuma",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "sororal nephew (son of one's sister)"
+  },
+  {
+   "text": "abuusa",
+   "roman": "abuusa",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "absuma 的复数",
+   "gloss_en": "plural of absuma"
+  },
+  {
+   "text": "abuudutte",
+   "roman": "abuudutte",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "abúd 的复数",
+   "gloss_en": "plural of abúd"
+  },
+  {
+   "text": "aburwa",
+   "roman": "aburwa",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "abúr 的复数",
+   "gloss_en": "plural of abúr"
+  },
+  {
+   "text": "awra",
+   "roman": "awra",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "abúr 的复数",
+   "gloss_en": "plural of abúr"
+  },
+  {
+   "text": "abuuritte",
+   "roman": "abuuritte",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "abúr 的复数",
+   "gloss_en": "plural of abúr"
+  },
+  {
+   "text": "abuudute",
+   "roman": "abuudute",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "lend, credit"
+  },
+  {
+   "text": "abuuri",
+   "roman": "abuuri",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "spiderling (Boerhavia)"
+  },
+  {
+   "text": "abuuru",
+   "roman": "abuuru",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "寄生虫",
+   "gloss_en": "parasite"
+  },
+  {
+   "text": "abuurite",
+   "roman": "abuurite",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "parasitise"
+  },
+  {
+   "text": "abuuruse",
+   "roman": "abuuruse",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "desert (a house)"
+  },
+  {
+   "text": "abalite",
+   "roman": "abalite",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "Autobenefactive form of abalé"
+  },
+  {
+   "text": "abalise",
+   "roman": "abalise",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "Causative form of abalé"
+  },
+  {
+   "text": "abalsiise",
+   "roman": "abalsiise",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "Causative form of abalisé"
+  },
+  {
+   "text": "adabi",
+   "roman": "adabi",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "politeness, good manners"
+  },
+  {
+   "text": "adban",
+   "roman": "adban",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "季节",
+   "gloss_en": "season"
+  },
+  {
+   "text": "adbaanooni",
+   "roman": "adbaanooni",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "ádban 的复数",
+   "gloss_en": "plural of ádban"
+  },
+  {
+   "text": "adbaanitte",
+   "roman": "adbaanitte",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "ádban 的复数",
+   "gloss_en": "plural of ádban"
+  },
+  {
+   "text": "adday",
+   "roman": "adday",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "hides, skins (of cows or camels)"
+  },
+  {
+   "text": "addaytu",
+   "roman": "addaytu",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "skin, hide (of a cow or camel)"
+  },
+  {
+   "text": "addaytitte",
+   "roman": "addaytitte",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "ádday 的复数",
+   "gloss_en": "plural of ádday"
+  },
+  {
+   "text": "addoy",
+   "roman": "addoy",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "ádday 的复数",
+   "gloss_en": "plural of ádday"
+  },
+  {
+   "text": "addooda",
+   "roman": "addooda",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "addó 的复数",
+   "gloss_en": "plural of addó"
+  },
+  {
+   "text": "addunya",
+   "roman": "addunya",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "世界",
+   "gloss_en": "world"
+  },
+  {
+   "text": "adoyla",
+   "roman": "adoyla",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "genet"
+  },
+  {
+   "text": "adoylitte",
+   "roman": "adoylitte",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "adóyla 的复数",
+   "gloss_en": "plural of adóyla"
+  },
+  {
+   "text": "axca",
+   "roman": "axca",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "back, spine"
+  },
+  {
+   "text": "axooca",
+   "roman": "axooca",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "áxca 的复数",
+   "gloss_en": "plural of áxca"
+  },
+  {
+   "text": "afitte",
+   "roman": "afitte",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "áf 的复数",
+   "gloss_en": "plural of áf"
+  },
+  {
+   "text": "afoofa",
+   "roman": "afoofa",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "áf 的复数",
+   "gloss_en": "plural of áf"
+  },
+  {
+   "text": "afoofi",
+   "roman": "afoofi",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "áf 的复数",
+   "gloss_en": "plural of áf"
+  },
+  {
+   "text": "abcitte",
+   "roman": "abcitte",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "abáci 的复数",
+   "gloss_en": "plural of abáci"
+  },
+  {
+   "text": "abaaca",
+   "roman": "abaaca",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "abáci 的复数",
+   "gloss_en": "plural of abáci"
+  },
+  {
+   "text": "abooca",
+   "roman": "abooca",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "abáci 的复数",
+   "gloss_en": "plural of abáci"
+  },
+  {
+   "text": "abboobi",
+   "roman": "abboobi",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "abbá 的复数",
+   "gloss_en": "plural of abbá"
+  },
+  {
+   "text": "haasaw",
+   "roman": "haasaw",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "conversation, chat"
+  },
+  {
+   "text": "haasawe",
+   "roman": "haasawe",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "engage in a conversation"
+  },
+  {
+   "text": "alluwwa",
+   "roman": "alluwwa",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "ála 的复数",
+   "gloss_en": "plural of ála"
+  },
+  {
+   "text": "alooli",
+   "roman": "alooli",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "alá 的复数",
+   "gloss_en": "plural of alá"
+  },
+  {
+   "text": "nargo",
+   "roman": "nargo",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "baby female camel"
+  },
+  {
+   "text": "nariiga",
+   "roman": "nariiga",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "narig 的复数",
+   "gloss_en": "plural of narig"
+  },
+  {
+   "text": "gaaliyow",
+   "roman": "gaaliyow",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "gaalá 的复数",
+   "gloss_en": "plural of gaalá"
+  },
+  {
+   "text": "agaaba",
+   "roman": "agaaba",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "妇女",
+   "gloss_en": "women"
+  },
+  {
+   "text": "agattina",
+   "roman": "agattina",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "国籍",
+   "gloss_en": "nationality"
+  },
+  {
+   "text": "agattino",
+   "roman": "agattino",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "国家主义",
+   "gloss_en": "nationalism"
+  },
+  {
+   "text": "agattinaytu",
+   "roman": "agattinaytu",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "民族主义者",
+   "gloss_en": "nationalist"
+  },
+  {
+   "text": "alsitte",
+   "roman": "alsitte",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "álsa 的复数",
+   "gloss_en": "plural of álsa"
+  },
+  {
+   "text": "aloosa",
+   "roman": "aloosa",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "álsa 的复数",
+   "gloss_en": "plural of álsa"
+  },
+  {
+   "text": "alsoosi",
+   "roman": "alsoosi",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "alsá 的复数",
+   "gloss_en": "plural of alsá"
+  },
+  {
+   "text": "alsali",
+   "roman": "alsali",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "alsá 的复数",
+   "gloss_en": "plural of alsá"
+  },
+  {
+   "text": "joografi",
+   "roman": "joografi",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "地理",
+   "gloss_en": "geography"
+  },
+  {
+   "text": "olaali",
+   "roman": "olaali",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "oló 的复数",
+   "gloss_en": "plural of oló"
+  },
+  {
+   "text": "inaani",
+   "roman": "inaani",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "iná 的复数",
+   "gloss_en": "plural of iná"
+  },
+  {
+   "text": "inonti",
+   "roman": "inonti",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "iná 的复数",
+   "gloss_en": "plural of iná"
+  },
+  {
+   "text": "qammi",
+   "roman": "qammi",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "父亲的叔叔",
+   "gloss_en": "paternal uncle"
+  },
+  {
+   "text": "qammitte",
+   "roman": "qammitte",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "qámmi 的复数",
+   "gloss_en": "plural of qámmi"
+  },
+  {
+   "text": "qaleyta",
+   "roman": "qaleyta",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "山，山丘",
+   "gloss_en": "mountain, hill"
+  },
+  {
+   "text": "qalwa",
+   "roman": "qalwa",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "qalé 的复数",
+   "gloss_en": "plural of qalé"
+  },
+  {
+   "text": "qalelwa",
+   "roman": "qalelwa",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "qalé 的复数",
+   "gloss_en": "plural of qalé"
+  },
+  {
+   "text": "qaleela",
+   "roman": "qaleela",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "qalé 的复数",
+   "gloss_en": "plural of qalé"
+  },
+  {
+   "text": "anguuga",
+   "roman": "anguuga",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "angú 的复数",
+   "gloss_en": "plural of angú"
+  },
+  {
+   "text": "maaqo",
+   "roman": "maaqo",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "食物，餐饮",
+   "gloss_en": "food, meal"
+  },
+  {
+   "text": "wadaariyoowa",
+   "roman": "wadaariyoowa",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "wadár 的复数",
+   "gloss_en": "plural of wadár"
+  },
+  {
+   "text": "caanowa",
+   "roman": "caanowa",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "cán 的复数",
+   "gloss_en": "plural of cán"
+  },
+  {
+   "text": "canoona",
+   "roman": "canoona",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "cán 的复数",
+   "gloss_en": "plural of cán"
+  },
+  {
+   "text": "gaditte",
+   "roman": "gaditte",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "gad 的复数",
+   "gloss_en": "plural of gad"
+  },
+  {
+   "text": "gadooda",
+   "roman": "gadooda",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "gad 的复数",
+   "gloss_en": "plural of gad"
+  },
+  {
+   "text": "dacare",
+   "roman": "dacare",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "go out to seek grazing"
+  },
+  {
+   "text": "garbol",
+   "roman": "garbol",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "l-postpositioned form of garbó"
+  },
+  {
+   "text": "xaleyna",
+   "roman": "xaleyna",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "家庭",
+   "gloss_en": "parents"
+  },
+  {
+   "text": "urritte",
+   "roman": "urritte",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "úrru 的复数",
+   "gloss_en": "plural of úrru"
+  },
+  {
+   "text": "urruuteeta",
+   "roman": "urruuteeta",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "úrru 的复数",
+   "gloss_en": "plural of úrru"
+  },
+  {
+   "text": "barise",
+   "roman": "barise",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "Causative form of barité: teach"
+  },
+  {
+   "text": "buxal",
+   "roman": "buxal",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "l-postpositioned form of buxá"
+  },
+  {
+   "text": "migaq",
+   "roman": "migaq",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "名称",
+   "gloss_en": "name"
+  },
+  {
+   "text": "migaqwa",
+   "roman": "migaqwa",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "migáq 的复数",
+   "gloss_en": "plural of migáq"
+  },
+  {
+   "text": "migaaqiyoowa",
+   "roman": "migaaqiyoowa",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "migáq 的复数",
+   "gloss_en": "plural of migáq"
+  },
+  {
+   "text": "dananitte",
+   "roman": "dananitte",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "danán 的复数",
+   "gloss_en": "plural of danán"
+  },
+  {
+   "text": "dananwa",
+   "roman": "dananwa",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "danán 的复数",
+   "gloss_en": "plural of danán"
+  },
+  {
+   "text": "danoona",
+   "roman": "danoona",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "danán 的复数",
+   "gloss_en": "plural of danán"
+  },
+  {
+   "text": "qafar",
+   "roman": "qafar",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "Afar people"
+  },
+  {
+   "text": "qafarto",
+   "roman": "qafarto",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "Afar woman"
+  },
+  {
+   "text": "qafartu",
+   "roman": "qafartu",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "Afar man"
+  },
+  {
+   "text": "illitte",
+   "roman": "illitte",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "ílli 的复数",
+   "gloss_en": "plural of ílli"
+  },
+  {
+   "text": "maruw",
+   "roman": "maruw",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "ram"
+  },
+  {
+   "text": "marwa",
+   "roman": "marwa",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "marúw 的复数",
+   "gloss_en": "plural of marúw"
+  },
+  {
+   "text": "gilwa",
+   "roman": "gilwa",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "gíli 的复数",
+   "gloss_en": "plural of gíli"
+  },
+  {
+   "text": "baritteeta",
+   "roman": "baritteeta",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "báru 的复数",
+   "gloss_en": "plural of báru"
+  },
+  {
+   "text": "ciin",
+   "roman": "ciin",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "过敏",
+   "gloss_en": "allergy"
+  },
+  {
+   "text": "ciinwa",
+   "roman": "ciinwa",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "cíin 的复数",
+   "gloss_en": "plural of cíin"
+  },
+  {
+   "text": "ibitte",
+   "roman": "ibitte",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "íba 的复数",
+   "gloss_en": "plural of íba"
+  },
+  {
+   "text": "ibaabu",
+   "roman": "ibaabu",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "íba 的复数",
+   "gloss_en": "plural of íba"
+  },
+  {
+   "text": "xaagitte",
+   "roman": "xaagitte",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "xáagu 的复数",
+   "gloss_en": "plural of xáagu"
+  },
+  {
+   "text": "xaafitte",
+   "roman": "xaafitte",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "xáafu 的复数",
+   "gloss_en": "plural of xáafu"
+  },
+  {
+   "text": "barteynitte",
+   "roman": "barteynitte",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "barteyna 的复数",
+   "gloss_en": "plural of barteyna"
+  },
+  {
+   "text": "kabellaali",
+   "roman": "kabellaali",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "kabellá 的复数",
+   "gloss_en": "plural of kabellá"
+  },
+  {
+   "text": "gexso",
+   "roman": "gexso",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "进展",
+   "gloss_en": "progress"
+  },
+  {
+   "text": "cayso",
+   "roman": "cayso",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "尿液",
+   "gloss_en": "urine"
+  },
+  {
+   "text": "wanxef",
+   "roman": "wanxef",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "slings, slingshots"
+  },
+  {
+   "text": "wanxefta",
+   "roman": "wanxefta",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "sling, slingshot"
+  },
+  {
+   "text": "wanxeftitte",
+   "roman": "wanxeftitte",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "wanxéf 的复数",
+   "gloss_en": "plural of wanxéf"
+  },
+  {
+   "text": "gayran",
+   "roman": "gayran",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "rain clouds"
+  },
+  {
+   "text": "gayrantu",
+   "roman": "gayrantu",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "rain cloud"
+  },
+  {
+   "text": "gayroona",
+   "roman": "gayroona",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "gáyran 的复数",
+   "gloss_en": "plural of gáyran"
+  },
+  {
+   "text": "qaday",
+   "roman": "qaday",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "toothbrush trees (Salvadora persica)"
+  },
+  {
+   "text": "qadayto",
+   "roman": "qadayto",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "toothbrush tree (Salvadora persica)"
+  },
+  {
+   "text": "qanay",
+   "roman": "qanay",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "虫",
+   "gloss_en": "locusts"
+  },
+  {
+   "text": "qanaytu",
+   "roman": "qanaytu",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "虫",
+   "gloss_en": "locust"
+  },
+  {
+   "text": "qanaytitte",
+   "roman": "qanaytitte",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "qánay 的复数",
+   "gloss_en": "plural of qánay"
+  },
+  {
+   "text": "barritte",
+   "roman": "barritte",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "bárri 的复数",
+   "gloss_en": "plural of bárri"
+  },
+  {
+   "text": "radditte",
+   "roman": "radditte",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "ráddi 的复数",
+   "gloss_en": "plural of ráddi"
+  },
+  {
+   "text": "amooma",
+   "roman": "amooma",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "amó 的复数",
+   "gloss_en": "plural of amó"
+  },
+  {
+   "text": "coox",
+   "roman": "coox",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "caxá 的复数",
+   "gloss_en": "plural of caxá"
+  },
+  {
+   "text": "duulitte",
+   "roman": "duulitte",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "dúl 的复数",
+   "gloss_en": "plural of dúl"
+  },
+  {
+   "text": "bartikimbiro",
+   "roman": "bartikimbiro",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "蝙蝠",
+   "gloss_en": "bat"
+  },
+  {
+   "text": "bartikimbir",
+   "roman": "bartikimbir",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "bats"
+  },
+  {
+   "text": "baritte",
+   "roman": "baritte",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "bár 的复数",
+   "gloss_en": "plural of bár"
+  },
+  {
+   "text": "lelwa",
+   "roman": "lelwa",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "lée 的复数",
+   "gloss_en": "plural of lée"
+  },
+  {
+   "text": "derre",
+   "roman": "derre",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "darré 的异体",
+   "gloss_en": "alternative form of darré"
+  },
+  {
+   "text": "buyi",
+   "roman": "buyi",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "búyyi 的异体",
+   "gloss_en": "alternative form of búyyi"
+  },
+  {
+   "text": "buyya",
+   "roman": "buyya",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "búyyi，búyi 的复数",
+   "gloss_en": "plural of búyyi, búyi"
+  },
+  {
+   "text": "buyyaaya",
+   "roman": "buyyaaya",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "búyyi，búyi 的复数",
+   "gloss_en": "plural of búyyi, búyi"
+  },
+  {
+   "text": "ceraytu",
+   "roman": "ceraytu",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "鱼",
+   "gloss_en": "warthog"
+  },
+  {
+   "text": "ceraytitte",
+   "roman": "ceraytitte",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "céray 的复数",
+   "gloss_en": "plural of céray"
+  },
+  {
+   "text": "qelwa",
+   "roman": "qelwa",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "qéela 的复数",
+   "gloss_en": "plural of qéela"
+  },
+  {
+   "text": "goroy",
+   "roman": "goroy",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "goroyyá 的复数",
+   "gloss_en": "plural of goroyyá"
+  },
+  {
+   "text": "goroyyaayi",
+   "roman": "goroyyaayi",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "goroyyá 的复数",
+   "gloss_en": "plural of goroyyá"
+  },
+  {
+   "text": "gaboobi",
+   "roman": "gaboobi",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "gabá 的复数",
+   "gloss_en": "plural of gabá"
+  },
+  {
+   "text": "qaadoodi",
+   "roman": "qaadoodi",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "qaadá 的复数",
+   "gloss_en": "plural of qaadá"
+  },
+  {
+   "text": "gubna",
+   "roman": "gubna",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "gubuná 的异体",
+   "gloss_en": "alternative form of gubuná"
+  },
+  {
+   "text": "gubunitte",
+   "roman": "gubunitte",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "gúbun 的复数",
+   "gloss_en": "plural of gúbun"
+  },
+  {
+   "text": "yangulitte",
+   "roman": "yangulitte",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "yangúla 的复数",
+   "gloss_en": "plural of yangúla"
+  },
+  {
+   "text": "yangulwa",
+   "roman": "yangulwa",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "yangúla 的复数",
+   "gloss_en": "plural of yangúla"
+  },
+  {
+   "text": "qibna",
+   "roman": "qibna",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "婚礼",
+   "gloss_en": "bride"
+  },
+  {
+   "text": "qibin",
+   "roman": "qibin",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "qibná 的复数",
+   "gloss_en": "plural of qibná"
+  },
+  {
+   "text": "kusura",
+   "roman": "kusura",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "jujube tree (Ziziphus mauritiana)"
+  },
+  {
+   "text": "kusra",
+   "roman": "kusra",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "kusurá 的异体",
+   "gloss_en": "alternative form of kusurá"
+  },
+  {
+   "text": "maqanxa",
+   "roman": "maqanxa",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "小弟",
+   "gloss_en": "younger brother"
+  },
+  {
+   "text": "maqanxix",
+   "roman": "maqanxix",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "maqanxa 的复数",
+   "gloss_en": "plural of maqanxa"
+  },
+  {
+   "text": "guruf",
+   "roman": "guruf",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "old mats"
+  },
+  {
+   "text": "gurufta",
+   "roman": "gurufta",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "old mat"
+  },
+  {
+   "text": "gurufwa",
+   "roman": "gurufwa",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "gurúf 的复数",
+   "gloss_en": "plural of gurúf"
+  },
+  {
+   "text": "guruufa",
+   "roman": "guruufa",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "gurúf 的复数",
+   "gloss_en": "plural of gurúf"
+  },
+  {
+   "text": "miniina",
+   "roman": "miniina",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "minín 的复数",
+   "gloss_en": "plural of minín"
+  },
+  {
+   "text": "garooba",
+   "roman": "garooba",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "gárab 的复数",
+   "gloss_en": "plural of gárab"
+  },
+  {
+   "text": "arooba",
+   "roman": "arooba",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "aráb 的复数",
+   "gloss_en": "plural of aráb"
+  },
+  {
+   "text": "abbaw",
+   "roman": "abbaw",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "vocative of abbá"
+  },
+  {
+   "text": "gaysa",
+   "roman": "gaysa",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "角",
+   "gloss_en": "horn"
+  },
+  {
+   "text": "gaysoosi",
+   "roman": "gaysoosi",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "gaysá 的复数",
+   "gloss_en": "plural of gaysá"
+  },
+  {
+   "text": "gititte",
+   "roman": "gititte",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "gíta 的复数",
+   "gloss_en": "plural of gíta"
+  },
+  {
+   "text": "gitwa",
+   "roman": "gitwa",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "gíta 的复数",
+   "gloss_en": "plural of gíta"
+  },
+  {
+   "text": "saakitte",
+   "roman": "saakitte",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "sáaku 的复数",
+   "gloss_en": "plural of sáaku"
+  },
+  {
+   "text": "numih",
+   "roman": "numih",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "h-postpositioned form of núm"
+  },
+  {
+   "text": "wadarih",
+   "roman": "wadarih",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "h-postpositioned form of wadár"
+  },
+  {
+   "text": "saakih",
+   "roman": "saakih",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "h-postpositioned form of sáaku"
+  },
+  {
+   "text": "badooda",
+   "roman": "badooda",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "bád 的复数",
+   "gloss_en": "plural of bád"
+  },
+  {
+   "text": "baddikimbiro",
+   "roman": "baddikimbiro",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "ray, stingray"
+  },
+  {
+   "text": "cadoytah",
+   "roman": "cadoytah",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "h-postpositioned form of cadóyta"
+  },
+  {
+   "text": "cadooda",
+   "roman": "cadooda",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "cadó 的复数",
+   "gloss_en": "plural of cadó"
+  },
+  {
+   "text": "exxa",
+   "roman": "exxa",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "edge, end"
+  },
+  {
+   "text": "exxaaxa",
+   "roman": "exxaaxa",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "exxá 的复数",
+   "gloss_en": "plural of exxá"
+  },
+  {
+   "text": "aroh",
+   "roman": "aroh",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "arhó 的复数",
+   "gloss_en": "plural of arhó"
+  },
+  {
+   "text": "fiqma",
+   "roman": "fiqma",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "peers"
+  },
+  {
+   "text": "fiqinto",
+   "roman": "fiqinto",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "female peer"
+  },
+  {
+   "text": "fiqintu",
+   "roman": "fiqintu",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "male peer"
+  },
+  {
+   "text": "ullalwa",
+   "roman": "ullalwa",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "ullá 的复数",
+   "gloss_en": "plural of ullá"
+  },
+  {
+   "text": "ullaali",
+   "roman": "ullaali",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "ullá 的复数",
+   "gloss_en": "plural of ullá"
+  },
+  {
+   "text": "ullat",
+   "roman": "ullat",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "t-postpositioned form of ullá"
+  },
+  {
+   "text": "ullat-ina",
+   "roman": "ullat-ina",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "助产士",
+   "gloss_en": "midwife"
+  },
+  {
+   "text": "ullat-inaani",
+   "roman": "ullat-inaani",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "ullat-iná 的复数",
+   "gloss_en": "plural of ullat-iná"
+  },
+  {
+   "text": "darot-ala",
+   "roman": "darot-ala",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "weevil"
+  },
+  {
+   "text": "darot-alwa",
+   "roman": "darot-alwa",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "darot-ála 的复数",
+   "gloss_en": "plural of darot-ála"
   }
  ]
 }

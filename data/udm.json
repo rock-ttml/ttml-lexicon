@@ -1,0 +1,926 @@
+{
+ "lang": "udm",
+ "name": "乌德穆尔特语",
+ "count": 138,
+ "entries": [
+  {
+   "text": "ӟечбур",
+   "roman": "dzecbur",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "你好",
+   "gloss_en": "hello, hi"
+  },
+  {
+   "text": "чырткем",
+   "roman": "cyrtkem",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "hello, how do you do?"
+  },
+  {
+   "text": "кӧстолэзь",
+   "roman": "kostolez",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "七月",
+   "gloss_en": "July"
+  },
+  {
+   "text": "сыномон",
+   "roman": "synomon",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "腐蚀",
+   "gloss_en": "corrosion"
+  },
+  {
+   "text": "лулчеберет",
+   "roman": "lulceberet",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "culture, art, skill, craft"
+  },
+  {
+   "text": "буш",
+   "roman": "bus",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "empty, hollow, free, spacious"
+  },
+  {
+   "text": "юн",
+   "roman": "jun",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "坚固",
+   "gloss_en": "strong, firm, solid"
+  },
+  {
+   "text": "выл",
+   "roman": "vyl",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "top, surface, upper part"
+  },
+  {
+   "text": "слал",
+   "roman": "slal",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "сылал (sylal) 的异体",
+   "gloss_en": "alternative form of сылал (sylal)"
+  },
+  {
+   "text": "пинал",
+   "roman": "pinal",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "儿童",
+   "gloss_en": "child"
+  },
+  {
+   "text": "ляг",
+   "roman": "lag",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "яг (jag) 的异体",
+   "gloss_en": "alternative form of яг (jag)"
+  },
+  {
+   "text": "пор",
+   "roman": "por",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "Mari (eg. person, people, language…)"
+  },
+  {
+   "text": "газет",
+   "roman": "gazet",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "报纸",
+   "gloss_en": "newspaper"
+  },
+  {
+   "text": "яблок",
+   "roman": "jablok",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "果",
+   "gloss_en": "apple"
+  },
+  {
+   "text": "ведра",
+   "roman": "vedra",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "桶",
+   "gloss_en": "bucket, pail"
+  },
+  {
+   "text": "дыр",
+   "roman": "dyr",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "time, moment, period"
+  },
+  {
+   "text": "нянь",
+   "roman": "nan",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "面包",
+   "gloss_en": "bread"
+  },
+  {
+   "text": "шорт",
+   "roman": "sort",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "子",
+   "gloss_en": "yarn"
+  },
+  {
+   "text": "пуз",
+   "roman": "puz",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "蛋",
+   "gloss_en": "egg"
+  },
+  {
+   "text": "луп",
+   "roman": "lup",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "子",
+   "gloss_en": "spleen"
+  },
+  {
+   "text": "шор",
+   "roman": "sor",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "中部，中心",
+   "gloss_en": "middle, centre"
+  },
+  {
+   "text": "яке",
+   "roman": "jake",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "或",
+   "gloss_en": "or"
+  },
+  {
+   "text": "сое",
+   "roman": "soje",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "accusative of со (so)"
+  },
+  {
+   "text": "тури",
+   "roman": "turi",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "crane (Grus)"
+  },
+  {
+   "text": "сюр",
+   "roman": "sur",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "角",
+   "gloss_en": "horn, antler"
+  },
+  {
+   "text": "мыш",
+   "roman": "mys",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "back, spine, rear"
+  },
+  {
+   "text": "апай",
+   "roman": "apaj",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "年长的姐妹",
+   "gloss_en": "elder sister"
+  },
+  {
+   "text": "оло",
+   "roman": "olo",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "maybe, perhaps, possibly"
+  },
+  {
+   "text": "калык",
+   "roman": "kalyk",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "people, nation, folk"
+  },
+  {
+   "text": "тей",
+   "roman": "tej",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "тэй (tej) 的异体",
+   "gloss_en": "alternative form of тэй (tej)"
+  },
+  {
+   "text": "кык",
+   "roman": "kyk",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "两人",
+   "gloss_en": "two"
+  },
+  {
+   "text": "пеймыт",
+   "roman": "pejmyt",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "黑暗",
+   "gloss_en": "dark"
+  },
+  {
+   "text": "зарни",
+   "roman": "zarni",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "黄金",
+   "gloss_en": "gold"
+  },
+  {
+   "text": "ныр",
+   "roman": "nyr",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "鼻子",
+   "gloss_en": "nose"
+  },
+  {
+   "text": "кыр",
+   "roman": "kyr",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "wild, savage, uncivilized"
+  },
+  {
+   "text": "дас",
+   "roman": "das",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "十个",
+   "gloss_en": "ten"
+  },
+  {
+   "text": "сюрс",
+   "roman": "surs",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "千万",
+   "gloss_en": "thousand"
+  },
+  {
+   "text": "одӥг",
+   "roman": "odig",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "一个",
+   "gloss_en": "one"
+  },
+  {
+   "text": "мыныны",
+   "roman": "mynyny",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "走了",
+   "gloss_en": "to go"
+  },
+  {
+   "text": "нюлыны",
+   "roman": "nulyny",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "to lick, to lick off, to lick clean"
+  },
+  {
+   "text": "тӧл",
+   "roman": "tol",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "风",
+   "gloss_en": "wind"
+  },
+  {
+   "text": "лыдӟыны",
+   "roman": "lyddzyny",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "阅读",
+   "gloss_en": "to read"
+  },
+  {
+   "text": "кылыны",
+   "roman": "kylyny",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "听到",
+   "gloss_en": "to hear"
+  },
+  {
+   "text": "лул",
+   "roman": "lul",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "灵魂",
+   "gloss_en": "spirit, soul"
+  },
+  {
+   "text": "кыньыны",
+   "roman": "kynyny",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "to screw up, to squint (one's eyes)"
+  },
+  {
+   "text": "йӧ",
+   "roman": "jo",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "冰",
+   "gloss_en": "ice"
+  },
+  {
+   "text": "пинь",
+   "roman": "pin",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "牙",
+   "gloss_en": "tooth, teeth"
+  },
+  {
+   "text": "пуны",
+   "roman": "puny",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "狗",
+   "gloss_en": "dog"
+  },
+  {
+   "text": "ӟичы",
+   "roman": "dzicy",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "狐 (Vulpes vulpes)",
+   "gloss_en": "fox (Vulpes vulpes)"
+  },
+  {
+   "text": "гижы",
+   "roman": "gizy",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "nail, claw, hoof"
+  },
+  {
+   "text": "сюлэм",
+   "roman": "sulem",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "灵魂",
+   "gloss_en": "heart"
+  },
+  {
+   "text": "тодыны",
+   "roman": "todyny",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "了解",
+   "gloss_en": "to know"
+  },
+  {
+   "text": "тулыс",
+   "roman": "tulys",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "春天",
+   "gloss_en": "spring, springtime"
+  },
+  {
+   "text": "сӥзьыл",
+   "roman": "sizyl",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "秋季",
+   "gloss_en": "autumn"
+  },
+  {
+   "text": "сылал",
+   "roman": "sylal",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "盐",
+   "gloss_en": "salt"
+  },
+  {
+   "text": "сӧн",
+   "roman": "son",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "肌肉",
+   "gloss_en": "sinew, tendon"
+  },
+  {
+   "text": "тэй",
+   "roman": "tej",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "子",
+   "gloss_en": "louse"
+  },
+  {
+   "text": "сьӧм",
+   "roman": "som",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "scales (of fish)"
+  },
+  {
+   "text": "толэзь",
+   "roman": "tolez",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "月亮",
+   "gloss_en": "moon"
+  },
+  {
+   "text": "сиыны",
+   "roman": "siyny",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "吃饭",
+   "gloss_en": "to eat"
+  },
+  {
+   "text": "турын",
+   "roman": "turyn",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "草",
+   "gloss_en": "grass"
+  },
+  {
+   "text": "чорыг",
+   "roman": "coryg",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "鱼",
+   "gloss_en": "fish"
+  },
+  {
+   "text": "куинь",
+   "roman": "kuin",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "其他",
+   "gloss_en": "three"
+  },
+  {
+   "text": "ньыль",
+   "roman": "nyl",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "其他",
+   "gloss_en": "four"
+  },
+  {
+   "text": "куать",
+   "roman": "kuat",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "六个",
+   "gloss_en": "six"
+  },
+  {
+   "text": "сизьым",
+   "roman": "sizym",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "七个",
+   "gloss_en": "seven"
+  },
+  {
+   "text": "тямыс",
+   "roman": "tamys",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "八个",
+   "gloss_en": "eight"
+  },
+  {
+   "text": "укмыс",
+   "roman": "ukmys",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "九个",
+   "gloss_en": "nine"
+  },
+  {
+   "text": "кызь",
+   "roman": "kyz",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "尿液",
+   "gloss_en": "urine"
+  },
+  {
+   "text": "сю",
+   "roman": "su",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "一百个",
+   "gloss_en": "hundred"
+  },
+  {
+   "text": "сётыны",
+   "roman": "sotyny",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "给出",
+   "gloss_en": "to give"
+  },
+  {
+   "text": "улмо",
+   "roman": "ulmo",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "果",
+   "gloss_en": "apple"
+  },
+  {
+   "text": "сюй",
+   "roman": "suj",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "粘土",
+   "gloss_en": "clay"
+  },
+  {
+   "text": "кузьым",
+   "roman": "kuzym",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "礼物",
+   "gloss_en": "gift, present"
+  },
+  {
+   "text": "изьыны",
+   "roman": "izyny",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "睡觉",
+   "gloss_en": "to sleep"
+  },
+  {
+   "text": "ӝӧк",
+   "roman": "dzok",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "桌子",
+   "gloss_en": "table"
+  },
+  {
+   "text": "дун",
+   "roman": "dun",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "价格，成本",
+   "gloss_en": "price, cost"
+  },
+  {
+   "text": "йыды",
+   "roman": "jydy",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "barley (Hordeum vulgare)"
+  },
+  {
+   "text": "адӟыны",
+   "roman": "addzyny",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "看到",
+   "gloss_en": "to see"
+  },
+  {
+   "text": "азвесь",
+   "roman": "azves",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "银",
+   "gloss_en": "silver"
+  },
+  {
+   "text": "лыд",
+   "roman": "lyd",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "number, quantity, amount"
+  },
+  {
+   "text": "лымы",
+   "roman": "lymy",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "雪",
+   "gloss_en": "snow"
+  },
+  {
+   "text": "луо",
+   "roman": "luo",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "沙子",
+   "gloss_en": "sand"
+  },
+  {
+   "text": "мурт",
+   "roman": "murt",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "人，人类",
+   "gloss_en": "man, human being"
+  },
+  {
+   "text": "ӧс",
+   "roman": "os",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "门",
+   "gloss_en": "door"
+  },
+  {
+   "text": "берганы",
+   "roman": "bergany",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "to spin, to turn, to turn around"
+  },
+  {
+   "text": "бадь",
+   "roman": "bad",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "willow (Salix)"
+  },
+  {
+   "text": "кузьыли",
+   "roman": "kuzyli",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "ant (Formicidae)"
+  },
+  {
+   "text": "кизили",
+   "roman": "kizili",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "星星",
+   "gloss_en": "star"
+  },
+  {
+   "text": "шырыны",
+   "roman": "syryny",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "to unstitch, to rip, to unpick"
+  },
+  {
+   "text": "сяла",
+   "roman": "sala",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "hazel grouse (Tetrastes bonasia)"
+  },
+  {
+   "text": "карыны",
+   "roman": "karyny",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "to make, to do"
+  },
+  {
+   "text": "парсь",
+   "roman": "pars",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "pig, hog, sow, swine (Sus)"
+  },
+  {
+   "text": "геры",
+   "roman": "gery",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "plough, sokha, Russian ard"
+  },
+  {
+   "text": "вузаны",
+   "roman": "vuzany",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "to sell, to sell off"
+  },
+  {
+   "text": "вурыны",
+   "roman": "vuryny",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "接",
+   "gloss_en": "to sew"
+  },
+  {
+   "text": "выль",
+   "roman": "vyl",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "新的",
+   "gloss_en": "new"
+  },
+  {
+   "text": "кезьыт",
+   "roman": "kezyt",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "cold, frosty, cool"
+  },
+  {
+   "text": "вунэтыны",
+   "roman": "vunetyny",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "to forget completely, to forget"
+  },
+  {
+   "text": "ӝыт",
+   "roman": "dzyt",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "晚上",
+   "gloss_en": "evening"
+  },
+  {
+   "text": "улыны",
+   "roman": "ulyny",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "为了生活",
+   "gloss_en": "to live"
+  },
+  {
+   "text": "ӝужыт",
+   "roman": "dzuzyt",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "高度",
+   "gloss_en": "high"
+  },
+  {
+   "text": "шуныт",
+   "roman": "sunyt",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "热",
+   "gloss_en": "warm"
+  },
+  {
+   "text": "сьӧд",
+   "roman": "sod",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "黑色",
+   "gloss_en": "black"
+  },
+  {
+   "text": "быдэс",
+   "roman": "bydes",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "all, entirely, completely"
+  },
+  {
+   "text": "ивор",
+   "roman": "ivor",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "news, tidings"
+  },
+  {
+   "text": "кузь",
+   "roman": "kuz",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "长时间",
+   "gloss_en": "long"
+  },
+  {
+   "text": "кеньыр",
+   "roman": "kenyr",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "groats, cereals"
+  },
+  {
+   "text": "ӝук",
+   "roman": "dzuk",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "porridge, gruel, kasha"
+  },
+  {
+   "text": "ческыт",
+   "roman": "ceskyt",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "sweet, tasty"
+  },
+  {
+   "text": "оскыны",
+   "roman": "oskyny",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "相信",
+   "gloss_en": "to believe"
+  },
+  {
+   "text": "азь",
+   "roman": "az",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "front, facade, front side"
+  },
+  {
+   "text": "улон",
+   "roman": "ulon",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "生命",
+   "gloss_en": "life"
+  },
+  {
+   "text": "висьыны",
+   "roman": "visyny",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "to be sick, to be ill, to hurt"
+  },
+  {
+   "text": "ым",
+   "roman": "ym",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "嘴",
+   "gloss_en": "mouth"
+  },
+  {
+   "text": "пилем",
+   "roman": "pilem",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "cloud, rain cloud"
+  },
+  {
+   "text": "борд",
+   "roman": "bord",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "墙，围",
+   "gloss_en": "wall, fence"
+  },
+  {
+   "text": "кион",
+   "roman": "kion",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "狼 (狼)",
+   "gloss_en": "wolf (Canis lupus)"
+  },
+  {
+   "text": "шур",
+   "roman": "sur",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "河流，流水",
+   "gloss_en": "river, stream"
+  },
+  {
+   "text": "эстыны",
+   "roman": "estyny",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "to stoke, to heat (an oven)"
+  },
+  {
+   "text": "сузэр",
+   "roman": "suzer",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "年轻的妹妹",
+   "gloss_en": "younger sister"
+  },
+  {
+   "text": "сӥль",
+   "roman": "sil",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "肉类",
+   "gloss_en": "flesh"
+  },
+  {
+   "text": "кын",
+   "roman": "kyn",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "frozen, icy, congealed"
+  },
+  {
+   "text": "дэрем",
+   "roman": "derem",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "shirt, clothes"
+  },
+  {
+   "text": "дэра",
+   "roman": "dera",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "布",
+   "gloss_en": "canvas"
+  },
+  {
+   "text": "гожъяны",
+   "roman": "gozjany",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "to write, to write down"
+  },
+  {
+   "text": "ыж",
+   "roman": "yz",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "羊",
+   "gloss_en": "sheep"
+  },
+  {
+   "text": "гур",
+   "roman": "gur",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "stove, oven, furnace"
+  },
+  {
+   "text": "утчаны",
+   "roman": "utcany",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "to look for, to search, to seek"
+  },
+  {
+   "text": "кусо",
+   "roman": "kuso",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "子",
+   "gloss_en": "scythe"
+  },
+  {
+   "text": "юаны",
+   "roman": "juany",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "to ask, to inquire"
+  },
+  {
+   "text": "курыны",
+   "roman": "kuryny",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "to ask for, to request"
+  },
+  {
+   "text": "дась",
+   "roman": "das",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "准备",
+   "gloss_en": "ready, prepared"
+  },
+  {
+   "text": "потыны",
+   "roman": "potyny",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "to exit, to go out, to get off"
+  },
+  {
+   "text": "кый",
+   "roman": "kyj",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "蛇",
+   "gloss_en": "snake"
+  },
+  {
+   "text": "кин",
+   "roman": "kin",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "谁",
+   "gloss_en": "who"
+  },
+  {
+   "text": "бубыли",
+   "roman": "bubyli",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "butterfly (Lepidoptera)"
+  },
+  {
+   "text": "пересь",
+   "roman": "peres",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "旧的",
+   "gloss_en": "old"
+  }
+ ]
+}

@@ -1,0 +1,356 @@
+{
+ "lang": "tt",
+ "name": "鞑靼语",
+ "count": 58,
+ "source": "词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）",
+ "entries": [
+  {
+   "text": "a",
+   "roman": [
+    "a"
+   ]
+  },
+  {
+   "text": "b",
+   "roman": [
+    "b"
+   ]
+  },
+  {
+   "text": "c",
+   "roman": [
+    "c"
+   ]
+  },
+  {
+   "text": "e",
+   "roman": [
+    "e"
+   ]
+  },
+  {
+   "text": "g",
+   "roman": [
+    "g"
+   ]
+  },
+  {
+   "text": "i",
+   "roman": [
+    "i"
+   ]
+  },
+  {
+   "text": "k",
+   "roman": [
+    "k"
+   ]
+  },
+  {
+   "text": "l",
+   "roman": [
+    "l"
+   ]
+  },
+  {
+   "text": "m",
+   "roman": [
+    "m"
+   ]
+  },
+  {
+   "text": "n",
+   "roman": [
+    "n"
+   ]
+  },
+  {
+   "text": "o",
+   "roman": [
+    "o"
+   ]
+  },
+  {
+   "text": "p",
+   "roman": [
+    "p"
+   ]
+  },
+  {
+   "text": "q",
+   "roman": [
+    "q"
+   ]
+  },
+  {
+   "text": "r",
+   "roman": [
+    "r"
+   ]
+  },
+  {
+   "text": "s",
+   "roman": [
+    "s"
+   ]
+  },
+  {
+   "text": "t",
+   "roman": [
+    "t"
+   ]
+  },
+  {
+   "text": "u",
+   "roman": [
+    "u"
+   ]
+  },
+  {
+   "text": "v",
+   "roman": [
+    "v"
+   ]
+  },
+  {
+   "text": "y",
+   "roman": [
+    "y"
+   ]
+  },
+  {
+   "text": "z",
+   "roman": [
+    "z"
+   ]
+  },
+  {
+   "text": "ä",
+   "roman": [
+    "a"
+   ]
+  },
+  {
+   "text": "ç",
+   "roman": [
+    "c"
+   ]
+  },
+  {
+   "text": "ö",
+   "roman": [
+    "o"
+   ]
+  },
+  {
+   "text": "ü",
+   "roman": [
+    "u"
+   ]
+  },
+  {
+   "text": "С",
+   "roman": [
+    "s"
+   ]
+  },
+  {
+   "text": "а",
+   "roman": [
+    "a"
+   ]
+  },
+  {
+   "text": "б",
+   "roman": [
+    "b"
+   ]
+  },
+  {
+   "text": "в",
+   "roman": [
+    "v"
+   ]
+  },
+  {
+   "text": "г",
+   "roman": [
+    "g"
+   ]
+  },
+  {
+   "text": "д",
+   "roman": [
+    "d"
+   ]
+  },
+  {
+   "text": "е",
+   "roman": [
+    "e"
+   ]
+  },
+  {
+   "text": "з",
+   "roman": [
+    "z"
+   ]
+  },
+  {
+   "text": "и",
+   "roman": [
+    "i"
+   ]
+  },
+  {
+   "text": "й",
+   "roman": [
+    "y"
+   ]
+  },
+  {
+   "text": "к",
+   "roman": [
+    "k"
+   ]
+  },
+  {
+   "text": "л",
+   "roman": [
+    "l"
+   ]
+  },
+  {
+   "text": "м",
+   "roman": [
+    "m"
+   ]
+  },
+  {
+   "text": "н",
+   "roman": [
+    "n"
+   ]
+  },
+  {
+   "text": "о",
+   "roman": [
+    "o"
+   ]
+  },
+  {
+   "text": "п",
+   "roman": [
+    "p"
+   ]
+  },
+  {
+   "text": "р",
+   "roman": [
+    "r"
+   ]
+  },
+  {
+   "text": "т",
+   "roman": [
+    "t"
+   ]
+  },
+  {
+   "text": "у",
+   "roman": [
+    "u"
+   ]
+  },
+  {
+   "text": "ф",
+   "roman": [
+    "f"
+   ]
+  },
+  {
+   "text": "х",
+   "roman": [
+    "kh"
+   ]
+  },
+  {
+   "text": "ц",
+   "roman": [
+    "ts"
+   ]
+  },
+  {
+   "text": "ч",
+   "roman": [
+    "ch"
+   ]
+  },
+  {
+   "text": "ш",
+   "roman": [
+    "sh"
+   ]
+  },
+  {
+   "text": "ь",
+   "roman": [
+    "'"
+   ]
+  },
+  {
+   "text": "э",
+   "roman": [
+    "e"
+   ]
+  },
+  {
+   "text": "ю",
+   "roman": [
+    "yu"
+   ]
+  },
+  {
+   "text": "я",
+   "roman": [
+    "ya"
+   ]
+  },
+  {
+   "text": "Җ",
+   "roman": [
+    "zh"
+   ]
+  },
+  {
+   "text": "ң",
+   "roman": [
+    "ng"
+   ]
+  },
+  {
+   "text": "ү",
+   "roman": [
+    "u"
+   ]
+  },
+  {
+   "text": "һ",
+   "roman": [
+    "h"
+   ]
+  },
+  {
+   "text": "ә",
+   "roman": [
+    "a"
+   ]
+  },
+  {
+   "text": "ө",
+   "roman": [
+    "o"
+   ]
+  }
+ ]
+}

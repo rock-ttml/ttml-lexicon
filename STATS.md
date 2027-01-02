@@ -2,8 +2,8 @@
 
 更新：2027-01-02 · [← 返回 README](README.md) · [最新抓包日志](logs/fetch/latest.md) · [Actions](https://github.com/rock-ttml/ttml-lexicon/actions/workflows/sync.yml)
 
-- 词表：117 种语言 · 159,072 条（去重）
-- 单字表：117 种语言 · 61,343 字（去重）
+- 词表：129 种语言 · 169,691 条（去重）
+- 单字表：129 种语言 · 61,737 字（去重）
 - 吴语：词表 3,077 条（多字词 87 · 单字条目 2,990）、单字表 9,668 字，五张分表合并去重（五表相加为 3,609 / 29,548，重复计数不作展示）
 - 覆盖：46/46 种注音语言，缺口 0 种（无）
 - 词表/单字表冲突：940 处（以词表为准，逐步核对）
@@ -20,6 +20,8 @@
 | 塔吉克语 | `tg` | 3,149 | [data/tg.json](data/tg.json) |
 | 加利西亚语 | `gl` | 3,147 | [data/gl.json](data/gl.json) |
 | 拉脱维亚语 | `lv` | 3,146 | [data/lv.json](data/lv.json) |
+| 加泰罗尼亚语 | `ca` | 3,144 | [data/ca.json](data/ca.json) |
+| 威尔士语 | `cy` | 3,144 | [data/cy.json](data/cy.json) |
 | 普通话 | `zh` | 3,088 | [data/zh.json](data/zh.json) |
 | 泰语 | `th` | 3,085 | [data/th.json](data/th.json) |
 | 吴语 | `wuu` | 3,077 条（多字词 87 · 单字条目 2,990） | [data/wuu.json](data/wuu.json) |
@@ -43,6 +45,7 @@
 | 英语 | `en` | 1,870 | [data/en.json](data/en.json) |
 | 闽南语 | `nan` | 1,818 | [data/nan.json](data/nan.json) |
 | 韩语 | `ko` | 1,745 | [data/ko.json](data/ko.json) |
+| 希利盖农语 | `hil` | 1,737 | [data/hil.json](data/hil.json) |
 | 切罗基语 | `chr` | 1,650 | [data/chr.json](data/chr.json) |
 | 格陵兰语 | `kl` | 1,643 | [data/kl.json](data/kl.json) |
 | 信德语 | `sd` | 1,547 | [data/sd.json](data/sd.json) |
@@ -75,12 +78,14 @@
 | 奥吉布瓦语 | `oj` | 1,406 | [data/oj.json](data/oj.json) |
 | 梵语 | `sa` | 1,310 | [data/sa.json](data/sa.json) |
 | 克丘亚语 | `qu` | 1,296 | [data/qu.json](data/qu.json) |
+| 阿法尔语 | `aa` | 1,194 | [data/aa.json](data/aa.json) |
 | 奥罗莫语 | `om` | 1,127 | [data/om.json](data/om.json) |
 | 夏威夷语 | `haw` | 1,049 | [data/haw.json](data/haw.json) |
 | 帕皮阿门托语 | `pap` | 980 | [data/pap.json](data/pap.json) |
 | 祖鲁语 | `zu` | 745 | [data/zu.json](data/zu.json) |
 | 塞索托语 | `st` | 671 | [data/st.json](data/st.json) |
 | 苗语 | `hmn` | 631 | [data/hmn.json](data/hmn.json) |
+| 提格里尼亚语 | `ti` | 467 | [data/ti.json](data/ti.json) |
 | 班巴拉语 | `bm` | 441 | [data/bm.json](data/bm.json) |
 | 斐济语 | `fj` | 433 | [data/fj.json](data/fj.json) |
 | 吉尔吉斯语 | `ky` | 432 | [data/ky.json](data/ky.json) |
@@ -95,40 +100,47 @@
 | 普什图语 | `ps` | 150 | [data/ps.json](data/ps.json) |
 | 斯洛伐克语 | `sk` | 149 | [data/sk.json](data/sk.json) |
 | 爪哇语 | `jv` | 146 | [data/jv.json](data/jv.json) |
-| 阿法尔语 | `aa` | 145 | [data/aa.json](data/aa.json) |
-| 加泰罗尼亚语 | `ca` | 144 | [data/ca.json](data/ca.json) |
-| 威尔士语 | `cy` | 144 | [data/cy.json](data/cy.json) |
+| 阿斯图里亚斯语 | `ast` | 143 | [data/ast.json](data/ast.json) |
+| 巴什基尔语 | `ba` | 143 | [data/ba.json](data/ba.json) |
 | 奥里亚语 | `or` | 143 | [data/or.json](data/or.json) |
-| 提格里尼亚语 | `ti` | 143 | [data/ti.json](data/ti.json) |
+| 鞑靼语 | `tt` | 141 | [data/tt.json](data/tt.json) |
 | 科萨语 | `xh` | 141 | [data/xh.json](data/xh.json) |
 | 绍纳语 | `sn` | 140 | [data/sn.json](data/sn.json) |
 | 斯威士语 | `ss` | 140 | [data/ss.json](data/ss.json) |
 | 富拉语 | `ff` | 139 | [data/ff.json](data/ff.json) |
+| 意第绪语 | `yi` | 139 | [data/yi.json](data/yi.json) |
 | 康沃尔语 | `kw` | 138 | [data/kw.json](data/kw.json) |
 | 卢森堡语 | `lb` | 138 | [data/lb.json](data/lb.json) |
 | 奥克语 | `oc` | 138 | [data/oc.json](data/oc.json) |
 | 巴利语 | `pi` | 138 | [data/pi.json](data/pi.json) |
+| 乌德穆尔特语 | `udm` | 138 | [data/udm.json](data/udm.json) |
 | 沃洛夫语 | `wo` | 138 | [data/wo.json](data/wo.json) |
+| 南非荷兰语 | `af` | 137 | [data/af.json](data/af.json) |
 | 阿拉贡语 | `an` | 136 | [data/an.json](data/an.json) |
 | 阿萨姆语 | `as` | 136 | [data/as.json](data/as.json) |
 | 林加拉语 | `ln` | 136 | [data/ln.json](data/ln.json) |
 | 爱尔兰语 | `ga` | 135 | [data/ga.json](data/ga.json) |
+| 罗姆语 | `rom` | 135 | [data/rom.json](data/rom.json) |
 | 法罗语 | `fo` | 134 | [data/fo.json](data/fo.json) |
 | 伊洛卡诺语 | `ilo` | 134 | [data/ilo.json](data/ilo.json) |
+| 卡累利阿语 | `krl` | 134 | [data/krl.json](data/krl.json) |
+| 林堡语 | `li` | 134 | [data/li.json](data/li.json) |
 | 巽他语 | `su` | 134 | [data/su.json](data/su.json) |
 | 通布卡语 | `tum` | 134 | [data/tum.json](data/tum.json) |
 | 约鲁巴语 | `yo` | 134 | [data/yo.json](data/yo.json) |
 | 布列塔尼语 | `br` | 133 | [data/br.json](data/br.json) |
 | 马恩语 | `gv` | 133 | [data/gv.json](data/gv.json) |
 | 基库尤语 | `ki` | 131 | [data/ki.json](data/ki.json) |
+| 拉迪诺语 | `lad` | 131 | [data/lad.json](data/lad.json) |
 | 马达加斯加语 | `mg` | 130 | [data/mg.json](data/mg.json) |
 | 齐切瓦语 | `ny` | 128 | [data/ny.json](data/ny.json) |
+| 雅库特语 | `sah` | 128 | [data/sah.json](data/sah.json) |
 | 藏语 | `bo` | 125 | [data/bo.json](data/bo.json) |
 | 宿务语 | `ceb` | 123 | [data/ceb.json](data/ceb.json) |
 | 埃维语 | `ee` | 123 | [data/ee.json](data/ee.json) |
+| 楚瓦什语 | `cv` | 116 | [data/cv.json](data/cv.json) |
 | 邦板牙语 | `pam` | 113 | [data/pam.json](data/pam.json) |
 | 阿坎语 | `ak` | 111 | [data/ak.json](data/ak.json) |
-| 希利盖农语 | `hil` | 110 | [data/hil.json](data/hil.json) |
 
 ## 单字表
 
@@ -154,6 +166,7 @@
 | 维吾尔语 | `ug` | 79 | [data/char/ug.json](data/char/ug.json) |
 | 信德语 | `sd` | 75 | [data/char/sd.json](data/char/sd.json) |
 | 土库曼语 | `tk` | 73 | [data/char/tk.json](data/char/tk.json) |
+| 鞑靼语 | `tt` | 58 | [data/char/tt.json](data/char/tt.json) |
 | 阿拉伯语 | `ar` | 57 | [data/char/ar.json](data/char/ar.json) |
 | 塞尔维亚语 | `sr` | 53 | [data/char/sr.json](data/char/sr.json) |
 | 梵语 | `sa` | 52 | [data/char/sa.json](data/char/sa.json) |
@@ -165,15 +178,19 @@
 | 马拉地语 | `mr` | 45 | [data/char/mr.json](data/char/mr.json) |
 | 波斯语 | `fa` | 43 | [data/char/fa.json](data/char/fa.json) |
 | 希腊语 | `el` | 41 | [data/char/el.json](data/char/el.json) |
+| 威尔士语 | `cy` | 39 | [data/char/cy.json](data/char/cy.json) |
 | 加利西亚语 | `gl` | 38 | [data/char/gl.json](data/char/gl.json) |
 | 俾路支语 | `bal` | 37 | [data/char/bal.json](data/char/bal.json) |
 | 帕皮阿门托语 | `pap` | 36 | [data/char/pap.json](data/char/pap.json) |
 | 葡萄牙语 | `pt` | 36 | [data/char/pt.json](data/char/pt.json) |
 | 乌克兰语 | `uk` | 36 | [data/char/uk.json](data/char/uk.json) |
+| 加泰罗尼亚语 | `ca` | 35 | [data/char/ca.json](data/char/ca.json) |
 | 法语 | `fr` | 35 | [data/char/fr.json](data/char/fr.json) |
 | 塔吉克语 | `tg` | 35 | [data/char/tg.json](data/char/tg.json) |
 | 西班牙语 | `es` | 34 | [data/char/es.json](data/char/es.json) |
+| 拉迪诺语 | `lad` | 34 | [data/char/lad.json](data/char/lad.json) |
 | 普什图语 | `ps` | 34 | [data/char/ps.json](data/char/ps.json) |
+| 雅库特语 | `sah` | 34 | [data/char/sah.json](data/char/sah.json) |
 | 匈牙利语 | `hu` | 33 | [data/char/hu.json](data/char/hu.json) |
 | 白俄罗斯语 | `be` | 32 | [data/char/be.json](data/char/be.json) |
 | 班巴拉语 | `bm` | 32 | [data/char/bm.json](data/char/bm.json) |
@@ -182,7 +199,7 @@
 | 马其顿语 | `mk` | 32 | [data/char/mk.json](data/char/mk.json) |
 | 斯洛伐克语 | `sk` | 32 | [data/char/sk.json](data/char/sk.json) |
 | 斯洛文尼亚语 | `sl` | 32 | [data/char/sl.json](data/char/sl.json) |
-| 加泰罗尼亚语 | `ca` | 31 | [data/char/ca.json](data/char/ca.json) |
+| 巴什基尔语 | `ba` | 31 | [data/char/ba.json](data/char/ba.json) |
 | 德语 | `de` | 31 | [data/char/de.json](data/char/de.json) |
 | 冰岛语 | `is` | 31 | [data/char/is.json](data/char/is.json) |
 | 荷兰语 | `nl` | 31 | [data/char/nl.json](data/char/nl.json) |
@@ -191,18 +208,23 @@
 | 保加利亚语 | `bg` | 30 | [data/char/bg.json](data/char/bg.json) |
 | 芬兰语 | `fi` | 30 | [data/char/fi.json](data/char/fi.json) |
 | 意大利语 | `it` | 30 | [data/char/it.json](data/char/it.json) |
+| 林堡语 | `li` | 30 | [data/char/li.json](data/char/li.json) |
 | 波兰语 | `pl` | 30 | [data/char/pl.json](data/char/pl.json) |
 | 阿尔巴尼亚语 | `sq` | 30 | [data/char/sq.json](data/char/sq.json) |
+| 阿斯图里亚斯语 | `ast` | 29 | [data/char/ast.json](data/char/ast.json) |
 | 丹麦语 | `da` | 29 | [data/char/da.json](data/char/da.json) |
 | 格陵兰语 | `kl` | 29 | [data/char/kl.json](data/char/kl.json) |
+| 乌德穆尔特语 | `udm` | 29 | [data/char/udm.json](data/char/udm.json) |
 | 英语 | `en` | 28 | [data/char/en.json](data/char/en.json) |
 | 爱沙尼亚语 | `et` | 28 | [data/char/et.json](data/char/et.json) |
 | 巴斯克语 | `eu` | 28 | [data/char/eu.json](data/char/eu.json) |
 | 希伯来语 | `he` | 27 | [data/char/he.json](data/char/he.json) |
 | 挪威语 | `no` | 27 | [data/char/no.json](data/char/no.json) |
 | 罗马尼亚语 | `ro` | 27 | [data/char/ro.json](data/char/ro.json) |
+| 罗姆语 | `rom` | 27 | [data/char/rom.json](data/char/rom.json) |
 | 阿拉贡语 | `an` | 26 | [data/char/an.json](data/char/an.json) |
 | 布列塔尼语 | `br` | 26 | [data/char/br.json](data/char/br.json) |
+| 楚瓦什语 | `cv` | 26 | [data/char/cv.json](data/char/cv.json) |
 | 埃维语 | `ee` | 26 | [data/char/ee.json](data/char/ee.json) |
 | 法罗语 | `fo` | 26 | [data/char/fo.json](data/char/fo.json) |
 | 卢森堡语 | `lb` | 26 | [data/char/lb.json](data/char/lb.json) |
@@ -212,27 +234,29 @@
 | 他加禄语 | `tl` | 26 | [data/char/tl.json](data/char/tl.json) |
 | 沃洛夫语 | `wo` | 26 | [data/char/wo.json](data/char/wo.json) |
 | 科萨语 | `xh` | 26 | [data/char/xh.json](data/char/xh.json) |
+| 意第绪语 | `yi` | 26 | [data/char/yi.json](data/char/yi.json) |
 | 祖鲁语 | `zu` | 26 | [data/char/zu.json](data/char/zu.json) |
+| 南非荷兰语 | `af` | 25 | [data/char/af.json](data/char/af.json) |
 | 马恩语 | `gv` | 25 | [data/char/gv.json](data/char/gv.json) |
 | 马耳他语 | `mt` | 25 | [data/char/mt.json](data/char/mt.json) |
 | 奥罗莫语 | `om` | 25 | [data/char/om.json](data/char/om.json) |
 | 斐济语 | `fj` | 24 | [data/char/fj.json](data/char/fj.json) |
 | 爱尔兰语 | `ga` | 24 | [data/char/ga.json](data/char/ga.json) |
+| 希利盖农语 | `hil` | 24 | [data/char/hil.json](data/char/hil.json) |
 | 林加拉语 | `ln` | 24 | [data/char/ln.json](data/char/ln.json) |
 | 拉脱维亚语 | `lv` | 24 | [data/char/lv.json](data/char/lv.json) |
 | 齐切瓦语 | `ny` | 24 | [data/char/ny.json](data/char/ny.json) |
 | 奥克语 | `oc` | 24 | [data/char/oc.json](data/char/oc.json) |
 | 通布卡语 | `tum` | 24 | [data/char/tum.json](data/char/tum.json) |
 | 阿法尔语 | `aa` | 23 | [data/char/aa.json](data/char/aa.json) |
-| 威尔士语 | `cy` | 23 | [data/char/cy.json](data/char/cy.json) |
 | 康沃尔语 | `kw` | 23 | [data/char/kw.json](data/char/kw.json) |
 | 奥吉布瓦语 | `oj` | 23 | [data/char/oj.json](data/char/oj.json) |
 | 绍纳语 | `sn` | 23 | [data/char/sn.json](data/char/sn.json) |
 | 巽他语 | `su` | 23 | [data/char/su.json](data/char/su.json) |
 | 宿务语 | `ceb` | 22 | [data/char/ceb.json](data/char/ceb.json) |
 | 富拉语 | `ff` | 22 | [data/char/ff.json](data/char/ff.json) |
-| 希利盖农语 | `hil` | 22 | [data/char/hil.json](data/char/hil.json) |
 | 伊洛卡诺语 | `ilo` | 22 | [data/char/ilo.json](data/char/ilo.json) |
+| 卡累利阿语 | `krl` | 22 | [data/char/krl.json](data/char/krl.json) |
 | 斯威士语 | `ss` | 22 | [data/char/ss.json](data/char/ss.json) |
 | 塞索托语 | `st` | 22 | [data/char/st.json](data/char/st.json) |
 | 立陶宛语 | `lt` | 21 | [data/char/lt.json](data/char/lt.json) |
@@ -249,5 +273,5 @@
 | 萨摩亚语 | `sm` | 17 | [data/char/sm.json](data/char/sm.json) |
 | 毛利语 | `mi` | 16 | [data/char/mi.json](data/char/mi.json) |
 | 奥里亚语 | `or` | 6 | [data/char/or.json](data/char/or.json) |
+| 提格里尼亚语 | `ti` | 1 | [data/char/ti.json](data/char/ti.json) |
 | 阿萨姆语 | `as` | 0 | [data/char/as.json](data/char/as.json) |
-| 提格里尼亚语 | `ti` | 0 | [data/char/ti.json](data/char/ti.json) |

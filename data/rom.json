@@ -1,0 +1,917 @@
+{
+ "lang": "rom",
+ "name": "罗姆语",
+ "count": 135,
+ "entries": [
+  {
+   "text": "on",
+   "roman": "on",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "他们",
+   "gloss_en": "they"
+  },
+  {
+   "text": "te",
+   "roman": "te",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "Subordinative conjunction: to"
+  },
+  {
+   "text": "o",
+   "roman": "o",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "其他",
+   "gloss_en": "the"
+  },
+  {
+   "text": "man",
+   "roman": "man",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "accusative of me"
+  },
+  {
+   "text": "but",
+   "roman": "but",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "很多",
+   "gloss_en": "much"
+  },
+  {
+   "text": "angla",
+   "roman": "angla",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "在前面，之前",
+   "gloss_en": "in front of, before"
+  },
+  {
+   "text": "love",
+   "roman": "love",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "lovo 的复数",
+   "gloss_en": "plural of lovo"
+  },
+  {
+   "text": "dar",
+   "roman": "dar",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "恐惧",
+   "gloss_en": "fear"
+  },
+  {
+   "text": "bongo",
+   "roman": "bongo",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "左边",
+   "gloss_en": "left"
+  },
+  {
+   "text": "kerel",
+   "roman": "kerel",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "工作",
+   "gloss_en": "to do"
+  },
+  {
+   "text": "rat",
+   "roman": "rat",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "血",
+   "gloss_en": "blood"
+  },
+  {
+   "text": "posh",
+   "roman": "posh",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "尘埃",
+   "gloss_en": "dust"
+  },
+  {
+   "text": "del",
+   "roman": "del",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "给出",
+   "gloss_en": "to give"
+  },
+  {
+   "text": "bal",
+   "roman": "bal",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "a single hair"
+  },
+  {
+   "text": "so",
+   "roman": "so",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "什么? 什么?",
+   "gloss_en": "what?"
+  },
+  {
+   "text": "me",
+   "roman": "me",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "我",
+   "gloss_en": "I"
+  },
+  {
+   "text": "them",
+   "roman": "them",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "country, state"
+  },
+  {
+   "text": "pato",
+   "roman": "pato",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "床",
+   "gloss_en": "bed"
+  },
+  {
+   "text": "ke",
+   "roman": "ke",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "因为",
+   "gloss_en": "because"
+  },
+  {
+   "text": "rang",
+   "roman": "rang",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "颜色",
+   "gloss_en": "colour"
+  },
+  {
+   "text": "bi",
+   "roman": "bi",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "without, -less"
+  },
+  {
+   "text": "sap",
+   "roman": "sap",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "蛇",
+   "gloss_en": "snake"
+  },
+  {
+   "text": "jag",
+   "roman": "jag",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "燃烧",
+   "gloss_en": "fire"
+  },
+  {
+   "text": "ç",
+   "roman": "c",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "Used to represent -ça."
+  },
+  {
+   "text": "ë",
+   "roman": "e",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "The letter e with the umlaut."
+  },
+  {
+   "text": "kilo",
+   "roman": "kilo",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "stake"
+  },
+  {
+   "text": "kana",
+   "roman": "kana",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "当",
+   "gloss_en": "when"
+  },
+  {
+   "text": "na",
+   "roman": "na",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "没有",
+   "gloss_en": "not"
+  },
+  {
+   "text": "si",
+   "roman": "si",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "成为",
+   "gloss_en": "to be"
+  },
+  {
+   "text": "tu",
+   "roman": "tu",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "你 (单一)",
+   "gloss_en": "you (singular)"
+  },
+  {
+   "text": "kaj",
+   "roman": "kaj",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "where? (interrogative)"
+  },
+  {
+   "text": "à",
+   "roman": "a",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "字母\"A\"和严重的口音",
+   "gloss_en": "The letter a with the grave accent."
+  },
+  {
+   "text": "bar",
+   "roman": "bar",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "包围",
+   "gloss_en": "enclosure"
+  },
+  {
+   "text": "per",
+   "roman": "per",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "腹部",
+   "gloss_en": "abdomen, belly"
+  },
+  {
+   "text": "kon",
+   "roman": "kon",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "谁? (问)",
+   "gloss_en": "who? (interrogative)"
+  },
+  {
+   "text": "pedo",
+   "roman": "pedo",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "动物",
+   "gloss_en": "animal"
+  },
+  {
+   "text": "amen",
+   "roman": "amen",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "we, us"
+  },
+  {
+   "text": "anglo",
+   "roman": "anglo",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "美国人",
+   "gloss_en": "Englishman"
+  },
+  {
+   "text": "sa",
+   "roman": "sa",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "所有的",
+   "gloss_en": "all"
+  },
+  {
+   "text": "kale",
+   "roman": "kale",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "inflection of nom:"
+  },
+  {
+   "text": "ilo",
+   "roman": "ilo",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "灵魂",
+   "gloss_en": "heart"
+  },
+  {
+   "text": "amare",
+   "roman": "amare",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "inflection of amaro:"
+  },
+  {
+   "text": "dad",
+   "roman": "dad",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "父亲",
+   "gloss_en": "father"
+  },
+  {
+   "text": "por",
+   "roman": "por",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "羽毛",
+   "gloss_en": "feather"
+  },
+  {
+   "text": "vast",
+   "roman": "vast",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "手",
+   "gloss_en": "hand"
+  },
+  {
+   "text": "pelo",
+   "roman": "pelo",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "丸",
+   "gloss_en": "testicle"
+  },
+  {
+   "text": "ma",
+   "roman": "ma",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "don't (prohibitive particle)"
+  },
+  {
+   "text": "avel",
+   "roman": "avel",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "为了来",
+   "gloss_en": "to come"
+  },
+  {
+   "text": "aver",
+   "roman": "aver",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "其他",
+   "gloss_en": "other"
+  },
+  {
+   "text": "-ni",
+   "roman": "ni",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "female equivalent of -no"
+  },
+  {
+   "text": "kris",
+   "roman": "kris",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "审判",
+   "gloss_en": "trial"
+  },
+  {
+   "text": "raj",
+   "roman": "raj",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "主",
+   "gloss_en": "lord, master"
+  },
+  {
+   "text": "romano",
+   "roman": "romano",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "rromano (“Romani”) 的异体",
+   "gloss_en": "alternative form of rromano (“Romani”)"
+  },
+  {
+   "text": "char",
+   "roman": "char",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "草",
+   "gloss_en": "grass"
+  },
+  {
+   "text": "drab",
+   "roman": "drab",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "药物",
+   "gloss_en": "medicine"
+  },
+  {
+   "text": "tut",
+   "roman": "tut",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "accusative of tu"
+  },
+  {
+   "text": "kat",
+   "roman": "kat",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "刀具",
+   "gloss_en": "scissors"
+  },
+  {
+   "text": "gav",
+   "roman": "gav",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "村庄",
+   "gloss_en": "village"
+  },
+  {
+   "text": "muro",
+   "roman": "muro",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "miro 的异体",
+   "gloss_en": "alternative form of miro"
+  },
+  {
+   "text": "dosh",
+   "roman": "dosh",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "有罪",
+   "gloss_en": "guilty"
+  },
+  {
+   "text": "ages",
+   "roman": "ages",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "今天",
+   "gloss_en": "today"
+  },
+  {
+   "text": "hal",
+   "roman": "hal",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "xal 的异体",
+   "gloss_en": "alternative form of xal"
+  },
+  {
+   "text": "bosh",
+   "roman": "bosh",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "fiddle"
+  },
+  {
+   "text": "rukh",
+   "roman": "rukh",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "树木",
+   "gloss_en": "tree"
+  },
+  {
+   "text": "bov",
+   "roman": "bov",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "烤箱，炉子",
+   "gloss_en": "oven, stove"
+  },
+  {
+   "text": "bori",
+   "roman": "bori",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "bride, newly-wed woman"
+  },
+  {
+   "text": "buko",
+   "roman": "buko",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "肝脏",
+   "gloss_en": "liver"
+  },
+  {
+   "text": "nav",
+   "roman": "nav",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "名称",
+   "gloss_en": "name"
+  },
+  {
+   "text": "kilka",
+   "roman": "kilka",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "bun (hairstyle)"
+  },
+  {
+   "text": "loko",
+   "roman": "loko",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "轻，不重",
+   "gloss_en": "light, not heavy"
+  },
+  {
+   "text": "kan",
+   "roman": "kan",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "耳朵",
+   "gloss_en": "ear"
+  },
+  {
+   "text": "ande",
+   "roman": "ande",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "into, in"
+  },
+  {
+   "text": "a",
+   "roman": "a",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "哦，啊",
+   "gloss_en": "oh, ah"
+  },
+  {
+   "text": "mach",
+   "roman": "mach",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "飞 (昆虫)",
+   "gloss_en": "fly (insect)"
+  },
+  {
+   "text": "rota",
+   "roman": "rota",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "rròta (“wheel”) 的异体",
+   "gloss_en": "alternative form of rròta (“wheel”)"
+  },
+  {
+   "text": "kir",
+   "roman": "kir",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "蚂",
+   "gloss_en": "ant"
+  },
+  {
+   "text": "ame",
+   "roman": "ame",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "amen (“we”) 的异体",
+   "gloss_en": "alternative form of amen (“we”)"
+  },
+  {
+   "text": "aro",
+   "roman": "aro",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "arro (“flour”) 的异体",
+   "gloss_en": "alternative form of arro (“flour”)"
+  },
+  {
+   "text": "ucho",
+   "roman": "ucho",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "高度",
+   "gloss_en": "high"
+  },
+  {
+   "text": "kako",
+   "roman": "kako",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "kak (“uncle”) 的异体",
+   "gloss_en": "alternative form of kak (“uncle”)"
+  },
+  {
+   "text": "puri",
+   "roman": "puri",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "pori 的异体",
+   "gloss_en": "alternative form of pori"
+  },
+  {
+   "text": "dives",
+   "roman": "dives",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "日",
+   "gloss_en": "day"
+  },
+  {
+   "text": "mas",
+   "roman": "mas",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "肉类",
+   "gloss_en": "meat"
+  },
+  {
+   "text": "kuni",
+   "roman": "kuni",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "肘部",
+   "gloss_en": "elbow"
+  },
+  {
+   "text": "pori",
+   "roman": "pori",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "尾巴",
+   "gloss_en": "tail"
+  },
+  {
+   "text": "foni",
+   "roman": "foni",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "环",
+   "gloss_en": "ring"
+  },
+  {
+   "text": "giv",
+   "roman": "giv",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "麦",
+   "gloss_en": "wheat"
+  },
+  {
+   "text": "drom",
+   "roman": "drom",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "way, road"
+  },
+  {
+   "text": "thud",
+   "roman": "thud",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "牛奶",
+   "gloss_en": "milk"
+  },
+  {
+   "text": "kado",
+   "roman": "kado",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "这",
+   "gloss_en": "this"
+  },
+  {
+   "text": "chorro",
+   "roman": "chorro",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "Anglicized form of ćorro"
+  },
+  {
+   "text": "shib",
+   "roman": "shib",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "Anglicized form of ćhib"
+  },
+  {
+   "text": "jaga",
+   "roman": "jaga",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "nominative/accusative plural of jag"
+  },
+  {
+   "text": "pani",
+   "roman": "pani",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "水",
+   "gloss_en": "water"
+  },
+  {
+   "text": "tato",
+   "roman": "tato",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "热",
+   "gloss_en": "warm"
+  },
+  {
+   "text": "dur",
+   "roman": "dur",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "远处",
+   "gloss_en": "far"
+  },
+  {
+   "text": "len",
+   "roman": "len",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "河流",
+   "gloss_en": "river"
+  },
+  {
+   "text": "kar",
+   "roman": "kar",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "阴茎",
+   "gloss_en": "penis"
+  },
+  {
+   "text": "kotor",
+   "roman": "kotor",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "零件",
+   "gloss_en": "piece"
+  },
+  {
+   "text": "kora",
+   "roman": "kora",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "bark, crust (Dolenjski Romani dialect)"
+  },
+  {
+   "text": "lel",
+   "roman": "lel",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "接收",
+   "gloss_en": "to take"
+  },
+  {
+   "text": "vaj",
+   "roman": "vaj",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "或",
+   "gloss_en": "or"
+  },
+  {
+   "text": "yek",
+   "roman": "yek",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "Anglicized form of jekh (“one”)"
+  },
+  {
+   "text": "árpa",
+   "roman": "arpa",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "琴",
+   "gloss_en": "harp"
+  },
+  {
+   "text": "amaro",
+   "roman": "amaro",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "our"
+  },
+  {
+   "text": "andre",
+   "roman": "andre",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "在内",
+   "gloss_en": "inside"
+  },
+  {
+   "text": "sar",
+   "roman": "sar",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "how? (interrogative)"
+  },
+  {
+   "text": "asal",
+   "roman": "asal",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "笑起来",
+   "gloss_en": "to laugh"
+  },
+  {
+   "text": "kalo",
+   "roman": "kalo",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "黑色",
+   "gloss_en": "black"
+  },
+  {
+   "text": "baro",
+   "roman": "baro",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "很大",
+   "gloss_en": "big"
+  },
+  {
+   "text": "cine",
+   "roman": "cine",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "cino 的复数",
+   "gloss_en": "plural of cino"
+  },
+  {
+   "text": "diz",
+   "roman": "diz",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "城市",
+   "gloss_en": "town, city"
+  },
+  {
+   "text": "dumo",
+   "roman": "dumo",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "背部 (身体部)",
+   "gloss_en": "back (body part)"
+  },
+  {
+   "text": "nevo",
+   "roman": "nevo",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "新的",
+   "gloss_en": "new"
+  },
+  {
+   "text": "balo",
+   "roman": "balo",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "猪",
+   "gloss_en": "pig"
+  },
+  {
+   "text": "kerno",
+   "roman": "kerno",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "腐烂",
+   "gloss_en": "rotten"
+  },
+  {
+   "text": "merel",
+   "roman": "merel",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "死亡",
+   "gloss_en": "to die"
+  },
+  {
+   "text": "drago",
+   "roman": "drago",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "亲爱的",
+   "gloss_en": "dear"
+  },
+  {
+   "text": "chor",
+   "roman": "chor",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "Anglicized spelling of ćor"
+  },
+  {
+   "text": "lolo",
+   "roman": "lolo",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "红色",
+   "gloss_en": "red"
+  },
+  {
+   "text": "ratyi",
+   "roman": "ratyi",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "Anglicized spelling of rat (“night”)"
+  },
+  {
+   "text": "shon",
+   "roman": "shon",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "Anglicized form of ćhon (“moon; month”)"
+  },
+  {
+   "text": "dand",
+   "roman": "dand",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "牙",
+   "gloss_en": "tooth"
+  },
+  {
+   "text": "muter",
+   "roman": "muter",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "尿液",
+   "gloss_en": "urine"
+  },
+  {
+   "text": "shing",
+   "roman": "shing",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "Anglicized spelling of śing (“horn”)"
+  },
+  {
+   "text": "phak",
+   "roman": "phak",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "phakh (“wing”) 的异体",
+   "gloss_en": "alternative form of phakh (“wing”)"
+  },
+  {
+   "text": "desh",
+   "roman": "desh",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "Anglicized form of deś (“ten”)"
+  },
+  {
+   "text": "rup",
+   "roman": "rup",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "银 (金属)",
+   "gloss_en": "silver (metal)"
+  },
+  {
+   "text": "phral",
+   "roman": "phral",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "兄弟",
+   "gloss_en": "brother"
+  },
+  {
+   "text": "trin",
+   "roman": "trin",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "其他",
+   "gloss_en": "three"
+  },
+  {
+   "text": "shov",
+   "roman": "shov",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "Anglicized form of śov (“six”)"
+  },
+  {
+   "text": "shtar",
+   "roman": "shtar",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "Anglicized form of śtar (“four”)"
+  },
+  {
+   "text": "manush",
+   "roman": "manush",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "Anglicized form of manuś"
+  },
+  {
+   "text": "pharo",
+   "roman": "pharo",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "沉重",
+   "gloss_en": "heavy"
+  },
+  {
+   "text": "khal",
+   "roman": "khal",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "xal 的异体",
+   "gloss_en": "alternative form of xal"
+  }
+ ]
+}

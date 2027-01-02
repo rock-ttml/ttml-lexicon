@@ -1,0 +1,924 @@
+{
+ "lang": "ast",
+ "name": "阿斯图里亚斯语",
+ "count": 143,
+ "entries": [
+  {
+   "text": "ferruñu",
+   "roman": "ferrunu",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "(iron) rust"
+  },
+  {
+   "text": "gabis",
+   "roman": "gabis",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "食物",
+   "gloss_en": "meal"
+  },
+  {
+   "text": "chapeta",
+   "roman": "chapeta",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "common sense"
+  },
+  {
+   "text": "güestia",
+   "roman": "guestia",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "army, troops"
+  },
+  {
+   "text": "raxa",
+   "roman": "raxa",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "slice (of meat, melon...)"
+  },
+  {
+   "text": "parllar",
+   "roman": "parllar",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "to chat"
+  },
+  {
+   "text": "pufista",
+   "roman": "pufista",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "someone who doesn't pay their debts, scammer"
+  },
+  {
+   "text": "xerigonza",
+   "roman": "xerigonza",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "nonsense, trifle"
+  },
+  {
+   "text": "pixuetu",
+   "roman": "pixuetu",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "Asturian dialect spoken by the sailors of Cudillero"
+  },
+  {
+   "text": "emplegáu",
+   "roman": "emplegau",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "员工",
+   "gloss_en": "employee"
+  },
+  {
+   "text": "cuentu",
+   "roman": "cuentu",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "count; account"
+  },
+  {
+   "text": "llosa",
+   "roman": "llosa",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "slate (tile)"
+  },
+  {
+   "text": "xunión",
+   "roman": "xunion",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "工会",
+   "gloss_en": "union"
+  },
+  {
+   "text": "xuniones",
+   "roman": "xuniones",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "xunión 的复数",
+   "gloss_en": "plural of xunión"
+  },
+  {
+   "text": "frir",
+   "roman": "frir",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "烤",
+   "gloss_en": "to fry"
+  },
+  {
+   "text": "epistemoloxía",
+   "roman": "epistemoloxia",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "认识论",
+   "gloss_en": "epistemology"
+  },
+  {
+   "text": "xudía",
+   "roman": "xudia",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "female equivalent of xudíu"
+  },
+  {
+   "text": "coxicar",
+   "roman": "coxicar",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "acoxicar 的异体",
+   "gloss_en": "alternative form of acoxicar"
+  },
+  {
+   "text": "tuyu",
+   "roman": "tuyu",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "your (singular you)"
+  },
+  {
+   "text": "imperialistes",
+   "roman": "imperialistes",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "imperialista 的复数",
+   "gloss_en": "plural of imperialista"
+  },
+  {
+   "text": "bocexar",
+   "roman": "bocexar",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "bociar 的异体",
+   "gloss_en": "alternative form of bociar"
+  },
+  {
+   "text": "atopar",
+   "roman": "atopar",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "找出",
+   "gloss_en": "to find"
+  },
+  {
+   "text": "miesta",
+   "roman": "miesta",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "mesta 的异体",
+   "gloss_en": "alternative form of mesta"
+  },
+  {
+   "text": "bareru",
+   "roman": "bareru",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "baleru 的异体",
+   "gloss_en": "alternative form of baleru"
+  },
+  {
+   "text": "n'ast",
+   "roman": "n'ast",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "in the Asturian language"
+  },
+  {
+   "text": "descentrar",
+   "roman": "descentrar",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "to put or make off-centre"
+  },
+  {
+   "text": "cuchu",
+   "roman": "cuchu",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "肥料",
+   "gloss_en": "dung, manure"
+  },
+  {
+   "text": "arrecender",
+   "roman": "arrecender",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "to give off smell, to smell"
+  },
+  {
+   "text": "apodrentar",
+   "roman": "apodrentar",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "to begin to rot, to rot"
+  },
+  {
+   "text": "podredume",
+   "roman": "podredume",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "putrefaction; rottenness"
+  },
+  {
+   "text": "podrén",
+   "roman": "podren",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "something rotten"
+  },
+  {
+   "text": "mandarinal",
+   "roman": "mandarinal",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "mandarin orange (tree)"
+  },
+  {
+   "text": "desconocíu",
+   "roman": "desconociu",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "已知",
+   "gloss_en": "unknown"
+  },
+  {
+   "text": "desconocío",
+   "roman": "desconocio",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "desconocíu 的中性形式",
+   "gloss_en": "neuter of desconocíu"
+  },
+  {
+   "text": "masivu",
+   "roman": "masivu",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "massive"
+  },
+  {
+   "text": "carrucha",
+   "roman": "carrucha",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "a light minecart"
+  },
+  {
+   "text": "garbanzu",
+   "roman": "garbanzu",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "chickpea; garbanzo bean"
+  },
+  {
+   "text": "corrixendo",
+   "roman": "corrixendo",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "gerund of correxir"
+  },
+  {
+   "text": "correxía",
+   "roman": "correxia",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "inflection of correxir:"
+  },
+  {
+   "text": "perexil",
+   "roman": "perexil",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "菜",
+   "gloss_en": "parsley"
+  },
+  {
+   "text": "aposar",
+   "roman": "aposar",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "posar 的异体",
+   "gloss_en": "alternative form of posar"
+  },
+  {
+   "text": "deteutores",
+   "roman": "deteutores",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "deteutor 的复数",
+   "gloss_en": "plural of deteutor"
+  },
+  {
+   "text": "flonda",
+   "roman": "flonda",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "slingshot"
+  },
+  {
+   "text": "pañu",
+   "roman": "panu",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "布料",
+   "gloss_en": "cloth"
+  },
+  {
+   "text": "Paraguái",
+   "roman": "paraguai",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "Paraguay (a country in South America)"
+  },
+  {
+   "text": "Uruguái",
+   "roman": "uruguai",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "Uruguay (a country in South America)"
+  },
+  {
+   "text": "Mónacu",
+   "roman": "monacu",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "Monaco"
+  },
+  {
+   "text": "Tunicia",
+   "roman": "tunicia",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "Tunisia"
+  },
+  {
+   "text": "entestar",
+   "roman": "entestar",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "to thicken"
+  },
+  {
+   "text": "turrar",
+   "roman": "turrar",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "to toast"
+  },
+  {
+   "text": "quesín",
+   "roman": "quesin",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "quesu 的指小形式",
+   "gloss_en": "diminutive of quesu"
+  },
+  {
+   "text": "axeitar",
+   "roman": "axeitar",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "to adjust, arrange"
+  },
+  {
+   "text": "arrincar",
+   "roman": "arrincar",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "to pull out, uproot"
+  },
+  {
+   "text": "semienta",
+   "roman": "semienta",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "semiente 的异体",
+   "gloss_en": "alternative form of semiente"
+  },
+  {
+   "text": "teyu",
+   "roman": "teyu",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "piece of tile"
+  },
+  {
+   "text": "enllaz",
+   "roman": "enllaz",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "link, union"
+  },
+  {
+   "text": "atropar",
+   "roman": "atropar",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "to gather, assemble , pile up"
+  },
+  {
+   "text": "aldu",
+   "roman": "aldu",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "instinct, orientation"
+  },
+  {
+   "text": "relós",
+   "roman": "relos",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "reló 的复数",
+   "gloss_en": "plural of reló"
+  },
+  {
+   "text": "sobreimprimir",
+   "roman": "sobreimprimir",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "to overprint"
+  },
+  {
+   "text": "santuariu",
+   "roman": "santuariu",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "sanctuary"
+  },
+  {
+   "text": "fresnu",
+   "roman": "fresnu",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "ash tree"
+  },
+  {
+   "text": "llabrantíu",
+   "roman": "llabrantiu",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "农业土地",
+   "gloss_en": "farmland"
+  },
+  {
+   "text": "llabra",
+   "roman": "llabra",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "农业",
+   "gloss_en": "farming"
+  },
+  {
+   "text": "llabrar",
+   "roman": "llabrar",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "to plow, till, farm"
+  },
+  {
+   "text": "gualu",
+   "roman": "gualu",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "güelu 的异体",
+   "gloss_en": "alternative form of güelu"
+  },
+  {
+   "text": "sidrero",
+   "roman": "sidrero",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "sidreru 的中性形式",
+   "gloss_en": "neuter of sidreru"
+  },
+  {
+   "text": "sidreru",
+   "roman": "sidreru",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "cider"
+  },
+  {
+   "text": "anfibiu",
+   "roman": "anfibiu",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "两动物",
+   "gloss_en": "amphibian"
+  },
+  {
+   "text": "principiu",
+   "roman": "principiu",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "开始",
+   "gloss_en": "beginning, start"
+  },
+  {
+   "text": "chisgar",
+   "roman": "chisgar",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "眼",
+   "gloss_en": "to blink"
+  },
+  {
+   "text": "doceno",
+   "roman": "doceno",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "docenu 的中性形式",
+   "gloss_en": "neuter of docenu"
+  },
+  {
+   "text": "refertar",
+   "roman": "refertar",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "to reproach"
+  },
+  {
+   "text": "Vv",
+   "roman": "vv",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "Villaviciosa 的缩写",
+   "gloss_en": "initialism of Villaviciosa"
+  },
+  {
+   "text": "bezu",
+   "roman": "bezu",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "嘴唇",
+   "gloss_en": "lip"
+  },
+  {
+   "text": "erru",
+   "roman": "erru",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "synonym of error"
+  },
+  {
+   "text": "brañes",
+   "roman": "branes",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "braña 的复数",
+   "gloss_en": "plural of braña"
+  },
+  {
+   "text": "rayu",
+   "roman": "rayu",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "射线，光束",
+   "gloss_en": "ray, beam"
+  },
+  {
+   "text": "etimolóxico",
+   "roman": "etimoloxico",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "etimolóxicu 的中性形式",
+   "gloss_en": "neuter of etimolóxicu"
+  },
+  {
+   "text": "comparanza",
+   "roman": "comparanza",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "较量",
+   "gloss_en": "comparison"
+  },
+  {
+   "text": "acordances",
+   "roman": "acordances",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "acordanza 的复数",
+   "gloss_en": "plural of acordanza"
+  },
+  {
+   "text": "sidreros",
+   "roman": "sidreros",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "sidreru 的复数",
+   "gloss_en": "plural of sidreru"
+  },
+  {
+   "text": "capudre",
+   "roman": "capudre",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "wild service tree"
+  },
+  {
+   "text": "pervenir",
+   "roman": "pervenir",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "to be convenient, correct"
+  },
+  {
+   "text": "prontu",
+   "roman": "prontu",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "ready, keen"
+  },
+  {
+   "text": "tixela",
+   "roman": "tixela",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "tayella 的异体",
+   "gloss_en": "alternative form of tayella"
+  },
+  {
+   "text": "caín",
+   "roman": "cain",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "haze, fog"
+  },
+  {
+   "text": "visibilidá",
+   "roman": "visibilida",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "显度",
+   "gloss_en": "visibility"
+  },
+  {
+   "text": "invisibilidá",
+   "roman": "invisibilida",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "invisibility"
+  },
+  {
+   "text": "profesionalidá",
+   "roman": "profesionalida",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "professionalism"
+  },
+  {
+   "text": "movilidá",
+   "roman": "movilida",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "mobility"
+  },
+  {
+   "text": "automáticu",
+   "roman": "automaticu",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "自动",
+   "gloss_en": "automatic"
+  },
+  {
+   "text": "estrusión",
+   "roman": "estrusion",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "extrusion"
+  },
+  {
+   "text": "específicu",
+   "roman": "especificu",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "具体情况",
+   "gloss_en": "specific"
+  },
+  {
+   "text": "irresponsabilidá",
+   "roman": "irresponsabilida",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "irresponsibility"
+  },
+  {
+   "text": "prestixu",
+   "roman": "prestixu",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "威望",
+   "gloss_en": "prestige"
+  },
+  {
+   "text": "prestixosu",
+   "roman": "prestixosu",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "著名的",
+   "gloss_en": "prestigious"
+  },
+  {
+   "text": "estrusiones",
+   "roman": "estrusiones",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "estrusión 的复数",
+   "gloss_en": "plural of estrusión"
+  },
+  {
+   "text": "etimolóxicu",
+   "roman": "etimoloxicu",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "etymological"
+  },
+  {
+   "text": "estadísticu",
+   "roman": "estadisticu",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "statistical"
+  },
+  {
+   "text": "albuertu",
+   "roman": "albuertu",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "albortu (“abortion”) 的异体",
+   "gloss_en": "alternative form of albortu (“abortion”)"
+  },
+  {
+   "text": "manxar",
+   "roman": "manxar",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "to eat (poorly and/or little food)"
+  },
+  {
+   "text": "gachar",
+   "roman": "gachar",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "to duck, to lower your head"
+  },
+  {
+   "text": "santinos",
+   "roman": "santinos",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "bless you!"
+  },
+  {
+   "text": "acuariu",
+   "roman": "acuariu",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "aquarium"
+  },
+  {
+   "text": "emblemáticu",
+   "roman": "emblematicu",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "emblematic"
+  },
+  {
+   "text": "columbiu",
+   "roman": "columbiu",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "swing"
+  },
+  {
+   "text": "cebu",
+   "roman": "cebu",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "bait (food used in catching animals)"
+  },
+  {
+   "text": "buchaca",
+   "roman": "buchaca",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "money box, piggy bank"
+  },
+  {
+   "text": "gochada",
+   "roman": "gochada",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "filthy, or obscene act"
+  },
+  {
+   "text": "arrechar",
+   "roman": "arrechar",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "dialectal form of arreyar"
+  },
+  {
+   "text": "tafu",
+   "roman": "tafu",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "bad smell, stench"
+  },
+  {
+   "text": "metódicu",
+   "roman": "metodicu",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "methodical"
+  },
+  {
+   "text": "apurrir",
+   "roman": "apurrir",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "to bring close"
+  },
+  {
+   "text": "espurrir",
+   "roman": "espurrir",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "伸缩",
+   "gloss_en": "to stretch"
+  },
+  {
+   "text": "semánticu",
+   "roman": "semanticu",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "语义",
+   "gloss_en": "semantic"
+  },
+  {
+   "text": "temáticu",
+   "roman": "tematicu",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "thematic"
+  },
+  {
+   "text": "gadañu",
+   "roman": "gadanu",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "small scythe"
+  },
+  {
+   "text": "cuchiella",
+   "roman": "cuchiella",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "刀",
+   "gloss_en": "knife"
+  },
+  {
+   "text": "aterecer",
+   "roman": "aterecer",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "to shiver and lose colour"
+  },
+  {
+   "text": "refugu",
+   "roman": "refugu",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "拒绝",
+   "gloss_en": "refusal"
+  },
+  {
+   "text": "llibrar",
+   "roman": "llibrar",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "to free; to liberate; to release"
+  },
+  {
+   "text": "llibradura",
+   "roman": "llibradura",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "freeing; liberation"
+  },
+  {
+   "text": "cenciellez",
+   "roman": "cenciellez",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "simplicity; ease"
+  },
+  {
+   "text": "estiella",
+   "roman": "estiella",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "kindling"
+  },
+  {
+   "text": "lleña",
+   "roman": "llena",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "柴",
+   "gloss_en": "firewood"
+  },
+  {
+   "text": "apartáu",
+   "roman": "apartau",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "apart; aside"
+  },
+  {
+   "text": "llovicar",
+   "roman": "llovicar",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "雨",
+   "gloss_en": "to drizzle"
+  },
+  {
+   "text": "llovisquiar",
+   "roman": "llovisquiar",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "雨",
+   "gloss_en": "to drizzle"
+  },
+  {
+   "text": "teyar",
+   "roman": "teyar",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "to tile"
+  },
+  {
+   "text": "reteyar",
+   "roman": "reteyar",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "to retile"
+  },
+  {
+   "text": "frañer",
+   "roman": "franer",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "to break; to smash"
+  },
+  {
+   "text": "violencies",
+   "roman": "violencies",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "violencia 的复数",
+   "gloss_en": "plural of violencia"
+  },
+  {
+   "text": "benasqués",
+   "roman": "benasques",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "Benasquese"
+  },
+  {
+   "text": "parpayuela",
+   "roman": "parpayuela",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "鱼",
+   "gloss_en": "quail"
+  },
+  {
+   "text": "zarru",
+   "roman": "zarru",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "closing; closure"
+  },
+  {
+   "text": "valiosu",
+   "roman": "valiosu",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "价值的",
+   "gloss_en": "valuable"
+  },
+  {
+   "text": "téunica",
+   "roman": "teunica",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "technique"
+  },
+  {
+   "text": "dominiu",
+   "roman": "dominiu",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "dominion"
+  },
+  {
+   "text": "mázcara",
+   "roman": "mazcara",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "面具",
+   "gloss_en": "mask"
+  },
+  {
+   "text": "seguranza",
+   "roman": "seguranza",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "安全性",
+   "gloss_en": "security; safety"
+  },
+  {
+   "text": "seguru",
+   "roman": "seguru",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "sure"
+  },
+  {
+   "text": "permisu",
+   "roman": "permisu",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "许可",
+   "gloss_en": "permission"
+  }
+ ]
+}

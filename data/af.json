@@ -1,0 +1,902 @@
+{
+ "lang": "af",
+ "name": "南非荷兰语",
+ "count": 137,
+ "entries": [
+  {
+   "text": "bliksem",
+   "roman": "bliksem",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "to hit, to beat up"
+  },
+  {
+   "text": "sfeer",
+   "roman": "sfeer",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "sphere, orb, round object"
+  },
+  {
+   "text": "vlam",
+   "roman": "vlam",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "燃烧",
+   "gloss_en": "flame"
+  },
+  {
+   "text": "oubaas",
+   "roman": "oubaas",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "an old master"
+  },
+  {
+   "text": "bul",
+   "roman": "bul",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "牛",
+   "gloss_en": "bull"
+  },
+  {
+   "text": "ous",
+   "roman": "ous",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "ou 的复数",
+   "gloss_en": "plural of ou"
+  },
+  {
+   "text": "parra",
+   "roman": "parra",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "padda 的异体",
+   "gloss_en": "alternative form of padda"
+  },
+  {
+   "text": "gaaf",
+   "roman": "gaaf",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "whole, complete"
+  },
+  {
+   "text": "leeu",
+   "roman": "leeu",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "狮子",
+   "gloss_en": "lion"
+  },
+  {
+   "text": "ysie",
+   "roman": "ysie",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "a flavoured, frozen treat"
+  },
+  {
+   "text": "draadtrek",
+   "roman": "draadtrek",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "to masturbate (of a man)"
+  },
+  {
+   "text": "outjie",
+   "roman": "outjie",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "guy, bloke, dude"
+  },
+  {
+   "text": "water",
+   "roman": "water",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "水",
+   "gloss_en": "water"
+  },
+  {
+   "text": "tjommie",
+   "roman": "tjommie",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "chum, friend, chommie."
+  },
+  {
+   "text": "befok",
+   "roman": "befok",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "mad; crazy"
+  },
+  {
+   "text": "stukkie",
+   "roman": "stukkie",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "stuk: little piece 的指小形式",
+   "gloss_en": "diminutive of stuk: little piece"
+  },
+  {
+   "text": "prossie",
+   "roman": "prossie",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "A prostitute, a prossie."
+  },
+  {
+   "text": "pê",
+   "roman": "pe",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "extremely tired or listless"
+  },
+  {
+   "text": "onnosel",
+   "roman": "onnosel",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "idiot, dumbass"
+  },
+  {
+   "text": "koek",
+   "roman": "koek",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "蛋糕",
+   "gloss_en": "cake"
+  },
+  {
+   "text": "sleng",
+   "roman": "sleng",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "语文",
+   "gloss_en": "slang"
+  },
+  {
+   "text": "fok",
+   "roman": "fok",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "fuck (expressing anger, contempt, frustration, astonishment, etc.)"
+  },
+  {
+   "text": "Maleier",
+   "roman": "maleier",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "Malay, Malayan (person from Malaya, of Malay descent or belonging the Malay ethnic group)"
+  },
+  {
+   "text": "blaker",
+   "roman": "blaker",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "low candle holder or candelabrum, usually with a flat foot"
+  },
+  {
+   "text": "Fins",
+   "roman": "fins",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "Finnish (the language spoken by the Finnish people)"
+  },
+  {
+   "text": "Deens",
+   "roman": "deens",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "Danish (the language spoken by the Danes)"
+  },
+  {
+   "text": "Bulgaars",
+   "roman": "bulgaars",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "Bulgarian (the language spoken by the Bulgarian people)"
+  },
+  {
+   "text": "Albanees",
+   "roman": "albanees",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "Albanian (the language spoken by the Albanian people)"
+  },
+  {
+   "text": "spreektaal",
+   "roman": "spreektaal",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "vernacular (everyday/colloquial speech), spoken language"
+  },
+  {
+   "text": "Totty",
+   "roman": "totty",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "a Hottentot"
+  },
+  {
+   "text": "hoor",
+   "roman": "hoor",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "To hear"
+  },
+  {
+   "text": "mossel",
+   "roman": "mossel",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "鱼",
+   "gloss_en": "mussel"
+  },
+  {
+   "text": "werkwoord",
+   "roman": "werkwoord",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "动词",
+   "gloss_en": "verb"
+  },
+  {
+   "text": "kers",
+   "roman": "kers",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "蜡烛",
+   "gloss_en": "candle"
+  },
+  {
+   "text": "leef",
+   "roman": "leef",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "为了生活",
+   "gloss_en": "to live"
+  },
+  {
+   "text": "linkerkant",
+   "roman": "linkerkant",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "left-hand side"
+  },
+  {
+   "text": "weens",
+   "roman": "weens",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "on account of, because of, due to"
+  },
+  {
+   "text": "bestaan",
+   "roman": "bestaan",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "存在",
+   "gloss_en": "to exist"
+  },
+  {
+   "text": "skelet",
+   "roman": "skelet",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "骨架",
+   "gloss_en": "skeleton"
+  },
+  {
+   "text": "geraamte",
+   "roman": "geraamte",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "骨架",
+   "gloss_en": "skeleton"
+  },
+  {
+   "text": "boekwinkel",
+   "roman": "boekwinkel",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "书店",
+   "gloss_en": "bookshop, bookstore"
+  },
+  {
+   "text": "oorbel",
+   "roman": "oorbel",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "earring, eardrop"
+  },
+  {
+   "text": "bushalte",
+   "roman": "bushalte",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "bus stop"
+  },
+  {
+   "text": "proteste",
+   "roman": "proteste",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "protes 的复数",
+   "gloss_en": "plural of protes"
+  },
+  {
+   "text": "sondes",
+   "roman": "sondes",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "sonde 的复数",
+   "gloss_en": "plural of sonde"
+  },
+  {
+   "text": "sondares",
+   "roman": "sondares",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "A female sinner."
+  },
+  {
+   "text": "subsidie",
+   "roman": "subsidie",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "A subsidy, a subvention."
+  },
+  {
+   "text": "subsidies",
+   "roman": "subsidies",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "subsidie 的复数",
+   "gloss_en": "plural of subsidie"
+  },
+  {
+   "text": "violas",
+   "roman": "violas",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "viola 的复数",
+   "gloss_en": "plural of viola"
+  },
+  {
+   "text": "viole",
+   "roman": "viole",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "viool 的复数",
+   "gloss_en": "plural of viool"
+  },
+  {
+   "text": "Russe",
+   "roman": "russe",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "Rus 的复数",
+   "gloss_en": "plural of Rus"
+  },
+  {
+   "text": "rol",
+   "roman": "rol",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "role"
+  },
+  {
+   "text": "vriendin",
+   "roman": "vriendin",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "女朋友",
+   "gloss_en": "female friend"
+  },
+  {
+   "text": "gewoond",
+   "roman": "gewoond",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "used, accustomed (to something)"
+  },
+  {
+   "text": "platteland",
+   "roman": "platteland",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "countryside"
+  },
+  {
+   "text": "manier",
+   "roman": "manier",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "manner, way, mode"
+  },
+  {
+   "text": "gaatjie",
+   "roman": "gaatjie",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "gat 的指小形式",
+   "gloss_en": "diminutive of gat"
+  },
+  {
+   "text": "skare",
+   "roman": "skare",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "群众",
+   "gloss_en": "crowd"
+  },
+  {
+   "text": "voornaamwoord",
+   "roman": "voornaamwoord",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "代名词",
+   "gloss_en": "pronoun"
+  },
+  {
+   "text": "rower",
+   "roman": "rower",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "robber, bandit"
+  },
+  {
+   "text": "fiets",
+   "roman": "fiets",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "车，自行车",
+   "gloss_en": "bicycle, bike"
+  },
+  {
+   "text": "dief",
+   "roman": "dief",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "A thief"
+  },
+  {
+   "text": "waarvan",
+   "roman": "waarvan",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "of which"
+  },
+  {
+   "text": "omdat",
+   "roman": "omdat",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "因为",
+   "gloss_en": "because"
+  },
+  {
+   "text": "letterkunde",
+   "roman": "letterkunde",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "文学",
+   "gloss_en": "literature"
+  },
+  {
+   "text": "ers",
+   "roman": "ers",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "er 的复数",
+   "gloss_en": "plural of er"
+  },
+  {
+   "text": "novelle",
+   "roman": "novelle",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "a short novel, short story, a novella"
+  },
+  {
+   "text": "vore",
+   "roman": "vore",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "voor 的复数",
+   "gloss_en": "plural of voor"
+  },
+  {
+   "text": "Francois",
+   "roman": "francois",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "男性名字",
+   "gloss_en": "a male given name"
+  },
+  {
+   "text": "poot",
+   "roman": "poot",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "子",
+   "gloss_en": "paw"
+  },
+  {
+   "text": "dra",
+   "roman": "dra",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "运输",
+   "gloss_en": "to carry"
+  },
+  {
+   "text": "politiek",
+   "roman": "politiek",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "政务",
+   "gloss_en": "politics"
+  },
+  {
+   "text": "verstaan",
+   "roman": "verstaan",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "了解",
+   "gloss_en": "to understand"
+  },
+  {
+   "text": "volle",
+   "roman": "volle",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "attributive form of vol"
+  },
+  {
+   "text": "-ere",
+   "roman": "ere",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "forms the plurals of six nouns"
+  },
+  {
+   "text": "soe",
+   "roman": "soe",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "so 的异体",
+   "gloss_en": "alternative form of so"
+  },
+  {
+   "text": "muf",
+   "roman": "muf",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "stale, musty (having lost its freshness)"
+  },
+  {
+   "text": "mense",
+   "roman": "mense",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "mens: people 的复数",
+   "gloss_en": "plural of mens: people"
+  },
+  {
+   "text": "elites",
+   "roman": "elites",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "elite 的复数",
+   "gloss_en": "plural of elite"
+  },
+  {
+   "text": "sekonde",
+   "roman": "sekonde",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "第二 (时间单位)",
+   "gloss_en": "second (unit of time)"
+  },
+  {
+   "text": "luister",
+   "roman": "luister",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "听取",
+   "gloss_en": "to listen"
+  },
+  {
+   "text": "aktinium",
+   "roman": "aktinium",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "酸",
+   "gloss_en": "actinium"
+  },
+  {
+   "text": "tou",
+   "roman": "tou",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "A rope."
+  },
+  {
+   "text": "buis",
+   "roman": "buis",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "tube, duct, pipe"
+  },
+  {
+   "text": "plek",
+   "roman": "plek",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "a spot"
+  },
+  {
+   "text": "spreek",
+   "roman": "spreek",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "讲话",
+   "gloss_en": "to speak"
+  },
+  {
+   "text": "koop",
+   "roman": "koop",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "To buy."
+  },
+  {
+   "text": "aanbieding",
+   "roman": "aanbieding",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "an offer, proposition"
+  },
+  {
+   "text": "belasting",
+   "roman": "belasting",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "tax, levy"
+  },
+  {
+   "text": "goeie",
+   "roman": "goeie",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "attributive form of goed"
+  },
+  {
+   "text": "André",
+   "roman": "andre",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "男性名字",
+   "gloss_en": "a male given name"
+  },
+  {
+   "text": "daarna",
+   "roman": "daarna",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "thereafter, after that"
+  },
+  {
+   "text": "eenvoudig",
+   "roman": "eenvoudig",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "simple, plain"
+  },
+  {
+   "text": "invloed",
+   "roman": "invloed",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "影响力",
+   "gloss_en": "influence"
+  },
+  {
+   "text": "neul",
+   "roman": "neul",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "吟",
+   "gloss_en": "to whine"
+  },
+  {
+   "text": "begroting",
+   "roman": "begroting",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "A budget."
+  },
+  {
+   "text": "gesprek",
+   "roman": "gesprek",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "谈话",
+   "gloss_en": "talk, conversation"
+  },
+  {
+   "text": "verslag",
+   "roman": "verslag",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "报告",
+   "gloss_en": "report"
+  },
+  {
+   "text": "beweging",
+   "roman": "beweging",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "运动",
+   "gloss_en": "motion"
+  },
+  {
+   "text": "storie",
+   "roman": "storie",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "story (narrative)"
+  },
+  {
+   "text": "donder",
+   "roman": "donder",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "to plummet, tumble"
+  },
+  {
+   "text": "vlei",
+   "roman": "vlei",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "marsh, wetland, vlei"
+  },
+  {
+   "text": "proses",
+   "roman": "proses",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "过程",
+   "gloss_en": "process"
+  },
+  {
+   "text": "grondslag",
+   "roman": "grondslag",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "基础",
+   "gloss_en": "foundation, basis"
+  },
+  {
+   "text": "waarin",
+   "roman": "waarin",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "wherein"
+  },
+  {
+   "text": "brandweer",
+   "roman": "brandweer",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "fire department"
+  },
+  {
+   "text": "voorkom",
+   "roman": "voorkom",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "to occur"
+  },
+  {
+   "text": "visser",
+   "roman": "visser",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "A fisher, a fisherman or fisherwoman."
+  },
+  {
+   "text": "slaat",
+   "roman": "slaat",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "slaan 的异体",
+   "gloss_en": "alternative form of slaan"
+  },
+  {
+   "text": "mee",
+   "roman": "mee",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "adverbial form of met"
+  },
+  {
+   "text": "magie",
+   "roman": "magie",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "maag 的指小形式",
+   "gloss_en": "diminutive of maag"
+  },
+  {
+   "text": "asma",
+   "roman": "asma",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "喘",
+   "gloss_en": "asthma"
+  },
+  {
+   "text": "pel",
+   "roman": "pel",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "pêl 的另一种拼写",
+   "gloss_en": "alternative spelling of pêl"
+  },
+  {
+   "text": "baar",
+   "roman": "baar",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "to give birth to; to bear"
+  },
+  {
+   "text": "medici",
+   "roman": "medici",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "medikus 的复数",
+   "gloss_en": "plural of medikus"
+  },
+  {
+   "text": "moedertaal",
+   "roman": "moedertaal",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "mother tongue"
+  },
+  {
+   "text": "Amerikaanse",
+   "roman": "amerikaanse",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "attributive form of Amerikaans"
+  },
+  {
+   "text": "slaap",
+   "roman": "slaap",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "睡觉",
+   "gloss_en": "sleep"
+  },
+  {
+   "text": "kwaad",
+   "roman": "kwaad",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "愤怒",
+   "gloss_en": "angry"
+  },
+  {
+   "text": "kwade",
+   "roman": "kwade",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "kwaad 的复数",
+   "gloss_en": "plural of kwaad"
+  },
+  {
+   "text": "fabriek",
+   "roman": "fabriek",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "工厂",
+   "gloss_en": "factory"
+  },
+  {
+   "text": "werker",
+   "roman": "werker",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "工人",
+   "gloss_en": "worker"
+  },
+  {
+   "text": "kandidaat",
+   "roman": "kandidaat",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "候选人",
+   "gloss_en": "candidate"
+  },
+  {
+   "text": "advies",
+   "roman": "advies",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "建议",
+   "gloss_en": "advice"
+  },
+  {
+   "text": "sluit",
+   "roman": "sluit",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "关闭",
+   "gloss_en": "to close"
+  },
+  {
+   "text": "klant",
+   "roman": "klant",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "customer, client"
+  },
+  {
+   "text": "inhoud",
+   "roman": "inhoud",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "量",
+   "gloss_en": "volume"
+  },
+  {
+   "text": "bekend",
+   "roman": "bekend",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "已知",
+   "gloss_en": "known"
+  },
+  {
+   "text": "moord",
+   "roman": "moord",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "murder"
+  },
+  {
+   "text": "raak",
+   "roman": "raak",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "成为一个",
+   "gloss_en": "to become"
+  },
+  {
+   "text": "kleding",
+   "roman": "kleding",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "clothing, apparel"
+  },
+  {
+   "text": "uitspraak",
+   "roman": "uitspraak",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "发音",
+   "gloss_en": "pronunciation"
+  },
+  {
+   "text": "waterval",
+   "roman": "waterval",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "布",
+   "gloss_en": "waterfall"
+  },
+  {
+   "text": "baksteen",
+   "roman": "baksteen",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "砖砖砖",
+   "gloss_en": "brick"
+  },
+  {
+   "text": "praat",
+   "roman": "praat",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "谈话，说话",
+   "gloss_en": "to talk, to speak"
+  },
+  {
+   "text": "aanbieder",
+   "roman": "aanbieder",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "presenter"
+  },
+  {
+   "text": "werkplek",
+   "roman": "werkplek",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "工作场所",
+   "gloss_en": "workplace"
+  }
+ ]
+}

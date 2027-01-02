@@ -1,7 +1,7 @@
 {
  "lang": "ti",
  "name": "提格里尼亚语",
- "count": 143,
+ "count": 467,
  "entries": [
   {
    "text": "ጡብ",
@@ -986,6 +986,2184 @@
    "source": "wiktionary-kaikki-cc-by-sa",
    "gloss": "桌子",
    "gloss_en": "table"
+  },
+  {
+   "text": "ከፈተ",
+   "roman": "kafata",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "开放",
+   "gloss_en": "to open"
+  },
+  {
+   "text": "ሃገራዊ",
+   "roman": "hagarawi",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "national, state"
+  },
+  {
+   "text": "ሓሙስ",
+   "roman": "hamus",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "星期四",
+   "gloss_en": "Thursday"
+  },
+  {
+   "text": "ሰላሳ",
+   "roman": "salasa",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "十三",
+   "gloss_en": "thirty"
+  },
+  {
+   "text": "ሓምሳ",
+   "roman": "hamsa",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "五十个",
+   "gloss_en": "fifty"
+  },
+  {
+   "text": "ጸሓይ",
+   "roman": "sahay",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "太阳",
+   "gloss_en": "sun"
+  },
+  {
+   "text": "ቱፋሕ",
+   "roman": "tufah",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "果",
+   "gloss_en": "apple"
+  },
+  {
+   "text": "ቦታታት",
+   "roman": "botatat",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "ቦታ (bota) 的复数",
+   "gloss_en": "plural of ቦታ (bota)"
+  },
+  {
+   "text": "ደበና",
+   "roman": "dabana",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "云",
+   "gloss_en": "cloud"
+  },
+  {
+   "text": "ከርሲ",
+   "roman": "karsi",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "腹部",
+   "gloss_en": "belly"
+  },
+  {
+   "text": "ሓዊ",
+   "roman": "hawwi",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "燃烧",
+   "gloss_en": "fire"
+  },
+  {
+   "text": "ጨጕር",
+   "roman": "cagwr",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "头发",
+   "gloss_en": "hair"
+  },
+  {
+   "text": "ቀርኒ",
+   "roman": "karni",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "角",
+   "gloss_en": "horn"
+  },
+  {
+   "text": "ቈጽሊ",
+   "roman": "kwasli",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "叶子",
+   "gloss_en": "leaf"
+  },
+  {
+   "text": "ከብዲ",
+   "roman": "kabdi",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "肝脏",
+   "gloss_en": "liver"
+  },
+  {
+   "text": "ዋርሒ",
+   "roman": "warhi",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "月亮",
+   "gloss_en": "moon"
+  },
+  {
+   "text": "ሓዲስ",
+   "roman": "haddis",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "新的",
+   "gloss_en": "new"
+  },
+  {
+   "text": "ዃኾብ",
+   "roman": "xwaxob",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "星星",
+   "gloss_en": "star"
+  },
+  {
+   "text": "መልሓስ",
+   "roman": "malhas",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "舌头 (口腔中的器官)",
+   "gloss_en": "tongue (organ in the mouth)"
+  },
+  {
+   "text": "ዘነብ",
+   "roman": "zanab",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "尾巴",
+   "gloss_en": "tail"
+  },
+  {
+   "text": "ለስላሳ",
+   "roman": "laslassa",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "软饮料",
+   "gloss_en": "soft drink"
+  },
+  {
+   "text": "ሰበረ",
+   "roman": "sabara",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "打破",
+   "gloss_en": "to break"
+  },
+  {
+   "text": "ማኪና",
+   "roman": "makkina",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "汽车",
+   "gloss_en": "car, automobile"
+  },
+  {
+   "text": "መካይን",
+   "roman": "makayn",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "ማኪና (makkina，“car”) 的复数",
+   "gloss_en": "plural of ማኪና (makkina, “car”)"
+  },
+  {
+   "text": "ገበረ",
+   "roman": "gabara",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "工作",
+   "gloss_en": "to do"
+  },
+  {
+   "text": "ካብ",
+   "roman": "kab",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "from (used to indicate origin or source)"
+  },
+  {
+   "text": "ተዅላ",
+   "roman": "taxwla",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "狼",
+   "gloss_en": "wolf."
+  },
+  {
+   "text": "ደሞዝ",
+   "roman": "damoz",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "Pay, wage, salary."
+  },
+  {
+   "text": "ቁራጽ",
+   "roman": "kuras",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "bit, piece (of food)"
+  },
+  {
+   "text": "ጸሊም",
+   "roman": "sallim",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "黑色",
+   "gloss_en": "black"
+  },
+  {
+   "text": "ነፍሲ",
+   "roman": "nafsi",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "ነፍስ (näfs) 的另一种拼写",
+   "gloss_en": "alternative spelling of ነፍስ (näfs)"
+  },
+  {
+   "text": "ናይ",
+   "roman": "nay",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "其他",
+   "gloss_en": "of"
+  },
+  {
+   "text": "ናብ",
+   "roman": "nab",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "to, toward"
+  },
+  {
+   "text": "ሃብታም",
+   "roman": "habtam",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "富有",
+   "gloss_en": "rich, wealthy"
+  },
+  {
+   "text": "ሃብቲ",
+   "roman": "habti",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "wealth; fortune; capital"
+  },
+  {
+   "text": "ጀመረ",
+   "roman": "gammara",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "开始",
+   "gloss_en": "to start, to begin"
+  },
+  {
+   "text": "ጾር",
+   "roman": "sor",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "负载",
+   "gloss_en": "load, burden"
+  },
+  {
+   "text": "መርበብ",
+   "roman": "marbab",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "fishing net"
+  },
+  {
+   "text": "ከፍሊ",
+   "roman": "kafli",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "房间",
+   "gloss_en": "room"
+  },
+  {
+   "text": "ሃገር",
+   "roman": "hagar",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "国家，土地",
+   "gloss_en": "country, land"
+  },
+  {
+   "text": "መብራህቲ",
+   "roman": "mabrahti",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "electric light"
+  },
+  {
+   "text": "ተርጓሚ",
+   "roman": "targwami",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "翻译",
+   "gloss_en": "translation"
+  },
+  {
+   "text": "ቡናዊ",
+   "roman": "bunawi",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "色",
+   "gloss_en": "brown"
+  },
+  {
+   "text": "ቀጠልያ",
+   "roman": "katalya",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "绿色",
+   "gloss_en": "green"
+  },
+  {
+   "text": "ሓሙኹሽታይ",
+   "roman": "hamuxustay",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "gray"
+  },
+  {
+   "text": "የቐንየለይ",
+   "roman": "yakhanyalay",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "谢谢你",
+   "gloss_en": "thank you."
+  },
+  {
+   "text": "ዛንታ",
+   "roman": "zanta",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "故事",
+   "gloss_en": "story, tale"
+  },
+  {
+   "text": "ጸሓፈ",
+   "roman": "sahafa",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "写作",
+   "gloss_en": "to write"
+  },
+  {
+   "text": "ተጻሕፈ",
+   "roman": "tasahfa",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "to be written"
+  },
+  {
+   "text": "ቓል",
+   "roman": "xal",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "ቃል (ḳal) 的异体",
+   "gloss_en": "alternative form of ቃል (ḳal)"
+  },
+  {
+   "text": "ነገረ",
+   "roman": "nagara",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "告诉你",
+   "gloss_en": "to tell"
+  },
+  {
+   "text": "ከበሮ",
+   "roman": "kabaro",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "drum, timbrel"
+  },
+  {
+   "text": "በለስ",
+   "roman": "balas",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "果树",
+   "gloss_en": "fig"
+  },
+  {
+   "text": "ሂላል",
+   "roman": "hilal",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "半月",
+   "gloss_en": "crescent"
+  },
+  {
+   "text": "ወሰነ",
+   "roman": "wasana",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "决定",
+   "gloss_en": "to decide"
+  },
+  {
+   "text": "ነበረ",
+   "roman": "nabara",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "to be (past tense)"
+  },
+  {
+   "text": "ተማቐለ",
+   "roman": "tamaxala",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "to be divided"
+  },
+  {
+   "text": "ሓረሰ",
+   "roman": "harasa",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "to plough, to farm"
+  },
+  {
+   "text": "በለ",
+   "roman": "bala",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "为了说",
+   "gloss_en": "to say"
+  },
+  {
+   "text": "ጸሃየ",
+   "roman": "sahaya",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "to weed, to take out the weeds"
+  },
+  {
+   "text": "መሸላ",
+   "roman": "masala",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "高 高",
+   "gloss_en": "sorghum"
+  },
+  {
+   "text": "በጽሐ",
+   "roman": "basha",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "到了，到来",
+   "gloss_en": "to arrive, to come"
+  },
+  {
+   "text": "መኽዘን",
+   "roman": "maxzan",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "storeroom, warehouse, cellar, granary"
+  },
+  {
+   "text": "ወሰደ",
+   "roman": "wasada",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "接收",
+   "gloss_en": "to take"
+  },
+  {
+   "text": "ሰነፍ",
+   "roman": "sanaf",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "弱势",
+   "gloss_en": "weak"
+  },
+  {
+   "text": "ጉንቦ",
+   "roman": "gunbo",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "ear of a plant like corn or sorghum"
+  },
+  {
+   "text": "መሓዙት",
+   "roman": "mahazut",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "መሓዛ (mäḥaza) 的复数",
+   "gloss_en": "plural of መሓዛ (mäḥaza)"
+  },
+  {
+   "text": "ለበዳ",
+   "roman": "labada",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "pestilence, plague, epidemic, pandemic"
+  },
+  {
+   "text": "ኮሮናቫይረስ",
+   "roman": "koronavayras",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "冠状病毒",
+   "gloss_en": "coronavirus"
+  },
+  {
+   "text": "ፈለማ",
+   "roman": "falama",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "首先",
+   "gloss_en": "first"
+  },
+  {
+   "text": "ተሓጸበ",
+   "roman": "tahasaba",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "to wash oneself"
+  },
+  {
+   "text": "ቈለበ",
+   "roman": "kwalaba",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "to catch (a ball, a thrown object)"
+  },
+  {
+   "text": "ከደነ",
+   "roman": "kadana",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "to cover (something) (with something)"
+  },
+  {
+   "text": "ደንጐየ",
+   "roman": "dangwaya",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "迟到",
+   "gloss_en": "to be late"
+  },
+  {
+   "text": "ተጠቐመ",
+   "roman": "tataxama",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "用",
+   "gloss_en": "to use"
+  },
+  {
+   "text": "ሚኒስትሪ",
+   "roman": "ministri",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "ministry (of government)"
+  },
+  {
+   "text": "ተቐርቀረ",
+   "roman": "taxarkara",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "to be trapped"
+  },
+  {
+   "text": "ደልደለ",
+   "roman": "daldala",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "to strengthen"
+  },
+  {
+   "text": "ተግሳጽ",
+   "roman": "tagsas",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "reprimand, discipline"
+  },
+  {
+   "text": "ፈለጠ",
+   "roman": "falata",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "了解",
+   "gloss_en": "to know"
+  },
+  {
+   "text": "ለበመ",
+   "roman": "labama",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "to make wiser"
+  },
+  {
+   "text": "ተቐበለ",
+   "roman": "taxabala",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "接收",
+   "gloss_en": "to receive"
+  },
+  {
+   "text": "ገርሂ",
+   "roman": "garhi",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "naive, simple-minded"
+  },
+  {
+   "text": "ጠቢብ",
+   "roman": "tabib",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "wise, clever"
+  },
+  {
+   "text": "ታኪን",
+   "roman": "takin",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "鱼",
+   "gloss_en": "turkey"
+  },
+  {
+   "text": "ፋና",
+   "roman": "fana",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "火",
+   "gloss_en": "torch"
+  },
+  {
+   "text": "ኩሉ",
+   "roman": "kulu",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "total, entire, all, any"
+  },
+  {
+   "text": "ኮኾብ",
+   "roman": "koxob",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "星星",
+   "gloss_en": "star"
+  },
+  {
+   "text": "ዱባ",
+   "roman": "dubba",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "瓜",
+   "gloss_en": "pumpkin"
+  },
+  {
+   "text": "ሓሳብ",
+   "roman": "hasab",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "想到",
+   "gloss_en": "thought"
+  },
+  {
+   "text": "ነፍስ",
+   "roman": "nafs",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "灵魂",
+   "gloss_en": "soul"
+  },
+  {
+   "text": "ቸ",
+   "roman": "ca",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "gee up, giddyup"
+  },
+  {
+   "text": "ሸረሪት",
+   "roman": "sararit",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "ሳሬት (saret) 的异体",
+   "gloss_en": "alternative form of ሳሬት (saret)"
+  },
+  {
+   "text": "መርከብ",
+   "roman": "markab",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "船舶",
+   "gloss_en": "boat"
+  },
+  {
+   "text": "ሱሪ",
+   "roman": "surri",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "子",
+   "gloss_en": "trousers, pants"
+  },
+  {
+   "text": "መዝሙር",
+   "roman": "mazmur",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "曲子",
+   "gloss_en": "song"
+  },
+  {
+   "text": "ለውዝ",
+   "roman": "lawz",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "杏仁",
+   "gloss_en": "almond"
+  },
+  {
+   "text": "መልሲ",
+   "roman": "malsi",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "答案",
+   "gloss_en": "answer"
+  },
+  {
+   "text": "ቃራና",
+   "roman": "karana",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "支部",
+   "gloss_en": "branch"
+  },
+  {
+   "text": "ካሮት",
+   "roman": "karot",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "胡卜",
+   "gloss_en": "carrot"
+  },
+  {
+   "text": "ተርጐመ",
+   "roman": "targwama",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "转换",
+   "gloss_en": "to translate"
+  },
+  {
+   "text": "ሃረመ",
+   "roman": "harama",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "打败",
+   "gloss_en": "to beat"
+  },
+  {
+   "text": "ሃዘዘ",
+   "roman": "hazaza",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "to be listless, to be melancholic"
+  },
+  {
+   "text": "ሃደመ",
+   "roman": "hadama",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "逃离",
+   "gloss_en": "to escape"
+  },
+  {
+   "text": "ለፈፈ",
+   "roman": "lafafa",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "完成",
+   "gloss_en": "to finish"
+  },
+  {
+   "text": "ሓረደ",
+   "roman": "harada",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "屠宰",
+   "gloss_en": "to slaughter"
+  },
+  {
+   "text": "ሓተመ",
+   "roman": "hatama",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "打印",
+   "gloss_en": "to print"
+  },
+  {
+   "text": "በደደ",
+   "roman": "badada",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "to offend"
+  },
+  {
+   "text": "ዘረበ",
+   "roman": "zaraba",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "讲话",
+   "gloss_en": "to speak"
+  },
+  {
+   "text": "ገረፈ",
+   "roman": "garafa",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "to whip"
+  },
+  {
+   "text": "ደረፈ",
+   "roman": "darafa",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "唱歌",
+   "gloss_en": "to sing"
+  },
+  {
+   "text": "መስከረ",
+   "roman": "maskara",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "to testify"
+  },
+  {
+   "text": "ነፈቐ",
+   "roman": "nafaxa",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "to miss, to be long for"
+  },
+  {
+   "text": "ሰሓቐ",
+   "roman": "sahaxa",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "笑起来",
+   "gloss_en": "to laugh"
+  },
+  {
+   "text": "ሰሓበ",
+   "roman": "sahaba",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "拉动",
+   "gloss_en": "to pull"
+  },
+  {
+   "text": "ሞተ",
+   "roman": "mota",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "死亡",
+   "gloss_en": "to die"
+  },
+  {
+   "text": "መረኸ",
+   "roman": "maraxa",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "捕获",
+   "gloss_en": "to capture"
+  },
+  {
+   "text": "ጠርጠረ",
+   "roman": "tartara",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "to doubt"
+  },
+  {
+   "text": "ወሰኸ",
+   "roman": "wasaxa",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "加入",
+   "gloss_en": "to add"
+  },
+  {
+   "text": "ኰርኰረ",
+   "roman": "kwarkwara",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "审问",
+   "gloss_en": "to interrogate"
+  },
+  {
+   "text": "ሰሰነ",
+   "roman": "sasana",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "增加",
+   "gloss_en": "to increase"
+  },
+  {
+   "text": "ሓዘነ",
+   "roman": "hazana",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "悲伤",
+   "gloss_en": "to grieve"
+  },
+  {
+   "text": "ቀልጠፈ",
+   "roman": "kaltafa",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "赶紧",
+   "gloss_en": "to hurry"
+  },
+  {
+   "text": "ለቕለቐ",
+   "roman": "laxlaxa",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "涂抹",
+   "gloss_en": "to smear"
+  },
+  {
+   "text": "በረኸ",
+   "roman": "baraxa",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "祝福",
+   "gloss_en": "to bless"
+  },
+  {
+   "text": "ኸለበ",
+   "roman": "xalaba",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "养",
+   "gloss_en": "to feed"
+  },
+  {
+   "text": "ኸተለ",
+   "roman": "xatala",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "杀人",
+   "gloss_en": "to kill"
+  },
+  {
+   "text": "ቘቘበ",
+   "roman": "xwaxwaba",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "to bloom (sorghum)"
+  },
+  {
+   "text": "ፈጸመ",
+   "roman": "fasama",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "完成",
+   "gloss_en": "to complete"
+  },
+  {
+   "text": "ባኒ",
+   "roman": "bani",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "面包",
+   "gloss_en": "bread"
+  },
+  {
+   "text": "ጋዜጣ",
+   "roman": "gazeta",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "报纸",
+   "gloss_en": "newspaper"
+  },
+  {
+   "text": "ጸባ",
+   "roman": "saba",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "牛奶",
+   "gloss_en": "milk"
+  },
+  {
+   "text": "ሰለፍ",
+   "roman": "salaf",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "腿部",
+   "gloss_en": "thigh"
+  },
+  {
+   "text": "ኮሚደረ",
+   "roman": "komidara",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "茄",
+   "gloss_en": "tomato"
+  },
+  {
+   "text": "ዋሕዚ",
+   "roman": "wahzi",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "河流",
+   "gloss_en": "river"
+  },
+  {
+   "text": "ዘራፍ",
+   "roman": "zaraf",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "鱼",
+   "gloss_en": "giraffe"
+  },
+  {
+   "text": "ኩርባ",
+   "roman": "kurba",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "山",
+   "gloss_en": "hill"
+  },
+  {
+   "text": "ዘፈቀዳዊ",
+   "roman": "zafakadawi",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "random"
+  },
+  {
+   "text": "ጫማ",
+   "roman": "cama",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "鞋子",
+   "gloss_en": "shoe"
+  },
+  {
+   "text": "ሳሙና",
+   "roman": "samuna",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "肥",
+   "gloss_en": "soap"
+  },
+  {
+   "text": "ሳሬት",
+   "roman": "saret",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "子",
+   "gloss_en": "spider"
+  },
+  {
+   "text": "ዘበን",
+   "roman": "zaban",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "ዘመን (zämän) 的异体",
+   "gloss_en": "alternative form of ዘመን (zämän)"
+  },
+  {
+   "text": "በጣጢስ",
+   "roman": "batatis",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "子",
+   "gloss_en": "potato"
+  },
+  {
+   "text": "ቀርሺ",
+   "roman": "karsi",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "thaler"
+  },
+  {
+   "text": "ጋር",
+   "roman": "gar",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "wergeld"
+  },
+  {
+   "text": "ገና",
+   "roman": "gana",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "yet not, still not"
+  },
+  {
+   "text": "ጀነት",
+   "roman": "gannat",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "Paradise, Jannat"
+  },
+  {
+   "text": "ገነት",
+   "roman": "gannat",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "Paradise"
+  },
+  {
+   "text": "ራሕ",
+   "roman": "rah",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "掌手",
+   "gloss_en": "palm of the hand"
+  },
+  {
+   "text": "ጸጾ",
+   "roman": "saso",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "African boxwood (Myrsine africana)"
+  },
+  {
+   "text": "ጻጾት",
+   "roman": "sasot",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "类",
+   "gloss_en": "gnat"
+  },
+  {
+   "text": "ሮማን",
+   "roman": "roman",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "石榴",
+   "gloss_en": "pomegranate"
+  },
+  {
+   "text": "ባቡር",
+   "roman": "babur",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "列车",
+   "gloss_en": "train"
+  },
+  {
+   "text": "ሞት",
+   "roman": "mot",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "死亡",
+   "gloss_en": "death"
+  },
+  {
+   "text": "ተምሪ",
+   "roman": "tamri",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "date (fruit and tree – one or many)"
+  },
+  {
+   "text": "ፋኑስ",
+   "roman": "fanus",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "torch, lantern"
+  },
+  {
+   "text": "ወይኒ",
+   "roman": "wayni",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "grapes; grapevine"
+  },
+  {
+   "text": "ነቢት",
+   "roman": "nabit",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "葡萄酒",
+   "gloss_en": "wine"
+  },
+  {
+   "text": "ጎር",
+   "roman": "gor",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "邻居",
+   "gloss_en": "neighbour"
+  },
+  {
+   "text": "ከተበ",
+   "roman": "kataba",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "接种疫苗",
+   "gloss_en": "to vaccinate"
+  },
+  {
+   "text": "ወይባ",
+   "roman": "wayba",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "Terminalia brownii"
+  },
+  {
+   "text": "ወደቐ",
+   "roman": "wadaxa",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "跌倒",
+   "gloss_en": "to fall"
+  },
+  {
+   "text": "መዘነ",
+   "roman": "mazana",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "重",
+   "gloss_en": "to weigh"
+  },
+  {
+   "text": "ሚዛን",
+   "roman": "mizan",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "均衡，平衡",
+   "gloss_en": "balance, scales"
+  },
+  {
+   "text": "ኩኽ",
+   "roman": "kux",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "peach, apricot"
+  },
+  {
+   "text": "ኮር",
+   "roman": "kor",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "子",
+   "gloss_en": "saddle"
+  },
+  {
+   "text": "ባሕሪ",
+   "roman": "bahri",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "海洋",
+   "gloss_en": "sea"
+  },
+  {
+   "text": "ለወሰ",
+   "roman": "lawasa",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "顶点",
+   "gloss_en": "to knead"
+  },
+  {
+   "text": "ጠሓነ",
+   "roman": "tahana",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "磨碎，粉碎",
+   "gloss_en": "to grind, to crush"
+  },
+  {
+   "text": "ቀረበ",
+   "roman": "karaba",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "to be near, to be close, to approach"
+  },
+  {
+   "text": "ቀረጸ",
+   "roman": "karasa",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "to incise"
+  },
+  {
+   "text": "ፈተወ",
+   "roman": "fatawa",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "to love, to like"
+  },
+  {
+   "text": "ፈተለ",
+   "roman": "fatala",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "转移",
+   "gloss_en": "to twist"
+  },
+  {
+   "text": "ጳጳስ",
+   "roman": "papas",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "司教",
+   "gloss_en": "bishop"
+  },
+  {
+   "text": "ጋሻ",
+   "roman": "gasa",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "客人",
+   "gloss_en": "guest"
+  },
+  {
+   "text": "ሙዚቃ",
+   "roman": "muzika",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "音乐",
+   "gloss_en": "music"
+  },
+  {
+   "text": "ደቡብ",
+   "roman": "dabub",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "南方",
+   "gloss_en": "south"
+  },
+  {
+   "text": "ቦርሳ",
+   "roman": "borsa",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "bag, backpack"
+  },
+  {
+   "text": "ሰሜን",
+   "roman": "samen",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "北方",
+   "gloss_en": "north"
+  },
+  {
+   "text": "ፋብሪካ",
+   "roman": "fabrika",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "植物",
+   "gloss_en": "plant"
+  },
+  {
+   "text": "ፈረሰኛ",
+   "roman": "farasana",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "蝶",
+   "gloss_en": "dragonfly"
+  },
+  {
+   "text": "ፈለግ",
+   "roman": "falag",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "河流",
+   "gloss_en": "river"
+  },
+  {
+   "text": "ጫፍ",
+   "roman": "caf",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "提示",
+   "gloss_en": "tip"
+  },
+  {
+   "text": "ጋኔን",
+   "roman": "ganen",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "恶魔",
+   "gloss_en": "demon"
+  },
+  {
+   "text": "ዶክተር",
+   "roman": "doktar",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "医生",
+   "gloss_en": "doctor"
+  },
+  {
+   "text": "ዱር",
+   "roman": "dur",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "森林",
+   "gloss_en": "forest"
+  },
+  {
+   "text": "ደወል",
+   "roman": "dawal",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "钟声",
+   "gloss_en": "bell"
+  },
+  {
+   "text": "ዋጋ",
+   "roman": "waga",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "价格",
+   "gloss_en": "price"
+  },
+  {
+   "text": "ዋንጫ",
+   "roman": "wanca",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "杯子",
+   "gloss_en": "cup"
+  },
+  {
+   "text": "ወደብ",
+   "roman": "wadab",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "港口",
+   "gloss_en": "port"
+  },
+  {
+   "text": "ወኪል",
+   "roman": "wakil",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "proxy"
+  },
+  {
+   "text": "ወረደ",
+   "roman": "warada",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "降落",
+   "gloss_en": "to descend"
+  },
+  {
+   "text": "ወኺል",
+   "roman": "waxil",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "overseer, provost"
+  },
+  {
+   "text": "ካሜራ",
+   "roman": "kamera",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "摄像头",
+   "gloss_en": "camera"
+  },
+  {
+   "text": "ሓንቲ",
+   "roman": "hanti",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "ሓደ (ḥadä，“one”) 的阴性形式",
+   "gloss_en": "feminine of ሓደ (ḥadä, “one”)"
+  },
+  {
+   "text": "ቻይና",
+   "roman": "cayna",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "the Chinese"
+  },
+  {
+   "text": "ከመይ",
+   "roman": "kamay",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "如何",
+   "gloss_en": "how"
+  },
+  {
+   "text": "ሖመር",
+   "roman": "homar",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "tamarind (fruit and tree)"
+  },
+  {
+   "text": "ነብሪ",
+   "roman": "nabri",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "虎",
+   "gloss_en": "tiger"
+  },
+  {
+   "text": "ዘይቲ",
+   "roman": "zayti",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "油",
+   "gloss_en": "oil"
+  },
+  {
+   "text": "ጠስሚ",
+   "roman": "tasmi",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "黄油",
+   "gloss_en": "butter"
+  },
+  {
+   "text": "ፈትሊ",
+   "roman": "fatli",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "线程",
+   "gloss_en": "thread"
+  },
+  {
+   "text": "ሃመማ",
+   "roman": "hamama",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "飞 (昆虫)",
+   "gloss_en": "fly (insect)"
+  },
+  {
+   "text": "ሃልሃልታ",
+   "roman": "halhalta",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "燃烧",
+   "gloss_en": "flame"
+  },
+  {
+   "text": "ላምባዲና",
+   "roman": "lambadina",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "flashlight"
+  },
+  {
+   "text": "ላማ",
+   "roman": "lama",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "刀片",
+   "gloss_en": "blade"
+  },
+  {
+   "text": "ለማኒ",
+   "roman": "lamma",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "poor man, beggar"
+  },
+  {
+   "text": "ላስቲክ",
+   "roman": "lastik",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "elastic band"
+  },
+  {
+   "text": "ሊላ",
+   "roman": "lila",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "鱼",
+   "gloss_en": "falcon"
+  },
+  {
+   "text": "ለምለም",
+   "roman": "lamlam",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "greenery, verdure, foliage"
+  },
+  {
+   "text": "ሓሰማ",
+   "roman": "hasama",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "猪",
+   "gloss_en": "pig"
+  },
+  {
+   "text": "ሓንጎል",
+   "roman": "hangol",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "脑部",
+   "gloss_en": "brain"
+  },
+  {
+   "text": "ሓሰር",
+   "roman": "hasar",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "草",
+   "gloss_en": "hay, straw"
+  },
+  {
+   "text": "ሓኪም",
+   "roman": "hakkim",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "医生",
+   "gloss_en": "doctor"
+  },
+  {
+   "text": "ሓሰኻ",
+   "roman": "hasaxa",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "虫",
+   "gloss_en": "worm"
+  },
+  {
+   "text": "ሓወልቲ",
+   "roman": "hawalti",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "statue, monument, stela"
+  },
+  {
+   "text": "ሓምሊ",
+   "roman": "hamli",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "蔬菜",
+   "gloss_en": "vegetable"
+  },
+  {
+   "text": "ሓጺን",
+   "roman": "hasin",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "铁",
+   "gloss_en": "iron"
+  },
+  {
+   "text": "ሓጽቢ",
+   "roman": "hasbi",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "储水库",
+   "gloss_en": "reservoir"
+  },
+  {
+   "text": "ማሕረሻ",
+   "roman": "mahrassa",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "犁",
+   "gloss_en": "plough"
+  },
+  {
+   "text": "ማሳ",
+   "roman": "masa",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "sledge"
+  },
+  {
+   "text": "ማርተሎ",
+   "roman": "martalo",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "子",
+   "gloss_en": "hammer"
+  },
+  {
+   "text": "ማንቲለ",
+   "roman": "mantilla",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "子",
+   "gloss_en": "rabbit"
+  },
+  {
+   "text": "መግፈፊ",
+   "roman": "magfafi",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "子",
+   "gloss_en": "rake"
+  },
+  {
+   "text": "ሜትሮ",
+   "roman": "metro",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "计 (长度单位)",
+   "gloss_en": "meter (unit of length)"
+  },
+  {
+   "text": "መንደል",
+   "roman": "mandal",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "钻机",
+   "gloss_en": "drill"
+  },
+  {
+   "text": "መጋዝ",
+   "roman": "magaz",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "锯锯",
+   "gloss_en": "saw"
+  },
+  {
+   "text": "መስመር",
+   "roman": "masmar",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "ruler"
+  },
+  {
+   "text": "መሕሰቢት",
+   "roman": "mahsabit",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "calculator"
+  },
+  {
+   "text": "ማንጉስ",
+   "roman": "mangus",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "子",
+   "gloss_en": "mango"
+  },
+  {
+   "text": "መዝሓሊት",
+   "roman": "mazhalit",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "冰箱",
+   "gloss_en": "refrigerator"
+  },
+  {
+   "text": "ማስኬራ",
+   "roman": "maskera",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "面具",
+   "gloss_en": "mask"
+  },
+  {
+   "text": "መቐዝ",
+   "roman": "maxaz",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "刀具",
+   "gloss_en": "scissors"
+  },
+  {
+   "text": "መረቕ",
+   "roman": "marax",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "汤汤",
+   "gloss_en": "soup"
+  },
+  {
+   "text": "መጣበቒት",
+   "roman": "matabaxit",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "子",
+   "gloss_en": "stapler"
+  },
+  {
+   "text": "መሳርሒ",
+   "roman": "masarhi",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "工具",
+   "gloss_en": "tool"
+  },
+  {
+   "text": "መስማር",
+   "roman": "masmar",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "钉 (结)",
+   "gloss_en": "nail (fastener)"
+  },
+  {
+   "text": "መስቀል",
+   "roman": "maskal",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "十字",
+   "gloss_en": "cross"
+  },
+  {
+   "text": "መመሸጥ",
+   "roman": "mamasat",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "梳梳",
+   "gloss_en": "comb"
+  },
+  {
+   "text": "መደምሰስ",
+   "roman": "madamsas",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "eraser"
+  },
+  {
+   "text": "መጽረቢ",
+   "roman": "masrabi",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "sharpener"
+  },
+  {
+   "text": "መድሃኒት",
+   "roman": "madhanit",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "药物",
+   "gloss_en": "medicine"
+  },
+  {
+   "text": "መብረድ",
+   "roman": "mabrad",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "rasp"
+  },
+  {
+   "text": "መንፊት",
+   "roman": "manfit",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "子",
+   "gloss_en": "sieve"
+  },
+  {
+   "text": "መላጸ",
+   "roman": "malasa",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "剃须刀",
+   "gloss_en": "razor"
+  },
+  {
+   "text": "ተዛራባይ",
+   "roman": "tazarabay",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "语",
+   "gloss_en": "talkative"
+  },
+  {
+   "text": "መሃዚ",
+   "roman": "mahazi",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "创造性",
+   "gloss_en": "creative"
+  },
+  {
+   "text": "ጠቓሚ",
+   "roman": "taxami",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "有用性",
+   "gloss_en": "useful"
+  },
+  {
+   "text": "ፓፓዮ",
+   "roman": "papayo",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "豆",
+   "gloss_en": "papaya"
+  },
+  {
+   "text": "ወኻርያ",
+   "roman": "waxarya",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "狐",
+   "gloss_en": "fox"
+  },
+  {
+   "text": "ሰስሓ",
+   "roman": "sasha",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "子",
+   "gloss_en": "gazelle"
+  },
+  {
+   "text": "ጉማረ",
+   "roman": "gumara",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "鱼",
+   "gloss_en": "hippopotamus"
+  },
+  {
+   "text": "ካንጋሮ",
+   "roman": "kangaro",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "鱼",
+   "gloss_en": "kangaroo"
+  },
+  {
+   "text": "ሰገን",
+   "roman": "sagan",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "草",
+   "gloss_en": "ostrich"
+  },
+  {
+   "text": "ፍሩታ",
+   "roman": "fruta",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "果实",
+   "gloss_en": "fruit"
+  },
+  {
+   "text": "ባናና",
+   "roman": "banana",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "香",
+   "gloss_en": "banana"
+  },
+  {
+   "text": "ሰሌዳ",
+   "roman": "saleda",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "chalkboard"
+  },
+  {
+   "text": "ካውሎ",
+   "roman": "kawlo",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "菜",
+   "gloss_en": "cabbage"
+  },
+  {
+   "text": "ዶማ",
+   "roman": "doma",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "子",
+   "gloss_en": "coconut"
+  },
+  {
+   "text": "ካሮቲ",
+   "roman": "karoti",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "胡卜",
+   "gloss_en": "carrot"
+  },
+  {
+   "text": "ፔፔሮኒ",
+   "roman": "peperoni",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "paprika"
+  },
+  {
+   "text": "ቀመም",
+   "roman": "kamam",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "spice"
+  },
+  {
+   "text": "ዙኪኒ",
+   "roman": "zukini",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "子",
+   "gloss_en": "zucchini, courgette"
+  },
+  {
+   "text": "ሓሰበ",
+   "roman": "hasaba",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "想想",
+   "gloss_en": "to think"
+  },
+  {
+   "text": "መበበ",
+   "roman": "mababa",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "阅读",
+   "gloss_en": "to read"
+  },
+  {
+   "text": "ጸበየ",
+   "roman": "sabaya",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "待待",
+   "gloss_en": "to wait"
+  },
+  {
+   "text": "ጐየየ",
+   "roman": "gwayaya",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "跑步",
+   "gloss_en": "to run"
+  },
+  {
+   "text": "ቁንጪ",
+   "roman": "kunci",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "跳跳蚤",
+   "gloss_en": "flea"
+  },
+  {
+   "text": "ቱኻን",
+   "roman": "tuxan",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "虫子",
+   "gloss_en": "bug"
+  },
+  {
+   "text": "ከዳኒቶ",
+   "roman": "kadanito",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "mantis"
+  },
+  {
+   "text": "ጣንጡ",
+   "roman": "tantu",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "蚊子",
+   "gloss_en": "mosquito"
+  },
+  {
+   "text": "ከኒና",
+   "roman": "kanina",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "药丸",
+   "gloss_en": "pill"
+  },
+  {
+   "text": "ጠበቓ",
+   "roman": "tabaxa",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "律师",
+   "gloss_en": "lawyer"
+  },
+  {
+   "text": "ፈራዲ",
+   "roman": "faradi",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "评委",
+   "gloss_en": "judge"
+  },
+  {
+   "text": "ደራፊ",
+   "roman": "darafi",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "歌手",
+   "gloss_en": "singer"
+  },
+  {
+   "text": "ወተሃደር",
+   "roman": "watahadar",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "军人",
+   "gloss_en": "soldier"
+  },
+  {
+   "text": "ዱኳን",
+   "roman": "dukwan",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "商店",
+   "gloss_en": "shop"
+  },
+  {
+   "text": "ጣውላ",
+   "roman": "tawla",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "桌子",
+   "gloss_en": "table"
+  },
+  {
+   "text": "ራድዮ",
+   "roman": "radyo",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "广播",
+   "gloss_en": "radio"
+  },
+  {
+   "text": "ኩባያ",
+   "roman": "kubaya",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "子",
+   "gloss_en": "mug"
+  },
+  {
+   "text": "ጉንጓ",
+   "roman": "gungwa",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "猫头鹰",
+   "gloss_en": "owl"
+  },
+  {
+   "text": "ረሳሕ",
+   "roman": "rasah",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "污秽",
+   "gloss_en": "dirty"
+  },
+  {
+   "text": "ሓላይ",
+   "roman": "halay",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "caring"
+  },
+  {
+   "text": "ሰሙናዊ",
+   "roman": "samunawi",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "weekly"
+  },
+  {
+   "text": "ሬድዮ",
+   "roman": "redyo",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "广播",
+   "gloss_en": "radio"
+  },
+  {
+   "text": "ነገሰ",
+   "roman": "nagasa",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "to become king, to rule"
+  },
+  {
+   "text": "ቀለደ",
+   "roman": "kallada",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "为了开玩笑",
+   "gloss_en": "to joke"
+  },
+  {
+   "text": "ሃቦብላታት",
+   "roman": "haboblatat",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "ሃቦብላ (habobla) 的复数",
+   "gloss_en": "plural of ሃቦብላ (habobla)"
+  },
+  {
+   "text": "ሓዋላ",
+   "roman": "hawala",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "money transfer"
+  },
+  {
+   "text": "ፓኒኖ",
+   "roman": "panino",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "子",
+   "gloss_en": "sandwich"
+  },
+  {
+   "text": "ፕሮጀክት",
+   "roman": "progakt",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "项目",
+   "gloss_en": "project"
+  },
+  {
+   "text": "ፓስቲቸሪያ",
+   "roman": "pasticariya",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "cake shop, confectioner's"
+  },
+  {
+   "text": "ባረኸ",
+   "roman": "baraxa",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "祝福",
+   "gloss_en": "to bless"
+  },
+  {
+   "text": "ቀንዴል",
+   "roman": "kandel",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "蜡烛",
+   "gloss_en": "candle"
+  },
+  {
+   "text": "መበለት",
+   "roman": "maballat",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "寡妇",
+   "gloss_en": "widow"
+  },
+  {
+   "text": "ሓያል",
+   "roman": "hayyal",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "strong, mighty"
+  },
+  {
+   "text": "ሰሓሓበ",
+   "roman": "sahahaba",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "to pull somewhat"
+  },
+  {
+   "text": "ሰባበረ",
+   "roman": "sababara",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "to smash to pieces, to break completely"
+  },
+  {
+   "text": "ሰረቐ",
+   "roman": "saraxa",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "to rob, to steal"
+  },
+  {
+   "text": "ሃየ",
+   "roman": "haya",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "你好",
+   "gloss_en": "hello, hi"
+  },
+  {
+   "text": "ሓዘ",
+   "roman": "haza",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "抓住",
+   "gloss_en": "to hold, seize"
+  },
+  {
+   "text": "ሳምናይ",
+   "roman": "samnay",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "第八章",
+   "gloss_en": "eighth"
+  },
+  {
+   "text": "ሠለስተ",
+   "roman": "salasta",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "ሰለስተ (sälästä，“three”) 的另一种拼写",
+   "gloss_en": "alternative spelling of ሰለስተ (sälästä, “three”)"
+  },
+  {
+   "text": "ኃሙሽተ",
+   "roman": "hammusta",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "ሓሙ፟ሽተ (ḥammuštä，“five”) 的另一种拼写",
+   "gloss_en": "alternative spelling of ሓሙ፟ሽተ (ḥammuštä, “five”)"
+  },
+  {
+   "text": "ኃምሳ",
+   "roman": "hamsa",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "ሓምሳ (ḥamsa，“ fifty”) 的另一种拼写",
+   "gloss_en": "alternative spelling of ሓምሳ (ḥamsa, “ fifty”)"
+  },
+  {
+   "text": "ጠራጴዛ",
+   "roman": "tarapeza",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "ጠረጴዛ (ṭäräp̣eza，“quote”) 的异体",
+   "gloss_en": "alternative form of ጠረጴዛ (ṭäräp̣eza, “quote”)"
+  },
+  {
+   "text": "ሊቅ",
+   "roman": "lik",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "learned man, scholar, intellectual, savant"
+  },
+  {
+   "text": "ሠብ",
+   "roman": "sab",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "ሰብ (säb，“person”) 的另一种拼写",
+   "gloss_en": "alternative spelling of ሰብ (säb, “person”)"
+  },
+  {
+   "text": "ፀሓይ",
+   "roman": "sahay",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "ጸሓይ (ṣäḥay，“sun”) 的另一种拼写",
+   "gloss_en": "alternative spelling of ጸሓይ (ṣäḥay, “sun”)"
+  },
+  {
+   "text": "ጎይታ",
+   "roman": "goyta",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "ጐይታ (gʷäyta，“master”) 的另一种拼写",
+   "gloss_en": "alternative spelling of ጐይታ (gʷäyta, “master”)"
+  },
+  {
+   "text": "ሓብቲ",
+   "roman": "habti",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "ሓውቲ (ḥawti，“sister”) 的异体",
+   "gloss_en": "alternative form of ሓውቲ (ḥawti, “sister”)"
+  },
+  {
+   "text": "ነብሲ",
+   "roman": "nabsi",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "body; the physical part of a creature (as opposed to the soul)"
+  },
+  {
+   "text": "ተለኽፈ",
+   "roman": "talaxfa",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "to be infected, to be afflicted (with a sickness)"
+  },
+  {
+   "text": "መመርመሪ",
+   "roman": "mamarmari",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "test; tool used for confirming a pregnancy or an infection"
+  },
+  {
+   "text": "ጠቢባን",
+   "roman": "tabiban",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "ጠቢብ (ṭäbib，“artisan，craftsman”) 的复数",
+   "gloss_en": "plural of ጠቢብ (ṭäbib, “artisan, craftsman”)"
+  },
+  {
+   "text": "ፓፓያ",
+   "roman": "papaya",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "ፓፓዮ (papayo，“papaya”) 的异体",
+   "gloss_en": "alternative form of ፓፓዮ (papayo, “papaya”)"
+  },
+  {
+   "text": "ከኒሳ",
+   "roman": "kanisa",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "congregation, synagogue, religion meeting"
+  },
+  {
+   "text": "ሆመር",
+   "roman": "homar",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "ሖመር (ḥomär，“tamarind”) 的异体",
+   "gloss_en": "alternative form of ሖመር (ḥomär, “tamarind”)"
+  },
+  {
+   "text": "ቁሚጦ",
+   "roman": "kummitto",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "ቅሚ፟ጦ፟ (ḳəmmiṭṭo，“haystack”) 的异体",
+   "gloss_en": "alternative form of ቅሚ፟ጦ፟ (ḳəmmiṭṭo, “haystack”)"
+  },
+  {
+   "text": "ሰነ",
+   "roman": "sana",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "六月",
+   "gloss_en": "June"
+  },
+  {
+   "text": "ሓዳስ",
+   "roman": "haddas",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "feminine singular of ሓድ፟ሽ (ḥaddəš)"
+  },
+  {
+   "text": "ረቃቕ",
+   "roman": "rakkax",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "feminine singular of ረቂ፟ቕ (räḳḳix̣, “thin”)"
+  },
+  {
+   "text": "ቀጣን",
+   "roman": "kattan",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "feminine singular of ቀጢ፟ን (ḳäṭṭin, “thin”)"
+  },
+  {
+   "text": "ከባድ",
+   "roman": "kabbad",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "feminine singular of ከቢ፟ድ (käbbid, “heavy”)"
   }
  ]
 }

@@ -1,0 +1,164 @@
+{
+ "lang": "yi",
+ "name": "意第绪语",
+ "count": 26,
+ "source": "词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）",
+ "entries": [
+  {
+   "text": "א",
+   "roman": [
+    "a"
+   ]
+  },
+  {
+   "text": "ב",
+   "roman": [
+    "b"
+   ]
+  },
+  {
+   "text": "ג",
+   "roman": [
+    "g"
+   ]
+  },
+  {
+   "text": "ד",
+   "roman": [
+    "d"
+   ]
+  },
+  {
+   "text": "ה",
+   "roman": [
+    "h"
+   ]
+  },
+  {
+   "text": "ו",
+   "roman": [
+    "v"
+   ]
+  },
+  {
+   "text": "ז",
+   "roman": [
+    "z"
+   ]
+  },
+  {
+   "text": "ח",
+   "roman": [
+    "kh"
+   ]
+  },
+  {
+   "text": "ט",
+   "roman": [
+    "t"
+   ]
+  },
+  {
+   "text": "י",
+   "roman": [
+    "y"
+   ]
+  },
+  {
+   "text": "ך",
+   "roman": [
+    "kh"
+   ]
+  },
+  {
+   "text": "כ",
+   "roman": [
+    "k"
+   ]
+  },
+  {
+   "text": "ל",
+   "roman": [
+    "l"
+   ]
+  },
+  {
+   "text": "ם",
+   "roman": [
+    "m"
+   ]
+  },
+  {
+   "text": "מ",
+   "roman": [
+    "m"
+   ]
+  },
+  {
+   "text": "ן",
+   "roman": [
+    "n"
+   ]
+  },
+  {
+   "text": "נ",
+   "roman": [
+    "n"
+   ]
+  },
+  {
+   "text": "ס",
+   "roman": [
+    "s"
+   ]
+  },
+  {
+   "text": "ע",
+   "roman": [
+    "'"
+   ]
+  },
+  {
+   "text": "פ",
+   "roman": [
+    "p"
+   ]
+  },
+  {
+   "text": "ץ",
+   "roman": [
+    "ts"
+   ]
+  },
+  {
+   "text": "צ",
+   "roman": [
+    "ts"
+   ]
+  },
+  {
+   "text": "ק",
+   "roman": [
+    "q"
+   ]
+  },
+  {
+   "text": "ר",
+   "roman": [
+    "r"
+   ]
+  },
+  {
+   "text": "ש",
+   "roman": [
+    "sh"
+   ]
+  },
+  {
+   "text": "ת",
+   "roman": [
+    "t"
+   ]
+  }
+ ]
+}

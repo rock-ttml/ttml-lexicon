@@ -1,0 +1,854 @@
+{
+ "lang": "sah",
+ "name": "雅库特语",
+ "count": 128,
+ "entries": [
+  {
+   "text": "хат",
+   "roman": "qat",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "干燥",
+   "gloss_en": "to dry out"
+  },
+  {
+   "text": "хаай",
+   "roman": "qaay",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "(of livestock) to drive, to herd"
+  },
+  {
+   "text": "дьахтар",
+   "roman": "jaqtar",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "女",
+   "gloss_en": "woman, female"
+  },
+  {
+   "text": "тус",
+   "roman": "tus",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "side, direction"
+  },
+  {
+   "text": "иһит",
+   "roman": "ihit",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "dishware"
+  },
+  {
+   "text": "күтүөт",
+   "roman": "kutuot",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "子",
+   "gloss_en": "son-in-law"
+  },
+  {
+   "text": "лабаа",
+   "roman": "labaa",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "支部",
+   "gloss_en": "branch"
+  },
+  {
+   "text": "сиэ",
+   "roman": "sie",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "吃饭",
+   "gloss_en": "to eat"
+  },
+  {
+   "text": "ыарахан",
+   "roman": "iaraqan",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "沉重",
+   "gloss_en": "heavy"
+  },
+  {
+   "text": "ык",
+   "roman": "ik",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "压缩",
+   "gloss_en": "to squeeze"
+  },
+  {
+   "text": "дьахтардан",
+   "roman": "jaqtardan",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "to take a wife, to get married"
+  },
+  {
+   "text": "дьахтардаах",
+   "roman": "jaqtardaaq",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "having a wife, married"
+  },
+  {
+   "text": "оргут",
+   "roman": "orgut",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "(cooking) to boil"
+  },
+  {
+   "text": "хаа",
+   "roman": "qaa",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "cover, slip, receptacle"
+  },
+  {
+   "text": "сэп",
+   "roman": "sep",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "工具",
+   "gloss_en": "tool"
+  },
+  {
+   "text": "ыччат",
+   "roman": "iccat",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "offspring, generation"
+  },
+  {
+   "text": "боросуонак",
+   "roman": "borosuonak",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "piglet, shoat"
+  },
+  {
+   "text": "оһоҕостоох",
+   "roman": "ohogostooq",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "pregnant, with child (of humans)"
+  },
+  {
+   "text": "биллэр",
+   "roman": "biller",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "(communication) to announce, to declare, to make known"
+  },
+  {
+   "text": "боростуой",
+   "roman": "borostuoy",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "simple (whether of aesthetics or personality)"
+  },
+  {
+   "text": "конституция",
+   "roman": "konstitutsiya",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "宪法",
+   "gloss_en": "constitution"
+  },
+  {
+   "text": "ой",
+   "roman": "oy",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "跳起来",
+   "gloss_en": "to jump"
+  },
+  {
+   "text": "кырык",
+   "roman": "kirik",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "anger, malice, spite"
+  },
+  {
+   "text": "грамм",
+   "roman": "gramm",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "子",
+   "gloss_en": "gram"
+  },
+  {
+   "text": "метр",
+   "roman": "metr",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "meter, metre (unit of measure)"
+  },
+  {
+   "text": "километр",
+   "roman": "kilometr",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "公里",
+   "gloss_en": "kilometer"
+  },
+  {
+   "text": "дуга",
+   "roman": "duga",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "轴弓 (带)",
+   "gloss_en": "shaft bow (of a harness)"
+  },
+  {
+   "text": "им",
+   "roman": "im",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "黎明",
+   "gloss_en": "dawn"
+  },
+  {
+   "text": "эм",
+   "roman": "em",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "的",
+   "gloss_en": "to suck"
+  },
+  {
+   "text": "эр",
+   "roman": "er",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "男",
+   "gloss_en": "man, male"
+  },
+  {
+   "text": "эс",
+   "roman": "es",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "没有",
+   "gloss_en": "no"
+  },
+  {
+   "text": "бык",
+   "roman": "bik",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "出现",
+   "gloss_en": "to appear"
+  },
+  {
+   "text": "балалайка",
+   "roman": "balalayka",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "balalaika"
+  },
+  {
+   "text": "философия",
+   "roman": "filosofiya",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "哲学",
+   "gloss_en": "philosophy"
+  },
+  {
+   "text": "заём",
+   "roman": "zayom",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "贷款",
+   "gloss_en": "loan"
+  },
+  {
+   "text": "салфетка",
+   "roman": "salfetka",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "napkin, serviette"
+  },
+  {
+   "text": "алтан",
+   "roman": "altan",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "铜",
+   "gloss_en": "copper"
+  },
+  {
+   "text": "клапан",
+   "roman": "klapan",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "valve"
+  },
+  {
+   "text": "осёл",
+   "roman": "osol",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "驴子",
+   "gloss_en": "donkey"
+  },
+  {
+   "text": "директор",
+   "roman": "direktor",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "directorial"
+  },
+  {
+   "text": "принтер",
+   "roman": "printer",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "printer"
+  },
+  {
+   "text": "батарея",
+   "roman": "batareya",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "电池",
+   "gloss_en": "battery"
+  },
+  {
+   "text": "программа",
+   "roman": "programma",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "program, agenda"
+  },
+  {
+   "text": "фрукт",
+   "roman": "frukt",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "果实",
+   "gloss_en": "fruit"
+  },
+  {
+   "text": "горчица",
+   "roman": "gorcitsa",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "子",
+   "gloss_en": "mustard"
+  },
+  {
+   "text": "код",
+   "roman": "kod",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "代码",
+   "gloss_en": "code"
+  },
+  {
+   "text": "бетон",
+   "roman": "beton",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "混凝土",
+   "gloss_en": "concrete"
+  },
+  {
+   "text": "бензин",
+   "roman": "benzin",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "汽油",
+   "gloss_en": "petrol, gasoline"
+  },
+  {
+   "text": "задача",
+   "roman": "zadaca",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "问题",
+   "gloss_en": "problem"
+  },
+  {
+   "text": "ити",
+   "roman": "iti",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "这，这些",
+   "gloss_en": "this, these"
+  },
+  {
+   "text": "тыква",
+   "roman": "tikva",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "瓜",
+   "gloss_en": "pumpkin"
+  },
+  {
+   "text": "бидон",
+   "roman": "bidon",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "子",
+   "gloss_en": "can"
+  },
+  {
+   "text": "сой",
+   "roman": "soy",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "to become cold, to cool down"
+  },
+  {
+   "text": "слива",
+   "roman": "sliva",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "plum (fruit or tree)"
+  },
+  {
+   "text": "корзина",
+   "roman": "korzina",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "篮子",
+   "gloss_en": "basket"
+  },
+  {
+   "text": "сытый",
+   "roman": "sitiy",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "to rot, to deteriorate"
+  },
+  {
+   "text": "инженер",
+   "roman": "inzhener",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "工程师",
+   "gloss_en": "engineer"
+  },
+  {
+   "text": "нектар",
+   "roman": "nektar",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "子",
+   "gloss_en": "nectar"
+  },
+  {
+   "text": "куница",
+   "roman": "kunitsa",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "marten (Martes spp.)"
+  },
+  {
+   "text": "бит",
+   "roman": "bit",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "预兆",
+   "gloss_en": "omen"
+  },
+  {
+   "text": "блок",
+   "roman": "blok",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "bloc"
+  },
+  {
+   "text": "скворец",
+   "roman": "skvorets",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "starling (Sturnidae gen. et spp.)"
+  },
+  {
+   "text": "принцип",
+   "roman": "printsip",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "原则",
+   "gloss_en": "principle"
+  },
+  {
+   "text": "сай",
+   "roman": "say",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "夏季",
+   "gloss_en": "summer"
+  },
+  {
+   "text": "помидор",
+   "roman": "pomidor",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "茄",
+   "gloss_en": "tomato"
+  },
+  {
+   "text": "томат",
+   "roman": "tomat",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "茄",
+   "gloss_en": "tomato"
+  },
+  {
+   "text": "груша",
+   "roman": "grusa",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "子",
+   "gloss_en": "pear"
+  },
+  {
+   "text": "вирус",
+   "roman": "virus",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "病毒 (DNA/RNA引起疾病)",
+   "gloss_en": "virus (DNA/RNA causing disease)"
+  },
+  {
+   "text": "лётчик",
+   "roman": "lotcik",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "airman, pilot, flyer, aviator"
+  },
+  {
+   "text": "аба",
+   "roman": "aba",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "毒药",
+   "gloss_en": "poison"
+  },
+  {
+   "text": "кыл",
+   "roman": "kil",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "马头发",
+   "gloss_en": "horsehair"
+  },
+  {
+   "text": "тый",
+   "roman": "tiy",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "foal (between one and two years old)"
+  },
+  {
+   "text": "парк",
+   "roman": "park",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "park (for recreation)"
+  },
+  {
+   "text": "монитор",
+   "roman": "monitor",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "监视器",
+   "gloss_en": "monitor"
+  },
+  {
+   "text": "балык",
+   "roman": "balik",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "鱼",
+   "gloss_en": "fish"
+  },
+  {
+   "text": "хой",
+   "roman": "qoy",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "sheep, ram"
+  },
+  {
+   "text": "хам",
+   "roman": "qam",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "firmly, tightly"
+  },
+  {
+   "text": "газ",
+   "roman": "gaz",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "气体 (物质状态)",
+   "gloss_en": "gas (state of matter)"
+  },
+  {
+   "text": "капитан",
+   "roman": "kapitan",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "captain"
+  },
+  {
+   "text": "ах",
+   "roman": "aq",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "rancidity, rottenness"
+  },
+  {
+   "text": "шар",
+   "roman": "sar",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "球 (球)",
+   "gloss_en": "ball (sphere)"
+  },
+  {
+   "text": "юрист",
+   "roman": "yurist",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "律师",
+   "gloss_en": "lawyer"
+  },
+  {
+   "text": "ир",
+   "roman": "ir",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "(of ice, meat, etc.) to thaw"
+  },
+  {
+   "text": "гектар",
+   "roman": "gektar",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "公",
+   "gloss_en": "hectare"
+  },
+  {
+   "text": "телеграф",
+   "roman": "telegraf",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "(communication) telegraph"
+  },
+  {
+   "text": "үүт",
+   "roman": "uut",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "牛奶",
+   "gloss_en": "milk"
+  },
+  {
+   "text": "кумах",
+   "roman": "kumaq",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "沙子",
+   "gloss_en": "sand"
+  },
+  {
+   "text": "айылҕа",
+   "roman": "ayilga",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "天然",
+   "gloss_en": "natural"
+  },
+  {
+   "text": "олох",
+   "roman": "oloq",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "生命",
+   "gloss_en": "life"
+  },
+  {
+   "text": "өлүү",
+   "roman": "oluu",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "部分",
+   "gloss_en": "part, portion"
+  },
+  {
+   "text": "итэҕэл",
+   "roman": "itegel",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "信念，信仰",
+   "gloss_en": "belief, faith"
+  },
+  {
+   "text": "ыал",
+   "roman": "ial",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "邻居",
+   "gloss_en": "neighbor"
+  },
+  {
+   "text": "киһи",
+   "roman": "kihi",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "a person; a human"
+  },
+  {
+   "text": "редакция",
+   "roman": "redaktsiya",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "editorial staff, editorial board"
+  },
+  {
+   "text": "кир",
+   "roman": "kir",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "咬",
+   "gloss_en": "to gnaw"
+  },
+  {
+   "text": "полк",
+   "roman": "polk",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "团队",
+   "gloss_en": "regiment"
+  },
+  {
+   "text": "орт",
+   "roman": "ort",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "to remain, to be left over"
+  },
+  {
+   "text": "барсук",
+   "roman": "barsuk",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "badger (Meles meles)"
+  },
+  {
+   "text": "посол",
+   "roman": "posol",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "ambassador, legate"
+  },
+  {
+   "text": "табах",
+   "roman": "tabaq",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "烟草",
+   "gloss_en": "tobacco"
+  },
+  {
+   "text": "ол",
+   "roman": "ol",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "这",
+   "gloss_en": "that"
+  },
+  {
+   "text": "хос",
+   "roman": "qos",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "additional, another"
+  },
+  {
+   "text": "кэй",
+   "roman": "key",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "to butt, to gore"
+  },
+  {
+   "text": "ар",
+   "roman": "ar",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "roar"
+  },
+  {
+   "text": "мал",
+   "roman": "mal",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "什么东西",
+   "gloss_en": "thing"
+  },
+  {
+   "text": "кус",
+   "roman": "kus",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "子",
+   "gloss_en": "duck"
+  },
+  {
+   "text": "чемпион",
+   "roman": "cempion",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "冠军",
+   "gloss_en": "champion"
+  },
+  {
+   "text": "кут",
+   "roman": "kut",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "灵魂",
+   "gloss_en": "soul"
+  },
+  {
+   "text": "ос",
+   "roman": "os",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "(medicine) to heal (from a wound)"
+  },
+  {
+   "text": "дыня",
+   "roman": "dina",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "子",
+   "gloss_en": "melon"
+  },
+  {
+   "text": "сулус",
+   "roman": "sulus",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "星星",
+   "gloss_en": "star"
+  },
+  {
+   "text": "бас",
+   "roman": "bas",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "头",
+   "gloss_en": "head"
+  },
+  {
+   "text": "том",
+   "roman": "tom",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "量",
+   "gloss_en": "volume"
+  },
+  {
+   "text": "палата",
+   "roman": "palata",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "ward (of a hospital)"
+  },
+  {
+   "text": "ас",
+   "roman": "as",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "食物",
+   "gloss_en": "food"
+  },
+  {
+   "text": "кий",
+   "roman": "kiy",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "(and related games) cue"
+  },
+  {
+   "text": "далай",
+   "roman": "dalay",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "海洋",
+   "gloss_en": "sea, ocean"
+  },
+  {
+   "text": "референдум",
+   "roman": "referendum",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "公民投票",
+   "gloss_en": "referendum"
+  },
+  {
+   "text": "бука",
+   "roman": "buka",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "可能",
+   "gloss_en": "maybe, possibly, probably"
+  },
+  {
+   "text": "балта",
+   "roman": "balta",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "子",
+   "gloss_en": "hammer"
+  },
+  {
+   "text": "торт",
+   "roman": "tort",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "蛋糕",
+   "gloss_en": "cake"
+  },
+  {
+   "text": "нефрит",
+   "roman": "nefrit",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "玉",
+   "gloss_en": "jade"
+  },
+  {
+   "text": "бук",
+   "roman": "buk",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "子",
+   "gloss_en": "beech"
+  },
+  {
+   "text": "рис",
+   "roman": "ris",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "rice (grain, food)"
+  },
+  {
+   "text": "тыл",
+   "roman": "til",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "语言",
+   "gloss_en": "tongue"
+  },
+  {
+   "text": "казах",
+   "roman": "kazaq",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "Kazakh (person)"
+  },
+  {
+   "text": "алып",
+   "roman": "alip",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "deception, cunning"
+  },
+  {
+   "text": "минерал",
+   "roman": "mineral",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "矿物质",
+   "gloss_en": "mineral"
+  }
+ ]
+}

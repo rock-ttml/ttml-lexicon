@@ -1,0 +1,916 @@
+{
+ "lang": "krl",
+ "name": "卡累利阿语",
+ "count": 134,
+ "entries": [
+  {
+   "text": "hyö",
+   "roman": "hyo",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "they (plural, animate)"
+  },
+  {
+   "text": "hiän",
+   "roman": "hian",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "he, she (animate)"
+  },
+  {
+   "text": "kuu",
+   "roman": "kuu",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "月",
+   "gloss_en": "month"
+  },
+  {
+   "text": "kyllä",
+   "roman": "kylla",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "当然",
+   "gloss_en": "of course"
+  },
+  {
+   "text": "poika",
+   "roman": "poika",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "儿子",
+   "gloss_en": "son"
+  },
+  {
+   "text": "tyttö",
+   "roman": "tytto",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "女孩",
+   "gloss_en": "girl"
+  },
+  {
+   "text": "tytär",
+   "roman": "tytar",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "女儿",
+   "gloss_en": "daughter"
+  },
+  {
+   "text": "nuori",
+   "roman": "nuori",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "年轻",
+   "gloss_en": "young"
+  },
+  {
+   "text": "vanha",
+   "roman": "vanha",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "旧的",
+   "gloss_en": "old"
+  },
+  {
+   "text": "pitkä",
+   "roman": "pitka",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "长时间",
+   "gloss_en": "long"
+  },
+  {
+   "text": "yksi",
+   "roman": "yksi",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "一个",
+   "gloss_en": "one"
+  },
+  {
+   "text": "kolme",
+   "roman": "kolme",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "其他",
+   "gloss_en": "three"
+  },
+  {
+   "text": "viisi",
+   "roman": "viisi",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "五个",
+   "gloss_en": "five"
+  },
+  {
+   "text": "kymmenen",
+   "roman": "kymmenen",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "十个",
+   "gloss_en": "ten"
+  },
+  {
+   "text": "tuhat",
+   "roman": "tuhat",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "千万",
+   "gloss_en": "thousand"
+  },
+  {
+   "text": "nukkua",
+   "roman": "nukkua",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "to slumber, to nod, to doze"
+  },
+  {
+   "text": "leipä",
+   "roman": "leipa",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "面包",
+   "gloss_en": "bread"
+  },
+  {
+   "text": "talvi",
+   "roman": "talvi",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "冬季",
+   "gloss_en": "winter"
+  },
+  {
+   "text": "kevät",
+   "roman": "kevat",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "春季",
+   "gloss_en": "spring"
+  },
+  {
+   "text": "ovi",
+   "roman": "ovi",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "门",
+   "gloss_en": "door"
+  },
+  {
+   "text": "järvi",
+   "roman": "jarvi",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "湖泊",
+   "gloss_en": "lake"
+  },
+  {
+   "text": "lehmä",
+   "roman": "lehma",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "牛",
+   "gloss_en": "cow"
+  },
+  {
+   "text": "hiiri",
+   "roman": "hiiri",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "鼠标",
+   "gloss_en": "mouse"
+  },
+  {
+   "text": "uuni",
+   "roman": "uuni",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "synonym of kiukua /kiugua"
+  },
+  {
+   "text": "aika",
+   "roman": "aika",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "时间",
+   "gloss_en": "time"
+  },
+  {
+   "text": "vesi",
+   "roman": "vesi",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "水",
+   "gloss_en": "water"
+  },
+  {
+   "text": "vastata",
+   "roman": "vastata",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "to answer"
+  },
+  {
+   "text": "pieni",
+   "roman": "pieni",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "较小",
+   "gloss_en": "small"
+  },
+  {
+   "text": "rauta",
+   "roman": "rauta",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "铁",
+   "gloss_en": "iron"
+  },
+  {
+   "text": "kello",
+   "roman": "kello",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "钟声",
+   "gloss_en": "bell"
+  },
+  {
+   "text": "kieli",
+   "roman": "kieli",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "语言",
+   "gloss_en": "tongue"
+  },
+  {
+   "text": "korva",
+   "roman": "korva",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "耳朵",
+   "gloss_en": "ear"
+  },
+  {
+   "text": "kukko",
+   "roman": "kukko",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "子",
+   "gloss_en": "rooster"
+  },
+  {
+   "text": "käsi",
+   "roman": "kasi",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "hand, arm"
+  },
+  {
+   "text": "kukka",
+   "roman": "kukka",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "花",
+   "gloss_en": "flower"
+  },
+  {
+   "text": "kirves",
+   "roman": "kirves",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "斧头",
+   "gloss_en": "axe"
+  },
+  {
+   "text": "niemi",
+   "roman": "niemi",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "cape (of land)"
+  },
+  {
+   "text": "uni",
+   "roman": "uni",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "睡觉",
+   "gloss_en": "sleep"
+  },
+  {
+   "text": "kaunis",
+   "roman": "kaunis",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "pretty, beautiful"
+  },
+  {
+   "text": "lyhyt",
+   "roman": "lyhyt",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "短暂",
+   "gloss_en": "short"
+  },
+  {
+   "text": "hyvä",
+   "roman": "hyva",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "很好",
+   "gloss_en": "good"
+  },
+  {
+   "text": "huono",
+   "roman": "huono",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "弱势",
+   "gloss_en": "weak"
+  },
+  {
+   "text": "raha",
+   "roman": "raha",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "钱",
+   "gloss_en": "money"
+  },
+  {
+   "text": "panna",
+   "roman": "panna",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "put"
+  },
+  {
+   "text": "mennä",
+   "roman": "menna",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "männä 的异体",
+   "gloss_en": "alternative form of männä"
+  },
+  {
+   "text": "olla",
+   "roman": "olla",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "成为",
+   "gloss_en": "to be"
+  },
+  {
+   "text": "purra",
+   "roman": "purra",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "咬人",
+   "gloss_en": "to bite"
+  },
+  {
+   "text": "tammikuu",
+   "roman": "tammikuu",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "synonym of pakkaiskuu /pakkaškuu"
+  },
+  {
+   "text": "heinäkuu",
+   "roman": "heinakuu",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "七月",
+   "gloss_en": "July"
+  },
+  {
+   "text": "elokuu",
+   "roman": "elokuu",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "八月",
+   "gloss_en": "August"
+  },
+  {
+   "text": "jalka",
+   "roman": "jalka",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "脚，腿",
+   "gloss_en": "foot, leg"
+  },
+  {
+   "text": "lintu",
+   "roman": "lintu",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "鸟",
+   "gloss_en": "bird"
+  },
+  {
+   "text": "lumi",
+   "roman": "lumi",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "雪",
+   "gloss_en": "snow"
+  },
+  {
+   "text": "lusikka",
+   "roman": "lusikka",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "子",
+   "gloss_en": "spoon"
+  },
+  {
+   "text": "kala",
+   "roman": "kala",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "鱼",
+   "gloss_en": "fish"
+  },
+  {
+   "text": "kynsi",
+   "roman": "kynsi",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "指",
+   "gloss_en": "fingernail"
+  },
+  {
+   "text": "köyhä",
+   "roman": "koyha",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "poor person"
+  },
+  {
+   "text": "kuuma",
+   "roman": "kuuma",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "热",
+   "gloss_en": "hot"
+  },
+  {
+   "text": "kuiva",
+   "roman": "kuiva",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "干燥",
+   "gloss_en": "dry"
+  },
+  {
+   "text": "paha",
+   "roman": "paha",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "邪恶的灵",
+   "gloss_en": "evil spirit"
+  },
+  {
+   "text": "suu",
+   "roman": "suu",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "嘴",
+   "gloss_en": "mouth"
+  },
+  {
+   "text": "puu",
+   "roman": "puu",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "树木",
+   "gloss_en": "tree"
+  },
+  {
+   "text": "kapusta",
+   "roman": "kapusta",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "菜",
+   "gloss_en": "cabbage"
+  },
+  {
+   "text": "kylä",
+   "roman": "kyla",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "村庄",
+   "gloss_en": "village"
+  },
+  {
+   "text": "peili",
+   "roman": "peili",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "镜子",
+   "gloss_en": "mirror"
+  },
+  {
+   "text": "ilta",
+   "roman": "ilta",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "晚上",
+   "gloss_en": "evening"
+  },
+  {
+   "text": "ilma",
+   "roman": "ilma",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "气",
+   "gloss_en": "air"
+  },
+  {
+   "text": "jänis",
+   "roman": "janis",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "子",
+   "gloss_en": "hare"
+  },
+  {
+   "text": "kani",
+   "roman": "kani",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "synonym of kaniini"
+  },
+  {
+   "text": "paita",
+   "roman": "paita",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "衫",
+   "gloss_en": "shirt"
+  },
+  {
+   "text": "veri",
+   "roman": "veri",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "血",
+   "gloss_en": "blood"
+  },
+  {
+   "text": "nimi",
+   "roman": "nimi",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "名称",
+   "gloss_en": "name"
+  },
+  {
+   "text": "kirjain",
+   "roman": "kirjain",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "letter (character)"
+  },
+  {
+   "text": "kirja",
+   "roman": "kirja",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "函数",
+   "gloss_en": "letter"
+  },
+  {
+   "text": "laukku",
+   "roman": "laukku",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "包",
+   "gloss_en": "bag"
+  },
+  {
+   "text": "kuva",
+   "roman": "kuva",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "图片",
+   "gloss_en": "image"
+  },
+  {
+   "text": "kahvi",
+   "roman": "kahvi",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "咖啡",
+   "gloss_en": "coffee"
+  },
+  {
+   "text": "kurva",
+   "roman": "kurva",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "whore, slut"
+  },
+  {
+   "text": "yksitoista",
+   "roman": "yksitoista",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "十一个",
+   "gloss_en": "eleven"
+  },
+  {
+   "text": "käly",
+   "roman": "kaly",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "A sister-in-law."
+  },
+  {
+   "text": "pyhä",
+   "roman": "pyha",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "圣洁",
+   "gloss_en": "holy"
+  },
+  {
+   "text": "ko",
+   "roman": "ko",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "像",
+   "gloss_en": "like, as"
+  },
+  {
+   "text": "tora",
+   "roman": "tora",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "战斗",
+   "gloss_en": "battle"
+  },
+  {
+   "text": "telefon",
+   "roman": "telefon",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "电话",
+   "gloss_en": "telephone"
+  },
+  {
+   "text": "vara",
+   "roman": "vara",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "reserve"
+  },
+  {
+   "text": "merda",
+   "roman": "merda",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "鱼陷",
+   "gloss_en": "fish trap"
+  },
+  {
+   "text": "ikä",
+   "roman": "ika",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "年龄",
+   "gloss_en": "age"
+  },
+  {
+   "text": "petra",
+   "roman": "petra",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "鹿",
+   "gloss_en": "reindeer"
+  },
+  {
+   "text": "olut",
+   "roman": "olut",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "酒",
+   "gloss_en": "beer"
+  },
+  {
+   "text": "siemen",
+   "roman": "siemen",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "seed"
+  },
+  {
+   "text": "late",
+   "roman": "late",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "楼层",
+   "gloss_en": "floor"
+  },
+  {
+   "text": "pala",
+   "roman": "pala",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "部分",
+   "gloss_en": "bit"
+  },
+  {
+   "text": "tuo",
+   "roman": "tuo",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "这",
+   "gloss_en": "that"
+  },
+  {
+   "text": "nuo",
+   "roman": "nuo",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "those"
+  },
+  {
+   "text": "tämä",
+   "roman": "tama",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "这",
+   "gloss_en": "this"
+  },
+  {
+   "text": "nämä",
+   "roman": "nama",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "这些",
+   "gloss_en": "these"
+  },
+  {
+   "text": "joka",
+   "roman": "joka",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "每一个",
+   "gloss_en": "each, every"
+  },
+  {
+   "text": "laki",
+   "roman": "laki",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "顶层",
+   "gloss_en": "ceiling"
+  },
+  {
+   "text": "jo",
+   "roman": "jo",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "已经",
+   "gloss_en": "already"
+  },
+  {
+   "text": "arvo",
+   "roman": "arvo",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "价值",
+   "gloss_en": "value"
+  },
+  {
+   "text": "emä",
+   "roman": "ema",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "female animal"
+  },
+  {
+   "text": "pois",
+   "roman": "pois",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "走了",
+   "gloss_en": "away"
+  },
+  {
+   "text": "mai",
+   "roman": "mai",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "五月",
+   "gloss_en": "May"
+  },
+  {
+   "text": "mato",
+   "roman": "mato",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "虫",
+   "gloss_en": "worm"
+  },
+  {
+   "text": "tai",
+   "roman": "tai",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "这",
+   "gloss_en": "this"
+  },
+  {
+   "text": "valo",
+   "roman": "valo",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "灯光",
+   "gloss_en": "light"
+  },
+  {
+   "text": "ku",
+   "roman": "ku",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "what? which?"
+  },
+  {
+   "text": "igen",
+   "roman": "igen",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "gum (of the mouth)"
+  },
+  {
+   "text": "muu",
+   "roman": "muu",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "the other, another"
+  },
+  {
+   "text": "appi",
+   "roman": "appi",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "岳父",
+   "gloss_en": "father-in-law"
+  },
+  {
+   "text": "anoppi",
+   "roman": "anoppi",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "岳母",
+   "gloss_en": "mother-in-law"
+  },
+  {
+   "text": "hauki",
+   "roman": "hauki",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "pike"
+  },
+  {
+   "text": "ranne",
+   "roman": "ranne",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "腕部",
+   "gloss_en": "wrist"
+  },
+  {
+   "text": "kämmen",
+   "roman": "kammen",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "掌手",
+   "gloss_en": "palm (of the hand)"
+  },
+  {
+   "text": "nero",
+   "roman": "nero",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "才能",
+   "gloss_en": "talent"
+  },
+  {
+   "text": "pilvi",
+   "roman": "pilvi",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "云",
+   "gloss_en": "cloud"
+  },
+  {
+   "text": "pomo",
+   "roman": "pomo",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "长老",
+   "gloss_en": "boss"
+  },
+  {
+   "text": "tuli",
+   "roman": "tuli",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "燃烧",
+   "gloss_en": "fire"
+  },
+  {
+   "text": "pillu",
+   "roman": "pillu",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "vulva, cunt"
+  },
+  {
+   "text": "lämmin",
+   "roman": "lammin",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "热度",
+   "gloss_en": "warmth"
+  },
+  {
+   "text": "kova",
+   "roman": "kova",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "硬的",
+   "gloss_en": "hard"
+  },
+  {
+   "text": "pago",
+   "roman": "pago",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "flight (the act of fleeing)"
+  },
+  {
+   "text": "vago",
+   "roman": "vago",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "子",
+   "gloss_en": "furrow"
+  },
+  {
+   "text": "hauta",
+   "roman": "hauta",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "坑",
+   "gloss_en": "pit"
+  },
+  {
+   "text": "ruta",
+   "roman": "ruta",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "矿石",
+   "gloss_en": "ore"
+  },
+  {
+   "text": "soda",
+   "roman": "soda",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "战争",
+   "gloss_en": "war"
+  },
+  {
+   "text": "venäjä",
+   "roman": "venaja",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "Russian language"
+  },
+  {
+   "text": "mie",
+   "roman": "mie",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "我",
+   "gloss_en": "I"
+  },
+  {
+   "text": "raja",
+   "roman": "raja",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "子",
+   "gloss_en": "rim"
+  },
+  {
+   "text": "oma",
+   "roman": "oma",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "自己的",
+   "gloss_en": "own"
+  },
+  {
+   "text": "salgo",
+   "roman": "salgo",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "pole (long piece of wood)"
+  },
+  {
+   "text": "oja",
+   "roman": "oja",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "canal"
+  },
+  {
+   "text": "talvikuu",
+   "roman": "talvikuu",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "12月",
+   "gloss_en": "December"
+  },
+  {
+   "text": "tuohi",
+   "roman": "tuohi",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "birchbark"
+  }
+ ]
+}

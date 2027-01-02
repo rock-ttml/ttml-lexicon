@@ -12,31 +12,31 @@
 <!-- lexicon-auto:start -->
 ## 词库一览
 
-**159,072** 条词表（去重） · **61,343** 字单字表（去重） · 覆盖 **46/46** 种语言 · 更新 2027-01-02
+**169,691** 条词表（去重） · **61,737** 字单字表（去重） · 覆盖 **46/46** 种语言 · 更新 2027-01-02
 
 ### 最近新增
 
-2027-01-01 · 来源 contrib:zjbenjamin
+2027-01-02 · 来源 contrib:zjbenjamin
 
 | 原文 | 翻译 | 音译 | 语言 |
 | --- | --- | --- | --- |
 | M | — | m | 西⁠班⁠牙⁠语 |
 | a | — | a | 西⁠班⁠牙⁠语 |
 | Y | — | y | 法⁠语 |
-| この寂しさ | — | ko no sabi shi sa | 日⁠语 |
-| どこにもない | — | do ko ni mo na i | 日⁠语 |
-| 春日和かかってらしゃい | — | haru hi wa ka ka te ra sha i | 日⁠语 |
-| 风の如く思う様 | — | kaze no nyo ku omo u sama | 日⁠语 |
 | в | — | v | 俄⁠语 |
 | г | — | g | 俄⁠语 |
 | е | — | e | 俄⁠语 |
+| з | — | z | 俄⁠语 |
+| к | — | k | 俄⁠语 |
+| н | — | n | 俄⁠语 |
+| о | — | o | 俄⁠语 |
 
 ### 优化变化
 
-均分 74.6 · 淘汰 0 · 择优 16 · 同字异读 940 处（合法异读 686 · 疑似普通话混入待核 254）（[明细](data/meta/conflicts.json)）
+均分 74.1 · 淘汰 3 · 择优 197 · 同字异读 940 处（合法异读 686 · 疑似普通话混入待核 254）（[明细](data/meta/conflicts.json)）
 
 <details>
-<summary><b>各语言条数（117 种，点开看）</b></summary>
+<summary><b>各语言条数（129 种，点开看）</b></summary>
 
 | 语言 | 词表（条） | 单字表（字） |
 | --- | ---: | ---: |
@@ -53,8 +53,10 @@
 | [日语](data/ja.json) | 3,155 | 2,072 |
 | [加利西亚语](data/gl.json) | 3,147 | 38 |
 | [塔吉克语](data/tg.json) | 3,149 | 35 |
+| [威尔士语](data/cy.json) | 3,144 | 39 |
 | [斯洛文尼亚语](data/sl.json) | 3,150 | 32 |
 | [阿尔巴尼亚语](data/sq.json) | 3,150 | 30 |
+| [加泰罗尼亚语](data/ca.json) | 3,144 | 35 |
 | [爱沙尼亚语](data/et.json) | 3,150 | 28 |
 | [拉脱维亚语](data/lv.json) | 3,146 | 24 |
 | [泰语](data/th.json) | 3,085 | 51 |
@@ -71,6 +73,7 @@
 | [韩语](data/ko.json) | 1,745 | 303 |
 | [闽南语](data/nan.json) | 1,818 | 224 |
 | [英语](data/en.json) | 1,870 | 28 |
+| [希利盖农语](data/hil.json) | 1,737 | 24 |
 | [切罗基语](data/chr.json) | 1,650 | 85 |
 | [越南语](data/vi.json) | 1,534 | 160 |
 | [格陵兰语](data/kl.json) | 1,643 | 29 |
@@ -103,6 +106,7 @@
 | [奥吉布瓦语](data/oj.json) | 1,406 | 23 |
 | [梵语](data/sa.json) | 1,310 | 52 |
 | [克丘亚语](data/qu.json) | 1,296 | 26 |
+| [阿法尔语](data/aa.json) | 1,194 | 23 |
 | [奥罗莫语](data/om.json) | 1,127 | 25 |
 | [夏威夷语](data/haw.json) | 1,049 | 19 |
 | [帕皮阿门托语](data/pap.json) | 980 | 36 |
@@ -111,6 +115,7 @@
 | [塞索托语](data/st.json) | 671 | 22 |
 | [吉尔吉斯语](data/ky.json) | 432 | 47 |
 | [班巴拉语](data/bm.json) | 441 | 32 |
+| [提格里尼亚语](data/ti.json) | 467 | 1 |
 | [俾路支语](data/bal.json) | 427 | 37 |
 | [斐济语](data/fj.json) | 433 | 24 |
 | [萨摩亚语](data/sm.json) | 425 | 17 |
@@ -118,21 +123,28 @@
 | [挪威语](data/no.json) | 282 | 27 |
 | [古苗语](data/gumiao.json) | 174 | 118 |
 | [汤加语](data/to.json) | 268 | 18 |
+| [鞑靼语](data/tt.json) | 141 | 58 |
 | [巴利语](data/pi.json) | 138 | 47 |
 | [普什图语](data/ps.json) | 150 | 34 |
 | [斯洛伐克语](data/sk.json) | 149 | 32 |
-| [加泰罗尼亚语](data/ca.json) | 144 | 31 |
 | [马耳他语](data/mt.json) | 150 | 25 |
+| [巴什基尔语](data/ba.json) | 143 | 31 |
+| [阿斯图里亚斯语](data/ast.json) | 143 | 29 |
 | [立陶宛语](data/lt.json) | 150 | 21 |
-| [阿法尔语](data/aa.json) | 145 | 23 |
-| [威尔士语](data/cy.json) | 144 | 23 |
+| [乌德穆尔特语](data/udm.json) | 138 | 29 |
 | [科萨语](data/xh.json) | 141 | 26 |
 | [爪哇语](data/jv.json) | 146 | 20 |
+| [拉迪诺语](data/lad.json) | 131 | 34 |
+| [意第绪语](data/yi.json) | 139 | 26 |
 | [卢森堡语](data/lb.json) | 138 | 26 |
+| [林堡语](data/li.json) | 134 | 30 |
 | [沃洛夫语](data/wo.json) | 138 | 26 |
 | [绍纳语](data/sn.json) | 140 | 23 |
+| [南非荷兰语](data/af.json) | 137 | 25 |
 | [阿拉贡语](data/an.json) | 136 | 26 |
 | [奥克语](data/oc.json) | 138 | 24 |
+| [罗姆语](data/rom.json) | 135 | 27 |
+| [雅库特语](data/sah.json) | 128 | 34 |
 | [斯威士语](data/ss.json) | 140 | 22 |
 | [富拉语](data/ff.json) | 139 | 22 |
 | [康沃尔语](data/kw.json) | 138 | 23 |
@@ -144,6 +156,7 @@
 | [通布卡语](data/tum.json) | 134 | 24 |
 | [巽他语](data/su.json) | 134 | 23 |
 | [伊洛卡诺语](data/ilo.json) | 134 | 22 |
+| [卡累利阿语](data/krl.json) | 134 | 22 |
 | [约鲁巴语](data/yo.json) | 134 | 21 |
 | [齐切瓦语](data/ny.json) | 128 | 24 |
 | [马达加斯加语](data/mg.json) | 130 | 21 |
@@ -152,9 +165,8 @@
 | [奥里亚语](data/or.json) | 143 | 6 |
 | [藏语](data/bo.json) | 125 | 20 |
 | [宿务语](data/ceb.json) | 123 | 22 |
-| [提格里尼亚语](data/ti.json) | 143 | 0 |
+| [楚瓦什语](data/cv.json) | 116 | 26 |
 | [阿萨姆语](data/as.json) | 136 | 0 |
-| [希利盖农语](data/hil.json) | 110 | 22 |
 | [邦板牙语](data/pam.json) | 113 | 19 |
 | [阿坎语](data/ak.json) | 111 | 18 |
 

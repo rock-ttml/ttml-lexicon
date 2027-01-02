@@ -1,0 +1,792 @@
+{
+ "lang": "cv",
+ "name": "楚瓦什语",
+ "count": 116,
+ "entries": [
+  {
+   "text": "гей",
+   "roman": "gej",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "gayish"
+  },
+  {
+   "text": "ача",
+   "roman": "aca",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "孩子",
+   "gloss_en": "child, baby, kid"
+  },
+  {
+   "text": "порно",
+   "roman": "porno",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "淫乱作品",
+   "gloss_en": "pornographic"
+  },
+  {
+   "text": "ҫӑмарта",
+   "roman": "samarta",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "蛋",
+   "gloss_en": "egg"
+  },
+  {
+   "text": "чик",
+   "roman": "cik",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "to stick (in, into)"
+  },
+  {
+   "text": "кӑвак",
+   "roman": "kavak",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "染料",
+   "gloss_en": "dye"
+  },
+  {
+   "text": "сӑмса",
+   "roman": "samsa",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "鼻子",
+   "gloss_en": "nose"
+  },
+  {
+   "text": "тӳн",
+   "roman": "tun",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "to overturn, to tip over, to capsize"
+  },
+  {
+   "text": "ӳк",
+   "roman": "uk",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "to fall (down)"
+  },
+  {
+   "text": "шӑхӑр",
+   "roman": "sahar",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "笛",
+   "gloss_en": "to whistle"
+  },
+  {
+   "text": "айтуру",
+   "roman": "ajturu",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "oh my God!"
+  },
+  {
+   "text": "паранкӑ",
+   "roman": "paranka",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "子",
+   "gloss_en": "potato"
+  },
+  {
+   "text": "капҫа",
+   "roman": "kapsa",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "的",
+   "gloss_en": "fucking"
+  },
+  {
+   "text": "кӑвакки",
+   "roman": "kavakki",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "gay, male homosexual"
+  },
+  {
+   "text": "капҫаҫӑ",
+   "roman": "kapsasa",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "cuntlicker"
+  },
+  {
+   "text": "а",
+   "roman": "a",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "并且，但",
+   "gloss_en": "and, but"
+  },
+  {
+   "text": "е",
+   "roman": "e",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "或",
+   "gloss_en": "or"
+  },
+  {
+   "text": "карман",
+   "roman": "karman",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "钱包",
+   "gloss_en": "purse"
+  },
+  {
+   "text": "Меркурий",
+   "roman": "merkurij",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "汞汞",
+   "gloss_en": "Mercury"
+  },
+  {
+   "text": "пут",
+   "roman": "put",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "to sink"
+  },
+  {
+   "text": "патак",
+   "roman": "patak",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "棒子",
+   "gloss_en": "stick"
+  },
+  {
+   "text": "секс",
+   "roman": "seks",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "性 (性活动)",
+   "gloss_en": "sex (sexual activity)"
+  },
+  {
+   "text": "тата",
+   "roman": "tata",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "其他",
+   "gloss_en": "and"
+  },
+  {
+   "text": "хула",
+   "roman": "hula",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "城市",
+   "gloss_en": "town, city"
+  },
+  {
+   "text": "кур",
+   "roman": "kur",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "看到",
+   "gloss_en": "to see"
+  },
+  {
+   "text": "чей",
+   "roman": "cej",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "茶",
+   "gloss_en": "tea"
+  },
+  {
+   "text": "тута",
+   "roman": "tuta",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "嘴",
+   "gloss_en": "mouth"
+  },
+  {
+   "text": "ак",
+   "roman": "ak",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "to sow (a field)"
+  },
+  {
+   "text": "-ле",
+   "roman": "le",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "Used to form denominal verbs"
+  },
+  {
+   "text": "тар",
+   "roman": "tar",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "to run away"
+  },
+  {
+   "text": "вил",
+   "roman": "vil",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "死亡",
+   "gloss_en": "to die"
+  },
+  {
+   "text": "шоколад",
+   "roman": "sokolad",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "巧克力",
+   "gloss_en": "chocolate"
+  },
+  {
+   "text": "юрату",
+   "roman": "juratu",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "爱情",
+   "gloss_en": "love"
+  },
+  {
+   "text": "чул",
+   "roman": "cul",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "石头",
+   "gloss_en": "stone"
+  },
+  {
+   "text": "эпир",
+   "roman": "epir",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "我们",
+   "gloss_en": "we"
+  },
+  {
+   "text": "ӗҫле",
+   "roman": "esle",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "工作",
+   "gloss_en": "to work"
+  },
+  {
+   "text": "аш",
+   "roman": "as",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "肉类",
+   "gloss_en": "meat"
+  },
+  {
+   "text": "ку",
+   "roman": "ku",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "这",
+   "gloss_en": "this"
+  },
+  {
+   "text": "эс",
+   "roman": "es",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "эсӗ (es̬ĕ) 的异体",
+   "gloss_en": "alternative form of эсӗ (es̬ĕ)"
+  },
+  {
+   "text": "кар",
+   "roman": "kar",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "城市",
+   "gloss_en": "city, town"
+  },
+  {
+   "text": "пар",
+   "roman": "par",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "给出",
+   "gloss_en": "to give"
+  },
+  {
+   "text": "тестостерон",
+   "roman": "testosteron",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "丸激素",
+   "gloss_en": "testosterone"
+  },
+  {
+   "text": "леш",
+   "roman": "les",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "这",
+   "gloss_en": "that"
+  },
+  {
+   "text": "коммунизм",
+   "roman": "kommunizm",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "共产主义",
+   "gloss_en": "communist"
+  },
+  {
+   "text": "урам",
+   "roman": "uram",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "街道",
+   "gloss_en": "street"
+  },
+  {
+   "text": "кап",
+   "roman": "kap",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "appearance, figure"
+  },
+  {
+   "text": "ял",
+   "roman": "jal",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "村庄",
+   "gloss_en": "village"
+  },
+  {
+   "text": "тир",
+   "roman": "tir",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "皮肤",
+   "gloss_en": "skin"
+  },
+  {
+   "text": "пир",
+   "roman": "pir",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "布料",
+   "gloss_en": "linen"
+  },
+  {
+   "text": "ман",
+   "roman": "man",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "манӑн (manăn) 的异体",
+   "gloss_en": "alternative form of манӑн (manăn)"
+  },
+  {
+   "text": "пус",
+   "roman": "pus",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "皮",
+   "gloss_en": "kopek"
+  },
+  {
+   "text": "авари",
+   "roman": "avari",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "damage, breakdown, fault, failure"
+  },
+  {
+   "text": "пур",
+   "roman": "pur",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "there is"
+  },
+  {
+   "text": "ар",
+   "roman": "ar",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "雄性",
+   "gloss_en": "male"
+  },
+  {
+   "text": "кекс",
+   "roman": "keks",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "蛋糕",
+   "gloss_en": "cake"
+  },
+  {
+   "text": "кут",
+   "roman": "kut",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "ass, buttocks"
+  },
+  {
+   "text": "ҫыр",
+   "roman": "syr",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "写作",
+   "gloss_en": "to write"
+  },
+  {
+   "text": "ту",
+   "roman": "tu",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "山",
+   "gloss_en": "mountain"
+  },
+  {
+   "text": "тул",
+   "roman": "tul",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "outside, outdoors, out there"
+  },
+  {
+   "text": "ас",
+   "roman": "as",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "思想",
+   "gloss_en": "mind"
+  },
+  {
+   "text": "Австрали",
+   "roman": "avstrali",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "Australia (an island of Oceania)."
+  },
+  {
+   "text": "ара",
+   "roman": "ara",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "非常重要",
+   "gloss_en": "really"
+  },
+  {
+   "text": "торт",
+   "roman": "tort",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "蛋糕",
+   "gloss_en": "cake"
+  },
+  {
+   "text": "ашак",
+   "roman": "asak",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "子",
+   "gloss_en": "donkey, ass"
+  },
+  {
+   "text": "кан",
+   "roman": "kan",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "to relax"
+  },
+  {
+   "text": "апа",
+   "roman": "apa",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "祖母",
+   "gloss_en": "grandmother"
+  },
+  {
+   "text": "куян",
+   "roman": "kujan",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "hare, rabbit, bunny"
+  },
+  {
+   "text": "пыл",
+   "roman": "pyl",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "亲爱的",
+   "gloss_en": "honey"
+  },
+  {
+   "text": "аман",
+   "roman": "aman",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "to be maimed, to be wounded"
+  },
+  {
+   "text": "шапа",
+   "roman": "sapa",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "青",
+   "gloss_en": "frog"
+  },
+  {
+   "text": "местоимени",
+   "roman": "mestoimeni",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "代名词",
+   "gloss_en": "pronoun"
+  },
+  {
+   "text": "ҫӑлтӑр",
+   "roman": "saltar",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "星星",
+   "gloss_en": "star"
+  },
+  {
+   "text": "хур",
+   "roman": "hur",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "子",
+   "gloss_en": "goose"
+  },
+  {
+   "text": "пӗр",
+   "roman": "per",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "一个",
+   "gloss_en": "one"
+  },
+  {
+   "text": "юрӑ",
+   "roman": "jura",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "曲子",
+   "gloss_en": "song"
+  },
+  {
+   "text": "сӗт",
+   "roman": "set",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "牛奶",
+   "gloss_en": "milk"
+  },
+  {
+   "text": "чӗлхе",
+   "roman": "celhe",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "语言",
+   "gloss_en": "tongue"
+  },
+  {
+   "text": "мӑй",
+   "roman": "maj",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "子",
+   "gloss_en": "neck"
+  },
+  {
+   "text": "кӑмпа",
+   "roman": "kampa",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "蘑菇",
+   "gloss_en": "mushroom"
+  },
+  {
+   "text": "мана",
+   "roman": "mana",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "dative/accusative of эпӗ (ep̬ĕ)"
+  },
+  {
+   "text": "сахӑр",
+   "roman": "sahar",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "糖",
+   "gloss_en": "sugar"
+  },
+  {
+   "text": "уй",
+   "roman": "uj",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "领域",
+   "gloss_en": "field"
+  },
+  {
+   "text": "Руанда",
+   "roman": "ruanda",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "卢旺达 (位于东非的一个国家)",
+   "gloss_en": "Rwanda (a country in East Africa)"
+  },
+  {
+   "text": "ҫумӑр",
+   "roman": "sumar",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "雨",
+   "gloss_en": "rain"
+  },
+  {
+   "text": "сав",
+   "roman": "sav",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "爱上",
+   "gloss_en": "to love"
+  },
+  {
+   "text": "ура",
+   "roman": "ura",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "脚",
+   "gloss_en": "foot"
+  },
+  {
+   "text": "туп",
+   "roman": "tup",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "找出",
+   "gloss_en": "to find"
+  },
+  {
+   "text": "ил",
+   "roman": "il",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "接收",
+   "gloss_en": "to take"
+  },
+  {
+   "text": "кас",
+   "roman": "kas",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "切割",
+   "gloss_en": "to cut"
+  },
+  {
+   "text": "ан",
+   "roman": "an",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "to go down, to descend, to come down"
+  },
+  {
+   "text": "онанизм",
+   "roman": "onanizm",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "onanism"
+  },
+  {
+   "text": "кам",
+   "roman": "kam",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "谁?",
+   "gloss_en": "who?"
+  },
+  {
+   "text": "кул",
+   "roman": "kul",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "微笑",
+   "gloss_en": "to smile"
+  },
+  {
+   "text": "така",
+   "roman": "taka",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "ram (male of a sheep)"
+  },
+  {
+   "text": "порнографи",
+   "roman": "pornografi",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "淫乱作品",
+   "gloss_en": "pornographic"
+  },
+  {
+   "text": "кашкӑр",
+   "roman": "kaskar",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "狼",
+   "gloss_en": "wolf"
+  },
+  {
+   "text": "тилӗ",
+   "roman": "tile",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "狐",
+   "gloss_en": "fox"
+  },
+  {
+   "text": "ӗне",
+   "roman": "ene",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "牛",
+   "gloss_en": "cow"
+  },
+  {
+   "text": "шӑмӑ",
+   "roman": "sama",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "骨头",
+   "gloss_en": "bone"
+  },
+  {
+   "text": "пӗлӗт",
+   "roman": "pelet",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "天空",
+   "gloss_en": "sky"
+  },
+  {
+   "text": "тумлам",
+   "roman": "tumlam",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "落",
+   "gloss_en": "drop"
+  },
+  {
+   "text": "тӗтӗм",
+   "roman": "tetem",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "烟雾",
+   "gloss_en": "smoke"
+  },
+  {
+   "text": "пӳрне",
+   "roman": "purne",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "指",
+   "gloss_en": "finger"
+  },
+  {
+   "text": "юханшыв",
+   "roman": "juhansyv",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "河流",
+   "gloss_en": "river"
+  },
+  {
+   "text": "ҫил",
+   "roman": "sil",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "风",
+   "gloss_en": "wind"
+  },
+  {
+   "text": "ама",
+   "roman": "ama",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "女",
+   "gloss_en": "female"
+  },
+  {
+   "text": "ул",
+   "roman": "ul",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "вӑл (văl) 的异体",
+   "gloss_en": "alternative form of вӑл (văl)"
+  },
+  {
+   "text": "ют",
+   "roman": "jut",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "alien, strange"
+  },
+  {
+   "text": "ят",
+   "roman": "jat",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "名称",
+   "gloss_en": "name"
+  },
+  {
+   "text": "юл",
+   "roman": "jul",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "to remain, stay, persist"
+  },
+  {
+   "text": "кӳкӗрт",
+   "roman": "kukert",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "硫",
+   "gloss_en": "sulfur"
+  },
+  {
+   "text": "вир",
+   "roman": "vir",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "子",
+   "gloss_en": "millet"
+  },
+  {
+   "text": "гомосексуал",
+   "roman": "gomoseksual",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "同性恋",
+   "gloss_en": "homosexual"
+  },
+  {
+   "text": "гетеросексуал",
+   "roman": "geteroseksual",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "heterosexual"
+  },
+  {
+   "text": "ут",
+   "roman": "ut",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "马",
+   "gloss_en": "horse"
+  },
+  {
+   "text": "вар",
+   "roman": "var",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "中部",
+   "gloss_en": "middle"
+  }
+ ]
+}

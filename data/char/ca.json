@@ -1,7 +1,7 @@
 {
  "lang": "ca",
  "name": "加泰罗尼亚语",
- "count": 31,
+ "count": 35,
  "source": "词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）",
  "entries": [
   {
@@ -186,6 +186,30 @@
   },
   {
    "text": "ú",
+   "roman": [
+    "u"
+   ]
+  },
+  {
+   "text": "K",
+   "roman": [
+    "k"
+   ]
+  },
+  {
+   "text": "w",
+   "roman": [
+    "w"
+   ]
+  },
+  {
+   "text": "ç",
+   "roman": [
+    "c"
+   ]
+  },
+  {
+   "text": "ü",
    "roman": [
     "u"
    ]

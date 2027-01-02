@@ -1,7 +1,7 @@
 {
  "lang": "cy",
  "name": "威尔士语",
- "count": 23,
+ "count": 39,
  "source": "词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）",
  "entries": [
   {
@@ -140,6 +140,102 @@
    "text": "ï",
    "roman": [
     "i"
+   ]
+  },
+  {
+   "text": "â",
+   "roman": [
+    "a"
+   ]
+  },
+  {
+   "text": "Z",
+   "roman": [
+    "z"
+   ]
+  },
+  {
+   "text": "j",
+   "roman": [
+    "j"
+   ]
+  },
+  {
+   "text": "q",
+   "roman": [
+    "q"
+   ]
+  },
+  {
+   "text": "à",
+   "roman": [
+    "a"
+   ]
+  },
+  {
+   "text": "á",
+   "roman": [
+    "a"
+   ]
+  },
+  {
+   "text": "ä",
+   "roman": [
+    "a"
+   ]
+  },
+  {
+   "text": "è",
+   "roman": [
+    "e"
+   ]
+  },
+  {
+   "text": "é",
+   "roman": [
+    "e"
+   ]
+  },
+  {
+   "text": "ë",
+   "roman": [
+    "e"
+   ]
+  },
+  {
+   "text": "ì",
+   "roman": [
+    "i"
+   ]
+  },
+  {
+   "text": "ò",
+   "roman": [
+    "o"
+   ]
+  },
+  {
+   "text": "ô",
+   "roman": [
+    "o"
+   ]
+  },
+  {
+   "text": "ö",
+   "roman": [
+    "o"
+   ]
+  },
+  {
+   "text": "ü",
+   "roman": [
+    "u"
+   ]
+  },
+  {
+   "text": "ý",
+   "roman": [
+    "y"
    ]
   }
  ]

@@ -3,8 +3,8 @@
  "kind": "zh-expressions",
  "name": "普通话翻译表达式（现代诗·鸡汤金句·小说经典词·影视剧台词）",
  "purpose": "本地翻译唯美表达检索：按 themes 意象取句式，AI 只做适配不生造",
- "count": 2053,
- "generated": "2027-01-01",
+ "count": 2061,
+ "generated": "2027-01-02",
  "entries": [
   {
    "text": "「自是人生長恨水長東②」",
@@ -4617,6 +4617,18 @@
    "license": "public-domain"
   },
   {
+   "text": "黝黝看得出來的天色",
+   "text_traditional": "黝黝看得出來的天色",
+   "themes": [
+    "希望"
+   ],
+   "kind": "poetry",
+   "author": "郁達夫",
+   "work": "春風沉醉的晚上",
+   "source": "wikisource-public-domain",
+   "license": "public-domain"
+  },
+  {
    "text": "（《云謡集雜曲子》）《天仙子》词",
    "text_traditional": "（《雲謡集雜曲子》）《天仙子》詞",
    "themes": [
@@ -5717,6 +5729,19 @@
    "kind": "novel",
    "author": "羅貫中",
    "work": "三國演義/第002回",
+   "source": "wikisource-public-domain",
+   "license": "public-domain"
+  },
+  {
+   "text": "復何無計留春望尘莫及之憂哉",
+   "text_traditional": "復何無計留春望塵莫及之憂哉",
+   "themes": [
+    "思念",
+    "春光"
+   ],
+   "kind": "chicken-soup",
+   "author": "李大釗",
+   "work": "青春 (李大釗)",
    "source": "wikisource-public-domain",
    "license": "public-domain"
   },
@@ -8432,6 +8457,18 @@
   {
    "text": "好像是有话说不出來的樣子",
    "text_traditional": "好像是有話說不出來的樣子",
+   "themes": [
+    "抒情"
+   ],
+   "kind": "poetry",
+   "author": "郁達夫",
+   "work": "春風沉醉的晚上",
+   "source": "wikisource-public-domain",
+   "license": "public-domain"
+  },
+  {
+   "text": "好像有無限的哀愁蘊藏著的樣子",
+   "text_traditional": "好像有無限的哀愁蘊藏著的樣子",
    "themes": [
     "抒情"
    ],
@@ -14224,6 +14261,18 @@
    "license": "public-domain"
   },
   {
+   "text": "1923年7月15日",
+   "text_traditional": "1923年7月15日",
+   "themes": [
+    "月夜"
+   ],
+   "kind": "poetry",
+   "author": "郁達夫",
+   "work": "春風沉醉的晚上",
+   "source": "wikisource-public-domain",
+   "license": "public-domain"
+  },
+  {
    "text": ":月明清露冷",
    "text_traditional": ":月明清露冷",
    "themes": [
@@ -14633,6 +14682,18 @@
    "license": "public-domain"
   },
   {
+   "text": "云層破處也能看得出一點兩點星來",
+   "text_traditional": "雲層破處也能看得出一點兩點星來",
+   "themes": [
+    "月夜"
+   ],
+   "kind": "poetry",
+   "author": "郁達夫",
+   "work": "春風沉醉的晚上",
+   "source": "wikisource-public-domain",
+   "license": "public-domain"
+  },
+  {
    "text": "云長造青龙偃月刀",
    "text_traditional": "雲長造青龍偃月刀",
    "themes": [
@@ -14701,6 +14762,18 @@
    "kind": "chicken-soup",
    "author": "李大釗",
    "work": "青春 (李大釗)",
+   "source": "wikisource-public-domain",
+   "license": "public-domain"
+  },
+  {
+   "text": "但星的近處",
+   "text_traditional": "但星的近處",
+   "themes": [
+    "月夜"
+   ],
+   "kind": "poetry",
+   "author": "郁達夫",
+   "work": "春風沉醉的晚上",
    "source": "wikisource-public-domain",
    "license": "public-domain"
   },
@@ -16144,6 +16217,18 @@
    "license": "public-domain"
   },
   {
+   "text": "（原載1916年9月1日“新青年”2卷1號）",
+   "text_traditional": "（原載1916年9月1日“新青年”2卷1號）",
+   "themes": [
+    "月夜"
+   ],
+   "kind": "chicken-soup",
+   "author": "李大釗",
+   "work": "青春 (李大釗)",
+   "source": "wikisource-public-domain",
+   "license": "public-domain"
+  },
+  {
    "text": "::滾滾長江東逝水",
    "text_traditional": "::滾滾長江東逝水",
    "themes": [
@@ -16393,6 +16478,18 @@
    "kind": "novel",
    "author": "羅貫中",
    "work": "三國演義/第001回",
+   "source": "wikisource-public-domain",
+   "license": "public-domain"
+  },
+  {
+   "text": "乘风破浪",
+   "text_traditional": "乘風破浪",
+   "themes": [
+    "江海"
+   ],
+   "kind": "chicken-soup",
+   "author": "李大釗",
+   "work": "青春 (李大釗)",
    "source": "wikisource-public-domain",
    "license": "public-domain"
   },

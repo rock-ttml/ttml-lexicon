@@ -1,0 +1,212 @@
+{
+ "lang": "sah",
+ "name": "雅库特语",
+ "count": 34,
+ "source": "词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）",
+ "entries": [
+  {
+   "text": "а",
+   "roman": [
+    "a"
+   ]
+  },
+  {
+   "text": "б",
+   "roman": [
+    "b"
+   ]
+  },
+  {
+   "text": "в",
+   "roman": [
+    "v"
+   ]
+  },
+  {
+   "text": "г",
+   "roman": [
+    "g"
+   ]
+  },
+  {
+   "text": "д",
+   "roman": [
+    "d"
+   ]
+  },
+  {
+   "text": "е",
+   "roman": [
+    "e"
+   ]
+  },
+  {
+   "text": "ж",
+   "roman": [
+    "zh"
+   ]
+  },
+  {
+   "text": "з",
+   "roman": [
+    "z"
+   ]
+  },
+  {
+   "text": "и",
+   "roman": [
+    "i"
+   ]
+  },
+  {
+   "text": "й",
+   "roman": [
+    "y"
+   ]
+  },
+  {
+   "text": "к",
+   "roman": [
+    "k"
+   ]
+  },
+  {
+   "text": "л",
+   "roman": [
+    "l"
+   ]
+  },
+  {
+   "text": "м",
+   "roman": [
+    "m"
+   ]
+  },
+  {
+   "text": "н",
+   "roman": [
+    "n"
+   ]
+  },
+  {
+   "text": "о",
+   "roman": [
+    "o"
+   ]
+  },
+  {
+   "text": "п",
+   "roman": [
+    "p"
+   ]
+  },
+  {
+   "text": "р",
+   "roman": [
+    "r"
+   ]
+  },
+  {
+   "text": "с",
+   "roman": [
+    "s"
+   ]
+  },
+  {
+   "text": "т",
+   "roman": [
+    "t"
+   ]
+  },
+  {
+   "text": "у",
+   "roman": [
+    "u"
+   ]
+  },
+  {
+   "text": "ф",
+   "roman": [
+    "f"
+   ]
+  },
+  {
+   "text": "х",
+   "roman": [
+    "kh"
+   ]
+  },
+  {
+   "text": "ц",
+   "roman": [
+    "ts"
+   ]
+  },
+  {
+   "text": "ч",
+   "roman": [
+    "ch"
+   ]
+  },
+  {
+   "text": "ш",
+   "roman": [
+    "sh"
+   ]
+  },
+  {
+   "text": "ы",
+   "roman": [
+    "y"
+   ]
+  },
+  {
+   "text": "ь",
+   "roman": [
+    "'"
+   ]
+  },
+  {
+   "text": "э",
+   "roman": [
+    "e"
+   ]
+  },
+  {
+   "text": "ю",
+   "roman": [
+    "yu"
+   ]
+  },
+  {
+   "text": "я",
+   "roman": [
+    "ya"
+   ]
+  },
+  {
+   "text": "ё",
+   "roman": [
+    "yo"
+   ]
+  },
+  {
+   "text": "ү",
+   "roman": [
+    "u"
+   ]
+  },
+  {
+   "text": "һ",
+   "roman": [
+    "h"
+   ]
+  },
+  {
+   "text": "ө",
+   "roman": [
+    "o"
+   ]
+  }
+ ]
+}

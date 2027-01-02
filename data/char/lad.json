@@ -1,0 +1,212 @@
+{
+ "lang": "lad",
+ "name": "拉迪诺语",
+ "count": 34,
+ "source": "词表单字条目转入 + 字母表标准转写（build_char_tables.py 每日自动补齐）",
+ "entries": [
+  {
+   "text": "o",
+   "roman": [
+    "o"
+   ]
+  },
+  {
+   "text": "a",
+   "roman": [
+    "a"
+   ]
+  },
+  {
+   "text": "b",
+   "roman": [
+    "b"
+   ]
+  },
+  {
+   "text": "c",
+   "roman": [
+    "c"
+   ]
+  },
+  {
+   "text": "d",
+   "roman": [
+    "d"
+   ]
+  },
+  {
+   "text": "e",
+   "roman": [
+    "e"
+   ]
+  },
+  {
+   "text": "f",
+   "roman": [
+    "f"
+   ]
+  },
+  {
+   "text": "g",
+   "roman": [
+    "g"
+   ]
+  },
+  {
+   "text": "h",
+   "roman": [
+    "h"
+   ]
+  },
+  {
+   "text": "i",
+   "roman": [
+    "i"
+   ]
+  },
+  {
+   "text": "j",
+   "roman": [
+    "j"
+   ]
+  },
+  {
+   "text": "k",
+   "roman": [
+    "k"
+   ]
+  },
+  {
+   "text": "l",
+   "roman": [
+    "l"
+   ]
+  },
+  {
+   "text": "m",
+   "roman": [
+    "m"
+   ]
+  },
+  {
+   "text": "n",
+   "roman": [
+    "n"
+   ]
+  },
+  {
+   "text": "p",
+   "roman": [
+    "p"
+   ]
+  },
+  {
+   "text": "r",
+   "roman": [
+    "r"
+   ]
+  },
+  {
+   "text": "s",
+   "roman": [
+    "s"
+   ]
+  },
+  {
+   "text": "t",
+   "roman": [
+    "t"
+   ]
+  },
+  {
+   "text": "u",
+   "roman": [
+    "u"
+   ]
+  },
+  {
+   "text": "v",
+   "roman": [
+    "v"
+   ]
+  },
+  {
+   "text": "y",
+   "roman": [
+    "y"
+   ]
+  },
+  {
+   "text": "z",
+   "roman": [
+    "z"
+   ]
+  },
+  {
+   "text": "í",
+   "roman": [
+    "i"
+   ]
+  },
+  {
+   "text": "ב",
+   "roman": [
+    "b"
+   ]
+  },
+  {
+   "text": "ד",
+   "roman": [
+    "d"
+   ]
+  },
+  {
+   "text": "ה",
+   "roman": [
+    "h"
+   ]
+  },
+  {
+   "text": "ו",
+   "roman": [
+    "v"
+   ]
+  },
+  {
+   "text": "י",
+   "roman": [
+    "y"
+   ]
+  },
+  {
+   "text": "ן",
+   "roman": [
+    "n"
+   ]
+  },
+  {
+   "text": "ס",
+   "roman": [
+    "s"
+   ]
+  },
+  {
+   "text": "פ",
+   "roman": [
+    "p"
+   ]
+  },
+  {
+   "text": "ר",
+   "roman": [
+    "r"
+   ]
+  },
+  {
+   "text": "ת",
+   "roman": [
+    "t"
+   ]
+  }
+ ]
+}

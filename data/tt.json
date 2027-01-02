@@ -1,0 +1,963 @@
+{
+ "lang": "tt",
+ "name": "鞑靼语",
+ "count": 141,
+ "entries": [
+  {
+   "text": "дискәтүк",
+   "roman": "diskatuk",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "youth evening with music and dance"
+  },
+  {
+   "text": "тир",
+   "roman": "tir",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "汗水",
+   "gloss_en": "sweat"
+  },
+  {
+   "text": "talaq",
+   "roman": "talaq",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "子",
+   "gloss_en": "spleen"
+  },
+  {
+   "text": "татарча",
+   "roman": "tatarca",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "in the Tatar language"
+  },
+  {
+   "text": "имам",
+   "roman": "imam",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "伊玛姆",
+   "gloss_en": "imam"
+  },
+  {
+   "text": "ир",
+   "roman": "ir",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "个人 (成年男性)",
+   "gloss_en": "man (adult male human)"
+  },
+  {
+   "text": "исем",
+   "roman": "isem",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "名称",
+   "gloss_en": "name"
+  },
+  {
+   "text": "kilen",
+   "roman": "kilen",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "娘",
+   "gloss_en": "daughter-in-law"
+  },
+  {
+   "text": "qar",
+   "roman": "qar",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "雪",
+   "gloss_en": "snow"
+  },
+  {
+   "text": "yelek",
+   "roman": "yelek",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "脑髓",
+   "gloss_en": "marrow"
+  },
+  {
+   "text": "ayaq",
+   "roman": "ayaq",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "Latin spelling of аяк (ayaq, “foot”)"
+  },
+  {
+   "text": "bayraq",
+   "roman": "bayraq",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "旗",
+   "gloss_en": "flag, banner"
+  },
+  {
+   "text": "toz",
+   "roman": "toz",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "盐",
+   "gloss_en": "salt"
+  },
+  {
+   "text": "mul",
+   "roman": "mul",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "abundant, full"
+  },
+  {
+   "text": "афиша",
+   "roman": "afisa",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "bill, poster, placard"
+  },
+  {
+   "text": "qaban",
+   "roman": "qaban",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "猪",
+   "gloss_en": "boar"
+  },
+  {
+   "text": "карга",
+   "roman": "qarga",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "乌",
+   "gloss_en": "crow"
+  },
+  {
+   "text": "qara",
+   "roman": "qara",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "Latin spelling of кара (qara, “black”)"
+  },
+  {
+   "text": "әйдә",
+   "roman": "ayda",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "走吧",
+   "gloss_en": "let's go, c'mon"
+  },
+  {
+   "text": "yalan",
+   "roman": "yalan",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "field, steppe"
+  },
+  {
+   "text": "калкан",
+   "roman": "qalqan",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "盾牌",
+   "gloss_en": "shield"
+  },
+  {
+   "text": "kül",
+   "roman": "kul",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "湖泊",
+   "gloss_en": "lake"
+  },
+  {
+   "text": "хач",
+   "roman": "xac",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "十字",
+   "gloss_en": "cross"
+  },
+  {
+   "text": "büz",
+   "roman": "buz",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "灰色",
+   "gloss_en": "grey"
+  },
+  {
+   "text": "дин",
+   "roman": "din",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "religion; faith"
+  },
+  {
+   "text": "ком",
+   "roman": "qom",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "沙子",
+   "gloss_en": "sand"
+  },
+  {
+   "text": "табу",
+   "roman": "tabu",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "找出",
+   "gloss_en": "to find"
+  },
+  {
+   "text": "taban",
+   "roman": "taban",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "foot, sole"
+  },
+  {
+   "text": "үрмәкүч",
+   "roman": "urmakuc",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "子",
+   "gloss_en": "spider"
+  },
+  {
+   "text": "боз",
+   "roman": "boz",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "冰",
+   "gloss_en": "ice"
+  },
+  {
+   "text": "кирпеч",
+   "roman": "kirpec",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "砖砖砖",
+   "gloss_en": "brick"
+  },
+  {
+   "text": "ас",
+   "roman": "as",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "下部",
+   "gloss_en": "bottom"
+  },
+  {
+   "text": "qon",
+   "roman": "qon",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "attention, care"
+  },
+  {
+   "text": "Сабантуй",
+   "roman": "sabantuy",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "Sabantuy (Tatar national holiday)"
+  },
+  {
+   "text": "кимоно",
+   "roman": "kimono",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "子",
+   "gloss_en": "kimono"
+  },
+  {
+   "text": "ишәк",
+   "roman": "isak",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "子",
+   "gloss_en": "donkey, ass"
+  },
+  {
+   "text": "кан",
+   "roman": "qan",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "血",
+   "gloss_en": "blood"
+  },
+  {
+   "text": "чак",
+   "roman": "caq",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "时间",
+   "gloss_en": "time"
+  },
+  {
+   "text": "тел",
+   "roman": "tel",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "语言",
+   "gloss_en": "language"
+  },
+  {
+   "text": "бот",
+   "roman": "bot",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "腿部",
+   "gloss_en": "thigh"
+  },
+  {
+   "text": "бала",
+   "roman": "bala",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "A child"
+  },
+  {
+   "text": "апа",
+   "roman": "apa",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "姐姐",
+   "gloss_en": "sister"
+  },
+  {
+   "text": "эт",
+   "roman": "et",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "狗",
+   "gloss_en": "dog"
+  },
+  {
+   "text": "мәче",
+   "roman": "mace",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "猫",
+   "gloss_en": "cat"
+  },
+  {
+   "text": "үгез",
+   "roman": "ugez",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "牛",
+   "gloss_en": "bull"
+  },
+  {
+   "text": "кәҗә",
+   "roman": "kaca",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "羊",
+   "gloss_en": "goat"
+  },
+  {
+   "text": "аю",
+   "roman": "ayu",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "熊",
+   "gloss_en": "bear"
+  },
+  {
+   "text": "бүре",
+   "roman": "bure",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "狼",
+   "gloss_en": "wolf"
+  },
+  {
+   "text": "төлке",
+   "roman": "tolke",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "狐",
+   "gloss_en": "fox"
+  },
+  {
+   "text": "күсе",
+   "roman": "kuse",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "鼠标",
+   "gloss_en": "rat"
+  },
+  {
+   "text": "ләкләк",
+   "roman": "laklak",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "鱼",
+   "gloss_en": "stork"
+  },
+  {
+   "text": "торна",
+   "roman": "torna",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "机",
+   "gloss_en": "crane"
+  },
+  {
+   "text": "куян",
+   "roman": "quyan",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "子",
+   "gloss_en": "hare"
+  },
+  {
+   "text": "көн",
+   "roman": "kon",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "日",
+   "gloss_en": "day"
+  },
+  {
+   "text": "сәгать",
+   "roman": "sagat",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "时间",
+   "gloss_en": "hour"
+  },
+  {
+   "text": "атна",
+   "roman": "atna",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "周",
+   "gloss_en": "week"
+  },
+  {
+   "text": "кояш",
+   "roman": "qoyas",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "太阳",
+   "gloss_en": "sun"
+  },
+  {
+   "text": "армут",
+   "roman": "armut",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "子",
+   "gloss_en": "pear"
+  },
+  {
+   "text": "шәфталу",
+   "roman": "saftalu",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "桃子",
+   "gloss_en": "peach"
+  },
+  {
+   "text": "тау",
+   "roman": "taw",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "山",
+   "gloss_en": "mountain"
+  },
+  {
+   "text": "күл",
+   "roman": "kul",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "湖泊",
+   "gloss_en": "lake"
+  },
+  {
+   "text": "диңгез",
+   "roman": "dingez",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "海洋",
+   "gloss_en": "sea"
+  },
+  {
+   "text": "шәһәр",
+   "roman": "sahar",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "城市",
+   "gloss_en": "city"
+  },
+  {
+   "text": "мәйдан",
+   "roman": "maydan",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "square (open space)"
+  },
+  {
+   "text": "күк",
+   "roman": "kuk",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "天空",
+   "gloss_en": "sky"
+  },
+  {
+   "text": "яшен",
+   "roman": "yasen",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "闪电",
+   "gloss_en": "lightning"
+  },
+  {
+   "text": "ишек",
+   "roman": "isek",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "门",
+   "gloss_en": "door"
+  },
+  {
+   "text": "икмәк",
+   "roman": "ikmak",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "面包",
+   "gloss_en": "bread"
+  },
+  {
+   "text": "әрмән",
+   "roman": "arman",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "亚美尼亚语",
+   "gloss_en": "Armenian"
+  },
+  {
+   "text": "әрмәни",
+   "roman": "armani",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "亚美尼亚语",
+   "gloss_en": "Armenian"
+  },
+  {
+   "text": "әрмәнчә",
+   "roman": "armanca",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "in Armenian"
+  },
+  {
+   "text": "синагога",
+   "roman": "sinagoga",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "犹太教堂",
+   "gloss_en": "synagogue"
+  },
+  {
+   "text": "кече",
+   "roman": "kece",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "较小",
+   "gloss_en": "small"
+  },
+  {
+   "text": "ана",
+   "roman": "ana",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "母亲",
+   "gloss_en": "mother"
+  },
+  {
+   "text": "ата",
+   "roman": "ata",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "姓名",
+   "gloss_en": "noun"
+  },
+  {
+   "text": "ат",
+   "roman": "at",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "马",
+   "gloss_en": "horse"
+  },
+  {
+   "text": "цирк",
+   "roman": "tsirk",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "马戏团",
+   "gloss_en": "circus"
+  },
+  {
+   "text": "китап",
+   "roman": "kitap",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "书籍",
+   "gloss_en": "book"
+  },
+  {
+   "text": "тарих",
+   "roman": "tarix",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "历史",
+   "gloss_en": "history"
+  },
+  {
+   "text": "өс",
+   "roman": "os",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "top; surface"
+  },
+  {
+   "text": "алдан",
+   "roman": "aldan",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "之前",
+   "gloss_en": "before, previously"
+  },
+  {
+   "text": "өй",
+   "roman": "oy",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "房子",
+   "gloss_en": "house"
+  },
+  {
+   "text": "теш",
+   "roman": "tes",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "牙",
+   "gloss_en": "tooth"
+  },
+  {
+   "text": "йөрәк",
+   "roman": "yorak",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "灵魂",
+   "gloss_en": "heart"
+  },
+  {
+   "text": "төн",
+   "roman": "ton",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "晚上",
+   "gloss_en": "night"
+  },
+  {
+   "text": "урман",
+   "roman": "urman",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "森林",
+   "gloss_en": "forest"
+  },
+  {
+   "text": "әлифба",
+   "roman": "alifba",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "字母",
+   "gloss_en": "alphabet"
+  },
+  {
+   "text": "каш",
+   "roman": "qas",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "eyebrow, eyebrows"
+  },
+  {
+   "text": "күн",
+   "roman": "kun",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "skin, leather"
+  },
+  {
+   "text": "туу",
+   "roman": "tuwu",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "为了生",
+   "gloss_en": "to be born"
+  },
+  {
+   "text": "мәдрәсә",
+   "roman": "madrasa",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "马德拉萨",
+   "gloss_en": "madrasa"
+  },
+  {
+   "text": "үз",
+   "roman": "uz",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "一个人自己的",
+   "gloss_en": "one's own"
+  },
+  {
+   "text": "нур",
+   "roman": "nur",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "ray, beam (of light)"
+  },
+  {
+   "text": "чәчәк",
+   "roman": "cacak",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "花",
+   "gloss_en": "flower"
+  },
+  {
+   "text": "сум",
+   "roman": "sum",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "卢布",
+   "gloss_en": "ruble"
+  },
+  {
+   "text": "tatarça",
+   "roman": "tatarca",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "Tatar (language)"
+  },
+  {
+   "text": "чуваш",
+   "roman": "cuwas",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "Chuvash"
+  },
+  {
+   "text": "ау",
+   "roman": "aw",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "猎人",
+   "gloss_en": "hunt"
+  },
+  {
+   "text": "ян",
+   "roman": "yan",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "侧面",
+   "gloss_en": "side"
+  },
+  {
+   "text": "туп",
+   "roman": "tup",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "球",
+   "gloss_en": "ball"
+  },
+  {
+   "text": "мул",
+   "roman": "mul",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "full, big"
+  },
+  {
+   "text": "utar",
+   "roman": "utar",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "camp, dwelling place"
+  },
+  {
+   "text": "keçe",
+   "roman": "kece",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "很小",
+   "gloss_en": "small, little"
+  },
+  {
+   "text": "köç",
+   "roman": "koc",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "电力",
+   "gloss_en": "power"
+  },
+  {
+   "text": "яз",
+   "roman": "yaz",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "spring (first season)"
+  },
+  {
+   "text": "сау",
+   "roman": "saw",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "健康",
+   "gloss_en": "healthy, sound"
+  },
+  {
+   "text": "kört",
+   "roman": "kort",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "snow-drift, deep snow"
+  },
+  {
+   "text": "хата",
+   "roman": "xata",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "错误",
+   "gloss_en": "mistake"
+  },
+  {
+   "text": "кул",
+   "roman": "qul",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "手",
+   "gloss_en": "hand"
+  },
+  {
+   "text": "койка",
+   "roman": "qoyqa",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "aspic (dish)"
+  },
+  {
+   "text": "канат",
+   "roman": "qanat",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "翼",
+   "gloss_en": "wing"
+  },
+  {
+   "text": "sunar",
+   "roman": "sunar",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "hunting (with dogs)"
+  },
+  {
+   "text": "башка",
+   "roman": "basqa",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "其他",
+   "gloss_en": "other"
+  },
+  {
+   "text": "cir",
+   "roman": "cir",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "earth, land"
+  },
+  {
+   "text": "külägä",
+   "roman": "kulaga",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "阴影",
+   "gloss_en": "shadow"
+  },
+  {
+   "text": "tölke",
+   "roman": "tolke",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "狐",
+   "gloss_en": "fox"
+  },
+  {
+   "text": "көндәлек",
+   "roman": "kondalek",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "日记",
+   "gloss_en": "diary"
+  },
+  {
+   "text": "cik",
+   "roman": "cik",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "坏，恶",
+   "gloss_en": "bad, evil"
+  },
+  {
+   "text": "ciz",
+   "roman": "ciz",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "铜",
+   "gloss_en": "copper"
+  },
+  {
+   "text": "Җир",
+   "roman": "cir",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "Earth (planet)."
+  },
+  {
+   "text": "cek",
+   "roman": "cek",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "Latin spelling of җек (cek)"
+  },
+  {
+   "text": "ipi",
+   "roman": "ipi",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "baked bread"
+  },
+  {
+   "text": "çalma",
+   "roman": "calma",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "轮",
+   "gloss_en": "turban"
+  },
+  {
+   "text": "азан",
+   "roman": "azan",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "祈祷的召唤",
+   "gloss_en": "adhan (call to prayer)"
+  },
+  {
+   "text": "арпа",
+   "roman": "arpa",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "麦",
+   "gloss_en": "barley"
+  },
+  {
+   "text": "таш",
+   "roman": "tas",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "石头",
+   "gloss_en": "stone"
+  },
+  {
+   "text": "кеше",
+   "roman": "kese",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "人",
+   "gloss_en": "human being, person"
+  },
+  {
+   "text": "хәреф",
+   "roman": "xaref",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "字母，字符 (字母)",
+   "gloss_en": "letter, character (of the alphabet)"
+  },
+  {
+   "text": "юл",
+   "roman": "yul",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "道路，路",
+   "gloss_en": "road, way, path"
+  },
+  {
+   "text": "yuvan",
+   "roman": "yuvan",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "厚度",
+   "gloss_en": "thick"
+  },
+  {
+   "text": "дәфтәр",
+   "roman": "daftar",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "笔记本",
+   "gloss_en": "notebook"
+  },
+  {
+   "text": "тимер",
+   "roman": "timer",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "铁",
+   "gloss_en": "iron"
+  },
+  {
+   "text": "мәктәп",
+   "roman": "maktap",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "校园",
+   "gloss_en": "school"
+  },
+  {
+   "text": "күкерт",
+   "roman": "kukert",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "硫",
+   "gloss_en": "sulfur"
+  },
+  {
+   "text": "ут",
+   "roman": "ut",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "燃烧",
+   "gloss_en": "fire"
+  },
+  {
+   "text": "кишер",
+   "roman": "kiser",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "胡卜",
+   "gloss_en": "carrot"
+  },
+  {
+   "text": "бәрәңге",
+   "roman": "barange",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "子",
+   "gloss_en": "potato"
+  },
+  {
+   "text": "имтихан",
+   "roman": "imtixan",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss_en": "examination, exam, test"
+  },
+  {
+   "text": "яман",
+   "roman": "yaman",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "坏",
+   "gloss_en": "bad"
+  },
+  {
+   "text": "эш",
+   "roman": "es",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "工作",
+   "gloss_en": "work"
+  },
+  {
+   "text": "çir",
+   "roman": "cir",
+   "source": "wiktionary-kaikki-cc-by-sa",
+   "gloss": "疾病",
+   "gloss_en": "illness"
+  }
+ ]
+}
